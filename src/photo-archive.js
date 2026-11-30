@@ -1,4 +1,4 @@
-import { APP_VERSION } from './version.js';
+import { APP_VERSION } from './version.js?v=0.4.55';
 const $=id=>document.getElementById(id);
 const config=window.LAZY_ACRES_ANCESTRY_CONFIG;
 const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.tablePrefix;

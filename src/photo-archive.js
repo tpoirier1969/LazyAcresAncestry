@@ -21,13 +21,15 @@ const fields=r=>r.audit_source?.fields||{};
 const split=v=>String(v||'').split(';').map(s=>s.trim()).filter(Boolean);
 const linkedNames=r=>split(fields(r)['Genealogy person ID(s)']).map(s=>s.replace(/:\s*I\d+\s*$/i,''));
 const nameTags=r=>[...new Set([...split(fields(r)['Person-like tags (not verified)']),...split(fields(r)['Existing LR keywords']).filter(s=>/^[\p{L}'’.-]+(?: [\p{L}'’.-]+)*\s+-\s+[\p{L}]/u.test(s))])];
-const people=r=>[...new Set([...linkedNames(r),...nameTags(r)])];
+const people=r=>[...new Set([...(catalogPeople.get(r)||[]).map(x=>x.label),...nameTags(r)])];
 const surnames=r=>[...new Set([...nameTags(r).filter(s=>s.includes(' - ')).map(s=>s.split(' - ')[0].trim()),...linkedNames(r).map(s=>s.replace(/\s+(Jr\.?|Sr\.?|II|III)$/i,'').trim().split(/\s+/).pop())].filter(Boolean))];
 const locations=r=>[...new Set([fields(r)['Historic location (proposed)'],fields(r)['Proposed location keyword']].filter(Boolean).map(String))];
 const present=v=>v!==null&&v!==undefined&&String(v).trim()!=='';
 const norm=v=>String(v||'').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
 const idNames=new Map(),tagIds=new Map(),frequency=new Map(),catalogPeople=new Map();
 const tagKey=t=>norm(t);
+const nameTokens=v=>new Set(norm(cleanTag(v)).replace(/[^\p{L}\p{N}]+/gu,' ').split(' ').filter(t=>t.length>1&&!/^\d+$/.test(t)));
+function matchLocalTag(t,m){const tokens=nameTokens(t);const scored=[...m].filter(([k])=>/^I\d+$/.test(k)).map(([key,label])=>({key,score:[...nameTokens(label)].filter(v=>tokens.has(v)).length})).sort((a,b)=>b.score-a.score);return scored[0]?.score>=2&&scored[0].score>(scored[1]?.score||0)?scored[0].key:null;}
 function idEntries(r){return split(fields(r)['Genealogy person ID(s)']).map(t=>{const m=t.match(/^(?:(.*):\s*)?(I\d+)$/i);return m?{id:m[2].toUpperCase(),label:(m[1]||'').trim()}:null;}).filter(Boolean);}
 function cleanTag(t){return t.replace(/\s+\d{4}\s*(?:[-–]\s*(?:\d{4}|living)?)?\s*$/i,'').trim();}
 function displayTag(t){const a=cleanTag(t).split(/\s+-\s+/);return a.length===2?a[1]+' '+a[0]:cleanTag(t);}
@@ -38,7 +40,7 @@ function buildPeopleIndex(){
  for(const r of records){const ids=idEntries(r),tags=actualTags(r);for(const x of ids)if(x.label)idNames.set(x.id,x.label);if(ids.length===1&&tags.length===1){const k=tagKey(tags[0]);if(!possible.has(k))possible.set(k,new Set());possible.get(k).add(ids[0].id);}}
  for(const [k,ids] of possible)if(ids.size===1)tagIds.set(k,[...ids][0]);
  for(const r of records){const ids=idEntries(r),tags=actualTags(r),m=new Map();for(const x of ids){const label=x.label||idNames.get(x.id)||(ids.length===1&&tags.length===1?displayTag(tags[0]):'');if(label)m.set(x.id,label);}
- for(const t of tags){const k=tagIds.get(tagKey(t)),label=k?(idNames.get(k)||displayTag(t)):displayTag(t);if(k)m.set(k,label);else if(![...m.values()].some(n=>norm(n)===norm(label)))m.set('tag:'+norm(label),label);}
+ for(const t of tags){const k=tagIds.get(tagKey(t))||matchLocalTag(t,m),label=k?(idNames.get(k)||m.get(k)||displayTag(t)):displayTag(t);if(k)m.set(k,label);else if(![...m.values()].some(n=>norm(n)===norm(label)))m.set('tag:'+norm(label),label);}
  const list=[...m].map(([key,label])=>({key,label}));catalogPeople.set(r,list);for(const x of list)frequency.set(x.key,(frequency.get(x.key)||0)+1);}
 }
 function cardPeople(r){const list=catalogPeople.get(r)||[];return list.length<=5?list:[...list].sort((a,b)=>(frequency.get(b.key)||0)-(frequency.get(a.key)||0)||a.label.localeCompare(b.label)).slice(0,5);}
@@ -59,12 +61,12 @@ function size(){if(current!==r||!img.naturalWidth)return;const ratio=fit?fitRati
 function btn(label,action){const b=element('button',label);b.type='button';b.onclick=()=>{if(img.naturalWidth)action();};bar.append(b);}
 btn('Fit',()=>{fit=true;size()});btn('100%',()=>{fit=false;zoom=1;size()});for(const [label,m] of [['−',.8],['+',1.25]])btn(label,()=>{zoom=Math.max(.1,Math.min(8,(fit?fitRatio():zoom)*m));fit=false;size()});bar.append(readout);body.append(bar,viewport);viewport.append(img);img.addEventListener('load',size);img.addEventListener('error',()=>{readout.textContent='Preview unavailable';});if(img.complete)size();requestAnimationFrame(size);viewport.addEventListener('dblclick',()=>{fit=!fit;zoom=1;size()});window.addEventListener('resize',size,{signal:viewerAbort.signal});}
 let viewerAbort=new AbortController();
-function metadata(r,body){const f=fields(r),used=new Set(hiddenFields),seen=new Set();const groups=[];
+function metadata(r,body){const f=fields(r),used=new Set(hiddenFields);const groups=[];
 function group(title){const sec=element('section'),dl=element('dl');sec.className='photoGroup';sec.append(element('h3',title),dl);groups.push({sec,dl});return dl;}
-function row(dl,label,v){if(!present(v)||seen.has(norm(v)))return;seen.add(norm(v));dl.append(element('dt',label),element('dd',String(v)));}
+function row(dl,label,v){if(!present(v))return;dl.append(element('dt',label),element('dd',String(v)));}
 function field(dl,key,label=key){used.add(key);row(dl,label,f[key]);}
 const ppl=group('People');const list=catalogPeople.get(r)||[];if(list.length)row(ppl,'Catalog names (unverified)',list.map(x=>x.label).join('; '));else row(ppl,'Catalog names','None recorded');field(ppl,'People count (prior estimate)','Estimated people count');row(ppl,'Lightroom face regions',present(f['Lightroom face regions (unverified count)'])?String(f['Lightroom face regions (unverified count)'])+' (unverified)':'Not recorded');field(ppl,'People identities proposed','Identification notes');field(ppl,'People ID confidence','Identification confidence');used.add('Person-like tags (not verified)');used.add('Genealogy person ID(s)');
-const loc=group('Location');field(loc,'Historic location (proposed)','Proposed location');field(loc,'Proposed location keyword','Location keyword');field(loc,'Location confidence');if(!loc.children.length)row(loc,'Location','Not recorded');
+const loc=group('Location');field(loc,'Historic location (proposed)','Proposed location');if(norm(f['Proposed location keyword'])!==norm(f['Historic location (proposed)']))field(loc,'Proposed location keyword','Location keyword');else used.add('Proposed location keyword');field(loc,'Location confidence');if(!loc.children.length)row(loc,'Location','Not recorded');
 const time=group('Era');row(time,f['Proposed era']?'Proposed era':f['Likely date range']?'Likely date range':'Date',era(r)||'Date unknown');for(const k of ['Proposed era','Likely date range','Date from (year)','Date to (year)','Current folder era label'])used.add(k);field(time,'Date confidence');used.add('Date/location rationale');row(time,'Dating / location evidence',dateEvidence(r));
 const data=group('Data');field(data,'Existing LR caption','Existing caption');field(data,'Existing LR keywords','Existing keywords');field(data,'Setting / subjects (prior thumbnail finding)','Setting / subjects');for(const k of ['Historical significance priority (provisional)','Historical significance evidence / rationale','Damage level','Damage types','Restoration type / action','Restoration priority','Restoration status','Facial AI reconstruction?','Duplicate / related group','Duplicate review','Lightroom changes (proposed only)','Caption edit suggested','Keywords to add','Keywords to remove','Proposed folder','Metadata approval','Next action for this Lightroom record','Contact sheet evidence','Direct contact-sheet positions (provisional)','Other same-label positions (NOT image proof)','Last assessed','LR rating'])field(data,k);
 const technical=['Filename','Current folder (relative)','Dimensions','File size','Original file size'];for(const k of technical)used.add(k);

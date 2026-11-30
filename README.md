@@ -209,3 +209,7 @@ Regression coverage includes:
 ## Hosting
 
 The prototype publishes from canonical `main` through GitHub Pages during testing. The eventual production target is Cloudflare.
+
+## Integrated archive
+
+The root is the shared landing page; `family-tree.html` retains the existing atlas and `photos.html` reads Supabase. Public gallery exposes only explicitly published records with thumbnails. Allowlisted researchers can sign in and save notes; spreadsheet sync and thumbnail processing are pending.

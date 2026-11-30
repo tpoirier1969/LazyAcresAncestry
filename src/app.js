@@ -50,7 +50,10 @@ async function boot() {
   wireSearch();
   wireNavigation();
   startVersionChecker(APP_VERSION);
-  if (homePerson) selectPerson(homePerson.id, { resetZoom: true });
+  const requestedPerson = new URLSearchParams(location.search).get('person');
+  const target = requestedPerson && family.people.find(p => String(p.id).replace(/^@|@$/g, '').toUpperCase() === requestedPerson.replace(/^@|@$/g, '').toUpperCase());
+  if (target) selectPerson(target.id, { zoomToPerson: true });
+  else if (homePerson) selectPerson(homePerson.id, { resetZoom: true });
 }
 
 function wireSearch() {
@@ -224,7 +227,8 @@ function showGallery(person) {
     <button class="panel-close" id="personCloseInner" aria-label="Close photo gallery">×</button>
     <div class="panel-kicker">PHOTO GALLERY</div>
     <h2>${escapeHtml(person.name)}</h2>
-    ${person.photo ? `<figure class="gallery-card"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"><figcaption>Current profile photograph</figcaption></figure>` : '<p class="empty-copy">No photographs are attached to this person yet.</p>'}
+    ${person.photo ? `<figure class="gallery-card"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"><figcaption>Current profile photograph</figcaption></figure>` : ''}
+    <p><a class="text-action" href="photos.html?person=${encodeURIComponent(String(person.id).replace(/^@|@$/g, ''))}">Browse associated photographs in the archive →</a></p>
     <button class="text-action" type="button" id="backToPerson">← Back to person details</button>`;
   openPanel();
   document.getElementById('backToPerson').addEventListener('click', () => showPerson(person));

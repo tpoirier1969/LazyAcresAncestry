@@ -42,3 +42,22 @@ export function rigidPlaquePlacement(frame, textureWidth, textureHeight) {
     anchor: frame.anchor || frame.center,
   };
 }
+
+// Extend the same projected tangent plane upward while retaining the original
+// name bar's screen position and physical scale, including at oblique angles.
+export function extendPlaqueFrame(frame, baseHeight, topPadding) {
+  if (!frame || baseHeight <= 0 || topPadding < 0) return null;
+  const shift = topPadding / baseHeight;
+  return {...frame, anchor:frame.anchor || frame.center,
+    center:{x:frame.center.x-frame.yAxis.x*shift,y:frame.center.y-frame.yAxis.y*shift},
+    yAxis:{x:frame.yAxis.x*(1+shift),y:frame.yAxis.y*(1+shift)}};
+}
+export function withinPlaqueHit(x,y,hit) {
+  if(!hit.placement)return Math.hypot(x-hit.x,y-hit.y)<=hit.r;
+  const {a,b,c,d,e,f,determinant}=hit.placement;
+  const u=((x-e)*d-(y-f)*c)/determinant;
+  const v=((y-f)*a-(x-e)*b)/determinant;
+  // Keep generous minimum targets when the map is zoomed very far out.
+  return (Math.abs(u)<=hit.width/2 && Math.abs(v)<=hit.height/2)
+    || (hit.small && Math.hypot(x-hit.x,y-hit.y)<=13);
+}

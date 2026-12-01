@@ -7,6 +7,20 @@ export const PLAQUE_NAME_START_RATIO = 0.061;
 export const PLAQUE_DATE_START_RATIO = 0.049;
 export const PLAQUE_DATE_MIN_RATIO = 0.035;
 
+// Preserve the entire original nameplate coordinate system. The new frame
+// grows upward, not sideways into the neighboring person or down into text.
+export function plaqueArtworkGeometry(w) {
+  const baseHeight = Math.round(w * 0.90);
+  const barTop = baseHeight * 0.625;
+  const barWidth = w * (0.88 + 0.062 * 0.90);
+  const rx = barWidth / (2 * 1.10);
+  const ry = rx * (0.305 * 0.90 / 0.225);
+  const originalCenterY = barTop + w * 0.016 - ry * 1.075;
+  const topPadding = Math.ceil(Math.max(0, ry * 1.075 - originalCenterY + w * 0.045));
+  return {baseHeight, topPadding, height:baseHeight+topPadding, barTop:barTop+topPadding, barWidth,
+    portrait:{cx:w/2,cy:originalCenterY+topPadding,rx,ry}};
+}
+
 export function plaqueTexture(person, size = 520) {
   const metal = plaqueMetalForSex(person.sex);
   const key = [
@@ -22,20 +36,20 @@ export function plaqueTexture(person, size = 520) {
 
   const canvas = document.createElement('canvas');
   canvas.width = size;
-  canvas.height = Math.round(size * 0.90);
+  const artwork = plaqueArtworkGeometry(size);
+  canvas.height = artwork.height;
   const ctx = canvas.getContext('2d');
-  drawWoodPlaque(ctx, canvas.width, canvas.height, metal);
-  drawPortrait(ctx, canvas.width, canvas.height, person, metal);
-  drawText(ctx, canvas.width, canvas.height, person, metal);
+  drawPortrait(ctx, canvas.width, artwork.portrait, person, metal);
+  ctx.save();
+  ctx.translate(0, artwork.topPadding);
+  drawWoodPlaque(ctx, canvas.width, artwork.baseHeight, metal);
+  drawText(ctx, canvas.width, artwork.baseHeight, person, metal);
+  ctx.restore();
   CACHE.set(key, canvas);
   return canvas;
 }
 
-function drawPortrait(ctx, w, h, person, metal) {
-  const cx = w * 0.5;
-  const cy = h * 0.315;
-  const rx = w * 0.225;
-  const ry = h * 0.305;
+function drawPortrait(ctx, w, {cx,cy,rx,ry}, person, metal) {
   drawMetalFrame(ctx, cx, cy, rx, ry, w, metal);
 
   ctx.save();

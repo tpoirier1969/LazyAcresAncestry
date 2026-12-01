@@ -10,8 +10,8 @@ import {
   yawPitchToFront,
 } from './geometry.js';
 import { cameraBehavior } from './camera-behavior.js';
-import { plaqueTexture } from './plaque.js';
-import { rigidPlaquePlacement } from './plaque-projection.js';
+import { plaqueTexture, plaqueArtworkGeometry } from './plaque.js';
+import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaque-projection.js';
 import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
 import { GlobeWebGLRenderer } from './globe-webgl.js';
@@ -885,7 +885,9 @@ export class GlobeScene {
     if (apparentWidth < 8 || apparentHeight < 3) return;
     const textureSize = apparentWidth < 26 ? 260 : 520;
     const tex = plaqueTexture(person, textureSize);
-    const placement = rigidPlaquePlacement(frame, tex.width, tex.height);
+    const artwork = plaqueArtworkGeometry(tex.width);
+    const expandedFrame = extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding);
+    const placement = rigidPlaquePlacement(expandedFrame, tex.width, tex.height);
     if (!placement) return;
     const ctx = this.ctx;
     ctx.save();
@@ -908,26 +910,28 @@ export class GlobeScene {
       const selected = onRelationshipPath
         ? person.id === this.relationshipPath.firstId || person.id === this.relationshipPath.secondId
         : person.id === lineage.selected;
-      // The gold silhouette follows the portrait above and the narrower
-      // engraved nameplate below, rather than enclosing both in a rectangle.
+      // Follow the enlarged oval and unchanged nameplate, in artwork pixels.
       const w = tex.width;
       const h = tex.height;
-      const gold = ctx.createLinearGradient(0, -h * .10, 0, h * .48);
+      const {cx,cy,rx,ry} = artwork.portrait;
+      const py = cy - h/2;
+      const barY = artwork.barTop - h/2;
+      const barBottom = artwork.topPadding + artwork.baseHeight * .965 - h/2;
+      const gold = ctx.createLinearGradient(0, py, 0, barBottom);
       gold.addColorStop(0, onRelationshipPath ? '#fff9b4' : selected ? '#f5d17a' : '#dfb960');
       gold.addColorStop(.55, onRelationshipPath ? '#ffe94d' : selected ? '#d8a646' : '#c49b4e');
       gold.addColorStop(1, onRelationshipPath ? '#d5a928' : selected ? '#aa792d' : '#9b773a');
       ctx.beginPath();
-      ctx.ellipse(0, -h * .205, w * .265, h * .355, 0, Math.PI, Math.PI * 2);
-      ctx.lineTo(w * .265, h * .125);
-      ctx.lineTo(w * .47, h * .125);
-      ctx.quadraticCurveTo(w * .505, h * .125, w * .505, h * .165);
-      ctx.lineTo(w * .505, h * .47);
-      ctx.quadraticCurveTo(w * .505, h * .51, w * .465, h * .51);
-      ctx.lineTo(-w * .465, h * .51);
-      ctx.quadraticCurveTo(-w * .505, h * .51, -w * .505, h * .47);
-      ctx.lineTo(-w * .505, h * .165);
-      ctx.quadraticCurveTo(-w * .505, h * .125, -w * .47, h * .125);
-      ctx.lineTo(-w * .265, h * .125);
+      ctx.ellipse(cx-w/2, py, rx*1.16, ry*1.13, 0, 0, Math.PI*2);
+      ctx.moveTo(-w*.465, barY);
+      ctx.lineTo(w*.465, barY);
+      ctx.quadraticCurveTo(w*.505, barY, w*.505, barY+w*.04);
+      ctx.lineTo(w*.505, barBottom-w*.04);
+      ctx.quadraticCurveTo(w*.505, barBottom, w*.465, barBottom);
+      ctx.lineTo(-w*.465, barBottom);
+      ctx.quadraticCurveTo(-w*.505, barBottom, -w*.505, barBottom-w*.04);
+      ctx.lineTo(-w*.505, barY+w*.04);
+      ctx.quadraticCurveTo(-w*.505, barY, -w*.465, barY);
       ctx.closePath();
       ctx.fillStyle = gold;
       ctx.shadowColor = onRelationshipPath ? 'rgba(255,230,39,.95)'
@@ -945,13 +949,14 @@ export class GlobeScene {
       id: person.id,
       x: placement.center.x,
       y: placement.center.y,
-      r: Math.max(13, Math.max(apparentWidth, apparentHeight) * 0.56),
+      r: Math.max(13, Math.max(placement.width, placement.height) * 0.56),
+      placement, width:tex.width, height:tex.height, small:apparentWidth<26,
       z: projected.z,
     });
   }
 
   personAt(x, y) {
-    const candidates = this.hitAreas.filter(hit => Math.hypot(x - hit.x, y - hit.y) <= hit.r);
+    const candidates = this.hitAreas.filter(hit => withinPlaqueHit(x,y,hit));
     if (!candidates.length) return null;
     candidates.sort((a, b) => a.z - b.z);
     return candidates[0];

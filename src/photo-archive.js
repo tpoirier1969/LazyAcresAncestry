@@ -1,4 +1,4 @@
-import { APP_VERSION } from './version.js?v=0.4.61';
+import { APP_VERSION } from './version.js?v=0.4.62';
 const $=id=>document.getElementById(id);
 const config=window.LAZY_ACRES_ANCESTRY_CONFIG;
 const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.tablePrefix;
@@ -26,7 +26,7 @@ const people=r=>(catalogPeople.get(r)||[]).map(x=>x.key);
 const surnames=r=>[...new Set(people(r).flatMap(k=>[...(personFamilies.get(k)||[])]))];
 const isFarmTag=v=>/^(?:the\s+)?farm$/i.test(String(v||'').trim());
 const farmTagged=r=>split(fields(r)['Existing LR keywords']).some(isFarmTag);
-const keywordAliases=new Map([['mi.','Michigan'],['mich.','Michigan'],['mi','Michigan'],['mich','Michigan']]);
+const keywordAliases=new Map([['scrapbook',"Tynne's scrapbook"],["tynne's scrapbook","Tynne's scrapbook"],['mi.','Michigan'],['mich.','Michigan'],['mi','Michigan'],['mich','Michigan']]);
 function keywordLabel(v){const t=String(v||'').trim();const k=norm(t);if(keywordAliases.has(k))return keywordAliases.get(k);return t.replace(/^[a-z]/,c=>c.toUpperCase());}
 function keywordKey(v){return norm(keywordLabel(v)).replace(/[’‘]/g,"'");}
 const keywordLabels=new Map(),keywordCounts=new Map();

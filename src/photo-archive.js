@@ -37,7 +37,9 @@ const split=v=>String(v||'').split(';').map(s=>s.trim()).filter(Boolean);
 const linkedNames=r=>split(fields(r)['Genealogy person ID(s)']).map(s=>s.replace(/:\s*I\d+\s*$/i,''));
 // A leading separator without a surname still denotes a catalog person if
 // followed by a full name and birth year. Preserve the raw source tag.
-function personKeyword(t){return /^[\p{L}'’.-]+(?: [\p{L}'’.-]+)*\s+-\s+[\p{L}]/u.test(t)||/^[-–—]\s*[\p{L}'’.-]+(?:\s+[\p{L}'’.-]+)+\s+(?:18|19|20)\d{2}(?:\s*[-–—]\s*(?:(?:18|19|20)\d{2}|living)?)?$/iu.test(t);}
+const plainPersonTags=new Set(['frank','patty','maria liisa kauppila']);
+function plainPersonTag(t){return plainPersonTags.has(cleanKeyword(t).toLowerCase());}
+function personKeyword(t){return plainPersonTag(t)||/^[\p{L}'’.-]+(?: [\p{L}'’.-]+)*\s+-\s+[\p{L}]/u.test(t)||/^[-–—]\s*[\p{L}'’.-]+(?:\s+[\p{L}'’.-]+)+\s+(?:18|19|20)\d{2}(?:\s*[-–—]\s*(?:(?:18|19|20)\d{2}|living)?)?$/iu.test(t);}
 const nameTags=r=>[...new Set([...split(fields(r)['Person-like tags (not verified)']),...split(fields(r)['Existing LR keywords']).filter(personKeyword)])];
 const people=r=>(catalogPeople.get(r)||[]).map(x=>x.key);
 const surnames=r=>[...new Set(people(r).flatMap(k=>[...(personFamilies.get(k)||[])]))];
@@ -49,7 +51,7 @@ function cleanKeyword(v){return String(v||'').normalize('NFKC').replace(/[\u200B
 function keywordLabel(v){const t=cleanKeyword(v),k=t.toLowerCase();if(/^a neighbou?r(?:\s+\d+)?$/.test(k))return 'A neighbor';if(keywordAliases.has(k))return keywordAliases.get(k);return t.replace(/^[a-z]/,c=>c.toUpperCase());}
 function keywordKey(v){return cleanKeyword(keywordLabel(v)).toLowerCase();}
 const keywordLabels=new Map(),keywordCounts=new Map();
-function filterableKeywords(r){const personKeys=new Set(split(fields(r)['Person-like tags (not verified)']).map(norm));return [...new Set(split(fields(r)['Existing LR keywords']).filter(t=>!isFarmTag(t)&&!personKeys.has(norm(t))&&!personKeyword(t)&&!/^[\p{L}'’().-]+(?: [\p{L}'’().-]+)*\s+-\s+[\p{L}]/u.test(t)&&!/^[-\d\s\/.]+["\\]*$/.test(t)&&!/^["\\&]|^(?:back\b|date on back\b|stamped with\b|says\b)/i.test(t)&&t.length<=80).map(keywordKey))];}
+function filterableKeywords(r){const personKeys=new Set(split(fields(r)['Person-like tags (not verified)']).map(norm));return [...new Set(split(fields(r)['Existing LR keywords']).filter(t=>!isFarmTag(t)&&!personKeys.has(norm(t))&&!personKeyword(t)&&!/^Z[_\s-]*unknown\b/i.test(t)&&!/\bwritten on back$/i.test(t)&&!/^[\p{L}'’.-]+\s+-\s+\?+/u.test(t)&&!/^[\p{L}'’().-]+(?: [\p{L}'’().-]+)*\s+-\s+[\p{L}]/u.test(t)&&!/^[-\d\s\/.]+["\\]*$/.test(t)&&!/^["\\&]|^(?:back\b|date on back\b|stamped with\b|says\b)/i.test(t)&&t.length<=80).map(keywordKey))];}
 function buildKeywordIndex(){keywordLabels.clear();keywordCounts.clear();for(const r of records){const keys=new Set(filterableKeywords(r));for(const t of split(fields(r)['Existing LR keywords'])){const k=keywordKey(t);if(keys.has(k)&&!keywordLabels.has(k))keywordLabels.set(k,keywordLabel(t));}for(const k of keys)keywordCounts.set(k,(keywordCounts.get(k)||0)+1);}}
 const locationInfo=r=>locationPresentation(fields(r),farmTagged(r));
 const locations=r=>locationInfo(r).places;
@@ -59,7 +61,7 @@ const idNames=new Map(),tagIds=new Map(),frequency=new Map(),catalogPeople=new M
 function familyKey(v){return norm(String(v||'').replace(/[()]/g,'')).trim();}
 function addFamily(k,v){const label=String(v||'').replace(/[()]/g,'').trim(),f=familyKey(label);if(!f||!/\p{L}/u.test(f)||/^i\d+$/i.test(f))return;if(!personFamilies.has(k))personFamilies.set(k,new Set());personFamilies.get(k).add(f);if(!familyLabels.has(f))familyLabels.set(f,label);}
 function nameFamilies(label){const plain=label.replace(/\s+(Jr\.?|Sr\.?|II|III|IV)$/i,'').trim(),trailing=plain.match(/\s+\(([^()]+)\)$/),rest=trailing?plain.slice(0,trailing.index).trim():plain;return [rest.split(/\s+/).pop(),trailing?.[1]].filter(Boolean);}
-function recordFamilies(r){for(const x of catalogPeople.get(r)||[]){personLabels.set(x.key,x.label);for(const v of nameFamilies(x.label))addFamily(x.key,v);}
+function recordFamilies(r){for(const x of catalogPeople.get(r)||[]){const label=x.label+(x.birthYear&&!/^I\d+$/i.test(x.key)?' (b. '+x.birthYear+')':'');if(!personLabels.has(x.key)||x.birthYear)personLabels.set(x.key,label);for(const v of nameFamilies(x.label))addFamily(x.key,v);}
 for(const t of actualTags(r)){const k=tagIds.get(tagKey(t))||matchLocalTag(t,new Map((catalogPeople.get(r)||[]).map(x=>[x.key,x.label])))||(catalogPeople.get(r)||[]).find(x=>norm(x.label)===norm(displayTag(t)))?.key;if(k&&t.includes(' - '))addFamily(k,t.split(' - ')[0]);}}
 function eligiblePeople(f){return [...personLabels.keys()].filter(k=>!f||personFamilies.get(k)?.has(f));}
 
@@ -70,7 +72,7 @@ function idEntries(r){return split(fields(r)['Genealogy person ID(s)']).map(t=>{
 function cleanTag(t){return t.replace(/^[-–—]\s*/,'').replace(/\s+\d{4}\s*(?:[-–—]\s*(?:\d{4}|living)?)?\s*$/i,'').trim();}
 function sourceBirthYear(t){return t.match(/\s+((?:18|19|20)\d{2})(?:\s*[-–—]\s*(?:(?:18|19|20)\d{2}|living)?)?\s*$/i)?.[1]||'';}
 function displayTag(t){const a=cleanTag(t).split(/\s+-\s+/);return a.length===2?a[1]+' '+a[0]:cleanTag(t);}
-function actualTags(r){return nameTags(r).filter(t=>!/(?:unknown|unidentified|photographer|studio|cabinet|gallery)/i.test(t));}
+function actualTags(r){const tags=nameTags(r).filter(t=>!/(?:unknown|unidentified|photographer|studio|cabinet|gallery)/i.test(t));return tags.filter(t=>{if(!plainPersonTag(t)||t.trim().includes(' '))return true;const k=norm(t);return !tags.some(other=>other!==t&&norm(displayTag(other)).split(/\s+/).includes(k));});}
 function buildPeopleIndex(){
  idNames.clear();tagIds.clear();frequency.clear();catalogPeople.clear();personFamilies.clear();personLabels.clear();familyLabels.clear();
  const possible=new Map();

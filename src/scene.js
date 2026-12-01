@@ -46,11 +46,11 @@ export class GlobeScene extends CoreGlobeScene {
     this.installTreeViewControls();
   }
 
-  setFamily(people, relationships = []) {
+  setFamily(people, relationships = [], initialPersonId = null) {
     this.fullPeople = people;
     this.fullRelationships = relationships;
     this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
-    this.viewTargetId = this.homeId;
+    this.viewTargetId = initialPersonId && people.some(person => person.id === initialPersonId) ? initialPersonId : this.homeId;
     this.expandedFamilyIds.clear();
     this.revealedParentFamilyIds.clear();
     this.pinnedFamilyIds.clear();

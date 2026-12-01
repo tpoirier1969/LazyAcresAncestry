@@ -1,4 +1,4 @@
-import { APP_VERSION } from './version.js';
+const APP_VERSION = new URL(import.meta.url).searchParams.get('appv') || (await import('./version.js?releaseCheck='+Date.now())).APP_VERSION;
 import { locationPresentation, archivePath, historicalClues, ageDateSuggestion, lifespanLabel, lifespanDateIntersection, gedcomYear } from './photo-metadata.js';
 import { peopleReviewState, identityLabels, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE } from './photo-research.js';
 const $=id=>document.getElementById(id);

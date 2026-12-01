@@ -453,8 +453,11 @@ export class GlobeScene {
       // Otherwise its next frame overwrites the zoom camera and causes jumps.
       if(this.focusFrame){this.cancelFocus();this.stopMotion();}
       const camera=this.camera(),rect=this.canvas.getBoundingClientRect();
-      const x=event.clientX-rect.left,y=event.clientY-rect.top;
-      const local=surfaceUnderPointer(x,y,camera,RADIUS,this.yaw,this.pitch);
+      const pointer=Number.isFinite(event.clientX)&&Number.isFinite(event.clientY);
+      const focused=!pointer?this.focusedScreenPoint(camera):null;
+      const x=pointer?event.clientX-rect.left:(focused?.x??rect.width/2);
+      const y=pointer?event.clientY-rect.top:(focused?.y??rect.height/2);
+      const local=focused?this.positions.get(this.focusedId):surfaceUnderPointer(x,y,camera,RADIUS,this.yaw,this.pitch);
       const center=local?null:surfaceUnderPointer(rect.width/2,rect.height/2,camera,RADIUS,this.yaw,this.pitch);
       this.zoomAnchor=local?{local,x,y}:center?{local:center,x:rect.width/2,y:rect.height/2}:null;
       this.targetYaw=this.yaw;this.targetPitch=this.pitch;

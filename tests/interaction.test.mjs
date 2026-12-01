@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { projectedSphereVerticalBounds } from '../src/geometry.js';
+import { projectedSphereVerticalBounds,projectSpherePoint,rotatePoint } from '../src/geometry.js';
+import {surfaceUnderPointer} from '../src/zoom-anchor.js';
 
 const listeners = new Map();
 const timers = new Map();
@@ -135,4 +136,15 @@ assert.ok(scene.cameraGap > 3.8, 'explicit Home action may restore the normal ho
 assertFocusAt(viewportCenter, 'returning Home must restore the home person to the viewport center');
 assertSphereCentered('after returning Home');
 
-console.log('1.25-second hover intent, click focus, anchored wheel zoom, and globe centering remain stable');
+// A wheel gesture on a different part of the tree anchors that surface
+// point, even when another person is still selected.
+const pointer={x:730,y:350};
+const local=surfaceUnderPointer(pointer.x,pointer.y,scene.camera(),scene.radius,scene.yaw,scene.pitch);
+assert.ok(local);
+for(const deltaY of [-100,-100,100,100]){
+ wheel({deltaY,clientX:pointer.x,clientY:pointer.y,preventDefault(){}});
+ const p=projectSpherePoint(rotatePoint(local,scene.yaw,scene.pitch),scene.camera(),scene.radius);
+ assert.ok(p&&Math.hypot(p.x-pointer.x,p.y-pointer.y)<.75,'wheel must preserve the pointer surface point');
+ assert.equal(scene.focusedId,'HOME');
+}
+console.log('Hover, click focus, pointer and fallback anchored zoom, and globe centering remain stable');

@@ -35,7 +35,12 @@ if (appVersion) appVersion.textContent = `v${APP_VERSION}`;
 
 boot().catch(error => {
   console.error(error);
-  source.textContent = 'Prototype failed to load';
+  source.textContent = 'Family tree failed to load: ' + (error?.message || 'Unknown error');
+  const retry = document.createElement('button');
+  retry.type = 'button';
+  retry.textContent = 'Retry';
+  retry.onclick = () => location.reload();
+  source.append(' ', retry);
 });
 
 async function boot() {
@@ -43,17 +48,24 @@ async function boot() {
   byId = new Map(family.people.map(person => [person.id, person]));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
   homePerson = family.people.find(person => person.role === 'root') || family.people[0] || null;
+  const requestedPerson = new URLSearchParams(location.search).get('person');
+  const normalizeId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
+  const target = requestedPerson && family.people.find(p => normalizeId(p.id) === normalizeId(requestedPerson));
   distances = computeDistances(homePerson?.id);
-  scene.setFamily(family.people, family.relationships);
+  source.textContent = 'Preparing family tree…';
+  // Paint the requested branch directly rather than building the home branch first.
+  await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+  scene.setFamily(family.people, family.relationships, target?.id);
   source.textContent = family.source;
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
   startVersionChecker(APP_VERSION);
-  const requestedPerson = new URLSearchParams(location.search).get('person');
-  const target = requestedPerson && family.people.find(p => String(p.id).replace(/^@|@$/g, '').toUpperCase() === requestedPerson.replace(/^@|@$/g, '').toUpperCase());
   if (target) selectPerson(target.id, { zoomToPerson: true });
-  else if (homePerson) selectPerson(homePerson.id, { resetZoom: true });
+  else if (homePerson) {
+    selectPerson(homePerson.id, { resetZoom: true });
+    if (requestedPerson) source.textContent = 'Requested person not found · showing home person';
+  }
 }
 
 function wireSearch() {

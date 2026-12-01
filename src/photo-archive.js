@@ -1,12 +1,12 @@
 import { APP_VERSION } from './version.js';
-import { locationPresentation, archivePath, historicalClues, ageDateSuggestion } from './photo-metadata.js';
+import { locationPresentation, archivePath, historicalClues, ageDateSuggestion, lifespanLabel, lifespanDateIntersection, gedcomYear } from './photo-metadata.js';
 import { peopleReviewState, identityLabels, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE } from './photo-research.js';
 const $=id=>document.getElementById(id);
 const config=window.LAZY_ACRES_ANCESTRY_CONFIG;
 const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.tablePrefix;
 $('version').textContent='v'+APP_VERSION;
 let session=null,editor=false,records=[],shown=[],page=0,current=null;
-let draftRegion=null,markMode=false,activeStage=null,treePromise=null,treePeople=[],noteRows=[],annotationIndex=new Map(),personQuery=new URLSearchParams(location.search).get('person');
+let draftRegion=null,markMode=false,activeStage=null,treePromise=null,treePeople=[],treePersonIndex=new Map(),noteRows=[],annotationIndex=new Map(),personQuery=new URLSearchParams(location.search).get('person');
 const pageSize=48,storageKey='lazy-acres-ancestry-archive-session';
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}
 async function api(path,{method='GET',body,auth=true,retry=true}={}){if(auth&&session?.refresh_token&&session.expires_at&&session.expires_at<Date.now()/1000+60)await refreshSession();const headers={apikey:key,'Content-Type':'application/json'};if(auth&&session?.access_token)headers.Authorization='Bearer '+session.access_token;const r=await fetch(base+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});const t=await r.text();let data;try{data=JSON.parse(t)}catch{data=t}if(r.status===401&&auth&&retry&&session?.refresh_token&&await refreshSession())return api(path,{method,body,auth,retry:false});if(!r.ok){const e=Error(data?.msg||data?.message||data?.error_description||data?.error||'Request failed: '+r.status);e.status=r.status;throw e;}return data;}
@@ -92,17 +92,20 @@ function wireRegion(stage,img,r,bar){const mark=element('button','Mark region'),
 function point(e){const b=img.getBoundingClientRect();return {x:Math.max(0,Math.min(1,(e.clientX-b.left)/b.width)),y:Math.max(0,Math.min(1,(e.clientY-b.top)/b.height))};}
 function rect(a,b){return {x:Math.min(a.x,b.x),y:Math.min(a.y,b.y),width:Math.abs(a.x-b.x),height:Math.abs(a.y-b.y),coordinate_space:'normalized-preview-v1'};}
 stage.addEventListener('pointerdown',e=>{if(!markMode||!img.naturalWidth||e.button!==0)return;e.preventDefault();stage.setPointerCapture(e.pointerId);start=point(e);});stage.addEventListener('pointermove',e=>{if(!start)return;draftRegion=rect(start,point(e));drawRegions();});stage.addEventListener('pointerup',e=>{if(!start)return;draftRegion=rect(start,point(e));start=null;if(draftRegion.width<.005||draftRegion.height<.005)draftRegion=null;markMode=false;stage.classList.remove('marking');mark.textContent='Mark region';drawRegions();$('regionStatus').textContent=draftRegion?'Marked region selected':'Whole photograph';if(draftRegion)$('annotation').scrollIntoView({block:'nearest',behavior:'smooth'});});stage.addEventListener('pointercancel',()=>{start=null;draftRegion=null;drawRegions();});img.draggable=false;img.addEventListener('load',drawRegions);}
-async function loadTreePeople(){if(!treePromise)treePromise=import('./data.js').then(m=>m.loadFamily()).then(f=>{treePeople=f.people;return treePeople;}).catch(e=>{treePromise=null;throw e;});return treePromise;}
+async function loadTreePeople(){if(!treePromise)treePromise=import('./data.js').then(m=>m.loadFamily()).then(f=>{treePeople=f.people;treePersonIndex=new Map(treePeople.map(p=>[String(p.id).replace(/^@|@$/g,'').toUpperCase(),p]));return treePeople;}).catch(e=>{treePromise=null;throw e;});return treePromise;}
 let chosenPerson=null;
 function resetPerson(){chosenPerson=null;$('personChoice').value='';$('personChoiceList').replaceChildren();$('personSelected').textContent='';}
-async function searchTree(){const q=$('personChoice').value.trim().toLowerCase();chosenPerson=null;$('personSelected').textContent='';const list=$('personChoiceList');list.replaceChildren();if(q.length<2)return;const r=current;try{const people=await loadTreePeople();if(r!==current||$('personChoice').value.trim().toLowerCase()!==q)return;for(const p of people.filter(p=>p.name.toLowerCase().includes(q)||String(p.id).toLowerCase()===q).slice(0,15)){const b=element('button',p.name+(p.birth?.date?' · '+p.birth.date:'')+' · '+p.id);b.type='button';b.onclick=()=>{chosenPerson=p;$('personChoice').value=p.name;$('personSelected').textContent='Selected: '+p.name+' ('+p.id+')';list.replaceChildren();};list.append(b);}}catch(e){list.append(element('p','Family tree unavailable: '+e.message));}}
+async function searchTree(){const q=$('personChoice').value.trim().toLowerCase();chosenPerson=null;$('personSelected').textContent='';const list=$('personChoiceList');list.replaceChildren();if(q.length<2)return;const r=current;try{const people=await loadTreePeople();if(r!==current||$('personChoice').value.trim().toLowerCase()!==q)return;for(const p of people.filter(p=>p.name.toLowerCase().includes(q)||String(p.id).toLowerCase()===q).slice(0,15)){const b=element('button',p.name+(lifespanLabel(p)?' ('+lifespanLabel(p)+')':'')+' · '+p.id);b.type='button';b.onclick=()=>{chosenPerson=p;$('personChoice').value=p.name;$('personSelected').textContent='Selected: '+p.name+' ('+p.id+')';list.replaceChildren();};list.append(b);}}catch(e){list.append(element('p','Family tree unavailable: '+e.message));}}
 function metadata(r,body){const f=fields(r),groups=[];
 function group(title){const sec=element('section'),dl=element('dl');sec.className='photoGroup';sec.append(element('h3',title),dl);groups.push({sec,dl});return dl;}
 function row(dl,label,v){if(!present(v))return;dl.append(element('dt',label),element('dd',String(v)));}
 function field(dl,key,label=key){row(dl,label,f[key]);}
-const ppl=group('People');const list=catalogPeople.get(r)||[];if(list.length){ppl.append(element('dt','People'));const dd=element('dd');list.forEach((x,i)=>{if(i)dd.append(document.createTextNode('; '));if(/^I\d+$/i.test(x.key)){const a=element('a',x.label);a.href='family-tree.html?person='+encodeURIComponent(x.key);dd.append(a);}else dd.append(document.createTextNode(x.label));});ppl.append(dd);}else row(ppl,'People','None recorded');field(ppl,'People count (prior estimate)','Estimated people count');
+const ppl=group('People');const list=catalogPeople.get(r)||[],lifeLinks=[];if(list.length){ppl.append(element('dt','People'));const dd=element('dd');list.forEach((x,i)=>{if(i)dd.append(document.createTextNode('; '));if(/^I\d+$/i.test(x.key)){const a=element('a',x.label);a.href='family-tree.html?person='+encodeURIComponent(x.key);dd.append(a);lifeLinks.push({key:x.key,link:a,label:x.label});}else dd.append(document.createTextNode(x.label));});ppl.append(dd);}else row(ppl,'People','None recorded');field(ppl,'People count (prior estimate)','Estimated people count');
 const loc=group('Location'),info=locationInfo(r);row(loc,'Location',info.places.join('; ')||'Not recorded');
 const time=group('Era'),dating=dateInfo(r);row(time,dating.source,dating.label||'Date unknown');
+if(lifeLinks.length)loadTreePeople().then(()=>{if(current!==r)return;const linked=[];for(const x of lifeLinks){const p=treePersonIndex.get(x.key.toUpperCase());if(!p)continue;linked.push(p);const life=lifespanLabel(p);if(life)x.link.textContent=x.label+' ('+life+')';}
+if(dating.bounds&&dating.source==='Proposed date'&&/visual dating/i.test(f['Proposed era']||'')){const result=lifespanDateIntersection(dating.bounds,linked);if(result.narrowed)row(time,'If recorded people are correct',result.range[0]===result.range[1]?String(result.range[0]):result.range.join('–'));}
+}).catch(()=>{});
 const notes=group('Notes');field(notes,'Existing LR caption','Caption');field(notes,'Existing LR keywords','Lightroom keywords');row(notes,'Location notes',info.notes.join('\n'));row(notes,'Historical clues',historicalClues(f['Date/location rationale']));row(notes,'Inscription',r.inscription);
 const data=group('Data');row(data,'Path',archivePath(f['Current folder (relative)'],f.Filename||r.title));field(data,'Dimensions');row(data,'Original file size',f['Original file size']||f['File size']);field(data,'LR rating');
 for(const {sec,dl} of groups)if(dl.children.length)body.append(sec);
@@ -207,13 +210,13 @@ function mountAgeDating(r,inputs,note,form){
    content.replaceChildren(element('p','Enter an estimated age range only for someone whose identification you can confirm in this image.'));
    for(const x of linked){
     const p=persons.find(p=>String(p.id).replace(/^@|@$/g,'').toUpperCase()===x.key.toUpperCase());
-    const birth=String(p?.birth?.date||'').trim().match(/^(?:\d{1,2}\s+[A-Z]{3}\s+|[A-Z]{3}\s+)?((?:17|18|19|20)\d{2})$/i);
+    const birth=gedcomYear(p?.birth?.date,true);
     if(!birth)continue;
     const section=element('section');section.append(element('strong',x.label+' · Born '+p.birth.date));
     const ageInputs=['Minimum observed age','Maximum observed age'].map(label=>{
       const l=element('label',label),input=element('input');input.type='number';input.min='0';input.max='120';input.step='1';l.append(input);section.append(l);return input;
     });
-    rows.push({person:x.label,birthYear:Number(birth[1]),min:ageInputs[0],max:ageInputs[1]});content.append(section);
+    rows.push({person:x.label,birthYear:birth.year,min:ageInputs[0],max:ageInputs[1]});content.append(section);
    }
    if(!rows.length){content.append(element('p','No unambiguous recorded birth years for these linked people.'));return;}
    const status=element('p');status.setAttribute('role','status');const use=element('button','Use age-based date suggestion');use.type='button';content.append(use,status);

@@ -83,3 +83,38 @@ export function ageDateSuggestion(observations, current = null) {
   const to = Math.min(...candidates.map(b => b[1]), current?.[1] ?? 2100);
   return from <= to ? {range: [from, to], error: ''} : {range: null, error: 'The age observations conflict with each other or the existing date range; review the evidence.'};
 }
+
+// Display only years actually recorded in the GEDCOM. Do not turn a missing
+// death date into a declaration that someone is living.
+export function gedcomYear(date, exactOnly = false) {
+  const raw = String(date ?? '').trim();
+  if (!raw) return null;
+  const exact = raw.match(/^(?:(?:\d{1,2}\s+[A-Za-z]+|[A-Za-z]+\s+\d{1,2},?|[A-Za-z]+)\s+)?(\d{4})$/);
+  if (exact && !/^(?:ABT|BEF|AFT|EST|CAL|circa|approx(?:imately)?|BET|FROM|TO|BCE|BC)\b/i.test(raw)) {
+    const year = Number(exact[1]);
+    return year >= 1 && year <= 2100 ? {year, label:exact[1], exact:true} : null;
+  }
+  if (exactOnly) return null;
+  const years = raw.match(/\b\d{4}\b/g) || [];
+  if (years.length !== 1 || Number(years[0]) > 2100 || /(?:BCE|BC)\b/i.test(raw)) return null;
+  const year = Number(years[0]);
+  const label = /^BEF\b/i.test(raw) ? 'before '+year : /^AFT\b/i.test(raw) ? 'after '+year : 'c. '+year;
+  return {year,label,exact:false};
+}
+export function lifespanLabel(person) {
+  const b = gedcomYear(person?.birth?.date), d = gedcomYear(person?.death?.date);
+  return b && d ? b.label+'–'+d.label : b ? 'b. '+b.label : d ? 'd. '+d.label : '';
+}
+// Hard bounds use only unqualified GEDCOM years. A conditional date does
+// not verify the catalog identification, and a conflict never forces a date.
+export function lifespanDateIntersection(bounds, people) {
+  if (!Array.isArray(bounds) || bounds.length !== 2 || !bounds.every(Number.isInteger)) return {range:null, conflict:false, narrowed:false};
+  let from = bounds[0], to = bounds[1];
+  for (const p of people) {
+    const b = gedcomYear(p?.birth?.date,true), d = gedcomYear(p?.death?.date,true);
+    if (b) from = Math.max(from,b.year);
+    if (d) to = Math.min(to,d.year);
+  }
+  return from>to ? {range:null,conflict:true,narrowed:false} :
+    {range:[from,to],conflict:false,narrowed:from!==bounds[0]||to!==bounds[1]};
+}

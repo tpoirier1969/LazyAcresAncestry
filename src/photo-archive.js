@@ -110,17 +110,17 @@ function descriptiveKeyword(t,r){
  const label=cleanKeyword(t),k=label.toLowerCase(),personKeys=new Set(split(fields(r)['Person-like tags (not verified)']).map(norm));
  if(isFarmTag(t)||personKeys.has(norm(t))||personKeyword(t)||sourceNames(t).length||sourcePlaces(t).length||photographerKeywords(t).length)return false;
  if(/^z[_\s-]*unknown\b/i.test(t)||/\bwritten on back$/i.test(t)||/^[\p{L}'’.-]+\s+-\s+\?+/u.test(t)||/^[\p{L}'’().-]+(?: [\p{L}'’().-]+)*\s+-\s+[\p{L}]/u.test(t))return false;
- // A short list of useful descriptive subjects from the actual archive.
- // Other raw strings (dates, captions, possessives, ambiguous names) remain source evidence.
- return /^(?:a neighbou?r(?:\s+\d+)?|bird|cat|child|cow|deer|dog|fish|fox|horse|lamb|logging|military|pelt|scrapbook|tynne's scrapbook|snow in summer|weasel|wedding)$/i.test(k);
+ // Suppress known non-descriptive source notes; allow new ordinary subject keywords.
+ if(/^(?:["\\&]|\d|age\b|back\b|date on back\b|stamped with\b|says\b|possibly born\b|quite dark\b|the other starts\b|taken just before\b|at patty's\b|tiny's$|uncle emil's$|p\.+$|west$|wippola$|ten months$|(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+(?:\d|'|day)|thanksgiving day\b)/i.test(k))return false;
+ return label.length<=80;
 }
 function keywordEntries(r){return [...new Set(split(fields(r)['Existing LR keywords']).flatMap(t=>[...photographerKeywords(t),...(descriptiveKeyword(t,r)?[keywordLabel(t)]:[])]))];}
 function filterableKeywords(r){return [...new Set(keywordEntries(r).map(keywordKey))];}
 function buildKeywordIndex(){keywordLabels.clear();keywordCounts.clear();for(const r of records){const keys=new Set();for(const label of keywordEntries(r)){const k=keywordKey(label);keys.add(k);if(!keywordLabels.has(k))keywordLabels.set(k,label);}for(const k of keys)keywordCounts.set(k,(keywordCounts.get(k)||0)+1);}}
 const locationInfo=r=>{
  const f=fields(r),raw=split(f['Existing LR keywords']),extra=raw.flatMap(sourcePlaces);
- const info=locationPresentation({...f,'Proposed location keyword':[f['Proposed location keyword'],...extra].filter(Boolean).join('; ')},farmTagged(r));
- const places=new Map();for(const label of info.places){const k=norm(label);const mapped=sourcePlaceLabels.get(k)||label;places.set(norm(mapped),mapped);}
+ const info=locationPresentation(f,farmTagged(r));
+ const places=new Map();for(const label of [...info.places,...extra]){const k=norm(label);const mapped=sourcePlaceLabels.get(k)||label;places.set(norm(mapped),mapped);}
  return {...info,places:[...places.values()],notes:[...new Set([...info.notes,...raw.filter(t=>sourcePlaces(t).some(x=>/uncertain/i.test(x)))])]};
 };
 const locations=r=>locationInfo(r).places;
@@ -214,7 +214,7 @@ const time=group('Era'),dating=dateInfo(r);row(time,dating.source,dating.label||
 if(lifeLinks.length)loadTreePeople().then(()=>{if(current!==r)return;const linked=[];for(const x of lifeLinks){const p=treePersonIndex.get(x.key.toUpperCase());if(!p)continue;linked.push(p);const life=lifespanLabel(p);if(life)x.link.textContent=x.label+' ('+life+')';}
 if(dating.bounds&&dating.source==='Proposed date'&&/visual dating/i.test(f['Proposed era']||'')){const result=lifespanDateIntersection(dating.bounds,linked);if(result.narrowed)row(time,'If recorded people are correct',result.range[0]===result.range[1]?String(result.range[0]):result.range.join('–'));}
 }).catch(()=>{});
-const notes=group('Notes');field(notes,'Existing LR caption','Caption');row(notes,'Keywords',keywordEntries(r).join('; '));if(editor)field(notes,'Existing LR keywords','Original Lightroom keywords');row(notes,'Location notes',info.notes.join('\n'));row(notes,'Historical clues',historicalClues(f['Date/location rationale']));row(notes,'Inscription',r.inscription);
+const notes=group('Notes');field(notes,'Existing LR caption','Caption');row(notes,'Keywords',keywordEntries(r).join('; '));row(notes,'Source keyword notes',split(f['Existing LR keywords']).filter(t=>!descriptiveKeyword(t,r)&&(!personKeyword(t)||sourceNames(t).length)&&!isFarmTag(t)).join('; '));if(editor)field(notes,'Existing LR keywords','Original Lightroom keywords');row(notes,'Location notes',info.notes.join('\n'));row(notes,'Historical clues',historicalClues(f['Date/location rationale']));row(notes,'Inscription',r.inscription);
 const data=group('Data');row(data,'Path',archivePath(f['Current folder (relative)'],f.Filename||r.title));field(data,'Dimensions');row(data,'Original file size',f['Original file size']||f['File size']);field(data,'LR rating');
 for(const {sec,dl} of groups)if(dl.children.length)body.append(sec);
 }

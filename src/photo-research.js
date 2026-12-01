@@ -78,9 +78,10 @@ const reviewKey = v=>String(v??'').normalize('NFKC').trim().toLowerCase();
 const reviewSplit = v=>String(v??'').split(';').map(x=>x.trim()).filter(Boolean);
 export const orderedApprovals = notes=>[...(notes||[])].filter(n=>n.status==='approved').sort((a,b)=>String(a.reviewed_at||a.created_at||'').localeCompare(String(b.reviewed_at||b.created_at||''))||String(a.id).localeCompare(String(b.id)));
 const effectiveKeys=new Set(['Person-like tags (not verified)','Existing LR caption','Existing LR keywords','Date from (year)','Date to (year)','Historic location (proposed)','Setting / subjects (prior thumbnail finding)','Collection']);
+export function proposalFieldStatus(note,key){return note.proposed_changes?.field_decisions?.[key]?.status||note.status;}
 export function approvedPhotoFields(original,notes){
  const f={...original};
- for(const n of orderedApprovals(notes)){
+ for(const n of orderedApprovals((notes||[]).map(n=>n.proposed_changes?.field_decisions&&Object.values(n.proposed_changes.field_decisions).some(d=>d.status==='approved')?{...n,status:'approved',proposed_changes:{...n.proposed_changes,fields:Object.fromEntries(Object.entries(n.proposed_changes.fields||{}).filter(([k])=>proposalFieldStatus(n,k)==='approved')),value:undefined}}:n))){
   const p=n.proposed_changes||{};
   const changes=Object.values(p.fields||{});
   for(const v of changes){
@@ -91,6 +92,8 @@ export function approvedPhotoFields(original,notes){
    if(v.field==='Current folder era label')f['Approved era suggestion']=v.after;
    if(['LR rating','Restoration type / action','Damage types','Duplicate / related group'].includes(v.field))f[v.field]=v.after;
   }
+  const addition=changes.find(v=>v?.field==='Keywords to add');
+  if(addition)f['Existing LR keywords']=[...new Set([...reviewSplit(f['Existing LR keywords']),...reviewSplit(addition.after)])].join('; ');
   const removal=changes.find(v=>v?.field==='Keywords to remove');
   if(removal){const keys=new Set(reviewSplit(removal.after).map(reviewKey));f['Existing LR keywords']=reviewSplit(f['Existing LR keywords']).filter(x=>!keys.has(reviewKey(x))).join('; ');}
   if(typeof p.value==='string'&&!p.value.startsWith('identity:')){

@@ -67,3 +67,21 @@ function project(local, yaw, pitch, camera, radius) {
 function clamp(value, min, max) {
   return Math.max(min, Math.min(max, value));
 }
+
+// Ray/sphere intersection in the tilted camera coordinate system. The near
+// intersection is the visible surface under the pointer, not the old focus.
+export function surfaceUnderPointer(x,y,camera,radius,yaw,pitch){
+ const t=camera.viewTilt||0,cp=Math.cos(t),sp=Math.sin(t);
+ const pivot=camera.centerZ-radius;
+ const center={x:0,y:-sp*radius,z:pivot+cp*radius};
+ const ray={x:(x-camera.cx)/camera.focal,y:(camera.cy-y)/camera.focal,z:1};
+ const a=ray.x*ray.x+ray.y*ray.y+1,b=ray.x*center.x+ray.y*center.y+center.z;
+ const c=center.y*center.y+center.z*center.z-radius*radius,disc=b*b-a*c;
+ if(disc<0)return null;
+ const distance=(b-Math.sqrt(disc))/a;
+ if(distance<=camera.near)return null;
+ const wx=ray.x*distance,wy=ray.y*distance,wz=distance-pivot;
+ const rotated={x:wx/radius,y:(cp*wy+sp*wz)/radius,z:(-sp*wy+cp*wz-radius)/radius};
+ const yp=rotatePoint(rotated,0,-pitch);
+ return rotatePoint(yp,-yaw,0);
+}

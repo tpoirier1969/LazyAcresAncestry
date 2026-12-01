@@ -15,7 +15,7 @@ import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaq
 import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
 import { GlobeWebGLRenderer } from './globe-webgl.js';
-import { solveFocusedZoomAnchor } from './zoom-anchor.js';
+import { solveFocusedZoomAnchor, surfaceUnderPointer } from './zoom-anchor.js';
 import { extractSavedRecords } from './gedcom.js';
 import { describeRelationship } from './relationships.js';
 
@@ -449,10 +449,15 @@ export class GlobeScene {
       const direction = Math.sign(event.deltaY);
       if (!direction) return;
       this.clearHover();
-      const focused = this.focusedScreenPoint();
-      if (focused && this.focusedId) {
-        this.zoomAnchor = { id: this.focusedId, x: focused.x, y: focused.y };
-      }
+      // Cancel an in-flight focus animation before applying a wheel gesture.
+      // Otherwise its next frame overwrites the zoom camera and causes jumps.
+      if(this.focusFrame){this.cancelFocus();this.stopMotion();}
+      const camera=this.camera(),rect=this.canvas.getBoundingClientRect();
+      const x=event.clientX-rect.left,y=event.clientY-rect.top;
+      const local=surfaceUnderPointer(x,y,camera,RADIUS,this.yaw,this.pitch);
+      const center=local?null:surfaceUnderPointer(rect.width/2,rect.height/2,camera,RADIUS,this.yaw,this.pitch);
+      this.zoomAnchor=local?{local,x,y}:center?{local:center,x:rect.width/2,y:rect.height/2}:null;
+      this.targetYaw=this.yaw;this.targetPitch=this.pitch;
       this.targetCameraGap = clamp(
         this.targetCameraGap * Math.exp(direction * 0.13),
         MIN_GAP,
@@ -470,8 +475,8 @@ export class GlobeScene {
   }
 
   applyZoomAnchor(camera = this.camera()) {
-    if (!this.zoomAnchor || this.zoomAnchor.id !== this.focusedId) return false;
-    const local = this.positions.get(this.zoomAnchor.id);
+    if (!this.zoomAnchor) return false;
+    const local = this.zoomAnchor.local;
     if (!local) return false;
     const solved = solveFocusedZoomAnchor({
       local,

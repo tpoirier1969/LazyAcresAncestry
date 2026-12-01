@@ -1,13 +1,64 @@
+import { APP_VERSION } from './version.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
 import { buildProofFamily } from './proof-family.js';
 
 const GEDCOM_PATH = 'Poirier - Hillman - Kauppila - Eilola - Bucco - Sortonen - Perreault - Stella families..ged';
 
-export async function loadFamily() {
-  const response = await fetch(GEDCOM_PATH, { cache: 'no-cache' });
+// Short-lived, same-origin cache shared by the photo archive and new tree tabs.
+const FAMILY_CACHE = 'lazy-acres-ancestry-gedcom';
+const FAMILY_CACHE_TTL = 5 * 60 * 1000;
+let sourcePromise = null;
+
+async function readFamilySource(lowPriority) {
+  const url = new URL(GEDCOM_PATH, document.baseURI).href;
+  let cache = null;
+  try {
+    if ('caches' in globalThis) {
+      cache = await caches.open(FAMILY_CACHE);
+      const cached = await cache.match(url);
+      const age = Date.now() - Number(cached?.headers.get('X-Cached-At'));
+      if (cached && cached.headers.get('X-App-Version') === APP_VERSION &&
+          age >= 0 && age < FAMILY_CACHE_TTL) {
+        return await cached.text();
+      }
+    }
+  } catch {
+    // Browser storage restrictions must not prevent the family tree loading.
+  }
+  const response = await fetch(url, {
+    cache: 'no-cache',
+    ...(lowPriority ? { priority: 'low' } : {}),
+  });
   if (!response.ok) throw new Error(`Source GEDCOM failed to load (${response.status})`);
   const text = await response.text();
+  if (cache) {
+    try {
+      await cache.put(url, new Response(text, { headers: {
+        'Content-Type': 'text/plain; charset=utf-8',
+        'X-Cached-At': String(Date.now()),
+        'X-App-Version': APP_VERSION,
+      }}));
+    } catch {
+      // Network data remains usable if caching is unavailable or quota is full.
+    }
+  }
+  return text;
+}
+
+function familySource(lowPriority = false) {
+  if (!sourcePromise) {
+    sourcePromise = readFamilySource(lowPriority).finally(() => { sourcePromise = null; });
+  }
+  return sourcePromise;
+}
+
+export async function prefetchFamilyData() {
+  await familySource(true);
+}
+
+export async function loadFamily() {
+  const text = await familySource();
   const parsed = parseGedcomFamilies(text);
   const graphErrors = validateGedcomFamilyGraph(parsed);
   if (graphErrors.length) throw new Error(`Source GEDCOM family graph has ${graphErrors.length} structural errors`);

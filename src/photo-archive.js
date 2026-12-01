@@ -1,4 +1,4 @@
-import { APP_VERSION } from './version.js?v=0.4.59';
+import { APP_VERSION } from './version.js?v=0.4.60';
 const $=id=>document.getElementById(id);
 const config=window.LAZY_ACRES_ANCESTRY_CONFIG;
 const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.tablePrefix;
@@ -24,7 +24,9 @@ const linkedNames=r=>split(fields(r)['Genealogy person ID(s)']).map(s=>s.replace
 const nameTags=r=>[...new Set([...split(fields(r)['Person-like tags (not verified)']),...split(fields(r)['Existing LR keywords']).filter(s=>/^[\p{L}'’.-]+(?: [\p{L}'’.-]+)*\s+-\s+[\p{L}]/u.test(s))])];
 const people=r=>(catalogPeople.get(r)||[]).map(x=>x.key);
 const surnames=r=>[...new Set(people(r).flatMap(k=>[...(personFamilies.get(k)||[])]))];
-const locations=r=>[...new Set([fields(r)['Historic location (proposed)'],fields(r)['Proposed location keyword']].filter(Boolean).map(String))];
+const isFarmTag=v=>/^(?:the\s+)?farm$/i.test(String(v||'').trim());
+const farmTagged=r=>split(fields(r)['Existing LR keywords']).some(isFarmTag);
+const locations=r=>[...new Set([...split(fields(r)['Historic location (proposed)']),...split(fields(r)['Proposed location keyword']),...(farmTagged(r)?['The Farm']:[])].map(v=>isFarmTag(v)?'The Farm':v))];
 const present=v=>v!==null&&v!==undefined&&String(v).trim()!=='';
 const norm=v=>String(v||'').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
 const idNames=new Map(),tagIds=new Map(),frequency=new Map(),catalogPeople=new Map(),personFamilies=new Map(),personLabels=new Map(),familyLabels=new Map();
@@ -87,7 +89,7 @@ function group(title){const sec=element('section'),dl=element('dl');sec.classNam
 function row(dl,label,v){if(!present(v))return;dl.append(element('dt',label),element('dd',String(v)));}
 function field(dl,key,label=key){used.add(key);row(dl,label,f[key]);}
 const ppl=group('People');const list=catalogPeople.get(r)||[];if(list.length){ppl.append(element('dt','Catalog names (unverified)'));const dd=element('dd');list.forEach((x,i)=>{if(i)dd.append(document.createTextNode('; '));if(/^I\d+$/i.test(x.key)){const a=element('a',x.label);a.href='family-tree.html?person='+encodeURIComponent(x.key);dd.append(a);}else dd.append(document.createTextNode(x.label));});ppl.append(dd);}else row(ppl,'Catalog names','None recorded');field(ppl,'People count (prior estimate)','Estimated people count');row(ppl,'Lightroom face regions',present(f['Lightroom face regions (unverified count)'])?String(f['Lightroom face regions (unverified count)'])+' (unverified)':'Not recorded');field(ppl,'People identities proposed','Identification notes');field(ppl,'People ID confidence','Identification confidence');used.add('Person-like tags (not verified)');used.add('Genealogy person ID(s)');
-const loc=group('Location');field(loc,'Historic location (proposed)','Proposed location');if(norm(f['Proposed location keyword'])!==norm(f['Historic location (proposed)']))field(loc,'Proposed location keyword','Location keyword');else used.add('Proposed location keyword');field(loc,'Location confidence');if(!loc.children.length)row(loc,'Location','Not recorded');
+const loc=group('Location');field(loc,'Historic location (proposed)','Proposed location');if(norm(f['Proposed location keyword'])!==norm(f['Historic location (proposed)']))field(loc,'Proposed location keyword','Location keyword');else used.add('Proposed location keyword');if(farmTagged(r))row(loc,'Existing Lightroom location','The Farm');field(loc,'Location confidence');if(!loc.children.length)row(loc,'Location','Not recorded');
 const time=group('Era');row(time,f['Proposed era']?'Proposed era':f['Likely date range']?'Likely date range':'Date',era(r)||'Date unknown');for(const k of ['Proposed era','Likely date range','Date from (year)','Date to (year)','Current folder era label'])used.add(k);field(time,'Date confidence');used.add('Date/location rationale');row(time,'Dating / location evidence',dateEvidence(r));
 const data=group('Data');field(data,'Existing LR caption','Existing caption');field(data,'Existing LR keywords','Existing keywords');field(data,'Setting / subjects (prior thumbnail finding)','Setting / subjects');for(const k of ['Historical significance priority (provisional)','Historical significance evidence / rationale','Damage level','Damage types','Restoration type / action','Restoration priority','Restoration status','Facial AI reconstruction?','Duplicate / related group','Duplicate review','Lightroom changes (proposed only)','Caption edit suggested','Keywords to add','Keywords to remove','Proposed folder','Metadata approval','Next action for this Lightroom record','Contact sheet evidence','Direct contact-sheet positions (provisional)','Other same-label positions (NOT image proof)','Last assessed','LR rating'])field(data,k);
 const technical=['Filename','Current folder (relative)','Dimensions','File size','Original file size'];for(const k of technical)used.add(k);

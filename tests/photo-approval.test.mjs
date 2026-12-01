@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {approvedPhotoFields,approvedPhotoPeople,photoCollection} from '../src/photo-research.js';
+const source={'Existing LR keywords':'Dog; Cat','Existing LR caption':'original','Current folder (relative)':'Photos/1920s'};
+const note=(id,fields,status='approved')=>({id,status,reviewed_at:id,proposed_changes:{fields}});
+const a=note('1',{Caption:{field:'Existing LR caption',after:'corrected'},Remove:{field:'Keywords to remove',after:'Cat'}});
+assert.equal(approvedPhotoFields(source,[a])['Existing LR caption'],'corrected');
+assert.equal(approvedPhotoFields(source,[a])['Existing LR keywords'],'Dog');
+assert.equal(approvedPhotoFields(source,[{...a,status:'needs_review'}])['Existing LR caption'],'original');
+assert.equal(source['Existing LR caption'],'original');
+const people=approvedPhotoPeople([{key:'I1',label:'Wrong'}],[{id:'1',status:'approved',gedcom_id:'I2',proposed_changes:{value:'identity:correct',previous_gedcom_id:'I1',person_name:'Right'}}]);
+assert.deepEqual(people.map(p=>p.key),['I2']);
+assert.equal(photoCollection(source),'hillman-kauppila');
+assert.equal(photoCollection({'Current folder (relative)':'DONE From Kim - Special folder/a'}),'kim');
+assert.equal(photoCollection({...source,Collection:'bucco-poirier'}),'bucco-poirier');
+assert.equal(photoCollection({'Current folder (relative)':'Keep separate/a'}),'unassigned');
+console.log('Approved photo corrections are reversible and collection assignment uses provenance');

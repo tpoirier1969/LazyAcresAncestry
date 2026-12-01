@@ -71,3 +71,61 @@ export function actionLabel(value) {
   if (typeof value === 'string' && value.startsWith('identity:')) return identityLabels[value.slice(9)] || value;
   return value;
 }
+
+// Approved corrections are a reversible projection of the authoritative review
+// records, not destructive edits to Lightroom metadata.
+const reviewKey = v=>String(v??'').normalize('NFKC').trim().toLowerCase();
+const reviewSplit = v=>String(v??'').split(';').map(x=>x.trim()).filter(Boolean);
+export const orderedApprovals = notes=>[...(notes||[])].filter(n=>n.status==='approved').sort((a,b)=>String(a.reviewed_at||a.created_at||'').localeCompare(String(b.reviewed_at||b.created_at||''))||String(a.id).localeCompare(String(b.id)));
+const effectiveKeys=new Set(['Person-like tags (not verified)','Existing LR caption','Existing LR keywords','Date from (year)','Date to (year)','Historic location (proposed)','Setting / subjects (prior thumbnail finding)','Collection']);
+export function approvedPhotoFields(original,notes){
+ const f={...original};
+ for(const n of orderedApprovals(notes)){
+  const p=n.proposed_changes||{};
+  const changes=Object.values(p.fields||{});
+  for(const v of changes){
+   if(typeof v?.after!=='string')continue;
+   if(effectiveKeys.has(v.field))f[v.field]=v.after;
+   if(v.field==='Inscription')f['Approved inscription']=v.after;
+   if(v.field==='Folder'||v.field==='Current folder (relative)')f['Approved folder suggestion']=v.after;
+   if(v.field==='Current folder era label')f['Approved era suggestion']=v.after;
+   if(['LR rating','Restoration type / action','Damage types','Duplicate / related group'].includes(v.field))f[v.field]=v.after;
+  }
+  const removal=changes.find(v=>v?.field==='Keywords to remove');
+  if(removal){const keys=new Set(reviewSplit(removal.after).map(reviewKey));f['Existing LR keywords']=reviewSplit(f['Existing LR keywords']).filter(x=>!keys.has(reviewKey(x))).join('; ');}
+  if(typeof p.value==='string'&&!p.value.startsWith('identity:')){
+   if(n.annotation_type==='location'&&p.value)f['Historic location (proposed)']=p.value;
+   if(n.annotation_type==='inscription'&&p.value)f['Approved inscription']=p.value;
+   if(n.annotation_type==='damage'&&p.value)f['Damage types']=p.value;
+   if(n.annotation_type==='duplicate'&&p.value)f['Duplicate / related group']=p.value;
+   if(n.annotation_type==='date'){const m=p.value.trim().match(/^((?:17|18|19|20)\d{2})(?:\s*[-–—]\s*((?:17|18|19|20)\d{2}))?$/);if(m&&(!m[2]||+m[1]<=+m[2])){f['Date from (year)']=m[1];f['Date to (year)']=m[2]||m[1];}}
+  }
+ }
+ return f;
+}
+export function approvedPhotoPeople(original,notes){
+ let people=original.map(x=>({...x}));
+ for(const n of orderedApprovals(notes)){
+  const p=n.proposed_changes||{},action=p.value;
+  if(!['identity:identify','identity:correct','identity:confirm'].includes(action))continue;
+  if(action==='identity:correct'){
+   const priorId=reviewKey(p.previous_gedcom_id),prior=reviewKey(p.previous_person_name);
+   people=people.filter(x=>!(priorId&&reviewKey(x.key)===priorId)&&!(prior&&reviewKey(x.label)===prior));
+  }
+  const label=String(p.person_name||'').trim(),id=String(n.gedcom_id||'').replace(/^@|@$/g,'').toUpperCase();
+  if(!label)continue;
+  const key=/^I\d+$/.test(id)?id:'tag:'+reviewKey(label);
+  if(!people.some(x=>x.key===key||reviewKey(x.label)===reviewKey(label)))people.push({key,label,birthYear:''});
+ }
+ return people;
+}
+export const photoCollections=Object.freeze([['all','All family photos'],['hillman-kauppila','Hillman / Kauppila'],['bucco-poirier','Bucco / Poirier'],['kim','Kim’s extended family'],['unassigned','Unassigned']]);
+export function photoCollection(fields){
+ const explicit=String(fields.Collection||'').trim().toLowerCase();
+ if(photoCollections.some(([id])=>id!=='all'&&id===explicit))return explicit;
+ const root=String(fields['Current folder (relative)']||'').split(/[\\/]/)[0];
+ if(['From Kim','DONE From Kim - Special folder'].includes(root))return 'kim';
+ // Generic Photos is a provisional collection assignment, not a surname inference.
+ if(root==='Photos')return 'hillman-kauppila';
+ return 'unassigned';
+}

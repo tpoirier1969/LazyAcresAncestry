@@ -46,8 +46,8 @@ export const SURFACE_LINE_MOVING_MAX_STEPS = 96;
 export const SURFACE_LINE_CULL_MAX_STEPS = 24;
 export const VIEWPORT_CULL_MARGIN_PX = 160;
 
-export const FAMILY_CHILD_STEM_PREFERRED = PLAQUE.height * 1.60;
-export const FAMILY_CHILD_STEM_MIN = PLAQUE.height * 1.25;
+export const FAMILY_CHILD_STEM_PREFERRED = PLAQUE.height * 1.45;
+export const FAMILY_CHILD_STEM_MIN = PLAQUE.height * 1.05;
 export const FAMILY_PARALLEL_GAP = PLAQUE.height * 0.48;
 export const FAMILY_VERTICAL_CLEARANCE = PLAQUE.width * 0.62;
 export const FAMILY_SINGLE_CHILD_SNAP_MAX = PLAQUE.width * 0.52;

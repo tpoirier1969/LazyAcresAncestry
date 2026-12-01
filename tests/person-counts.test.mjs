@@ -11,7 +11,7 @@ assert.equal(counts.get('@I3@')||0,0);
 globalThis.window={};
 let calls=0,results=[{photo_id:'p1',has_preview:true},{photo_id:'p2',has_preview:false}];
 globalThis.fetch=async(url,opts)=>{
- assert.ok(url.endsWith('/person_photo_grid'));
+ assert.ok(url.endsWith('/lazy_acres_ancestry_person_photo_grid'));
  assert.deepEqual(JSON.parse(opts.body),{p_gedcom_id:'I1'});
  calls++;
  return {ok:true,text:async()=>JSON.stringify(results)};

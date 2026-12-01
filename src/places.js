@@ -89,3 +89,11 @@ export function placeStats(places) {
     events: places.reduce((sum, place) => sum + place.events.length, 0),
   };
 }
+
+// Count the distinct location records displayed by Places, rather than
+// counting repeated birth/death/marriage events at the same location.
+export function countPlacesByPerson(places){
+ const counts=new Map();
+ for(const place of places)for(const id of place.personIds)counts.set(id,(counts.get(id)||0)+1);
+ return counts;
+}

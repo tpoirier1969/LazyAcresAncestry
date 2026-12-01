@@ -25,7 +25,7 @@ function drawCrop(canvas,img,c){
  const ctx=canvas.getContext('2d');
  ctx.drawImage(img,c.x*w,c.y*h,c.width*w,c.height*h,0,0,canvas.width,canvas.height);
 }
-export function createProfilePhotoController(config,{onChange=()=>{}}={}){
+export function createProfilePhotoController(config,{onChange=()=>{},onCountChange=()=>{}}={}){
  const prefix=config.tablePrefix||'lazy_acres_ancestry_',base=config.supabaseUrl,key=config.supabasePublishableKey;
  const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
  let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
@@ -55,6 +55,22 @@ export function createProfilePhotoController(config,{onChange=()=>{}}={}){
   return sessionRefresh;
  }
  async function editorSession(){const s=await session();if(!s)return null;try{const me=await request('/rest/v1/'+prefix+'archive_editors?select=user_id',undefined,s.access_token);return Array.isArray(me)&&me.length?s:null;}catch{return null;}}
+ // The same authoritative gallery query drives both the button count and
+ // the gallery. Share in-flight requests, not stale copies of photo metadata.
+ async function photoRows(person){
+  const id=normalizedGedcomId(person.id);
+  if(!pending.has(id)){
+   const promise=rpc('person_photo_grid',{p_gedcom_id:id}).then(rows=>{
+    if(!Array.isArray(rows))throw Error('Invalid photo gallery response');
+    counts.set(id,rows.length);
+    onCountChange(person,rows.length);
+    return rows;
+   }).finally(()=>pending.delete(id));
+   pending.set(id,promise);
+  }
+  return pending.get(id);
+ }
+ async function refreshPhotoCount(person){return (await photoRows(person)).length;}
  async function preview(id){
   if(previewCache.has(id))return previewCache.get(id);
   const p=rpc('get_thumbnail',{p_photo_id:id}).then(b64=>{if(typeof b64!=='string'||!b64.length)throw Error('No photograph preview available');return 'data:image/jpeg;base64,'+b64;}).catch(e=>{previewCache.delete(id);throw e;});
@@ -91,9 +107,9 @@ export function createProfilePhotoController(config,{onChange=()=>{}}={}){
   dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Loading associated photographs…'));
   if(!dialog.open)dialog.showModal();
   try{
-   const [rows,editor]=await Promise.all([rpc('person_photo_grid',{p_gedcom_id:id}),editorSession()]);
+   const [rows,editor]=await Promise.all([photoRows(person),editorSession()]);
    if(token!==activeToken||!dialog.open)return;
-   counts.set(id,rows.length);renderGrid(person,rows,!!editor,token);
+   renderGrid(person,rows,!!editor,token);
   }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Unable to load photos: '+e.message),button('Retry',()=>open(person)));}
  }
  function renderGrid(person,rows,editor,token){
@@ -150,5 +166,5 @@ export function createProfilePhotoController(config,{onChange=()=>{}}={}){
   if(photoId){const row={gedcom_id:id,photo_id:photoId,crop_x:crop.x,crop_y:crop.y,crop_width:crop.width,crop_height:crop.height};profiles.set(id,row);await apply(person,row);}else{profiles.delete(id);await apply(person,null);}
  }
  window.lazyAcresHasUnsavedChanges=()=>dirty&&!!dialog?.open;
- return {initialize,open,photoCount:person=>counts.get(normalizedGedcomId(person.id))||0};
+ return {initialize,open,refreshPhotoCount,photoCount:person=>counts.get(normalizedGedcomId(person.id))??null};
 }

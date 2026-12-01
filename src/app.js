@@ -6,6 +6,7 @@ import { describeRelationship, describePairRelationship } from './relationships.
 import { findRelationshipPath } from './relationship-path.js';
 import { GlobeScene } from './scene.js';
 import { createProfilePhotoController } from './profile-photos.js';
+import { buildPlaceIndex, countPlacesByPerson } from './places.js';
 
 const config = window.LAZY_ACRES_ANCESTRY_CONFIG || {};
 const canvas = document.getElementById('globeCanvas');
@@ -19,7 +20,9 @@ const rail = document.querySelector('.rail');
 const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
 const NOTE_AUTHOR_KEY = 'lazy_acres_ancestry_note_author';
-const profilePhotos = createProfilePhotoController(config, {onChange(person) {
+const profilePhotos = createProfilePhotoController(config, {onCountChange(person,count) {
+  if(selectedPerson?.id===person.id){const btn=details.querySelector('#galleryBtn');if(btn)btn.textContent=`Photos (${count})`;}
+},onChange(person) {
   scene.requestDraw();
   if (selectedPerson?.id === person.id && details.querySelector('.person-heading')) {
     const old = details.querySelector('.person-profile');
@@ -34,6 +37,7 @@ let selectedPerson = null;
 let distances = new Map();
 let placesView = null;
 let placesImportPromise = null;
+let placeCounts = new Map();
 const PEOPLE_INDEX_BATCH = 50;
 let alphabeticalPeople = [];
 let peopleIndexPage = 0;
@@ -54,6 +58,7 @@ boot().catch(error => {
 async function boot() {
   family = await loadFamily(config);
   byId = new Map(family.people.map(person => [person.id, person]));
+  placeCounts = countPlacesByPerson(buildPlaceIndex(family.people, family.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
   homePerson = family.people.find(person => person.role === 'root') || family.people[0] || null;
   const requestedPerson = new URLSearchParams(location.search).get('person');
@@ -146,6 +151,7 @@ function visibleMapFocusPoint() {
 function showPerson(person) {
   const photoCount = profilePhotos.photoCount(person);
   const noteCount = readNotes(person.id).length;
+  const placeCount = placeCounts.get(person.id) || 0;
   const relationship = describeRelationship(homePerson?.id, person.id, family.people, family.relationships);
   details.innerHTML = `
     <button class="panel-close" id="personCloseInner" aria-label="Close person details">×</button>
@@ -155,9 +161,9 @@ function showPerson(person) {
       <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div></div>
     </div>
     <div class="panel-actions">
-      <button type="button" id="galleryBtn">Photos${photoCount ? ` (${photoCount})` : ''}</button>
-      <button type="button" id="notesBtn">Notes${noteCount ? ` (${noteCount})` : ''}</button>
-      <button type="button" id="personPlacesBtn">Places</button>
+      <button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
+      <button type="button" id="notesBtn">Notes (${noteCount})</button>
+      <button type="button" id="personPlacesBtn">Places (${placeCount})</button>
     </div>
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
@@ -175,6 +181,14 @@ function showPerson(person) {
   document.getElementById('personPlacesBtn').addEventListener('click', () => void showPlaces({ personId: person.id }));
   document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person));
   wireRelationshipFinder(person);
+  const photoButton = document.getElementById('galleryBtn');
+  void profilePhotos.refreshPhotoCount(person).catch(error=>{
+    if(selectedPerson?.id===person.id && details.querySelector('#galleryBtn')===photoButton){
+      photoButton.textContent='Photos (?)';
+      photoButton.title='Photo count unavailable; click to retry the gallery.';
+    }
+    console.warn('Unable to load associated photo count',error);
+  });
 }
 
 function wireRelationshipFinder(person) {

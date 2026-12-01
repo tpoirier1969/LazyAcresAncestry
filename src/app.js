@@ -5,6 +5,7 @@ import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
 import { GlobeScene } from './scene.js';
+import { createProfilePhotoController } from './profile-photos.js';
 
 const config = window.LAZY_ACRES_ANCESTRY_CONFIG || {};
 const canvas = document.getElementById('globeCanvas');
@@ -18,6 +19,13 @@ const rail = document.querySelector('.rail');
 const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
 const NOTE_AUTHOR_KEY = 'lazy_acres_ancestry_note_author';
+const profilePhotos = createProfilePhotoController(config, {onChange(person) {
+  scene.requestDraw();
+  if (selectedPerson?.id === person.id && details.querySelector('.person-heading')) {
+    const old = details.querySelector('.person-profile');
+    if (old) { old.outerHTML = renderProfileImage(person); document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person)); }
+  }
+}});
 
 let family = { people: [], relationships: [] };
 let byId = new Map();
@@ -57,6 +65,7 @@ async function boot() {
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   scene.setFamily(family.people, family.relationships, target?.id);
   source.textContent = family.source;
+  void profilePhotos.initialize(family.people).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
@@ -135,7 +144,7 @@ function visibleMapFocusPoint() {
 }
 
 function showPerson(person) {
-  const photoCount = person.photo ? 1 : 0;
+  const photoCount = profilePhotos.photoCount(person);
   const noteCount = readNotes(person.id).length;
   const relationship = describeRelationship(homePerson?.id, person.id, family.people, family.relationships);
   details.innerHTML = `
@@ -215,7 +224,7 @@ function renderProfileImage(person) {
     return `<button class="person-profile person-profile-button" id="profilePhotoBtn" type="button" aria-label="Open ${escapeHtml(person.name)} photo gallery"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"></button>`;
   }
   const initial = (person.name || '?').trim().charAt(0).toUpperCase() || '?';
-  return `<div class="person-profile person-profile-placeholder" aria-hidden="true">${escapeHtml(initial)}</div>`;
+  return `<button class="person-profile person-profile-placeholder person-profile-button" id="profilePhotoBtn" type="button" aria-label="View ${escapeHtml(person.name)} photos">${escapeHtml(initial)}</button>`;
 }
 
 function renderGedcomDetails(person) {
@@ -235,15 +244,7 @@ function renderGedcomDetails(person) {
 }
 
 function showGallery(person) {
-  details.innerHTML = `
-    <button class="panel-close" id="personCloseInner" aria-label="Close photo gallery">×</button>
-    <div class="panel-kicker">PHOTO GALLERY</div>
-    <h2>${escapeHtml(person.name)}</h2>
-    ${person.photo ? `<figure class="gallery-card"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"><figcaption>Current profile photograph</figcaption></figure>` : ''}
-    <p><a class="text-action" href="photos.html?person=${encodeURIComponent(String(person.id).replace(/^@|@$/g, ''))}">Browse associated photographs in the archive →</a></p>
-    <button class="text-action" type="button" id="backToPerson">← Back to person details</button>`;
-  openPanel();
-  document.getElementById('backToPerson').addEventListener('click', () => showPerson(person));
+  void profilePhotos.open(person);
 }
 
 function showNotes(person) {

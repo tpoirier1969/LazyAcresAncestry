@@ -1,0 +1,154 @@
+// Archive-backed profile portraits. A user explicitly chooses the person/crop.
+// Original files stay untouched; only a photo reference and normalized crop
+// coordinates are persisted. Canvas crops exist in browser memory.
+export const normalizedGedcomId = id => String(id||'').trim().replace(/^@|@$/g,'').toUpperCase();
+export function cropFromControls(width,height,zoom=1,px=.5,py=.5){
+ const z=Math.max(1,Number(zoom)||1),a=.8;
+ const w=Math.min(1,a*height/width)/z,h=Math.min(1,width/(a*height))/z;
+ return {x:(1-w)*Math.max(0,Math.min(1,px)),y:(1-h)*Math.max(0,Math.min(1,py)),width:w,height:h};
+}
+export function validCrop(c){
+ return !!c&&['x','y','width','height'].every(k=>Number.isFinite(c[k]))&&c.x>=0&&c.y>=0&&c.width>0&&c.height>0&&c.x+c.width<=1.000000001&&c.y+c.height<=1.000000001;
+}
+export function controlsFromCrop(w,h,c){
+ const base=cropFromControls(w,h);if(!validCrop(c))return {zoom:1,px:.5,py:.5};
+ return {zoom:Math.max(1,base.width/c.width),px:1-c.width>1e-8?c.x/(1-c.width):.5,py:1-c.height>1e-8?c.y/(1-c.height):.5};
+}
+const fromRow=r=>({x:Number(r.crop_x),y:Number(r.crop_y),width:Number(r.crop_width),height:Number(r.crop_height)});
+const sessionKey='lazy-acres-ancestry-archive-session';
+const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
+const button=(label,fn)=>{const b=el('button',label);b.type='button';b.addEventListener('click',fn);return b;};
+function loadImage(src){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error('Unable to display preview'));img.src=src;});}
+function drawCrop(canvas,img,c){
+ const w=img.naturalWidth,h=img.naturalHeight;
+ canvas.width=240;canvas.height=300;
+ const ctx=canvas.getContext('2d');
+ ctx.drawImage(img,c.x*w,c.y*h,c.width*w,c.height*h,0,0,canvas.width,canvas.height);
+}
+export function createProfilePhotoController(config,{onChange=()=>{}}={}){
+ const prefix=config.tablePrefix||'lazy_acres_ancestry_',base=config.supabaseUrl,key=config.supabasePublishableKey;
+ const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
+ let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
+ const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
+ async function request(path,body,token){
+  if(!base||!key)throw Error('Archive is not configured.');
+  const r=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{apikey:key,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:body===undefined?undefined:JSON.stringify(body)});
+  const t=await r.text();let data;try{data=JSON.parse(t);}catch{data=t;}
+  if(!r.ok)throw Error(data?.message||data?.msg||data?.error_description||'Archive request failed ('+r.status+')');
+  return data;
+ }
+ const rpc=(name,body={},token)=>request('/rest/v1/rpc/'+prefix+name,body,token);
+ async function session(){
+  let s=readSession();if(!s?.access_token)return null;
+  if(s.expires_at&&s.expires_at>Date.now()/1000+60)return s;
+  if(!s.refresh_token)return null;
+  if(!sessionRefresh)sessionRefresh=(async()=>{
+   const run=async()=>{const latest=readSession();if(latest?.access_token&&latest.expires_at>Date.now()/1000+60)return latest;
+    if(!latest?.refresh_token)return null;
+    try{const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:latest.refresh_token});
+     if(readSession()?.refresh_token!==latest.refresh_token)return readSession();
+     localStorage.setItem(sessionKey,JSON.stringify(next));sessionStorage.removeItem(sessionKey);return next;
+    }catch{return null;}
+   };
+   return navigator.locks?.request?await navigator.locks.request(sessionKey,run):await run();
+  })().finally(()=>{sessionRefresh=null;});
+  return sessionRefresh;
+ }
+ async function editorSession(){const s=await session();if(!s)return null;try{const me=await request('/rest/v1/'+prefix+'archive_editors?select=user_id',undefined,s.access_token);return Array.isArray(me)&&me.length?s:null;}catch{return null;}}
+ async function preview(id){
+  if(previewCache.has(id))return previewCache.get(id);
+  const p=rpc('get_thumbnail',{p_photo_id:id}).then(b64=>{if(typeof b64!=='string'||!b64.length)throw Error('No photograph preview available');return 'data:image/jpeg;base64,'+b64;}).catch(e=>{previewCache.delete(id);throw e;});
+  previewCache.set(id,p);if(previewCache.size>160)previewCache.delete(previewCache.keys().next().value);return p;
+ }
+ async function apply(person,row){
+  if(!row){person.photo=fallbacks.get(normalizedGedcomId(person.id))||null;onChange(person);return;}
+  const c=fromRow(row);if(!validCrop(c))throw Error('Invalid stored crop');
+  const img=await loadImage(await preview(row.photo_id)),canvas=el('canvas');drawCrop(canvas,img,c);
+  if(profiles.get(normalizedGedcomId(person.id))!==row)return;
+  person.photo=canvas.toDataURL('image/jpeg',.92);onChange(person);
+ }
+ async function initialize(list){
+  for(const p of list){const id=normalizedGedcomId(p.id);people.set(id,p);fallbacks.set(id,p.photo);}
+  if(!initPromise)initPromise=(async()=>{
+   const rows=await rpc('profile_photo_index');for(const row of rows||[])profiles.set(row.gedcom_id,row);
+   const selected=[...profiles.values()].filter(row=>people.has(row.gedcom_id));let cursor=0;
+   await Promise.all(Array.from({length:Math.min(4,selected.length)},async()=>{while(cursor<selected.length){const row=selected[cursor++];try{await apply(people.get(row.gedcom_id),row);}catch(e){console.warn('Portrait unavailable',row.gedcom_id,e);}}}));
+  })();
+  return initPromise;
+ }
+ function installStyles(){
+  if(document.getElementById('profile-picker-style'))return;
+  const style=el('style');style.id='profile-picker-style';style.textContent=
+  '.profile-picker{width:min(1050px,94vw);max-width:94vw;max-height:92vh;overflow:auto;color:#2b2118;background:#fbf6eb;border:1px solid #927c5f;border-radius:10px;padding:clamp(12px,2vw,25px);box-sizing:border-box;z-index:1000}.profile-picker::backdrop{background:rgba(25,18,10,.64)}.profile-picker h2{margin:0 0 .65rem;font-size:1.4rem}.profile-picker button{cursor:pointer;border:1px solid #a99373;background:#fffaf0;border-radius:6px;padding:.55rem .8rem;color:#3a2a1a;font:inherit}.profile-picker button:disabled{opacity:.55;cursor:default}.profile-picker .picker-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:.6rem 0 1rem}.profile-picker .picker-toolbar button{white-space:nowrap}.profile-picker .picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.8rem}.profile-picker .picker-card{display:flex;flex-direction:column;text-align:left;gap:.3rem;padding:.45rem;min-width:0;overflow-wrap:anywhere}.profile-picker .picker-card img,.profile-picker .picker-thumb-empty{width:100%;height:130px;object-fit:contain;background:#e7dece;border-radius:3px;display:grid;place-items:center}.profile-picker .picker-card[aria-current=true]{outline:3px solid #6b5431}.profile-picker small{font-size:.78rem;line-height:1.35;color:#655543}.profile-picker .picker-crop-layout{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:start}.profile-picker .picker-crop-image{position:relative;display:inline-block;line-height:0;max-width:100%;touch-action:none;cursor:crosshair}.profile-picker .picker-crop-image img{display:block;max-width:min(620px,100%);max-height:52vh;width:auto;height:auto;user-select:none;-webkit-user-drag:none}.profile-picker .picker-crop-box{position:absolute;border:2px solid white;box-sizing:border-box;box-shadow:0 0 0 1px #5b3e25,0 0 0 2000px rgba(0,0,0,.24);pointer-events:none}.profile-picker .picker-crop-image{overflow:hidden}.profile-picker .picker-controls{display:grid;gap:.6rem;min-width:180px;max-width:100%}.profile-picker .picker-controls label{display:grid;gap:.15rem}.profile-picker .picker-controls canvas{width:144px;height:180px;object-fit:contain;border:1px solid #a99373}.profile-picker .picker-save{background:#705235;color:white;font-weight:bold}.profile-picker p{margin:.55rem 0}.profile-picker a{color:#705235;text-decoration:underline}';
+  document.head.append(style);
+ }
+ function closePicker(){if(dirty&&!confirm('Discard the unsaved profile photo crop?'))return;dirty=false;activeToken++;dialog?.close();}
+ function toolbar(person,back){const bar=el('div',null,'picker-toolbar');if(back)bar.append(button('Back to photo grid',back));bar.append(button('Close',closePicker));const link=el('a','Open photo archive');link.href='photos.html?person='+encodeURIComponent(normalizedGedcomId(person.id));link.target='_blank';link.rel='noopener';bar.append(link);return bar;}
+ function title(person,label){const heading=el('h2',label+' — '+person.name);return heading;}
+ async function open(person){
+  installStyles();if(!dialog){dialog=el('dialog',null,'profile-picker');dialog.setAttribute('aria-label','Person photo gallery');document.body.append(dialog);dialog.addEventListener('cancel',e=>{e.preventDefault();closePicker();});}
+  dirty=false;const token=++activeToken,id=normalizedGedcomId(person.id);
+  dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Loading associated photographs…'));
+  if(!dialog.open)dialog.showModal();
+  try{
+   const [rows,editor]=await Promise.all([rpc('person_photo_grid',{p_gedcom_id:id}),editorSession()]);
+   if(token!==activeToken||!dialog.open)return;
+   counts.set(id,rows.length);renderGrid(person,rows,!!editor,token);
+  }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Unable to load photos: '+e.message),button('Retry',()=>open(person)));}
+ }
+ function renderGrid(person,rows,editor,token){
+  const id=normalizedGedcomId(person.id),current=profiles.get(id);
+  const header=title(person,editor?'Choose Profile Photo':'All Photos');
+  const bar=toolbar(person);
+  if(!editor){const login=el('a','Sign in through the archive to edit');login.href='photos.html?person='+encodeURIComponent(id);login.target='_blank';login.rel='noopener';bar.append(login,button('Refresh access',()=>open(person)));}
+  if(editor&&current)bar.append(button('Remove selected portrait',async()=>{if(!confirm('Remove the selected archive portrait?'))return;try{await save(person,null,null);await open(person);}catch(e){alert(e.message);}}));
+  const count=el('p',rows.length+' associated photographs · '+rows.filter(r=>r.has_preview).length+' available previews');
+  const grid=el('div',null,'picker-grid');
+  dialog.replaceChildren(header,bar,count,grid);
+  if(!rows.length){grid.append(el('p','No photographs are linked to this GEDCOM record yet.'));return;}
+  const sorted=[...rows].sort((a,b)=>Number(b.photo_id===current?.photo_id)-Number(a.photo_id===current?.photo_id));
+  const cards=[];
+  for(const row of sorted){
+   const card=el('button',null,'picker-card');card.type='button';card.setAttribute('aria-current',String(row.photo_id===current?.photo_id));card.disabled=!row.has_preview;
+   const thumb=el('div',row.has_preview?'Loading preview…':'Preview unavailable','picker-thumb-empty');
+   const date=row.year_from?(row.year_to&&row.year_to!==row.year_from?row.year_from+'–'+row.year_to:String(row.year_from)):(row.folder_era||'Undated');
+   card.append(thumb,el('strong',row.title||'Photograph'),el('small',date),el('small',row.photo_id===current?.photo_id?'Current profile photo':row.association||'Catalog name link'));
+   card.onclick=()=>editCrop(person,row,rows,editor);grid.append(card);if(row.has_preview)cards.push({row,thumb,card});
+  }
+  let index=0;
+  void Promise.all(Array.from({length:Math.min(4,cards.length)},async()=>{while(index<cards.length&&token===activeToken){const {row,thumb,card}=cards[index++];try{const src=await preview(row.photo_id);if(token!==activeToken)break;const img=el('img');img.alt=row.title||'Archive photograph';img.decoding='async';img.src=src;thumb.replaceWith(img);}catch{thumb.textContent='Preview unavailable';card.disabled=true;}}}));
+ }
+ async function editCrop(person,row,rows,editor){
+  const token=++activeToken;dirty=false;
+  const back=()=>{if(dirty&&!confirm('Discard the unsaved crop?'))return;dirty=false;renderGrid(person,rows,editor,++activeToken);};
+  dialog.replaceChildren(title(person,row.title||'Photograph'),toolbar(person,back),el('p','Loading photograph…'));
+  try{
+   const img=await loadImage(await preview(row.photo_id));if(token!==activeToken)return;
+   const head=title(person,row.title||'Photograph'),bar=toolbar(person,back);
+   if(!editor){img.style.maxWidth='100%';img.style.maxHeight='70vh';dialog.replaceChildren(head,bar,img,el('p',row.association));return;}
+   const layout=el('div',null,'picker-crop-layout'),stage=el('div',null,'picker-crop-image'),box=el('div',null,'picker-crop-box');stage.append(img,box);
+   const controls=el('div',null,'picker-controls'),canvas=el('canvas'),status=el('p');status.setAttribute('role','status');
+   const current=profiles.get(normalizedGedcomId(person.id)),initial=controlsFromCrop(img.naturalWidth,img.naturalHeight,current?.photo_id===row.photo_id?fromRow(current):null);
+   const slider=(label,min,max,step,value)=>{const l=el('label',label),input=el('input');input.type='range';input.min=min;input.max=max;input.step=step;input.value=value;l.append(input);controls.append(l);return input;};
+   controls.append(el('strong','Portrait preview'),canvas);
+   const zoom=slider('Zoom',1,Math.max(12,initial.zoom),.05,initial.zoom),x=slider('Horizontal position',0,100,.1,initial.px*100),y=slider('Vertical position',0,100,.1,initial.py*100);
+   let crop;
+   const update=(changed=true)=>{crop=cropFromControls(img.naturalWidth,img.naturalHeight,+zoom.value,+x.value/100,+y.value/100);Object.assign(box.style,{left:crop.x*100+'%',top:crop.y*100+'%',width:crop.width*100+'%',height:crop.height*100+'%'});drawCrop(canvas,img,crop);if(changed)dirty=true;};
+   for(const input of [zoom,x,y])input.oninput=()=>update();
+   const place=e=>{const rect=stage.getBoundingClientRect();const cx=(e.clientX-rect.left)/rect.width,cy=(e.clientY-rect.top)/rect.height;x.value=String(Math.max(0,Math.min(100,(cx-crop.width/2)/Math.max(1e-8,1-crop.width)*100)));y.value=String(Math.max(0,Math.min(100,(cy-crop.height/2)/Math.max(1e-8,1-crop.height)*100)));update();};
+   stage.onpointerdown=e=>{if(e.button!==0)return;stage.setPointerCapture(e.pointerId);place(e);};stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))place(e);};
+   const use=button('Use as Profile Photo',async()=>{use.disabled=true;status.textContent='Saving…';try{await save(person,row.photo_id,crop);dirty=false;if(token===activeToken)await open(person);}catch(e){status.textContent=e.message;}finally{use.disabled=false;}});use.className='picker-save';
+   controls.append(button('Reset crop',()=>{zoom.value=1;x.value=50;y.value=50;update();}),use,status);layout.append(stage,controls);
+   dialog.replaceChildren(head,bar,el('p','Position the frame over '+person.name+'. Drag on the photograph or adjust the sliders.'),layout,el('small',row.association||'Catalog association; verify the pictured individual before saving.'));update(false);dirty=true;
+  }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photograph unavailable'),toolbar(person,back),el('p',e.message));}
+ }
+ async function save(person,photoId,crop){
+  const s=await editorSession();if(!s)throw Error('Researcher sign-in required. Sign in through the archive and retry.');
+  if(photoId&&!validCrop(crop))throw Error('Invalid crop');
+  const id=normalizedGedcomId(person.id),body={p_gedcom_id:id,p_photo_id:photoId,p_crop_x:crop?.x??null,p_crop_y:crop?.y??null,p_crop_width:crop?.width??null,p_crop_height:crop?.height??null};
+  if(await rpc('set_profile_photo',body,s.access_token)!==true)throw Error('Profile photo was not saved');
+  if(photoId){const row={gedcom_id:id,photo_id:photoId,crop_x:crop.x,crop_y:crop.y,crop_width:crop.width,crop_height:crop.height};profiles.set(id,row);await apply(person,row);}else{profiles.delete(id);await apply(person,null);}
+ }
+ window.lazyAcresHasUnsavedChanges=()=>dirty&&!!dialog?.open;
+ return {initialize,open,photoCount:person=>counts.get(normalizedGedcomId(person.id))||0};
+}

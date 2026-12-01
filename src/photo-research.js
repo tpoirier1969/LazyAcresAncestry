@@ -129,3 +129,16 @@ export function photoCollection(fields){
  if(root==='Photos')return 'hillman-kauppila';
  return 'unassigned';
 }
+
+// Missing means no effective browseable value, not an empty original catalog tag.
+export const MISSING_FACET = '__missing__';
+export const missingFacetLabels = Object.freeze({
+ locationFilter:'No location', familyFilter:'No family name',
+ personFilter:'No named individuals', keywordFilter:'No keywords',
+ decadeFilter:'Undated'
+});
+export function facetKeys(values){return values.length?values:[MISSING_FACET];}
+export function matchesFacet(values,selected){return !selected||facetKeys(values).includes(selected);}
+export function personInFamily(families,selected){
+ return !selected||matchesFacet([...(families||[])],selected);
+}

@@ -2,6 +2,8 @@ export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
 import { spreadFamilyLayout } from './layout-spacing.js';
+import { projectSpherePoint, rotatePoint, yawPitchToFront } from './geometry.js';
+import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
   DEFAULT_VISIBLE_PEOPLE,
   branchControlFamilies,
@@ -392,7 +394,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.activeFamilyId = null;
       this.suppressedAncestorIds.clear();
     }
-    this.applyWindowView();
+    this.applyWindowView({ preserveViewport: true });
   }
 
   suppressCompetingSpouseAncestry(familyId) {
@@ -496,11 +498,75 @@ export class GlobeScene extends CoreGlobeScene {
       this.revealedParentFamilyIds.clear();
       this.pinnedFamilyIds.clear();
       this.activeFamilyId = null;
-      this.applyWindowView();
+      this.suppressedAncestorIds.clear();
+      this.applyWindowView({ preserveViewport: true });
     });
   }
 
-  applyWindowView() {
+  // Preserve a surviving person at their existing screen coordinate, even
+  // though a new layout assigns them a different location on the sphere.
+  captureBranchViewport(visibleIds) {
+    this.cancelFocus();
+    this.stopMotion();
+    const camera = this.camera();
+    const rect = this.canvas.getBoundingClientRect();
+    const project = id => {
+      const local = this.positions.get(id);
+      if (!local || !visibleIds.has(id)) return null;
+      const point = projectSpherePoint(rotatePoint(local, this.yaw, this.pitch), camera, this.radius);
+      if (!point || point.x < 0 || point.x > rect.width || point.y < 0 || point.y > rect.height) return null;
+      return { id, local, point };
+    };
+    // The chosen person takes priority. If the user has panned away from
+    // them, keep the nearest surviving visible person instead of jumping back.
+    let anchor = project(this.focusedId);
+    if (!anchor) {
+      let best = Infinity;
+      for (const id of this.positions.keys()) {
+        const candidate = project(id);
+        if (!candidate) continue;
+        const distance = Math.hypot(candidate.point.x - rect.width / 2, candidate.point.y - rect.height / 2);
+        if (distance < best) { best = distance; anchor = candidate; }
+      }
+    }
+    return { anchor, yaw: this.yaw, pitch: this.pitch, gap: this.cameraGap };
+  }
+
+  restoreBranchViewport(saved) {
+    if (!saved) return;
+    this.cameraGap = this.targetCameraGap = saved.gap;
+    const { anchor } = saved;
+    let yaw = saved.yaw, pitch = saved.pitch;
+    const local = anchor && this.positions.get(anchor.id);
+    if (local) {
+      // Compensate for layout movement before refining the screen-space
+      // anchor. This also handles large moves that would leave the new
+      // surface point outside the old camera's visible hemisphere.
+      const before = yawPitchToFront(anchor.local);
+      const after = yawPitchToFront(local);
+      const seedYaw = saved.yaw + after.yaw - before.yaw;
+      const seedPitch = Math.max(-1.08, Math.min(1.08, saved.pitch + after.pitch - before.pitch));
+      const camera = this.cameraAt(saved.gap);
+      const solved = solveFocusedZoomAnchor({local, yaw:seedYaw, pitch:seedPitch, camera, radius:this.radius, target:anchor.point, iterations:16});
+      const p = projectSpherePoint(rotatePoint(local, solved.yaw, solved.pitch), camera, this.radius);
+      if (p && Math.hypot(p.x-anchor.point.x,p.y-anchor.point.y) < 1) {
+        yaw=solved.yaw; pitch=solved.pitch;
+      } else {
+        // At the pitch limit an exact anchor may be unreachable. Keep the
+        // best visible position rather than recentering on another person.
+        const seed = projectSpherePoint(rotatePoint(local,seedYaw,seedPitch),camera,this.radius);
+        const original = projectSpherePoint(rotatePoint(local,yaw,pitch),camera,this.radius);
+        const error = q => q ? Math.hypot(q.x-anchor.point.x,q.y-anchor.point.y) : Infinity;
+        const best = [{yaw,pitch,point:original},{yaw:seedYaw,pitch:seedPitch,point:seed},{yaw:solved.yaw,pitch:solved.pitch,point:p}].sort((a,b)=>error(a.point)-error(b.point))[0];
+        yaw=best.yaw; pitch=best.pitch;
+      }
+    }
+    this.yaw = this.targetYaw = yaw;
+    this.pitch = this.targetPitch = pitch;
+    this.zoomAnchor = null;
+  }
+
+  applyWindowView({ preserveViewport = false } = {}) {
     if (!this.fullPeople.length) return;
     const visibleIds = visibleIdsForExpandedFamilies(
       this.baseVisibleIds,
@@ -527,11 +593,17 @@ export class GlobeScene extends CoreGlobeScene {
     }
     const previousFocus = this.focusedId;
     if (previousFocus && !visibleIds.has(previousFocus)) {
-      this.focusedId = this.relationshipPath ? null : this.viewTargetId;
+      if (preserveViewport && !this.relationshipPath && this.fullPeople.some(person => person.id === previousFocus)) {
+        // Folding a branch must not evict the person the user is viewing.
+        visibleIds.add(previousFocus);
+      } else {
+        this.focusedId = this.relationshipPath ? null : this.viewTargetId;
+      }
     }
     if (this.focusedId && (!this.relationshipPath || visibleIds.has(this.focusedId))) {
       visibleIds.add(this.focusedId);
     }
+    const savedViewport = preserveViewport ? this.captureBranchViewport(visibleIds) : null;
 
     const visiblePeople = this.fullPeople.filter(person => visibleIds.has(person.id));
     const actualIds = new Set(visiblePeople.map(person => person.id));
@@ -558,6 +630,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.branchFamilies = [];
     }
     this.setVisibleFamily(visiblePeople, visibleRelationships);
+    this.restoreBranchViewport(savedViewport);
     this.lastDensityCount = null;
     this.updateTreeViewControls();
     this.requestDraw();

@@ -147,4 +147,50 @@ for(const deltaY of [-100,-100,100,100]){
  assert.ok(p&&Math.hypot(p.x-pointer.x,p.y-pointer.y)<.75,'wheel must preserve the pointer surface point');
  assert.equal(scene.focusedId,'HOME');
 }
-console.log('Hover, click focus, pointer and fallback anchored zoom, and globe centering remain stable');
+// Simulate a genuinely collapsed branch (rather than the full initial
+// lineage window) and expand/collapse it at an off-center focus.
+const branchPeople=[
+ {id:'R',name:'Root',role:'root',sex:'M'},
+ {id:'S',name:'Spouse',sex:'F'},
+ {id:'C',name:'Child',sex:'M'},
+ {id:'CS',name:'Child spouse',sex:'F'},
+ {id:'G1',name:'Grandchild 1',sex:'F'},
+ {id:'G2',name:'Grandchild 2',sex:'M'},
+ {id:'G3',name:'Grandchild 3',sex:'F'},
+];
+const branchLinks=[
+ {type:'spouse',from:'R',to:'S',familyId:'FROOT'},
+ {type:'parent',from:'R',to:'C',familyId:'FROOT'},
+ {type:'parent',from:'S',to:'C',familyId:'FROOT'},
+ {type:'spouse',from:'C',to:'CS',familyId:'FCHILD'},
+ ...['G1','G2','G3'].flatMap(id=>[{type:'parent',from:'C',to:id,familyId:'FCHILD'},{type:'parent',from:'CS',to:id,familyId:'FCHILD'}]),
+];
+scene.focusedId=null;
+scene.setFamily(branchPeople,branchLinks);
+scene.baseVisibleIds=new Set(['R','S','C','CS']);
+scene.applyWindowView();
+scene.focus('C',{targetPoint:{x:470,y:400},resetZoom:true});
+const gap=scene.cameraGap;
+const branchTarget=scene.focusedScreenPoint();
+assert.equal(scene.visibleIds.has('G1'),false);
+scene.toggleFamilyBranch('FCHILD','expand');
+assert.equal(scene.visibleIds.has('G1'),true);
+assert.equal(scene.focusedId,'C');
+assert.equal(scene.cameraGap,gap);
+assertFocusAt(branchTarget,'expanding a branch');
+scene.toggleFamilyBranch('FCHILD','collapse');
+assert.equal(scene.visibleIds.has('G1'),false);
+assert.equal(scene.focusedId,'C');
+assert.equal(scene.cameraGap,gap);
+assertFocusAt(branchTarget,'collapsing a branch');
+scene.toggleFamilyBranch('FCHILD','expand');
+scene.focus('G1',{targetPoint:{x:510,y:420}});
+const childTarget=scene.focusedScreenPoint();
+scene.toggleFamilyBranch('FCHILD','collapse');
+assert.equal(scene.focusedId,'G1','collapse must never change the viewed person');
+assert.equal(scene.visibleIds.has('G1'),true);
+assert.equal(scene.visibleIds.has('G2'),false);
+assert.equal(scene.cameraGap,gap);
+assertFocusAt(childTarget,'collapsing the focused person’s branch');
+assertSphereCentered('after branch changes');
+console.log('Hover, anchored zoom, and viewport-preserving branch expansion/collapse remain stable');

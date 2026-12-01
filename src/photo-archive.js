@@ -36,7 +36,7 @@ const lightroomRegions=new Map(),lightroomLinks=new Map();
 async function loadLightroomRegions(){const next=new Map();for(let offset=0;;offset+=200){const batch=await api('/rest/v1/rpc/'+prefix+'lightroom_region_index',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});if(!Array.isArray(batch))throw Error('Invalid Lightroom region response');for(const row of batch)next.set(row.photo_id,row);if(batch.length<200)break;}lightroomRegions.clear();for(const [id,row] of next)lightroomRegions.set(id,row);}
 async function loadLightroomLinks(){const next=new Map();for(let offset=0;;offset+=200){const batch=await api('/rest/v1/rpc/'+prefix+'lightroom_link_index',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});if(!Array.isArray(batch))throw Error('Invalid recovered genealogy response');for(const row of batch)next.set(row.photo_id,Array.isArray(row.links)?row.links:[]);if(batch.length<200)break;}lightroomLinks.clear();for(const [id,links] of next)lightroomLinks.set(id,links);}
 const recoveredTags=r=>(lightroomRegions.get(r.id)?.selected_labels||[]).filter(t=>!/^z[_\s-]*unknown\b|^[\s\d.]+$|^a neighbou?r\b/i.test(t));
-const recoveredPersonLink=(r,t)=>(lightroomLinks.get(r.id)||[]).find(x=>x.source_label===t);
+const recoveredPersonLink=(r,t)=>{const links=(lightroomLinks.get(r.id)||[]).filter(x=>x.source_label===t);return new Set(links.map(x=>x.gedcom_id)).size===1?links[0]:undefined;};
 const originalFields=r=>r.audit_source?.fields||{};
 const effectiveFieldCache=new Map();
 const fields=r=>{if(!effectiveFieldCache.has(r.id))effectiveFieldCache.set(r.id,approvedPhotoFields(originalFields(r),annotationIndex.get(r.id)||[]));return effectiveFieldCache.get(r.id);};
@@ -134,29 +134,29 @@ const locationInfo=r=>{
 const locations=r=>locationInfo(r).places;
 const present=v=>v!==null&&v!==undefined&&String(v).trim()!=='';
 const norm=v=>String(v||'').normalize('NFKC').toLocaleLowerCase().replace(/\s+/g,' ').trim();
-const idNames=new Map(),tagIds=new Map(),frequency=new Map(),catalogPeople=new Map(),personFamilies=new Map(),personLabels=new Map(),familyLabels=new Map();
+const idNames=new Map(),frequency=new Map(),catalogPeople=new Map(),personFamilies=new Map(),personLabels=new Map(),familyLabels=new Map();
 function familyKey(v){return norm(String(v||'').replace(/[()]/g,'')).trim();}
 function addFamily(k,v){const label=String(v||'').replace(/[()]/g,'').trim(),f=familyKey(label);if(!f||!/\p{L}/u.test(f)||/^i\d+$/i.test(f))return;if(!personFamilies.has(k))personFamilies.set(k,new Set());personFamilies.get(k).add(f);if(!familyLabels.has(f))familyLabels.set(f,label);}
 function nameFamilies(label){const plain=label.replace(/\s+(Jr\.?|Sr\.?|II|III|IV)$/i,'').trim(),trailing=plain.match(/\s+\(([^()]+)\)$/),rest=trailing?plain.slice(0,trailing.index).trim():plain;return [rest.split(/\s+/).pop(),trailing?.[1]].filter(Boolean);}
 function recordFamilies(r){for(const x of catalogPeople.get(r)||[]){const label=x.label+(x.birthYear&&!/^I\d+$/i.test(x.key)?' (b. '+x.birthYear+')':'');if(!personLabels.has(x.key)||x.birthYear)personLabels.set(x.key,label);if(x.label.includes(' ')&&!familyReferenceTags.has(norm(x.label)))for(const v of nameFamilies(x.label))addFamily(x.key,v);}
-for(const t of actualTags(r)){const k=recoveredPersonLink(r,t)?.gedcom_id||tagIds.get(tagKey(t))||matchLocalTag(t,new Map((catalogPeople.get(r)||[]).map(x=>[x.key,x.label])))||(catalogPeople.get(r)||[]).find(x=>norm(x.label)===norm(displayTag(t)))?.key;if(k&&t.includes(' - '))addFamily(k,t.split(' - ')[0]);}}
+for(const t of actualTags(r)){const k=recoveredPersonLink(r,t)?.gedcom_id||uniqueLocalName(t,new Map((catalogPeople.get(r)||[]).map(x=>[x.key,x.label])))||(catalogPeople.get(r)||[]).find(x=>norm(x.label)===norm(displayTag(t)))?.key;if(k&&t.includes(' - '))addFamily(k,t.split(' - ')[0]);}}
 function eligiblePeople(f){return [...personLabels.keys()].filter(k=>personInFamily(personFamilies.get(k),f));}
 
-const tagKey=t=>norm(t);
-const nameTokens=v=>new Set(norm(cleanTag(v)).replace(/[^\p{L}\p{N}]+/gu,' ').split(' ').filter(t=>t.length>1&&!/^\d+$/.test(t)));
-function matchLocalTag(t,m){const tokens=nameTokens(t);const scored=[...m].filter(([k])=>/^I\d+$/.test(k)).map(([key,label])=>({key,score:[...nameTokens(label)].filter(v=>tokens.has(v)).length})).sort((a,b)=>b.score-a.score);return scored[0]?.score>=2&&scored[0].score>(scored[1]?.score||0)?scored[0].key:null;}
+// A display-only alias approved by the archive owner; never creates a GEDCOM association.
+function canonicalArchiveName(label){return /^(?:alan|allan) solst(?:ad|ead)$/i.test(label.trim())?'Alan Solstad':label;}
+function exactNameKey(label){return norm(canonicalArchiveName(label));}
+function uniqueLocalName(t,m){const key=exactNameKey(displayTag(t));const hits=[...m].filter(([id,label])=>/^I\d+$/.test(id)&&exactNameKey(label)===key);return hits.length===1?hits[0][0]:null;}
 function idEntries(r){const original=split(fields(r)['Genealogy person ID(s)']).map(t=>{const m=t.match(/^(?:(.*):\s*)?(I\d+)$/i);return m?{id:m[2].toUpperCase(),label:(m[1]||'').trim()}:null;}).filter(Boolean);return mergeCatalogPersonEntries(original,lightroomLinks.get(r.id)||[]);}
 function cleanTag(t){return t.replace(/^[-–—]\s*/,'').replace(/\s+\d{4}\s*(?:[-–—]\s*(?:\d{4}|living)?)?\s*$/i,'').trim();}
 function sourceBirthYear(t){return t.match(/\s+((?:18|19|20)\d{2})(?:\s*[-–—]\s*(?:(?:18|19|20)\d{2}|living)?)?\s*$/i)?.[1]||'';}
-function displayTag(t){const a=cleanTag(t).split(/\s+-\s+/);return a.length===2?a[1]+' '+a[0]:cleanTag(t);}
+function displayTag(t){const a=cleanTag(t).split(/\s+-\s+/);return canonicalArchiveName(a.length===2?a[1]+' '+a[0]:cleanTag(t));}
 function actualTags(r){const tags=nameTags(r).filter(t=>recoveredTags(r).includes(t)||!/(?:unknown|unidentified|photographer|studio|cabinet|gallery)/i.test(t));return tags.filter(t=>{if(!plainPersonTag(t)||t.trim().includes(' '))return true;const k=norm(t);return !tags.some(other=>other!==t&&norm(displayTag(other)).split(/\s+/).includes(k));});}
 function buildPeopleIndex(){
- idNames.clear();tagIds.clear();frequency.clear();catalogPeople.clear();personFamilies.clear();personLabels.clear();familyLabels.clear();
- const possible=new Map();
- for(const r of records){const ids=idEntries(r),tags=actualTags(r);for(const x of ids)if(x.label)idNames.set(x.id,x.label);if(ids.length===1&&tags.length===1&&!familyReferenceTags.has(norm(tags[0]))&&cleanTag(tags[0]).includes(' ')){const k=tagKey(tags[0]);if(!possible.has(k))possible.set(k,new Set());possible.get(k).add(ids[0].id);}}
- for(const [k,ids] of possible)if(ids.size===1)tagIds.set(k,[...ids][0]);
- for(const r of records){const ids=idEntries(r),tags=actualTags(r),m=new Map();for(const x of ids){const label=x.label||idNames.get(x.id)||(ids.length===1&&tags.length===1?displayTag(tags[0]):'');if(label)m.set(x.id,label);}
- for(const t of tags){const direct=recoveredPersonLink(r,t);const k=direct?.gedcom_id||(familyReferenceTags.has(norm(t))?null:tagIds.get(tagKey(t))||matchLocalTag(t,m)),label=k?(idNames.get(k)||m.get(k)||direct?.label||displayTag(t)):displayTag(t);if(k)m.set(k,label);else if(![...m.values()].some(n=>norm(n)===norm(label)))m.set('tag:'+norm(label),label);}
+ idNames.clear();frequency.clear();catalogPeople.clear();personFamilies.clear();personLabels.clear();familyLabels.clear();
+ // Build labels from explicit per-photo GEDCOM associations only.
+ for(const r of records)for(const x of idEntries(r))if(x.label)idNames.set(x.id,x.label);
+ for(const r of records){const ids=idEntries(r),tags=actualTags(r),m=new Map();for(const x of ids){const label=x.label||idNames.get(x.id)||x.id;if(label)m.set(x.id,label);}
+ for(const t of tags){const direct=recoveredPersonLink(r,t);const k=direct?.gedcom_id||(familyReferenceTags.has(norm(t))?null:uniqueLocalName(t,m)),label=k?(idNames.get(k)||m.get(k)||direct?.label||displayTag(t)):displayTag(t);if(k)m.set(k,label);else if(![...m.values()].some(n=>norm(n)===norm(label)))m.set('tag:'+norm(label),label);}
  const list=approvedPhotoPeople([...m].map(([key,label])=>{const tag=tags.find(t=>norm(displayTag(t))===norm(label));return {key,label,birthYear:tag?sourceBirthYear(tag):''};}),annotationIndex.get(r.id)||[]);catalogPeople.set(r,list);for(const x of list)frequency.set(x.key,(frequency.get(x.key)||0)+1);}
  for(const r of records)recordFamilies(r);
 }

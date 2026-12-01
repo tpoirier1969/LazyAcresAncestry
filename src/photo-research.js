@@ -145,3 +145,19 @@ export function matchesFacet(values,selected){return !selected||facetKeys(values
 export function personInFamily(families,selected){
  return !selected||matchesFacet([...(families||[])],selected);
 }
+
+// Recovered user-entered Lightroom face labels have been reconciled against
+// the actual GEDCOM name/date records in Supabase. Preserve original catalog
+// associations, add missing links, and retain a single entry per GEDCOM ID.
+export function mergeCatalogPersonEntries(original, recovered){
+ const entries=new Map();
+ for(const item of original||[])if(/^I\d+$/i.test(item?.id||'')){
+  const id=item.id.toUpperCase();entries.set(id,{id,label:String(item.label||'').trim()});
+ }
+ for(const item of recovered||[]){
+  const id=String(item?.gedcom_id||'').toUpperCase(),label=String(item?.label||'').trim();
+  if(!/^I\d+$/.test(id)||!label)continue;
+  if(!entries.get(id)?.label)entries.set(id,{id,label});
+ }
+ return [...entries.values()];
+}

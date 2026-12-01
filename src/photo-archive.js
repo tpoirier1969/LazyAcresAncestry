@@ -41,8 +41,10 @@ const surnames=r=>[...new Set(people(r).flatMap(k=>[...(personFamilies.get(k)||[
 const isFarmTag=v=>/^(?:the\s+)?farm$/i.test(String(v||'').trim());
 const farmTagged=r=>split(fields(r)['Existing LR keywords']).some(isFarmTag);
 const keywordAliases=new Map([['scrapbook',"Tynne's scrapbook"],["tynne's scrapbook","Tynne's scrapbook"],['mi.','Michigan'],['mich.','Michigan'],['mi','Michigan'],['mich','Michigan']]);
-function keywordLabel(v){const t=String(v||'').trim();const k=norm(t);if(keywordAliases.has(k))return keywordAliases.get(k);return t.replace(/^[a-z]/,c=>c.toUpperCase());}
-function keywordKey(v){return norm(keywordLabel(v)).replace(/[’‘]/g,"'");}
+// Browse equivalent descriptive keywords together without rewriting the original tags.
+function cleanKeyword(v){return String(v||'').normalize('NFKC').replace(/[\u200B\u200C\u200D\u2060\uFEFF]/g,'').replace(/[’‘]/g,"'").replace(/[‐‑‒–—−]/g,'-').replace(/\s+/g,' ').trim();}
+function keywordLabel(v){const t=cleanKeyword(v),k=t.toLowerCase();if(/^a neighbou?r(?:\s+\d+)?$/.test(k))return 'A neighbor';if(keywordAliases.has(k))return keywordAliases.get(k);return t.replace(/^[a-z]/,c=>c.toUpperCase());}
+function keywordKey(v){return cleanKeyword(keywordLabel(v)).toLowerCase();}
 const keywordLabels=new Map(),keywordCounts=new Map();
 function filterableKeywords(r){const personKeys=new Set(split(fields(r)['Person-like tags (not verified)']).map(norm));return [...new Set(split(fields(r)['Existing LR keywords']).filter(t=>!isFarmTag(t)&&!personKeys.has(norm(t))&&!/^[\p{L}'’().-]+(?: [\p{L}'’().-]+)*\s+-\s+[\p{L}]/u.test(t)&&!/^[-\d\s\/.]+["\\]*$/.test(t)&&!/^["\\&]|^(?:back\b|date on back\b|stamped with\b|says\b)/i.test(t)&&t.length<=80).map(keywordKey))];}
 function buildKeywordIndex(){keywordLabels.clear();keywordCounts.clear();for(const r of records){const keys=new Set(filterableKeywords(r));for(const t of split(fields(r)['Existing LR keywords'])){const k=keywordKey(t);if(keys.has(k)&&!keywordLabels.has(k))keywordLabels.set(k,keywordLabel(t));}for(const k of keys)keywordCounts.set(k,(keywordCounts.get(k)||0)+1);}}

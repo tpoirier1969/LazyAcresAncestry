@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {reduceFamilyBlockCrossings,FAMILY_VIEW_SPACING} from '../src/layout-spacing.js';
+import {LAYOUT_GAPS,generationGapForPopulation} from '../src/layout.js';
+const pts=new Map([['a',{x:-4,y:0}],['aSp',{x:-2,y:0}],['b',{x:5,y:0}],['bSp',{x:7,y:0}],['pa',{x:6,y:4}],['pb',{x:-5,y:4}]]);
+const rows=[[{ids:['a','aSp'],pinned:false},{ids:['b','bSp'],pinned:false}]];
+const rel=[{type:'parent',from:'pa',to:'a',familyId:'A'},{type:'parent',from:'pb',to:'b',familyId:'B'}];
+assert.equal(reduceFamilyBlockCrossings(pts,rows,rel),1);
+assert.ok(pts.get('b').x<pts.get('a').x);
+assert.equal(pts.get('aSp').x-pts.get('a').x,2);
+assert.equal(pts.get('bSp').x-pts.get('b').x,2);
+assert.equal(Math.min(...['a','aSp','b','bSp'].map(id=>pts.get(id).x)),-4);
+assert.equal(Math.max(...['a','aSp','b','bSp'].map(id=>pts.get(id).x)),7);
+assert.equal(reduceFamilyBlockCrossings(pts,rows,rel),0);
+assert.ok(FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP>=6.8);
+assert.ok(LAYOUT_GAPS.GENERATION_GAP>=3.45);
+assert.ok(generationGapForPopulation(250)>LAYOUT_GAPS.GENERATION_GAP);
+console.log('Family block crossing reduction, group integrity and increased clearances passed');

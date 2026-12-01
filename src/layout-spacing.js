@@ -1,10 +1,10 @@
 import { tangentPoint } from './geometry.js';
 
 export const FAMILY_VIEW_SPACING = Object.freeze({
-  COUPLE_GAP: 1.58,
-  SIBLING_UNIT_GAP: 2.32,
-  FAMILY_BLOCK_GAP: 4.65,
-  MIN_PERSON_GAP: 1.52,
+  COUPLE_GAP: 1.72,
+  SIBLING_UNIT_GAP: 2.95,
+  FAMILY_BLOCK_GAP: 6.80,
+  MIN_PERSON_GAP: 1.65,
 });
 
 export function spreadFamilyLayout(positions, people, relationships, radius, fullRelationships = relationships) {
@@ -34,6 +34,7 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
   // one wide sibling block with an aunt/uncle family beside it. That prevents
   // collateral family connectors from visually masquerading as extra parents.
   const rows = [...rowIds.entries()].sort((a, b) => Number(a[0]) - Number(b[0]));
+  const orderedBlocks = [];
   rows.forEach(([, ids]) => {
     if (ids.length < 2) return;
     const anchorIds = ids.filter(id => Number.isFinite(byId.get(id)?.directAncestorDepth));
@@ -54,6 +55,7 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
     prioritizeHomeSiblingOrder(components, byId, fullRelationships);
     const blocks = buildOriginBlocks(components);
     if (!blocks.length) return;
+    orderedBlocks.push(blocks.map(block=>({ids:block.components.flatMap(component=>component.members), pinned:block.components.some(component=>component.members.some(id=>Number.isFinite(byId.get(id)?.directAncestorDepth)||byId.get(id)?.role==='root'))})));
 
     const centers = packCenters(blocks, FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP);
     blocks.forEach((block, blockIndex) => {
@@ -78,6 +80,7 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
     }
   });
 
+  reduceFamilyBlockCrossings(planar, orderedBlocks, relationships);
   alignSingleChildHouseholds(planar, relationships, spouseAdjacency);
 
   const out = new Map();
@@ -415,4 +418,53 @@ function average(values) {
 
 function clamp(value, min, max) {
   return Math.max(min, Math.min(max, value));
+}
+
+
+// Adjacent whole-household block swaps reduce inversions between generations.
+// Never separate spouses, sibling blocks, or move the direct-line anchor.
+// A strict improvement is required, preventing oscillation.
+export function reduceFamilyBlockCrossings(planar, rows, relationships, passes=4) {
+  const incident=new Map();
+  for(const link of relationships||[]){
+    if(link.type!=='parent'||!planar.has(link.from)||!planar.has(link.to))continue;
+    const a=planar.get(link.from),b=planar.get(link.to);
+    if(Math.abs(a.y-b.y)<.02)continue;
+    for(const [id,other] of [[link.from,link.to],[link.to,link.from]]){
+      if(!incident.has(id))incident.set(id,[]);
+      incident.get(id).push({other,family:link.familyId||null});
+    }
+  }
+  const edges=block=>block.ids.flatMap(id=>incident.get(id)||[]);
+  let swaps=0;
+  for(let pass=0;pass<passes;pass++){
+    let changed=false;
+    for(const row of pass%2?[...rows].reverse():rows){
+      const pairs=Array.from({length:Math.max(0,row.length-1)},(_,i)=>i);
+      if(pass%2)pairs.reverse();
+      for(const i of pairs){
+        const a=row[i],b=row[i+1];
+        if(a.pinned||b.pinned||!a.ids.length||!b.ids.length)continue;
+        let current=0,reversed=0;
+        for(const e of edges(a))for(const f of edges(b)){
+          if(e.other===f.other||(e.family&&e.family===f.family))continue;
+          const p=planar.get(e.other),q=planar.get(f.other);
+          if(!p||!q||Math.abs(p.y-q.y)>.02)continue;
+          if(p.x>q.x+.01)current++;
+          else if(p.x<q.x-.01)reversed++;
+        }
+        if(current<=reversed)continue;
+        const ax=a.ids.map(id=>planar.get(id).x),bx=b.ids.map(id=>planar.get(id).x);
+        const al=Math.min(...ax),ar=Math.max(...ax),bl=Math.min(...bx),br=Math.max(...bx);
+        if(bl<ar)continue;
+        // Preserve both block widths, internal order, outer bounds and gap.
+        const moveB=al-bl,moveA=br-ar;
+        for(const id of b.ids)planar.get(id).x+=moveB;
+        for(const id of a.ids)planar.get(id).x+=moveA;
+        row[i]=b;row[i+1]=a;swaps++;changed=true;
+      }
+    }
+    if(!changed)break;
+  }
+  return swaps;
 }

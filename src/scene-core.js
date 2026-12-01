@@ -46,8 +46,8 @@ export const SURFACE_LINE_MOVING_MAX_STEPS = 96;
 export const SURFACE_LINE_CULL_MAX_STEPS = 24;
 export const VIEWPORT_CULL_MARGIN_PX = 160;
 
-export const FAMILY_CHILD_STEM_PREFERRED = PLAQUE.height * 1.45;
-export const FAMILY_CHILD_STEM_MIN = PLAQUE.height * 1.05;
+export const FAMILY_CHILD_STEM_PREFERRED = PLAQUE.height * 1.60;
+export const FAMILY_CHILD_STEM_MIN = PLAQUE.height * 1.25;
 export const FAMILY_PARALLEL_GAP = PLAQUE.height * 0.48;
 export const FAMILY_VERTICAL_CLEARANCE = PLAQUE.width * 0.62;
 export const FAMILY_SINGLE_CHILD_SNAP_MAX = PLAQUE.width * 0.52;
@@ -214,24 +214,17 @@ export function planFamilyRoutes(familyGroups, pointForId) {
     || String(a.familyId).localeCompare(String(b.familyId))
   ));
 
-  const planned = [];
-  candidates.forEach(route => {
-    const directSingleChild = shouldSnapSingleChildRoute(route);
-    if (directSingleChild) {
-      const plannedRoute = {
-        ...route,
-        directSingleChild: true,
-        stemLength: route.generationSpan,
-        routeSlot: 0,
-        railY: route.children[0].point.y,
-      };
-      cacheRouteConflictGeometry(plannedRoute);
-      planned.push(plannedRoute);
-      return;
-    }
-
+  // Optimize against all nearby routes, not only the ones placed earlier.
+  // In crowded views perform bounded reverse/forward improvement passes.
+  const chooseRoute = (route, neighbors) => {
     const options = [];
     const sourceXs = familySourceCandidates(route);
+    if (shouldSnapSingleChildRoute(route)) {
+      const direct = {...route,directSingleChild:true,stemLength:route.generationSpan,routeSlot:0,sourceSlot:0,railY:route.children[0].point.y};
+      const cost = familyRouteConflictScore(direct,direct.railY,neighbors);
+      if(cost===0)return cacheRouteConflictGeometry({...direct,cost});
+      options.push({...direct,cost});
+    }
     familyStemCandidates(route.stemRange).forEach((stemLength, stemIndex) => {
       const railY = railYForStem(route, stemLength);
       sourceXs.forEach((sourceX, sourceIndex) => {
@@ -240,35 +233,36 @@ export function planFamilyRoutes(familyGroups, pointForId) {
           source: { ...route.source, x: sourceX },
           minX: Math.min(sourceX, ...route.children.map(entry => entry.point.x)),
           maxX: Math.max(sourceX, ...route.children.map(entry => entry.point.x)),
+          directSingleChild:false,stemLength,railY,routeSlot:stemIndex,sourceSlot:sourceIndex,
         };
-        const collision = familyRouteConflictScore(candidateRoute, railY, planned);
+        const collision = familyRouteConflictScore(candidateRoute, railY, neighbors);
         const stemDeviation = Math.abs(stemLength - route.stemRange.preferred);
         const trunkShift = Math.abs(sourceX - route.source.x);
-        options.push({
-          sourceX,
-          minX: candidateRoute.minX,
-          maxX: candidateRoute.maxX,
-          stemLength,
-          railY,
-          routeSlot: stemIndex,
-          sourceSlot: sourceIndex,
-          cost: collision + stemDeviation * 1.5 + trunkShift * 8,
-        });
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8});
       });
     });
-    options.sort((a, b) => a.cost - b.cost || a.routeSlot - b.routeSlot || a.sourceSlot - b.sourceSlot);
-    const selected = options[0];
-    const plannedRoute = {
-      ...route,
-      source: { ...route.source, x: selected.sourceX },
-      minX: selected.minX,
-      maxX: selected.maxX,
-      directSingleChild: false,
-      ...selected,
-    };
-    cacheRouteConflictGeometry(plannedRoute);
-    planned.push(plannedRoute);
-  });
+    options.sort((a,b)=>a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
+    return cacheRouteConflictGeometry(options[0]);
+  };
+  const planned=[];
+  for(const route of candidates)planned.push(chooseRoute(route,planned));
+  if(planned.length>=8){
+    for(let pass=0;pass<2;pass++){
+      let changed=false;
+      for(let j=0;j<planned.length;j++){
+        const i=pass===0?planned.length-1-j:j, old=planned[i], original=candidates[i];
+        const nearby=planned.filter((r,k)=>k!==i&&routeBoundsOverlap(old.conflictBounds,r.conflictBounds,
+          Math.max(original.generationSpan,FAMILY_TRUNK_SHIFT_MAX)+FAMILY_CONFLICT_BOUNDS_PADDING));
+        if(!nearby.length)continue;
+        const previous=familyRouteConflictScore(old,old.railY,nearby);
+        if(previous<=0)continue;
+        const next=chooseRoute(original,nearby);
+        const nextScore=familyRouteConflictScore(next,next.railY,nearby);
+        if(nextScore+1e-7<previous){planned[i]=next;changed=true;}
+      }
+      if(!changed)break;
+    }
+  }
 
   return planned;
 }

@@ -101,7 +101,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.requestDraw();
 
     if (people.length >= ROUTE_WORKER_THRESHOLD && typeof Worker === 'function') {
-      const worker = new Worker(new URL('./relationship-worker.js', import.meta.url), { type: 'module' });
+      const worker = new Worker(new URL('./relationship-worker.js?appv='+encodeURIComponent(globalThis.__lazyAcresRelease||'unversioned'), import.meta.url), { type: 'module' });
       this.routeWorker = worker;
       worker.onmessage = event => {
         const message = event.data || {};

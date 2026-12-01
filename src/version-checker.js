@@ -1,6 +1,7 @@
 // Check the deployed release marker without using the browser's HTTP cache.
 // The marker must be bumped whenever a new revision is published.
 export function startVersionChecker(currentVersion, { intervalMs = 30000 } = {}) {
+  if (globalThis.__lazyAcresReleaseManaged) return null;
   let reloading = false;
   const attemptKey = 'lazy-acres-ancestry-update-attempt';
   const loadedRevision = new URL(import.meta.url).searchParams.get('appv');
@@ -24,16 +25,7 @@ export function startVersionChecker(currentVersion, { intervalMs = 30000 } = {})
       if (attempted === remoteVersion || loadedRevision === remoteVersion) return;
       sessionStorage.setItem(attemptKey, remoteVersion);
       reloading = true;
-      // Remove stale application assets, including any previously installed
-      // service-worker cache, before reloading with a unique revision URL.
-      if ('serviceWorker' in navigator) {
-        const registrations = await navigator.serviceWorker.getRegistrations();
-        await Promise.allSettled(registrations.map(reg => reg.unregister()));
-      }
-      if ('caches' in window) {
-        const keys = await caches.keys();
-        await Promise.allSettled(keys.map(key => caches.delete(key)));
-      }
+      // Never purge origin-wide caches or unrelated service workers.
       const url = new URL(location.href);
       url.searchParams.set('appv', remoteVersion);
       url.searchParams.delete('refresh');

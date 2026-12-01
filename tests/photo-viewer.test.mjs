@@ -13,9 +13,9 @@ function open(width,height) {
  return {body,img,buttons:body.children[0].children,readout:body.children[0].children.find(x=>x.tag==='span')};
 }
 const a=open(400,300);
-assert.equal(a.img.style.width,'500px');
-assert.equal(a.img.style.height,'375px');
-assert.match(a.readout.textContent,/^125%/);
+assert.equal(a.img.style.width,'295px');
+assert.equal(a.img.style.height,'221px');
+assert.match(a.readout.textContent,/^74%/);
 a.buttons.find(x=>x.textContent==='Fit').onclick();
 assert.match(a.readout.textContent,/^74%/);
 a.buttons.find(x=>x.textContent==='100%').onclick();
@@ -24,5 +24,5 @@ a.buttons.find(x=>x.textContent==='+').onclick();
 assert.equal(a.img.style.width,'500px');
 a.buttons.find(x=>x.textContent==='−').onclick();
 assert.equal(a.img.style.width,'400px');
-assert.equal(open(200,100).img.style.width,'250px');
-console.log('Photo viewer opens at 125%; Fit and manual zoom remain functional');
+assert.equal(open(200,100).img.style.width,'200px');
+console.log('Photo viewer opens fitted to window; manual zoom remains functional');

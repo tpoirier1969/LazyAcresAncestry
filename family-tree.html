@@ -45,7 +45,8 @@
 
   <aside class="person-panel" id="personPanel" aria-live="polite"></aside>
 
-  <script src="config.js"></script>
-  <script type="module" src="src/app.js"></script>
+  <script>
+(function(){const s=document.createElement('script');s.src='./release-bootstrap.js?boot='+Date.now();s.dataset.entry="src/app.js";document.head.append(s);})();
+</script>
 </body>
 </html>

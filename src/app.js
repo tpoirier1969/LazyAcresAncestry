@@ -25,12 +25,16 @@ const profilePhotos = createProfilePhotoController(config, {onCountChange(person
   if(selectedPerson?.id===person.id){const btn=details.querySelector('#galleryBtn');if(btn)btn.textContent=`Photos (${count})`;}
 },onChange(person) {
   scene.requestDraw();
+  updateMissingPortraitButton();
   if (selectedPerson?.id === person.id && details.querySelector('.person-heading')) {
     const old = details.querySelector('.person-profile');
     if (old) { old.outerHTML = renderProfileImage(person); document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person)); }
   }
 }});
 
+let missingPortraitButton = null;
+let lastMissingPortraitId = null;
+let portraitQueueReady = false;
 let family = { people: [], relationships: [] };
 let byId = new Map();
 let homePerson = null;
@@ -71,7 +75,7 @@ async function boot() {
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   scene.setFamily(family.people, family.relationships, target?.id);
   source.textContent = family.source;
-  void profilePhotos.initialize(family.people).catch(error => console.warn('Archive profile photos unavailable',error));
+  void profilePhotos.initialize(family.people).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
@@ -101,7 +105,29 @@ function renderSearchResults(value) {
   }));
 }
 
+function missingPortraitPeople() {
+  return alphabeticalPeople.filter(p => p.photoCount > 0 && !p.photo);
+}
+function updateMissingPortraitButton() {
+  if (!missingPortraitButton) return;
+  const count=missingPortraitPeople().length;
+  missingPortraitButton.textContent=portraitQueueReady ? 'Missing portraits ('+count+')' : 'Missing portraits (…)';
+  missingPortraitButton.disabled=!portraitQueueReady || !count;
+}
 function wireNavigation() {
+  missingPortraitButton=document.createElement('button');
+  missingPortraitButton.type='button';
+  missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
+  homePersonBtn.insertAdjacentElement('afterend',missingPortraitButton);
+  missingPortraitButton.addEventListener('click',()=>{
+    const queue=missingPortraitPeople();
+    if(!queue.length)return;
+    const last=alphabeticalPeople.findIndex(p=>p.id===lastMissingPortraitId);
+    const next=queue.find(p=>alphabeticalPeople.indexOf(p)>last)||queue[0];
+    lastMissingPortraitId=next.id;
+    selectPerson(next.id,{zoomToPerson:true});
+  });
+  updateMissingPortraitButton();
   homePersonBtn.addEventListener('click', goHome);
   rail.addEventListener('click', event => {
     const button = event.target.closest('button[data-action]');

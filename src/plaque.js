@@ -51,9 +51,9 @@ export function plaqueTexture(person, size = 520) {
     ctx.save();
     ctx.font = 'bold ' + Math.round(size * .105) + 'px Georgia, serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.lineWidth = size * .012; ctx.strokeStyle = '#f3dfae';
+    ctx.lineWidth = size * .016; ctx.strokeStyle = '#17100a';
     ctx.strokeText(String(person.photoCount), x, y);
-    ctx.fillStyle = '#543519'; ctx.fillText(String(person.photoCount), x, y);
+    ctx.fillStyle = '#ffd45c'; ctx.fillText(String(person.photoCount), x, y);
     ctx.restore();
   }
   CACHE.set(key, canvas);

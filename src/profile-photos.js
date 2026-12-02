@@ -63,6 +63,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    const promise=rpc('person_photo_grid',{p_gedcom_id:id}).then(rows=>{
     if(!Array.isArray(rows))throw Error('Invalid photo gallery response');
     counts.set(id,rows.length);
+    person.photoCount=rows.length;
     onCountChange(person,rows.length);
     return rows;
    }).finally(()=>pending.delete(id));
@@ -86,6 +87,11 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  async function initialize(list){
   for(const p of list){const id=normalizedGedcomId(p.id);people.set(id,p);fallbacks.set(id,p.photo);}
   if(!initPromise)initPromise=(async()=>{
+   try {
+    const totals=await rpc('person_photo_counts');
+    for(const row of totals||[]){const id=normalizedGedcomId(row.gedcom_id),p=people.get(id),count=Number(row.photo_count);counts.set(id,count);if(p)p.photoCount=count;}
+    onChange({});
+   }catch(e){console.warn('Archive photo counts unavailable',e);}
    const rows=await rpc('profile_photo_index');for(const row of rows||[])profiles.set(row.gedcom_id,row);
    const selected=[...profiles.values()].filter(row=>people.has(row.gedcom_id));let cursor=0;
    await Promise.all(Array.from({length:Math.min(4,selected.length)},async()=>{while(cursor<selected.length){const row=selected[cursor++];try{await apply(people.get(row.gedcom_id),row);}catch(e){console.warn('Portrait unavailable',row.gedcom_id,e);}}}));

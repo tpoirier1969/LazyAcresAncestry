@@ -21,6 +21,7 @@ const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
 const NOTE_AUTHOR_KEY = 'lazy_acres_ancestry_note_author';
 const profilePhotos = createProfilePhotoController(config, {onCountChange(person,count) {
+  scene.requestDraw();
   if(selectedPerson?.id===person.id){const btn=details.querySelector('#galleryBtn');if(btn)btn.textContent=`Photos (${count})`;}
 },onChange(person) {
   scene.requestDraw();

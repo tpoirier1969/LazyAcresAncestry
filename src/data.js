@@ -1,3 +1,4 @@
+import { reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
@@ -59,7 +60,7 @@ export async function prefetchFamilyData() {
 
 export async function loadFamily() {
   const text = await familySource();
-  const parsed = parseGedcomFamilies(text);
+  const parsed = parseGedcomFamilies(reconcileGedcom(text));
   const graphErrors = validateGedcomFamilyGraph(parsed);
   if (graphErrors.length) throw new Error(`Source GEDCOM family graph has ${graphErrors.length} structural errors`);
 

@@ -67,6 +67,11 @@ export async function loadFamily() {
   if (!family.people.length || family.metadata?.expectedPeople !== family.people.length) {
     throw new Error(`GEDCOM produced an invalid population (${family.people.length} people)`);
   }
+  // User-confirmed display correction; preserve archival GEDCOM name and stable identity.
+  const frankJr = family.people.find(person => person.id === 'I40538616079');
+  if (frankJr && parsed.relationships.some(link => link.from === 'I40538616080' && link.to === frankJr.id && link.type !== 'spouse')) {
+    frankJr.name = 'Frank Maki Jr.';
+  }
   attachPortraits(family);
   return family;
 }

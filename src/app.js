@@ -118,7 +118,8 @@ function wireNavigation() {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
   missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
-  homePersonBtn.insertAdjacentElement('afterend',missingPortraitButton);
+  missingPortraitButton.style.cssText='position:fixed;top:188px;left:84px;z-index:1000;padding:8px 12px;background:#ead4a0;color:#382711;border:1px solid #a58b5d;box-shadow:0 2px 6px #0002;font:inherit;cursor:pointer;';
+  document.body.append(missingPortraitButton);
   missingPortraitButton.addEventListener('click',()=>{
     const queue=missingPortraitPeople();
     if(!queue.length)return;

@@ -26,6 +26,7 @@ export function plaqueTexture(person, size = 520) {
   const key = [
     person.id,
     person.photo || '',
+    person.photoCount || 0,
     person.name || '',
     person.sex || 'U',
     person.birth?.date || '',
@@ -45,6 +46,16 @@ export function plaqueTexture(person, size = 520) {
   drawWoodPlaque(ctx, canvas.width, artwork.baseHeight, metal);
   drawText(ctx, canvas.width, artwork.baseHeight, person, metal);
   ctx.restore();
+  if (person.photoCount > 0) {
+    const x = size * .79, y = artwork.barTop - size * .085;
+    ctx.save();
+    ctx.font = 'bold ' + Math.round(size * .105) + 'px Georgia, serif';
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.lineWidth = size * .012; ctx.strokeStyle = '#f3dfae';
+    ctx.strokeText(String(person.photoCount), x, y);
+    ctx.fillStyle = '#543519'; ctx.fillText(String(person.photoCount), x, y);
+    ctx.restore();
+  }
   CACHE.set(key, canvas);
   return canvas;
 }

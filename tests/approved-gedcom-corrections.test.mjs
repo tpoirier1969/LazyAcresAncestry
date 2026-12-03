@@ -154,4 +154,20 @@ const johan=after.individuals.get('I40538615594');
 assert.equal(johan.death.date,'10 APR 1816');
 assert.ok(johan.rawLines.join('\n').includes('1 BURI\n2 DATE 21 APR 1816\n'));
 assert.ok(johan.citations.some(c=>c.context==='deat'&&c.page.includes('/174.htm')));
+assert.equal(simon.death.date,'14 NOV 1888');
+assert.ok(simon.rawLines.some(x=>x.includes('register gives 13 November')));
+assert.ok(simon.citations.some(c=>c.sourceId==='S_LAA_STURGIS_ADVERTISER_DEATH_1888'&&c.context==='deat'));
+const larsTakalo=after.individuals.get('I40538616876');
+assert.equal(larsTakalo.death.date,'1800');
+assert.deepEqual(larsTakalo.fams,before.individuals.get(larsTakalo.id).fams);
+assert.ok(larsTakalo.citations.some(c=>c.context==='deat'&&c.page.includes('/123.htm')));
+for (const [id,death,burial,page] of [
+ [rantaWife,'22 MAR 1817','7 APR 1817','174'],
+ ['I_LAA_ELIAS_RANTA_EILOLA_17840922','6 NOV 1813','28 NOV 1813','173']
+]) {
+ const person=after.individuals.get(id);
+ assert.equal(person.death.date,death);
+ assert.ok(person.rawLines.join('\n').includes('1 BURI\n2 DATE '+burial+'\n'));
+ for (const context of ['deat','buri']) assert.ok(person.citations.some(c=>c.context===context&&c.page.includes('/'+page+'.htm')));
+}
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

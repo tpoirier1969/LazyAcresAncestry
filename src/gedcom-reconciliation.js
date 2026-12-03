@@ -4,7 +4,9 @@ export const approvedMerges = [
  {keep:'I40538616650',remove:'I352006082085',reason:'Henrich Heikki Nevanpera: identical parents and birth; retain death record'}
 ];
 export function reconcileGedcom(text, merges=approvedMerges) {
- const newline=text.includes('\r\n')?'\r\n':'\n';
+ // Normalize only the derived tree: archival GEDCOM contains mixed newline styles.
+ const newline='\n';
+ text=text.replace(/\r\n/g,newline);
  let blocks=text.split(/\r?\n(?=0 )/);
  for(const {keep,remove} of merges){
   const a=blocks.findIndex(b=>b.startsWith('0 @'+keep+'@ INDI')),b=blocks.findIndex(b=>b.startsWith('0 @'+remove+'@ INDI'));

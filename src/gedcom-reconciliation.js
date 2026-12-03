@@ -45,6 +45,68 @@ export const approvedRecordCorrections = [
         "1 BURI\n2 DATE 17 NOV 1888\n2 PLAC Bear Butte Cemetery, Sturgis, Meade County, South Dakota, USA\n2 NOTE City of Sturgis burial activity report, page 46, section 2, lot 12.\n2 SOUR City of Sturgis, Bear Butte Cemetery Burial Activity Report through 20 May 2017\n3 PAGE https://www.sturgis-sd.gov/media/Uploads/pages%20images/8009/70059.pdf"
       ]
     ]
+  },
+  {
+    "id": "I350048194056",
+    "changes": [
+      [
+        "1 BURI\n2 PLAC Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 DATA\n4 WWW https://www.findagrave.com/memorial/221005258/matti-kauppila\n3 _APID 1,60525::190599887",
+        "1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 DATA\n4 WWW https://www.findagrave.com/memorial/221005258/matti-kauppila\n3 _APID 1,60525::190599887\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Matti (Matt), 1881–1945; lot-block-space 151-81-2; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "I350048194202",
+    "changes": [
+      [
+        "1 BURI\n2 PLAC Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 _APID 1,60525::190600672",
+        "1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 _APID 1,60525::190600672\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Impi, 1907–1942; lot-block-space 151-81-1; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ],
+      [
+        "1 BIRT\n2 DATE 8 Jun 1907\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR @S_435225273@\n3 _APID 1,60872::1973283\n1 RESI",
+        "1 RESI"
+      ]
+    ]
+  },
+  {
+    "id": "I350048194227",
+    "changes": [
+      [
+        "1 BURI\n2 DATE 20 Nov 2004\n2 PLAC Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_435257547@\n3 PAGE Mining Journal; Publication Date: 19/ Nov/ 2004; Publication Place: Marquette, Michigan, USA; URL: http://www.miningjournal.net/obit/story/1118202004_obt01-o1118.asp\n3 _APID 1,7545::5614399\n2 SOUR @S1343924937@\n3 _APID 1,60525::190599510",
+        "1 BURI\n2 DATE 20 Nov 2004\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_435257547@\n3 PAGE Mining Journal; Publication Date: 19/ Nov/ 2004; Publication Place: Marquette, Michigan, USA; URL: http://www.miningjournal.net/obit/story/1118202004_obt01-o1118.asp\n3 _APID 1,7545::5614399\n2 SOUR @S1343924937@\n3 _APID 1,60525::190599510\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Ensio O., 1910–2004; lot-block-space 151-81-4; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "I350048188020",
+    "changes": [
+      [
+        "1 BURI\n2 PLAC Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_427827991@\n3 _APID 1,60525::69811132",
+        "1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_427827991@\n3 _APID 1,60525::69811132\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Lempi Elida Hakala, 1906–1959, age 52; lot-block-space S1/2 78-74(2); https://ishpemingcity.org/wp-content/uploads/2023/09/H-Ishpeming-Burials.pdf"
+      ],
+      [
+        "1 BIRT\n2 DATE 17 Jun 1907\n2 PLAC Ishpeming, Marquette, Michigan, USA",
+        "1 BIRT\n2 DATE 17 Jun 1907\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 NOTE Birth year unresolved: municipal cemetery index lists 1906, but age 52 at death on 11 September 1959 is consistent with June 1907. Sister Impi's recorded birth is 8 June 1907; twin status remains unproven.\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Lempi Elida Hakala; birth year 1906; age 52 at death; conflicting evidence; https://ishpemingcity.org/wp-content/uploads/2023/09/H-Ishpeming-Burials.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "I350048194135",
+    "changes": [
+      [
+        "1 DEAT\n2 DATE 27 Sep 1973\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR @S_427827957@\n3 _APID 1,3171::1688475\n2 SOUR @S_427827933@\n3 PAGE Number: 366-68-3490; Issue State: Michigan; Issue Date: 1973\n3 _APID 1,3693::32401172",
+        "1 DEAT\n2 DATE 27 Sep 1973\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR @S_427827957@\n3 _APID 1,3171::1688475\n2 SOUR @S_427827933@\n3 PAGE Number: 366-68-3490; Issue State: Michigan; Issue Date: 1973\n3 _APID 1,3693::32401172\n1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Minna, 1883–1973; lot-block-space 151-81-3; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ]
+    ]
+  },
+  {
+    "id": "I350050326795",
+    "changes": [
+      [
+        "1 DEAT\n2 DATE 27 Oct 2009\n2 PLAC Ishpeming, Marquette, Michigan, USA",
+        "1 DEAT\n2 DATE 27 Oct 2009\n2 PLAC Ishpeming, Marquette, Michigan, USA\n1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Laura E., 1918–2009; lot-block-space 151-81-5; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ]
+    ]
   }
 ];
 function applyRecordCorrections(blocks,newline) {
@@ -60,6 +122,12 @@ function applyRecordCorrections(blocks,newline) {
     block=block.replace(source,replacement);
   }
   blocks[i]=block;
+ }
+ const cemeterySource = '0 @S_LAA_ISHPEMING_CEMETERY_2025@ SOUR';
+ if (!blocks.some(block => block.startsWith(cemeterySource))) {
+  const trailer = blocks.findIndex(block => block.startsWith('0 TRLR'));
+  if (trailer < 0) throw Error('Missing GEDCOM trailer');
+  blocks.splice(trailer, 0, [cemeterySource, '1 TITL City of Ishpeming cemetery burial index (H and K)', '1 AUTH City of Ishpeming', '1 PUBL Municipal cemetery burial records'].join(newline));
  }
  return blocks;
 }

@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { parseGedcomFamilies } from '../src/gedcom-family-parser.js';
+import { approvedMerges } from '../src/gedcom-reconciliation.js';
 import { loadFamily } from '../src/data.js';
 
 const path = fs.readdirSync(new URL('../', import.meta.url)).find(p => p.endsWith('.ged'));
@@ -11,42 +12,101 @@ for (const line of source.split(/\r?\n/)) {
   const header = line.match(/^0 @([^@]+)@ (INDI|FAM)\s*$/);
   if (header) {
     current = null;
-    if (header[2] === 'INDI') rawPeople.add(header[1]);
-    else { current = {parents: [], children: []}; rawFamilies.set(header[1], current); }
+    if (header[2] === 'INDI') {
+      assert.ok(!rawPeople.has(header[1]), 'duplicate person ID in archival source');
+      rawPeople.add(header[1]);
+    } else {
+      assert.ok(!rawFamilies.has(header[1]), 'duplicate family ID in archival source');
+      current = { husb: null, wife: null, children: [] };
+      rawFamilies.set(header[1], current);
+    }
   } else if (/^0 /.test(line)) current = null;
   else if (current) {
-    const m = line.match(/^1 (HUSB|WIFE|CHIL) @([^@]+)@\s*$/);
-    if (m) current[m[1] === 'CHIL' ? 'children' : 'parents'].push(m[2]);
+    const member = line.match(/^1 (HUSB|WIFE|CHIL) @([^@]+)@\s*$/);
+    if (member?.[1] === 'CHIL') current.children.push(member[2]);
+    else if (member) current[member[1].toLowerCase()] = member[2];
   }
 }
-globalThis.document = {baseURI: 'https://example.invalid/'};
-globalThis.fetch = async () => ({ok:true,text:async()=>source});
+
+const aliases = new Map(approvedMerges.map(({ remove, keep }) => [remove, keep]));
+assert.equal(aliases.size, approvedMerges.length, 'an archival ID has multiple approved mappings');
+for (const [remove, keep] of aliases) {
+  assert.ok(rawPeople.has(remove) && rawPeople.has(keep), 'approved mapping must connect source IDs');
+}
+function canonicalId(id) {
+  const seen = new Set();
+  while (aliases.has(id)) {
+    assert.ok(!seen.has(id), 'approved mappings must not contain a cycle');
+    seen.add(id);
+    id = aliases.get(id);
+  }
+  return id;
+}
+
+function relationshipKey(type, familyId, from, to) {
+  const endpoints = type === 'spouse' ? [from, to].sort() : [from, to];
+  return JSON.stringify([type, familyId, ...endpoints]);
+}
+
+function assertSameSet(actual, expected, label) {
+  const missing = [...expected].filter(value => !actual.has(value));
+  const extra = [...actual].filter(value => !expected.has(value));
+  assert.deepEqual({ missing, extra }, { missing: [], extra: [] }, label);
+}
+
 const parsed = parseGedcomFamilies(source);
+assert.equal(parsed.warnings.length, 0, 'archival parser emitted warnings');
+for (const [id, person] of parsed.individuals) {
+  for (const { familyId } of person.famc) {
+    assert.ok(rawFamilies.get(familyId)?.children.includes(id), 'archival child reference is not reciprocal');
+  }
+  for (const familyId of person.fams) {
+    const family = rawFamilies.get(familyId);
+    assert.ok(family && [family.husb, family.wife].includes(id), 'archival spouse reference is not reciprocal');
+  }
+}
+
+globalThis.document = { baseURI: 'https://example.invalid/' };
+globalThis.fetch = async () => ({ ok: true, text: async () => source });
 const tree = await loadFamily();
-const ids = new Set(tree.people.map(p=>p.id));
-const familyIds = new Set(tree.families.map(f=>f.id));
-const edges = new Set(tree.relationships.map(r=>[r.type==='spouse'?'spouse':'parent',r.familyId,r.from,r.to].join('|')));
-const missingEdges = [];
-let expectedParents=0, expectedSpouses=0;
-for (const [id,f] of rawFamilies) {
-  for (const p of f.parents) for (const c of f.children) {
-    expectedParents++;
-    if (!edges.has(['parent',id,p,c].join('|'))) missingEdges.push([id,p,c]);
-  }
-  if(f.parents.length===2) {
-    expectedSpouses++;
-    if(!edges.has(['spouse',id,...f.parents].join('|')) && !edges.has(['spouse',id,...f.parents.slice().reverse()].join('|'))) missingEdges.push([id,...f.parents]);
-  }
+const people = new Set(tree.people.map(person => person.id));
+const families = new Map(tree.families.map(family => [family.id, family]));
+assert.equal(people.size, tree.people.length, 'duplicate person ID in app');
+assert.equal(families.size, tree.families.length, 'duplicate family ID in app');
+assertSameSet(people, new Set([...rawPeople].map(canonicalId)), 'app people differ from mapped source IDs');
+assertSameSet(new Set(families.keys()), new Set(rawFamilies.keys()), 'app families differ from source IDs');
+
+const expectedEdges = new Set();
+const affectedEdges = new Set();
+function expectEdge(type, familyId, from, to) {
+  const key = relationshipKey(type, familyId, canonicalId(from), canonicalId(to));
+  expectedEdges.add(key);
+  if (aliases.has(from) || aliases.has(to)) affectedEdges.add(key);
 }
-const reciprocal = [];
-for(const [id,p] of parsed.individuals) {
-  for(const f of p.famc) if(!rawFamilies.get(f.familyId)?.children.includes(id)) reciprocal.push(['FAMC',id,f.familyId]);
-  for(const f of p.fams) if(!rawFamilies.get(f)?.parents.includes(id)) reciprocal.push(['FAMS',id,f]);
+for (const [id, raw] of rawFamilies) {
+  const family = families.get(id);
+  assert.equal(family.husb, canonicalId(raw.husb), 'husband role changed in ' + id);
+  assert.equal(family.wife, canonicalId(raw.wife), 'wife role changed in ' + id);
+  const children = new Set(family.children);
+  assert.equal(children.size, family.children.length, 'duplicate child in app family ' + id);
+  assertSameSet(children, new Set(raw.children.map(canonicalId)), 'children changed in ' + id);
+  for (const parent of [raw.husb, raw.wife].filter(Boolean)) {
+    for (const child of raw.children) expectEdge('parent', id, parent, child);
+  }
+  if (raw.husb && raw.wife) expectEdge('spouse', id, raw.husb, raw.wife);
 }
-const missingPeople=[...rawPeople].filter(id=>!ids.has(id));
-const missingFamilies=[...rawFamilies.keys()].filter(id=>!familyIds.has(id));
-const extraPeople=[...ids].filter(id=>!rawPeople.has(id));
-const report={rawPeople:rawPeople.size,treePeople:tree.people.length,uniqueTreePeople:ids.size,rawFamilies:rawFamilies.size,treeFamilies:tree.families.length,expectedParents,expectedSpouses,treeRelationships:tree.relationships.length,missingPeople,extraPeople,missingFamilies,missingEdges,reciprocalCount:reciprocal.length,reciprocalSample:reciprocal.slice(0,30),parserWarningCount:parsed.warnings.length};
-console.log('GEDCOM_RECONCILIATION '+JSON.stringify(report));
-assert.equal(missingPeople.length+extraPeople.length+missingFamilies.length+missingEdges.length,0);
-assert.equal(ids.size,tree.people.length);
+
+const edges = new Set(tree.relationships.map(({ type, familyId, from, to }) => {
+  assert.ok(['spouse', 'parent', 'alternate-parent'].includes(type), 'unexpected app relationship type');
+  return relationshipKey(type === 'spouse' ? type : 'parent', familyId, from, to);
+}));
+assert.equal(edges.size, tree.relationships.length, 'duplicate app relationship');
+assertSameSet(edges, expectedEdges, 'app relationships differ from mapped source relationships');
+console.log('GEDCOM_RECONCILIATION ' + JSON.stringify({
+  rawPeople: rawPeople.size,
+  treePeople: people.size,
+  families: families.size,
+  relationships: edges.size,
+  approvedAliases: aliases.size,
+  preservedAliasAffectedRelationships: affectedEdges.size,
+}));

@@ -54,6 +54,10 @@ export const approvedRecordCorrections = [
       [
         "1 BURI\n2 PLAC Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 DATA\n4 WWW https://www.findagrave.com/memorial/221005258/matti-kauppila\n3 _APID 1,60525::190599887",
         "1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S1343924937@\n3 DATA\n4 WWW https://www.findagrave.com/memorial/221005258/matti-kauppila\n3 _APID 1,60525::190599887\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Matti (Matt), 1881–1945; lot-block-space 151-81-2; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
+      ],
+      [
+        "1 FAMC @F1685@\n1 FAMS @F1476@",
+        "1 FAMC @F1685@\n1 NOTE Parentage unverified: recorded father Eskil Johansson was 13 at Matti's recorded birth, and F1685 marriage is dated 26 Aug 1887, six years afterward. Mother and possible stepfather relationship require original birth or marriage records. No parental or descendant link removed without proof.\n1 FAMS @F1476@"
       ]
     ]
   },
@@ -324,6 +328,55 @@ export const approvedRecordCorrections = [
       [
         "2 DATE 13 NOV 1808",
         "2 DATE BET 13 OCT 1808 AND 13 NOV 1808\n2 NOTE Death month disputed: communion register transcription gives 13 Oct; two probate entries dated 12 Apr 1809 and 16 Apr 1811 both give 13 Nov. Original death register needed.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n2 SOUR Ilpo Kojola, Salo probate inventory index\n3 PAGE Salo 161 p. 314 and Ecll:1 p. 369; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_k.pdf#page=29"
+      ]
+    ]
+  },
+  {
+    "id": "I40538615802",
+    "changes": [
+      [
+        "1 FAMC @F2445@\n1 FAMC @F864@",
+        "1 FAMC @F864@\n2 PEDI birth\n1 FAMC @F2445@\n2 PEDI step\n1 NOTE Biological mother Elisabet Henriksdotter Yliojala: her probate inventory dated 14 Jan 1847 names husband Philip Johansson Kauppila and surviving sons Henrik and Johan. Anna Brita was recorded as stepmother; retain both family relationships. https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=7"
+      ],
+      [
+        "2 DATE 16 DEC 1892\n2 PLAC Merijarvi, Oulun lääni, Suomi",
+        "2 DATE BET 15 DEC 1892 AND 16 DEC 1892\n2 PLAC Merijarvi, Oulun lääni, Suomi\n2 NOTE Archived date 16 Dec; probate index gives 15 Dec. Original death register needed.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:10 no. 354, pp. 360–361; inventory 15 Mar 1893; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "I40538616994",
+    "changes": [
+      [
+        "2 DATE 28 March 1846\n2 PLAC Merijärvi, Finlande",
+        "2 DATE BET 28 MAR 1846 AND 30 APR 1846\n2 PLAC Merijärvi, Finlande\n2 NOTE Archived date 28 Mar; probate index gives Apr 1846 without day. Original death register needed.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:6 no. 227; inventory 14 Jan 1847; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "F2445",
+    "changes": [
+      [
+        "2 DATE 7 March 1838\n2 PLAC Merijärvi, Oulu, Finland",
+        "2 PLAC Merijärvi, Oulu, Finland\n2 NOTE Archived marriage date 7 Mar 1838 is inconsistent with first wife's recorded 1846 death and Anna Brita's recorded 1825 birth (age 12). Exact marriage date unverified; retain marriage and descendants. https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=7"
+      ]
+    ]
+  },
+  {
+    "id": "I40538614994",
+    "changes": [
+      [
+        "2 DATE 10 MAY 1897\n2 PLAC Merijarvi, Oulu, Finland",
+        "2 DATE 10 MAY 1897\n2 PLAC Merijarvi, Oulu, Finland\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:10 no. 1268 p. 1271; inventory 2 Jul 1897; wife Maria Liisa Johansdotter and son Väinö Johan; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=8"
+      ]
+    ]
+  },
+  {
+    "id": "I40538614995",
+    "changes": [
+      [
+        "2 DATE 26 Feb 1914\n2 PLAC Negaunee, Marquette, Michigan, USA",
+        "2 DATE 26 Feb 1914\n2 PLAC Negaunee, Marquette, Michigan, USA\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:12 no. 645; inventory 18 May 1914; names mother Maria Johansdotter Kauppila; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf#page=8\n2 NOTE Finnish probate locality is Merijärvi, not necessarily place of death; Michigan death certificate citation retained. Both birth dates and birthplaces remain unresolved."
       ]
     ]
   }

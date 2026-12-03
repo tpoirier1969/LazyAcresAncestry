@@ -23,10 +23,13 @@ const rantaChildren=new Map([
  ['I_LAA_THOMAS_RANTA_EILOLA_17960128','28 JAN 1796'],
  ['I_LAA_MATTS_RANTA_EILOLA_18011120','20 NOV 1801'],
 ]);
+const eliasFamily='F_LAA_ELIAS_RANTA_EILOLA_MIKKOLA';
+const eliasWife='I_LAA_LISA_THOMASDOTTER_MIKKOLA_17850522';
+const eliasChildren=new Map([["I_LAA_CARIN_ELIASDOTTER_RANTA_18060914", "14 SEP 1806", "60"], ["I_LAA_ELISABETH_ELIASDOTTER_RANTA_18081028", "28 OCT 1808", "64"], ["I_LAA_ANNA_CHRISTINA_ELIASDOTTER_RANTA_18110213", "13 FEB 1811", "67"], ["I_LAA_MARIA_BRITA_ELIASDOTTER_RANTA_18130414", "14 APR 1813", "71"]].map(([id,date,scan])=>[id,{date,scan}]));
 const uniqueSorted=xs=>[...new Set(xs)].sort();
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,[...rantaChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila)),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily)),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
@@ -169,5 +172,18 @@ for (const [id,death,burial,page] of [
  assert.equal(person.death.date,death);
  assert.ok(person.rawLines.join('\n').includes('1 BURI\n2 DATE '+burial+'\n'));
  for (const context of ['deat','buri']) assert.ok(person.citations.some(c=>c.context===context&&c.page.includes('/'+page+'.htm')));
+}
+const eliasHouse=after.families.get(eliasFamily);
+assert.deepEqual(shape(eliasHouse),shape({husb:'I_LAA_ELIAS_RANTA_EILOLA_17840922',wife:eliasWife,children:[...eliasChildren.keys()]}));
+assert.equal(eliasHouse.marriage.date,'20 DEC 1805');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get(eliasHouse.husb)),ranta);
+assert.ok(after.individuals.get(eliasHouse.husb).fams.includes(eliasFamily));
+assert.ok(after.individuals.get(eliasWife).fams.includes(eliasFamily));
+assert.equal(after.individuals.get(eliasWife).birth.date,'22 MAY 1785');
+for(const [id,{date,scan}] of eliasChildren){
+ const child=after.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(child),eliasFamily);
+ assert.equal(child.birth.date,date);
+ assert.ok(child.citations.some(c=>c.context==='birt'&&c.page.includes('/'+scan+'.htm')));
 }
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

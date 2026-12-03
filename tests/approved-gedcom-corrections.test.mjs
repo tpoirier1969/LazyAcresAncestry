@@ -29,10 +29,11 @@ const eliasChildren=new Map([["I_LAA_CARIN_ELIASDOTTER_RANTA_18060914", "14 SEP 
 const kemiMother='I_LAA_SUSANNA_MATTSDOTTER_KIVINIEMI_1826';
 const kemiBrother='I_LAA_JUHAN_ADOLF_KIVINIEMI_18640624';
 const kemiFamilies=['F_LAA_SUSANNA_KIVINIEMI_MATTI','F_LAA_SUSANNA_KIVINIEMI_JOHAN'];
+const moliis='I_LAA_CARL_ABRAHAM_NILSSON_MOLIIS_17990418', moliisFamily='F_LAA_CARL_MOLIIS_LISA_MIKKOLA';
 const uniqueSorted=xs=>[...new Set(xs)].sort();
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies)),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily)),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
@@ -223,4 +224,10 @@ assert.equal(after.individuals.get(kemiBrother).birth.date,'24 JUN 1864');
 assert.ok(after.individuals.get(kemiBrother).rawLines.join('\n').includes('1 BAPM\n2 DATE 3 JUL 1864'));
 assert.equal(after.individuals.get(kemiMother).birth.date,'1 NOV 1826');
 assert.ok(after.individuals.get(kemiMother).fams.every(id=>kemiFamilies.includes(id)));
+const laterLisa=after.families.get(moliisFamily);
+assert.deepEqual(shape(laterLisa),shape({husb:moliis,wife:eliasWife,children:[]}));
+assert.equal(laterLisa.marriage.date,'9 JUL 1817');
+assert.deepEqual(uniqueSorted(after.individuals.get(eliasWife).fams),[eliasFamily,moliisFamily].sort());
+assert.equal(after.individuals.get(moliis).birth.date,'18 APR 1799');
+assert.ok(after.individuals.get(moliis).rawLines.some(l=>l.includes('18 April 1800')));
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

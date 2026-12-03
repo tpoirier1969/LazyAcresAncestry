@@ -127,4 +127,31 @@ assert.equal(simon.rawLines.filter(x=>x==='1 BAPM').length,1);
 assert.ok(simon.rawLines.includes('1 PROP Black Hills Meridian homestead claim'));
 assert.equal(simon.citations.filter(c=>c.sourceId==='S_LAA_STURGIS_ADVERTISER_HOMESTEAD_1888'&&c.context==='prop').length,2);
 assert.deepEqual(after.warnings,[]);
+// The same unrelated Hoboken household was attached to two different relatives.
+for (const [id,apid] of [['I40538615166','1,7602::65767041'],['I40538615167','1,7602::65767038']]) {
+ const prior=before.individuals.get(id), current=after.individuals.get(id);
+ assert.ok(prior.citations.some(c=>c.apids.includes(apid)));
+ assert.deepEqual(current.citations,prior.citations.filter(c=>!c.apids.includes(apid)));
+ assert.deepEqual(current.names,prior.names);
+ assert.deepEqual(current.birth,prior.birth);
+ assert.deepEqual(current.famc,prior.famc);
+ assert.deepEqual(current.fams,prior.fams);
+ const lines=current.rawLines.join('\n');
+ assert.ok(!lines.includes('1 RESI\n2 DATE 1900\n2 PLAC Hoboken'));
+ assert.ok(!lines.includes('1 EVEN\n2 TYPE Arrival\n2 DATE 1885'));
+ assert.ok(lines.includes('1 NOTE Misattributed census removed'));
+}
+const simonFather=after.individuals.get('I40538615554');
+assert.equal(simonFather.death.date,'14 JUN 1866');
+assert.equal(simonFather.rawLines.filter(x=>x==='1 DEAT').length,1);
+assert.ok(simonFather.citations.some(c=>c.sourceId==='S_LAA_SIIKAJOKI_PROBATE_1866_448'&&c.context==='deat'));
+const philip=after.individuals.get('I40538615796');
+assert.equal(philip.birth.date,'23 APR 1807');
+assert.equal(primaryFamilyOfOrigin(philip),'F795');
+assert.ok(philip.citations.some(c=>c.context==='birt'&&c.page.includes('/61.htm')));
+assert.ok(!philip.rawLines.some(l=>l.includes('pending birth-register comparison')));
+const johan=after.individuals.get('I40538615594');
+assert.equal(johan.death.date,'10 APR 1816');
+assert.ok(johan.rawLines.join('\n').includes('1 BURI\n2 DATE 21 APR 1816\n'));
+assert.ok(johan.citations.some(c=>c.context==='deat'&&c.page.includes('/174.htm')));
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

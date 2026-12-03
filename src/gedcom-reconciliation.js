@@ -159,11 +159,59 @@ export const approvedRecordCorrections = [
     "id": "I352049443923",
     "changes": [
       [
-        "1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n1 BIRT\n2 DATE 11 Aug 1785\n2 PLAC Merijärvi, Finland",
-        "1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n2 NOTE This birth belongs to Matts Jöransson Rubin, husband of Maria Philipsdr Kauppila (marriage 29 Dec 1809). Do not treat as the same person as Matts Eskilsson.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802, p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 BIRT\n2 DATE 11 Aug 1785\n2 PLAC Merijärvi, Finland\n2 NOTE This birth belongs to Matts Eskilsson Kauppila, husband of Helena Mattsdr Mikkola (marriage 21 Dec 1809). Existing person combines distinct men; family links require controlled split.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802, p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+        "0 @I352049443923@ INDI\n1 NAME Matts Joransson /Kauppila I. Rubin/\n2 GIVN Matts Joransson\n2 SURN Kauppila I. Rubin\n2 SOUR @S_436247514@\n3 _APID 1,9863::10857080\n1 NAME Matts Eskilsson /Kauppila I. Rubin/\n2 GIVN Matts Eskilsson\n2 SURN Kauppila I. Rubin\n2 SOUR @S_436247514@\n3 _APID 1,9863::12373737\n1 SEX M\n1 FAMC @F792@\n1 FAMS @F725@\n1 FAMS @F724@\n1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n1 BIRT\n2 DATE 11 Aug 1785\n2 PLAC Merijärvi, Finland\n1 DEAT\n2 DATE 17 Jun 1829\n2 PLAC Merijärvi, Finland\n1 SOUR @S_440194833@\n2 PAGE Ancestry Family Tree\n2 _APID 162016405733:1030:152060416\n2 _APID 182242122115:1030:172190390\n2 _APID 210179463724:1030:119709047\n2 _APID 362239605572:1030:172532312\n2 _APID 382427143720:1030:107627538\n1 SOUR @S_436247514@\n2 _APID 1,9863::10857080\n2 _APID 1,9863::12373737",
+        "0 @I352049443923@ INDI\n1 NAME Matts Joransson /Kauppila I. Rubin/\n2 GIVN Matts Joransson\n2 SURN Kauppila I. Rubin\n2 SOUR @S_436247514@\n3 _APID 1,9863::10857080\n1 SEX M\n1 FAMS @F724@\n1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45, wife Maria Philipsdr Kauppila; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 NOTE Formerly conflated with Matts Eskilsson Kauppila (born 11 Aug 1785), now separate record @I_LAA_MATTS_ESKILSSON_17850811@. Parents and death of Matts Joransson Rubin not established here; 1829 death belonged to the other household. Legacy record-level source citations below may refer to either man.\n1 SOUR @S_440194833@\n2 PAGE Ancestry Family Tree\n2 _APID 162016405733:1030:152060416\n2 _APID 182242122115:1030:172190390\n2 _APID 210179463724:1030:119709047\n2 _APID 362239605572:1030:172532312\n2 _APID 382427143720:1030:107627538\n1 SOUR @S_436247514@\n2 _APID 1,9863::10857080\n2 _APID 1,9863::12373737"
+      ]
+    ]
+  },
+  {
+    "id": "F725",
+    "changes": [
+      [
+        "1 HUSB @I352049443923@",
+        "1 HUSB @I_LAA_MATTS_ESKILSSON_17850811@"
+      ]
+    ]
+  },
+  {
+    "id": "F792",
+    "changes": [
+      [
+        "1 CHIL @I352049443923@",
+        "1 CHIL @I_LAA_MATTS_ESKILSSON_17850811@\n1 MARR\n2 DATE 12 DEC 1782\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "I352058293354",
+    "changes": [
+      [
+        "1 FAMS @F792@\n1 BIRT\n2 DATE Abt. 1755",
+        "1 FAMC @F368@\n1 FAMS @F792@\n1 BIRT\n2 DATE 6 MAR 1760\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1756 p. 113; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756\n1 DEAT\n2 DATE 30 JAN 1807\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "I352058293343",
+    "changes": [
+      [
+        "1 BIRT\n2 DATE Abt. 1757",
+        "1 BIRT\n2 DATE 7 JUL 1757\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "F368",
+    "changes": [
+      [
+        "1 CHIL @I40538615716@\n1 MARR",
+        "1 CHIL @I40538615716@\n1 CHIL @I352058293354@\n1 MARR"
       ]
     ]
   }
+];
+const approvedNewRecords = [
+  "0 @I_LAA_MATTS_ESKILSSON_17850811@ INDI\n1 NAME Matts Eskilsson /Kauppila/\n2 GIVN Matts Eskilsson\n2 SURN Kauppila\n2 SOUR @S_436247514@\n3 _APID 1,9863::12373737\n1 SEX M\n1 FAMC @F792@\n1 FAMS @F725@\n1 BIRT\n2 DATE 11 AUG 1785\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 DEAT\n2 DATE JUN 1829\n2 PLAC Merijärvi, Finland\n2 NOTE Archived merged record gives 17 Jun 1829. Probate index corroborates month and year, wife and children; exact day still requires death register.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:2, no. 323; inventory 14 Dec 1829; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf\n1 NOTE Separated from archival record I352049443923, which also describes a different man named Matts Joransson Rubin. Family F725 retains the existing children; F792 parents are confirmed by the 1802 register. Legacy family-tree citations remain in the immutable archival record."
 ];
 function applyRecordCorrections(blocks,newline) {
  for (const {id,changes} of approvedRecordCorrections) {
@@ -178,6 +226,14 @@ function applyRecordCorrections(blocks,newline) {
     block=block.replace(source,replacement);
   }
   blocks[i]=block;
+ }
+ for (const record of approvedNewRecords) {
+  const header=record.split('\n')[0];
+  if (!blocks.some(b=>b.startsWith(header))) {
+   const trailer=blocks.findIndex(b=>b.startsWith('0 TRLR'));
+   if(trailer<0) throw Error('Missing GEDCOM trailer');
+   blocks.splice(trailer,0,record.replaceAll('\n',newline));
+  }
  }
  const cemeterySource = '0 @S_LAA_ISHPEMING_CEMETERY_2025@ SOUR';
  if (!blocks.some(block => block.startsWith(cemeterySource))) {

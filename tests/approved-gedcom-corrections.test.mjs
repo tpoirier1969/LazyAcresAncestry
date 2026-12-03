@@ -32,8 +32,9 @@ const kemiFamilies=['F_LAA_SUSANNA_KIVINIEMI_MATTI','F_LAA_SUSANNA_KIVINIEMI_JOH
 const moliis='I_LAA_CARL_ABRAHAM_NILSSON_MOLIIS_17990418', moliisFamily='F_LAA_CARL_MOLIIS_LISA_MIKKOLA';
 const moliisFather='I_LAA_NILS_ABRAHAM_MOLIIS_1765', moliisMother='I_LAA_LISA_JAMSEN_1771', moliisOrigin='F_LAA_NILS_MOLIIS_LISA_JAMSEN';
 const kastariFather='I_LAA_LUKAS_LUKASSON_KASTARI_1818', kastariMother='I_LAA_MARIA_CHRISTERSSDOTTER_KASTARI_1818', kastariOrigin='F_LAA_LUKAS_KASTARI_MARIA_CHRISTERSSDOTTER';
+const kastariChildren=new Map([["I_LAA_CAISA_LISA_LUKAS_KASTARI_1842", "3 NOV 1842", "6 NOV 1842", 12], ["I_LAA_MARIA_LUKAS_KASTARI_1846", "17 NOV 1846", null, 35], ["I_LAA_ANNA_GRETA_LUKAS_KASTARI_1848", "10 DEC 1848", "17 DEC 1848", 47], ["I_LAA_JOHANNES_LUKAS_KASTARI_1851", "2 NOV 1851", "9 NOV 1851", 67], ["I_LAA_HENRIK_LUKAS_KASTARI_1854", "6 JUN 1854", "11 JUN 1854", 87], ["I_LAA_GUSTAF_LUKAS_KASTARI_1860", "4 JUN 1860", "8 JUN 1860", 52]].map(([id,birth,bapt,scan])=>[id,{birth,bapt,scan}]));
 const uniqueSorted=xs=>[...new Set(xs)].sort();
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin)),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
@@ -250,7 +251,14 @@ const heleena=after.individuals.get('I350048194825');
 assert.equal(primaryFamilyOfOrigin(heleena),kastariOrigin);
 assert.ok(heleena.fams.includes('F1685'));
 assert.equal(heleena.birth.date,'30 May 1857');
-assert.deepEqual(shape(after.families.get(kastariOrigin)),shape({husb:kastariFather,wife:kastariMother,children:[heleena.id]}));
+assert.deepEqual(shape(after.families.get(kastariOrigin)),shape({husb:kastariFather,wife:kastariMother,children:[heleena.id,...kastariChildren.keys()]}));
+for(const [id,{birth,bapt,scan}] of kastariChildren){
+ const child=after.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(child),kastariOrigin);
+ assert.equal(child.birth.date,birth);
+ assert.ok(child.rawLines.some(line=>line.includes("/"+scan+".htm")));
+ if(bapt) assert.ok(child.rawLines.join("\n").includes("1 BAPM\n2 DATE "+bapt));
+}
 assert.deepEqual(after.families.get('F1685').rawLines,before.families.get('F1685').rawLines);
 assert.deepEqual(after.individuals.get('I350048194056').famc,before.individuals.get('I350048194056').famc);
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

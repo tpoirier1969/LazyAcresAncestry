@@ -186,4 +186,25 @@ for(const [id,{date,scan}] of eliasChildren){
  assert.equal(child.birth.date,date);
  assert.ok(child.citations.some(c=>c.context==='birt'&&c.page.includes('/'+scan+'.htm')));
 }
+const secondMarriage=after.families.get('F2445');
+assert.equal(secondMarriage.marriage.date,'7 MAR 1848');
+for(const [id,kind,date,scan] of [
+ ['I40538615795','deat','13 OCT 1808','170'],
+ ['I40538616994','deat','28 MAR 1846','92'],
+ ['I40538615791','birt','17 FEB 1851','28'],
+ ['I40538615803','birt','4 MAR 1866','85']
+]){
+ const person=after.individuals.get(id);
+ assert.equal(kind==='deat'?person.death.date:person.birth.date,date);
+ assert.ok(person.citations.some(c=>c.context===kind&&c.page.includes('/'+scan+'.htm')));
+ assert.deepEqual(person.famc,before.individuals.get(id).famc);
+ assert.deepEqual(person.fams,before.individuals.get(id).fams);
+}
+const ida=after.individuals.get('I40538615803');
+assert.ok(ida.rawLines.join('\n').includes('1 BAPM\n2 DATE 11 MAR 1866'));
+assert.ok(!ida.rawLines.join('\n').includes('2 TYPE Arrival\n2 DATE 1990'));
+assert.equal(ida.rawLines.filter(x=>x==='1 BIRT').length,1);
+const elisabeth=after.individuals.get('I40538615791');
+assert.ok(elisabeth.rawLines.join('\n').includes('1 BAPM\n2 DATE 23 FEB 1851'));
+assert.equal(elisabeth.rawLines.filter(x=>x==='1 BIRT').length,1);
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

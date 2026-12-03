@@ -208,10 +208,131 @@ export const approvedRecordCorrections = [
         "1 CHIL @I40538615716@\n1 CHIL @I352058293354@\n1 MARR"
       ]
     ]
+  },
+  {
+    "id": "I40538615771",
+    "changes": [
+      [
+        "1 FAMC @F2491@",
+        "1 FAMC @F_LAA_HOGBERG_LARSDOTTER@"
+      ],
+      [
+        "1 FAMS @F368@\n1 BIRT",
+        "1 FAMS @F368@\n1 FAMS @F1982@\n1 BIRT"
+      ],
+      [
+        "2 DATE 13 JUL 1730\n2 SOUR",
+        "2 DATE 13 JUL 1730\n2 PLAC Merijärvi, Finland\n2 SOUR"
+      ],
+      [
+        "2 DATE 8 APR 1791\n2 SOUR",
+        "2 DATE 8 APR 1791\n2 PLAC Merijärvi, Finland\n2 SOUR"
+      ],
+      [
+        "1 UID 5643FB40AB2067DD3FFFFA2757C2A240",
+        "1 NOTE Correct parents: corporal Matts Eskilsson Högberg Kauppila and Malin Larsdotter, Pyhäjoki 1742 p. 115 and 1756 p. 113. Earlier links F2491 and F2955 belonged to the wrong household. Duplicate I352058412570 consolidated here; its dates and second marriage match Merijärvi 1781 p. 31. Archival original preserved.\n1 SOUR @S_440194833@\n2 PAGE Ancestry Family Tree, legacy duplicate I352058412570\n2 _APID 360137354342:1030:108696564\n1 UID 5643FB40AB2067DD3FFFFA2757C2A240"
+      ]
+    ]
+  },
+  {
+    "id": "F2491",
+    "changes": [
+      [
+        "\n1 CHIL @I40538615771@",
+        "\n1 NOTE Former child Eskel Mattsson was assigned to the wrong household. https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    ]
+  },
+  {
+    "id": "F2955",
+    "changes": [
+      [
+        "\n1 CHIL @I352058412570@",
+        "\n1 NOTE Former child Eskel Mattsson was assigned to the wrong household. https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    ]
+  },
+  {
+    "id": "F1982",
+    "changes": [
+      [
+        "1 HUSB @I352058412570@",
+        "1 HUSB @I40538615771@"
+      ],
+      [
+        "1 CHIL @I352477841792@",
+        "1 CHIL @I352477841792@\n1 MARR\n2 DATE 15 DEC 1773\n2 PLAC Oulainen, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1781 p. 31; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781"
+      ]
+    ]
+  },
+  {
+    "id": "I40538615796",
+    "changes": [
+      [
+        "1 FAMC @F765@",
+        "1 FAMC @F795@\n1 NOTE Biological mother Anna Eriksdotter Suomela Grekula, not the woman in F765. Merijärvi 1802 p. 45. Transcription gives 22 Apr 1807; retain archived 23 Apr pending birth-register comparison. https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "F765",
+    "changes": [
+      [
+        "\n1 CHIL @I40538615796@",
+        "\n1 NOTE Philip Johansson belongs to Johan's first marriage, F795; other relationships require verification. https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "F795",
+    "changes": [
+      [
+        "1 CHIL @I79014378163@",
+        "1 CHIL @I79014378163@\n1 CHIL @I40538615796@\n1 MARR\n2 DATE 20 NOV 1801\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "I40538616838",
+    "changes": [
+      [
+        "0 @I40538616838@ INDI\n1 NAME Anna /Simonsdotter/\n2 GIVN Anna\n2 SURN Simonsdotter\n1 NAME Anna /Simonsdr/\n2 GIVN Anna\n2 SURN Simonsdr\n2 SOUR @S_436247514@\n3 _APID 1,9863::2927963",
+        "0 @I40538616838@ INDI\n1 NAME Anna Eriksdotter /Suomela Grekula/\n2 GIVN Anna Eriksdotter\n2 SURN Suomela Grekula\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 NOTE Archived name Anna Simonsdotter conflicts with Johan's first wife in parish register, whose birth and death dates are identical. Original record and citations preserved in archival GEDCOM."
+      ],
+      [
+        "2 DATE 20 JUN 1777\n1 DEAT Y",
+        "2 DATE 20 JUN 1777\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 DEAT Y"
+      ],
+      [
+        "2 DATE 18 MAR 1809\n1 UID",
+        "2 DATE 18 MAR 1809\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 UID"
+      ]
+    ]
+  },
+  {
+    "id": "I40538615594",
+    "changes": [
+      [
+        "1 DEAT\n2 DATE 04 Jun 1809\n2 PLAC Hjälmseryd, Jönköping, Sweden\n1 BURI\n2 DATE 11 Jun 1809\n2 SOUR @S_429339880@\n3 _APID 1,60362::3077572",
+        "1 NOTE Removed misattributed Swedish death and burial: Merijärvi 1802 p. 45 records Johan remarrying 29 Dec 1809, after alleged death 4 Jun 1809. Actual death unknown. Archived Swedish citations preserved. https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
+  },
+  {
+    "id": "I40538615795",
+    "changes": [
+      [
+        "2 DATE 13 NOV 1808",
+        "2 DATE 13 OCT 1808\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
   }
 ];
 const approvedNewRecords = [
-  "0 @I_LAA_MATTS_ESKILSSON_17850811@ INDI\n1 NAME Matts Eskilsson /Kauppila/\n2 GIVN Matts Eskilsson\n2 SURN Kauppila\n2 SOUR @S_436247514@\n3 _APID 1,9863::12373737\n1 SEX M\n1 FAMC @F792@\n1 FAMS @F725@\n1 BIRT\n2 DATE 11 AUG 1785\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 DEAT\n2 DATE JUN 1829\n2 PLAC Merijärvi, Finland\n2 NOTE Archived merged record gives 17 Jun 1829. Probate index corroborates month and year, wife and children; exact day still requires death register.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:2, no. 323; inventory 14 Dec 1829; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf\n1 NOTE Separated from archival record I352049443923, which also describes a different man named Matts Joransson Rubin. Family F725 retains the existing children; F792 parents are confirmed by the 1802 register. Legacy family-tree citations remain in the immutable archival record."
+  "0 @I_LAA_MATTS_ESKILSSON_17850811@ INDI\n1 NAME Matts Eskilsson /Kauppila/\n2 GIVN Matts Eskilsson\n2 SURN Kauppila\n2 SOUR @S_436247514@\n3 _APID 1,9863::12373737\n1 SEX M\n1 FAMC @F792@\n1 FAMS @F725@\n1 BIRT\n2 DATE 11 AUG 1785\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 DEAT\n2 DATE JUN 1829\n2 PLAC Merijärvi, Finland\n2 NOTE Archived merged record gives 17 Jun 1829. Probate index corroborates month and year, wife and children; exact day still requires death register.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:2, no. 323; inventory 14 Dec 1829; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf\n1 NOTE Separated from archival record I352049443923, which also describes a different man named Matts Joransson Rubin. Family F725 retains the existing children; F792 parents are confirmed by the 1802 register. Legacy family-tree citations remain in the immutable archival record.",
+  "0 @I_LAA_MATTS_ESKILSSON_HOGBERG_1692@ INDI\n1 NAME Matts Eskilsson /Högberg Kauppila/\n1 SEX M\n1 BIRT\n2 DATE 20 SEP 1692\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1742 p. 115; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742\n1 DEAT\n2 DATE 21 AUG 1765\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1781 p. 31; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781\n1 OCCU Corporal\n1 FAMS @F_LAA_HOGBERG_LARSDOTTER@",
+  "0 @I_LAA_MALIN_LARSDOTTER_1692@ INDI\n1 NAME Malin /Larsdotter/\n1 SEX F\n1 BIRT\n2 DATE 1692\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1742 p. 115; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742\n1 FAMS @F_LAA_HOGBERG_LARSDOTTER@",
+  "0 @F_LAA_HOGBERG_LARSDOTTER@ FAM\n1 HUSB @I_LAA_MATTS_ESKILSSON_HOGBERG_1692@\n1 WIFE @I_LAA_MALIN_LARSDOTTER_1692@\n1 CHIL @I40538615771@\n1 SOUR Parish communion register, published transcription\n2 PAGE Pyhäjoki 1756 p. 113; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
 ];
 function applyRecordCorrections(blocks,newline) {
  for (const {id,changes} of approvedRecordCorrections) {
@@ -241,5 +362,9 @@ function applyRecordCorrections(blocks,newline) {
   if (trailer < 0) throw Error('Missing GEDCOM trailer');
   blocks.splice(trailer, 0, [cemeterySource, '1 TITL City of Ishpeming cemetery burial index (H and K)', '1 AUTH City of Ishpeming', '1 PUBL Municipal cemetery burial records'].join(newline));
  }
+ // Retire the verified duplicate only after all relationship references have been transferred.
+ const retired = 'I352058412570';
+ const old = blocks.findIndex(b=>b.startsWith('0 @'+retired+'@ INDI'));
+ if (old>=0 && !blocks.some((b,i)=>i!==old && b.includes('@'+retired+'@'))) blocks.splice(old,1);
  return blocks;
 }

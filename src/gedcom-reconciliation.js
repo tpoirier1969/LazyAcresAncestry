@@ -28,6 +28,15 @@ export function reconcileGedcom(text, merges=approvedMerges) {
 // https://www.lawrence.sd.us/257/History
 export const approvedRecordCorrections = [
   {
+    "id": "I40538615662",
+    "changes": [
+      [
+        "1 BIRT\n2 DATE 23 JUL 1967\n2 PLAC Pontiac, MI",
+        "1 NOTE Archival export also labels 23 Jul 1967, Pontiac, Michigan as a birth. This cannot be her birth: marriage to Michael Mateo Bucco is documented on 25 May 1937 (F2429, Michigan marriage record) and the 1940 census records her as his wife. Event type for the 1967 date is unknown; retain the original value here pending evidence."
+      ]
+    ]
+  },
+  {
     "id": "I40538615583",
     "changes": [
       [

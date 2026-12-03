@@ -18,5 +18,48 @@ export function reconcileGedcom(text, merges=approvedMerges) {
   // Remove only identical complete level-one subtrees, preserving citations.
   blocks=blocks.map(block=>{const parts=block.split(/\r?\n(?=1 )/);return [parts[0],...new Set(parts.slice(1).map(x=>x.trimEnd()))].join(newline);});
  }
- return blocks.join(newline)+newline;
+ return applyRecordCorrections(blocks,newline).join(newline)+newline;
+}
+
+// Documented corrections to effective GEDCOM, without modifying the original Ancestry export.
+// Simon Hellman: City of Sturgis cemetery register p. 46 and Lawrence County official history.
+// https://www.lawrence.sd.us/257/History
+export const approvedRecordCorrections = [
+  {
+    "id": "I40538615583",
+    "changes": [
+      [
+        "1 EMIG\n2 DATE 1877\n2 PLAC Lead, Lawrence, South Dakota, USA",
+        "1 RESI\n2 DATE ABT 1877\n2 PLAC Lead, Lawrence, South Dakota, USA"
+      ],
+      [
+        "1 EMIG\n2 DATE 1884\n2 PLAC Bear Butte, Meade, South Dakota, USA",
+        "1 RESI\n2 DATE ABT 1884\n2 PLAC Bear Butte, Meade, South Dakota, USA\n2 NOTE At the time this location was in Lawrence County, Dakota Territory; Meade County was created in 1889. Modern place label retained for mapping."
+      ],
+      [
+        "2 DATE 13 NOV 1888\n2 PLAC Sturgis, Meade, South Dakota, USA",
+        "2 DATE 13 NOV 1888\n2 PLAC Sturgis, Meade, South Dakota, USA\n2 NOTE Municipal cemetery register supports the recorded death date. At the time, Sturgis was in Lawrence County, Dakota Territory. Daughter Ida's later recollection differs; exact chronology remains under investigation."
+      ],
+      [
+        "1 BURI\n2 PLAC Bear Butte Cemetery, Sturgis, Meade County, South Dakota, USA",
+        "1 BURI\n2 DATE 17 NOV 1888\n2 PLAC Bear Butte Cemetery, Sturgis, Meade County, South Dakota, USA\n2 NOTE City of Sturgis burial activity report, page 46, section 2, lot 12.\n2 SOUR City of Sturgis, Bear Butte Cemetery Burial Activity Report through 20 May 2017\n3 PAGE https://www.sturgis-sd.gov/media/Uploads/pages%20images/8009/70059.pdf"
+      ]
+    ]
+  }
+];
+function applyRecordCorrections(blocks,newline) {
+ for (const {id,changes} of approvedRecordCorrections) {
+  const i=blocks.findIndex(block=>block.startsWith('0 @'+id+'@ INDI'));
+  if(i<0) continue;
+  let block=blocks[i];
+  for(const [before,after] of changes){
+   const source=before.replaceAll('\n',newline);
+   const replacement=after.replaceAll('\n',newline);
+   // Avoid overwriting later source edits or duplicating already applied corrections.
+   if(!block.includes(replacement) && block.split(source).length===2)
+    block=block.replace(source,replacement);
+  }
+  blocks[i]=block;
+ }
+ return blocks;
 }

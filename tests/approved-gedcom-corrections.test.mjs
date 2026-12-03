@@ -43,6 +43,7 @@ for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
+  case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
   case 'F725': expected.husb=split; break;
   case 'F792': expected.children=replaceChild(expected.children,'I352049443923',split); break;
   case 'F368': expected.children.push('I352058293354'); break;
@@ -64,6 +65,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
  assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)})),JSON.stringify(r));
 }
@@ -237,4 +239,10 @@ const alvar=after.individuals.get('I352507691870');
 assert.equal(alvar.birth.place,'Karstula, Finland');
 assert.equal(primaryFamilyOfOrigin(alvar),'F1616');
 assert.ok(alvar.rawLines.join('\n').includes('item 537: Mäkelä Alvar Johannes'));
+const annaHilja=after.individuals.get('I350002089607');
+assert.deepEqual(annaHilja.famc.map(x=>x.familyId),['F1284']);
+assert.equal(primaryFamilyOfOrigin(annaHilja),'F1284');
+assert.deepEqual(after.families.get('F1284').rawLines,before.families.get('F1284').rawLines);
+assert.deepEqual(after.individuals.get('I79005193333').fams,before.individuals.get('I79005193333').fams);
+assert.ok(after.individuals.get('I79005193333').rawLines.includes('2 SOUR @S_LAA_PAAVOLA_DEATHS_1872_1879@'));
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

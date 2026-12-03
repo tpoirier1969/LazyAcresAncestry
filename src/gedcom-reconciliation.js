@@ -107,11 +107,65 @@ export const approvedRecordCorrections = [
         "1 DEAT\n2 DATE 27 Oct 2009\n2 PLAC Ishpeming, Marquette, Michigan, USA\n1 BURI\n2 PLAC Ishpeming Cemetery, Ishpeming, Marquette County, Michigan, United States of America\n2 SOUR @S_LAA_ISHPEMING_CEMETERY_2025@\n3 PAGE Laura E., 1918–2009; lot-block-space 151-81-5; https://ishpemingcity.org/wp-content/uploads/2025/07/K-Ishpeming-Burials-2025.pdf"
       ]
     ]
+  },
+  {
+    "id": "I40538615771",
+    "changes": [
+      [
+        "1 FAMS @F368@\n1 UID",
+        "1 FAMS @F368@\n1 BIRT\n2 DATE 13 JUL 1730\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1781, p. 31; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781\n1 DEAT\n2 DATE 8 APR 1791\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1781, p. 31; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781\n1 UID"
+      ]
+    ]
+  },
+  {
+    "id": "I40538616274",
+    "changes": [
+      [
+        "1 FAMS @F368@\n1 UID",
+        "1 FAMS @F368@\n1 BIRT\n2 DATE JAN 1728\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1756, p. 113; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756\n1 DEAT\n2 DATE 2 APR 1773\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1775, p. 132; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775\n1 UID"
+      ]
+    ]
+  },
+  {
+    "id": "I40538615716",
+    "changes": [
+      [
+        "1 BIRT\n2 DATE 27 MAY 1754\n1 DEAT",
+        "1 BIRT\n2 DATE 27 MAY 1754\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1756, p. 113; birth register data (SL); https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756\n1 DEAT"
+      ]
+    ]
+  },
+  {
+    "id": "F368",
+    "changes": [
+      [
+        "1 CHIL @I40538615716@",
+        "1 CHIL @I40538615716@\n1 MARR\n2 DATE 8 DEC 1751\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1756, p. 113; marriage register data (VL); https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    ]
+  },
+  {
+    "id": "I352480509807",
+    "changes": [
+      [
+        "1 BIRT\n2 DATE abt 1929\n2 PLAC Michigan\n2 SOUR @S_438005793@\n3 _APID 1,6224::11022014",
+        "1 BIRT\n2 DATE 11 NOV 1928\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR Bjork and Zhulkie Funeral Home, Matt Korpi Jr. obituary\n3 PAGE https://www.bjorkandzhulkie.com/obituaries/matt-jr\n2 SOUR @S_438005793@\n3 _APID 1,6224::11022014\n2 NOTE 1930 census formerly used for approximate birth year. Obituary confirms exact date and parents."
+      ]
+    ]
+  },
+  {
+    "id": "I352049443923",
+    "changes": [
+      [
+        "1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n1 BIRT\n2 DATE 11 Aug 1785\n2 PLAC Merijärvi, Finland",
+        "1 BIRT\n2 DATE 12 SEP 1785\n2 PLAC Merijärvi, Oulun/Uleåborgs ln, Finland\n2 NOTE This birth belongs to Matts Jöransson Rubin, husband of Maria Philipsdr Kauppila (marriage 29 Dec 1809). Do not treat as the same person as Matts Eskilsson.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802, p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 BIRT\n2 DATE 11 Aug 1785\n2 PLAC Merijärvi, Finland\n2 NOTE This birth belongs to Matts Eskilsson Kauppila, husband of Helena Mattsdr Mikkola (marriage 21 Dec 1809). Existing person combines distinct men; family links require controlled split.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802, p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    ]
   }
 ];
 function applyRecordCorrections(blocks,newline) {
  for (const {id,changes} of approvedRecordCorrections) {
-  const i=blocks.findIndex(block=>block.startsWith('0 @'+id+'@ INDI'));
+  const i=blocks.findIndex(block=>block.startsWith('0 @'+id+'@ '+(id.startsWith('F')?'FAM':'INDI')));
   if(i<0) continue;
   let block=blocks[i];
   for(const [before,after] of changes){

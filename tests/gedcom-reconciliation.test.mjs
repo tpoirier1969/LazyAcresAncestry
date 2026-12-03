@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { parseGedcomFamilies } from '../src/gedcom-family-parser.js';
-import { approvedMerges } from '../src/gedcom-reconciliation.js';
+import { approvedMerges, reconcileGedcom } from '../src/gedcom-reconciliation.js';
 import { loadFamily } from '../src/data.js';
 
 const path = fs.readdirSync(new URL('../', import.meta.url)).find(p => p.endsWith('.ged'));
@@ -69,12 +69,14 @@ for (const [id, person] of parsed.individuals) {
 globalThis.document = { baseURI: 'https://example.invalid/' };
 globalThis.fetch = async () => ({ ok: true, text: async () => source });
 const tree = await loadFamily();
+// The separate approved-corrections test independently verifies every archival-to-effective change.
+const effective = parseGedcomFamilies(reconcileGedcom(source));
 const people = new Set(tree.people.map(person => person.id));
 const families = new Map(tree.families.map(family => [family.id, family]));
 assert.equal(people.size, tree.people.length, 'duplicate person ID in app');
 assert.equal(families.size, tree.families.length, 'duplicate family ID in app');
-assertSameSet(people, new Set([...rawPeople].map(canonicalId)), 'app people differ from mapped source IDs');
-assertSameSet(new Set(families.keys()), new Set(rawFamilies.keys()), 'app families differ from source IDs');
+assertSameSet(people, new Set(effective.individuals.keys()), 'app people differ from effective GEDCOM IDs');
+assertSameSet(new Set(families.keys()), new Set(effective.families.keys()), 'app families differ from effective GEDCOM IDs');
 
 const expectedEdges = new Set();
 const affectedEdges = new Set();
@@ -83,7 +85,7 @@ function expectEdge(type, familyId, from, to) {
   expectedEdges.add(key);
   if (aliases.has(from) || aliases.has(to)) affectedEdges.add(key);
 }
-for (const [id, raw] of rawFamilies) {
+for (const [id, raw] of effective.families) {
   const family = families.get(id);
   assert.equal(family.husb, canonicalId(raw.husb), 'husband role changed in ' + id);
   assert.equal(family.wife, canonicalId(raw.wife), 'wife role changed in ' + id);
@@ -101,7 +103,20 @@ const edges = new Set(tree.relationships.map(({ type, familyId, from, to }) => {
   return relationshipKey(type === 'spouse' ? type : 'parent', familyId, from, to);
 }));
 assert.equal(edges.size, tree.relationships.length, 'duplicate app relationship');
-assertSameSet(edges, expectedEdges, 'app relationships differ from mapped source relationships');
+assertSameSet(edges, expectedEdges, 'app relationships differ from effective GEDCOM relationships');
+// Continue explicitly checking all links involving the approved identity aliases.
+for (const [id, family] of rawFamilies) {
+  for (const parent of [family.husb, family.wife].filter(Boolean)) {
+    for (const child of family.children) if (aliases.has(parent) || aliases.has(child)) {
+      const k=relationshipKey('parent',id,canonicalId(parent),canonicalId(child));
+      assert.ok(edges.has(k), 'approved identity merge lost parent link '+k); affectedEdges.add(k);
+    }
+  }
+  if (family.husb && family.wife && (aliases.has(family.husb)||aliases.has(family.wife))) {
+    const k=relationshipKey('spouse',id,canonicalId(family.husb),canonicalId(family.wife));
+    assert.ok(edges.has(k),'approved identity merge lost spouse link '+k); affectedEdges.add(k);
+  }
+}
 console.log('GEDCOM_RECONCILIATION ' + JSON.stringify({
   rawPeople: rawPeople.size,
   treePeople: people.size,

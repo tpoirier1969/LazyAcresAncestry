@@ -2,6 +2,14 @@
 // Original files stay untouched; only a photo reference and normalized crop
 // coordinates are persisted. Canvas crops exist in browser memory.
 export const normalizedGedcomId = id => String(id||'').trim().replace(/^@|@$/g,'').toUpperCase();
+export function missingPortraitQueue(people,isDismissed){
+ return people.filter(p=>p.photoCount>0&&!p.photo&&!isDismissed(p));
+}
+export function nextMissingPortrait(people,isDismissed,afterId){
+ const eligible=new Set(missingPortraitQueue(people,isDismissed).map(p=>p.id));
+ const last=people.findIndex(p=>p.id===afterId);
+ return people.slice(last+1).find(p=>eligible.has(p.id))||people.find(p=>eligible.has(p.id))||null;
+}
 export function cropFromControls(width,height,zoom=1,px=.5,py=.5){
  const z=Math.max(1,Number(zoom)||1),a=.8;
  const w=Math.min(1,a*height/width)/z,h=Math.min(1,width/(a*height))/z;
@@ -25,9 +33,11 @@ function drawCrop(canvas,img,c){
  const ctx=canvas.getContext('2d');
  ctx.drawImage(img,c.x*w,c.y*h,c.width*w,c.height*h,0,0,canvas.width,canvas.height);
 }
-export function createProfilePhotoController(config,{onChange=()=>{},onCountChange=()=>{}}={}){
+export function createProfilePhotoController(config,{onChange=()=>{},onCountChange=()=>{},onDismissalsChange=()=>{},onDismiss=()=>{}}={}){
  const prefix=config.tablePrefix||'lazy_acres_ancestry_',base=config.supabaseUrl,key=config.supabasePublishableKey;
  const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
+ const dismissed = new Map();
+ let dismissalEditor = false, dismissalsRequest = null;
  let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
  const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
  async function request(path,body,token){
@@ -55,6 +65,31 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   return sessionRefresh;
  }
  async function editorSession(){const s=await session();if(!s)return null;try{const me=await request('/rest/v1/'+prefix+'archive_editors?select=user_id',undefined,s.access_token);return Array.isArray(me)&&me.length?s:null;}catch{return null;}}
+ async function refreshDismissals(){
+  if(dismissalsRequest)return dismissalsRequest;
+  dismissalsRequest=(async()=>{
+   const token=(await editorSession())?.access_token;
+   if(!token){
+    dismissalEditor=false;dismissed.clear();onDismissalsChange();return;
+   }
+   const rows=await rpc('review_portrait_dismissals',{},token);
+   if(!Array.isArray(rows))throw Error('Invalid dismissed portraits response');
+   dismissalEditor=true;dismissed.clear();
+   for(const row of rows)if(people.has(row.gedcom_id))dismissed.set(row.gedcom_id,row);
+   onDismissalsChange();
+  })().finally(()=>{dismissalsRequest=null;});
+  return dismissalsRequest;
+ }
+ async function changeDismissal(person, action){
+  if(dismissalsRequest)await dismissalsRequest;
+  const s=await editorSession();
+  if(!s)throw Error('Researcher sign-in required. Sign in through the archive and retry.');
+  const id=normalizedGedcomId(person.id);
+  if(await rpc(action+'_portrait',{p_gedcom_id:id},s.access_token)!==true)throw Error('Portrait review was not saved');
+  if(action==='dismiss')dismissed.set(id,{gedcom_id:id});
+  else dismissed.delete(id);
+  onDismissalsChange();
+ }
  // The same authoritative gallery query drives both the button count and
  // the gallery. Share in-flight requests, not stale copies of photo metadata.
  async function photoRows(person){
@@ -92,6 +127,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
     for(const row of totals||[]){const id=normalizedGedcomId(row.gedcom_id),p=people.get(id),count=Number(row.photo_count);counts.set(id,count);if(p)p.photoCount=count;}
     onChange({});
    }catch(e){console.warn('Archive photo counts unavailable',e);}
+   await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
    const rows=await rpc('profile_photo_index');for(const row of rows||[])profiles.set(row.gedcom_id,row);
    const selected=[...profiles.values()].filter(row=>people.has(row.gedcom_id));let cursor=0;
    await Promise.all(Array.from({length:Math.min(4,selected.length)},async()=>{while(cursor<selected.length){const row=selected[cursor++];try{await apply(people.get(row.gedcom_id),row);}catch(e){console.warn('Portrait unavailable',row.gedcom_id,e);}}}));
@@ -107,13 +143,53 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  function closePicker(){if(dirty&&!confirm('Discard the unsaved profile photo crop?'))return;dirty=false;activeToken++;dialog?.close();}
  function toolbar(person,back){const bar=el('div',null,'picker-toolbar');if(back)bar.append(button('Back to photo grid',back));bar.append(button('Close',closePicker));const link=el('a','Open photo archive');link.href='photos.html?person='+encodeURIComponent(normalizedGedcomId(person.id));link.target='_blank';link.rel='noopener';bar.append(link);return bar;}
  function title(person,label){const heading=el('h2',label+' — '+person.name);return heading;}
+ function picker(){
+  installStyles();
+  if(!dialog){
+   dialog=el('dialog',null,'profile-picker');
+   dialog.addEventListener('cancel',e=>{e.preventDefault();closePicker();});
+   document.body.append(dialog);
+  }
+  return dialog;
+ }
+ async function openDismissed(){
+  picker().setAttribute('aria-label','Dismissed portraits');
+  const token=++activeToken;dirty=false;
+  const heading=el('h2','Dismissed portraits'),bar=el('div',null,'picker-toolbar');
+  bar.append(button('Close',closePicker));
+  dialog.replaceChildren(heading,bar,el('p','Checking for new portrait evidence…'));
+  if(!dialog.open)dialog.showModal();
+  try{
+   await refreshDismissals();
+   if(token!==activeToken||!dialog.open)return;
+   const list=el('ul'),status=el('p');status.setAttribute('role','status');
+   dialog.replaceChildren(heading,bar,list,status);
+   if(!dismissed.size){list.replaceWith(el('p',dismissalEditor?'No dismissed portraits.':'Sign in through the archive to review dismissed portraits.'));return;}
+   const sorted=[...dismissed.keys()].map(id=>people.get(id)).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name));
+   for(const person of sorted){
+    const li=el('li'),restore=button('Return to queue',async()=>{
+     restore.disabled=true;status.textContent='';
+     try{
+      await changeDismissal(person,'restore');
+      if(token===activeToken){
+       li.remove();status.textContent=person.name+' returned to the queue if still missing a portrait.';
+       if(!list.children.length)list.replaceWith(el('p','No dismissed portraits.'));
+      }
+     }catch(e){if(token===activeToken)status.textContent=e.message;restore.disabled=false;}
+    });
+    restore.setAttribute('aria-label','Return '+person.name+' to the queue');
+    li.append(person.name+' ',restore);list.append(li);
+   }
+  }catch(e){if(token===activeToken)dialog.replaceChildren(heading,bar,el('p',e.message),button('Retry',openDismissed));}
+ }
  async function open(person){
-  installStyles();if(!dialog){dialog=el('dialog',null,'profile-picker');dialog.setAttribute('aria-label','Person photo gallery');document.body.append(dialog);dialog.addEventListener('cancel',e=>{e.preventDefault();closePicker();});}
+  picker().setAttribute('aria-label','Person photo gallery');
   dirty=false;const token=++activeToken,id=normalizedGedcomId(person.id);
   dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Loading associated photographs…'));
   if(!dialog.open)dialog.showModal();
   try{
    const [rows,editor]=await Promise.all([photoRows(person),editorSession()]);
+   if(editor)await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
    if(token!==activeToken||!dialog.open)return;
    renderGrid(person,rows,!!editor,token);
   }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Unable to load photos: '+e.message),button('Retry',()=>open(person)));}
@@ -124,6 +200,17 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   const bar=toolbar(person);
   if(!editor){const login=el('a','Sign in through the archive to edit');login.href='photos.html?person='+encodeURIComponent(id);login.target='_blank';login.rel='noopener';bar.append(login,button('Refresh access',()=>open(person)));}
   if(editor&&current)bar.append(button('Remove selected portrait',async()=>{if(!confirm('Remove the selected archive portrait?'))return;try{await save(person,null,null);await open(person);}catch(e){alert(e.message);}}));
+  if(editor&&dismissalEditor&&!person.photo&&!current&&rows.length&&!dismissed.has(id)){
+   const status=el('span');status.setAttribute('role','status');
+   const dismiss=button('No Usable Portrait',async()=>{
+    dismiss.disabled=true;status.textContent='Saving…';
+    try{
+     await changeDismissal(person,'dismiss');
+     if(token===activeToken){closePicker();onDismiss(person);}
+    }catch(e){if(token===activeToken){status.textContent=e.message;dismiss.disabled=false;}}
+   });
+   bar.append(dismiss,status);
+  }
   const count=el('p',rows.length+' associated photographs · '+rows.filter(r=>r.has_preview).length+' available previews');
   const grid=el('div',null,'picker-grid');
   dialog.replaceChildren(header,bar,count,grid);
@@ -172,5 +259,8 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(photoId){const row={gedcom_id:id,photo_id:photoId,crop_x:crop.x,crop_y:crop.y,crop_width:crop.width,crop_height:crop.height};profiles.set(id,row);await apply(person,row);}else{profiles.delete(id);await apply(person,null);}
  }
  window.lazyAcresHasUnsavedChanges=()=>dirty&&!!dialog?.open;
- return {initialize,open,refreshPhotoCount,photoCount:person=>counts.get(normalizedGedcomId(person.id))??null};
+ return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,
+  hasDismissalAccess:()=>dismissalEditor,
+  isDismissed:person=>dismissed.has(normalizedGedcomId(person.id)),
+  photoCount:person=>counts.get(normalizedGedcomId(person.id))??null};
 }

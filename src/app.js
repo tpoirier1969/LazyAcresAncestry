@@ -5,7 +5,7 @@ import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
 import { GlobeScene } from './scene.js';
-import { createProfilePhotoController } from './profile-photos.js';
+import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait } from './profile-photos.js';
 import { buildPlaceIndex, countPlacesByPerson } from './places.js';
 
 const config = window.LAZY_ACRES_ANCESTRY_CONFIG || {};
@@ -30,9 +30,14 @@ const profilePhotos = createProfilePhotoController(config, {onCountChange(person
     const old = details.querySelector('.person-profile');
     if (old) { old.outerHTML = renderProfileImage(person); document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person)); }
   }
+},onDismissalsChange(){
+  updateMissingPortraitButton();
+},onDismiss(person){
+  advanceMissingPortrait(person.id);
 }});
 
 let missingPortraitButton = null;
+let dismissedPortraitButton = null;
 let lastMissingPortraitId = null;
 let portraitQueueReady = false;
 let family = { people: [], relationships: [] };
@@ -106,27 +111,44 @@ function renderSearchResults(value) {
 }
 
 function missingPortraitPeople() {
-  return alphabeticalPeople.filter(p => p.photoCount > 0 && !p.photo);
+  return missingPortraitQueue(alphabeticalPeople, profilePhotos.isDismissed);
 }
 function updateMissingPortraitButton() {
   if (!missingPortraitButton) return;
   const count=missingPortraitPeople().length;
   missingPortraitButton.textContent=portraitQueueReady ? 'Missing portraits ('+count+')' : 'Missing portraits (…)';
   missingPortraitButton.disabled=!portraitQueueReady || !count;
+  if(dismissedPortraitButton)dismissedPortraitButton.hidden=!profilePhotos.hasDismissalAccess();
+}
+function advanceMissingPortrait(afterId=lastMissingPortraitId){
+  const next=nextMissingPortrait(alphabeticalPeople,profilePhotos.isDismissed,afterId);
+  if(!next)return;
+  lastMissingPortraitId=next.id;
+  selectPerson(next.id,{zoomToPerson:true});
 }
 function wireNavigation() {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
   missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
-  missingPortraitButton.style.cssText='position:fixed;top:188px;left:84px;z-index:1000;padding:8px 12px;background:#ead4a0;color:#382711;border:1px solid #a58b5d;box-shadow:0 2px 6px #0002;font:inherit;cursor:pointer;';
-  document.body.append(missingPortraitButton);
-  missingPortraitButton.addEventListener('click',()=>{
-    const queue=missingPortraitPeople();
-    if(!queue.length)return;
-    const last=alphabeticalPeople.findIndex(p=>p.id===lastMissingPortraitId);
-    const next=queue.find(p=>alphabeticalPeople.indexOf(p)>last)||queue[0];
-    lastMissingPortraitId=next.id;
-    selectPerson(next.id,{zoomToPerson:true});
+  const portraitQueue=document.createElement('div');
+  portraitQueue.className='portrait-queue';
+  dismissedPortraitButton=document.createElement('button');
+  dismissedPortraitButton.type='button';
+  dismissedPortraitButton.textContent='Review dismissed';
+  dismissedPortraitButton.hidden=true;
+  portraitQueue.append(missingPortraitButton,dismissedPortraitButton);
+  document.body.append(portraitQueue);
+  missingPortraitButton.addEventListener('click',async()=>{
+    missingPortraitButton.disabled=true;
+    try{
+      await profilePhotos.refreshDismissals();
+      advanceMissingPortrait();
+    }catch(e){missingPortraitButton.title='Could not refresh dismissed portraits. Try again.';console.warn(e);}
+    finally{updateMissingPortraitButton();}
+  });
+  dismissedPortraitButton.addEventListener('click',()=>void profilePhotos.openDismissed());
+  window.addEventListener('focus',()=>{
+    if(portraitQueueReady)void profilePhotos.refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
   });
   updateMissingPortraitButton();
   homePersonBtn.addEventListener('click', goHome);

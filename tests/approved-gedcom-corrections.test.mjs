@@ -267,4 +267,7 @@ assert.equal(primaryFamilyOfOrigin(after.individuals.get(kastariFather)),olderKa
 assert.deepEqual(shape(after.families.get(olderKastariOrigin)),shape({husb:olderKastariFather,wife:olderKastariMother,children:[kastariFather]}));
 assert.equal(after.individuals.get(olderKastariFather).birth.date,'3 FEB 1774');
 assert.equal(after.individuals.get(olderKastariMother).birth.date,'23 JUL 1777');
+assert.equal(after.individuals.get(olderKastariFather).death.date,'5 AUG 1854');
+assert.equal(after.individuals.get(olderKastariMother).death.date,'15 FEB 1853');
+assert.equal(after.families.get(kastariOrigin).marriage.date,'7 APR 1842');
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

@@ -64,7 +64,9 @@ export async function loadFamily() {
   const graphErrors = validateGedcomFamilyGraph(parsed);
   if (graphErrors.length) throw new Error(`Source GEDCOM family graph has ${graphErrors.length} structural errors`);
 
-  const family = includeCompleteGedcom(buildProofFamily(parsed), parsed);
+  // Reviewed corrections can legitimately change the archived proof counts. The
+  // effective graph must still pass structural validation before it is loaded.
+  const family = includeCompleteGedcom(buildProofFamily(parsed, { enforceReferenceCounts: false }), parsed);
   if (!family.people.length || family.metadata?.expectedPeople !== family.people.length) {
     throw new Error(`GEDCOM produced an invalid population (${family.people.length} people)`);
   }

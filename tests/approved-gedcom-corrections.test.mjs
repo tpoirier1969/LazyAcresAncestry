@@ -1,26 +1,38 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {reconcileGedcom,approvedMerges} from '../src/gedcom-reconciliation.js';
+import {reconcileGedcom,approvedMerges,approvedFamilyMerges} from '../src/gedcom-reconciliation.js';
 import {parseGedcomFamilies,validateGedcomFamilyGraph,primaryFamilyOfOrigin} from '../src/gedcom-family-parser.js';
 
 const file=fs.readdirSync(new URL('../',import.meta.url)).find(x=>x.endsWith('.ged'));
 const raw=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
 const before=parseGedcomFamilies(raw),after=parseGedcomFamilies(reconcileGedcom(raw));
 const map=id=>approvedMerges.find(x=>x.remove===id)?.keep||id;
+const mapFamily=id=>approvedFamilyMerges.find(x=>x.remove===id)?.keep||id;
 const retired='I352058412570';
 const split='I_LAA_MATTS_ESKILSSON_17850811';
 const father='I_LAA_MATTS_ESKILSSON_HOGBERG_1692';
 const mother='I_LAA_MALIN_LARSDOTTER_1692';
 const origin='F_LAA_HOGBERG_LARSDOTTER';
+const ranta='F_LAA_HENRIK_RANTA_EILOLA';
+const elsila='F_LAA_ELIAS_ELSILA_LANGILA';
+const rantaWife='I_LAA_LISA_ELIASDOTTER_17571211';
+const rantaChildren=new Map([
+ ['I_LAA_ELIAS_RANTA_EILOLA_17840922','22 SEP 1784'],
+ ['I_LAA_LARS_RANTA_EILOLA_17861011','11 OCT 1786'],
+ ['I_LAA_HENRIK_RANTA_EILOLA_17920627','27 JUN 1792'],
+ ['I_LAA_THOMAS_RANTA_EILOLA_17960128','28 JAN 1796'],
+ ['I_LAA_MATTS_RANTA_EILOLA_18011120','20 NOV 1801'],
+]);
 const uniqueSorted=xs=>[...new Set(xs)].sort();
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,[...rantaChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys(),origin]),'Only the documented new household may be added');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila)),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
 const shape=f=>({husb:f.husb,wife:f.wife,children:uniqueSorted(f.children)});
 for(const [id,f] of before.families){
+ if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
   case 'F725': expected.husb=split; break;
@@ -45,10 +57,74 @@ const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
- assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to)})),JSON.stringify(r));
+ assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)})),JSON.stringify(r));
 }
 const husby=after.individuals.get('I40538615662');
 assert.equal(husby.birth.date,'29 SEP 1918');
 assert.ok(husby.rawLines.some(l=>l.includes('Archival export also labels 23 Jul 1967')));
 assert.ok(husby.fams.includes('F2429')&&husby.fams.includes('F102'));
+// The duplicate household is a single marriage, not a second union or a lost child.
+assert.ok(!after.families.has('F891'));
+const marriage=after.families.get('F2429');
+assert.deepEqual(shape(marriage),{husb:'I40538615173',wife:'I40538615662',children:['I40538615165']});
+assert.equal(marriage.marriage.date,'25 May 1937');
+assert.equal(marriage.rawLines.filter(line=>line==='1 MARR').length,1);
+assert.ok(marriage.rawLines.join('\n').includes('1 DIV Y\n2 DATE BEF 1968'));
+assert.deepEqual(marriage.citations,before.families.get('F2429').citations);
+for(const id of ['F102','F2428']) assert.deepEqual(after.families.get(id).rawLines,before.families.get(id).rawLines);
+const bucco=after.individuals.get('I40538615173');
+assert.deepEqual(uniqueSorted(bucco.fams),['F2428','F2429']);
+assert.deepEqual(uniqueSorted(husby.fams),['F102','F2429']);
+assert.deepEqual(bucco.famc.map(({familyId})=>familyId),['F718']);
+assert.equal(bucco.birth.date,'21 Oct 1902');
+assert.equal(bucco.death.date,'12 Feb 1992');
+assert.ok(husby.rawLines.some(line=>line.includes('estimates birth about 1919')));
+assert.ok(!husby.rawLines.some(line=>line==='2 DATE abt 1919'));
+for(const [kept,duplicate] of [[bucco,'I352330952184'],[husby,'I352542179017']]){
+ const citations=new Set(kept.citations.map(c=>JSON.stringify(c)));
+ for(const id of [kept.id,duplicate]) {
+  for(const citation of before.individuals.get(id).citations) {
+   const expectedCitation=id==='I352542179017' && citation.apids.includes('36177422402:1030:67849553')
+     ? {...citation,context:'note'} : citation;
+   assert.ok(citations.has(JSON.stringify(expectedCitation)),id+' lost an archival citation');
+  }
+ }
+}
+const rantaHouse=after.families.get(ranta);
+assert.deepEqual(shape(rantaHouse), {husb:'I40538616650',wife:rantaWife,children:[...rantaChildren.keys()].sort()});
+assert.equal(rantaHouse.marriage.date,'19 DEC 1783');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I40538616650')),'F633');
+assert.ok(after.individuals.get('I40538616650').fams.includes(ranta));
+assert.ok(after.individuals.get(rantaWife).fams.includes(ranta));
+for (const [id,date] of rantaChildren) {
+ const child=after.individuals.get(id);
+ assert.equal(child.birth.date,date);
+ assert.equal(primaryFamilyOfOrigin(child),ranta);
+ assert.ok(child.citations.some(c=>c.sourceId===(id==='I_LAA_LARS_RANTA_EILOLA_17861011'?'S_LAA_MERIJARVI_VITAL_1782_1840':'S_LAA_MERIJARVI_1788_1810_P38')));
+}
+assert.equal(after.individuals.get('I_LAA_MATTS_RANTA_EILOLA_18011120').death.date,'16 MAR 1803');
+assert.equal(after.individuals.get('I_LAA_LARS_RANTA_EILOLA_17861011').death.date,'29 MAY 1787');
+for (const [id,burial] of [['I40538615579','26 MAR 1983'],['I40538615983','8 JUL 1948']]) {
+ const p=after.individuals.get(id);
+ assert.ok(p.rawLines.join('\n').includes('1 BURI\n2 DATE '+burial+'\n'));
+ assert.ok(p.citations.some(c=>c.sourceId==='S_LAA_STURGIS_BURIALS_2019'&&c.context==='buri'));
+}
+assert.equal(after.individuals.get('I352480509807').birth.date,'11 NOV 1928','Previously corrected Korpi birth must remain intact');
+const lisaOrigin=after.families.get(elsila);
+assert.deepEqual(shape(lisaOrigin), {husb:'I40538615441',wife:'I40538616024',children:[rantaWife]});
+assert.equal(lisaOrigin.marriage.date,'11 JAN 1756');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get(rantaWife)),elsila);
+assert.ok(after.individuals.get('I40538615441').fams.includes(elsila));
+assert.deepEqual(uniqueSorted(after.individuals.get('I40538616024').fams),['F158',elsila].sort());
+assert.deepEqual(after.families.get('F158').rawLines,before.families.get('F158').rawLines);
+const simon=after.individuals.get('I40538615583');
+assert.equal(simon.birth.date,'14 AUG 1850');
+assert.equal(primaryFamilyOfOrigin(simon),'F2337');
+assert.ok(simon.rawLines.join('\n').includes('1 BAPM\n2 DATE 18 Aug 1850\n'));
+assert.ok(simon.citations.some(c=>c.sourceId==='S_LAA_PAAVOLA_BAPTISMS_IC4_F93'&&c.context==='birt'));
+assert.ok(simon.citations.some(c=>c.sourceId==='S_LAA_PAAVOLA_BAPTISMS_IC4_F93'&&c.context==='bapm'));
+assert.equal(simon.rawLines.filter(x=>x==='1 BAPM').length,1);
+assert.ok(simon.rawLines.includes('1 PROP Black Hills Meridian homestead claim'));
+assert.equal(simon.citations.filter(c=>c.sourceId==='S_LAA_STURGIS_ADVERTISER_HOMESTEAD_1888'&&c.context==='prop').length,2);
+assert.deepEqual(after.warnings,[]);
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

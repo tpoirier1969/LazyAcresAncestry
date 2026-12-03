@@ -22,7 +22,7 @@ const DISPLAY_NAME_OVERRIDES = Object.freeze({
   I40538615819: 'Maria-Liisa Johansdotter Kauppila',
 });
 
-export function buildProofFamily(parsed) {
+export function buildProofFamily(parsed, { enforceReferenceCounts = true } = {}) {
   const { individuals, families, relationships, sources } = parsed;
   const root = requirePerson(individuals, PROOF_ROOT_ID);
   const originFamily = requireFamily(families, firstFamilyOfOrigin(root), 'home family');
@@ -60,7 +60,7 @@ export function buildProofFamily(parsed) {
   ]);
   for (const siblings of siblingGroups.values()) siblings.forEach(id => baseIncluded.add(id));
 
-  if (baseIncluded.size !== PROOF_BASE_EXPECTED_PEOPLE) {
+  if (enforceReferenceCounts && baseIncluded.size !== PROOF_BASE_EXPECTED_PEOPLE) {
     throw new Error(`Proof-tree base expected ${PROOF_BASE_EXPECTED_PEOPLE} people but produced ${baseIncluded.size}`);
   }
 
@@ -126,11 +126,12 @@ export function buildProofFamily(parsed) {
     }
   }
 
-  if (included.size !== PROOF_PRE_CHILD_EXPECTED_PEOPLE) {
+  const preChildPeople = included.size;
+  if (enforceReferenceCounts && preChildPeople !== PROOF_PRE_CHILD_EXPECTED_PEOPLE) {
     throw new Error(`Pre-child proof tree expected ${PROOF_PRE_CHILD_EXPECTED_PEOPLE} people but produced ${included.size}`);
   }
 
-  // Established child step: children of the 139-person population plus any
+  // Established child step: children of the breadth population plus any
   // missing co-parent required to show those recorded child families intact.
   const childExpansionSeeds = [...included];
   for (const seedId of childExpansionSeeds) {
@@ -163,15 +164,16 @@ export function buildProofFamily(parsed) {
     }
   }
 
-  if (included.size !== PROOF_PRE_DESCENDANT_EXPECTED_PEOPLE) {
+  const descendantSeedPeople = included.size;
+  if (enforceReferenceCounts && descendantSeedPeople !== PROOF_PRE_DESCENDANT_EXPECTED_PEOPLE) {
     throw new Error(`Pre-descendant proof tree expected ${PROOF_PRE_DESCENDANT_EXPECTED_PEOPLE} people but produced ${included.size}`);
   }
 
   // Full descendant expansion. The population that was already on the map is
-  // frozen as the 430-person seed. Every recorded child is then followed
+  // frozen as the seed. Every recorded child is then followed
   // recursively to the end of that descendant line. A missing spouse/co-parent
   // is included as supporting family context. Supporting co-parents do not seed
-  // unrelated unions unless they were one of the original 430 people or are
+  // unrelated unions unless they were one of the original seed people or are
   // themselves also reached through a descendant path.
   const descendantSeedIds = new Set(included);
   const descendantIds = new Set();
@@ -303,19 +305,19 @@ export function buildProofFamily(parsed) {
   scopedRelationships.sort(relationshipOrder);
 
   return {
-    source: `GEDCOM 430-person seed + all recorded descendants · ${people.length} people`,
+    source: `GEDCOM ${descendantSeedPeople}-person seed + all recorded descendants · ${people.length} people`,
     people,
     families: scopedFamilies,
     relationships: scopedRelationships,
     metadata: {
       relationshipAuthority: 'GEDCOM FAM records only',
       expectedPeople: people.length,
-      basePeople: PROOF_BASE_EXPECTED_PEOPLE,
-      preChildPeople: PROOF_PRE_CHILD_EXPECTED_PEOPLE,
-      descendantSeedPeople: PROOF_PRE_DESCENDANT_EXPECTED_PEOPLE,
+      basePeople: baseIncluded.size,
+      preChildPeople,
+      descendantSeedPeople,
       recursiveDescendantsAdded: descendantIds.size,
       supportingCoParentsAdded: descendantCoParentIds.size,
-      scope: 'approved proof tree and breadth population expanded to the established 430-person map, then every recorded descendant recursively plus only the supporting co-parents needed to display those descendant families',
+      scope: 'proof tree and breadth population expanded to the descendant seed, then every recorded descendant recursively plus only the supporting co-parents needed to display those descendant families',
     },
   };
 }

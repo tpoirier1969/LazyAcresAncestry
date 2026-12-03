@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import { parseGedcomFamilies } from '../src/gedcom-family-parser.js';
-import { approvedMerges, reconcileGedcom } from '../src/gedcom-reconciliation.js';
+import { approvedMerges, approvedFamilyMerges, reconcileGedcom } from '../src/gedcom-reconciliation.js';
 import { loadFamily } from '../src/data.js';
 
 const path = fs.readdirSync(new URL('../', import.meta.url)).find(p => p.endsWith('.ged'));
@@ -104,16 +104,17 @@ const edges = new Set(tree.relationships.map(({ type, familyId, from, to }) => {
 }));
 assert.equal(edges.size, tree.relationships.length, 'duplicate app relationship');
 assertSameSet(edges, expectedEdges, 'app relationships differ from effective GEDCOM relationships');
+const familyAliases = new Map(approvedFamilyMerges.map(({ remove, keep }) => [remove, keep]));
 // Continue explicitly checking all links involving the approved identity aliases.
 for (const [id, family] of rawFamilies) {
   for (const parent of [family.husb, family.wife].filter(Boolean)) {
     for (const child of family.children) if (aliases.has(parent) || aliases.has(child)) {
-      const k=relationshipKey('parent',id,canonicalId(parent),canonicalId(child));
+      const k=relationshipKey('parent',familyAliases.get(id)??id,canonicalId(parent),canonicalId(child));
       assert.ok(edges.has(k), 'approved identity merge lost parent link '+k); affectedEdges.add(k);
     }
   }
   if (family.husb && family.wife && (aliases.has(family.husb)||aliases.has(family.wife))) {
-    const k=relationshipKey('spouse',id,canonicalId(family.husb),canonicalId(family.wife));
+    const k=relationshipKey('spouse',familyAliases.get(id)??id,canonicalId(family.husb),canonicalId(family.wife));
     assert.ok(edges.has(k),'approved identity merge lost spouse link '+k); affectedEdges.add(k);
   }
 }

@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseGedcomFamilies, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 import { layoutSample } from '../src/layout.js';
+import { reconcileGedcom } from '../src/gedcom-reconciliation.js';
+import { loadFamily } from '../src/data.js';
 import {
   buildProofFamily,
   PROOF_BASE_EXPECTED_PEOPLE,
@@ -178,5 +180,26 @@ assert.equal(
   family.people.length,
   'every displayed person must connect to home through a recorded relationship or documented family-of-origin grouping',
 );
+
+// Reference counts above apply to the immutable archive only. Derive stage
+// counts from the actual role categories in the effective proof tree, then
+// confirm the full app keeps those counts instead of displaying stale metadata.
+const effective = parseGedcomFamilies(reconcileGedcom(text));
+assert.deepEqual(validateGedcomFamilyGraph(effective), []);
+const effectiveProof = buildProofFamily(effective, { enforceReferenceCounts: false });
+const countThrough = kinds => effectiveProof.people.filter(person => kinds.includes(person.proofExpansionKind)).length;
+const effectiveCounts = {
+  basePeople: countThrough([null]),
+  preChildPeople: countThrough([null, 'sibling', 'spouse']),
+  descendantSeedPeople: countThrough([null, 'sibling', 'spouse', 'child', 'co-parent']),
+};
+for (const [key, count] of Object.entries(effectiveCounts)) assert.equal(effectiveProof.metadata[key], count, key);
+assert.ok(effectiveProof.source.includes(`${effectiveCounts.descendantSeedPeople}-person seed`));
+globalThis.document = { baseURI: 'https://example.invalid/' };
+globalThis.fetch = async () => ({ ok: true, text: async () => text });
+const live = await loadFamily();
+for (const [key, count] of Object.entries(effectiveCounts)) assert.equal(live.metadata[key], count, key);
+assert.equal(live.people.length, effective.individuals.size);
+assert.equal(live.families.length, effective.families.size);
 
 console.log(`recursive descendant proof passed: ${family.people.length} people, ${recursiveDescendants.length} deeper descendants, ${recursiveCoParents.length} supporting co-parents, ${multiFamilyParents.length} multi-family parents`);

@@ -1,9 +1,18 @@
 // Approved identity corrections, preserving the archival source file.
 export const approvedMerges = [
  {keep:'I40538615092',remove:'I40538615697',reason:'Jeanne Blanchard: same parents, birth and death; retain Olivier Daigle marriage'},
- {keep:'I40538616650',remove:'I352006082085',reason:'Henrich Heikki Nevanpera: identical parents and birth; retain death record'}
+ {keep:'I40538616650',remove:'I352006082085',reason:'Henrich Heikki Nevanpera: identical parents and birth; retain death record'},
+ {keep:'I40538615173',remove:'I352330952184',reason:'Michael Mateo Bucco: same parents in F718, birth, death, and 25 May 1937 spouse'},
+ {keep:'I40538615662',remove:'I352542179017',reason:'Gertrude Husby: same spouse and 25 May 1937 marriage; retain supported 1918 birth over 1919 estimate'}
 ];
-export function reconcileGedcom(text, merges=approvedMerges) {
+// GEDCOM Corrections row 294; the original family ID remains in the immutable export.
+export const approvedFamilyMerges = [
+ {keep:'F2429',remove:'F891',reason:'Bucco–Husby 25 May 1937 marriage; F2429 retains the child, marriage citation, and divorce'}
+];
+const splitFields=block=>block.split(/\r?\n(?=1 )/);
+const uniqueFields=fields=>[...new Set(fields.map(field=>field.trimEnd()))];
+
+export function reconcileGedcom(text, merges=approvedMerges, familyMerges=merges===approvedMerges?approvedFamilyMerges:[]) {
  // Normalize only the derived tree: archival GEDCOM contains mixed newline styles.
  const newline='\n';
  text=text.replace(/\r\n/g,newline);
@@ -11,14 +20,43 @@ export function reconcileGedcom(text, merges=approvedMerges) {
  for(const {keep,remove} of merges){
   const a=blocks.findIndex(b=>b.startsWith('0 @'+keep+'@ INDI')),b=blocks.findIndex(b=>b.startsWith('0 @'+remove+'@ INDI'));
   if(a<0||b<0)throw Error('Missing approved merge record '+keep+'/'+remove);
-  const fields=s=>s.split(/\r?\n(?=1 )/).slice(1).map(x=>x.trimEnd());
-  const existing=fields(blocks[a]),incoming=fields(blocks[b]);
-  const combined=[...new Set([...existing,...incoming])];
+  const existing=splitFields(blocks[a]).slice(1), incoming=splitFields(blocks[b]).slice(1);
+  const combined=uniqueFields([...existing,...incoming]);
   blocks[a]='0 @'+keep+'@ INDI'+newline+combined.join(newline);
   blocks.splice(b,1);
   blocks=blocks.map(block=>block.replaceAll('@'+remove+'@','@'+keep+'@'));
   // Remove only identical complete level-one subtrees, preserving citations.
   blocks=blocks.map(block=>{const parts=block.split(/\r?\n(?=1 )/);return [parts[0],...new Set(parts.slice(1).map(x=>x.trimEnd()))].join(newline);});
+ }
+ for(const {keep,remove} of familyMerges){
+  const oldRef='@'+remove+'@', newRef='@'+keep+'@';
+  const a=blocks.findIndex(block=>block.startsWith('0 '+newRef+' FAM'));
+  const b=blocks.findIndex(block=>block.startsWith('0 '+oldRef+' FAM'));
+  if(a<0||b<0) throw Error('Missing approved family merge '+keep+'/'+remove);
+  const [header,...existing]=splitFields(blocks[a]);
+  const incoming=splitFields(blocks[b]).slice(1);
+  for(const role of ['1 HUSB ','1 WIFE ']){
+   if(!incoming.find(field=>field.startsWith(role)) ||
+      incoming.find(field=>field.startsWith(role))!==existing.find(field=>field.startsWith(role))) {
+    throw Error('Approved family merge spouses no longer match '+keep+'/'+remove);
+   }
+  }
+  const kept=uniqueFields(existing);
+  // A less-detailed marriage event adds nothing if the retained event
+  // contains the same text verbatim plus citations. Keep independently
+  // sourced or otherwise distinct subtrees.
+  const extra=incoming.filter(field=>{
+   const normalized=field.trimEnd();
+   return !kept.some(other=>other===normalized ||
+     (normalized.startsWith('1 MARR') && other.startsWith(normalized+newline)));
+  });
+  blocks[a]=[header,...uniqueFields([...kept,...extra])].join(newline);
+  blocks.splice(b,1);
+  blocks=blocks.map(block=>{
+   if(!block.includes(oldRef)) return block;
+   const [id,...fields]=splitFields(block.replaceAll(oldRef,newRef));
+   return [id,...uniqueFields(fields)].join(newline);
+  });
  }
  return applyRecordCorrections(blocks,newline).join(newline)+newline;
 }
@@ -27,12 +65,22 @@ export function reconcileGedcom(text, merges=approvedMerges) {
 // Simon Hellman: City of Sturgis cemetery register p. 46 and Lawrence County official history.
 // https://www.lawrence.sd.us/257/History
 export const approvedRecordCorrections = [
+  {"id": "I40538615441", "changes": [["1 FAMC @F733@", "1 FAMC @F733@\n1 FAMS @F_LAA_ELIAS_ELSILA_LANGILA@"]]},
+  {"id": "I40538616024", "changes": [["1 FAMS @F158@", "1 FAMS @F_LAA_ELIAS_ELSILA_LANGILA@\n1 FAMS @F158@"]]},
+  {"id": "I40538615583", "changes": [["1 BIRT\n2 DATE 14 AUG 1850\n2 PLAC Paavola, Oulu, Finland\n2 SOUR @S_436247514@\n3 _APID 1,9863::6954770", "1 BIRT\n2 DATE 14 AUG 1850\n2 PLAC Paavola, Oulu, Finland\n2 SOUR @S_436247514@\n3 _APID 1,9863::6954770\n2 SOUR @S_LAA_PAAVOLA_BAPTISMS_IC4_F93@\n3 PAGE Folio 93, August 1850, right page: child of crofter Simon Hellman and wife Greta; https://astia.narc.fi/uusiastia/viewer/?fileId=5812818414&aineistoId=1857680730\n2 SOUR @S_LAA_PAAVOLA_COMMUNION_IAA15_P36@\n3 PAGE Manuscript p. 36: Simon Simonis dated 14 August 1850 in the same household; https://astia.narc.fi/uusiastia/viewer/?fileId=6104217428&aineistoId=1857635276"], ["1 BAPM\n2 DATE 18 Aug 1850\n2 PLAC Paavola, Oulu,Finland\n2 SOUR @S_436247514@\n3 _APID 1,9863::6954770", "1 BAPM\n2 DATE 18 Aug 1850\n2 PLAC Paavola, Oulu,Finland\n2 SOUR @S_436247514@\n3 _APID 1,9863::6954770\n2 SOUR @S_LAA_PAAVOLA_BAPTISMS_IC4_F93@\n3 PAGE Folio 93, August 1850; https://astia.narc.fi/uusiastia/viewer/?fileId=5812818414&aineistoId=1857680730"], ["1 FAMS @F366@", "1 FAMS @F366@\n1 PROP Black Hills Meridian homestead claim\n2 DATE 15 JUN 1888\n2 PLAC Near Fort Meade, Dakota Territory\n2 NOTE Deadwood land-office notice, homestead entry 839, schedules final proof for 28 July 1888. It identifies SE¼ NE¼ and NE¼ SE¼ of section 24, township 6 north, range 5 east, and lots 2 and 3 of section 19, township 6 north, range 6 east. The notice does not establish patent approval or acreage.\n2 SOUR @S_LAA_STURGIS_ADVERTISER_HOMESTEAD_1888@\n3 PAGE Sturgis Advertiser, 4 July 1888, p. 2; https://www.loc.gov/resource/sn97065761/1888-07-04/ed-1/?sp=2\n2 SOUR @S_LAA_STURGIS_ADVERTISER_HOMESTEAD_1888@\n3 PAGE Sturgis Advertiser, 18 July 1888, p. 2; https://www.loc.gov/resource/sn97065761/1888-07-18/ed-1/?sp=2"]]},
+  {"id": "I40538616650", "changes": [["1 FAMC @F633@", "1 FAMC @F633@\n1 FAMS @F_LAA_HENRIK_RANTA_EILOLA@"], ["2 DATE 12 JUN 1809\n2 PLAC Merijarvi, Oulu, Finland", "2 DATE 12 JUN 1809\n2 PLAC Merijarvi, Oulu, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Death register, right page second June entry, Henrik Johansson aged 54; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/171.htm"]]},
+  {"id": "I40538615579", "changes": [["1 BURI\n2 PLAC Bear Butte Cemetery; Section 11, Lot: 107\n2 SOUR @S_434672719@\n3 _APID 1,60525::66460875", "1 BURI\n2 DATE 26 MAR 1983\n2 PLAC Bear Butte Cemetery; Section 11, Lot: 107\n2 SOUR @S_434672719@\n3 _APID 1,60525::66460875\n2 SOUR @S_LAA_STURGIS_BURIALS_2019@\n3 PAGE Ida Sophia Lehto, section 11 lot 107, p. 64; https://www.sturgis-sd.gov/media/Departments/Public%20Works/Cemetery/Burial%20Report%20-%20Sept%202019.pdf#page=64"]]},
+  {"id": "I40538615983", "changes": [["1 BURI\n2 PLAC Sturgis, Meade County, South Dakota, USA\n2 SOUR @S_434672719@\n3 _APID 1,60525::66460874", "1 BURI\n2 DATE 8 JUL 1948\n2 PLAC Bear Butte Cemetery, Sturgis, Meade County, South Dakota, USA\n2 SOUR @S_434672719@\n3 _APID 1,60525::66460874\n2 SOUR @S_LAA_STURGIS_BURIALS_2019@\n3 PAGE Arvid Lehto, section 11 lot 108, p. 64; https://www.sturgis-sd.gov/media/Departments/Public%20Works/Cemetery/Burial%20Report%20-%20Sept%202019.pdf#page=64"]]},
   {
     "id": "I40538615662",
     "changes": [
       [
         "1 BIRT\n2 DATE 23 JUL 1967\n2 PLAC Pontiac, MI",
         "1 NOTE Archival export also labels 23 Jul 1967, Pontiac, Michigan as a birth. This cannot be her birth: marriage to Michael Mateo Bucco is documented on 25 May 1937 (F2429, Michigan marriage record) and the 1940 census records her as his wife. Event type for the 1967 date is unknown; retain the original value here pending evidence."
+      ],
+      [
+        "1 BIRT\n2 DATE abt 1919\n2 PLAC Ishpeming, Marquette, Michigan, USA\n1 SOUR @S_440194833@\n2 PAGE Ancestry Family Tree\n2 _APID 36177422402:1030:67849553",
+        "1 NOTE Archival duplicate I352542179017 estimates birth about 1919 in Ishpeming, Marquette, Michigan. Retain that claim as a comparison; the kept record reports 29 Sep 1918.\n2 SOUR @S_440194833@\n3 PAGE Ancestry Family Tree\n3 _APID 36177422402:1030:67849553"
       ]
     ]
   },
@@ -391,6 +439,23 @@ export const approvedRecordCorrections = [
   }
 ];
 const approvedNewRecords = [
+  "0 @S_LAA_STURGIS_ADVERTISER_HOMESTEAD_1888@ SOUR\n1 TITL Sturgis Advertiser, Deadwood land office homestead notice for Simon Hellman\n1 PUBL Sturgis, Dakota Territory, 4 and 18 July 1888, p. 2",
+  "0 @I_LAA_LARS_RANTA_EILOLA_17861011@ INDI\n1 NAME Lars Henriksson /Ranta-Eilola/\n1 SEX M\n1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@\n1 BIRT\n2 DATE 11 OCT 1786\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Birth register, right page, October entry names both parents; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/17.htm\n1 DEAT\n2 DATE 29 MAY 1787\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Burial register, right page; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/163.htm\n2 NOTE Date corroborated by Merijärvi 1781–1787 communion register, manuscript p. 26; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1781-1787_ik335/32.htm",
+  "0 @F_LAA_ELIAS_ELSILA_LANGILA@ FAM\n1 HUSB @I40538615441@\n1 WIFE @I40538616024@\n1 CHIL @I_LAA_LISA_ELIASDOTTER_17571211@\n1 MARR\n2 DATE 11 JAN 1756\n2 PLAC Pyhäjoki, Finland\n2 SOUR @S_LAA_PYHAJOKI_MARRIAGES_1734_1762@\n3 PAGE Marriage register, top right entry; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/14.htm\n1 SOUR @S_LAA_PYHAJOKI_ELSILA_1756_1768@\n2 PAGE Household entries in 1756–1763 image 112 and 1763–1768 image 127; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/112.htm ; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1763-1768_mko20-25/127.htm",
+  "0 @S_LAA_PYHAJOKI_ELSILA_1756_1768@ SOUR\n1 TITL Pyhäjoki Lutheran parish communion registers, 1756–1768: Elsilä household\n1 AUTH Pyhäjoki parish, digitized by Finland’s Family History Association",
+  "0 @S_LAA_PYHAJOKI_MARRIAGES_1734_1762@ SOUR\n1 TITL Pyhäjoki Lutheran parish marriage register, 1734–1762\n1 AUTH Pyhäjoki parish, digitized by Finland’s Family History Association",
+  "0 @S_LAA_PAAVOLA_BAPTISMS_IC4_F93@ SOUR\n1 TITL Paavola Lutheran parish baptisms 1841–1872, IC:4, folio 93\n1 AUTH National Archives of Finland",
+  "0 @S_LAA_PAAVOLA_COMMUNION_IAA15_P36@ SOUR\n1 TITL Paavola Lutheran parish communion register 1865–1875, IAa:15, p. 36\n1 AUTH National Archives of Finland",
+  "0 @S_LAA_MERIJARVI_VITAL_1782_1840@ SOUR\n1 TITL Merijärvi Lutheran parish births, marriages, and deaths, 1782–1840\n1 AUTH Merijärvi parish, digitized by Finland’s Family History Association",
+  "0 @I_LAA_LISA_ELIASDOTTER_17571211@ INDI\n1 NAME Lisa Eliasdotter /Takalo Elsilä/\n1 SEX F\n1 BIRT\n2 DATE 11 DEC 1757\n2 PLAC Pyhäjoki, Finland\n2 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n3 PAGE Manuscript p. 38, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n2 SOUR @S_LAA_MERIJARVI_1811_1817_P34@\n3 PAGE Manuscript p. 34, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm\n2 SOUR @S_LAA_PYHAJOKI_ELSILA_1756_1768@\n3 PAGE 1756–1763 register image 112, daughter Lisa Eliasdotter; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/112.htm\n1 FAMC @F_LAA_ELIAS_ELSILA_LANGILA@\n1 FAMS @F_LAA_HENRIK_RANTA_EILOLA@",
+  "0 @I_LAA_ELIAS_RANTA_EILOLA_17840922@ INDI\n1 NAME Elias Henriksson /Ranta-Eilola/\n1 SEX M\n1 BIRT\n2 DATE 22 SEP 1784\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n3 PAGE Manuscript p. 38, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n2 SOUR @S_LAA_MERIJARVI_1811_1817_P34@\n3 PAGE Manuscript p. 34, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Birth register, right page, first entry: Elias, born 22 September 1784; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/13.htm\n1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@",
+  "0 @I_LAA_HENRIK_RANTA_EILOLA_17920627@ INDI\n1 NAME Henrik Henriksson /Ranta-Eilola/\n1 SEX M\n1 BIRT\n2 DATE 27 JUN 1792\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n3 PAGE Manuscript p. 38, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n2 SOUR @S_LAA_MERIJARVI_1811_1817_P34@\n3 PAGE Manuscript p. 34, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm\n1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@",
+  "0 @I_LAA_THOMAS_RANTA_EILOLA_17960128@ INDI\n1 NAME Thomas Henriksson /Ranta-Eilola/\n1 SEX M\n1 BIRT\n2 DATE 28 JAN 1796\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n3 PAGE Manuscript p. 38, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n2 SOUR @S_LAA_MERIJARVI_1811_1817_P34@\n3 PAGE Manuscript p. 34, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm\n1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@",
+  "0 @I_LAA_MATTS_RANTA_EILOLA_18011120@ INDI\n1 NAME Matts Henriksson /Ranta-Eilola/\n1 SEX M\n1 BIRT\n2 DATE 20 NOV 1801\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n3 PAGE Manuscript p. 38, Ranta Eilola household; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Birth register, right page, second entry: born 20 November, baptized 27 November 1801; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/50.htm\n1 CHR\n2 DATE 27 NOV 1801\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/50.htm\n1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@\n1 DEAT\n2 DATE 16 MAR 1803\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Death register, left page, third entry: Matts, son of Henrik Johansson; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/167.htm",
+  "0 @F_LAA_HENRIK_RANTA_EILOLA@ FAM\n1 HUSB @I40538616650@\n1 WIFE @I_LAA_LISA_ELIASDOTTER_17571211@\n1 CHIL @I_LAA_ELIAS_RANTA_EILOLA_17840922@\n1 CHIL @I_LAA_LARS_RANTA_EILOLA_17861011@\n1 CHIL @I_LAA_HENRIK_RANTA_EILOLA_17920627@\n1 CHIL @I_LAA_THOMAS_RANTA_EILOLA_17960128@\n1 CHIL @I_LAA_MATTS_RANTA_EILOLA_18011120@\n1 MARR\n2 DATE 19 DEC 1783\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@\n3 PAGE Marriage register, left page: Henrik Johansson and Lisa Eliasdotter; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/148.htm\n1 SOUR @S_LAA_MERIJARVI_1788_1810_P38@\n2 PAGE Manuscript p. 38; wife and four sons; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/209.htm\n1 SOUR @S_LAA_MERIJARVI_1811_1817_P34@\n2 PAGE Manuscript p. 34; widow Lisa and surviving sons; https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm\n1 NOTE Distinct from neighboring Henrik Samuelsson and his wife Lisa Henriksdotter, manuscript p. 37.",
+  "0 @S_LAA_MERIJARVI_1788_1810_P38@ SOUR\n1 TITL Merijärvi Lutheran parish communion register, 1788–1810, p. 38\n1 AUTH Merijärvi parish, digitized by Finland’s Family History Association",
+  "0 @S_LAA_MERIJARVI_1811_1817_P34@ SOUR\n1 TITL Merijärvi Lutheran parish communion register, 1811–1817 section, p. 34\n1 AUTH Merijärvi parish, digitized by Finland’s Family History Association",
+  "0 @S_LAA_STURGIS_BURIALS_2019@ SOUR\n1 TITL Bear Butte Cemetery Burial Activity Report, September 2019\n1 AUTH City of Sturgis, South Dakota",
   "0 @I_LAA_MATTS_ESKILSSON_17850811@ INDI\n1 NAME Matts Eskilsson /Kauppila/\n2 GIVN Matts Eskilsson\n2 SURN Kauppila\n2 SOUR @S_436247514@\n3 _APID 1,9863::12373737\n1 SEX M\n1 FAMC @F792@\n1 FAMS @F725@\n1 BIRT\n2 DATE 11 AUG 1785\n2 PLAC Merijärvi, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 47; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n1 DEAT\n2 DATE JUN 1829\n2 PLAC Merijärvi, Finland\n2 NOTE Archived merged record gives 17 Jun 1829. Probate index corroborates month and year, wife and children; exact day still requires death register.\n2 SOUR Ilpo Kojola, Merijärvi probate inventory index\n3 PAGE Salo Ecll:2, no. 323; inventory 14 Dec 1829; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_merijarvi_ao.pdf\n1 NOTE Separated from archival record I352049443923, which also describes a different man named Matts Joransson Rubin. Family F725 retains the existing children; F792 parents are confirmed by the 1802 register. Legacy family-tree citations remain in the immutable archival record.",
   "0 @I_LAA_MATTS_ESKILSSON_HOGBERG_1692@ INDI\n1 NAME Matts Eskilsson /Högberg Kauppila/\n1 SEX M\n1 BIRT\n2 DATE 20 SEP 1692\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1742 p. 115; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742\n1 DEAT\n2 DATE 21 AUG 1765\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1781 p. 31; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781\n1 OCCU Corporal\n1 FAMS @F_LAA_HOGBERG_LARSDOTTER@",
   "0 @I_LAA_MALIN_LARSDOTTER_1692@ INDI\n1 NAME Malin /Larsdotter/\n1 SEX F\n1 BIRT\n2 DATE 1692\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1742 p. 115; https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742\n1 FAMS @F_LAA_HOGBERG_LARSDOTTER@",

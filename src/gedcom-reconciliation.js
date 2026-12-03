@@ -314,7 +314,7 @@ export const approvedRecordCorrections = [
     "changes": [
       [
         "1 DEAT\n2 DATE 04 Jun 1809\n2 PLAC Hjälmseryd, Jönköping, Sweden\n1 BURI\n2 DATE 11 Jun 1809\n2 SOUR @S_429339880@\n3 _APID 1,60362::3077572",
-        "1 NOTE Removed misattributed Swedish death and burial: Merijärvi 1802 p. 45 records Johan remarrying 29 Dec 1809, after alleged death 4 Jun 1809. Actual death unknown. Archived Swedish citations preserved. https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+        "1 DEAT\n2 DATE 10 APR 1816\n2 PLAC Merijärvi, Finland\n2 SOUR Ilpo Kojola, Salo probate inventory index\n3 PAGE Salo 160, p. 352; inventory 22 Jul 1816; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_k.pdf#page=29\n2 NOTE Probate index identifies Johan Philipsson by both wives and children Beata, Liisa and Philip; original inventory not inspected.\n1 NOTE Removed misattributed Swedish death and burial: Merijärvi 1802 p. 45 records Johan remarrying 29 Dec 1809, after alleged death 4 Jun 1809. Archived Swedish citations preserved. https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
       ]
     ]
   },
@@ -323,7 +323,7 @@ export const approvedRecordCorrections = [
     "changes": [
       [
         "2 DATE 13 NOV 1808",
-        "2 DATE 13 OCT 1808\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+        "2 DATE BET 13 OCT 1808 AND 13 NOV 1808\n2 NOTE Death month disputed: communion register transcription gives 13 Oct; two probate entries dated 12 Apr 1809 and 16 Apr 1811 both give 13 Nov. Original death register needed.\n2 SOUR Parish communion register, published transcription\n3 PAGE Merijärvi 1802 p. 45; https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802\n2 SOUR Ilpo Kojola, Salo probate inventory index\n3 PAGE Salo 161 p. 314 and Ecll:1 p. 369; https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_k.pdf#page=29"
       ]
     ]
   }

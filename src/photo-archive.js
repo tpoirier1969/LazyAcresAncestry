@@ -1,3 +1,4 @@
+import { archivePreviewDigest } from './preview-region.js';
 const APP_VERSION = new URL(import.meta.url).searchParams.get('appv') || (await import('./version.js?releaseCheck='+Date.now())).APP_VERSION;
 import { locationPresentation, archivePath, historicalClues, ageDateSuggestion, lifespanLabel, lifespanDateIntersection, gedcomYear } from './photo-metadata.js';
 import { peopleReviewState, identityLabels, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE, approvedPhotoFields, proposalFieldStatus, approvedPhotoPeople, mergeCatalogPersonEntries, photoCollections, photoCollection, MISSING_FACET, missingFacetLabels, facetKeys, matchesFacet, personInFamily } from './photo-research.js';
@@ -6,7 +7,7 @@ const config=window.LAZY_ACRES_ANCESTRY_CONFIG;
 const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.tablePrefix;
 $('version').textContent='v'+APP_VERSION;
 let session=null,editor=false,records=[],shown=[],page=0,current=null;
-let draftRegion=null,markMode=false,activeStage=null,treePromise=null,treePeople=[],treePersonIndex=new Map(),noteRows=[],annotationIndex=new Map(),personQuery=new URLSearchParams(location.search).get('person');
+let draftRegion=null,draftRegionDigest=null,markMode=false,activeStage=null,treePromise=null,treePeople=[],treePersonIndex=new Map(),noteRows=[],annotationIndex=new Map(),personQuery=new URLSearchParams(location.search).get('person');
 const pageSize=48,storageKey='lazy-acres-ancestry-archive-session';
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}
 async function api(path,{method='GET',body,auth=true,retry=true}={}){if(auth&&session?.refresh_token&&session.expires_at&&session.expires_at<Date.now()/1000+60)await refreshSession();const headers={apikey:key,'Content-Type':'application/json'};if(auth&&session?.access_token)headers.Authorization='Bearer '+session.access_token;const r=await fetch(base+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});const t=await r.text();let data;try{data=JSON.parse(t)}catch{data=t}if(r.status===401&&auth&&retry&&session?.refresh_token&&await refreshSession())return api(path,{method,body,auth,retry:false});if(!r.ok){const e=Error(data?.msg||data?.message||data?.error_description||data?.error||'Request failed: '+r.status);e.status=r.status;throw e;}return data;}
@@ -206,7 +207,7 @@ function drawRegions(){if(!activeStage)return;activeStage.querySelectorAll('.reg
 function wireRegion(stage,img,r,bar){const mark=element('button','Mark region'),clear=element('button','Clear mark');mark.type=clear.type='button';mark.className=clear.className='regionControl';mark.hidden=clear.hidden=true;mark.onclick=()=>{if(!img.naturalWidth)return;markMode=!markMode;stage.classList.toggle('marking',markMode);mark.textContent=markMode?'Cancel marking':'Mark region';};clear.onclick=()=>{draftRegion=null;drawRegions();$('regionStatus').textContent='Whole photograph';};bar.append(mark,clear);let start=null;
 function point(e){const b=img.getBoundingClientRect();return {x:Math.max(0,Math.min(1,(e.clientX-b.left)/b.width)),y:Math.max(0,Math.min(1,(e.clientY-b.top)/b.height))};}
 function rect(a,b){return {x:Math.min(a.x,b.x),y:Math.min(a.y,b.y),width:Math.abs(a.x-b.x),height:Math.abs(a.y-b.y),coordinate_space:'normalized-preview-v1'};}
-stage.addEventListener('pointerdown',e=>{if(!markMode||!img.naturalWidth||e.button!==0)return;e.preventDefault();stage.setPointerCapture(e.pointerId);start=point(e);});stage.addEventListener('pointermove',e=>{if(!start)return;draftRegion=rect(start,point(e));drawRegions();});stage.addEventListener('pointerup',e=>{if(!start)return;draftRegion=rect(start,point(e));start=null;if(draftRegion.width<.005||draftRegion.height<.005)draftRegion=null;markMode=false;stage.classList.remove('marking');mark.textContent='Mark region';drawRegions();$('regionStatus').textContent=draftRegion?'Marked region selected':'Whole photograph';if(draftRegion)$('annotation').scrollIntoView({block:'nearest',behavior:'smooth'});});stage.addEventListener('pointercancel',()=>{start=null;draftRegion=null;drawRegions();});img.draggable=false;img.addEventListener('load',drawRegions);}
+stage.addEventListener('pointerdown',e=>{if(!markMode||!img.naturalWidth||e.button!==0)return;e.preventDefault();stage.setPointerCapture(e.pointerId);start=point(e);});stage.addEventListener('pointermove',e=>{if(!start)return;draftRegion=rect(start,point(e));drawRegions();});stage.addEventListener('pointerup',e=>{if(!start)return;draftRegion=rect(start,point(e));start=null;if(draftRegion.width<.005||draftRegion.height<.005)draftRegion=null;draftRegionDigest=draftRegion?{region:draftRegion,sha:archivePreviewDigest(img.currentSrc||img.src)}:null;markMode=false;stage.classList.remove('marking');mark.textContent='Mark region';drawRegions();$('regionStatus').textContent=draftRegion?'Marked region selected':'Whole photograph';if(draftRegion)$('annotation').scrollIntoView({block:'nearest',behavior:'smooth'});});stage.addEventListener('pointercancel',()=>{start=null;draftRegion=null;drawRegions();});img.draggable=false;img.addEventListener('load',drawRegions);}
 let treePrefetchScheduled=false;
 function scheduleTreePrefetch(){
  if(treePrefetchScheduled||navigator.connection?.saveData||['slow-2g','2g'].includes(navigator.connection?.effectiveType))return;
@@ -351,7 +352,11 @@ $('annotation').onsubmit=async e=>{
  if(!message){$('saveStatus').textContent='Add a note or proposed value.';return;}
  const submit=$('annotation').querySelector('button[type=submit]');submit.disabled=true;
  try{
-  const marked=validRegion(region)?region:null;
+  let marked=validRegion(region)?region:null;
+  if(editor&&type==='person'&&marked&&draftRegionDigest?.region===region){
+   const hash=await draftRegionDigest.sha;
+   if(hash)marked={...marked,preview_sha256:hash};
+  }
   if(editor){const u=await api('/auth/v1/user');await api('/rest/v1/'+prefix+'photo_annotations',{method:'POST',body:{photo_id:r.id,author_id:u.id,annotation_type:type,note:message,region:marked,gedcom_id:gedcomId,proposed_changes:changes,status:'proposed'}});}
   else{await api('/rest/v1/rpc/'+prefix+'submit_visitor_note',{method:'POST',body:{p_photo_id:r.id,p_name:visitorName,p_type:type,p_note:message,p_region:marked,p_gedcom_id:gedcomId,p_changes:changes},auth:false});}
   if(current!==r){if(editor)await loadAnnotationIndex();renderQueue();return;}

@@ -26,3 +26,25 @@ assert.equal(nextMissingPortrait(people,isDismissed,'I1').id,'I2');
 dismissed.add('I2');dismissed.add('I5');
 assert.equal(nextMissingPortrait(people,isDismissed,'I5'),null);
 console.log('Portrait queue excludes dismissals and advances, wraps, restores and handles the empty queue');
+
+const { verifiedPreviewRegion, cropControlsForRegion } = await import('../src/profile-photos.js');
+const { archivePreviewDigest } = await import('../src/preview-region.js');
+const digest=await archivePreviewDigest('data:image/jpeg;base64,eA==');
+assert.equal(digest,'2d711642b726b04401627ca9fbac32f5c8530fb1903cc4db02258717921a4881');
+assert.equal(await archivePreviewDigest('https://example.com/photo.jpg'),null);
+const rect={x:.65,y:.25,width:.1,height:.16,preview_sha256:digest};
+assert.equal(verifiedPreviewRegion({region:rect},digest),rect);
+assert.equal(verifiedPreviewRegion({region:rect},'a'.repeat(64)),null);
+assert.equal(verifiedPreviewRegion({region:{...rect,width:8}},digest),null);
+assert.equal(verifiedPreviewRegion({region:{x:.2,y:.2,width:.2,height:.2}},digest),null);
+for(const [w,h] of [[480,320],[320,480],[480,480]]){
+ const controls=cropControlsForRegion(w,h,rect);
+ assert.ok(controls.zoom>1);
+ const crop=cropFromControls(w,h,controls.zoom,controls.px,controls.py);
+ assert.ok(validCrop(crop));
+ assert.ok(crop.x<=rect.x&&crop.x+crop.width>=rect.x+rect.width);
+ assert.ok(crop.y<=rect.y&&crop.y+crop.height>=rect.y+rect.height);
+}
+const edge=cropControlsForRegion(480,320,{x:.95,y:.95,width:.05,height:.05},3);
+assert.equal(edge.zoom,3);assert.equal(edge.px,1);assert.equal(edge.py,1);
+console.log('Face crop centers within bounds; only rectangles bound to the exact JPEG are shown');

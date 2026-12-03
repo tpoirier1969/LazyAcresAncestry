@@ -26,10 +26,13 @@ const rantaChildren=new Map([
 const eliasFamily='F_LAA_ELIAS_RANTA_EILOLA_MIKKOLA';
 const eliasWife='I_LAA_LISA_THOMASDOTTER_MIKKOLA_17850522';
 const eliasChildren=new Map([["I_LAA_CARIN_ELIASDOTTER_RANTA_18060914", "14 SEP 1806", "60"], ["I_LAA_ELISABETH_ELIASDOTTER_RANTA_18081028", "28 OCT 1808", "64"], ["I_LAA_ANNA_CHRISTINA_ELIASDOTTER_RANTA_18110213", "13 FEB 1811", "67"], ["I_LAA_MARIA_BRITA_ELIASDOTTER_RANTA_18130414", "14 APR 1813", "71"]].map(([id,date,scan])=>[id,{date,scan}]));
+const kemiMother='I_LAA_SUSANNA_MATTSDOTTER_KIVINIEMI_1826';
+const kemiBrother='I_LAA_JUHAN_ADOLF_KIVINIEMI_18640624';
+const kemiFamilies=['F_LAA_SUSANNA_KIVINIEMI_MATTI','F_LAA_SUSANNA_KIVINIEMI_JOHAN'];
 const uniqueSorted=xs=>[...new Set(xs)].sort();
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily)),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies)),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
@@ -55,7 +58,7 @@ for(const [person,family] of [[split,'F792'],['I352058293354','F368'],['I4053861
 }
 assert.equal(after.individuals.get('I40538615802').famc.find(f=>f.familyId==='F2445')?.pedigree,'step');
 const changedFamilies=new Set(['F725','F792','F368','F2491','F2955','F1982','F765','F795','F864','F2445']);
-const changedChildren=new Set([split,'I352049443923','I352058293354','I40538615771','I40538615796','I40538615802',retired]);
+const changedChildren=new Set([split,'I352049443923','I352058293354','I40538615771','I40538615796','I40538615802','I40538615865',retired]);
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
@@ -207,4 +210,17 @@ assert.equal(ida.rawLines.filter(x=>x==='1 BIRT').length,1);
 const elisabeth=after.individuals.get('I40538615791');
 assert.ok(elisabeth.rawLines.join('\n').includes('1 BAPM\n2 DATE 23 FEB 1851'));
 assert.equal(elisabeth.rawLines.filter(x=>x==='1 BIRT').length,1);
+const mattKiv=after.individuals.get('I40538615865');
+assert.equal(mattKiv.birth.date,'17 MAR 1861');
+assert.ok(mattKiv.birth.place.includes('Kemi'));
+assert.ok(mattKiv.fams.includes('F124'));
+assert.equal(primaryFamilyOfOrigin(mattKiv),kemiFamilies[0]);
+assert.equal(primaryFamilyOfOrigin(after.individuals.get(kemiBrother)),kemiFamilies[1]);
+assert.deepEqual(shape(after.families.get(kemiFamilies[0])),shape({husb:null,wife:kemiMother,children:['I40538615865']}));
+assert.deepEqual(shape(after.families.get(kemiFamilies[1])),shape({husb:null,wife:kemiMother,children:[kemiBrother]}));
+assert.ok(mattKiv.rawLines.join('\n').includes('1 BAPM\n2 DATE 19 MAR 1861'));
+assert.equal(after.individuals.get(kemiBrother).birth.date,'24 JUN 1864');
+assert.ok(after.individuals.get(kemiBrother).rawLines.join('\n').includes('1 BAPM\n2 DATE 3 JUL 1864'));
+assert.equal(after.individuals.get(kemiMother).birth.date,'1 NOV 1826');
+assert.ok(after.individuals.get(kemiMother).fams.every(id=>kemiFamilies.includes(id)));
 console.log('APPROVED_CORRECTIONS_VALIDATED',after.individuals.size,after.families.size);

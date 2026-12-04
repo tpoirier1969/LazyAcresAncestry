@@ -354,3 +354,70 @@ function addVisible(visible, id) {
   visible.add(id);
   return true;
 }
+
+// Sibling controls use recorded primary parent links, including shared-parent
+// half siblings. These links guide visibility only; no genealogy is modified.
+export function siblingBranchView(candidateIds, ancestryVisible, choices, closedAncestors, people, relationships, rootId) {
+  const known = new Set(people.map(person => person.id));
+  const names = new Map(people.map(person => [person.id, person.name]));
+  const { parents, children } = parentChildMaps(known, relationships);
+  const spouses = spouseNeighbors(known, relationships);
+  const visible = new Set(ancestryVisible);
+  const siblingsOf = id => [...new Set([...(parents.get(id) || [])].flatMap(parent => [...children.get(parent)]))]
+    .filter(relative => relative !== id);
+  const addHouseholds = (siblings, allowed) => {
+    for (const id of siblings) {
+      if (allowed && !allowed.has(id)) continue;
+      visible.add(id);
+      for (const mate of spouses.get(id) || []) if (!allowed || allowed.has(mate)) visible.add(mate);
+    }
+  };
+  // Closing a person's ancestors does not close their own lateral branch.
+  // Retain only siblings/spouses already in the window, not a new expansion.
+  for (const id of closedAncestors) if (visible.has(id)) addHouseholds(siblingsOf(id), candidateIds);
+
+  const direct = new Set([
+    ...generationDepths(rootId, parents).keys(),
+    ...generationDepths(rootId, children).keys(),
+    ...(spouses.get(rootId) || []),
+  ]);
+  // A single left-to-right pass keeps state ordered by the person's most
+  // recent click. Choices for an off-screen anchor are retained for later.
+  for (const [id, open] of choices) {
+    if (!visible.has(id)) continue;
+    const siblings = siblingsOf(id);
+    if (open) {
+      addHouseholds(siblings);
+      continue;
+    }
+    const keep = new Set([id, ...(parents.get(id) || []), ...(children.get(id) || []), ...(spouses.get(id) || [])]);
+    const removable = siblings.filter(sibling => !keep.has(sibling) && !direct.has(sibling));
+    removable.forEach(sibling => visible.delete(sibling));
+    for (const sibling of removable) for (const mate of spouses.get(sibling) || []) {
+      if (!keep.has(mate) && !direct.has(mate) && ![...(spouses.get(mate) || [])].some(other => visible.has(other))) {
+        visible.delete(mate);
+      }
+    }
+  }
+  const controls = [];
+  const lateralLinks = [];
+  const idsByPerson = new Map();
+  for (const id of visible) {
+    const siblings = siblingsOf(id);
+    if (!siblings.length) continue;
+    idsByPerson.set(id, siblings);
+    const hasParent = [...parents.get(id)].some(parent => visible.has(parent));
+    for (const sibling of siblings) {
+      if (visible.has(sibling) && id < sibling && (!hasParent
+          || ![...parents.get(sibling)].some(parent => visible.has(parent) && parents.get(id).has(parent)))) {
+        lateralLinks.push({ from: id, to: sibling });
+      }
+    }
+    const actionable = siblings.filter(sibling => sibling !== rootId && !direct.has(sibling));
+    if (!actionable.length) continue;
+    controls.push({ personId: id, name: names.get(id),
+      expanded: actionable.every(sibling => visible.has(sibling) && [...(spouses.get(sibling) || [])].every(mate => visible.has(mate))),
+    });
+  }
+  return { visible, controls, lateralLinks, idsByPerson };
+}

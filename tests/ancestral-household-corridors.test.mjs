@@ -101,4 +101,48 @@ for (const scene of [homeScene, donnaScene]) {
   assert.ok(crossingCount(scene.relationshipPlan.familyRoutes) <= crossingCount(baselineRoutes),
     'fixing the highlighted families must not increase the complete view’s crossing count');
 }
+const separate = makeScene(home);
+const paternalSibling = 'I352464230911', maternalSiblings = ['I352494082996', 'I352464367000'];
+separate.toggleAncestorBranch(donna);
+separate.toggleAncestorBranch(parents.father);
+separate.toggleAncestorBranch(parents.mother);
+assert(!separate.visibleIds.has(paternalSibling) && maternalSiblings.every(id => !separate.visibleIds.has(id)),
+  'parent arrows do not open the siblings of each ancestor');
+separate.toggleSiblingBranch(parents.father);
+separate.toggleSiblingBranch(parents.mother);
+assert(separate.visibleIds.has(paternalSibling) && maternalSiblings.every(id => separate.visibleIds.has(id)),
+  'the independent sibling arrows show both households');
+for (const sibling of [paternalSibling, ...maternalSiblings]) for (const link of family.relationships) {
+  if (link.type !== 'spouse' || (link.from !== sibling && link.to !== sibling)) continue;
+  assert(separate.visibleIds.has(link.from) && separate.visibleIds.has(link.to),
+    'recorded spouses follow each newly shown sibling');
+}
+verify(separate, false);
+separate.toggleSiblingBranch(parents.mother);
+assert(maternalSiblings.every(id => !separate.visibleIds.has(id)) && separate.visibleIds.has(paternalSibling),
+  'siblings can be folded independently across the two lines');
+for (const parent of Object.values(parents)) {
+  assert(separate.parentBranchFamilies.find(control => control.personId === parent)?.expanded);
+}
+const deep = makeScene(home);
+const depths = new Map([[donna, 0]]);
+const queue = [donna], checked = new Set();
+for (const id of queue) {
+  const depth = depths.get(id);
+  if (depth > 3) continue;
+  const parents = family.relationships.filter(link => link.type === 'parent' && link.to === id);
+  const parentControl = deep.parentBranchFamilies.find(control => control.personId === id);
+  if (parentControl && !parentControl.expanded) deep.toggleAncestorBranch(id);
+  const siblingControl = deep.siblingBranchFamilies.find(control => control.personId === id);
+  if (siblingControl && !siblingControl.expanded) deep.toggleSiblingBranch(id);
+  for (const parent of parents) {
+    if (!depths.has(parent.from)) { depths.set(parent.from, depth + 1); queue.push(parent.from); }
+    for (const link of family.relationships) {
+      if (link.type !== 'parent' || link.from !== parent.from || link.to === id) continue;
+      checked.add(id + '|' + link.to);
+      assert.ok(deep.visibleIds.has(link.to), 'the separate sibling control reaches documented full and half siblings at depth');
+    }
+  }
+}
+assert.ok(checked.size >= 50, 'exercise the original omitted groups across several generations');
 console.log('Donna’s two arrow orders and the initially visible Poirier/Bucco households have separate grandparent routes.');

@@ -928,3 +928,54 @@ export function reduceCollateralCorridorConflicts(planar, rows, relationships) {
   }
   return improvements;
 }
+
+// Small lateral expansions use the anchor's existing row and put each new
+// couple down together, away from the anchor's marriage/ancestry corridor.
+export function revealedSiblingSlots(anchorId, missing, siblingIds, relationships, proposed, current, occupied) {
+  const slots = new Map();
+  const anchor = anchorId && current(anchorId);
+  if (!anchor || !missing.size) return slots;
+  const spouses = new Map();
+  for (const { type, from, to } of relationships) {
+    if (type !== 'spouse') continue;
+    if (!spouses.has(from)) spouses.set(from, []);
+    if (!spouses.has(to)) spouses.set(to, []);
+    spouses.get(from).push(to);
+    spouses.get(to).push(from);
+  }
+  const anchorMate = (spouses.get(anchorId) || []).map(current).find(point => point && Math.abs(point.y - anchor.y) < .02);
+  const siblingSet = new Set(siblingIds);
+  const groupIds = new Set(siblingIds.filter(id => missing.has(id)));
+  for (const siblingId of siblingSet) for (const mate of spouses.get(siblingId) || []) {
+    if (missing.has(mate)) groupIds.add(mate);
+  }
+  const direction = anchorMate ? Math.sign(anchor.x - anchorMate.x) || 1
+    : Math.sign((proposed(siblingIds.find(id => groupIds.has(id)))?.x ?? 0) - (proposed(anchorId)?.x ?? 0)) || 1;
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  let edge = anchor.x + direction * gap;
+  const visited = new Set();
+  for (const id of groupIds) {
+    if (visited.has(id)) continue;
+    const group = [id];
+    visited.add(id);
+    for (const member of group) for (const mate of spouses.get(member) || []) {
+      if (groupIds.has(mate) && !visited.has(mate)) {
+        visited.add(mate);
+        group.push(mate);
+      }
+    }
+    group.sort((a, b) => (proposed(a)?.x ?? 0) - (proposed(b)?.x ?? 0) || a.localeCompare(b));
+    if (direction < 0) group.reverse();
+    const step = Math.max(gap, FAMILY_VIEW_SPACING.COUPLE_GAP);
+    const conflicts = start => group.some((_, i) => occupied.some(point =>
+      Math.abs(point.y - anchor.y) < .02 && Math.abs(point.x - (start + i * direction * step)) < gap - 1e-6));
+    while (conflicts(edge)) edge += direction * gap;
+    group.forEach((member, i) => {
+      const point = { x: edge + i * direction * step, y: anchor.y };
+      slots.set(member, point);
+      occupied.push({ id: member, ...point, locked: true });
+    });
+    edge += direction * (step * (group.length - 1) + gap);
+  }
+  return slots;
+}

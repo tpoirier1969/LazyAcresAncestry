@@ -20,7 +20,7 @@ const ROLE_LEVEL = Object.freeze({
   'sibling-descendant': -1,
 });
 
-export function layoutSample(people, radius, relationships = []) {
+export function layoutSample(people, radius, relationships = [], lateralLinks = []) {
   const positions = new Map();
   if (!people.length) return positions;
   const graph = relationships.length ? relationships : (people.relationships || []);
@@ -29,7 +29,7 @@ export function layoutSample(people, radius, relationships = []) {
   const parentLinks = graph.filter(link => link.type === 'parent' && known.has(link.from) && known.has(link.to));
   const spouseLinks = graph.filter(link => link.type === 'spouse' && known.has(link.from) && known.has(link.to));
   const root = people.find(person => person.role === 'root') || people[0];
-  const levels = assignGenerations(people, root.id, parentLinks, spouseLinks);
+  const levels = assignGenerations(people, root.id, parentLinks, spouseLinks, lateralLinks);
   const parentsByChild = collectParents(parentLinks);
   const originFamilyKeys = collectOriginFamilyKeys(parentLinks);
   const spouseAdjacency = collectSpouses(spouseLinks);
@@ -101,13 +101,13 @@ function separateRootSpouseAncestry(planar, rootId, spouseAdjacency, parentsByCh
   }
 }
 
-function assignGenerations(people, rootId, parentLinks, spouseLinks) {
+function assignGenerations(people, rootId, parentLinks, spouseLinks, lateralLinks) {
   const adjacency = new Map(people.map(person => [person.id, []]));
   parentLinks.forEach(link => {
     adjacency.get(link.from)?.push([link.to, -1]);
     adjacency.get(link.to)?.push([link.from, 1]);
   });
-  spouseLinks.forEach(link => {
+  [...spouseLinks, ...lateralLinks].forEach(link => {
     adjacency.get(link.from)?.push([link.to, 0]);
     adjacency.get(link.to)?.push([link.from, 0]);
   });

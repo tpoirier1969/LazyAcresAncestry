@@ -130,3 +130,12 @@
 .tree-ancestor-arrow[aria-expanded="true"]::after { transform: translateY(-2px) rotate(45deg); }
 .tree-ancestor-arrow:hover::before { background: #fff3d6; }
 .tree-ancestor-arrow:focus-visible { outline: 2px solid #653128; outline-offset: 1px; border-radius: 50%; }
+
+
+/* A sideways chevron opens siblings without moving the ancestor control. */
+.tree-sibling-arrow::before { border-color: #69501e; background: #ead49d; }
+.tree-sibling-arrow { color: #604415; }
+.tree-sibling-arrow::after { transform: translateX(-1px) rotate(-45deg); }
+.tree-sibling-arrow[aria-expanded="true"]::after { transform: translateX(1px) rotate(135deg); }
+.tree-sibling-arrow[data-side="left"]::after { transform: translateX(1px) rotate(135deg); }
+.tree-sibling-arrow[data-side="left"][aria-expanded="true"]::after { transform: translateX(-1px) rotate(-45deg); }

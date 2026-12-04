@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { closedAncestorLink, idsAfterAncestorFolds, parentBranchControls } from '../src/tree-view.js';
+import { closedAncestorLink, idsAfterAncestorFolds, parentBranchControls, siblingBranchView } from '../src/tree-view.js';
 import { GlobeScene } from '../src/scene.js';
 
 const people = ['me', 'mother', 'father', 'maternal grandmother', 'maternal grandfather', 'paternal grandmother', 'paternal grandfather', 'paternal great-grandmother', 'paternal great-grandfather', 'paternal granduncle', 'shared ancestor', 'unplaced'].map(id => ({id, name: id}));
@@ -59,12 +59,12 @@ globe.toggleAncestorBranch('mother');
 assert.deepEqual(globe.visibleIds, momFold);
 assertStill();
 globe.toggleAncestorBranch('paternal grandmother');
-assert.deepEqual(globe.visibleIds, nested);
+assert.deepEqual(globe.visibleIds, new Set([...nested, 'paternal granduncle']), 'closing parents leaves already visible siblings in place');
 assertStill();
 globe.toggleAncestorBranch('father');
 assert(!globe.visibleIds.has('paternal grandmother'));
 globe.toggleAncestorBranch('father');
-assert.deepEqual(globe.visibleIds, nested, 'reopening an outer gate preserves the inner branch state');
+assert.deepEqual(globe.visibleIds, new Set([...nested, 'paternal granduncle']), 'reopening an outer gate preserves both inner controls');
 assertStill();
 globe.toggleAncestorBranch('mother');
 assert(globe.visibleIds.has('maternal grandmother') && !globe.visibleIds.has('paternal great-grandmother'));
@@ -84,4 +84,72 @@ globe.toggleAncestorBranch('paternal grandmother');
 assert(globe.visibleIds.has('paternal great-grandfather') && !globe.visibleIds.has('paternal granduncle'));
 for (const [id, point] of before) assert.equal(globe.positions.get(id), point);
 
+// Sibling controls remain usable with the origin parents folded, and do
+// not unfold them or affect the selected ancestor’s child.
+globe.toggleAncestorBranch('paternal grandmother');
+const collapsed = new Set(globe.closedAncestorIds);
+assert(!globe.visibleIds.has('paternal great-grandmother'));
+globe.toggleSiblingBranch('paternal grandmother');
+assert(globe.visibleIds.has('paternal granduncle'));
+assert(globe.visibleIds.has('father'));
+assert(!globe.visibleIds.has('paternal great-grandmother'));
+assert.deepEqual(globe.closedAncestorIds, collapsed);
+globe.toggleAncestorBranch('paternal grandmother');
+assert(globe.visibleIds.has('paternal great-grandmother') && globe.visibleIds.has('paternal granduncle'));
+globe.toggleSiblingBranch('paternal grandmother');
+assert(!globe.visibleIds.has('paternal granduncle') && globe.visibleIds.has('paternal great-grandmother'));
+
 console.log('independent multi-generation ancestor folds keep shared paths and preserve existing plaque positions');
+
+// One shared recorded parent qualifies, but not a step relationship. A
+// sibling's spouse is shown even when the parent household is off screen.
+const labels = ['home','dad','mom','half','half-spouse','other-parent','step','step-parent','child'];
+const familyLinks = [
+  ...family('original', ['dad','mom'], ['home']),
+  ...family('other', ['dad','other-parent'], ['half']),
+  ...family('step', ['other-parent','step-parent'], ['step']),
+  ...family('current', ['home'], ['child']),
+  {type:'spouse',from:'half',to:'half-spouse',familyId:'half-spouses'},
+];
+const p = labels.map(id => ({id, name:id}));
+const ids = new Set(['home','child']);
+const closed = new Set(['home']);
+const view = choices => siblingBranchView(ids, ids, new Map(choices), closed, p, familyLinks, 'home');
+assert.equal(view([]).controls.find(x => x.personId === 'home').expanded, false);
+const shown = view([['home',true]]);
+assert.deepEqual(shown.visible, new Set(['home','child','half','half-spouse']));
+assert.deepEqual(shown.lateralLinks, [{from:'half',to:'home'}]);
+assert.deepEqual(view([['home',false]]).visible, ids);
+
+// The side arrow is separate from the up arrow, points away from a visible
+// spouse card, and offers a named keyboard-accessible button on a phone width.
+const buttons = [];
+const previousDocument = globalThis.document;
+globalThis.document = { createElement() {
+  const attrs = new Map();
+  return { style: {}, dataset: {}, setAttribute: (k,v) => attrs.set(k,v),
+    getAttribute: k => attrs.get(k), addEventListener(event, listener) { this[event] = listener; }, remove() {} };
+} };
+try {
+  const ui = Object.assign(Object.create(GlobeScene.prototype), {
+    ancestorButtonLayer: { clientWidth: 390, clientHeight: 750, appendChild: button => buttons.push(button) },
+    siblingButtons: new Map(),
+    ancestorButtons: new Map(),
+    parentBranchFamilies: [{personId:'home', name:'Home', expanded:false}],
+    siblingBranchFamilies: [{personId:'home', name:'Home', expanded:false}],
+    relationshipPlan: { spousePairs: [['home','partner']] },
+    toggleSiblingBranch: id => assert.equal(id, 'home'),
+  });
+  const hits = new Map([
+    ['home',{x:120,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1}}],
+    ['partner',{x:170,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1}}],
+  ]);
+  ui.syncAncestorButtons(hits);
+  ui.syncSiblingButtons(hits);
+  assert.equal(buttons.length, 2);
+  assert.equal(buttons[1].type, 'button');
+  assert.equal(buttons[1].dataset.side, 'left');
+  assert.equal(buttons[1].getAttribute('aria-label'), 'Show siblings and their spouses for Home');
+  assert.notEqual(buttons[0].style.top, buttons[1].style.top);
+  buttons[1].click();
+} finally { globalThis.document = previousDocument; }

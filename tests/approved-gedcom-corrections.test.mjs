@@ -365,3 +365,21 @@ assert.equal(primaryFamilyOfOrigin(ohioMerico),'F345');
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352096265212')),'F715');
 assert.deepEqual(ohioMerico.fams,before.individuals.get(ohioMerico.id).fams);
 assert.ok(after.individuals.get('I352093458973').rawLines.some(l=>l.includes('line 42: Peter Bucco, 35')));
+
+const unionCensus1920='S_LAA_US_CENSUS_1920_UNION_12A';
+assert.ok(ohioMerico.citations.some(c=>c.context==='birt'&&c.sourceId===unionCensus1920));
+for (const [id,date,place] of [
+ ['I352093461334','19 Mar 1909','Ohio, USA'],
+ ['I352093461327','15 Feb 1915','Flushing, Belmont County, Ohio, United States of America']
+]) {
+ const x=after.individuals.get(id), raw=before.individuals.get(id);
+ assert.deepEqual(x.birth,{...x.birth,date,place});
+ assert.equal(x.rawLines.filter(l=>l==='1 BIRT').length,1);
+ assert.ok(x.citations.some(c=>c.context==='birt'&&c.sourceId===unionCensus1920&&c.page.includes('/n624.jpg')));
+ assert.deepEqual(x.famc,raw.famc);
+ assert.deepEqual(x.fams,raw.fams);
+ assert.deepEqual(x.death,raw.death);
+ assert.deepEqual(x.rawLines.filter(l=>l.startsWith('1 OBJE')),raw.rawLines.filter(l=>l.startsWith('1 OBJE')));
+}
+assert.ok(after.individuals.get('I352093461334').citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_US_CENSUS_1910_FLUSHING_11A'));
+assert.deepEqual(after.families.get('F345').rawLines,before.families.get('F345').rawLines);

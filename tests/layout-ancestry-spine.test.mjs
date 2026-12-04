@@ -1,9 +1,5 @@
 import assert from 'node:assert/strict';
-import { generationGapForPopulation, layoutSample, LAYOUT_GAPS } from '../src/layout.js';
-
-assert.equal(generationGapForPopulation(44), LAYOUT_GAPS.GENERATION_GAP);
-assert.ok(generationGapForPopulation(139) > 3.8 && generationGapForPopulation(139) < 4.1, '139-person proof tree must reserve additional routing clearance for enlarged portraits without excessive vertical spacing');
-assert.ok(generationGapForPopulation(9099) <= 5.2, 'population spacing must remain bounded even for future large trees');
+import { layoutSample, LAYOUT_GAPS } from '../src/layout.js';
 
 const people = [
   { id: 'root', name: 'Root', role: 'root', branch: 'center', directAncestorDepth: 0, birth: { date: '1969' } },
@@ -45,6 +41,11 @@ assert.ok(Math.abs(xy('root').x) < 0.02, 'home person remains the horizontal ori
 assert.ok(Math.abs(average([xy('dad').x, xy('mom').x])) < 0.02, 'direct parents stay centered over the home lineage');
 assert.ok(Math.abs(average(['pgf', 'pgm', 'mgf', 'mgm'].map(id => xy(id).x))) < 0.02, 'direct grandparent generation stays centered on the ancestry spine');
 assert.ok(((xy('pgf').x + xy('pgm').x) / 2) < ((xy('mgf').x + xy('mgm').x) / 2), 'paternal and maternal grandparent families keep their left-to-right identity');
-assert.ok(Math.abs(Math.abs(xy('dad').y - xy('root').y) - generationGapForPopulation(people.length)) < 0.02, 'adjacent generations preserve the requested wider generation spacing');
+assert.ok(Math.abs(Math.abs(xy('dad').y - xy('root').y) - LAYOUT_GAPS.GENERATION_GAP) < 0.02, 'adjacent generations preserve one regular step');
 
-console.log('direct ancestry spine stays centered with expanded proof-tree generation spacing');
+const crowd = Array.from({length: 245}, (_, index) => ({ id: 'extra' + index, generationHint: 2 }));
+const dense = layoutSample([...people, ...crowd], radius, relationships);
+const densePitch = Math.abs(inverse(dense.get('dad')).y - inverse(dense.get('root')).y);
+assert.ok(Math.abs(densePitch - LAYOUT_GAPS.GENERATION_GAP) < 0.02,
+  'adding crowded branches does not push generations farther apart');
+console.log('direct ancestry spine stays centered at the same generation spacing in sparse and dense trees');

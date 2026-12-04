@@ -1,0 +1,106 @@
+// Serve the repository locally, then run with Playwright installed.
+// Optional: TREE_ENTRY, PLAYWRIGHT_MODULE and CHROMIUM_EXECUTABLE.
+const assert = require('node:assert/strict');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const entry = new URL(process.env.TREE_ENTRY || 'http://127.0.0.1:8127/family-tree.html');
+assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a local application server');
+
+(async () => {
+  const browser = await chromium.launch({ executablePath: process.env.CHROMIUM_EXECUTABLE, args: ['--disable-webgl'] });
+  try {
+    for (const width of [1280, 390]) {
+      const page = await browser.newPage({ viewport: {width, height: 835}, isMobile: width < 500,
+        hasTouch: width < 500, reducedMotion: 'reduce' });
+      const errors = [];
+      page.on('pageerror', error => errors.push(error.message));
+      await page.route('**/*', async route => {
+        const url = new URL(route.request().url());
+        if (url.origin !== entry.origin) return route.fulfill({ json: [] });
+        if (!url.pathname.endsWith('/src/app.js')) return route.continue();
+        const response = await route.fetch();
+        const body = (await response.text()).replace('const scene = new GlobeScene(canvas, selectPerson);',
+          'const scene = new GlobeScene(canvas, selectPerson); window.testScene = scene;');
+        return route.fulfill({ response, body });
+      });
+      await page.goto(entry.href);
+      await page.locator('#personPanel.open #personCloseInner').click();
+
+      const choices = await page.evaluate(async () => {
+        const s = window.testScene;
+        const { idsAfterAncestorFolds } = await import('./src/tree-view.js');
+        const parents = id => [...new Set(s.fullRelationships.filter(r => r.type === 'parent' && r.to === id).map(r => r.from))];
+        const size = ids => idsAfterAncestorFolds(s.visibleIds, new Set(ids), s.fullRelationships, s.homeId).size;
+        const [a, b] = parents(s.homeId).sort((a,b) => size([b]) - size([a]));
+        const grandparents = parents(b).sort((first,second) => size([a,first]) - size([a,second]));
+        return { a, b, grandparents };
+      });
+
+      const read = id => page.evaluate(id => new Promise(resolve => requestAnimationFrame(() => {
+        const s = window.testScene;
+        const points = [...s.positions.values()].map(unit => s.surfaceXY(unit));
+        const x = points.map(p => p.x), levels = [...new Set(points.map(p => p.y.toFixed(2)))].map(Number).sort((a,b)=>a-b);
+        const px = s.hitAreas.find(hit => hit.id === id);
+        const arrow = s.ancestorButtons.get(id)?.getBoundingClientRect();
+        const parents = s.fullRelationships.filter(r => r.type === 'parent' && r.to === s.homeId).map(r => r.from);
+        resolve({ count: points.length, span: Math.max(...x) - Math.min(...x),
+          maxPitch: Math.max(...levels.slice(1).map((y, i) => y - levels[i])),
+          order: parents.toSorted((a,b) => s.surfaceXY(s.positions.get(a)).x - s.surfaceXY(s.positions.get(b)).x),
+          focus: s.focusedId, zoom: s.cameraGap, hit: px && [px.x, px.y],
+          arrow: arrow && [arrow.x + arrow.width / 2, arrow.y + arrow.height / 2] });
+      })), id);
+
+      const bringIntoView = id => page.evaluate(id => {
+        const s = window.testScene;
+        s.focus(id, { resetZoom: true, targetPoint: { x: innerWidth < 500 ? 230 : 660, y: 450 } });
+        // Make the preferred branch anchor differ from the current selection.
+        s.focusedId = s.homeId;
+      }, id);
+
+      const toggle = async (id, open) => {
+        const escaped = id.replaceAll('"', '\\"');
+        const button = page.locator(`.tree-ancestor-arrow[data-person-id="${escaped}"]`);
+        if (!await button.isVisible()) await bringIntoView(id);
+        await button.waitFor({ state: 'visible' });
+        const before = await read(id);
+        // The phone HUD can cover cards if they were visible near the top.
+        const arrowTappable = await page.evaluate(([x,y]) => document.elementFromPoint(x,y)?.matches('.tree-ancestor-arrow'), before.arrow);
+        const previous = arrowTappable ? before : (await bringIntoView(id), await read(id));
+        assert(previous.hit && previous.arrow);
+        if (width < 500) await button.tap(); else await button.click();
+        const after = await read(id);
+        assert.equal(await button.getAttribute('aria-expanded'), String(open));
+        assert(Math.hypot(after.hit[0]-previous.hit[0], after.hit[1]-previous.hit[1]) < 2.5, 'clicked person stays in place');
+        assert(Math.hypot(after.arrow[0]-previous.arrow[0], after.arrow[1]-previous.arrow[1]) < 4, 'arrow stays within reach');
+        assert.equal(after.zoom, previous.zoom);
+        assert.equal(after.focus, previous.focus);
+        assert.deepEqual(after.order, previous.order);
+        assert(after.maxPitch <= 3.61);
+        return after;
+      };
+
+      await bringIntoView(choices.a);
+      const open = await read(choices.a);
+      const folded = await toggle(choices.a, false);
+      assert(folded.count < open.count - 10 && folded.span < open.span * 0.9);
+      await bringIntoView(choices.grandparents[0]);
+      const nested = await toggle(choices.grandparents[0], false);
+      assert(nested.span < folded.span * 0.9);
+      const back = await toggle(choices.grandparents[0], true);
+      assert.equal(back.count, folded.count);
+      assert(Math.abs(back.span - folded.span) < .01);
+      await bringIntoView(choices.a);
+      const restored = await toggle(choices.a, true);
+      assert.equal(restored.count, open.count);
+      assert(Math.abs(restored.span - open.span) < .01);
+      await bringIntoView(choices.b);
+      const other = await toggle(choices.b, false);
+      assert(other.count < open.count - 10);
+      await toggle(choices.b, true);
+      assert.deepEqual(errors, []);
+      console.log(`${width}px branch reflow: ${open.count} → ${folded.count} → ${nested.count}, anchored on both folds`);
+      await page.close();
+    }
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

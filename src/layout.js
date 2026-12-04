@@ -5,7 +5,7 @@ export const LAYOUT_GAPS = Object.freeze({
   SIBLING_GAP: 1.62,
   MIN_PERSON_CLEARANCE: 1.26,
   BETWEEN_FAMILY_GAP: 2.28,
-  GENERATION_GAP: 3.45,
+  GENERATION_GAP: 3.6,
 });
 
 const BRANCH_ORDER = Object.freeze({ paternal: 0, center: 1, maternal: 2 });
@@ -19,13 +19,6 @@ const ROLE_LEVEL = Object.freeze({
   sibling: 0,
   'sibling-descendant': -1,
 });
-
-export function generationGapForPopulation(count) {
-  const population = Math.max(1, Number(count) || 1);
-  if (population <= 44) return LAYOUT_GAPS.GENERATION_GAP;
-  const extra = Math.log2(population / 44) * 0.30;
-  return Math.min(5.20, LAYOUT_GAPS.GENERATION_GAP + extra);
-}
 
 export function layoutSample(people, radius, relationships = []) {
   const positions = new Map();
@@ -53,7 +46,7 @@ export function layoutSample(people, radius, relationships = []) {
 
   const { blocksByLevel, blockByPerson } = buildFamilyBlocks(unitsByLevel);
   connectBlockNeighbors(parentLinks, blockByPerson);
-  const planar = placeFamilyBlocks(blocksByLevel, root.id, people.length);
+  const planar = placeFamilyBlocks(blocksByLevel, root.id);
   separateRootSpouseAncestry(planar, root.id, spouseAdjacency, parentsByChild);
   centerDirectAncestorPeople(planar, people, levels);
   const rootPoint = planar.get(root.id) || { x: 0, y: 0 };
@@ -322,6 +315,15 @@ function orderUnitMembers(component, rootId, byId, spouseAdjacency, parentsByChi
     const spouseId = members.find(id => id !== rootId);
     return [rootId, spouseId];
   }
+  if (members.length === 2) {
+    // A spouse should not switch sides just because their parents have been
+    // hidden. Pair order comes from stable person data, not visible edges.
+    return members.sort((a, b) => {
+      const left = byId.get(a), right = byId.get(b);
+      const sides = (BRANCH_ORDER[left?.branch] ?? 3) - (BRANCH_ORDER[right?.branch] ?? 3);
+      return sides || memberSeed(a, b, byId, rootId) || String(a).localeCompare(String(b));
+    });
+  }
   const baseSort = (a, b) => {
     if (a === rootId) return -1;
     if (b === rootId) return 1;
@@ -335,7 +337,7 @@ function orderUnitMembers(component, rootId, byId, spouseAdjacency, parentsByChi
   };
 
   members.sort(baseSort);
-  if (members.length <= 2) return members;
+  if (members.length < 2) return members;
 
   const memberSet = new Set(members);
   const degree = id => [...(spouseAdjacency.get(id) || [])]
@@ -418,10 +420,11 @@ function blockPlacements(units) {
   return { entries, span };
 }
 
-function placeFamilyBlocks(blocksByLevel, rootId, peopleCount) {
+function placeFamilyBlocks(blocksByLevel, rootId) {
   const planar = new Map();
   const levels = [...blocksByLevel.keys()].sort((a, b) => b - a);
-  const generationGap = generationGapForPopulation(peopleCount);
+  // Branch expansions change horizontal demand, not the distance between generations.
+  const generationGap = LAYOUT_GAPS.GENERATION_GAP;
 
   const placeLevel = (level, neighborDirection) => {
     const blocks = blocksByLevel.get(level);

@@ -25,6 +25,38 @@ const DENSITY_WARNING_COUNT = 110;
 const DENSITY_SEVERE_COUNT = 180;
 const BRANCH_CONTROL_MIN_HIT_RADIUS = 16;
 
+// Small folds keep existing slots; a full layout is worth the movement when
+// a substantial number of plaques have changed since the last compact layout.
+function needsBranchReflow(packedIds, visibleIds, pointForId) {
+  if (!packedIds?.size) return true;
+  let changes = 0;
+  const removed = new Set();
+  for (const id of packedIds) if (!visibleIds.has(id)) { changes++; removed.add(id); }
+  for (const id of visibleIds) if (!packedIds.has(id)) changes++;
+  if (changes >= 10 || (changes >= 4 && changes * 4 >= packedIds.size && packedIds.size >= 20)) return true;
+  if (!removed.size || packedIds.size < 20) return false;
+  // A small but unusually wide interior hole is enough to justify repacking.
+  const rows = new Map();
+  for (const id of packedIds) {
+    const point = pointForId(id);
+    if (!point) continue;
+    const row = Math.round(point.y * 100);
+    if (!rows.has(row)) rows.set(row, []);
+    rows.get(row).push({ x: point.x, removed: removed.has(id) });
+  }
+  for (const row of rows.values()) {
+    row.sort((a, b) => a.x - b.x);
+    let previous = null, hole = false;
+    for (const cell of row) {
+      if (cell.removed) { hole = true; continue; }
+      if (hole && previous && cell.x - previous.x > FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP * 2.5) return true;
+      previous = cell;
+      hole = false;
+    }
+  }
+  return false;
+}
+
 export class GlobeScene extends CoreGlobeScene {
   constructor(...args) {
     super(...args);
@@ -41,6 +73,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.branchControlAreas = [];
     this.ancestorButtons = new Map();
     this.branchLayout = new Map();
+    this.packedBranchIds = new Set();
     this.viewTargetId = null;
     this.lastDensityCount = null;
     this.lineageHighlight = null;
@@ -57,6 +90,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.revealedParentIds.clear();
     this.closedAncestorIds.clear();
     this.branchLayout = new Map();
+    this.packedBranchIds = new Set();
     this.baseVisibleIds = lineageWindowIds(
       this.viewTargetId,
       this.fullPeople,
@@ -66,7 +100,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView();
   }
 
-  setVisibleFamily(people, relationships = [], layoutIds = new Set(people.map(p => p.id))) {
+  setVisibleFamily(people, relationships = [], restoreLayout = false) {
     this.clearHover();
     this.routeWorker?.terminate();
     this.routeWorker = null;
@@ -75,27 +109,41 @@ export class GlobeScene extends CoreGlobeScene {
     this.relationships = relationships;
     this.visibleIds = new Set(people.map(person => person.id));
     if (!this.homeId) this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
-    const missing = [...layoutIds].filter(id => !this.branchLayout.has(id));
-    if (missing.length) {
-      const layoutPeople = this.fullPeople.filter(person => layoutIds.has(person.id));
-      const links = this.fullRelationships.filter(link => layoutIds.has(link.from) && layoutIds.has(link.to));
-      const base = layoutSample(layoutPeople, this.radius, links);
-      const proposed = spreadFamilyLayout(base, layoutPeople, links, this.radius, this.fullRelationships);
-      if (this.branchLayout.size === 0) {
+    const missing = people.filter(({id}) => !this.branchLayout.has(id)).map(({id}) => id);
+    const reflow = this.branchLayout.size === 0 || (!restoreLayout && needsBranchReflow(
+      this.packedBranchIds, this.visibleIds, id => this.surfaceXY(this.branchLayout.get(id)),
+    ));
+    if (reflow || missing.length) {
+      const base = layoutSample(people, this.radius, relationships);
+      const proposed = spreadFamilyLayout(base, people, relationships, this.radius, this.fullRelationships);
+      if (reflow) {
         this.branchLayout = proposed;
+        this.packedBranchIds = new Set(this.visibleIds);
       } else {
-        // Reserve existing slots, even for folded cards, so reopening doesn't
-        // move the other side or displace anyone from the folded branch.
+        // Tiny changes use the nearest free slot, retaining the positions of
+        // surviving cards. Keep any previously used slots only until reflow.
         const occupied = [...this.branchLayout.values()].map(point => this.surfaceXY(point));
         const minGap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
         for (const id of missing) {
           const point = this.surfaceXY(proposed.get(id));
           if (!point) continue;
-          const { x, y } = point;
+          const offsets = [];
+          for (const link of relationships) {
+            const neighbor = link.from === id ? link.to : link.to === id ? link.from : null;
+            if (!neighbor || !this.visibleIds.has(neighbor)) continue;
+            const current = this.surfaceXY(this.branchLayout.get(neighbor));
+            const planned = this.surfaceXY(proposed.get(neighbor));
+            if (current && planned) offsets.push(current.x - planned.x);
+          }
+          // Attach new cards near their already-visible relatives, not the
+          // unanchored positions from the hypothetical full reflow.
+          offsets.sort((a, b) => a - b);
+          const x = point.x + (offsets[Math.floor(offsets.length / 2)] ?? 0), y = point.y;
           const conflicts = candidate => occupied.some(p => Math.abs(p.y - y) < minGap * 0.8 && Math.abs(p.x - candidate) < minGap - 1e-6);
           let nextX = x;
           for (let step = 1; conflicts(nextX) && step <= occupied.length + 1; step++) {
-            nextX = x + (conflicts(x - step * minGap) ? step : -step) * minGap;
+            const left = x - step * minGap, right = x + step * minGap;
+            nextX = conflicts(left) ? right : left;
           }
           this.branchLayout.set(id, tangentPoint(nextX, y, this.radius));
           occupied.push({x: nextX, y});
@@ -185,6 +233,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.revealedParentIds.clear();
     this.closedAncestorIds.clear();
     this.branchLayout = new Map();
+    this.packedBranchIds = new Set();
     this.baseVisibleIds = lineageWindowIds(
       id,
       this.fullPeople,
@@ -202,6 +251,7 @@ export class GlobeScene extends CoreGlobeScene {
         revealedParentIds: new Set(this.revealedParentIds),
         closedAncestorIds: new Set(this.closedAncestorIds),
         branchLayout: this.branchLayout,
+        packedBranchIds: this.packedBranchIds,
         viewTargetId: this.viewTargetId,
         focusedId: this.focusedId,
         lineageHighlight: this.lineageHighlight,
@@ -221,6 +271,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.revealedParentIds.clear();
     this.closedAncestorIds.clear();
     this.branchLayout = new Map();
+    this.packedBranchIds = new Set();
     this.applyWindowView();
     const middle = result.path[Math.floor(result.path.length / 2)];
     // Frame the middle of the path and pull back for longer connections.
@@ -240,10 +291,11 @@ export class GlobeScene extends CoreGlobeScene {
     this.revealedParentIds = saved.revealedParentIds;
     this.closedAncestorIds = saved.closedAncestorIds;
     this.branchLayout = saved.branchLayout;
+    this.packedBranchIds = saved.packedBranchIds;
     this.viewTargetId = saved.viewTargetId;
     this.focusedId = saved.focusedId;
     this.lineageHighlight = saved.lineageHighlight;
-    this.applyWindowView();
+    this.applyWindowView({ restoreLayout: true });
     // Return to exactly the previous camera, not just the previous people.
     this.yaw = this.targetYaw = saved.camera.yaw;
     this.pitch = this.targetPitch = saved.camera.pitch;
@@ -425,7 +477,7 @@ export class GlobeScene extends CoreGlobeScene {
       const wasFolded = this.closedAncestorIds.delete(personId);
       if (!wasFolded) for (const id of control.parentIds) this.revealedParentIds.add(id);
     }
-    this.applyWindowView({ preserveViewport: true });
+    this.applyWindowView({ preserveViewport: true, anchorId: personId });
   }
 
   toggleFamilyBranch(familyId, action) {
@@ -437,7 +489,8 @@ export class GlobeScene extends CoreGlobeScene {
         this.expandedFamilyIds.delete(id);
       }
     }
-    this.applyWindowView({ preserveViewport: true, keepFocused: true });
+    const family = this.branchFamilies.find(entry => entry.familyId === familyId);
+    this.applyWindowView({ preserveViewport: true, keepFocused: true, anchorIds: family?.visibleParentIds });
   }
 
   installTreeViewControls() {
@@ -471,7 +524,7 @@ export class GlobeScene extends CoreGlobeScene {
 
   // Preserve a surviving person at their existing screen coordinate, even
   // though a new layout assigns them a different location on the sphere.
-  captureBranchViewport(visibleIds) {
+  captureBranchViewport(visibleIds, preferredIds = []) {
     this.cancelFocus();
     this.stopMotion();
     const camera = this.camera();
@@ -483,9 +536,9 @@ export class GlobeScene extends CoreGlobeScene {
       if (!point || point.x < 0 || point.x > rect.width || point.y < 0 || point.y > rect.height) return null;
       return { id, local, point };
     };
-    // The chosen person takes priority. If the user has panned away from
-    // them, keep the nearest surviving visible person instead of jumping back.
-    let anchor = project(this.focusedId);
+    // Anchor the branch control's person first; if no such person is on
+    // screen, use the focus or the nearest surviving card.
+    let anchor = preferredIds.map(project).find(Boolean) || project(this.focusedId);
     if (!anchor) {
       let best = Infinity;
       for (const id of this.positions.keys()) {
@@ -532,7 +585,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.zoomAnchor = null;
   }
 
-  applyWindowView({ preserveViewport = false, keepFocused = false } = {}) {
+  applyWindowView({ preserveViewport = false, keepFocused = false, anchorId, anchorIds, restoreLayout = false } = {}) {
     if (!this.fullPeople.length) return;
     const candidateIds = visibleIdsForExpandedFamilies(
       new Set([...this.baseVisibleIds, ...this.revealedParentIds]),
@@ -549,7 +602,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.focusedId = this.relationshipPath ? null : this.viewTargetId;
       this.setLineageHighlight(this.focusedId);
     }
-    const savedViewport = preserveViewport ? this.captureBranchViewport(actualIds) : null;
+    const savedViewport = preserveViewport ? this.captureBranchViewport(actualIds, anchorIds || (anchorId ? [anchorId] : [])) : null;
     const visiblePeople = this.fullPeople.filter(person => actualIds.has(person.id));
     const visibleRelationships = this.fullRelationships.filter(
       link => actualIds.has(link.from) && actualIds.has(link.to) && !closedAncestorLink(link, this.closedAncestorIds),
@@ -565,7 +618,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.parentBranchFamilies = [];
       this.branchFamilies = [];
     }
-    this.setVisibleFamily(visiblePeople, visibleRelationships, this.relationshipPath ? actualIds : candidateIds);
+    this.setVisibleFamily(visiblePeople, visibleRelationships, restoreLayout);
     this.restoreBranchViewport(savedViewport);
     this.lastDensityCount = null;
     this.updateTreeViewControls();

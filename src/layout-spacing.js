@@ -2,9 +2,10 @@ import { tangentPoint } from './geometry.js';
 
 export const FAMILY_VIEW_SPACING = Object.freeze({
   COUPLE_GAP: 1.72,
-  SIBLING_UNIT_GAP: 2.95,
-  FAMILY_BLOCK_GAP: 6.80,
+  SIBLING_UNIT_GAP: 2.60,
+  FAMILY_BLOCK_GAP: 4.60,
   MIN_PERSON_GAP: 1.65,
+  EXTRA_BLOCK_GAP: 2.4,
 });
 
 export function spreadFamilyLayout(positions, people, relationships, radius, fullRelationships = relationships) {
@@ -115,7 +116,7 @@ function alignSingleChildHouseholds(planar, relationships, spouseAdjacency) {
     if ([...household].some(id => moved.has(id))) continue;
     const center = average([...household].map(id => planar.get(id).x));
     const shift = target - center;
-    if (Math.abs(shift) < 0.01) continue;
+    if (Math.abs(shift) < 0.01 || Math.abs(shift) > FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP) continue;
     const clear = [...household].every(id => {
       const point = planar.get(id);
       const nextX = point.x + shift;
@@ -373,7 +374,16 @@ function packCenters(blocks, gap) {
   for (let i = blocks.length - 2; i >= 0; i -= 1) {
     backward[i] = Math.min(desired[i], backward[i + 1] - separation(blocks[i], blocks[i + 1], gap));
   }
-  return forward.map((value, index) => (value + backward[index]) / 2);
+  const aligned = forward.map((value, index) => (value + backward[index]) / 2);
+  const packed = [aligned[0]];
+  for (let i = 1; i < aligned.length; i++) {
+    const atMost = separation(blocks[i - 1], blocks[i], gap) + FAMILY_VIEW_SPACING.EXTRA_BLOCK_GAP;
+    packed.push(packed[i - 1] + Math.min(aligned[i] - aligned[i - 1], atMost));
+  }
+  // Keep the row near its linked children while limiting empty space between
+  // households. Couple and sibling order and minimum room for rails are intact.
+  const offset = average(aligned) - average(packed);
+  return packed.map(center => center + offset);
 }
 
 function separation(a, b, gap) {

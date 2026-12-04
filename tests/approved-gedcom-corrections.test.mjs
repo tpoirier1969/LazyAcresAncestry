@@ -620,3 +620,18 @@ assert.ok(documentedJohn.citations.some(c=>c.sourceId==='S_LAA_WV_DEATH_1953_JOH
 assert.deepEqual(after.families.get('F1070').rawLines,before.families.get('F1070').rawLines);
 assert.equal(after.individuals.get('I352094788860').famc[0].familyId,'F715');
 assert.deepEqual(documentedJohn.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(johnBucco).rawLines.filter(l=>l.startsWith('1 OBJE')));
+
+const louieBuccoId='I352094789063', louieBucco=after.individuals.get(louieBuccoId);
+assert.equal(primaryFamilyOfOrigin(louieBucco),'F837');
+assert.deepEqual(louieBucco.famc,[{familyId:'F837',pedigree:'adopted'}]);
+assert.deepEqual(louieBucco.fams,before.individuals.get(louieBuccoId).fams);
+assert.deepEqual(louieBucco.birth,before.individuals.get(louieBuccoId).birth);
+assert.deepEqual(louieBucco.death,before.individuals.get(louieBuccoId).death);
+for(const family of ['F837','F1102']) {
+  assert.deepEqual(after.families.get(family).rawLines,before.families.get(family).rawLines);
+}
+const louieParentEdges=after.relationships.filter(r=>r.to===louieBuccoId&&r.type==='parent');
+assert.deepEqual(louieParentEdges.map(r=>[r.from,r.familyId,r.pedigree]).sort(),
+  [['I352094788860','F837','adopted'],['I352094789274','F837','adopted']]);
+assert.ok(louieBucco.citations.some(c=>c.sourceId==='S_438005688'&&c.page.includes('/n596.jpg')));
+assert.ok(louieBucco.citations.some(c=>c.sourceId==='S1257640006'&&c.page.includes('/n177.jpg')));

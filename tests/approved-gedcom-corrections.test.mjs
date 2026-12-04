@@ -1100,3 +1100,19 @@ const margaretaPuitti=after.individuals.get('I_LAA_MARGARETA_JOHANSDOTTER_PUITTI
 assert.equal(margaretaPuitti.birth.date,'17 JAN 1811');
 assert.equal(primaryFamilyOfOrigin(margaretaPuitti),pernuFamily.id);
 assert.ok(margaretaPuitti.rawLines.includes('2 DATE 20 JAN 1811'));
+
+for(const [id,date,source] of [['F537','24 MAY 1880','S_LAA_LAC_SOREL_CHAMPAGNE_POIRIER_1880'],['F2269','1882','S_LAA_POZNAN_PROJECT_OWCZARZAK_CEBULSKA_1882']]){
+ const corrected=after.families.get(id), archived=before.families.get(id);
+ assert.equal(corrected.marriage.date,date);
+ assert.deepEqual(shape(corrected),shape(archived));
+ assert.equal(corrected.rawLines.filter(l=>l==='1 MARR').length,1);
+ assert.ok(corrected.citations.some(c=>c.sourceId===source));
+}
+for(const id of ['I352464243688','I352464243831','I40538616379','I352147984249']){
+ const a=after.individuals.get(id), b=before.individuals.get(id);
+ assert.deepEqual(a.famc,b.famc);
+ assert.deepEqual(a.fams,b.fams);
+ assert.deepEqual(a.birth,b.birth);
+ assert.deepEqual(a.death,b.death);
+ assert.deepEqual(a.rawLines.filter(l=>l.startsWith('1 OBJE')),b.rawLines.filter(l=>l.startsWith('1 OBJE')));
+}

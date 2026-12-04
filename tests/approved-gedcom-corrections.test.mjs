@@ -54,7 +54,7 @@ for(const [id,f] of before.families){
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
   case 'F370': expected.children=replaceChild(expected.children,elsaPajari,parikkalaMaria); break;
-  case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)); break;
+  case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)).concat(before.families.get('F40').children,before.families.get('F41').children); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
   case 'F725': expected.husb=split; break;
   case 'F792': expected.children=replaceChild(expected.children,'I352049443923',split); break;
@@ -516,3 +516,15 @@ for (const [[h,w,f],child,date] of [[deeperHerrala,herralaFather,'31 JAN 1794'],
 }
 assert.ok(after.individuals.get(herralaMother).rawLines.some(l=>l.includes('was not her biological father')));
 assert.equal(after.individuals.get(deeperLehtola[0]).death.date,'JUN 1793');
+
+const sofia=after.individuals.get('I352256222307');
+assert.deepEqual(sofia.fams,['F39']);
+assert.equal(sofia.rawLines.filter(line=>line==='1 BIRT').length,1);
+assert.equal(sofia.rawLines.filter(line=>line==='1 DEAT').length,1);
+assert.equal(primaryFamilyOfOrigin(sofia),'F2056');
+assert.match(sofia.rawLines.join('\n'),/1850-1857_uk530\/171\.htm/);
+assert.match(sofia.rawLines.join('\n'),/6575471372/);
+for(const [id,source] of [['I352467708081','86.htm'],['I352467708082','102.htm']]){
+  assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F39');
+  assert.ok(after.individuals.get(id).rawLines.some(line=>line.includes('1784-1825_uk530/'+source)));
+}

@@ -155,7 +155,7 @@ for (const [id,apid] of [['I40538615166','1,7602::65767041'],['I40538615167','1,
  assert.ok(prior.citations.some(c=>c.apids.includes(apid)));
  const newlyReviewed=id==='I40538615166';
  const independentlyAdded=['S_LAA_LA_TOURAINE_19080704_BUCCO','S_LAA_US_CENSUS_1920_MICHIGAMME_1A'];
- assert.deepEqual(current.citations.filter(c=>!newlyReviewed||!independentlyAdded.includes(c.sourceId)),
+ assert.deepEqual(current.citations.filter(c=>!newlyReviewed||(!independentlyAdded.includes(c.sourceId)&&!(c.sourceId==='S_438005688'&&c.page.includes('/page/n716.jpg')))),
    prior.citations.filter(c=>!c.apids.includes(apid)&&(!newlyReviewed||!c.apids.includes('1,6061::40509676'))));
  assert.deepEqual(current.names,prior.names);
  assert.deepEqual(current.birth,prior.birth);
@@ -462,3 +462,26 @@ assert.ok(!antonio1908.rawLines.join('\n').includes('1 EVEN\n2 TYPE Arrival\n2 D
 assert.ok(!antonio1908.citations.some(c=>c.apids.includes('1,6061::40509676')));
 assert.ok(antonio1908.rawLines.some(l=>l.includes('his own arrival date remains unresolved')));
 assert.deepEqual(antonio1908.famc,before.individuals.get(antonio1908.id).famc);
+for(const id of ['I352093461907','I40538615166','I352094453641','I352094453642']) {
+ const a=after.individuals.get(id), b=before.individuals.get(id);
+ assert.deepEqual(a.famc,b.famc);
+ assert.deepEqual(a.fams,b.fams);
+ assert.deepEqual(a.birth,b.birth);
+ assert.deepEqual(a.death,b.death);
+ assert.deepEqual(a.rawLines.filter(l=>l.startsWith('1 OBJE')),b.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ if(id==='I352093461907') {
+  assert.ok(a.rawLines.some(l=>l.includes('father Domenico Bucco at Andreis and brother Antonio Bucco at Princeton')));
+  assert.ok(a.rawLines.some(l=>l.includes('passengercrewlis1385unit/page/n293.jpg')));
+  assert.ok(a.rawLines.some(l=>l==='1 NAME Emilio /Bucco/'));
+  assert.ok(a.rawLines.some(l=>l.includes('born in Civo')&&l.includes('page/n65.jpg')));
+  assert.ok(!a.rawLines.some(l=>l.includes('4015439940')||l==='2 DATE 7 Apr 1915'||l==='2 PLAC Genova,ita'));
+  assert.ok(a.rawLines.some(l=>l==='2 DATE 7 Dec 1909'));
+  assert.deepEqual(a.citations.filter(c=>!c.page.includes('passengercrewlis1385unit')),
+    b.citations.filter(c=>!c.apids.includes('1,7488::4015439940')));
+ } else {
+  assert.ok(a.rawLines.some(l=>l.includes('stamped p. 98')&&l.includes('/page/n716.jpg')));
+ }
+}
+for(const id of ['F715','F718','F934']) {
+ assert.deepEqual(after.families.get(id).rawLines,before.families.get(id).rawLines.filter(l=>id!=='F718'||l!=='1 CHIL @I352330952184@'));
+}

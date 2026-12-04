@@ -41,8 +41,9 @@ const kalapudasSistersFamily='F_LAA_JOHAN_KALAPUDAS_MARIA_JORANSDOTTER', kalapud
 const uniqueSorted=xs=>[...new Set(xs)].sort();
 const earlierKastariOrigin='F_LAA_LUCAS_KASTARI_SUSANNA_SIGFRIDSDOTTER', earlierKastariFather='I_LAA_LUCAS_KASTARI_HENRIK_FATHER', earlierKastariMother='I_LAA_SUSANNA_SIGFRIDSDOTTER_KASTARI_1693';
 const niemiOrigin='F_LAA_MATTS_MERILAINEN_KAISA_HUMALALAMPI', niemiFather='I_LAA_MATTS_ERIKSSON_MERILAINEN_1834', niemiMother='I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834', niemiTwin='I_LAA_ISMAEL_MATTSSON_MERILAINEN_18620427', niemiReassigned=['I352467708202','I352467708201'];
+const johanDaughters=["I_LAA_BEATA_JOHANSDOTTER_KAUPPILA_18021031", "I_LAA_ELISABETH_JOHANSDOTTER_KAUPPILA_18040304"];
 const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_18661028';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
@@ -63,7 +64,7 @@ for(const [id,f] of before.families){
   case 'F2955': expected.children=replaceChild(expected.children,retired,null); break;
   case 'F1982': expected.husb='I40538615771'; break;
   case 'F765': expected.children=replaceChild(expected.children,'I40538615796',null); break;
-  case 'F795': expected.children.push('I40538615796'); break;
+  case 'F795': expected.children=replaceChild(expected.children,'I79014378163',null).concat('I40538615796',johanDaughters); break;
  }
  assert.deepEqual(shape(after.families.get(id)),shape(expected),id+' family membership');
 }
@@ -556,3 +557,21 @@ assert.match(ananias1872.rawLines.join('\n'),/fileId=5249754922&aineistoId=17614
 for (const id of ['I352467708203','I352467708205','I352467708207']) {
   assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),primaryFamilyOfOrigin(before.individuals.get(id)));
 }
+
+for(const [id,birth,bapt,scan] of [
+ [johanDaughters[0],'31 OCT 1802','7 NOV 1802','52'],
+ [johanDaughters[1],'4 MAR 1804','7 MAR 1804','54'],
+]) {
+ const p=after.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(p),'F795');
+ assert.equal(p.birth.date,birth);
+ assert.ok(p.rawLines.join('\n').includes('1 BAPM\n2 DATE '+bapt));
+ assert.ok(p.citations.some(c=>c.context==='birt'&&c.page.endsWith('/'+scan+'.htm')));
+}
+const elisabethSakyla=after.individuals.get('I79014378163');
+assert.equal(primaryFamilyOfOrigin(elisabethSakyla),null);
+assert.deepEqual(elisabethSakyla.fams,before.individuals.get(elisabethSakyla.id).fams);
+assert.deepEqual(elisabethSakyla.birth,before.individuals.get(elisabethSakyla.id).birth);
+assert.ok(elisabethSakyla.rawLines.some(line=>line.includes('Johan Henricsson and Anna Simonsdotter')));
+assert.ok(after.families.get('F795').rawLines.some(line=>line.includes('/151.htm')));
+assert.ok(after.individuals.get('I40538616838').citations.some(c=>c.context==='deat'&&c.page.endsWith('/171.htm')));

@@ -1,6 +1,7 @@
 import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
+import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
 import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
@@ -41,6 +42,7 @@ let dismissedPortraitButton = null;
 let lastMissingPortraitId = null;
 let portraitQueueReady = false;
 let family = { people: [], relationships: [] };
+let publicFamily;
 let byId = new Map();
 let homePerson = null;
 let selectedPerson = null;
@@ -50,6 +52,8 @@ let placesImportPromise = null;
 let placeCounts = new Map();
 const PEOPLE_INDEX_BATCH = 50;
 let alphabeticalPeople = [];
+let portraitPeople = [];
+let privateFamilyAccess = false;
 let peopleIndexPage = 0;
 const peopleIndexRelationshipCache = new Map();
 
@@ -66,10 +70,14 @@ boot().catch(error => {
 });
 
 async function boot() {
-  family = await loadFamily(config);
+  const privateSession = watchPrivateFamilySession(window);
+  publicFamily = await loadFamily();
+  family = await addAuthorizedPrivateFamily(publicFamily, config, privateSession);
+  privateFamilyAccess = family.privateFamilyAccess === true;
   byId = new Map(family.people.map(person => [person.id, person]));
-  placeCounts = countPlacesByPerson(buildPlaceIndex(family.people, family.families || []));
+  placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
+  portraitPeople = alphabeticalPeople.filter(person => !person.privateRelative);
   homePerson = family.people.find(person => person.role === 'root') || family.people[0] || null;
   const requestedPerson = new URLSearchParams(location.search).get('person');
   const normalizeId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
@@ -80,7 +88,7 @@ async function boot() {
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   scene.setFamily(family.people, family.relationships, target?.id);
   source.textContent = family.source;
-  void profilePhotos.initialize(family.people).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
+  void profilePhotos.initialize(publicFamily.people).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
@@ -111,7 +119,7 @@ function renderSearchResults(value) {
 }
 
 function missingPortraitPeople() {
-  return missingPortraitQueue(alphabeticalPeople, profilePhotos.isDismissed);
+  return missingPortraitQueue(portraitPeople, profilePhotos.isDismissed);
 }
 function updateMissingPortraitButton() {
   if (!missingPortraitButton) return;
@@ -121,7 +129,7 @@ function updateMissingPortraitButton() {
   if(dismissedPortraitButton)dismissedPortraitButton.hidden=!profilePhotos.hasDismissalAccess();
 }
 function advanceMissingPortrait(afterId=lastMissingPortraitId){
-  const next=nextMissingPortrait(alphabeticalPeople,profilePhotos.isDismissed,afterId);
+  const next=nextMissingPortrait(portraitPeople,profilePhotos.isDismissed,afterId);
   if(!next)return;
   lastMissingPortraitId=next.id;
   selectPerson(next.id,{zoomToPerson:true});
@@ -197,8 +205,8 @@ function visibleMapFocusPoint() {
 }
 
 function showPerson(person) {
-  const photoCount = profilePhotos.photoCount(person);
-  const noteCount = readNotes(person.id).length;
+  const photoCount = person.privateRelative ? null : profilePhotos.photoCount(person);
+  const noteCount = person.privateRelative ? null : readNotes(person.id).length;
   const placeCount = placeCounts.get(person.id) || 0;
   const relationship = describeRelationship(homePerson?.id, person.id, family.people, family.relationships);
   details.innerHTML = `
@@ -209,9 +217,9 @@ function showPerson(person) {
       <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div></div>
     </div>
     <div class="panel-actions">
-      <button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
-      <button type="button" id="notesBtn">Notes (${noteCount})</button>
-      <button type="button" id="personPlacesBtn">Places (${placeCount})</button>
+      ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
+      <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
+      ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
     </div>
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
@@ -224,13 +232,13 @@ function showPerson(person) {
     <section class="relationship-finder"><h3>Find relationship</h3><input type="search" id="relationSearch" placeholder="Search another person…" autocomplete="off"><div id="relationMatches"></div><div id="relationResult" role="status"></div></section>
     <p class="panel-note">Click another person to bring them to the center of the visible map. <strong>Return to ${escapeHtml(homePerson?.name || 'home')}</strong> restores the home view.</p>`;
   openPanel();
-  document.getElementById('galleryBtn').addEventListener('click', () => showGallery(person));
-  document.getElementById('notesBtn').addEventListener('click', () => showNotes(person));
-  document.getElementById('personPlacesBtn').addEventListener('click', () => void showPlaces({ personId: person.id }));
+  document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
+  document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
+  document.getElementById('personPlacesBtn')?.addEventListener('click', () => void showPlaces({ personId: person.id }));
   document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person));
   wireRelationshipFinder(person);
   const photoButton = document.getElementById('galleryBtn');
-  void profilePhotos.refreshPhotoCount(person).catch(error=>{
+  if (!person.privateRelative) void profilePhotos.refreshPhotoCount(person).catch(error=>{
     if(selectedPerson?.id===person.id && details.querySelector('#galleryBtn')===photoButton){
       photoButton.textContent='Photos (?)';
       photoButton.title='Photo count unavailable; click to retry the gallery.';
@@ -282,6 +290,7 @@ function wireRelationshipFinder(person) {
 }
 
 function renderProfileImage(person) {
+  if (person.privateRelative) return '<span class="person-profile person-profile-placeholder" aria-label="Private relative">•</span>';
   if (person.photo) {
     return `<button class="person-profile person-profile-button" id="profilePhotoBtn" type="button" aria-label="Open ${escapeHtml(person.name)} photo gallery"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"></button>`;
   }
@@ -306,10 +315,11 @@ function renderGedcomDetails(person) {
 }
 
 function showGallery(person) {
-  void profilePhotos.open(person);
+  if (!person.privateRelative) void profilePhotos.open(person);
 }
 
 function showNotes(person) {
+  if (person.privateRelative) return;
   const notes = readNotes(person.id).sort((a, b) => String(b.createdAt || '').localeCompare(String(a.createdAt || '')));
   const savedAuthor = localStorage.getItem(NOTE_AUTHOR_KEY) || '';
   details.innerHTML = `
@@ -408,8 +418,8 @@ async function showPlaces({ personId = null } = {}) {
       placesView = new PlacesView({
         workspace: placesWorkspace,
         details,
-        family,
-        peopleById: byId,
+        family: publicFamily,
+        peopleById: new Map(publicFamily.people.map(person => [person.id, person])),
         selectPerson: id => selectPerson(id, { zoomToPerson: true }),
         onClose: () => {
           if (selectedPerson) showPerson(selectedPerson);
@@ -430,11 +440,14 @@ function showPeopleIndex() {
     <button class="panel-close" id="personCloseInner" aria-label="Close people list">×</button>
     <div class="panel-kicker">PEOPLE</div>
     <h2>Family index</h2>
+    <p class="panel-note">${privateFamilyAccess
+      ? 'Private relatives: signed in'
+      : '<a href="photos.html#login" target="_blank" rel="noopener noreferrer">Sign in to see private relatives</a>'}</p>
     <div class="people-filters">
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>
       <label>Relation distance<select id="filterDistance"><option value="all">Any distance</option><option value="0">Home person</option><option value="1">1 step</option><option value="2">2 steps</option><option value="3">3 steps</option><option value="4+">4+ steps</option></select></label>
-      <label>Name<input id="filterName" type="search" placeholder="Filter names"></label>
+      <label>Name<input id="filterName" type="search" autocomplete="off" placeholder="Filter names"></label>
     </div>
     <div class="people-count" id="peopleCount"></div>
     <div class="people-index" id="peopleIndex"></div>

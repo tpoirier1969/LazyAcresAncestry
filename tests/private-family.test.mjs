@@ -1,0 +1,111 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {
+  addAuthorizedPrivateFamily, ARCHIVE_SESSION_KEY, mergePrivateFamily, watchPrivateFamilySession,
+} from '../src/private-family.js';
+
+const fixtureId = 'I_LAA_PRIVATE_FIXTURE';
+const base = {
+  people: [{ id: 'I1' }, { id: 'I2' }],
+  families: [{ id: 'F1', husb: 'I1', wife: 'I2', children: [] }],
+  relationships: [{ type: 'spouse', from: 'I1', to: 'I2', familyId: 'F1' }],
+};
+const fixture = {
+  people: [{ id: fixtureId, name: 'Synthetic Private Fixture', birth: 'do-not-collect' }],
+  families: [{ id: 'F1', children: [{ id: fixtureId, pedigree: 'birth' }] }],
+};
+const cfg = { supabaseUrl: 'https://fixture.invalid', supabasePublishableKey: 'publishable-fixture' };
+
+function host(session) {
+  let serialized = session ? JSON.stringify(session) : null;
+  const handlers = new Map(), docHandlers = new Map();
+  const state = { reloads: 0, writes: 0, timer: null };
+  return Object.assign(state, {
+    localStorage: { getItem: () => serialized, setItem: () => { state.writes++; } },
+    sessionStorage: { getItem: () => null, setItem: () => { state.writes++; } },
+    document: {
+      hidden: false, documentElement: {},
+      addEventListener: (k, f) => docHandlers.set(k, f),
+    },
+    location: { reload: () => { state.reloads++; } },
+    addEventListener: (k, f) => handlers.set(k, f),
+    change: s => { serialized = s ? JSON.stringify(s) : null; handlers.get('storage')({ key: ARCHIVE_SESSION_KEY }); },
+    event: (k, x = {}) => handlers.get(k)(x),
+    setTimeout: f => { state.timer = f; return 1; },
+  });
+}
+
+const auth = { access_token: 'fixture-allowed', expires_at: 100 };
+const signedOut = host();
+const observeSignedOut = watchPrivateFamilySession(signedOut, () => 5);
+let requests = 0;
+const response = async (url, options) => {
+  requests++;
+  assert.equal(url.origin, 'https://fixture.invalid');
+  assert.equal(url.pathname, '/rest/v1/lazy_acres_ancestry_private_family_graph');
+  assert.equal(options.cache, 'no-store');
+  assert.equal(options.redirect, 'error');
+  assert.equal(options.referrerPolicy, 'no-referrer');
+  assert.equal(options.headers.Authorization, 'Bearer fixture-allowed');
+  return { ok: true, json: async () => [{ payload: fixture }] };
+};
+
+assert.equal(await addAuthorizedPrivateFamily(base,cfg,observeSignedOut,response),base);
+assert.equal(requests,0);
+for (const unauth of [{ ok: false }, { ok: true, json: async () => [] }]) {
+  const signedIn = host(auth);
+  assert.equal(await addAuthorizedPrivateFamily(base,cfg,watchPrivateFamilySession(signedIn, () => 5),async () => unauth),base);
+  assert.equal(signedIn.writes,0);
+}
+const signedIn = host(auth);
+let now = 5;
+const s = watchPrivateFamilySession(signedIn, () => now);
+const overlay = await addAuthorizedPrivateFamily(base,cfg,s,response);
+assert.equal(overlay.people.length,3);
+assert.equal(overlay.people[2].privateRelative,true);
+assert.deepEqual(overlay.people[2].birth,{});
+assert.deepEqual(overlay.families[0].children,[fixtureId]);
+assert.deepEqual(overlay.relationships.filter(r => r.to === fixtureId).map(r=>r.from), ['I1','I2']);
+assert.deepEqual(base.families[0].children,[]);
+assert.equal(signedIn.writes,0);
+signedIn.change(null);
+assert.equal(signedIn.reloads,1);
+assert.equal(signedIn.document.documentElement.hidden,true);
+assert.equal(s.valid(),false);
+
+const expired = host(auth);
+const es = watchPrivateFamilySession(expired, () => now);
+assert.equal((await addAuthorizedPrivateFamily(base,cfg,es,response)).people.length,3);
+now = 110_000;
+expired.timer();
+assert.equal(expired.reloads,1);
+assert.equal(expired.document.documentElement.hidden,true);
+now = 5;
+const history = host(auth);
+const hs = watchPrivateFamilySession(history, () => now);
+assert.equal((await addAuthorizedPrivateFamily(base,cfg,hs,response)).people.length,3);
+history.event('pagehide');
+assert.equal(history.document.documentElement.hidden,true);
+history.event('pageshow', {persisted: true});
+assert.equal(history.reloads,1);
+
+const racing = host(auth);
+const rs = watchPrivateFamilySession(racing, () => 5);
+assert.equal(await addAuthorizedPrivateFamily(base,cfg,rs,async () => {
+  racing.change(null); return { ok: true, json: async () => [{ payload: fixture }] };
+}),base);
+
+for (const unsafe of [
+  { ...fixture, families: [{ id: 'F1', husb: 'I2', children: fixture.families[0].children }] },
+  { ...fixture, people: [...fixture.people,{ id: 'I1',name: 'Replacement' }] },
+  { ...fixture, families: [{ id: 'F_LAA_PRIVATE_LOOP', husb: fixtureId, children: [{ id:fixtureId,pedigree:'birth' }] }] },
+  { ...fixture, families: [{ id: 'F_MISSING_PUBLIC', husb: 'I1', children: fixture.families[0].children }] },
+]) assert.throws(() => mergePrivateFamily(base,unsafe), /not applied/);
+
+const sql = fs.readFileSync(new URL('../supabase/migrations/20261204214000_private_family_graph.sql', import.meta.url),'utf8');
+assert.match(sql,/enable row level security/i);
+assert.match(sql,/revoke all on table .* from public, anon, authenticated/i);
+assert.match(sql,/for select to authenticated/i);
+assert.match(sql,/e\.user_id = \(select auth\.uid\(\)\)/i);
+assert.doesNotMatch(sql,/grant (?:select|insert|update|all)[^;]*\bto anon\b/i);
+console.log('PRIVATE_FAMILY_OVERLAY_OK');

@@ -1,0 +1,210 @@
+// The public archive and the approved private graph have independent transport.
+// Do not add personal data here or cache the protected response.
+export const ARCHIVE_SESSION_KEY = 'lazy-acres-ancestry-archive-session';
+
+const personId = /^I_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
+const familyId = /^F_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
+const pedigrees = new Set(['birth', 'adopted', 'step', 'foster', 'guardian']);
+const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
+const fail = () => { throw Error('Private family data was not applied'); };
+
+export function readArchiveSession(host = globalThis) {
+  try {
+    const s = JSON.parse(host.localStorage.getItem(ARCHIVE_SESSION_KEY) ||
+      host.sessionStorage.getItem(ARCHIVE_SESSION_KEY) || 'null');
+    return typeof s?.access_token === 'string' && s.access_token &&
+      Number.isFinite(s.expires_at) ? s : null;
+  } catch { return null; }
+}
+
+export function watchPrivateFamilySession(host = globalThis, now = Date.now) {
+  const captured = readArchiveSession(host);
+  const token = captured?.access_token;
+  let changed = false;
+  let shown = false;
+  let timer;
+  function valid() {
+    return !!token && !changed && captured.expires_at * 1000 > now() &&
+      readArchiveSession(host)?.access_token === token;
+  }
+  function concealAndReload() {
+    // Cover canvas, panels and search results together; the page reload discards
+    // every in-memory copy (including relationship/search structures).
+    changed = true;
+    host.document.documentElement.hidden = true;
+    host.location.reload();
+  }
+  function verify() {
+    if (!valid()) {
+      changed = true;
+      if (shown) concealAndReload();
+    }
+  }
+  host.addEventListener('storage', (event) => {
+    if (event.key !== ARCHIVE_SESSION_KEY && event.key !== null) return;
+    if ((readArchiveSession(host)?.access_token || null) !== (token || null)) {
+      // A different tab may have signed in or out. Start a clean load.
+      concealAndReload();
+    }
+  });
+  host.addEventListener('focus', verify);
+  host.document.addEventListener('visibilitychange', () => {
+    if (!host.document.hidden) verify();
+  });
+  host.addEventListener('pagehide', () => {
+    if (shown) host.document.documentElement.hidden = true;
+  });
+  host.addEventListener('pageshow', (event) => {
+    if (event.persisted && shown) concealAndReload();
+  });
+  function checkExpiry() {
+    verify();
+    if (valid()) timer = host.setTimeout(checkExpiry,
+      Math.min(2_147_483_647, captured.expires_at * 1000 - now()));
+  }
+  return {
+    token: valid() ? token : null,
+    valid,
+    activate() {
+      if (!valid()) return false;
+      shown = true;
+      if (timer === undefined) checkExpiry();
+      return true;
+    },
+  };
+}
+
+export async function fetchPrivateFamily(config, session, request = fetch) {
+  const { supabaseUrl, supabasePublishableKey, tablePrefix = 'lazy_acres_ancestry_' } = config;
+  if (!session.token || !session.valid() || !supabaseUrl || !supabasePublishableKey) return null;
+  try {
+    const response = await request(
+      new URL('/rest/v1/' + tablePrefix + 'private_family_graph?select=payload&slot=eq.true', supabaseUrl), {
+        method: 'GET',
+        cache: 'no-store',
+        credentials: 'omit',
+        redirect: 'error',
+        referrerPolicy: 'no-referrer',
+        headers: { apikey: supabasePublishableKey, Authorization: 'Bearer ' + session.token },
+      },
+    );
+    if (!response.ok || !session.valid()) return null;
+    const rows = await response.json();
+    return session.valid() && Array.isArray(rows) && rows.length === 1 ? rows[0]?.payload ?? null : null;
+  } catch { return null; }
+}
+
+export function mergePrivateFamily(base, payload) {
+  if (!isObject(payload) || !Array.isArray(payload.people) || !Array.isArray(payload.families) ||
+      !payload.people.length || !payload.families.length || payload.people.length > 1000 ||
+      payload.families.length > 2000) fail();
+  const publicIds = new Set(base.people.map(p => p.id));
+  const people = new Map(base.people.map(p => [p.id, p]));
+  const added = [];
+  for (const person of payload.people) {
+    if (!isObject(person) || typeof person.id !== 'string' || !personId.test(person.id) ||
+        people.has(person.id) || typeof person.name !== 'string' ||
+        !person.name.trim() || person.name.length > 150) fail();
+    const p = {
+      id: person.id, name: person.name.trim(), sex: ['M', 'F', 'U'].includes(person.sex) ? person.sex : 'U',
+      living: true, privateRelative: true, role: 'relative', branch: 'center', generationHint: 0,
+      birth: {}, death: {}, photo: null,
+    };
+    people.set(p.id, p);
+    added.push(p);
+  }
+  const originalFamilies = new Map(base.families.map(f => [f.id, f]));
+  const families = new Map(originalFamilies);
+  const relationships = [...base.relationships];
+  const combinedFamilyIds = new Set();
+  const parentByChild = new Set();
+  const privateEdges = new Map();
+  function join(a, b) {
+    if (!privateEdges.has(a)) privateEdges.set(a, new Set());
+    if (!privateEdges.has(b)) privateEdges.set(b, new Set());
+    privateEdges.get(a).add(b);
+    privateEdges.get(b).add(a);
+  }
+  for (const f of payload.families) {
+    if (!isObject(f) || typeof f.id !== 'string' || combinedFamilyIds.has(f.id) ||
+        !Array.isArray(f.children) || f.children.length > 100) fail();
+    combinedFamilyIds.add(f.id);
+    const original = originalFamilies.get(f.id);
+    if (!original && !familyId.test(f.id)) fail();
+    // A public family's partners can never be replaced. The overlay may add
+    // only private children there; new families have independent stable IDs.
+    if (original && ('husb' in f || 'wife' in f || !f.children.length)) fail();
+    const husb = original?.husb || f.husb || null;
+    const wife = original?.wife || f.wife || null;
+    const parents = [husb, wife].filter(Boolean);
+    if (!parents.length || parents.some(id => !people.has(id)) ||
+        (husb && husb === wife) || (parents.length === 1 && !f.children.length)) fail();
+    if (!original && husb && wife) {
+      if (publicIds.has(husb) && publicIds.has(wife) && !f.children.length) fail();
+      relationships.push({ type: 'spouse', from: husb, to: wife, familyId: f.id });
+      join(husb, wife);
+    }
+    const children = [...(original?.children || [])];
+    for (const c of f.children) {
+      if (!isObject(c) || !people.has(c.id) || publicIds.has(c.id) ||
+          parents.includes(c.id) || children.includes(c.id) || !pedigrees.has(c.pedigree)) fail();
+      if (c.pedigree === 'birth') {
+        if (parentByChild.has(c.id)) fail();
+        parentByChild.add(c.id);
+      }
+      children.push(c.id);
+      for (const id of parents) {
+        relationships.push({
+          type: c.pedigree === 'birth' ? 'parent' : 'alternate-parent',
+          from: id, to: c.id, familyId: f.id, pedigree: c.pedigree,
+        });
+        if (c.pedigree === 'birth') join(id, c.id);
+      }
+    }
+    families.set(f.id, { ...original, id: f.id, husb, wife, children,
+      marriage: original?.marriage || {}, sourceChildCount: children.length });
+  }
+  const queue = [...privateEdges.keys()].filter(id => publicIds.has(id));
+  const reached = new Set(queue);
+  for (let i = 0; i < queue.length; i++) {
+    for (const id of privateEdges.get(queue[i]) || []) {
+      if (!reached.has(id)) { reached.add(id); queue.push(id); }
+    }
+  }
+  if (added.some(p => !reached.has(p.id))) fail();
+  // Existing graph has no edges to the new identities. Check the new ancestral
+  // edges for a cycle before passing data to the layout.
+  const incoming = new Map(added.map(p => [p.id, 0]));
+  const outgoing = new Map(added.map(p => [p.id, []]));
+  for (const l of relationships.slice(base.relationships.length)) {
+    if (l.type !== 'spouse' && outgoing.has(l.from)) {
+      outgoing.get(l.from).push(l.to);
+      incoming.set(l.to, incoming.get(l.to) + 1);
+    }
+  }
+  const ready = [...incoming.keys()].filter(id => incoming.get(id) === 0);
+  for (let i = 0; i < ready.length; i++) {
+    for (const id of outgoing.get(ready[i])) {
+      incoming.set(id, incoming.get(id) - 1);
+      if (incoming.get(id) === 0) ready.push(id);
+    }
+  }
+  if (ready.length !== added.length) fail();
+  return {
+    ...base, people: [...people.values()], families: [...families.values()], relationships,
+    metadata: { ...base.metadata, expectedPeople: people.size },
+  };
+}
+
+export async function addAuthorizedPrivateFamily(base, config, session, request) {
+  const data = await fetchPrivateFamily(config, session, request);
+  if (!data) return base;
+  if (Array.isArray(data.people) && !data.people.length &&
+      Array.isArray(data.families) && !data.families.length) {
+    return session.activate() ? { ...base, privateFamilyAccess: true } : base;
+  }
+  try {
+    const family = mergePrivateFamily(base, data);
+    return session.activate() ? { ...family, privateFamilyAccess: true } : base;
+  } catch { return base; }
+}

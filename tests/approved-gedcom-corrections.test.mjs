@@ -1127,3 +1127,16 @@ assert.equal(after.families.get('F_LAA_SIMON_CHAMPAGNE_LEOCADIE_AUBUCHON').marri
 assert.equal(after.individuals.get('I_LAA_LEOCADIE_AUBUCHON_SOREL').death.date,undefined);
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221')),'F537');
 assert.equal(after.individuals.get('I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221').birth.date,'21 FEB 1886');
+
+for(const [id,date,bapt] of [["I350132409252","29 Oct 1879","02 NOV 1879"],["I350132409267","15 May 1881","22 MAY 1881"],["I350132409261","11 Dec 1884","14 DEC 1884"]]){
+ const a=after.individuals.get(id), b=before.individuals.get(id);
+ assert.equal(a.birth.date,date);
+ assert.ok(a.rawLines.includes('2 DATE '+bapt));
+ assert.deepEqual(a.death,b.death);
+ assert.equal(primaryFamilyOfOrigin(a),'F2001');
+ assert.ok(a.citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_LINNA_SIBLINGS_1879_1884'));
+}
+assert.ok(after.individuals.get('I350132409261').citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_LINNA_HOUSEHOLD_1880_1886'));
+for(const id of ['I350132409266','I350132409254','I350132409258']){
+ assert.deepEqual(after.individuals.get(id).rawLines,before.individuals.get(id).rawLines);
+}

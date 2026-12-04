@@ -800,3 +800,29 @@ for(const [pid,family,date,sourceId] of [
 assert.ok(after.individuals.get('I350048194056').rawLines.some(l=>l.includes('Michigan death certificate, based on son Ensio’s information, gives 9 June 1881')));
 assert.ok(after.individuals.get('I350048194056').rawLines.some(l=>l.includes('competing informant statement, not proof of biological parentage')));
 assert.ok(after.individuals.get('I350048194202').citations.some(c=>c.sourceId===kauppilaDeathSource&&c.page.includes('cataloged under Kanppila')));
+
+for(const [fid,date,page] of [['F2180','22 MAR 1877','/117.htm'],['F1937','27 DEC 1843','/64.htm']]){
+ const old=before.families.get(fid), corrected=after.families.get(fid);
+ assert.deepEqual(shape(corrected),shape(old));
+ assert.deepEqual(corrected.marriage,{date,place:'Alahärmä, Finland'});
+ assert.ok(corrected.citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_MARRIAGES_1843_1877'&&c.page.endsWith(page)));
+}
+const miinaFi=after.individuals.get('I350048194135'), sannaFi=after.individuals.get('I350048197045'), johanFi=after.individuals.get('I350048197044'), jaakkoFi=after.individuals.get('I350048197049');
+assert.ok(miinaFi.rawLines.join('\n').includes('1 CHR\n2 DATE 18 FEB 1883'));
+assert.ok(miinaFi.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_ALAHARMA_WILHELMINA_BAPTISM_1883'));
+assert.ok(sannaFi.rawLines.join('\n').includes('1 CHR\n2 DATE 30 NOV 1851'));
+assert.equal(sannaFi.death.date,'10 Mar 1908');
+assert.equal(sannaFi.rawLines.filter(l=>l==='1 DEAT').length,1);
+assert.ok(sannaFi.rawLines.some(l=>l.includes('archived 21 April 1876')));
+assert.equal(johanFi.birth.place,'Perämäki, Hakola, Alahärmä, Finland');
+assert.equal(johanFi.rawLines.filter(l=>l==='1 BIRT').length,1);
+assert.ok(johanFi.rawLines.some(l=>l.includes('archival Montserrat birthplace')));
+assert.equal(jaakkoFi.birth.date,'3 JUN 1885');
+assert.equal(jaakkoFi.death.date,'7 Apr 1886');
+assert.ok(jaakkoFi.citations.some(c=>c.context==='deat'&&c.sourceId==='S_LAA_ALAHARMA_COMMUNION_1880_1886_P123'));
+for(const p of [miinaFi,sannaFi,johanFi,jaakkoFi]){
+ const a=before.individuals.get(p.id);
+ assert.deepEqual(p.famc,a.famc);
+ assert.deepEqual(p.fams,a.fams);
+ assert.deepEqual(p.rawLines.filter(l=>l.startsWith('1 OBJE')),a.rawLines.filter(l=>l.startsWith('1 OBJE')));
+}

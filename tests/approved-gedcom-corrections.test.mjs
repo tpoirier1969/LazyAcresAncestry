@@ -541,3 +541,18 @@ for (const id of ['I350048194824','I350048194825']) {
 }
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I350048194056')),'F1685');
 assert.ok(after.families.get('F1685').children.includes('I350048194056'));
+
+for (const id of [niemiFather, niemiMother]) {
+  const person=after.individuals.get(id);
+  assert.ok(person.fams.includes(niemiOrigin));
+  assert.match(person.rawLines.join('\n'),/1 RESI\n2 DATE 1877\n2 PLAC Perho, Finland/);
+  assert.match(person.rawLines.join('\n'),/1 RESI\n2 DATE 1885\n2 PLAC Perho, Finland/);
+  assert.match(person.rawLines.join('\n'),/fileId=5246036160&aineistoId=1759701015/);
+  assert.match(person.rawLines.join('\n'),/fileId=5982201730&aineistoId=1760396050/);
+}
+const ananias1872=after.individuals.get('I352467708203');
+assert.match(ananias1872.rawLines.join('\n'),/1 RESI\n2 DATE 1899\n2 PLAC Risumäki, Heinolahti, Kivijärvi, Finland/);
+assert.match(ananias1872.rawLines.join('\n'),/fileId=5249754922&aineistoId=1761442146/);
+for (const id of ['I352467708203','I352467708205','I352467708207']) {
+  assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),primaryFamilyOfOrigin(before.individuals.get(id)));
+}

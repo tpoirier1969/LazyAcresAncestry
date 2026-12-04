@@ -421,3 +421,26 @@ for (const id of ['I352175334228','I40538615805','I40538615814']) {
  assert.ok(x.citations.some(c=>c.context==='buri'&&c.sourceId==='S_LAA_ISHPEMING_CEMETERY_2025'&&c.page.includes('36-52')));
 }
 assert.deepEqual(after.families.get('F75').rawLines,before.families.get('F75').rawLines);
+
+const gascogne='S_LAA_LA_GASCOGNE_19061121_PIAZZA';
+for(const [id,alias,lineNo] of [
+ ['I352093461326','Agostina',13],['I352093461342','Luigi',14],['I352093461328','Beniamino',15],['I352093461329','Gottardo',16]
+]){
+ const a=after.individuals.get(id),b=before.individuals.get(id),lines=a.rawLines.join('\n');
+ if(id==='I352093461329'){assert.equal(b.birth.date,'abt 1910');assert.equal(a.birth.date,'11 JUL 1904');} else assert.deepEqual(a.birth,b.birth);
+ assert.deepEqual(a.death,b.death);
+ assert.deepEqual(a.famc,b.famc);
+ assert.deepEqual(a.fams,b.fams);
+ assert.deepEqual(a.rawLines.filter(l=>l.startsWith('1 OBJE')),b.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ assert.ok(lines.includes('1 NAME '+alias+' /Piazza/'));
+ assert.ok(lines.includes('1 EVEN\n2 TYPE Arrival\n2 DATE 21 NOV 1906\n2 PLAC New York, New York, USA'));
+ assert.ok(lines.includes('2 SOUR @'+gascogne+'@')&&lines.includes('line '+lineNo+': '+alias+' Piazza'));
+}
+assert.deepEqual(after.families.get('F345').rawLines,before.families.get('F345').rawLines);
+const pietro1903=after.individuals.get('I352093458973'), rawPietro1903=before.individuals.get(pietro1903.id);
+assert.ok(pietro1903.rawLines.join('\n').includes('1 EVEN\n2 TYPE Arrival\n2 DATE 13 DEC 1903'));
+assert.ok(pietro1903.rawLines.some(l=>l.includes('n486.jpg')));
+assert.ok(pietro1903.rawLines.some(l=>l.includes('line 42: Peter Bucco, 35')));
+assert.deepEqual(pietro1903.famc,rawPietro1903.famc);
+assert.deepEqual(pietro1903.fams,rawPietro1903.fams);
+assert.equal(after.individuals.get('I352093461329').rawLines.filter(l=>l==='1 BIRT').length,1);

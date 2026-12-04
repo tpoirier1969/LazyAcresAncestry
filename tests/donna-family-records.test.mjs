@@ -46,5 +46,17 @@ for (const [id, year, index] of children) {
 }
 assert.deepEqual(effective.families.get('F_LAA_ANTONI_PAKULSKI_JOZEFA_LISIECKA').children,
   ['I_LAA_WERONIKA_PAKULSKA_1886'], 'Weronika remains in the earlier household');
+const janice = effective.individuals.get('I352507544314');
+const lauretta = effective.individuals.get('I352466056882');
+assert.equal(janice.name, 'Janice Marie Guzdzial');
+assert.equal(janice.birth.date, '12 OCT 1943');
+assert.equal(janice.death.date, '13 APR 2024');
+assert(janice.alternateNames.includes('Janice Marie Badder'));
+assert(janice.alternateNames.includes('Janice M Gugdzial'));
+assert.equal(lauretta.name, 'Lauretta A Guzdzial');
+assert(lauretta.alternateNames.includes('Lauretta A Gugdzial'));
+assert.deepEqual(lauretta.death, raw.individuals.get(lauretta.id).death);
+assert.deepEqual(effective.families.get('F2021').children, raw.families.get('F2021').children);
+assert.match(janice.rawLines.join('\n'), /S_LAA_NARA_1950_SOUTHFIELD_GUZDZIAL/);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

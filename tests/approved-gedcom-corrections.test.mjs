@@ -52,6 +52,18 @@ assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only appro
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
+// Original Merijärvi and Salo sources document the existing split profile
+// without changing family membership or assigning the heir list to a different man.
+const oldMattiBlock=reconcileGedcom(raw).split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+split+'@ INDI'));
+assert.match(oldMattiBlock,/1 BIRT\n2 DATE 11 AUG 1785/);
+assert.match(oldMattiBlock,/1 BAPM\n2 DATE 14 AUG 1785/);
+assert.match(oldMattiBlock,/1 DEAT\n2 DATE 17 JUN 1829/);
+assert.match(oldMattiBlock,/1 BURI\n2 DATE 24 JUN 1829/);
+for(const source of ['S_LAA_MERIJARVI_MATTS_KAUPPILA_BAPTISM_1785','S_LAA_MERIJARVI_MATTS_KAUPPILA_BURIAL_1829','S_LAA_SALO_MATTS_KAUPPILA_ESTATE_1829']){
+ assert.ok(oldMattiBlock.includes(' SOUR @'+source+'@'));
+ assert.ok(after.sources.has(source));
+}
+
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
 const shape=f=>({husb:f.husb,wife:f.wife,children:uniqueSorted(f.children)});
 for(const [id,f] of before.families){

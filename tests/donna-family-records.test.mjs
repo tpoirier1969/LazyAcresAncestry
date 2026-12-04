@@ -28,5 +28,23 @@ for (const id of ['F1018', 'F2352', 'F1974', 'F2374', 'F2313', 'F2007']) {
   assert.deepEqual(parentChildren(effective.families.get(id)), parentChildren(raw.families.get(id)),
     'facts are enriched on established IDs without changing the family links');
 }
+const later = effective.families.get('F_LAA_PIOTR_BACHOR_JOZEFA_LISIECKA');
+assert.equal(later.husb, 'I_LAA_PIOTR_BACHOR_KRETKOW');
+assert.equal(later.wife, 'I_LAA_JOZEFA_LISIECKA_PAKULSKA');
+assert.match(later.rawLines.join('\n'), /BaSIA 3242371/);
+const children = [
+  ['I_LAA_MARYANNA_BACHOR_1877', '1877', 2415201],
+  ['I_LAA_JOHANN_BACHOR_1878', '1878', 1197442],
+  ['I_LAA_BALBINA_BACHOR_1882', '1882', 1206146],
+];
+assert.deepEqual(later.children, children.map(([id]) => id));
+for (const [id, year, index] of children) {
+  const p = effective.individuals.get(id);
+  assert(!raw.individuals.has(id));
+  assert.equal(p.birth.date, year);
+  assert.match(p.rawLines.join('\n'), new RegExp('BaSIA ' + index));
+}
+assert.deepEqual(effective.families.get('F_LAA_ANTONI_PAKULSKI_JOZEFA_LISIECKA').children,
+  ['I_LAA_WERONIKA_PAKULSKA_1886'], 'Weronika remains in the earlier household');
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

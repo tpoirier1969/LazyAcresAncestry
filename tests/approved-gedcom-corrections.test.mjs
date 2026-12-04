@@ -524,7 +524,11 @@ assert.equal(sofia.rawLines.filter(line=>line==='1 DEAT').length,1);
 assert.equal(primaryFamilyOfOrigin(sofia),'F2056');
 assert.match(sofia.rawLines.join('\n'),/1850-1857_uk530\/171\.htm/);
 assert.match(sofia.rawLines.join('\n'),/6575471372/);
-for(const [id,source] of [['I352467708081','86.htm'],['I352467708082','102.htm']]){
+for(const [id,source] of [['I352467708081','86.htm'],['I352467708082','103.htm']]){
   assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F39');
   assert.ok(after.individuals.get(id).rawLines.some(line=>line.includes('1784-1825_uk530/'+source)));
 }
+
+assert.match(sofia.rawLines.join('\n'),/1 BAPM\n2 DATE 22 DEC 1781/);
+assert.match(sofia.rawLines.join('\n'),/syntyneet_1737-1814_uk607\/70\.htm/);
+assert.match(after.individuals.get('I352467708082').rawLines.join('\n'),/1 BAPM\n2 DATE 5 MAY 1822/);

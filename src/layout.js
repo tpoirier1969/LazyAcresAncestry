@@ -20,7 +20,7 @@ const ROLE_LEVEL = Object.freeze({
   'sibling-descendant': -1,
 });
 
-export function layoutSample(people, radius, relationships = [], lateralLinks = []) {
+export function layoutSample(people, radius, relationships = [], lateralLinks = [], referenceRelationships = relationships) {
   const positions = new Map();
   if (!people.length) return positions;
   const graph = relationships.length ? relationships : (people.relationships || []);
@@ -29,7 +29,7 @@ export function layoutSample(people, radius, relationships = [], lateralLinks = 
   const parentLinks = graph.filter(link => link.type === 'parent' && known.has(link.from) && known.has(link.to));
   const spouseLinks = graph.filter(link => link.type === 'spouse' && known.has(link.from) && known.has(link.to));
   const root = people.find(person => person.role === 'root') || people[0];
-  const levels = assignGenerations(people, root.id, parentLinks, spouseLinks, lateralLinks);
+  const levels = assignGenerations(people, root.id, parentLinks, spouseLinks, lateralLinks, referenceRelationships);
   const parentsByChild = collectParents(parentLinks);
   const originFamilyKeys = collectOriginFamilyKeys(parentLinks);
   const spouseAdjacency = collectSpouses(spouseLinks);
@@ -101,40 +101,44 @@ function separateRootSpouseAncestry(planar, rootId, spouseAdjacency, parentsByCh
   }
 }
 
-function assignGenerations(people, rootId, parentLinks, spouseLinks, lateralLinks) {
-  const adjacency = new Map(people.map(person => [person.id, []]));
-  parentLinks.forEach(link => {
-    adjacency.get(link.from)?.push([link.to, -1]);
-    adjacency.get(link.to)?.push([link.from, 1]);
-  });
-  [...spouseLinks, ...lateralLinks].forEach(link => {
-    adjacency.get(link.from)?.push([link.to, 0]);
-    adjacency.get(link.to)?.push([link.from, 0]);
-  });
-
-  const levels = new Map();
-  const queue = [];
-  const seed = (id, level) => {
-    if (!id || levels.has(id)) return;
-    levels.set(id, level);
-    queue.push(id);
+function assignGenerations(people, rootId, parentLinks, spouseLinks, lateralLinks, referenceRelationships) {
+  const add = (adjacency, from, to, shift) => {
+    if (!adjacency.has(from)) adjacency.set(from, []);
+    if (!adjacency.has(to)) adjacency.set(to, []);
+    adjacency.get(from).push([to, shift]);
+    adjacency.get(to).push([from, -shift]);
   };
+  const adjacency = new Map();
+  parentLinks.forEach(({from, to}) => add(adjacency, from, to, -1));
+  [...spouseLinks, ...lateralLinks].forEach(({from, to}) => add(adjacency, from, to, 0));
 
-  seed(rootId, 0);
-  propagateLevels(adjacency, levels, queue);
+  const levels = new Map([[rootId, 0]]);
+  propagateLevels(adjacency, levels, [rootId]);
+  if (levels.size === people.length) return levels;
 
-  people.forEach(person => {
-    if (!levels.has(person.id) && Number.isFinite(person.generationHint)) {
-      seed(person.id, person.generationHint);
-    } else if (!levels.has(person.id) && ROLE_LEVEL[person.role] != null) {
-      seed(person.id, ROLE_LEVEL[person.role]);
-    }
-  });
-  propagateLevels(adjacency, levels, queue);
-
-  people.forEach(person => {
-    if (!levels.has(person.id)) levels.set(person.id, 0);
-  });
+  // A fold can hide the only visible path to a household. Use the unchanged
+  // genealogy to place that household in time, without reopening any branch.
+  // Seed only one member of each detached component, then follow its visible
+  // edges. Seeding every member from its hint pins unrelated generations to 0.
+  const reference = new Map();
+  for (const {type, from, to} of referenceRelationships) {
+    if (type === 'parent' || type === 'spouse') add(reference, from, to, type === 'parent' ? -1 : 0);
+  }
+  const referenceLevels = new Map([[rootId, 0]]);
+  propagateLevels(reference, referenceLevels, [rootId]);
+  const seed = (id, level) => {
+    if (levels.has(id)) return;
+    levels.set(id, level);
+    propagateLevels(adjacency, levels, [id]);
+  };
+  for (const [id, level] of referenceLevels) {
+    if (adjacency.has(id)) seed(id, level);
+  }
+  for (const person of people) {
+    const hint = Number.isFinite(person.generationHint) ? person.generationHint : ROLE_LEVEL[person.role];
+    if (hint != null) seed(person.id, hint);
+  }
+  for (const person of people) seed(person.id, 0);
   return levels;
 }
 

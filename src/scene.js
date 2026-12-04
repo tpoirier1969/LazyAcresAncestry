@@ -112,6 +112,21 @@ export class GlobeScene extends CoreGlobeScene {
     this.routeWorker = null;
 
     const previousVisibleIds = this.visibleIds;
+    const placed = new Map();
+    const cachedPoint = id => {
+      if (!placed.has(id)) placed.set(id, this.surfaceXY(this.branchLayout.get(id)));
+      return placed.get(id);
+    };
+    // A reopened edge can join two cards previously laid out in separate
+    // components. Do not reuse those slots if they imply the wrong generation.
+    const edgeKey = ({type, from, to}) => `${type}|${from}|${to}`;
+    const previousEdges = new Set((this.relationships || []).map(edgeKey));
+    const reconnectsMisplacedCards = !restoreLayout && relationships.some(link => {
+      if (link.type !== 'parent' && link.type !== 'spouse') return false;
+      if (previousEdges.has(edgeKey(link))) return false;
+      const a = cachedPoint(link.from), b = cachedPoint(link.to);
+      return a && b && (link.type === 'parent' ? a.y <= b.y + .05 : Math.abs(a.y - b.y) > .05);
+    });
     this.people = people;
     this.relationships = relationships;
     this.visibleIds = new Set(people.map(person => person.id));
@@ -125,13 +140,13 @@ export class GlobeScene extends CoreGlobeScene {
     const smallSiblingChange = siblingAnchorId && previousVisibleIds
       && [...previousVisibleIds].filter(id => !this.visibleIds.has(id)).length
         + people.filter(person => !previousVisibleIds.has(person.id)).length <= 5;
-    const reflow = this.branchLayout.size === 0 || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
+    const reflow = this.branchLayout.size === 0 || reconnectsMisplacedCards || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
       this.packedBranchIds, this.visibleIds, id => this.surfaceXY(this.branchLayout.get(id)),
     ));
     const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
     let selectedRoutes = null;
     if (reflow || missing.length) {
-      const base = layoutSample(people, this.radius, relationships, this.lateralLayoutLinks);
+      const base = layoutSample(people, this.radius, relationships, this.lateralLayoutLinks, this.fullRelationships);
       // Keep alternate route planning bounded and off the worker-size path.
       let scoring;
       if (reflow && !this.relationshipPath && people.length <= 350) {

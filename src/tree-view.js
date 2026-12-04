@@ -201,7 +201,11 @@ export function idsAfterAncestorFolds(candidateIds, closedIds, relationships, ro
   };
   // A shared ancestor must not reopen a folded branch by walking *down*
   // the other path through that ancestor. Remove exclusive ancestry first.
-  const keptAncestors = traceUp([rootId], true);
+  // The focus's spouses have independent ancestry controls. A fold on one
+  // side of the displayed couple must not remove a shared ancestor reachable
+  // through another open parent branch on the spouse's side.
+  const spouses = (adjacent.get(rootId) || []).filter(([, link]) => link.type === 'spouse').map(([id]) => id);
+  const keptAncestors = traceUp([rootId, ...spouses], true);
   const excluded = traceUp(
     [...closedIds].flatMap(id => parents.get(id) || []), false,
   );
@@ -376,10 +380,11 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   // Retain only siblings/spouses already in the window, not a new expansion.
   for (const id of closedAncestors) if (visible.has(id)) addHouseholds(siblingsOf(id), candidateIds);
 
+  const rootPartners = [...(spouses.get(rootId) || [])].filter(id => visible.has(id));
   const direct = new Set([
     ...generationDepths(rootId, parents).keys(),
     ...generationDepths(rootId, children).keys(),
-    ...(spouses.get(rootId) || []),
+    ...rootPartners.flatMap(id => [...generationDepths(id, parents).keys()]),
   ]);
   // A single left-to-right pass keeps state ordered by the person's most
   // recent click. Choices for an off-screen anchor are retained for later.

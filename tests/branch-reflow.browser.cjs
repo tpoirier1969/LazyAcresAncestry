@@ -58,12 +58,12 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
 
       const toggle = async (id, open) => {
         const escaped = id.replaceAll('"', '\\"');
-        const button = page.locator(`.tree-ancestor-arrow[data-person-id="${escaped}"]`);
+        const button = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${escaped}"]`);
         if (!await button.isVisible()) await bringIntoView(id);
         await button.waitFor({ state: 'visible' });
         const before = await read(id);
         // The phone HUD can cover cards if they were visible near the top.
-        const arrowTappable = await page.evaluate(([x,y]) => document.elementFromPoint(x,y)?.matches('.tree-ancestor-arrow'), before.arrow);
+        const arrowTappable = await page.evaluate(([x,y]) => document.elementFromPoint(x,y)?.matches('.tree-ancestor-arrow:not(.tree-sibling-arrow)'), before.arrow);
         const previous = arrowTappable ? before : (await bringIntoView(id), await read(id));
         assert(previous.hit && previous.arrow);
         if (width < 500) await button.tap(); else await button.click();
@@ -96,6 +96,45 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       const other = await toggle(choices.b, false);
       assert(other.count < open.count - 10);
       await toggle(choices.b, true);
+      // Exercise the real household from the report, starting at the default
+      // tree, with both parent and sibling controls on separate cards.
+      const { person, recordedParents, home } = await page.evaluate(() => {
+        const scene = window.testScene;
+        const person = scene.fullPeople.find(p => p.id === 'I352435523781').id;
+        const recordedParents = scene.fullRelationships.filter(r => r.type === 'parent' && r.to === person).map(r => r.from);
+        return { person, recordedParents, home: scene.homeId };
+      });
+      const inspectHousehold = () => page.evaluate(id => {
+        const scene = window.testScene;
+        const rows = scene.relationships.filter(r => r.type === 'parent' && r.to === id).map(r => ({
+          id: r.from,
+          above: scene.surfaceXY(scene.positions.get(r.from)).y > scene.surfaceXY(scene.positions.get(id)).y,
+        }));
+        const siblings = scene.lateralSiblingIds?.get(id) || [];
+        return { rows, siblings };
+      }, person);
+      const clickBranch = async (id, sibling = false) => {
+        const selector = sibling ? '.tree-sibling-arrow' : '.tree-ancestor-arrow:not(.tree-sibling-arrow)';
+        const button = page.locator(`${selector}[data-person-id="${id}"]`);
+        await bringIntoView(id);
+        await button.waitFor({ state: 'visible' });
+        if (width < 500) await button.tap(); else await button.click();
+      };
+      await clickBranch(person);
+      assert.deepEqual((await inspectHousehold()).rows, recordedParents.map(id => ({ id, above: true })));
+      await clickBranch(recordedParents[0]);
+      await clickBranch(recordedParents[1]);
+      await clickBranch(home);
+      const siblingsBefore = (await inspectHousehold()).siblings;
+      await clickBranch(recordedParents[0], true);
+      await clickBranch(recordedParents[0], true);
+      assert.deepEqual(await inspectHousehold(), {
+        rows: recordedParents.map(id => ({ id, above: true })), siblings: siblingsBefore,
+      });
+      await clickBranch(person);
+      assert.deepEqual((await inspectHousehold()).rows, []);
+      await clickBranch(person);
+      assert.deepEqual((await inspectHousehold()).rows, recordedParents.map(id => ({ id, above: true })));
       assert.deepEqual(errors, []);
       console.log(`${width}px branch reflow: ${open.count} → ${folded.count} → ${nested.count}, anchored on both folds`);
       await page.close();

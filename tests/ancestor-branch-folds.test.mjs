@@ -153,3 +153,23 @@ try {
   assert.notEqual(buttons[0].style.top, buttons[1].style.top);
   buttons[1].click();
 } finally { globalThis.document = previousDocument; }
+
+// A shared ancestor on a spouse's side must behave exactly like one on
+// the focus person's side. Unrelated parent/child links must stay untouched.
+{
+  const ids = ['focus', 'partner', 'dad', 'mom', 'shared', 'uncle', 'uncle-mate'];
+  const cards = ids.map(id => ({id, name:id}));
+  const edges = [
+    ...family('marriage', ['focus','partner'], []),
+    ...family('origin', ['dad','mom'], ['partner']),
+    ...family('dad-origin', ['shared'], ['dad','uncle']),
+    ...family('mom-origin', ['shared'], ['mom']),
+    ...family('uncle-marriage', ['uncle','uncle-mate'], []),
+  ];
+  const allIds = new Set(ids);
+  const folded = idsAfterAncestorFolds(allIds, new Set(['dad']), edges, 'focus');
+  assert(folded.has('shared'), 'an open branch of the focus spouse still reaches the shared ancestor');
+  const lateral = siblingBranchView(allIds, allIds, new Map([['uncle', false]]), new Set(), cards, edges, 'focus');
+  assert(lateral.visible.has('dad'), 'a sibling control cannot take a visible direct parent out of the partner’s tree');
+  assert(lateral.visible.has('mom'));
+}

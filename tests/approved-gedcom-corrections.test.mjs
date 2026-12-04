@@ -146,7 +146,8 @@ for(const [id,f] of before.families){
   case 'F1673': expected.husb='I48588906722'; break;
   case 'F715': expected.children=replaceChild(replaceChild(expected.children,johnBucco,null),'I352094788860',null); break;
   case 'F537': expected.children.push('I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221'); break;
-  case 'F1253': expected.children=replaceChild(expected.children,'I352058969978',null); break;
+  case 'F1253': expected.children=replaceChild(expected.children,'I352058969978',null).concat(before.families.get('F1081').children.map(map)); break;
+  case 'F1967': expected.children.push(...before.families.get('F1080').children.map(map)); break;
   case 'F395': expected.children=replaceChild(expected.children,'I79003190525',null); break;
   case 'F2342': expected.children=expected.children.filter(child=>!['I48588906705','I48588906722'].includes(child)); break;
   case 'F2345': expected.children.push('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'); break;
@@ -175,7 +176,10 @@ for(const r of before.relationships){
  if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
  if(r.familyId==='F2342'&&r.type!=='spouse'&&['I48588906705','I48588906722'].includes(r.to)) continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
- assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)})),JSON.stringify(r));
+ const mapped={...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)};
+ // The two duplicate Pölkki families are consolidated; an alternate copy becomes the same primary parent link.
+ if(r.type==='alternate-parent'&&['F1253','F1081','F1967','F1080'].includes(r.familyId)&&primaryFamilyOfOrigin(after.individuals.get(mapped.to))===mapped.familyId) mapped.type='parent';
+ assert.ok(afterKeys.has(key(mapped)),JSON.stringify(r));
 }
 const husby=after.individuals.get('I40538615662');
 assert.equal(husby.birth.date,'29 SEP 1918');
@@ -1154,3 +1158,17 @@ assert.equal(after.families.get('F1967').wife,'I350038264402');
 assert.ok(!after.families.get('F1253').children.includes(esaias1816.id));
 assert.ok(after.individuals.get('I352058970747').rawLines.includes('2 DATE 05 FEB 1809'));
 assert.deepEqual(after.individuals.get('I352058969977').famc,before.individuals.get('I352058969977').famc);
+
+const esaiasSenior=after.individuals.get('I352058969962'), annaStinaNopola=after.individuals.get('I350038264402');
+assert.ok(!after.individuals.has('I350034352236')&&!after.individuals.has('I350034390534'));
+assert.ok(!after.families.has('F1080')&&!after.families.has('F1081'));
+assert.equal(esaiasSenior.death.date,'25 AUG 1841');
+assert.equal(annaStinaNopola.death.date,'25 JUL 1852');
+assert.ok(esaiasSenior.rawLines.includes('2 DATE 29 AUG 1841'));
+assert.ok(annaStinaNopola.rawLines.includes('2 DATE 01 AUG 1852'));
+assert.equal(after.families.get('F1253').marriage.date,'28 MAR 1797');
+assert.equal(after.families.get('F1967').marriage.date,'01 November 1809');
+assert.equal(after.families.get('F1253').rawLines.filter(l=>l==='1 MARR').length,1);
+assert.equal(after.families.get('F1967').rawLines.filter(l=>l==='1 MARR').length,1);
+assert.ok(esaiasSenior.fams.includes('F1227'));
+assert.equal(after.families.get('F1227').wife,before.families.get('F1227').wife);

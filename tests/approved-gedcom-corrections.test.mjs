@@ -240,11 +240,11 @@ for (const [id,apid] of [['I40538615166','1,7602::65767041'],['I40538615167','1,
  const prior=before.individuals.get(id), current=after.individuals.get(id);
  assert.ok(prior.citations.some(c=>c.apids.includes(apid)));
  const newlyReviewed=id==='I40538615166';
- const independentlyAdded=['S_LAA_LA_TOURAINE_19080704_BUCCO','S_LAA_US_CENSUS_1920_MICHIGAMME_1A'];
+ const independentlyAdded=['S_LAA_LA_TOURAINE_19080704_BUCCO','S_LAA_US_CENSUS_1920_MICHIGAMME_1A','S_LAA_MICHIGAN_DEATH_BUCCO_1927_1940','S_LAA_UDINE_MANIAGO_LEVA_1882_ANTONIO_BUCCO'];
  assert.deepEqual(current.citations.filter(c=>!newlyReviewed||(!independentlyAdded.includes(c.sourceId)&&!(c.sourceId==='S_438005688'&&c.page.includes('/page/n716.jpg')))),
    prior.citations.filter(c=>!c.apids.includes(apid)&&(!newlyReviewed||!c.apids.includes('1,6061::40509676'))));
  assert.deepEqual(current.names,prior.names);
- assert.deepEqual(current.birth,prior.birth);
+ assert.deepEqual(current.birth,newlyReviewed ? {...prior.birth,date:'27 JAN 1882'} : prior.birth);
  assert.deepEqual(current.famc,prior.famc);
  assert.deepEqual(current.fams,prior.fams);
  const lines=current.rawLines.join('\n');
@@ -552,7 +552,7 @@ for(const id of ['I352093461907','I40538615166','I352094453641','I352094453642']
  const a=after.individuals.get(id), b=before.individuals.get(id);
  assert.deepEqual(a.famc,b.famc);
  assert.deepEqual(a.fams,b.fams);
- assert.deepEqual(a.birth,b.birth);
+ assert.deepEqual(a.birth,id==='I40538615166' ? {...b.birth,date:'27 JAN 1882'} : b.birth);
  assert.deepEqual(a.death,b.death);
  assert.deepEqual(a.rawLines.filter(l=>l.startsWith('1 OBJE')),b.rawLines.filter(l=>l.startsWith('1 OBJE')));
  if(id==='I352093461907') {
@@ -758,3 +758,22 @@ assert.ok(saintNorbert.citations.some(c=>c.sourceId==='S_LAA_CA_CENSUS_1871_ST_N
 assert.deepEqual(shape(after.families.get('F1617')),shape({husb:saintNorbertPoirier,wife:'I350129617932',children:[]}));
 assert.deepEqual(after.families.get('F1617').marriage,before.families.get('F1617').marriage);
 assert.deepEqual(after.individuals.get('I350129617932').rawLines,before.individuals.get('I350129617932').rawLines);
+
+const tonyBucco=after.individuals.get('I40538615166'), paolaBucco=after.individuals.get('I40538616824');
+const michBuccoSource='S_LAA_MICHIGAN_DEATH_BUCCO_1927_1940';
+assert.equal(tonyBucco.birth.date,'27 JAN 1882');
+assert.equal(tonyBucco.rawLines.filter(l=>l==='1 BIRT').length,1);
+assert.ok(tonyBucco.rawLines.some(l=>l.includes('archival secondary birth entry gives 29 January')));
+assert.ok(tonyBucco.citations.some(c=>c.sourceId==='S_LAA_UDINE_MANIAGO_LEVA_1882_ANTONIO_BUCCO'&&c.context==='birt'&&c.page.includes('Giovanni Battista Bucco and Caterina Stella')));
+assert.ok(tonyBucco.citations.some(c=>c.sourceId===michBuccoSource&&c.context==='deat'&&c.page.includes('father Batista Bucco, mother Catherine Stella')));
+assert.match(tonyBucco.rawLines.join('\n'),/1 BURI\n2 DATE 6 MAR 1940\n2 PLAC St\. John's Cemetery, Ishpeming/);
+assert.equal(paolaBucco.rawLines.filter(l=>/^1 DEAT(?: |$)/.test(l)).length,1);
+assert.ok(paolaBucco.citations.some(c=>c.sourceId===michBuccoSource&&c.context==='deat'&&c.page.includes('mother not known')));
+assert.match(paolaBucco.rawLines.join('\n'),/1 BURI\n2 DATE 31 DEC 1927/);
+for(const p of [tonyBucco,paolaBucco]){
+ const original=before.individuals.get(p.id);
+ assert.deepEqual(p.famc,original.famc);
+ assert.deepEqual(p.fams,original.fams);
+ assert.deepEqual(p.rawLines.filter(l=>l.startsWith('1 OBJE')),original.rawLines.filter(l=>l.startsWith('1 OBJE')));
+}
+assert.deepEqual(after.families.get('F832').rawLines,before.families.get('F832').rawLines);

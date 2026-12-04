@@ -39,7 +39,8 @@ const kalapudasSistersFamily='F_LAA_JOHAN_KALAPUDAS_MARIA_JORANSDOTTER', kalapud
 const uniqueSorted=xs=>[...new Set(xs)].sort();
 const earlierKastariOrigin='F_LAA_LUCAS_KASTARI_SUSANNA_SIGFRIDSDOTTER', earlierKastariFather='I_LAA_LUCAS_KASTARI_HENRIK_FATHER', earlierKastariMother='I_LAA_SUSANNA_SIGFRIDSDOTTER_KASTARI_1693';
 const niemiOrigin='F_LAA_MATTS_MERILAINEN_KAISA_HUMALALAMPI', niemiFather='I_LAA_MATTS_ERIKSSON_MERILAINEN_1834', niemiMother='I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834', niemiTwin='I_LAA_ISMAEL_MATTSSON_MERILAINEN_18620427', niemiReassigned=['I352467708202','I352467708201'];
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_18661028';
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,parikkalaMaria,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
@@ -50,6 +51,7 @@ for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
+  case 'F370': expected.children=replaceChild(expected.children,elsaPajari,parikkalaMaria); break;
   case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
   case 'F725': expected.husb=split; break;
@@ -73,6 +75,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
  if(r.familyId==='F39'&&r.type!=='spouse'&&niemiReassigned.includes(r.to)) continue;
  if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
@@ -318,3 +321,20 @@ for (const id of [...niemiReassigned,niemiTwin]) {
 }
 assert.equal(after.individuals.get(niemiTwin).birth.date,after.individuals.get('I352467708202').birth.date);
 for (const id of ['I352467708203','I352467708205','I352467708207']) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F39');
+
+const elsa=after.individuals.get(elsaPajari);
+assert.deepEqual(elsa.famc,[]);
+assert.deepEqual(elsa.birth,before.individuals.get(elsaPajari).birth);
+assert.deepEqual(elsa.death,before.individuals.get(elsaPajari).death);
+assert.deepEqual(elsa.fams,before.individuals.get(elsaPajari).fams);
+assert.ok(elsa.fams.includes('F366')&&elsa.fams.includes('F367'));
+assert.deepEqual(after.families.get('F366').rawLines,before.families.get('F366').rawLines);
+assert.deepEqual(after.families.get('F367').rawLines,before.families.get('F367').rawLines);
+assert.ok(!elsa.rawLines.join('\n').includes('1 BAPM'));
+assert.ok(!elsa.rawLines.join('\n').includes('1,9863::1217029'));
+const mariaPajari=after.individuals.get(parikkalaMaria);
+assert.equal(primaryFamilyOfOrigin(mariaPajari),'F370');
+assert.equal(mariaPajari.birth.date,'28 OCT 1866');
+assert.equal(mariaPajari.death.date,'1867');
+assert.ok(mariaPajari.rawLines.join('\n').includes('1 BAPM\n2 DATE 2 DEC 1866'));
+assert.ok(mariaPajari.citations.some(c=>c.apids.includes('1,9863::1217029')));

@@ -54,9 +54,9 @@ const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_1866
 const perhoOrigins=[["I_LAA_MATTS_ERIKSSON_MERILAINEN_1834","F_LAA_ERIC_MERILAINEN_STINA_ELIASDOTTER","I_LAA_ERIC_JOHANSSON_MERILAINEN_1811","I_LAA_STINA_ELIASDOTTER_JYLHA_1808"],["I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834","F_LAA_ABRAHAM_HUMALALAMPI_LISA_SOPHIA","I_LAA_ABRAHAM_ERICSSON_HUMALALAMPI_1800","I_LAA_LISA_SOPHIA_ESAIASDOTTER_1803"]];
 const perhoKids=[["I_LAA_MAJA_LISA_MATTSDOTTER_MERILAINEN_1858","1858","27 MAY 1859"],["I_LAA_CHRISTINA_MATTSDOTTER_MERILAINEN_1860","1860",""],["I_LAA_MATTS_MATTSSON_MERILAINEN_1865","12 JAN 1865","3 MAR 1865"]];
 const rouvillePoirier='I40568128020', saintNorbertPoirier='I_LAA_JEAN_BAPTISTE_POIRIER_OLIVE_JOLY';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832'));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832','I_LAA_MARGUERITE_DUGAS_ARSENAULT','I_LAA_ABRAHAM_ARSENAULT_1678','I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA')),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA','F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS')),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 // Original Merijärvi and Salo sources document the existing split profile
@@ -144,6 +144,8 @@ for(const [id,f] of before.families){
   case 'F587': expected.children=replaceChild(expected.children,rouvillePoirier,null); break;
   case 'F1617': expected.husb=saintNorbertPoirier; break;
   case 'F715': expected.children=replaceChild(expected.children,johnBucco,null); break;
+  case 'F2342': expected.children=expected.children.filter(child=>!['I48588906705','I48588906722'].includes(child)); break;
+  case 'F2345': expected.children.push('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'); break;
   case 'F765': expected.wife=britaJusola; expected.children=expected.children.filter(id=>id!=='I40538615796'&&!mislinkedJoranssons.includes(id)); break;
   case 'F795': expected.children=replaceChild(expected.children,'I79014378163',null).concat('I40538615796',johanDaughters); break;
  }
@@ -164,6 +166,7 @@ for(const r of before.relationships){
  if(r.familyId==='F587'&&r.type!=='spouse'&&r.to===rouvillePoirier) continue;
  if(r.familyId==='F1617'&&r.type==='spouse'&&[r.from,r.to].includes(rouvillePoirier)) continue;
  if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
+ if(r.familyId==='F2342'&&r.type!=='spouse'&&['I48588906705','I48588906722'].includes(r.to)) continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
  assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)})),JSON.stringify(r));
 }
@@ -867,6 +870,34 @@ assert.equal(primaryFamilyOfOrigin(gabrielPeramaki),'F2345');
 assert.deepEqual(gabrielPeramaki.fams,before.individuals.get(gabrielPeramaki.id).fams);
 assert.deepEqual(gabrielPeramaki.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(gabrielPeramaki.id).rawLines.filter(l=>l.startsWith('1 OBJE')));
 const parentsPeramaki=after.families.get('F2345');
-assert.deepEqual(shape(parentsPeramaki),shape(before.families.get('F2345')));
+assert.deepEqual(shape(parentsPeramaki),shape({...before.families.get('F2345'),children:[...before.families.get('F2345').children,'I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820']}));
 assert.deepEqual(parentsPeramaki.marriage,{date:'7 JUN 1817',place:'Alahärmä, Finland'});
 assert.ok(parentsPeramaki.citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_PERAMAKI_MARRIAGE_1817'&&c.page.endsWith('/20.htm')));
+
+const firstArsenaultFamily=after.families.get('F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS');
+assert.deepEqual(shape(firstArsenaultFamily),shape({husb:'I40538615019',wife:'I_LAA_MARGUERITE_DUGAS_ARSENAULT',children:['I48588906722','I_LAA_ABRAHAM_ARSENAULT_1678']}));
+assert.deepEqual(firstArsenaultFamily.marriage,{date:'ABT 1675'});
+const secondArsenaultFamily=after.families.get('F2342');
+assert.deepEqual(shape(secondArsenaultFamily),shape({...before.families.get('F2342'),children:before.families.get('F2342').children.filter(id=>!['I48588906705','I48588906722'].includes(id))}));
+assert.deepEqual(secondArsenaultFamily.marriage,{date:'ABT 1685'});
+const archivedAbraham=after.individuals.get('I48588906705');
+assert.equal(primaryFamilyOfOrigin(archivedAbraham),null);
+assert.equal(archivedAbraham.birth.date,'1625');
+assert.deepEqual(archivedAbraham.fams,before.individuals.get('I48588906705').fams);
+assert.deepEqual(after.families.get('F1666').rawLines,before.families.get('F1666').rawLines);
+assert.deepEqual(after.families.get('F1673').rawLines,before.families.get('F1673').rawLines);
+for(const id of ['I48588906722','I_LAA_ABRAHAM_ARSENAULT_1678'])
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS');
+const youngerAbraham=after.individuals.get('I_LAA_ABRAHAM_ARSENAULT_1678');
+assert.equal(youngerAbraham.birth.date,'ABT 1678');
+for(const bits of ['/24','/102','/140']) assert.ok(youngerAbraham.citations.some(c=>c.sourceId==='S_LAA_ACADIA_CENSUS_1686_1693_1698_ARSENAULT'&&c.page.includes(bits)));
+for(const id of ['I48588906705','I40538615019','I48588906722']){
+ const q=after.individuals.get(id), prior=before.individuals.get(id);
+ assert.deepEqual(q.rawLines.filter(l=>l.startsWith('1 OBJE')),prior.rawLines.filter(l=>l.startsWith('1 OBJE')));
+}
+const mariaPeramaki=after.individuals.get('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820');
+assert.equal(mariaPeramaki.birth.date,'10 MAY 1820');
+assert.equal(mariaPeramaki.death.date,'13 JUN 1820');
+assert.ok(mariaPeramaki.rawLines.join('\n').includes('1 CHR\n2 DATE 11 MAY 1820'));
+assert.equal(primaryFamilyOfOrigin(mariaPeramaki),'F2345');
+assert.ok(mariaPeramaki.citations.some(c=>c.context==='deat'&&c.sourceId==='S_LAA_ALAHARMA_MARIA_PERAMAKI_1820'&&c.page.endsWith('/261.htm')));

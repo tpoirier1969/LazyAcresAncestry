@@ -930,3 +930,25 @@ assert.equal(after.individuals.get('I_LAA_JEANNE_GODET_ARSENAULT').death.date,'B
 assert.deepEqual(shape(after.families.get('F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT')),shape({husb:'I_LAA_PAUL_ARSENEAU_GODET',wife:'I_LAA_MAGDELAINE_HEBERT_ARSENEAU',children:[]}));
 assert.deepEqual(after.families.get('F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT').marriage,{date:'28 JUL 1732',place:'Beaubassin, Acadia'});
 assert.ok(after.families.get('F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT').citations.some(c=>c.sourceId==='S_LAA_BEAUBASSIN_PARISH_PAUL_ARSENEAU_MARRIAGE_1732'&&c.page.endsWith('/32')));
+
+const mariaSofiaHellman=after.individuals.get('I40538615574'), oldMariaSofia=before.individuals.get('I40538615574');
+assert.equal(primaryFamilyOfOrigin(mariaSofiaHellman),'F2337');
+assert.deepEqual(mariaSofiaHellman.birth,{date:'4 JUN 1847',place:'Paavola, Finland'});
+assert.deepEqual(mariaSofiaHellman.death,{});
+assert.ok(mariaSofiaHellman.rawLines.join('\n').includes('1 BAPM\n2 DATE 06 Jun 1847'));
+assert.ok(mariaSofiaHellman.rawLines.join('\n').includes('1 EVEN\n2 TYPE Parish departure recorded\n2 DATE 22 JAN 1869\n2 PLAC Paavola, Finland'));
+assert.ok(mariaSofiaHellman.rawLines.some(l=>l.includes('archival export used 22 January 1869')));
+assert.ok(mariaSofiaHellman.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_PAAVOLA_MARIA_SOFIA_HELLMAN_1847'&&c.page.endsWith('/56.htm')));
+assert.ok(mariaSofiaHellman.citations.some(c=>c.sourceId==='S_LAA_PAAVOLA_MARIA_SOFIA_HELLMAN_MOVE_1869'&&c.page.endsWith('/34.htm')));
+assert.deepEqual(mariaSofiaHellman.fams,oldMariaSofia.fams);
+assert.deepEqual(mariaSofiaHellman.rawLines.filter(l=>l.startsWith('1 OBJE')),oldMariaSofia.rawLines.filter(l=>l.startsWith('1 OBJE')));
+assert.deepEqual(after.families.get('F2337').rawLines,before.families.get('F2337').rawLines);
+
+const johannesHellman=after.individuals.get('I350053026151'), oldJohannes=before.individuals.get('I350053026151');
+assert.equal(primaryFamilyOfOrigin(johannesHellman),'F2337');
+assert.deepEqual(johannesHellman.birth,{date:'31 JAN 1845',place:'Paavola, Finland'});
+assert.deepEqual(johannesHellman.death,oldJohannes.death);
+assert.deepEqual(johannesHellman.rawLines.filter(l=>l.startsWith('1 OBJE')),oldJohannes.rawLines.filter(l=>l.startsWith('1 OBJE')));
+assert.ok(johannesHellman.rawLines.join('\n').includes('1 BAPM\n2 DATE 4 FEB 1845'));
+assert.ok(johannesHellman.rawLines.includes('1 NAME Johannes /Hellman/'));
+assert.ok(johannesHellman.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_PAAVOLA_JOHANNES_HELLMAN_1845'&&c.page.endsWith('/34.htm')));

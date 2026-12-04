@@ -5,7 +5,8 @@ import {parseGedcomFamilies,validateGedcomFamilyGraph,primaryFamilyOfOrigin} fro
 
 const file=fs.readdirSync(new URL('../',import.meta.url)).find(x=>x.endsWith('.ged'));
 const raw=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
-const before=parseGedcomFamilies(raw),after=parseGedcomFamilies(reconcileGedcom(raw));
+const effective=reconcileGedcom(raw);
+const before=parseGedcomFamilies(raw),after=parseGedcomFamilies(effective);
 const map=id=>approvedMerges.find(x=>x.remove===id)?.keep||id;
 const mapFamily=id=>approvedFamilyMerges.find(x=>x.remove===id)?.keep||id;
 const retired='I352058412570';
@@ -54,7 +55,7 @@ assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 // Original Merijärvi and Salo sources document the existing split profile
 // without changing family membership or assigning the heir list to a different man.
-const oldMattiBlock=reconcileGedcom(raw).split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+split+'@ INDI'));
+const oldMattiBlock=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+split+'@ INDI'));
 assert.match(oldMattiBlock,/1 BIRT\n2 DATE 11 AUG 1785/);
 assert.match(oldMattiBlock,/1 BAPM\n2 DATE 14 AUG 1785/);
 assert.match(oldMattiBlock,/1 DEAT\n2 DATE 17 JUN 1829/);
@@ -62,6 +63,15 @@ assert.match(oldMattiBlock,/1 BURI\n2 DATE 24 JUN 1829/);
 for(const source of ['S_LAA_MERIJARVI_MATTS_KAUPPILA_BAPTISM_1785','S_LAA_MERIJARVI_MATTS_KAUPPILA_BURIAL_1829','S_LAA_SALO_MATTS_KAUPPILA_ESTATE_1829']){
  assert.ok(oldMattiBlock.includes(' SOUR @'+source+'@'));
  assert.ok(after.sources.has(source));
+}
+
+const helenaRecord=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @I352049443924@ INDI'));
+assert.match(helenaRecord,/1 BAPM\n2 DATE 22 SEP 1782/);
+assert.match(helenaRecord,/1 BURI\n2 DATE 19 AUG 1834/);
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352049443924')),'F2321');
+for(const id of ['F724','F725']){
+ const record=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ FAM'));
+ assert.match(record,/2 SOUR @S_LAA_MERIJARVI_KAUPPILA_RUBIN_MARRIAGES_1809@/);
 }
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);

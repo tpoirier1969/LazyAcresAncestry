@@ -38,9 +38,10 @@ const earlierHouseholds=[{"child": "I_LAA_LUCAS_HENRIKSSON_KASTARI_17740203", "h
 const kalapudasSistersFamily='F_LAA_JOHAN_KALAPUDAS_MARIA_JORANSDOTTER', kalapudasSistersFather='I_LAA_JOHAN_KNUTSSON_KALAPUDAS_1699', kalapudasSistersMother='I_LAA_MARIA_JORANSDOTTER_KALAPUDAS_1710';
 const uniqueSorted=xs=>[...new Set(xs)].sort();
 const earlierKastariOrigin='F_LAA_LUCAS_KASTARI_SUSANNA_SIGFRIDSDOTTER', earlierKastariFather='I_LAA_LUCAS_KASTARI_HENRIK_FATHER', earlierKastariMother='I_LAA_SUSANNA_SIGFRIDSDOTTER_KASTARI_1693';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const niemiOrigin='F_LAA_MATTS_MERILAINEN_KAISA_HUMALALAMPI', niemiFather='I_LAA_MATTS_ERIKSSON_MERILAINEN_1834', niemiMother='I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834', niemiTwin='I_LAA_ISMAEL_MATTSSON_MERILAINEN_18620427', niemiReassigned=['I352467708202','I352467708201'];
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
@@ -49,6 +50,7 @@ for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
+  case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
   case 'F725': expected.husb=split; break;
   case 'F792': expected.children=replaceChild(expected.children,'I352049443923',split); break;
@@ -71,6 +73,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F39'&&r.type!=='spouse'&&niemiReassigned.includes(r.to)) continue;
  if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
  assert.ok(afterKeys.has(key({...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)})),JSON.stringify(r));
@@ -301,3 +304,17 @@ assert.deepEqual(shape(after.families.get(earlierKastariOrigin)),shape({husb:ear
 for (const id of [earlierKastariFather,earlierKastariMother]) assert.ok(after.individuals.get(id).fams.includes(earlierKastariOrigin));
 assert.equal(after.individuals.get(earlierKastariMother).death.date,'2 FEB 1773');
 assert.ok(after.families.get('F1982').rawLines.some(l=>l.includes('/206.htm')));
+
+assert.deepEqual(shape(after.families.get(niemiOrigin)),shape({husb:niemiFather,wife:niemiMother,children:[...niemiReassigned,niemiTwin]}));
+for (const id of [...niemiReassigned,niemiTwin]) {
+ const child=after.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(child),niemiOrigin);
+ assert.ok(child.citations.some(c=>c.sourceId==='S_LAA_PERHO_COMMUNION_1857_1867_112'&&c.context==='birt'));
+ if(niemiReassigned.includes(id)){
+  assert.deepEqual(child.birth,before.individuals.get(id).birth);
+  assert.deepEqual(child.death,before.individuals.get(id).death);
+  assert.deepEqual(child.fams,before.individuals.get(id).fams);
+ }
+}
+assert.equal(after.individuals.get(niemiTwin).birth.date,after.individuals.get('I352467708202').birth.date);
+for (const id of ['I352467708203','I352467708205','I352467708207']) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F39');

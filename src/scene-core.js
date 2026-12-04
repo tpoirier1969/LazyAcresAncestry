@@ -21,6 +21,7 @@ import { describeRelationship } from './relationships.js';
 
 const POPULATION = 9099;
 const PLAQUE = { width: 1.20, height: 1.08 };
+const OVERVIEW_MARKER_HIT_RADIUS = 12;
 const RADIUS = Math.max(225, requiredSphereRadius({
   count: POPULATION,
   plaqueWidth: 1,
@@ -963,8 +964,22 @@ export class GlobeScene {
     if (!frame) return;
     const apparentWidth = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
     const apparentHeight = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
-    if (apparentWidth < 8 || apparentHeight < 3) return;
-    const textureSize = apparentWidth < 26 ? 260 : 520;
+    const lineage = this.lineageHighlight;
+    const onRelationshipPath = Boolean(this.relationshipPath?.visibleIds?.has(person.id));
+    const highlighted = onRelationshipPath || (lineage && (person.id === lineage.selected
+      || lineage.ancestors.has(person.id) || lineage.descendants.has(person.id)));
+    const selected = onRelationshipPath
+      ? person.id === this.relationshipPath.firstId || person.id === this.relationshipPath.secondId
+      : person.id === lineage?.selected;
+    // Keep the person at the same globe position when their plaque is too
+    // small to read. Use the same representation during and after a gesture.
+    if (apparentWidth < 20 || apparentHeight < 8) {
+      const radius = clamp(Math.min(apparentWidth, apparentHeight) * .32, 3.5, 5.5);
+      this.drawOverviewMarker(person.id, projected, radius,
+        selected || person.id === this.focusedId, highlighted);
+      return;
+    }
+    const textureSize = apparentWidth < 30 ? 260 : 520;
     const tex = plaqueTexture(person, textureSize);
     const artwork = plaqueArtworkGeometry(tex.width);
     const expandedFrame = extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding);
@@ -983,14 +998,7 @@ export class GlobeScene {
       placement.e,
       placement.f,
     );
-    const lineage = this.lineageHighlight;
-    const onRelationshipPath = Boolean(this.relationshipPath?.visibleIds?.has(person.id));
-    const highlighted = onRelationshipPath || (lineage && (person.id === lineage.selected
-      || lineage.ancestors.has(person.id) || lineage.descendants.has(person.id)));
     if (highlighted) {
-      const selected = onRelationshipPath
-        ? person.id === this.relationshipPath.firstId || person.id === this.relationshipPath.secondId
-        : person.id === lineage.selected;
       // Follow the enlarged oval and unchanged nameplate, in artwork pixels.
       const w = tex.width;
       const h = tex.height;
@@ -1036,11 +1044,41 @@ export class GlobeScene {
     });
   }
 
+  drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted) {
+    const ctx = this.ctx;
+    const markerRadius = selected ? radius + 1.5 : radius;
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(x, y, markerRadius, 0, Math.PI * 2);
+    ctx.fillStyle = selected ? '#9e431d' : highlighted ? '#9a671d' : '#65402c';
+    ctx.fill();
+    ctx.strokeStyle = '#f9e5b5';
+    ctx.lineWidth = selected ? 1.75 : 1.25;
+    ctx.stroke();
+    ctx.restore();
+    this.hitAreas.push({ id, x, y, z, r: OVERVIEW_MARKER_HIT_RADIUS, markerRadius });
+  }
+
   personAt(x, y) {
-    const candidates = this.hitAreas.filter(hit => withinPlaqueHit(x,y,hit));
-    if (!candidates.length) return null;
-    candidates.sort((a, b) => a.z - b.z);
-    return candidates[0];
+    let plaque = null;
+    let marker = null;
+    let markerDistance = Infinity;
+    for (const hit of this.hitAreas) {
+      if (!withinPlaqueHit(x, y, hit)) continue;
+      if (hit.markerRadius) {
+        const distance = Math.hypot(x - hit.x, y - hit.y);
+        if (distance < markerDistance || (distance === markerDistance && hit.z < marker.z)) {
+          marker = hit;
+          markerDistance = distance;
+        }
+      } else if (!plaque || hit.z < plaque.z) {
+        plaque = hit;
+      }
+    }
+    // On a crowded overview, padding keeps dots tappable without letting a
+    // nearer-to-camera dot steal a hit from a dot at the actual tap location.
+    if (marker && (!plaque || (markerDistance <= marker.markerRadius && marker.z <= plaque.z))) return marker;
+    return plaque;
   }
 
   pick(x, y) {

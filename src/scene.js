@@ -23,7 +23,6 @@ import {
 const ROUTE_WORKER_THRESHOLD = 450;
 const DENSITY_WARNING_COUNT = 110;
 const DENSITY_SEVERE_COUNT = 180;
-const MOVING_PLAQUE_MIN_WIDTH_PX = 30;
 const BRANCH_CONTROL_MIN_HIT_RADIUS = 16;
 
 export class GlobeScene extends CoreGlobeScene {
@@ -298,20 +297,9 @@ export class GlobeScene extends CoreGlobeScene {
     this.updateDensityWarning(count);
   }
 
-  drawPlaque(entry, camera) {
-    const moving = Boolean(this.drag || this.motionFrame || this.focusFrame);
-    if (moving) {
-      const approximateWidth = 1.20 * (Number(entry?.projected?.scale) || 0);
-      if (approximateWidth < MOVING_PLAQUE_MIN_WIDTH_PX) return;
-    }
-    super.drawPlaque(entry, camera);
-
-  }
-
-
   drawBranchControls() {
     const ctx = this.ctx;
-    const hitsById = new Map(this.hitAreas.map(hit => [hit.id, hit]));
+    const hitsById = new Map(this.hitAreas.filter(hit => hit.placement).map(hit => [hit.id, hit]));
 
     this.syncAncestorButtons(hitsById);
     for (const family of this.branchFamilies) {

@@ -146,6 +146,7 @@ for(const [id,f] of before.families){
   case 'F1673': expected.husb='I48588906722'; break;
   case 'F715': expected.children=replaceChild(replaceChild(expected.children,johnBucco,null),'I352094788860',null); break;
   case 'F537': expected.children.push('I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221'); break;
+  case 'F1253': expected.children=replaceChild(expected.children,'I352058969978',null); break;
   case 'F395': expected.children=replaceChild(expected.children,'I79003190525',null); break;
   case 'F2342': expected.children=expected.children.filter(child=>!['I48588906705','I48588906722'].includes(child)); break;
   case 'F2345': expected.children.push('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'); break;
@@ -165,6 +166,7 @@ const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
  if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
+ if(r.familyId==='F1253'&&r.type!=='spouse'&&r.to==='I352058970749') continue;
  if(r.familyId==='F395'&&r.type!=='spouse'&&r.to==='I79003190525') continue;
  if(r.familyId==='F39'&&r.type!=='spouse'&&niemiReassigned.includes(r.to)) continue;
  if(r.familyId==='F587'&&r.type!=='spouse'&&r.to===rouvillePoirier) continue;
@@ -1140,3 +1142,15 @@ assert.ok(after.individuals.get('I350132409261').citations.some(c=>c.sourceId===
 for(const id of ['I350132409266','I350132409254','I350132409258']){
  assert.deepEqual(after.individuals.get(id).rawLines,before.individuals.get(id).rawLines);
 }
+
+const esaias1816=after.individuals.get('I352058969978');
+assert.ok(!after.individuals.has('I352058970749'));
+assert.equal(primaryFamilyOfOrigin(esaias1816),'F1967');
+assert.equal(esaias1816.birth.date,'22 OCT 1816');
+assert.ok(esaias1816.rawLines.includes('2 DATE 27 OCT 1816'));
+assert.ok(esaias1816.rawLines.includes('2 _APID 100089329282:1030:108325904'));
+assert.equal(esaias1816.rawLines.filter(x=>x==='1 BIRT').length,1);
+assert.equal(after.families.get('F1967').wife,'I350038264402');
+assert.ok(!after.families.get('F1253').children.includes(esaias1816.id));
+assert.ok(after.individuals.get('I352058970747').rawLines.includes('2 DATE 05 FEB 1809'));
+assert.deepEqual(after.individuals.get('I352058969977').famc,before.individuals.get('I352058969977').famc);

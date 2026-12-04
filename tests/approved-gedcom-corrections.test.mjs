@@ -506,7 +506,7 @@ for (const id of ['I352175334228','I40538615805','I40538615814']) {
  assert.deepEqual(x.birth,prev.birth);
  assert.deepEqual(x.fams,prev.fams);
  assert.deepEqual(x.rawLines.filter(l=>l.startsWith('1 OBJE')),prev.rawLines.filter(l=>l.startsWith('1 OBJE')));
- assert.ok(x.rawLines.join('\n').includes('1 BURI\n2 PLAC Ishpeming Cemetery'));
+ assert.ok(x.rawLines.join('\n').includes((id==='I40538615814'?'1 BURI\n2 DATE 13 AUG 1932':'1 BURI')+'\n2 PLAC Ishpeming Cemetery'));
  assert.ok(x.citations.some(c=>c.context==='buri'&&c.sourceId==='S_LAA_ISHPEMING_CEMETERY_2025'&&c.page.includes('36-52')));
 }
 assert.deepEqual(after.families.get('F75').rawLines,before.families.get('F75').rawLines);
@@ -777,3 +777,26 @@ for(const p of [tonyBucco,paolaBucco]){
  assert.deepEqual(p.rawLines.filter(l=>l.startsWith('1 OBJE')),original.rawLines.filter(l=>l.startsWith('1 OBJE')));
 }
 assert.deepEqual(after.families.get('F832').rawLines,before.families.get('F832').rawLines);
+
+const kauppilaDeathSource='S_LAA_MICHIGAN_KAUPPILA_DEATHS_1932_1945';
+assert.ok(after.sources.has(kauppilaDeathSource));
+for(const [pid,family,date,sourceId] of [
+ ['I350048194056','F1685','13 APR 1945','ac86978f-b735-4176-b7af-5369aa10bf5e'],
+ ['I40538615814','F75','13 AUG 1932','38cd1d2e-2394-40ae-b7ad-33dd1dfc1ad1'],
+ ['I350048194202','F1476','14 SEP 1942','5e28e779-043b-4631-b7ce-69a28bd56d38']
+]){
+ const p=after.individuals.get(pid), a=before.individuals.get(pid);
+ assert.equal(primaryFamilyOfOrigin(p),family);
+ assert.deepEqual(p.famc,a.famc);
+ assert.deepEqual(p.fams,a.fams);
+ assert.deepEqual(p.birth,a.birth);
+ assert.deepEqual(p.death,a.death);
+ assert.deepEqual(p.rawLines.filter(l=>l.startsWith('1 OBJE')),a.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ assert.ok(p.rawLines.join('\n').includes('1 BURI\n2 DATE '+date+'\n2 PLAC Ishpeming Cemetery'));
+ for(const context of ['birt','deat','buri']){
+  assert.ok(p.citations.some(c=>c.context===context&&c.sourceId===kauppilaDeathSource&&c.page.includes(sourceId)));
+ }
+}
+assert.ok(after.individuals.get('I350048194056').rawLines.some(l=>l.includes('Michigan death certificate, based on son Ensio’s information, gives 9 June 1881')));
+assert.ok(after.individuals.get('I350048194056').rawLines.some(l=>l.includes('competing informant statement, not proof of biological parentage')));
+assert.ok(after.individuals.get('I350048194202').citations.some(c=>c.sourceId===kauppilaDeathSource&&c.page.includes('cataloged under Kanppila')));

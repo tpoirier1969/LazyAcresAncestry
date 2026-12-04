@@ -952,3 +952,25 @@ assert.deepEqual(johannesHellman.rawLines.filter(l=>l.startsWith('1 OBJE')),oldJ
 assert.ok(johannesHellman.rawLines.join('\n').includes('1 BAPM\n2 DATE 4 FEB 1845'));
 assert.ok(johannesHellman.rawLines.includes('1 NAME Johannes /Hellman/'));
 assert.ok(johannesHellman.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_PAAVOLA_JOHANNES_HELLMAN_1845'&&c.page.endsWith('/34.htm')));
+
+for(const [id,born,bapt,scan] of [
+ ['I40538615536','9 DEC 1853','10 DEC 1853',122],
+ ['I40538615557','9 DEC 1853','10 DEC 1853',122],
+ ['I40538615585','6 MAY 1861','9 MAY 1861',190]
+]){
+ const person=after.individuals.get(id), archival=before.individuals.get(id);
+ assert.deepEqual(person.birth,{date:born,place:'Paavola, Finland'});
+ assert.ok(person.rawLines.join('\n').includes('1 BAPM\n2 DATE '+bapt));
+ assert.equal(person.rawLines.filter(x=>x==='1 BIRT').length,1);
+ assert.equal(primaryFamilyOfOrigin(person),'F2337');
+ assert.deepEqual(person.fams,archival.fams);
+ assert.deepEqual(person.rawLines.filter(x=>x.startsWith('1 OBJE')),archival.rawLines.filter(x=>x.startsWith('1 OBJE')));
+ assert.ok(person.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_PAAVOLA_HELLMAN_TWINS_1853_ZACHARIAS_1861'&&c.page.endsWith('/'+scan+'.htm')));
+}
+const beataHellman=after.individuals.get('I40538615557');
+assert.deepEqual(beataHellman.death,{});
+for(const [event,date] of [['departure recorded','7 MAR 1875'],['arrival registered','13 APR 1875']])
+ assert.ok(beataHellman.rawLines.join('\n').includes('1 EVEN\n2 TYPE Parish '+event+'\n2 DATE '+date));
+for(const scan of [51,37])assert.ok(beataHellman.citations.some(c=>c.sourceId==='S_LAA_BEATA_HELLMAN_PAAVOLA_LIMINKA_1875'&&c.page.endsWith('/'+scan+'.htm')));
+assert.ok(after.individuals.get('I40538615536').rawLines.some(x=>x.includes('uncited December 1859')));
+assert.ok(after.individuals.get('I40538615585').rawLines.some(x=>x.includes('1866 from a marriage record')));

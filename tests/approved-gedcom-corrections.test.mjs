@@ -1172,3 +1172,15 @@ assert.equal(after.families.get('F1253').rawLines.filter(l=>l==='1 MARR').length
 assert.equal(after.families.get('F1967').rawLines.filter(l=>l==='1 MARR').length,1);
 assert.ok(esaiasSenior.fams.includes('F1227'));
 assert.equal(after.families.get('F1227').wife,before.families.get('F1227').wife);
+
+for(const [id,alias,dob,bapt] of [['I352058969970','I350034390538','02 JAN 1815','06 JAN 1815'],['I352058969969','I350034390537','03 SEP 1819','19 SEP 1819'],['I352058969967','I350034390536','04 MAR 1826','18 MAR 1826']]){
+ const p=after.individuals.get(id);
+ assert.ok(!after.individuals.has(alias));
+ assert.equal(primaryFamilyOfOrigin(p),'F1967');
+ assert.equal(p.birth.date,dob);
+ assert.ok(p.rawLines.includes('2 DATE '+bapt));
+ assert.equal(p.rawLines.filter(l=>l==='1 BIRT').length,1);
+ assert.ok(after.families.get('F1967').children.includes(id));
+}
+assert.equal(after.individuals.get('I352058969969').death.date,'05 MAY 1820');
+assert.ok(after.individuals.get('I352058969969').rawLines.includes('2 DATE 21 MAY 1820'));

@@ -120,6 +120,16 @@ assert.ok(effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @I352464221724@ I
 assert.deepEqual(shape(after.families.get('F2400')),shape(before.families.get('F2400')));
 assert.equal(after.families.get('F2400').marriage.date,'28 September 1800');
 assert.equal(after.families.get('F336').marriage.date,'1837');
+
+const donnaEvidenceBlock = id => effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ '));
+for (const id of ['F804','F805','F336']) {
+ assert.deepEqual(shape(after.families.get(id)),shape(before.families.get(id)));
+}
+assert.equal(after.families.get('F804').marriage.date,'1830');
+assert.match(donnaEvidenceBlock('F804'),/marriage entry 6\/1830: Norbertus Pakulski, 29, and Catharina Kałużnianka, 23/);
+assert.match(donnaEvidenceBlock('I352548405292'),/parallel entries, not separate identity evidence/);
+assert.ok(!after.families.get(donnaGauzaFamily).wife);
+
 assert.ok(after.sources.has('S_LAA_BASIA_ZERKOW_PAKULSKI_GAUZA'));
 // The 1940 namesake is too young to be Joseph’s father; correct only the two copied residences.
 const donnaFatherId='I352475391979';

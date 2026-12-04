@@ -394,3 +394,14 @@ assert.ok(ishMatt.citations.some(c=>c.context==='birt'&&c.sourceId===auttajaMatt
 assert.ok(ishMatt.citations.some(c=>c.context==='deat'&&c.sourceId===auttajaMatti&&c.page.includes('son Ensio')));
 assert.ok(ishMatt.rawLines.join('\n').includes('1 EVEN\n2 TYPE Arrival\n2 DATE 1902\n2 SOUR @'+auttajaMatti+'@'));
 assert.ok(ishMatt.rawLines.join('\n').includes('1 OCCU Oliver Mine Co. employee\n2 NOTE Obituary reports 40 years'));
+
+const mary1950=after.individuals.get('I40538615819'), rawMary1950=before.individuals.get(mary1950.id);
+assert.deepEqual(mary1950.birth,rawMary1950.birth);
+assert.deepEqual(mary1950.death,rawMary1950.death);
+assert.deepEqual(mary1950.famc,rawMary1950.famc);
+assert.deepEqual(mary1950.fams,rawMary1950.fams);
+assert.ok(mary1950.rawLines.join('\n').includes('1 BURI\n2 DATE 25 APR 1950'));
+assert.ok(mary1950.rawLines.some(l=>l.includes('Mrs. Heikki Kauppila of Republic')));
+assert.ok(mary1950.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_AUTTAJA_19500504_MARY_KAUPPILA'));
+assert.ok(after.individuals.get('I40538615583').citations.some(c=>c.context==='deat'&&c.page.includes('1888112201:0379/')));
+assert.ok(mary1950.citations.some(c=>c.context==='deat'&&c.sourceId==='S_LAA_AUTTAJA_19500427_MARY_KAUPPILA'));

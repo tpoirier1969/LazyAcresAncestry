@@ -532,3 +532,12 @@ for(const [id,source] of [['I352467708081','86.htm'],['I352467708082','103.htm']
 assert.match(sofia.rawLines.join('\n'),/1 BAPM\n2 DATE 22 DEC 1781/);
 assert.match(sofia.rawLines.join('\n'),/syntyneet_1737-1814_uk607\/70\.htm/);
 assert.match(after.individuals.get('I352467708082').rawLines.join('\n'),/1 BAPM\n2 DATE 5 MAY 1822/);
+
+for (const id of ['I350048194824','I350048194825']) {
+  const person=after.individuals.get(id);
+  assert.ok(person.fams.includes('F1685'));
+  assert.match(person.rawLines.join('\n'),/1 RESI\n2 DATE 1888\n2 PLAC Ylipää, Merijärvi, Finland/);
+  assert.match(person.rawLines.join('\n'),/fileId=5272528024&aineistoId=1641525456/);
+}
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I350048194056')),'F1685');
+assert.ok(after.families.get('F1685').children.includes('I350048194056'));

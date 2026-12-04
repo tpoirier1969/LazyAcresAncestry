@@ -130,14 +130,12 @@ function wireNavigation() {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
   missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
-  const portraitQueue=document.createElement('div');
-  portraitQueue.className='portrait-queue';
+  const portraitQueue=document.querySelector('.portrait-queue');
   dismissedPortraitButton=document.createElement('button');
   dismissedPortraitButton.type='button';
   dismissedPortraitButton.textContent='Review dismissed';
   dismissedPortraitButton.hidden=true;
   portraitQueue.append(missingPortraitButton,dismissedPortraitButton);
-  document.body.append(portraitQueue);
   missingPortraitButton.addEventListener('click',async()=>{
     missingPortraitButton.disabled=true;
     try{

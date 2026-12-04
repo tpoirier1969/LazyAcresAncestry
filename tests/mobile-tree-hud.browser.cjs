@@ -1,0 +1,119 @@
+// Serve the repository locally, then run with Node and Playwright installed.
+// Optional: TREE_ENTRY, PLAYWRIGHT_MODULE and CHROMIUM_EXECUTABLE.
+const assert = require('node:assert/strict');
+const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const entry = new URL(process.env.TREE_ENTRY || 'http://127.0.0.1:8127/family-tree.html');
+assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a local application server');
+const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
+  && a.y < b.y + b.height && b.y < a.y + a.height;
+
+(async () => {
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROMIUM_EXECUTABLE,
+    args: ['--disable-webgl'],
+  });
+  try {
+    const page = await browser.newPage({
+      viewport: { width: 320, height: 800 }, isMobile: true,
+      hasTouch: true, reducedMotion: 'reduce',
+    });
+    const errors = [];
+    page.on('pageerror', error => errors.push(error.message));
+    await page.addInitScript(() => {
+      localStorage.setItem('lazy-acres-ancestry-archive-session', JSON.stringify({
+        access_token: 'browser-test-fixture', expires_at: 4102444800,
+      }));
+    });
+    // Use the real entry point/UI and genealogy; fixture only portrait service
+    // responses so this is repeatable and never touches production.
+    await page.route('**/*', async route => {
+      const url = new URL(route.request().url());
+      if (url.origin === entry.origin) {
+        if (!url.pathname.endsWith('/src/app.js')) return route.continue();
+        const response = await route.fetch();
+        const body = (await response.text()).replace(
+          'const scene = new GlobeScene(canvas, selectPerson);',
+          'const scene = new GlobeScene(canvas, selectPerson); window.testScene = scene;',
+        );
+        return route.fulfill({ response, body });
+      }
+      if (url.pathname.endsWith('_person_photo_counts')) {
+        const ids = await page.evaluate(() => {
+          const scene = window.testScene;
+          return scene.fullPeople.filter(p => p.id !== scene.homeId && !p.photo)
+            .slice(0, 12).map(p => p.id.replace(/^@|@$/g, '').toUpperCase());
+        });
+        return route.fulfill({ json: ids.map(gedcom_id => ({ gedcom_id, photo_count: 1 })) });
+      }
+      if (url.pathname.endsWith('_archive_editors')) return route.fulfill({ json: [{}] });
+      return route.fulfill({ json: [] });
+    });
+    await page.goto(entry.href);
+    const close = page.locator('#personPanel.open #personCloseInner');
+    await close.waitFor();
+    await close.tap();
+    const missing = page.getByRole('button', { name: 'Missing portraits (12)', exact: true });
+    await missing.waitFor();
+    const review = page.getByRole('button', { name: 'Review dismissed' });
+    await review.waitFor();
+    // Verify the reset-visible state as well as the ordinary one.
+    const motherId = await page.evaluate(() => {
+      const scene = window.testScene;
+      return scene.fullRelationships.find(r => r.type === 'parent' && r.to === scene.homeId).from;
+    });
+    await page.evaluate(id => window.testScene.toggleAncestorBranch(id), motherId);
+    const reset = page.getByRole('button', { name: 'Reset expansions' });
+    await reset.waitFor();
+    const home = page.locator('#homePersonBtn');
+
+    for (const width of [320, 355, 375, 390, 430, 680]) {
+      await page.setViewportSize({ width, height: 800 });
+      const hud = [
+        page.locator('.search-shell label'), page.locator('#sourcePill'), home,
+        missing, review, reset, page.locator('.tree-window-count'),
+      ];
+      const boxes = await Promise.all(hud.map(element => element.boundingBox()));
+      for (const rect of boxes) {
+        assert(rect && rect.width > 0 && rect.height > 0, `missing control at ${width}px`);
+        assert(rect.x >= 0 && rect.x + rect.width <= width, `offscreen control at ${width}px`);
+      }
+      boxes.forEach((rect, i) => boxes.slice(i + 1).forEach((other, j) => {
+        assert(!overlap(rect, other), `controls ${i} and ${i + j + 1} overlap at ${width}px`);
+      }));
+    }
+
+    // Desktop keeps its established independent positioning.
+    await page.setViewportSize({ width: 1280, height: 800 });
+    const desktopPortrait = await missing.boundingBox();
+    const desktopReset = await reset.boundingBox();
+    assert.deepEqual([desktopPortrait.x, desktopPortrait.y], [84, 188]);
+    assert.deepEqual([desktopReset.x, desktopReset.y], [98, 178]);
+
+    await page.setViewportSize({ width: 320, height: 800 });
+    await reset.tap();
+    assert.equal(await reset.isVisible(), false);
+    await review.tap();
+    await page.getByRole('heading', { name: 'Dismissed portraits' }).waitFor();
+    await page.getByRole('button', { name: 'Close', exact: true }).tap();
+    await missing.tap();
+    await close.waitFor();
+    assert.equal(await page.evaluate(() => window.testScene.focusedId === window.testScene.homeId), false);
+    await close.tap();
+    await home.tap();
+    await close.waitFor();
+    assert.equal(await page.evaluate(() => window.testScene.focusedId === window.testScene.homeId), true);
+    await close.tap();
+    const search = page.locator('#searchInput');
+    await search.tap();
+    await search.fill('Tod');
+    const results = page.locator('#searchResults');
+    await results.waitFor();
+    await results.getByRole('button').first().tap();
+    await close.waitFor();
+    assert.equal(await results.isVisible(), false);
+    assert.deepEqual(errors, []);
+    console.log('Tree HUD fits 320–680px; Reset, Review dismissed, Missing portraits and Return to Tod are tappable at 320px.');
+  } finally {
+    await browser.close();
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

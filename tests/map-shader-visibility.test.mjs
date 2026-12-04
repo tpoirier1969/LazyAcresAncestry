@@ -24,9 +24,13 @@ assert.match(
   /gl\.getError\(\)/,
   'the renderer must verify that WebGL accepted the atlas texture upload',
 );
+const readyAssignments = source.match(/this\.ready\s*=\s*true;/g) || [];
+const readyAfterUploads = source.match(
+  /this\.uploadTexture\((?:this\.)?image\);\s*(?:this\.image\s*=\s*image;\s*)?this\.ready\s*=\s*true;/g,
+) || [];
 assert.ok(
-  source.indexOf('this.uploadTexture(image);') < source.indexOf('this.ready = true;'),
-  'the atlas renderer must not report ready until the artwork has been uploaded successfully',
+  readyAssignments.length >= 1 && readyAfterUploads.length === readyAssignments.length,
+  'initial loading and context restoration must report ready only after successfully uploading the artwork',
 );
 assert.match(
   source,

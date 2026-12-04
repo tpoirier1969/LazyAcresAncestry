@@ -467,7 +467,7 @@ export class GlobeScene extends CoreGlobeScene {
       <button type="button" class="tree-reset" hidden>Reset expansions</button>
       <div class="tree-window-count" aria-live="polite"></div>
       <div class="density-warning" hidden role="status" aria-live="polite"></div>`;
-    shell.appendChild(controls);
+    (shell.querySelector('.tree-hud') || shell).appendChild(controls);
 
     this.resetTreeButton = controls.querySelector('.tree-reset');
     this.treeWindowCount = controls.querySelector('.tree-window-count');

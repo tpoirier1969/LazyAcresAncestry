@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
-import { ATLAS_HOME_ANCHOR } from '../src/atlas-map.js';
+import { ATLAS_CODED_FALLBACK_TEXTURE_URL, ATLAS_HOME_ANCHOR, ATLAS_TEXTURE_URL } from '../src/atlas-map.js';
 import {
   ATLAS_FLIP_Y,
+  GlobeWebGLRenderer,
   atlasLocalToPoint,
   atlasPointToLocal,
   buildSphereMesh,
@@ -67,3 +68,63 @@ const productionMesh = buildSphereMesh();
 assert.ok(productionMesh.vertexCount < 65536, 'default atlas mesh must remain safe for Uint16 element indices');
 
 console.log('WebGL atlas inverse geography, orientation, and global mesh remain stable without rectangular regional patches');
+
+// An SVG can load successfully even when its embedded raster fails. Force
+// that decode failure and make sure the illustrated fallback still paints
+// sea and land when the browser cannot create a WebGL context.
+const madeImage = [];
+const colorBands = new Uint8ClampedArray(8 * 4 * 4);
+for (let i = 0; i < 8 * 4; i += 1) {
+  colorBands.set(i % 2 ? [230, 181, 96, 255] : [155, 206, 199, 255], i * 4);
+}
+let softwareFrame;
+const originalFetch = globalThis.fetch;
+globalThis.fetch = async () => ({
+  ok: true,
+  text: async () => '<svg><image href="data:image/jpeg;base64,broken"/></svg>',
+});
+globalThis.Image = class {
+  events = {};
+  naturalWidth = 8;
+  naturalHeight = 4;
+  addEventListener(type, fn) { this.events[type] = fn; }
+  set src(value) {
+    madeImage.push(value);
+    queueMicrotask(() => this.events[value.startsWith('data:') ? 'error' : 'load']());
+  }
+};
+globalThis.document = {
+  createElement: () => ({
+    getContext: () => ({
+      drawImage() {},
+      getImageData: () => ({ width: 8, height: 4, data: colorBands }),
+      createImageData: (width, height) => ({ data: new Uint8ClampedArray(width * height * 4) }),
+      putImageData: image => { softwareFrame = image.data; },
+    }),
+  }),
+};
+try {
+  const renderer = await new Promise(resolve => {
+    const result = new GlobeWebGLRenderer({
+      getContext: () => null,
+      addEventListener() {},
+    }, ATLAS_TEXTURE_URL, () => resolve(result));
+  });
+  assert.deepEqual(madeImage, ['data:image/jpeg;base64,broken', ATLAS_CODED_FALLBACK_TEXTURE_URL]);
+  assert.equal(renderer.available, false);
+  let composite = 0;
+  const destination = { canvas: { width: 120, height: 200 }, drawImage: () => { composite += 1; } };
+  const camera = { cx: 60, cy: 100, focal: 130, centerZ: 125 };
+  assert.ok(renderer.render(camera, 0, 0, 50, destination));
+  const sampled = [...softwareFrame].filter((_, i) => i % 4 === 0);
+  assert.ok(sampled.some(red => red > 200), 'software atlas must paint land, not just a solid sphere');
+  assert.ok(sampled.some(red => red > 100 && red < 160), 'software atlas must paint sea, not just a solid sphere');
+  assert.equal(softwareFrame[3], 0, 'space outside the globe remains transparent');
+  assert.ok(renderer.render(camera, 0.8, 0.1, 50, destination));
+  assert.notDeepEqual([...softwareFrame].filter((_, i) => i % 4 === 0), sampled, 'map rotates with the interactive tree');
+  assert.equal(composite, 2);
+} finally {
+  globalThis.fetch = originalFetch;
+  delete globalThis.Image;
+  delete globalThis.document;
+}

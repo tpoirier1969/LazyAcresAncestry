@@ -1,4 +1,9 @@
-import { ATLAS_HOME_ANCHOR } from './atlas-map.js';
+import {
+  ATLAS_CODED_FALLBACK_TEXTURE_URL,
+  ATLAS_FALLBACK_TEXTURE_URL,
+  ATLAS_HOME_ANCHOR,
+  ATLAS_TEXTURE_URL,
+} from './atlas-map.js';
 
 export const ATLAS_FLIP_Y = false;
 
@@ -96,28 +101,42 @@ export class GlobeWebGLRenderer {
     this.canvas = canvas;
     this.textureUrl = textureUrl;
     this.onReady = onReady;
-    this.gl = canvas?.getContext('webgl2', {
-      alpha: true,
-      antialias: true,
-      premultipliedAlpha: false,
-      depth: true,
-    }) || canvas?.getContext('webgl', {
-      alpha: true,
-      antialias: true,
-      premultipliedAlpha: false,
-      depth: true,
-    });
+    const options = { alpha: true, antialias: true, premultipliedAlpha: false, depth: true };
+    this.gl = canvas?.getContext('webgl2', options) || canvas?.getContext('webgl', options);
     this.available = Boolean(this.gl);
     this.ready = false;
     this.textureError = null;
+    this.image = null;
+    this.software = null;
 
-    if (!this.available) return;
+    canvas?.addEventListener('webglcontextlost', event => {
+      event.preventDefault();
+      this.ready = false;
+      this.onReady?.();
+    });
+    canvas?.addEventListener('webglcontextrestored', () => {
+      this.initializeGpu();
+      if (this.available && this.image) {
+        try {
+          this.uploadTexture(this.image);
+          this.ready = true;
+        } catch (error) {
+          this.textureError = error;
+        }
+      }
+      this.onReady?.();
+    });
+    this.initializeGpu();
+    this.loadTexture();
+  }
 
+  initializeGpu() {
+    if (!this.gl) return;
     try {
       this.initialize();
-      this.loadTexture();
+      this.available = true;
     } catch (error) {
-      console.error('WebGL globe initialization failed', error);
+      console.warn('Atlas WebGL initialization failed; using Canvas 2D', error);
       this.available = false;
     }
   }
@@ -153,7 +172,7 @@ export class GlobeWebGLRenderer {
     gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, this.indexBuffer);
     gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, mesh.indices, gl.STATIC_DRAW);
 
-    this.texture = createSolidTexture(gl, [222, 196, 141, 255]);
+    this.texture = gl.createTexture();
 
     gl.enable(gl.DEPTH_TEST);
     gl.depthFunc(gl.LEQUAL);
@@ -163,14 +182,21 @@ export class GlobeWebGLRenderer {
   }
 
   async loadTexture() {
-    const candidates = await textureSourceCandidates(this.textureUrl);
+    const urls = [...new Set([this.textureUrl, ATLAS_CODED_FALLBACK_TEXTURE_URL, ATLAS_FALLBACK_TEXTURE_URL])];
     let lastError = null;
 
-    for (const source of candidates) {
+    for (const url of urls) {
       try {
+        const source = await textureImageSource(url, url === ATLAS_TEXTURE_URL || url === this.textureUrl);
         const image = await loadImage(source);
-        this.uploadTexture(image);
-        this.ready = true;
+        // Retain the best decoded image if WebGL is unavailable, lost, or
+        // rejects an upload. Software rendering uses the same atlas artwork.
+        if (!this.image) this.image = image;
+        if (this.available && !this.gl.isContextLost()) {
+          this.uploadTexture(image);
+          this.image = image;
+          this.ready = true;
+        }
         this.textureError = null;
         this.onReady?.();
         return;
@@ -180,7 +206,7 @@ export class GlobeWebGLRenderer {
     }
 
     this.textureError = lastError || new Error('Unknown atlas texture load failure');
-    console.error('Atlas base texture failed to load', this.textureUrl, this.textureError);
+    if (!this.image) console.warn('No atlas artwork could be decoded', this.textureError);
     this.onReady?.();
   }
 
@@ -191,14 +217,18 @@ export class GlobeWebGLRenderer {
     gl.bindTexture(gl.TEXTURE_2D, this.texture);
     gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, ATLAS_FLIP_Y);
 
-    const source = textureUploadSource(gl, image);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source);
-    configureTextureQuality(gl, source);
-
-    const error = gl.getError();
-    if (error !== gl.NO_ERROR) {
-      throw new Error(`WebGL rejected atlas texture upload (error ${error})`);
+    const maximum = gl.getParameter(gl.MAX_TEXTURE_SIZE);
+    const limit = Math.min(maximum, 4096);
+    // A driver can reject textures below MAX_TEXTURE_SIZE under memory
+    // pressure. Retry with less artwork memory and no mipmap allocation.
+    for (const [size, quality] of [[limit, true], [Math.min(limit, 2048), false]]) {
+      clearGlErrors(gl);
+      const source = scaledTextureSource(image, size);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source);
+      configureTextureQuality(gl, source, quality);
+      if (gl.getError() === gl.NO_ERROR && !gl.isContextLost()) return;
     }
+    throw new Error('WebGL could not upload the atlas texture');
   }
 
   resize(cssWidth, cssHeight, dpr) {
@@ -209,9 +239,20 @@ export class GlobeWebGLRenderer {
     if (this.canvas.height !== height) this.canvas.height = height;
   }
 
-  render(camera, yaw, pitch, radius) {
-    if (!this.available) return false;
+  render(camera, yaw, pitch, radius, fallbackContext) {
     const gl = this.gl;
+    if (!this.ready || !this.available || gl.isContextLost()) {
+      if (!this.image || !fallbackContext || this.softwareError) return false;
+      try {
+        this.software ||= new CanvasAtlas(this.image);
+        return this.software.render(fallbackContext, camera, yaw, pitch, radius);
+      } catch (error) {
+        // Keep the scene usable if even Canvas 2D artwork is unavailable.
+        if (!this.softwareError) console.warn('Canvas atlas rendering failed', error);
+        this.softwareError = error;
+        return false;
+      }
+    }
     const width = this.canvas.width;
     const height = this.canvas.height;
     if (!width || !height) return false;
@@ -251,7 +292,7 @@ export class GlobeWebGLRenderer {
 
     bindTexture(gl, this.texture, 0, this.locations.atlas);
     gl.drawElements(gl.TRIANGLES, this.indexCount, gl.UNSIGNED_SHORT, 0);
-    return this.ready;
+    return true;
   }
 }
 
@@ -265,23 +306,14 @@ export function atlasUvBounds(bounds) {
   };
 }
 
-async function textureSourceCandidates(textureUrl) {
-  const sources = [];
-
-  if (/\.svg(?:$|[?#])/i.test(textureUrl)) {
-    try {
-      const response = await fetch(textureUrl, { cache: 'no-store' });
-      if (!response.ok) throw new Error(`Atlas SVG request failed with HTTP ${response.status}`);
-      const svgText = await response.text();
-      const embedded = embeddedRasterSource(svgText);
-      if (embedded) sources.push(embedded);
-    } catch (error) {
-      console.warn('Unable to inspect atlas SVG wrapper; trying it directly', error);
-    }
-  }
-
-  sources.push(textureUrl);
-  return [...new Set(sources)];
+async function textureImageSource(url, inspectSvg) {
+  if (!inspectSvg || !/\.svg(?:$|[?#])/i.test(url)) return url;
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`Atlas SVG request failed with HTTP ${response.status}`);
+  const svgText = await response.text();
+  // A wrapper with an undecodable embedded image can still decode as a flat
+  // SVG background. Never mistake that background for successful map art.
+  return embeddedRasterSource(svgText) || url;
 }
 
 function loadImage(source) {
@@ -294,13 +326,11 @@ function loadImage(source) {
   });
 }
 
-function textureUploadSource(gl, image) {
+function scaledTextureSource(image, maximum, forceCanvas = false) {
   const width = image.naturalWidth || image.width || 1;
   const height = image.naturalHeight || image.height || 1;
-  const maximum = Number(gl.getParameter(gl.MAX_TEXTURE_SIZE)) || Math.max(width, height);
-  if (width <= maximum && height <= maximum) return image;
-
-  const scale = Math.min(maximum / width, maximum / height);
+  const scale = Math.min(1, maximum / width, maximum / height);
+  if (scale === 1 && !forceCanvas) return image;
   const canvas = document.createElement('canvas');
   canvas.width = Math.max(1, Math.floor(width * scale));
   canvas.height = Math.max(1, Math.floor(height * scale));
@@ -310,8 +340,89 @@ function textureUploadSource(gl, image) {
   return canvas;
 }
 
+// Trace the same perspective rays as the GPU, at an intentionally low
+// resolution independent of the display pixel ratio.
+class CanvasAtlas {
+  constructor(image) {
+    const texture = scaledTextureSource(image, 1024, true);
+    this.source = texture.getContext('2d').getImageData(0, 0, texture.width, texture.height);
+    this.frame = document.createElement('canvas');
+    this.context = this.frame.getContext('2d');
+  }
+
+  render(target, camera, yaw, pitch, radius) {
+    const cssWidth = target.canvas.width / (camera.dpr || 1);
+    const cssHeight = target.canvas.height / (camera.dpr || 1);
+    if (!cssWidth || !cssHeight) return false;
+    const scale = Math.min(1, 360 / Math.max(cssWidth, cssHeight));
+    const width = Math.max(1, Math.round(cssWidth * scale));
+    const height = Math.max(1, Math.round(cssHeight * scale));
+    if (this.frame.width !== width || this.frame.height !== height || !this.pixels) {
+      this.frame.width = width;
+      this.frame.height = height;
+      this.pixels = this.context.createImageData(width, height);
+      this.lastProjection = null;
+    }
+
+    const { cx, cy, focal, centerZ, viewTilt = 0 } = camera;
+    const projection = [width, height, cssWidth, cssHeight, cx, cy, focal, centerZ, viewTilt, yaw, pitch, radius].join(',');
+    if (projection !== this.lastProjection) {
+      const viewCos = Math.cos(viewTilt);
+      const viewSin = Math.sin(viewTilt);
+      const centerY = -viewSin * radius;
+      const centerDepth = centerZ - radius + viewCos * radius;
+      const outside = centerY * centerY + centerDepth * centerDepth - radius * radius;
+      const anchorYaw = ATLAS_HOME_ANCHOR.longitude * Math.PI / 180;
+      const anchorPitch = -ATLAS_HOME_ANCHOR.latitude * Math.PI / 180;
+      const toAtlas = (x, y, z) => inverseRotatePoint(inverseRotatePoint({
+        x, y: viewCos * y + viewSin * z, z: -viewSin * y + viewCos * z,
+      }, yaw, pitch), anchorYaw, anchorPitch);
+      const axes = [toAtlas(1, 0, 0), toAtlas(0, 1, 0), toAtlas(0, 0, 1)];
+      const { width: textureWidth, height: textureHeight, data: source } = this.source;
+      const { data } = this.pixels;
+      data.fill(0);
+      const stepX = cssWidth / width / focal;
+      const stepY = cssHeight / height / focal;
+      const firstX = stepX / 2 - cx / focal;
+      const firstY = cy / focal - stepY / 2;
+      for (let row = 0; row < height; row += 1) {
+        const dy = firstY - row * stepY;
+        const along = dy * centerY + centerDepth;
+        for (let col = 0; col < width; col += 1) {
+          const dx = firstX + col * stepX;
+          const ray2 = dx * dx + dy * dy + 1;
+          const discriminant = along * along - ray2 * outside;
+          if (discriminant <= 0) continue;
+          const depth = (along - Math.sqrt(discriminant)) / ray2;
+          if (depth <= 0) continue;
+          const nx = dx * depth / radius;
+          const ny = (dy * depth - centerY) / radius;
+          const nz = (depth - centerDepth) / radius;
+          const atlasX = nx * axes[0].x + ny * axes[1].x + nz * axes[2].x;
+          const atlasY = nx * axes[0].y + ny * axes[1].y + nz * axes[2].y;
+          const atlasZ = nx * axes[0].z + ny * axes[1].z + nz * axes[2].z;
+          const u = Math.atan2(atlasX, -atlasZ) / (2 * Math.PI) + 0.5;
+          const v = 0.5 - Math.asin(clamp(atlasY, -1, 1)) / Math.PI;
+          const i = (row * width + col) * 4;
+          const j = ((Math.min(textureHeight - 1, Math.floor(v * textureHeight)) * textureWidth)
+            + Math.floor(u * textureWidth) % textureWidth) * 4;
+          const shade = 0.90 + 0.10 * Math.pow(clamp(-nz, 0, 1), 0.45);
+          data[i] = source[j] * shade;
+          data[i + 1] = source[j + 1] * shade;
+          data[i + 2] = source[j + 2] * shade;
+          data[i + 3] = source[j + 3];
+        }
+      }
+      this.context.putImageData(this.pixels, 0, 0);
+      this.lastProjection = projection;
+    }
+    target.drawImage(this.frame, 0, 0, cssWidth, cssHeight);
+    return true;
+  }
+}
+
 function clearGlErrors(gl) {
-  while (gl.getError() !== gl.NO_ERROR) {
+  for (let i = 0; i < 8 && gl.getError() !== gl.NO_ERROR; i += 1) {
     // Drain stale WebGL errors so the texture upload can be validated itself.
   }
 }
@@ -330,34 +441,13 @@ function inverseRotatePoint(point, yaw, pitch) {
   };
 }
 
-function createSolidTexture(gl, rgba) {
-  const texture = gl.createTexture();
-  gl.bindTexture(gl.TEXTURE_2D, texture);
-  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-  gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-  gl.texImage2D(
-    gl.TEXTURE_2D,
-    0,
-    gl.RGBA,
-    1,
-    1,
-    0,
-    gl.RGBA,
-    gl.UNSIGNED_BYTE,
-    new Uint8Array(rgba),
-  );
-  return texture;
-}
-
 function bindTexture(gl, texture, unit, uniform) {
   gl.activeTexture(gl.TEXTURE0 + unit);
   gl.bindTexture(gl.TEXTURE_2D, texture);
   gl.uniform1i(uniform, unit);
 }
 
-function configureTextureQuality(gl, image) {
+function configureTextureQuality(gl, image, mipmaps) {
   const width = image.naturalWidth || image.width || 1;
   const height = image.naturalHeight || image.height || 1;
   const webgl2 = typeof WebGL2RenderingContext !== 'undefined' && gl instanceof WebGL2RenderingContext;
@@ -366,7 +456,7 @@ function configureTextureQuality(gl, image) {
   gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
   gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
 
-  if (webgl2 || powerOfTwo) {
+  if (mipmaps && (webgl2 || powerOfTwo)) {
     gl.generateMipmap(gl.TEXTURE_2D);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
   } else {

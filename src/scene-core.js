@@ -297,6 +297,8 @@ export class GlobeScene {
     this.targetCameraGap = this.cameraGap;
     this.zoomAnchor = null;
     this.drag = null;
+    this.touches = new Map();
+    this.pinch = null;
     this.needsDraw = false;
     this.motionFrame = null;
     this.focusFrame = null;
@@ -401,24 +403,37 @@ export class GlobeScene {
 
   bind() {
     this.canvas.addEventListener('pointerdown', event => {
+      if (event.pointerType !== 'touch' && (this.touches.size || this.drag)) return;
       this.clearHover();
+      this.canvas.setPointerCapture(event.pointerId);
+      if (event.pointerType === 'touch') {
+        this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        if (this.touches.size >= 2) {
+          if (!this.pinch) this.beginPinch();
+          return;
+        }
+      }
       this.cancelFocus();
       this.stopMotion();
-      this.canvas.setPointerCapture(event.pointerId);
-      this.drag = {
-        x: event.clientX,
-        y: event.clientY,
-        yaw: this.yaw,
-        pitch: this.pitch,
-        moved: false,
-      };
+      this.beginDrag(event.pointerId, event.clientX, event.clientY);
     });
 
     this.canvas.addEventListener('pointermove', event => {
+      if (event.pointerType === 'touch') {
+        if (!this.touches.has(event.pointerId)) return;
+        this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
+        if (this.pinch) {
+          if (this.pinch.ids.includes(event.pointerId)) this.updatePinch();
+          return;
+        }
+      } else if (this.touches.size) {
+        return;
+      }
       if (!this.drag) {
         this.updateHover(event);
         return;
       }
+      if (event.pointerId != null && event.pointerId !== this.drag.pointerId) return;
       const dx = event.clientX - this.drag.x;
       const dy = event.clientY - this.drag.y;
       if (Math.hypot(dx, dy) > 3) this.drag.moved = true;
@@ -434,20 +449,15 @@ export class GlobeScene {
       }
     });
 
-    this.canvas.addEventListener('pointerup', event => {
-      if (!this.drag?.moved) this.pick(event.offsetX, event.offsetY);
-      this.drag = null;
-    });
-    this.canvas.addEventListener('pointercancel', () => {
-      this.drag = null;
-      this.clearHover();
-    });
+    this.canvas.addEventListener('pointerup', event => this.endPointer(event, false));
+    this.canvas.addEventListener('pointercancel', event => this.endPointer(event, true));
+    this.canvas.addEventListener('lostpointercapture', event => this.endPointer(event, true));
     this.canvas.addEventListener('pointerleave', () => this.clearHover());
 
     this.canvas.addEventListener('wheel', event => {
       event.preventDefault();
       const direction = Math.sign(event.deltaY);
-      if (!direction) return;
+      if (!direction || this.touches.size) return;
       this.clearHover();
       // Cancel an in-flight focus animation before applying a wheel gesture.
       // Otherwise its next frame overwrites the zoom camera and causes jumps.
@@ -475,6 +485,75 @@ export class GlobeScene {
         this.requestMotion();
       }
     }, { passive: false });
+  }
+
+  beginDrag(pointerId, x, y, moved = false) {
+    this.drag = { pointerId, x, y, yaw: this.yaw, pitch: this.pitch, moved };
+  }
+
+  pinchFrame(ids) {
+    const [first, second] = ids.map(id => this.touches.get(id));
+    if (!first || !second) return null;
+    const rect = this.canvas.getBoundingClientRect();
+    return {
+      x: (first.x + second.x) / 2 - rect.left,
+      y: (first.y + second.y) / 2 - rect.top,
+      distance: Math.max(1, Math.hypot(second.x - first.x, second.y - first.y)),
+    };
+  }
+
+  beginPinch() {
+    const ids = [...this.touches.keys()].slice(0, 2);
+    const frame = this.pinchFrame(ids);
+    if (!frame) return;
+    this.cancelFocus();
+    this.stopMotion();
+    // A two-finger gesture should never also select a plaque on release.
+    this.drag = null;
+    this.pinch = {
+      ids,
+      distance: frame.distance,
+      local: surfaceUnderPointer(frame.x, frame.y, this.camera(), RADIUS, this.yaw, this.pitch),
+    };
+    this.requestDraw();
+  }
+
+  updatePinch() {
+    const frame = this.pinchFrame(this.pinch.ids);
+    if (!frame) return;
+    const gap = clamp(this.cameraGap * this.pinch.distance / frame.distance, MIN_GAP, ABSOLUTE_MAX_GAP);
+    // Use the previous separation so a change of direction responds
+    // immediately, even after reaching either zoom limit.
+    this.pinch.distance = frame.distance;
+    this.cameraGap = this.targetCameraGap = gap;
+    if (this.pinch.local) {
+      this.zoomAnchor = { local: this.pinch.local, x: frame.x, y: frame.y };
+      this.applyZoomAnchor();
+      this.zoomAnchor = null;
+    }
+    this.requestDraw();
+  }
+
+  endPointer(event, canceled) {
+    if (event.pointerType === 'touch' || this.touches.has(event.pointerId)) {
+      if (!this.touches.delete(event.pointerId)) return;
+      if (this.pinch) {
+        if (!this.pinch.ids.includes(event.pointerId)) return;
+        this.pinch = null;
+        if (this.touches.size >= 2) this.beginPinch();
+        else if (this.touches.size) {
+          const [[id, point]] = this.touches;
+          this.beginDrag(id, point.x, point.y, true);
+        }
+        this.requestDraw();
+        return;
+      }
+    }
+    if (!this.drag || (event.pointerId != null && event.pointerId !== this.drag.pointerId)) return;
+    const moved = this.drag.moved;
+    this.drag = null;
+    if (canceled) this.clearHover();
+    else if (!moved) this.pick(event.offsetX, event.offsetY);
   }
 
   applyZoomAnchor(camera = this.camera()) {
@@ -625,7 +704,7 @@ export class GlobeScene {
     const w = this.canvas.width / dpr;
     const h = this.canvas.height / dpr;
     ctx.clearRect(0, 0, w, h);
-    const globeDrawn = this.globeRenderer?.render(camera, this.yaw, this.pitch, RADIUS);
+    const globeDrawn = this.globeRenderer?.render(camera, this.yaw, this.pitch, RADIUS, ctx);
     if (!globeDrawn) {
       drawSphereBase(ctx, camera, RADIUS);
       drawSphereShade(ctx, camera, RADIUS);

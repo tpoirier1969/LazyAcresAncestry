@@ -54,7 +54,7 @@ const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_1866
 const perhoOrigins=[["I_LAA_MATTS_ERIKSSON_MERILAINEN_1834","F_LAA_ERIC_MERILAINEN_STINA_ELIASDOTTER","I_LAA_ERIC_JOHANSSON_MERILAINEN_1811","I_LAA_STINA_ELIASDOTTER_JYLHA_1808"],["I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834","F_LAA_ABRAHAM_HUMALALAMPI_LISA_SOPHIA","I_LAA_ABRAHAM_ERICSSON_HUMALALAMPI_1800","I_LAA_LISA_SOPHIA_ESAIASDOTTER_1803"]];
 const perhoKids=[["I_LAA_MAJA_LISA_MATTSDOTTER_MERILAINEN_1858","1858","27 MAY 1859"],["I_LAA_CHRISTINA_MATTSDOTTER_MERILAINEN_1860","1860",""],["I_LAA_MATTS_MATTSSON_MERILAINEN_1865","12 JAN 1865","3 MAR 1865"]];
 const rouvillePoirier='I40568128020', saintNorbertPoirier='I_LAA_JEAN_BAPTISTE_POIRIER_OLIVE_JOLY';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828'));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832'));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA')),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
@@ -828,7 +828,7 @@ for(const p of [miinaFi,sannaFi,johanFi,jaakkoFi]){
 }
 
 const ekoFamily='F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA', ekoMaria='I350048581043', ekoDad='I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794', ekoMom='I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790';
-const ekoKids=[ekoMaria,'I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828'];
+const ekoKids=[ekoMaria,'I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832'];
 assert.deepEqual(shape(after.families.get(ekoFamily)),shape({husb:ekoDad,wife:ekoMom,children:ekoKids}));
 assert.deepEqual(after.families.get(ekoFamily).marriage,{date:'4 AUG 1816',place:'Alahärmä, Finland'});
 assert.ok(after.families.get(ekoFamily).citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_EKOLUOMA_MARRIAGE_1816'&&c.page.endsWith('/19.htm')));
@@ -842,5 +842,31 @@ assert.deepEqual(eko.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individua
 assert.equal(after.individuals.get(ekoDad).birth.date,'21 NOV 1794');
 assert.equal(after.individuals.get(ekoMom).birth.date,'1790');
 assert.equal(after.individuals.get('I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816').birth.date,'27 SEP 1816');
-assert.equal(after.individuals.get('I_LAA_JACOB_ERICSSON_EKOLUOMA_1823').birth.date,'1823');
-assert.equal(after.individuals.get('I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828').birth.date,'1828');
+assert.equal(after.individuals.get('I_LAA_JACOB_ERICSSON_EKOLUOMA_1823').birth.date,'16 NOV 1823');
+assert.equal(after.individuals.get('I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828').birth.date,'29 APR 1828');
+
+const alaharmaVitals='S_LAA_ALAHARMA_VITALS_1822_1842_EKOLUOMA_PERAMAKI';
+for(const [id,christening,scan] of [
+ ['I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','23 NOV 1823',43],
+ ['I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','4 MAY 1828',85],
+ ['I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832','31 JUL 1832',173],
+ ['I350048581040','25 MAR 1822',30]
+]){
+ const p=after.individuals.get(id);
+ assert.ok(p.rawLines.join('\n').includes('1 CHR\n2 DATE '+christening));
+ assert.ok(p.citations.some(c=>c.sourceId===alaharmaVitals&&c.context==='birt'&&c.page.endsWith('/'+scan+'.htm')));
+}
+const susannaEkoluoma=after.individuals.get('I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832');
+assert.equal(susannaEkoluoma.birth.date,'29 JUL 1832');
+assert.equal(susannaEkoluoma.death.date,'31 JUL 1832');
+assert.ok(susannaEkoluoma.citations.some(c=>c.context==='deat'&&c.sourceId===alaharmaVitals&&c.page.endsWith('/260.htm')));
+const gabrielPeramaki=after.individuals.get('I350048581040');
+assert.deepEqual(gabrielPeramaki.birth,{date:'24 MAR 1822',place:'Perämäki, Hakola, Alahärmä, Finland'});
+assert.ok(gabrielPeramaki.rawLines.some(l=>l.includes('24 April 1822')));
+assert.equal(primaryFamilyOfOrigin(gabrielPeramaki),'F2345');
+assert.deepEqual(gabrielPeramaki.fams,before.individuals.get(gabrielPeramaki.id).fams);
+assert.deepEqual(gabrielPeramaki.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(gabrielPeramaki.id).rawLines.filter(l=>l.startsWith('1 OBJE')));
+const parentsPeramaki=after.families.get('F2345');
+assert.deepEqual(shape(parentsPeramaki),shape(before.families.get('F2345')));
+assert.deepEqual(parentsPeramaki.marriage,{date:'7 JUN 1817',place:'Alahärmä, Finland'});
+assert.ok(parentsPeramaki.citations.some(c=>c.sourceId==='S_LAA_ALAHARMA_PERAMAKI_MARRIAGE_1817'&&c.page.endsWith('/20.htm')));

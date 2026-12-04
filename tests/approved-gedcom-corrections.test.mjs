@@ -988,3 +988,25 @@ assert.ok(haronen.rawLines.join('\n').includes('1 BAPM\n2 DATE 27 JUL 1851'));
 assert.ok(haronen.citations.some(c=>c.context==='birt'&&c.page.endsWith('/13.htm')));
 assert.deepEqual(haronen.fams,[haronenUnion.id]);
 assert.equal(primaryFamilyOfOrigin(beataHellman),'F2337');
+
+const jamesR=after.individuals.get('I350054159750'),jamesF=after.individuals.get('I40538615807');
+const renate=after.individuals.get('I352074657794'),angela=after.individuals.get('I352074658019');
+const germanyUnion=after.families.get('F1157');
+assert.equal(primaryFamilyOfOrigin(jamesR),'F1509');
+assert.equal(primaryFamilyOfOrigin(jamesF),'F174');
+assert.equal(jamesR.birth.date,'24 JAN 1940');
+assert.equal(jamesR.death.date,'19 DEC 2021');
+assert.equal(jamesF.death.date,before.individuals.get(jamesF.id).death.date);
+assert.ok(!jamesR.rawLines.join('\n').includes('1 RESI\n2 DATE 1935'));
+assert.ok(jamesR.citations.some(c=>c.sourceId==='S_LAA_1940_ISHPEMING_ENSIO_JAMES_KAUPPILA'&&c.page.endsWith('00431.jpg')));
+assert.ok(jamesR.citations.some(c=>c.context==='deat'&&c.page.includes('5349003')));
+assert.deepEqual(shape(germanyUnion),shape(before.families.get('F1157')));
+assert.deepEqual(germanyUnion.marriage,{date:'19 SEP 1961',place:'Germany'});
+assert.equal(renate.death.date,'14 OCT 2019');
+assert.equal(angela.death.date,'5 JUL 2021');
+assert.equal(angela.birth.place,before.individuals.get(angela.id).birth.place);
+for(const person of [jamesR,renate,angela]){
+ const archived=before.individuals.get(person.id);
+ assert.deepEqual(person.rawLines.filter(l=>l.startsWith('1 OBJE')),archived.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ assert.deepEqual(person.fams,archived.fams);
+}

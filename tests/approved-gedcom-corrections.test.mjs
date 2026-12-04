@@ -338,3 +338,19 @@ assert.equal(mariaPajari.birth.date,'28 OCT 1866');
 assert.equal(mariaPajari.death.date,'1867');
 assert.ok(mariaPajari.rawLines.join('\n').includes('1 BAPM\n2 DATE 2 DEC 1866'));
 assert.ok(mariaPajari.citations.some(c=>c.apids.includes('1,9863::1217029')));
+
+assert.ok(after.families.get('F370').rawLines.some(l=>l.includes('parikkala/vihityt_1841-1870_tk2125/57.htm')));
+for (const [id,death,burial,src] of [['I40538616277','8 MAR 1869','14 MAR 1869','S_LAA_PARIKKALA_DEATHS_1838_1872_139'],['I40538616279','17 MAR 1873','23 MAR 1873','S_LAA_PARIKKALA_DEATHS_1873_1879_3']]) {
+ const x=after.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(x),'F370');
+ assert.deepEqual(x.birth,before.individuals.get(id).birth);
+ assert.equal(x.death.date,death);
+ assert.ok(x.rawLines.join('\n').includes('1 BURI\n2 DATE '+burial));
+ assert.ok(x.citations.some(c=>c.sourceId===src&&c.context==='deat'));
+}
+for (const [id,name] of [['I40538616276','Mårten Mattsson'],['I40538616784','Anna Johansdotter']]) {
+ const x=after.individuals.get(id);
+ assert.ok(x.rawLines.some(l=>l.startsWith('1 NAME '+name)));
+ assert.deepEqual(x.famc,before.individuals.get(id).famc);
+ assert.deepEqual(x.fams,before.individuals.get(id).fams);
+}

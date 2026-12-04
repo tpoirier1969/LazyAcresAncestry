@@ -555,6 +555,11 @@ for (const id of [niemiFather, niemiMother]) {
 const ananias1872=after.individuals.get('I352467708203');
 assert.match(ananias1872.rawLines.join('\n'),/1 RESI\n2 DATE 1899\n2 PLAC Risumäki, Heinolahti, Kivijärvi, Finland/);
 assert.match(ananias1872.rawLines.join('\n'),/fileId=5249754922&aineistoId=1761442146/);
+assert.match(ananias1872.rawLines.join('\n'),/1 NAME Ananias Matinpoika \/Niemi\/\n2 GIVN Ananias Matinpoika\n2 SURN Niemi/);
+assert.match(ananias1872.rawLines.join('\n'),/1 RESI\n2 DATE 1920\n2 PLAC Mathias Township, Alger County, Michigan, USA/);
+assert.ok(ananias1872.citations.some(c=>c.sourceId==='S_LAA_US_CENSUS_1920_ALGER_MATHIAS'&&c.page.endsWith('/n176.jpg')));
+assert.deepEqual(ananias1872.fams,before.individuals.get(ananias1872.id).fams);
+
 for (const id of ['I352467708203','I352467708205','I352467708207']) {
   assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),primaryFamilyOfOrigin(before.individuals.get(id)));
 }

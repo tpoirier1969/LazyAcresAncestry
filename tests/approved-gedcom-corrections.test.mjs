@@ -383,3 +383,14 @@ for (const [id,date,place] of [
 }
 assert.ok(after.individuals.get('I352093461334').citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_US_CENSUS_1910_FLUSHING_11A'));
 assert.deepEqual(after.families.get('F345').rawLines,before.families.get('F345').rawLines);
+
+const ishMatt=after.individuals.get('I350048194056'), archiveMatt=before.individuals.get(ishMatt.id);
+const auttajaMatti='S_LAA_AUTTAJA_19450419_MATTI_KAUPPILA';
+assert.deepEqual(ishMatt.birth,archiveMatt.birth);
+assert.deepEqual(ishMatt.death,archiveMatt.death);
+assert.deepEqual(ishMatt.famc,archiveMatt.famc);
+assert.deepEqual(ishMatt.fams,archiveMatt.fams);
+assert.ok(ishMatt.citations.some(c=>c.context==='birt'&&c.sourceId===auttajaMatti&&c.page.includes('birthplace Merijärvi')));
+assert.ok(ishMatt.citations.some(c=>c.context==='deat'&&c.sourceId===auttajaMatti&&c.page.includes('son Ensio')));
+assert.ok(ishMatt.rawLines.join('\n').includes('1 EVEN\n2 TYPE Arrival\n2 DATE 1902\n2 SOUR @'+auttajaMatti+'@'));
+assert.ok(ishMatt.rawLines.join('\n').includes('1 OCCU Oliver Mine Co. employee\n2 NOTE Obituary reports 40 years'));

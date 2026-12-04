@@ -24,6 +24,8 @@ const rantaChildren=new Map([
  ['I_LAA_THOMAS_RANTA_EILOLA_17960128','28 JAN 1796'],
  ['I_LAA_MATTS_RANTA_EILOLA_18011120','20 NOV 1801'],
 ]);
+const thomasRantaSon='I_LAA_THOMAS_HENRIKSSON_RANTA_18230706';
+const rantaNext=[{"h":"I_LAA_HENRIK_RANTA_EILOLA_17920627","w":"I_LAA_ANNA_THOMASDOTTER_SALO_RANTA","f":"F_LAA_HENRIK_RANTA_ANNA_SALO","c":"I_LAA_ANNA_ELISABETHA_HENRIKSDOTTER_RANTA_18211201","birth":"1 DEC 1821","marriage":"22 OCT 1821","scan":90},{"h":"I_LAA_THOMAS_RANTA_EILOLA_17960128","w":"I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA","f":"F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA","c":"I_LAA_MARIA_THOMASDOTTER_RANTA_18211202","birth":"2 DEC 1821","marriage":"20 FEB 1821","scan":91}];
 const eliasFamily='F_LAA_ELIAS_RANTA_EILOLA_MIKKOLA';
 const eliasWife='I_LAA_LISA_THOMASDOTTER_MIKKOLA_17850522';
 const eliasChildren=new Map([["I_LAA_CARIN_ELIASDOTTER_RANTA_18060914", "14 SEP 1806", "60"], ["I_LAA_ELISABETH_ELIASDOTTER_RANTA_18081028", "28 OCT 1808", "64"], ["I_LAA_ANNA_CHRISTINA_ELIASDOTTER_RANTA_18110213", "13 FEB 1811", "67"], ["I_LAA_MARIA_BRITA_ELIASDOTTER_RANTA_18130414", "14 APR 1813", "71"]].map(([id,date,scan])=>[id,{date,scan}]));
@@ -48,9 +50,9 @@ const britaJusola='I_LAA_BRITA_THOMASDOTTER_JUSOLA_17780427', mislinkedJoransson
 const johnBucco='I352094788944', johnBuccoFamily='F_LAA_LUIGI_BUCCO_ANASTASIA_ROSA', luigiBuccoRosa='I_LAA_LUIGI_BUCCO_ANASTASIA_ROSA', anastasiaRosa='I_LAA_ANASTASIA_ROSA_LUIGI_BUCCO';
 const johanDaughters=["I_LAA_BEATA_JOHANSDOTTER_KAUPPILA_18021031", "I_LAA_ELISABETH_JOHANSDOTTER_KAUPPILA_18040304"];
 const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_18661028';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 // Original Merijärvi and Salo sources document the existing split profile
@@ -74,8 +76,27 @@ for(const id of ['F724','F725']){
  assert.match(record,/2 SOUR @S_LAA_MERIJARVI_KAUPPILA_RUBIN_MARRIAGES_1809@/);
 }
 
+const thomasRantaRecord=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+thomasRantaSon+'@ INDI'));
+assert.equal(primaryFamilyOfOrigin(after.individuals.get(thomasRantaSon)),'F_LAA_HENRIK_RANTA_ANNA_SALO');
+assert.match(thomasRantaRecord,/1 BIRT\n2 DATE 6 JUL 1823/);
+assert.match(thomasRantaRecord,/1 CHR\n2 DATE 20 JUL 1823/);
+assert.ok(thomasRantaRecord.includes('/95.htm'));
+
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
 const shape=f=>({husb:f.husb,wife:f.wife,children:uniqueSorted(f.children)});
+for(const x of rantaNext){
+ assert.deepEqual(shape(after.families.get(x.f)),shape({husb:x.h,wife:x.w,children:x.f==='F_LAA_HENRIK_RANTA_ANNA_SALO'?[x.c,thomasRantaSon]:[x.c]}));
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(x.h)),ranta);
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(x.c)),x.f);
+ assert.equal(after.individuals.get(x.c).birth.date,x.birth);
+ assert.ok(after.individuals.get(x.h).fams.includes(x.f));
+ const family=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+x.f+'@ FAM'));
+ assert.ok(family.includes('1 MARR\n2 DATE '+x.marriage));
+ assert.ok(family.includes('/156.htm'));
+ const child=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+x.c+'@ INDI'));
+ assert.ok(child.includes('1 CHR\n2 DATE 9 DEC 1821'));
+ assert.ok(child.includes('/'+x.scan+'.htm'));
+}
 for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};

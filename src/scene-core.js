@@ -59,6 +59,13 @@ const FAMILY_CROSSING_MARGIN = PLAQUE.width * 0.14;
 const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.84;
 const FAMILY_OVERPASS_STEP = PLAQUE.height * 0.35;
 const FAMILY_ROUTE_EPSILON = 1e-5;
+// Physical plaque top plus fixed-size overlay/line clearance at the least
+// magnified scale where the existing ancestor button is still rendered.
+const ANCESTOR_ARROW_SAFE_SCALE = 26 / PLAQUE.width;
+const ARROW_PLAQUE_ARTWORK = plaqueArtworkGeometry(520);
+const ANCESTOR_ARROW_TOP = PLAQUE.height * (0.5 + ARROW_PLAQUE_ARTWORK.topPadding / ARROW_PLAQUE_ARTWORK.baseHeight);
+const ANCESTOR_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 29 / ANCESTOR_ARROW_SAFE_SCALE;
+const ANCESTOR_ARROW_X_MARGIN = 17 / ANCESTOR_ARROW_SAFE_SCALE;
 const FAMILY_CONFLICT_BOUNDS_PADDING = Math.max(
   FAMILY_PARALLEL_GAP,
   FAMILY_VERTICAL_CLEARANCE,
@@ -172,8 +179,11 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
   return score;
 }
 
-export function planFamilyRoutes(familyGroups, pointForId) {
+export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []) {
   const candidates = [];
+  const arrowPoints = ancestorArrowIds
+    .map(id => ({ id, point: pointForId(id) }))
+    .filter(entry => entry.point);
 
   familyGroups.forEach(group => {
     const parentPoints = group.parents.map(pointForId).filter(Boolean);
@@ -253,7 +263,18 @@ export function planFamilyRoutes(familyGroups, pointForId) {
       if(cost===0)return cacheRouteConflictGeometry({...direct,cost});
       options.push({...direct,cost});
     }
-    familyStemCandidates(route.stemRange).forEach((stemLength, stemIndex) => {
+    const ownChildren = new Set(route.children.map(entry => entry.id));
+    const foreignArrows = arrowPoints.filter(({id, point}) => (
+      !ownChildren.has(id)
+      && point.x >= route.minX - FAMILY_TRUNK_SHIFT_MAX - ANCESTOR_ARROW_X_MARGIN
+      && point.x <= route.maxX + FAMILY_TRUNK_SHIFT_MAX + ANCESTOR_ARROW_X_MARGIN
+    ));
+    const direction = route.direction;
+    const extraSlots = foreignArrows.map(({point}) => (
+      (point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - route.childAnchorY) * direction
+    )).filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
+    const stems = [...new Set([...familyStemCandidates(route.stemRange), ...extraSlots])];
+    stems.forEach((stemLength, stemIndex) => {
       const railY = railYForStem(route, stemLength);
       sourceXs.forEach((sourceX, sourceIndex) => {
         const candidateRoute = {
@@ -266,7 +287,8 @@ export function planFamilyRoutes(familyGroups, pointForId) {
         const collision = familyRouteConflictScore(candidateRoute, railY, neighbors);
         const stemDeviation = Math.abs(stemLength - route.stemRange.preferred);
         const trunkShift = Math.abs(sourceX - route.source.x);
-        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8});
+        const arrowPenalty = foreignArrowClearanceCost(candidateRoute, foreignArrows);
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8+arrowPenalty});
       });
     });
     options.sort((a,b)=>a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
@@ -282,10 +304,12 @@ export function planFamilyRoutes(familyGroups, pointForId) {
         const nearby=planned.filter((r,k)=>k!==i&&routeBoundsOverlap(old.conflictBounds,r.conflictBounds,
           Math.max(original.generationSpan,FAMILY_TRUNK_SHIFT_MAX)+FAMILY_CONFLICT_BOUNDS_PADDING));
         if(!nearby.length)continue;
-        const previous=familyRouteConflictScore(old,old.railY,nearby);
+        const previous=familyRouteConflictScore(old,old.railY,nearby)
+          + foreignArrowClearanceCost(old,arrowPoints);
         if(previous<=0)continue;
         const next=chooseRoute(original,nearby);
-        const nextScore=familyRouteConflictScore(next,next.railY,nearby);
+        const nextScore=familyRouteConflictScore(next,next.railY,nearby)
+          + foreignArrowClearanceCost(next,arrowPoints);
         if(nextScore+1e-7<previous){planned[i]=next;changed=true;}
       }
       if(!changed)break;
@@ -294,6 +318,22 @@ export function planFamilyRoutes(familyGroups, pointForId) {
 
   markFamilyCrossings(planned);
   return planned;
+}
+
+
+function foreignArrowClearanceCost(route, arrowPoints) {
+  if (route.directSingleChild || route.maxX - route.minX < FAMILY_ROUTE_EPSILON) return 0;
+  const ownChildren = new Set(route.children.map(entry => entry.id));
+  let cost = 0;
+  for (const {id, point} of arrowPoints) {
+    if (ownChildren.has(id)) continue;
+    if (point.x < route.minX - ANCESTOR_ARROW_X_MARGIN || point.x > route.maxX + ANCESTOR_ARROW_X_MARGIN) continue;
+    const above = route.railY - point.y;
+    if (above < -0.15 || above >= ANCESTOR_ARROW_RAIL_CLEARANCE - FAMILY_ROUTE_EPSILON) continue;
+    // Prefer lifting past the arrow, not squeezing down across the nameplate.
+    cost += 280 + (ANCESTOR_ARROW_RAIL_CLEARANCE - above) * 180;
+  }
+  return cost;
 }
 
 export class GlobeScene {

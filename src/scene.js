@@ -173,6 +173,7 @@ export class GlobeScene extends CoreGlobeScene {
       ready: false,
     };
     this.relationshipPlan = basePlan;
+    const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
     this.requestDraw();
 
     if (people.length >= ROUTE_WORKER_THRESHOLD && typeof Worker === 'function') {
@@ -205,6 +206,7 @@ export class GlobeScene extends CoreGlobeScene {
         token,
         familyGroups,
         positions: [...this.positions.entries()],
+        ancestorArrowIds,
         radius: this.radius,
       });
       return;
@@ -213,6 +215,7 @@ export class GlobeScene extends CoreGlobeScene {
     const familyRoutes = planFamilyRoutes(
       familyGroups,
       id => this.surfaceXY(this.positions.get(id)),
+      ancestorArrowIds,
     );
     if (token !== this.relationshipPlanToken) return;
     this.relationshipPlan = { ...basePlan, familyRoutes, ready: true };

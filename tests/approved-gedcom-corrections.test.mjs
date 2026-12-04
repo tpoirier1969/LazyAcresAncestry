@@ -32,7 +32,8 @@ const kemiFamilies=['F_LAA_SUSANNA_KIVINIEMI_MATTI','F_LAA_SUSANNA_KIVINIEMI_JOH
 const moliis='I_LAA_CARL_ABRAHAM_NILSSON_MOLIIS_17990418', moliisFamily='F_LAA_CARL_MOLIIS_LISA_MIKKOLA';
 const moliisFather='I_LAA_NILS_ABRAHAM_MOLIIS_1765', moliisMother='I_LAA_LISA_JAMSEN_1771', moliisOrigin='F_LAA_NILS_MOLIIS_LISA_JAMSEN';
 const kastariFather='I_LAA_LUKAS_LUKASSON_KASTARI_1818', kastariMother='I_LAA_MARIA_CHRISTERSSDOTTER_KASTARI_1818', kastariOrigin='F_LAA_LUKAS_KASTARI_MARIA_CHRISTERSSDOTTER';
-const kastariChildren=new Map([["I_LAA_CAISA_LISA_LUKAS_KASTARI_1842", "3 NOV 1842", "6 NOV 1842", 12], ["I_LAA_MARIA_LUKAS_KASTARI_1846", "17 NOV 1846", null, 35], ["I_LAA_ANNA_GRETA_LUKAS_KASTARI_1848", "10 DEC 1848", "17 DEC 1848", 47], ["I_LAA_JOHANNES_LUKAS_KASTARI_1851", "2 NOV 1851", "9 NOV 1851", 67], ["I_LAA_HENRIK_LUKAS_KASTARI_1854", "6 JUN 1854", "11 JUN 1854", 87], ["I_LAA_GUSTAF_LUKAS_KASTARI_1860", "4 JUN 1860", "8 JUN 1860", 52]].map(([id,birth,bapt,scan])=>[id,{birth,bapt,scan}]));
+const herralaFather='I_LAA_CHRISTER_PEHRSSON_HERRALA_1794', herralaMother='I_LAA_LISA_THOMASDOTTER_HERRALA_1790', herralaFamily='F_LAA_HERRALA_CHRISTER_LISA';
+const kastariChildren=new Map([["I_LAA_CAISA_LISA_LUKAS_KASTARI_1842", "3 NOV 1842", "6 NOV 1842", 12], ["I_LAA_MARIA_LUKAS_KASTARI_1846", "17 NOV 1846", null, 35], ["I_LAA_ANNA_GRETA_LUKAS_KASTARI_1848", "10 DEC 1848", "17 DEC 1848", 47], ["I_LAA_JOHANNES_LUKAS_KASTARI_1851", "2 NOV 1851", "9 NOV 1851", 67], ["I_LAA_HENRIK_LUKAS_KASTARI_1854", "6 JUN 1854", "11 JUN 1854", 87], ["I_LAA_GUSTAF_LUKAS_KASTARI_1860", "4 JUN 1860", "8 JUN 1860", 52], ["I_LAA_MATTHIAS_LUKAS_KASTARI_1844", "10 JUN 1844", "16 JUN 1844", 23]].map(([id,birth,bapt,scan])=>[id,{birth,bapt,scan}]));
 const olderKastariFather='I_LAA_LUCAS_HENRIKSSON_KASTARI_17740203', olderKastariMother='I_LAA_ELISABET_JORANSDOTTER_KALAPUDAS_17770723', olderKastariOrigin='F_LAA_LUCAS_KASTARI_ELISABET_KALAPUDAS';
 const earlierHouseholds=[{"child": "I_LAA_LUCAS_HENRIKSSON_KASTARI_17740203", "h": "I_LAA_HENRIK_LUCASSON_KASTARI_1737", "w": "I_LAA_MARIA_JOHANSDOTTER_KALAPUDAS_1737", "f": "F_LAA_HENRIK_KASTARI_MARIA_KALAPUDAS", "hy": "9 AUG 1737", "wy": "1 APR 1737", "birth": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulainen/syntyneet-vihityt-kuolleet_1764-1793_ik341/57.htm", "house": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulainen/rippikirja_1783-1789_mko17-22/15.htm"}, {"child": "I_LAA_ELISABET_JORANSDOTTER_KALAPUDAS_17770723", "h": "I_LAA_JORAN_JORANSSON_KALAPUDAS_1729", "w": "I_LAA_MARGARETA_SIMONSDOTTER_WAICKO_1739", "f": "F_LAA_JORAN_KALAPUDAS_MARGARETA_WAICKO", "hy": "1729", "wy": "1739", "birth": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulainen/syntyneet-vihityt-kuolleet_1764-1793_ik341/78.htm", "house": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1781-1787_ik335/64.htm"}];
 const kalapudasSistersFamily='F_LAA_JOHAN_KALAPUDAS_MARIA_JORANSDOTTER', kalapudasSistersFather='I_LAA_JOHAN_KNUTSSON_KALAPUDAS_1699', kalapudasSistersMother='I_LAA_MARIA_JORANSDOTTER_KALAPUDAS_1710';
@@ -40,9 +41,9 @@ const uniqueSorted=xs=>[...new Set(xs)].sort();
 const earlierKastariOrigin='F_LAA_LUCAS_KASTARI_SUSANNA_SIGFRIDSDOTTER', earlierKastariFather='I_LAA_LUCAS_KASTARI_HENRIK_FATHER', earlierKastariMother='I_LAA_SUSANNA_SIGFRIDSDOTTER_KASTARI_1693';
 const niemiOrigin='F_LAA_MATTS_MERILAINEN_KAISA_HUMALALAMPI', niemiFather='I_LAA_MATTS_ERIKSSON_MERILAINEN_1834', niemiMother='I_LAA_KAISA_ABRAHAMSDOTTER_HUMALALAMPI_1834', niemiTwin='I_LAA_ISMAEL_MATTSSON_MERILAINEN_18620427', niemiReassigned=['I352467708202','I352467708201'];
 const elsaPajari='I40538616275', parikkalaMaria='I_LAA_MARIA_MATILDA_PAJARI_18661028';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,parikkalaMaria,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,parikkalaMaria,herralaFather,herralaMother,earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()]));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
-assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
+assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,herralaFamily,earlierHouseholds.map(x=>x.f))),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
 const replaceChild=(children,oldId,newId)=>children.flatMap(id=>id===oldId?(newId?[newId]:[]):[id]);
@@ -485,3 +486,16 @@ for(const id of ['I352093461907','I40538615166','I352094453641','I352094453642']
 for(const id of ['F715','F718','F934']) {
  assert.deepEqual(after.families.get(id).rawLines,before.families.get(id).rawLines.filter(l=>id!=='F718'||l!=='1 CHIL @I352330952184@'));
 }
+
+assert.deepEqual(shape(after.families.get(herralaFamily)),shape({husb:herralaFather,wife:herralaMother,children:[kastariMother]}));
+const mariaHerrala=after.individuals.get(kastariMother);
+assert.equal(primaryFamilyOfOrigin(mariaHerrala),herralaFamily);
+assert.equal(mariaHerrala.birth.date,'23 AUG 1818');
+assert.ok(mariaHerrala.fams.includes(kastariOrigin));
+assert.ok(mariaHerrala.rawLines.some(l=>l.includes('Herranen farm no. 13')&&l.includes('/202.htm')));
+assert.equal(after.individuals.get(herralaFather).birth.date,'29 JAN 1794');
+assert.equal(after.individuals.get(herralaMother).birth.date,'8 OCT 1790');
+assert.equal(after.individuals.get('I_LAA_MATTHIAS_LUKAS_KASTARI_1844').death.date,'25 SEP 1845');
+const gustaf1871=after.individuals.get('I_LAA_GUSTAF_LUKAS_KASTARI_1860');
+assert.equal(gustaf1871.death.date,'13 FEB 1871');
+assert.ok(gustaf1871.rawLines.join('\n').includes('1 BURI\n2 DATE 26 FEB 1871'));

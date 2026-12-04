@@ -497,6 +497,12 @@ assert.ok(mariaHerrala.rawLines.some(l=>l.includes('Herranen farm no. 13')&&l.in
 assert.equal(after.individuals.get(herralaFather).birth.date,'29 JAN 1794');
 assert.equal(after.individuals.get(herralaMother).birth.date,'8 OCT 1790');
 assert.equal(after.individuals.get('I_LAA_MATTHIAS_LUKAS_KASTARI_1844').death.date,'25 SEP 1845');
+const deceasedLukas=after.individuals.get(kastariFather);
+assert.equal(deceasedLukas.death.date,'29 JAN 1866');
+assert.equal(deceasedLukas.death.place,'Oulainen, Finland');
+assert.ok(deceasedLukas.rawLines.join('\n').includes('1 BURI\n2 DATE 11 MAR 1866'));
+assert.ok(deceasedLukas.citations.some(c=>c.context==='deat'&&c.page.includes('kuolleet_1863-1879_mko720/5.htm')));
+assert.ok(deceasedLukas.citations.some(c=>c.context==='buri'&&c.sourceId==='S_LAA_OULAINEN_DEATHS_1863_1879'));
 const gustaf1871=after.individuals.get('I_LAA_GUSTAF_LUKAS_KASTARI_1860');
 assert.equal(gustaf1871.death.date,'13 FEB 1871');
 assert.ok(gustaf1871.rawLines.join('\n').includes('1 BURI\n2 DATE 26 FEB 1871'));

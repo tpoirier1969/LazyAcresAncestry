@@ -405,3 +405,19 @@ assert.ok(mary1950.rawLines.some(l=>l.includes('Mrs. Heikki Kauppila of Republic
 assert.ok(mary1950.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_AUTTAJA_19500504_MARY_KAUPPILA'));
 assert.ok(after.individuals.get('I40538615583').citations.some(c=>c.context==='deat'&&c.page.includes('1888112201:0379/')));
 assert.ok(mary1950.citations.some(c=>c.context==='deat'&&c.sourceId==='S_LAA_AUTTAJA_19500427_MARY_KAUPPILA'));
+
+const einoM=after.individuals.get('I352175334228');
+assert.equal(einoM.death.date,'3 Jan 1913');
+assert.equal(einoM.rawLines.filter(l=>l==='1 DEAT').length,1);
+assert.ok(einoM.citations.some(c=>c.context==='deat'&&c.apids.includes('1,1561::1612577')));
+assert.ok(einoM.citations.some(c=>c.context==='deat'&&c.apids.includes('1,60872::3591957')));
+for (const id of ['I352175334228','I40538615805','I40538615814']) {
+ const x=after.individuals.get(id), prev=before.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(x),'F75');
+ assert.deepEqual(x.birth,prev.birth);
+ assert.deepEqual(x.fams,prev.fams);
+ assert.deepEqual(x.rawLines.filter(l=>l.startsWith('1 OBJE')),prev.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ assert.ok(x.rawLines.join('\n').includes('1 BURI\n2 PLAC Ishpeming Cemetery'));
+ assert.ok(x.citations.some(c=>c.context==='buri'&&c.sourceId==='S_LAA_ISHPEMING_CEMETERY_2025'&&c.page.includes('36-52')));
+}
+assert.deepEqual(after.families.get('F75').rawLines,before.families.get('F75').rawLines);

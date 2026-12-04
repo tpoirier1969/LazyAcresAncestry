@@ -6,13 +6,13 @@ const atlas = await readFile(new URL('../assets/atlas-base.svg', import.meta.url
 
 assert.match(
   atlas,
-  /<image\b[^>]*href=["']data:image\/jpeg;base64,/i,
-  'the bundled rendered atlas wrapper must contain the expected embedded JPEG artwork',
+  /<path id="landmasses"/,
+  'the bundled atlas must contain real vector artwork, not an empty SVG wrapper',
 );
 assert.match(
   source,
-  /embeddedRasterSource\(svgText\)/,
-  'the renderer must extract the embedded raster artwork instead of relying on WebGL to rasterize the SVG wrapper',
+  /vec4\(max\(source\.rgb \* sphereShade, vec3\(\$\{ATLAS_MIN_CHANNEL\}\.0 \/ 255\.0\)\)/,
+  'the WebGL surface enforces the brightness floor after all shading',
 );
 assert.match(
   source,

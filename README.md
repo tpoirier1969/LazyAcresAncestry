@@ -43,23 +43,21 @@ The large-tree renderer includes several scale controls exposed by the 1,645-per
 - Relationship polylines get a coarse visibility pass before high-resolution spherical sampling.
 - During camera motion, relationship lines remain visible but switch to the cheaper moving sample density and omit expensive shadows. Very small plaques may still be culled while moving.
 - Relationship lines remain present at wide overview distances rather than disappearing behind a hard zoom threshold.
-- The 8192 × 4096 rendered atlas is uploaded once. The shader relief slot uses a tiny neutral texture instead of decoding and uploading the same 8K artwork twice.
+- The 4096 × 2048 antique-style atlas is uploaded once within the device’s texture limit. A smaller software-rendered globe preserves the background when WebGL is unavailable.
 
 These controls improve renderer scaling rather than reducing genealogy scope to conceal performance problems.
 
 ## Rendered antique atlas
 
-The canonical globe background is a **rendered antique map** rather than the coded fictional landmass drawing from v0.4.20.
+The canonical globe background is an **antique-style physical map** rather than the coded fictional landmass drawing from v0.4.20.
 
-- `assets/atlas-base.svg` keeps the 8192 × 4096 texture contract but embeds the rendered antique artwork as the map image.
-- The current artwork is deliberately pale and low contrast so the map recedes behind plaques and genealogy lines.
-- `assets/atlas-relief-neutral.svg` is a tiny neutral shader input; it prevents the rendered 8K atlas from being loaded into GPU memory twice.
-- The prior coded fictional atlas is preserved separately as `assets/atlas-base-coded-fallback.svg`.
-- The older neutral parchment/graticule treatment remains preserved as `assets/atlas-base-fallback.svg`.
-- Real Earth relief and regional WMS overlays remain disabled so the rendered antique treatment is not interrupted by sharp modern imagery.
-- `src/atlas-map.js` owns the canonical atlas choice and fallback metadata.
+- `assets/atlas-base.svg` bundles Natural Earth land and lake outlines in an equirectangular vector image, with pale parchment and blue-green water. Source and rights are in `assets/GEOGRAPHIC-WORLD-SOURCE.txt`.
+- Thin coastlines, no political borders, and a faint coordinate grid leave names and relationship lines visually prominent. WebGL and Canvas 2D both enforce a brightness floor after sphere shading.
+- The older fictional artwork stays archived as `assets/atlas-base-coded-fallback.svg`. If the geographic illustration cannot load, the renderer uses the neutral parchment at `assets/atlas-base-fallback.svg`, not fictional geography.
+- Real Earth relief and regional WMS overlays remain disabled so the background avoids sharp modern imagery.
+- `src/atlas-map.js` owns atlas selection, provenance, and the brightness floor.
 
-The current rendered artwork is a working visual direction, not a claim of geographic precision.
+The atlas is decorative physical geography, not a historic political map or evidence of ancestral locations.
 
 ## Globe renderer
 

@@ -1,7 +1,8 @@
 import {
-  ATLAS_CODED_FALLBACK_TEXTURE_URL,
   ATLAS_FALLBACK_TEXTURE_URL,
   ATLAS_HOME_ANCHOR,
+  ATLAS_LIMB_LIGHT,
+  ATLAS_MIN_CHANNEL,
   ATLAS_TEXTURE_URL,
 } from './atlas-map.js';
 
@@ -182,12 +183,12 @@ export class GlobeWebGLRenderer {
   }
 
   async loadTexture() {
-    const urls = [...new Set([this.textureUrl, ATLAS_CODED_FALLBACK_TEXTURE_URL, ATLAS_FALLBACK_TEXTURE_URL])];
+    const urls = [...new Set([this.textureUrl, ATLAS_FALLBACK_TEXTURE_URL])];
     let lastError = null;
 
     for (const url of urls) {
       try {
-        const source = await textureImageSource(url, url === ATLAS_TEXTURE_URL || url === this.textureUrl);
+        const source = await textureImageSource(url, url !== ATLAS_TEXTURE_URL && url !== ATLAS_FALLBACK_TEXTURE_URL);
         const image = await loadImage(source);
         // Retain the best decoded image if WebGL is unavailable, lost, or
         // rejects an upload. Software rendering uses the same atlas artwork.
@@ -344,7 +345,7 @@ function scaledTextureSource(image, maximum, forceCanvas = false) {
 // resolution independent of the display pixel ratio.
 class CanvasAtlas {
   constructor(image) {
-    const texture = scaledTextureSource(image, 1024, true);
+    const texture = scaledTextureSource(image, 2048, true);
     this.source = texture.getContext('2d').getImageData(0, 0, texture.width, texture.height);
     this.frame = document.createElement('canvas');
     this.context = this.frame.getContext('2d');
@@ -404,13 +405,28 @@ class CanvasAtlas {
           const u = Math.atan2(atlasX, -atlasZ) / (2 * Math.PI) + 0.5;
           const v = 0.5 - Math.asin(clamp(atlasY, -1, 1)) / Math.PI;
           const i = (row * width + col) * 4;
-          const j = ((Math.min(textureHeight - 1, Math.floor(v * textureHeight)) * textureWidth)
-            + Math.floor(u * textureWidth) % textureWidth) * 4;
-          const shade = 0.90 + 0.10 * Math.pow(clamp(-nz, 0, 1), 0.45);
-          data[i] = source[j] * shade;
-          data[i + 1] = source[j + 1] * shade;
-          data[i + 2] = source[j + 2] * shade;
-          data[i + 3] = source[j + 3];
+          // Bilinear sampling, including longitude wrap, prevents a visibly
+          // blocky coastline when the software globe zooms into a region.
+          const texX = u * textureWidth - 0.5;
+          const texY = clamp(v * textureHeight - 0.5, 0, textureHeight - 1);
+          const floorX = Math.floor(texX);
+          const top = Math.floor(texY);
+          const bottom = Math.min(top + 1, textureHeight - 1);
+          const left = (floorX + textureWidth) % textureWidth;
+          const right = (floorX + 1) % textureWidth;
+          const fx = texX - floorX;
+          const fy = texY - top;
+          const j00 = (top * textureWidth + left) * 4;
+          const j10 = (top * textureWidth + right) * 4;
+          const j01 = (bottom * textureWidth + left) * 4;
+          const j11 = (bottom * textureWidth + right) * 4;
+          const shade = ATLAS_LIMB_LIGHT + (1 - ATLAS_LIMB_LIGHT) * Math.pow(clamp(-nz, 0, 1), 0.45);
+          for (let channel = 0; channel < 4; channel += 1) {
+            const upper = source[j00 + channel] * (1 - fx) + source[j10 + channel] * fx;
+            const lower = source[j01 + channel] * (1 - fx) + source[j11 + channel] * fx;
+            const value = upper * (1 - fy) + lower * fy;
+            data[i + channel] = channel < 3 ? Math.max(ATLAS_MIN_CHANNEL, value * shade) : value;
+          }
         }
       }
       this.context.putImageData(this.pixels, 0, 0);
@@ -589,7 +605,7 @@ varying vec3 vNormal;
 void main() {
   vec4 source = texture2D(uAtlas, vUv);
   float facing = clamp(-vNormal.z, 0.0, 1.0);
-  float sphereShade = 0.90 + 0.10 * pow(facing, 0.45);
-  gl_FragColor = vec4(clamp(source.rgb * sphereShade, 0.0, 1.0), source.a);
+  float sphereShade = ${ATLAS_LIMB_LIGHT} + (1.0 - ${ATLAS_LIMB_LIGHT}) * pow(facing, 0.45);
+  gl_FragColor = vec4(max(source.rgb * sphereShade, vec3(${ATLAS_MIN_CHANNEL}.0 / 255.0)), source.a);
 }
 `;

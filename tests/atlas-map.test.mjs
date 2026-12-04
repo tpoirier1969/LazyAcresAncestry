@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import {
   ATLAS_CODED_FALLBACK_TEXTURE_URL,
   ATLAS_DETAIL_CREDIT,
@@ -7,6 +8,8 @@ import {
   ATLAS_DETAIL_SOURCE_PAGE,
   ATLAS_FALLBACK_TEXTURE_URL,
   ATLAS_HOME_ANCHOR,
+  ATLAS_LIMB_LIGHT,
+  ATLAS_MIN_CHANNEL,
   ATLAS_RELIEF_TEXTURE_FALLBACK_URL,
   ATLAS_RELIEF_TEXTURE_URL,
   ATLAS_TEXTURE_CREDIT,
@@ -33,9 +36,15 @@ assert.equal(quantizeAtlasDetailCenter(ATLAS_HOME_ANCHOR, atlasDetailLevel(7)), 
 assert.equal(atlasDetailBounds(ATLAS_HOME_ANCHOR, atlasDetailLevel(7)), null);
 
 const localAtlas = fs.readFileSync(new URL(`../${ATLAS_TEXTURE_URL}`, import.meta.url), 'utf8');
-assert.match(localAtlas, /^<svg[^>]*width="8192"[^>]*height="4096"/i, 'rendered atlas must keep the large 8192×4096 texture contract');
-assert.match(localAtlas, /data:image\/jpeg;base64,/i, 'canonical atlas must contain the rendered raster artwork rather than regenerated geometric land paths');
-assert.doesNotMatch(localAtlas, /fill="url\(#land\)"/, 'canonical rendered atlas must not silently fall back to the coded v0.4.20 landmass generator');
+assert.match(localAtlas, /^<svg[^>]*width="4096"[^>]*height="2048"/i, 'the atlas fits a 4K GPU without loading a redundant 8K texture');
+assert.match(localAtlas, /Natural Earth 1:50m/);
+assert.match(localAtlas, /id="landmasses"/);
+assert.match(localAtlas, /id="lakes"/);
+assert.doesNotMatch(localAtlas, /<image\b/, 'the atlas is valid vector art rather than a potentially blank image wrapper');
+assert.equal(createHash('sha1').update(localAtlas).digest('hex'), ATLAS_TEXTURE_SHA1);
+assert.ok(localAtlas.length < 600000, 'keep the canonical vector atlas small enough for phone loading');
+assert.ok(ATLAS_MIN_CHANNEL * 0.92 >= 128, 'even a pure black 8% page vignette must not darken map pixels beyond 50% black');
+assert.ok(ATLAS_LIMB_LIGHT >= 0.95, 'limb shading must remain subdued');
 
 const neutralRelief = fs.readFileSync(new URL(`../${ATLAS_RELIEF_TEXTURE_URL}`, import.meta.url), 'utf8');
 assert.match(neutralRelief, /^<svg[^>]*width="2"[^>]*height="2"/i, 'neutral relief must remain tiny instead of duplicating the 8K atlas in GPU memory');
@@ -51,9 +60,8 @@ assert.match(fallbackAtlas, /^<svg[^>]*width="2048"[^>]*height="1024"/i, 'neutra
 
 assert.equal(ATLAS_DETAIL_SOURCE_PAGE, '', 'bundled atlas mode must not claim a live NASA regional source');
 assert.match(ATLAS_DETAIL_CREDIT, /disabled for bundled antique atlas mode/i, 'disabled modern regional detail must be documented truthfully');
-assert.equal(ATLAS_TEXTURE_SOURCE_PAGE, '', 'bundled rendered atlas does not depend on a live source page');
-assert.match(ATLAS_TEXTURE_CREDIT, /rendered antique atlas/i, 'atlas provenance must identify it as rendered artwork');
-assert.equal(ATLAS_TEXTURE_SHA1, 'bundled-rendered-atlas-v1');
+assert.equal(ATLAS_TEXTURE_SOURCE_PAGE, 'https://www.naturalearthdata.com/');
+assert.match(ATLAS_TEXTURE_CREDIT, /public-domain Natural Earth/);
 assert.equal(ATLAS_HOME_ANCHOR.label, 'Central Upper Peninsula home orientation');
 assert.ok(Number.isFinite(ATLAS_HOME_ANCHOR.latitude) && Math.abs(ATLAS_HOME_ANCHOR.latitude) <= 90);
 assert.ok(Number.isFinite(ATLAS_HOME_ANCHOR.longitude) && Math.abs(ATLAS_HOME_ANCHOR.longitude) <= 180);

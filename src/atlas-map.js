@@ -1,17 +1,20 @@
-// Canonical rendered antique atlas used by the genealogy globe. The current
-// artwork is a deliberately low-contrast raster treatment wrapped in an
-// 8192x4096 SVG canvas so the renderer keeps the same texture contract while we
-// evaluate the art direction. The previously coded fictional map is preserved
-// separately rather than being overwritten as a hidden repair layer.
+// A physically accurate but deliberately screened atlas foundation. Coastlines
+// and lakes are decorative here; Places owns the actual genealogy locations.
 export const ATLAS_TEXTURE_URL = 'assets/atlas-base.svg';
-export const ATLAS_TEXTURE_SOURCE_PAGE = '';
-export const ATLAS_TEXTURE_CREDIT = 'Bundled rendered antique atlas, screened as a low-contrast genealogy background';
-export const ATLAS_TEXTURE_SHA1 = 'bundled-rendered-atlas-v1';
+export const ATLAS_TEXTURE_SOURCE_PAGE = 'https://www.naturalearthdata.com/';
+export const ATLAS_TEXTURE_CREDIT = 'Parchment-style atlas based on public-domain Natural Earth 1:50m land and lakes';
+export const ATLAS_TEXTURE_SHA1 = '124306a28a10e0543042a17b06352de0aa10799c';
+
+// Clamp artwork RGB after sphere shading in both renderers. The extra margin
+// over 50% black also allows the page's 8% vignette without crossing 50%.
+export const ATLAS_MIN_CHANNEL = 148;
+export const ATLAS_LIMB_LIGHT = 0.96;
 
 export const ATLAS_FALLBACK_TEXTURE_URL = 'assets/atlas-base-fallback.svg';
+// Preserved historical artwork only; never display stylized continents as geography.
 export const ATLAS_CODED_FALLBACK_TEXTURE_URL = 'assets/atlas-base-coded-fallback.svg';
 // The illustrated atlas is already the complete visual treatment. Do not decode
-// and upload the same 8192x4096 image a second time as a relief texture; a tiny
+// and upload the same 4096x2048 image a second time as a relief texture; a tiny
 // neutral luminance texture keeps the shader contract without doubling atlas
 // memory or startup work.
 export const ATLAS_RELIEF_TEXTURE_URL = 'assets/atlas-relief-neutral.svg';

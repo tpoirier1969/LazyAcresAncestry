@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { ATLAS_CODED_FALLBACK_TEXTURE_URL, ATLAS_HOME_ANCHOR, ATLAS_TEXTURE_URL } from '../src/atlas-map.js';
+import { ATLAS_FALLBACK_TEXTURE_URL, ATLAS_HOME_ANCHOR, ATLAS_MIN_CHANNEL } from '../src/atlas-map.js';
 import {
   ATLAS_FLIP_Y,
   GlobeWebGLRenderer,
@@ -75,7 +75,7 @@ console.log('WebGL atlas inverse geography, orientation, and global mesh remain 
 const madeImage = [];
 const colorBands = new Uint8ClampedArray(8 * 4 * 4);
 for (let i = 0; i < 8 * 4; i += 1) {
-  colorBands.set(i % 2 ? [230, 181, 96, 255] : [155, 206, 199, 255], i * 4);
+  colorBands.set(i % 2 ? [230, 181, 96, 255] : [45, 206, 199, 255], i * 4);
 }
 let softwareFrame;
 const originalFetch = globalThis.fetch;
@@ -108,9 +108,9 @@ try {
     const result = new GlobeWebGLRenderer({
       getContext: () => null,
       addEventListener() {},
-    }, ATLAS_TEXTURE_URL, () => resolve(result));
+    }, 'fixtures/legacy-atlas.svg', () => resolve(result));
   });
-  assert.deepEqual(madeImage, ['data:image/jpeg;base64,broken', ATLAS_CODED_FALLBACK_TEXTURE_URL]);
+  assert.deepEqual(madeImage, ['data:image/jpeg;base64,broken', ATLAS_FALLBACK_TEXTURE_URL]);
   assert.equal(renderer.available, false);
   let composite = 0;
   const destination = { canvas: { width: 120, height: 200 }, drawImage: () => { composite += 1; } };
@@ -118,7 +118,10 @@ try {
   assert.ok(renderer.render(camera, 0, 0, 50, destination));
   const sampled = [...softwareFrame].filter((_, i) => i % 4 === 0);
   assert.ok(sampled.some(red => red > 200), 'software atlas must paint land, not just a solid sphere');
-  assert.ok(sampled.some(red => red > 100 && red < 160), 'software atlas must paint sea, not just a solid sphere');
+  assert.ok(sampled.some(red => red === ATLAS_MIN_CHANNEL), 'software atlas must enforce the floor even for dark source art');
+  for (let offset = 0; offset < softwareFrame.length; offset += 4) {
+    if (softwareFrame[offset + 3] === 255) assert.ok(softwareFrame.slice(offset, offset + 3).every(channel => channel >= ATLAS_MIN_CHANNEL));
+  }
   assert.equal(softwareFrame[3], 0, 'space outside the globe remains transparent');
   assert.ok(renderer.render(camera, 0.8, 0.1, 50, destination));
   assert.notDeepEqual([...softwareFrame].filter((_, i) => i % 4 === 0), sampled, 'map rotates with the interactive tree');

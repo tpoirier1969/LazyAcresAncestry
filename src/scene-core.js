@@ -56,6 +56,9 @@ export const FAMILY_TRUNK_SHIFT_MAX = PLAQUE.width * 0.62;
 const FAMILY_PARENT_CLEARANCE = PLAQUE.height * 0.72;
 const FAMILY_ROUTE_OVERLAP_MARGIN = PLAQUE.width * 0.12;
 const FAMILY_CROSSING_MARGIN = PLAQUE.width * 0.14;
+const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.84;
+const FAMILY_OVERPASS_STEP = PLAQUE.height * 0.35;
+const FAMILY_ROUTE_EPSILON = 1e-5;
 const FAMILY_CONFLICT_BOUNDS_PADDING = Math.max(
   FAMILY_PARALLEL_GAP,
   FAMILY_VERTICAL_CLEARANCE,
@@ -122,7 +125,7 @@ export function familyStemRange(generationSpan) {
 }
 
 export function shouldSnapSingleChildRoute(route) {
-  if (route.children?.length !== 1 || route.parentPoints?.length < 2) return false;
+  if (route.children?.length !== 1 || route.parentPoints?.length < 2 || route.parentBarLane) return false;
   const child = route.children[0].point;
   if (!child) return false;
   if (Math.abs(child.x - route.source.x) > FAMILY_SINGLE_CHILD_SNAP_MAX) return false;
@@ -207,6 +210,30 @@ export function planFamilyRoutes(familyGroups, pointForId) {
     });
   });
 
+  // Draw the shortest (typically adjacent) couple at plaque level. When
+  // two documented couples overlap on that row, route the enclosing pair
+  // below their own plaques instead of implying that all four are partners.
+  const coupleLanes = [];
+  for (const route of [...candidates].sort((a, b) =>
+    (a.parentMaxX - a.parentMinX) - (b.parentMaxX - b.parentMinX)
+    || String(a.familyId).localeCompare(String(b.familyId)))) {
+    if (route.parentPoints.length < 2) continue;
+    const occupied = new Set(coupleLanes
+      .filter(other => Math.abs(other.source.y - route.source.y) < FAMILY_ROUTE_EPSILON
+        && !other.parents.some(id => route.parents.includes(id))
+        && (Math.abs(other.parentMinX - route.parentMinX) > FAMILY_ROUTE_EPSILON || Math.abs(other.parentMaxX - route.parentMaxX) > FAMILY_ROUTE_EPSILON)
+        && intervalOverlapLength(other.parentMinX, other.parentMaxX, route.parentMinX, route.parentMaxX) > FAMILY_ROUTE_EPSILON)
+      .map(other => other.parentBarLane));
+    let lane = 0;
+    while (occupied.has(lane)) lane += 1;
+    route.parentBarLane = lane;
+    route.parentBarY = route.source.y - route.direction * (
+      lane ? Math.min(FAMILY_OVERPASS_CLEARANCE + (lane - 1) * FAMILY_OVERPASS_STEP, route.generationSpan * .48) : 0
+    );
+    if (lane) route.stemRange = familyStemRange(Math.abs(route.parentBarY - route.childAnchorY));
+    coupleLanes.push(route);
+  }
+
   candidates.sort((a, b) => (
     a.childAnchorY - b.childAnchorY
     || (Number(a.lane) || 0) - (Number(b.lane) || 0)
@@ -265,6 +292,7 @@ export function planFamilyRoutes(familyGroups, pointForId) {
     }
   }
 
+  markFamilyCrossings(planned);
   return planned;
 }
 
@@ -749,46 +777,17 @@ export class GlobeScene {
   drawFamilyRoute(route, camera) {
     const metrics = relationshipLineMetrics(camera.centerZ - RADIUS);
     const moving = Boolean(this.drag || this.motionFrame || this.focusFrame);
-    const parts = [];
-    if (route.parentPoints.length >= 2) {
-      parts.push({
-        points: [[route.parentMinX, route.source.y], [route.parentMaxX, route.source.y]],
-        color: RELATIONSHIP_COLORS.couple,
-        width: metrics.primary,
-      });
-    }
-
-    if (route.directSingleChild) {
-      const child = route.children[0].point;
-      parts.push({
-        points: [[child.x, route.source.y], [child.x, child.y]],
-        color: RELATIONSHIP_COLORS.descent,
-        width: metrics.primary,
-      });
-    } else {
-      parts.push(
-        {
-          points: [[route.source.x, route.source.y], [route.source.x, route.railY]],
-          color: RELATIONSHIP_COLORS.descent,
-          width: metrics.primary,
-        },
-        {
-          points: [[route.minX, route.railY], [route.maxX, route.railY]],
-          color: RELATIONSHIP_COLORS.rail,
-          width: metrics.primary,
-        },
-        ...route.children.map(({ point }) => ({
-          points: [[point.x, route.railY], [point.x, point.y]],
-          color: RELATIONSHIP_COLORS.descent,
-          width: metrics.primary,
-        })),
-      );
-    }
-
-    const sampledParts = parts.map(part => ({
-      ...part,
-      sampled: this.sampleSurfacePolyline(part.points, camera, moving),
-    })).filter(part => part.sampled.length);
+    const sampledParts = familyRouteParts(route).flatMap(part => {
+      const crossings = route.crossings?.[part.key] || [];
+      const width = metrics.primary;
+      return this.splitUnjoinedCrossings(part.points, crossings, camera, width)
+        .map(points => ({
+          sampled: this.sampleSurfacePolyline(points, camera, moving),
+          color: RELATIONSHIP_COLORS[part.color],
+          width,
+        }))
+        .filter(part => part.sampled.length);
+    });
     const emphasized = this.relationshipPath && route.children.some(child =>
       route.parents.some(parentId =>
         this.relationshipPath.highlightedParentChild.has(parentId + '>' + child.id)));
@@ -813,6 +812,30 @@ export class GlobeScene {
       moving,
       { shadow: true },
     ));
+  }
+
+  splitUnjoinedCrossings(points, crossings, camera, width) {
+    if (!crossings.length) return [points];
+    const [[from,y],[to]] = points;
+    const left = Math.min(from,to), right = Math.max(from,to);
+    const project = x => projectSpherePoint(
+      rotatePoint(tangentPoint(x, y, RADIUS), this.yaw, this.pitch),
+      camera, RADIUS + 0.012,
+    );
+    const result = [];
+    let start = left;
+    for (const x of crossings) {
+      const a = project(x), b = project(x + .05);
+      const scale = a && b ? Math.hypot(a.x-b.x,a.y-b.y) / .05 : 0;
+      if (scale < .01) continue;
+      // Keep breaks readable at both phone and desktop zoom levels while
+      // preserving short segment ends and true parent/child junctions.
+      const halfGap = Math.min((width + 2.0) / scale, .6, (x-left)*.45, (right-x)*.45);
+      if (x - halfGap > start) result.push([[start,y],[x-halfGap,y]]);
+      start = Math.max(start, x + halfGap);
+    }
+    if (start < right) result.push([[start,y],[right,y]]);
+    return result;
   }
 
   drawAncestryStub(id, camera) {
@@ -1223,21 +1246,31 @@ export function buildRelationshipGroups(relationships, knownIds = null, people =
     return familyMap.get(key);
   };
 
-  spouseLinks.forEach(link => {
-    const family = ensureFamily(link.familyId);
-    if (!family) return;
-    family.parents.add(link.from);
-    family.parents.add(link.to);
-  });
-  parentLinks.forEach(link => {
-    const family = ensureFamily(link.familyId);
-    if (!family) return;
-    family.parents.add(link.from);
-    family.children.add(link.to);
-  });
+  const familyParentsByChild = new Map();
+  for (const link of parentLinks) {
+    if (!link.familyId) continue;
+    if (!familyParentsByChild.has(link.familyId)) familyParentsByChild.set(link.familyId, new Map());
+    const perChild = familyParentsByChild.get(link.familyId);
+    if (!perChild.has(link.to)) perChild.set(link.to, new Set());
+    perChild.get(link.to).add(link.from);
+  }
+  // A spouse link alone is not evidence of parenting a particular child.
+  // Group children only when the visible parent edges actually agree.
+  for (const [familyId, children] of familyParentsByChild) {
+    const byParents = new Map();
+    for (const [id, parents] of children) {
+      const key = [...parents].sort().join('|');
+      if (!byParents.has(key)) byParents.set(key, {parents, children: []});
+      byParents.get(key).children.push(id);
+    }
+    for (const [key, group] of byParents) {
+      const family = ensureFamily(byParents.size === 1 ? familyId : `${familyId}:${key}`);
+      family.parents = group.parents;
+      family.children = new Set(group.children);
+    }
+  }
 
   const familyGroups = [...familyMap.values()]
-    .filter(group => group.parents.size && group.children.size)
     .map(group => ({
       familyId: group.familyId,
       parents: [...group.parents].sort(),
@@ -1308,7 +1341,7 @@ function familyStemCandidates(range) {
 }
 
 function familySourceCandidates(route) {
-  if (route.parentPoints?.length < 2 || route.children?.length <= 1) return [route.source.x];
+  if (route.parentPoints?.length < 2 || (route.children?.length <= 1 && !route.parentBarLane)) return [route.source.x];
   const midpoint = route.source.x;
   const halfSpan = Math.max(0, (route.parentMaxX - route.parentMinX) / 2);
   const maxShift = Math.min(FAMILY_TRUNK_SHIFT_MAX, halfSpan * 0.72);
@@ -1336,21 +1369,62 @@ function railYForStem(route, stemLength) {
   return route.childAnchorY + route.direction * stemLength;
 }
 
-function routeSegmentsForConflict(route) {
-  if (route.directSingleChild) {
-    const child = route.children?.[0]?.point;
-    if (!child) return [];
-    return [{ kind: 'vertical', x1: child.x, x2: child.x, y1: route.source.y, y2: child.y }];
+export function familyRouteParts(route) {
+  const parts = [];
+  const parentY = route.parentBarY ?? route.source.y;
+  if (route.parentPoints.length >= 2) {
+    parts.push({key: 'partners', color: 'couple', points: [[route.parentMinX,parentY], [route.parentMaxX,parentY]]});
+    if (route.parentBarLane) for (const [index, point] of route.parentPoints.entries()) {
+      parts.push({key: `partner:${index}`, color: 'couple', points: [[point.x,point.y],[point.x,parentY]]});
+    }
   }
-  const railY = route.railY;
-  const segments = [
-    { kind: 'horizontal', x1: route.minX, x2: route.maxX, y1: railY, y2: railY },
-    { kind: 'vertical', x1: route.source.x, x2: route.source.x, y1: route.source.y, y2: railY },
-  ];
-  route.children?.forEach(({ point }) => {
-    segments.push({ kind: 'vertical', x1: point.x, x2: point.x, y1: point.y, y2: railY });
-  });
-  return segments;
+  if (route.directSingleChild) {
+    const child = route.children[0].point;
+    parts.push({key: 'child:0', color: 'descent', points: [[child.x,parentY], [child.x,child.y]]});
+  } else {
+    parts.push(
+      {key: 'trunk', color: 'descent', points: [[route.source.x,parentY], [route.source.x,route.railY]]},
+      {key: 'rail', color: 'rail', points: [[route.minX,route.railY], [route.maxX,route.railY]]},
+    );
+    for (const [index, {point}] of route.children.entries()) {
+      parts.push({key: `child:${index}`, color: 'descent', points: [[point.x,route.railY], [point.x,point.y]]});
+    }
+  }
+  return parts;
+}
+
+function routeSegmentsForConflict(route) {
+  return familyRouteParts({
+    ...route,
+    parentPoints: route.parentPoints || [],
+    children: route.children || [],
+  }).filter(part => part.key !== 'partners' || route.parentBarLane)
+    .sort((a,b) => Number(b.key === 'rail') - Number(a.key === 'rail'))
+    .map(({key,points: [[x1,y1],[x2,y2]]}) => ({
+      key, kind: key === 'rail' || key === 'partners' ? 'horizontal' : 'vertical', x1, x2,
+      y1: !route.directSingleChild && key.startsWith('child:') ? y2 : y1,
+      y2: !route.directSingleChild && key.startsWith('child:') ? y1 : y2,
+    }));
+}
+
+function markFamilyCrossings(routes) {
+  const interiors = (value, a, b) => value > Math.min(a,b) + FAMILY_ROUTE_EPSILON && value < Math.max(a,b) - FAMILY_ROUTE_EPSILON;
+  for (const route of routes) {
+    route.crossings = {};
+    for (const other of routes) {
+      if (other === route || !routeBoundsOverlap(route.conflictBounds, other.conflictBounds)) continue;
+      for (const h of route.conflictSegments) {
+        if (h.kind !== 'horizontal') continue;
+        for (const v of other.conflictSegments) {
+          if (v.kind !== 'vertical' || !interiors(h.y1,v.y1,v.y2) || !interiors(v.x1,h.x1,h.x2)) continue;
+          (route.crossings[h.key] ||= []).push(v.x1);
+        }
+      }
+    }
+    for (const key of Object.keys(route.crossings)) {
+      route.crossings[key] = [...new Set(route.crossings[key])].sort((a,b)=>a-b);
+    }
+  }
 }
 
 function cacheRouteConflictGeometry(route) {
@@ -1408,7 +1482,7 @@ function drawSphereBase(ctx, camera, radius) {
   ctx.save();
   ctx.shadowColor = 'rgba(45,29,18,.42)';
   ctx.shadowBlur = 46;
-  ctx.fillStyle = '#dec48d';
+  ctx.fillStyle = '#eadcba';
   ctx.beginPath();
   ctx.arc(camera.cx, bounds.centerY, pr, 0, Math.PI * 2);
   ctx.fill();
@@ -1429,15 +1503,15 @@ function drawSphereShade(ctx, camera, radius) {
     pr,
   );
   g.addColorStop(0, 'rgba(255,244,207,.06)');
-  g.addColorStop(0.64, 'rgba(106,71,39,.015)');
-  g.addColorStop(0.86, 'rgba(78,49,28,.10)');
-  g.addColorStop(1, 'rgba(41,27,18,.34)');
+  g.addColorStop(0.64, 'rgba(116,107,88,.02)');
+  g.addColorStop(0.86, 'rgba(116,107,88,.035)');
+  g.addColorStop(1, 'rgba(116,107,88,.06)');
   ctx.save();
   ctx.fillStyle = g;
   ctx.beginPath();
   ctx.arc(camera.cx, centerY, pr, 0, Math.PI * 2);
   ctx.fill();
-  ctx.strokeStyle = 'rgba(248,224,166,.70)';
+  ctx.strokeStyle = 'rgba(248,234,202,.70)';
   ctx.lineWidth = 1.8;
   ctx.stroke();
   ctx.restore();

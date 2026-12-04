@@ -144,7 +144,7 @@ for(const [id,f] of before.families){
   case 'F587': expected.children=replaceChild(expected.children,rouvillePoirier,null); break;
   case 'F1617': expected.husb=saintNorbertPoirier; break;
   case 'F1673': expected.husb='I48588906722'; break;
-  case 'F715': expected.children=replaceChild(expected.children,johnBucco,null); break;
+  case 'F715': expected.children=replaceChild(replaceChild(expected.children,johnBucco,null),'I352094788860',null); break;
   case 'F2342': expected.children=expected.children.filter(child=>!['I48588906705','I48588906722'].includes(child)); break;
   case 'F2345': expected.children.push('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'); break;
   case 'F765': expected.wife=britaJusola; expected.children=expected.children.filter(id=>id!=='I40538615796'&&!mislinkedJoranssons.includes(id)); break;
@@ -575,7 +575,7 @@ for(const id of ['I352093461907','I40538615166','I352094453641','I352094453642']
 }
 for(const id of ['F715','F718','F934']) {
  assert.deepEqual(after.families.get(id).rawLines,before.families.get(id).rawLines.filter(l=>
-  (id!=='F718'||l!=='1 CHIL @I352330952184@') && (id!=='F715'||l!=='1 CHIL @'+johnBucco+'@')));
+  (id!=='F718'||l!=='1 CHIL @I352330952184@') && (id!=='F715'||(l!=='1 CHIL @'+johnBucco+'@'&&l!=='1 CHIL @I352094788860@'))));
 }
 
 assert.deepEqual(shape(after.families.get(herralaFamily)),shape({husb:herralaFather,wife:herralaMother,children:[kastariMother]}));
@@ -695,7 +695,7 @@ for(const id of mislinkedJoranssons) {
 
 const documentedJohn=after.individuals.get(johnBucco);
 assert.equal(primaryFamilyOfOrigin(documentedJohn),johnBuccoFamily);
-assert.deepEqual(shape(after.families.get(johnBuccoFamily)),shape({husb:luigiBuccoRosa,wife:anastasiaRosa,children:[johnBucco]}));
+assert.deepEqual(shape(after.families.get(johnBuccoFamily)),shape({husb:luigiBuccoRosa,wife:anastasiaRosa,children:['I352094788860',johnBucco]}));
 assert.deepEqual(documentedJohn.fams,before.individuals.get(johnBucco).fams);
 assert.deepEqual(documentedJohn.birth,before.individuals.get(johnBucco).birth);
 assert.deepEqual(documentedJohn.death,before.individuals.get(johnBucco).death);
@@ -703,7 +703,7 @@ assert.ok(documentedJohn.rawLines.some(l=>l.includes('2 February 1884')));
 assert.ok(documentedJohn.citations.some(c=>c.sourceId==='S_LAA_UDINE_MANIAGO_LEVA_1884_GIOVANNI_BUCCO'));
 assert.ok(documentedJohn.citations.some(c=>c.sourceId==='S_LAA_WV_DEATH_1953_JOHN_BUCCO'&&c.context==='deat'));
 assert.deepEqual(after.families.get('F1070').rawLines,before.families.get('F1070').rawLines);
-assert.equal(after.individuals.get('I352094788860').famc[0].familyId,'F715');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352094788860')),johnBuccoFamily);
 assert.deepEqual(documentedJohn.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(johnBucco).rawLines.filter(l=>l.startsWith('1 OBJE')));
 
 const louieBuccoId='I352094789063', louieBucco=after.individuals.get(louieBuccoId);
@@ -1055,3 +1055,16 @@ assert.ok(aroSamuel.citations.some(c=>c.context==='birt'&&c.page.endsWith('/45.h
 assert.equal(aroSeraphia.birth.date,'21 JUL 1820');
 assert.ok(aroSeraphia.rawLines.join('\n').includes('1 BAPM\n2 DATE 24 JUL 1820'));
 assert.ok(aroSeraphia.citations.some(c=>c.context==='birt'&&c.page.endsWith('/161.htm')));
+
+const oswoldBucco=after.individuals.get('I352094788860'), oldOswold=before.individuals.get(oswoldBucco.id);
+assert.equal(primaryFamilyOfOrigin(oswoldBucco),johnBuccoFamily);
+assert.deepEqual(oswoldBucco.fams,oldOswold.fams);
+assert.deepEqual(oswoldBucco.birth,oldOswold.birth);
+assert.deepEqual(oswoldBucco.death,oldOswold.death);
+assert.deepEqual(oswoldBucco.rawLines.filter(l=>l.startsWith('1 OBJE')),oldOswold.rawLines.filter(l=>l.startsWith('1 OBJE')));
+assert.ok(oswoldBucco.citations.some(c=>c.sourceId==='S_LAA_UDINE_MANIAGO_LEVA_1877_OSVALDO_BUCCO'&&c.context==='birt'&&c.page.endsWith('/198691')));
+assert.ok(louieBucco.citations.some(c=>c.sourceId==='S_LAA_US_CENSUS_1940_FLUSHING_BUCCO'&&c.page.endsWith('00145.jpg')));
+const pietroBucco=after.individuals.get('I352093458973');
+assert.equal(primaryFamilyOfOrigin(pietroBucco),'F715');
+assert.deepEqual(pietroBucco.death,before.individuals.get(pietroBucco.id).death);
+assert.ok(pietroBucco.citations.some(c=>c.sourceId==='S_LAA_NYC_DEATH_INDEX_1948_PETER_BUCCO'&&c.page.includes('7639')));

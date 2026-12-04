@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, FAMILY_VIEW_SPACING } from './layout-spacing.js';
+import { spreadFamilyLayout, revealedParentSlots, FAMILY_VIEW_SPACING } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -100,31 +100,66 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView();
   }
 
-  setVisibleFamily(people, relationships = [], restoreLayout = false) {
+  setVisibleFamily(people, relationships = [], restoreLayout = false, ancestorAnchorId = null) {
     this.clearHover();
     this.routeWorker?.terminate();
     this.routeWorker = null;
 
+    const previousVisibleIds = this.visibleIds;
     this.people = people;
     this.relationships = relationships;
     this.visibleIds = new Set(people.map(person => person.id));
     if (!this.homeId) this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
     const missing = people.filter(({id}) => !this.branchLayout.has(id)).map(({id}) => id);
-    const reflow = this.branchLayout.size === 0 || (!restoreLayout && needsBranchReflow(
+    const addsParentHousehold = ancestorAnchorId && missing.length > 0 && missing.length <= 2
+      && previousVisibleIds?.size + missing.length === this.visibleIds.size
+      && [...previousVisibleIds].every(id => this.visibleIds.has(id))
+      && missing.every(id => relationships.some(link => link.type === 'parent'
+        && link.from === id && link.to === ancestorAnchorId));
+    const reflow = this.branchLayout.size === 0 || (!restoreLayout && !addsParentHousehold && needsBranchReflow(
       this.packedBranchIds, this.visibleIds, id => this.surfaceXY(this.branchLayout.get(id)),
     ));
+    const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
+    let selectedRoutes = null;
     if (reflow || missing.length) {
       const base = layoutSample(people, this.radius, relationships);
-      const proposed = spreadFamilyLayout(base, people, relationships, this.radius, this.fullRelationships);
+      // Keep alternate route planning bounded and off the worker-size path.
+      let scoring;
+      if (reflow && !this.relationshipPath && people.length <= 350) {
+        const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
+        const plans = new WeakMap();
+        scoring = {
+          score(points) {
+            const routes = planFamilyRoutes(familyGroups, id => points.get(id), ancestorArrowIds);
+            plans.set(points, routes);
+            return routes.reduce((sum, route) => sum
+              + Object.values(route.crossings || {}).flat().length, 0);
+          },
+          select(points) { selectedRoutes = plans.get(points); },
+        };
+      }
+      const proposed = spreadFamilyLayout(base, people, relationships, this.radius,
+        this.fullRelationships, this.viewTargetId, scoring);
       if (reflow) {
         this.branchLayout = proposed;
         this.packedBranchIds = new Set(this.visibleIds);
       } else {
-        // Tiny changes use the nearest free slot, retaining the positions of
-        // surviving cards. Keep any previously used slots only until reflow.
-        const occupied = [...this.branchLayout.values()].map(point => this.surfaceXY(point));
+        // Tiny changes reuse saved slots. Choose a fresh slot only for newly
+        // visible plaques, fitting a newly revealed parent couple together.
+        const occupied = [...this.branchLayout].map(([id, point]) => ({
+          id, ...this.surfaceXY(point), locked: !this.packedBranchIds.has(id),
+        }));
         const minGap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+        const parentSlots = revealedParentSlots(ancestorAnchorId, new Set(missing), relationships,
+          id => this.surfaceXY(proposed.get(id)), id => this.surfaceXY(this.branchLayout.get(id)), occupied, this.fullRelationships);
+        for (const [id, point] of parentSlots) {
+          this.branchLayout.set(id, tangentPoint(point.x, point.y, this.radius));
+          const slot = occupied.find(existing => existing.id === id);
+          if (slot) Object.assign(slot, point);
+          else occupied.push({ id, ...point });
+        }
         for (const id of missing) {
+          if (parentSlots.has(id)) continue;
           const point = this.surfaceXY(proposed.get(id));
           if (!point) continue;
           const offsets = [];
@@ -173,7 +208,6 @@ export class GlobeScene extends CoreGlobeScene {
       ready: false,
     };
     this.relationshipPlan = basePlan;
-    const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
     this.requestDraw();
 
     if (people.length >= ROUTE_WORKER_THRESHOLD && typeof Worker === 'function') {
@@ -212,7 +246,7 @@ export class GlobeScene extends CoreGlobeScene {
       return;
     }
 
-    const familyRoutes = planFamilyRoutes(
+    const familyRoutes = selectedRoutes || planFamilyRoutes(
       familyGroups,
       id => this.surfaceXY(this.positions.get(id)),
       ancestorArrowIds,
@@ -621,7 +655,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.parentBranchFamilies = [];
       this.branchFamilies = [];
     }
-    this.setVisibleFamily(visiblePeople, visibleRelationships, restoreLayout);
+    this.setVisibleFamily(visiblePeople, visibleRelationships, restoreLayout, anchorId);
     this.restoreBranchViewport(savedViewport);
     this.lastDensityCount = null;
     this.updateTreeViewControls();

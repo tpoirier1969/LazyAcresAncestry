@@ -8,7 +8,7 @@ export const FAMILY_VIEW_SPACING = Object.freeze({
   EXTRA_BLOCK_GAP: 2.4,
 });
 
-export function spreadFamilyLayout(positions, people, relationships, radius, fullRelationships = relationships) {
+export function spreadFamilyLayout(positions, people, relationships, radius, fullRelationships = relationships, targetId, routeScoring) {
   if (!positions?.size || !people?.length) return positions;
 
   const planar = new Map();
@@ -29,6 +29,9 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
   const originFamily = buildOriginFamilyMap(relationships);
   const parentingFamilies = buildParentingFamilyMap(relationships);
   const childrenByFamily = buildChildrenByFamilyMap(relationships);
+  const lineagePairs = routeScoring ? buildLineagePairs(
+    targetId || people.find(p => p.role === 'root')?.id || people[0]?.id, relationships, spouseAdjacency
+  ) : [];
 
   // Lay out younger rows before their parents. A parent/couple block can then
   // center itself over its own recorded children instead of being packed into
@@ -56,7 +59,12 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
     prioritizeHomeSiblingOrder(components, byId, fullRelationships);
     const blocks = buildOriginBlocks(components);
     if (!blocks.length) return;
-    orderedBlocks.push(blocks.map(block=>({ids:block.components.flatMap(component=>component.members), pinned:block.components.some(component=>component.members.some(id=>Number.isFinite(byId.get(id)?.directAncestorDepth)||byId.get(id)?.role==='root'))})));
+    orderedBlocks.push(blocks.map(block => ({
+      ids: block.components.flatMap(component => component.members),
+      pinned: block.components.some(component => component.members.some(id => (
+        Number.isFinite(byId.get(id)?.directAncestorDepth) || byId.get(id)?.role === 'root'
+      ))),
+    })));
 
     const centers = packCenters(blocks, FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP);
     blocks.forEach((block, blockIndex) => {
@@ -83,10 +91,337 @@ export function spreadFamilyLayout(positions, people, relationships, radius, ful
 
   reduceFamilyBlockCrossings(planar, orderedBlocks, relationships);
   alignSingleChildHouseholds(planar, relationships, spouseAdjacency);
+  const selected = chooseCorridorLayout(planar, orderedBlocks, originFamily, lineagePairs, relationships, routeScoring);
 
   const out = new Map();
-  planar.forEach((point, id) => out.set(id, tangentPoint(point.x, point.y, radius)));
+  selected.forEach((point, id) => out.set(id, tangentPoint(point.x, point.y, radius)));
   return out;
+}
+
+// Small branch expansions retain saved positions. When revealing a parent
+// household, reserve its slot as a pair instead of letting two independent
+// collision searches split or flip it.
+export function revealedParentSlots(childId, missingIds, relationships, proposed, current, occupied, fullRelationships = relationships) {
+  if (!childId) return new Map();
+  const child = current(childId);
+  if (!child) return new Map();
+  const links = relationships.filter(link => link.type === 'parent' && link.to === childId);
+  const parents = [...new Set(links.map(link => link.from))];
+  if (parents.length !== 2 || !links[0]?.familyId || links.some(link => link.familyId !== links[0].familyId)
+      || !parents.every(id => missingIds.has(id))) return new Map();
+
+  const points = parents.map(proposed);
+  if (points.some(p => !p) || Math.abs(points[0].y - points[1].y) > .02
+      || points[0].y <= child.y + .02) return new Map();
+  if (points[0].x > points[1].x) parents.reverse();
+  const y = points[0].y;
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  const halfCouple = FAMILY_VIEW_SPACING.COUPLE_GAP / 2;
+  const offsets = [-halfCouple, halfCouple];
+  const spouses = new Set();
+  for (const { type, from, to } of relationships) {
+    if (type !== 'spouse') continue;
+    const partner = from === childId ? to : to === childId ? from : null;
+    if (partner && Math.abs((current(partner)?.y ?? Infinity) - child.y) < .02) spouses.add(partner);
+  }
+  let lower = -Infinity, upper = Infinity;
+  const spouseId = spouses.size === 1 ? [...spouses][0] : null;
+  const spouse = spouseId ? current(spouseId) : null;
+  let midpoint;
+  if (spouse) {
+    midpoint = (child.x + spouse.x) / 2;
+    if (child.x < spouse.x) upper = midpoint - halfCouple - gap / 2;
+    if (child.x > spouse.x) lower = midpoint + halfCouple + gap / 2;
+  }
+
+  const preferred = Math.max(lower, Math.min(upper, child.x));
+  const row = occupied.filter(point => point && Math.abs(point.y - y) < gap * .8);
+  const nearest = nearestCoupleCenter(row, preferred, lower, upper, offsets);
+  let fit = null;
+  if (spouse && Math.abs(nearest - preferred) > FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP) {
+    const fits = nearbyHouseholdFits(row, relationships, preferred, lower, upper, halfCouple + gap);
+    fit = fits[0];
+    // If the other spouse has an unopened, documented couple, prefer a
+    // placement that leaves room for it too. Test the other side without
+    // publishing placeholder cards or reserving permanent empty slots.
+    const otherLinks = fullRelationships.filter(link => link.type === 'parent' && link.to === spouseId);
+    const otherParents = [...new Set(otherLinks.map(link => link.from))];
+    const otherIsCouple = otherParents.length === 2 && otherLinks[0]?.familyId
+      && otherLinks.every(link => link.familyId === otherLinks[0].familyId);
+    if (fits.length > 1 && otherIsCouple && otherParents.every(id => !current(id))) {
+      const otherLower = child.x < spouse.x ? midpoint + halfCouple + gap / 2 : -Infinity;
+      const otherUpper = child.x > spouse.x ? midpoint - halfCouple - gap / 2 : Infinity;
+      const otherPreferred = Math.max(otherLower, Math.min(otherUpper, spouse.x));
+      fit = fits.find(candidate => {
+        const moved = new Map(candidate.shifted);
+        const nextRow = row.map(point => ({ ...point, ...moved.get(point.id) }));
+        nextRow.push(...parents.map((id, i) => ({ id, x: candidate.center + offsets[i], y, locked: true })));
+        return Math.abs(nearestCoupleCenter(nextRow, otherPreferred, otherLower, otherUpper, offsets) - otherPreferred)
+            <= FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP
+          || nearbyHouseholdFits(nextRow, relationships, otherPreferred, otherLower, otherUpper,
+            halfCouple + gap).length > 0;
+      }) || fit;
+    }
+    if (!fit && otherIsCouple && otherParents.every(id => row.some(point => point.id === id && point.locked))) {
+      // In a tight row, the already-revealed couple can move outward by up
+      // to one clearance width, intact. All other saved new slots stay put.
+      const adjacent = new Set(otherParents);
+      const relaxed = row.map(point => adjacent.has(point.id) ? { ...point, locked: false } : point);
+      fit = nearbyHouseholdFits(relaxed, relationships, preferred, lower, upper, halfCouple + gap)
+        .find(candidate => candidate.shifted.every(([id, point]) => !adjacent.has(id)
+          || Math.abs(point.x - current(id).x) <= FAMILY_VIEW_SPACING.MIN_PERSON_GAP));
+    }
+  }
+  const center = fit?.center ?? nearest;
+  if (!Number.isFinite(center)) return new Map();
+  return new Map([
+    ...(fit?.shifted || []),
+    ...parents.map((id, index) => [id, { x: center + offsets[index], y }]),
+  ]);
+}
+
+function nearestCoupleCenter(row, preferred, lower, upper, offsets) {
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  const candidates = [preferred];
+  for (const point of row) for (const offset of offsets) {
+    candidates.push(point.x - offset - gap, point.x - offset + gap);
+  }
+  return candidates.reduce((nearest, x) => x >= lower && x <= upper
+    && Math.abs(x - preferred) < Math.abs(nearest - preferred)
+    && offsets.every(offset => row.every(point => Math.abs(point.x - (x + offset)) >= gap - 1e-6))
+    ? x : nearest, Infinity);
+}
+
+function nearbyHouseholdFits(row, relationships, preferred, lower, upper, clearance) {
+  const sorted = [...row].sort((a, b) => a.x - b.x);
+  const byId = new Map(sorted.map(point => [point.id, point.x]));
+  const marriageSpans = relationships.flatMap(({ type, from, to }) => type === 'spouse'
+    && byId.has(from) && byId.has(to) ? [[byId.get(from), byId.get(to)].sort((a, b) => a - b)] : []);
+  const groups = [];
+  const groupGap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  for (let i = 0; i < sorted.length; i++) {
+    const point = sorted[i], previous = sorted[i - 1];
+    if (!previous || (point.x - previous.x >= groupGap - 1e-6
+      && !marriageSpans.some(([a, b]) => a <= previous.x && b >= point.x))) groups.push([]);
+    groups.at(-1).push(point);
+  }
+
+  const fits = [];
+  for (let i = 1; i < groups.length; i++) {
+    const left = groups[i - 1], right = groups[i];
+    const edgeLeft = left.at(-1).x, edgeRight = right[0].x;
+    const minCenter = Math.max(lower, edgeLeft);
+    const maxCenter = Math.min(upper, edgeRight);
+    if (minCenter > maxCenter) continue;
+    for (const desired of [(edgeLeft + edgeRight) / 2, edgeLeft + clearance, edgeRight - clearance]) {
+      const center = Math.max(minCenter, Math.min(maxCenter, desired));
+      if (Math.abs(center - preferred) > FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP) continue;
+      const leftShift = Math.max(0, edgeLeft + clearance - center - 1e-7);
+      const rightShift = Math.max(0, center + clearance - edgeRight - 1e-7);
+      if (leftShift + rightShift > FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP) continue;
+      const shifted = [];
+      let work = 0;
+      function preserveSpareRoom(first, amount, direction) {
+        let j = first, remaining = amount;
+        for (let count = 0; remaining > 1e-6; count++, j += direction) {
+          const group = groups[j];
+          if (count >= 6 || group.some(point => point.locked)) return false;
+          work += remaining * group.length;
+          if (work > 18) return false;
+          group.forEach(point => shifted.push([point.id, { x: point.x + direction * remaining, y: point.y }]));
+          const neighbor = groups[j + direction];
+          if (!neighbor) break;
+          const gap = direction < 0 ? group[0].x - neighbor.at(-1).x : neighbor[0].x - group.at(-1).x;
+          remaining -= gap - FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+        }
+        return true;
+      }
+      if (!preserveSpareRoom(i - 1, leftShift, -1) || !preserveSpareRoom(i, rightShift, 1)) continue;
+      const score = Math.abs(center - preferred) + work / 4;
+      fits.push({ center, score, shifted });
+    }
+  }
+  return fits.sort((a, b) => a.score - b.score);
+}
+
+// A corridor needs an unambiguous visible parent family on each side. Use the
+// current layout window, not camera focus, so clicking around does not reflow it.
+function buildLineagePairs(targetId, relationships, spouseAdjacency) {
+  const familiesByChild = new Map();
+  for (const { type, from, to, familyId } of relationships) {
+    if (type !== 'parent' || !familyId) continue;
+    if (!familiesByChild.has(to)) familiesByChild.set(to, new Map());
+    const families = familiesByChild.get(to);
+    if (!families.has(familyId)) families.set(familyId, new Set());
+    families.get(familyId).add(from);
+  }
+  const ancestry = new Set([targetId, ...(spouseAdjacency.get(targetId) || [])]);
+  const pairs = [];
+  for (const child of ancestry) {
+    const families = familiesByChild.get(child);
+    for (const family of families?.values() || []) for (const parent of family) ancestry.add(parent);
+    if (families?.size !== 1) continue;
+    const parents = [...families.values()][0];
+    if (parents.size !== 2) continue;
+    const [first, second] = parents;
+    if (!spouseAdjacency.get(first)?.has(second)) continue;
+    const firstOrigins = familiesByChild.get(first);
+    const secondOrigins = familiesByChild.get(second);
+    if (firstOrigins?.size !== 1 || secondOrigins?.size !== 1) continue;
+    const [[firstFamily, firstParents]] = firstOrigins;
+    const [[secondFamily, secondParents]] = secondOrigins;
+    if (firstFamily === secondFamily || [...firstParents].some(id => secondParents.has(id))) continue;
+    pairs.push({ first, second, firstFamily, secondFamily, firstParents, secondParents });
+  }
+  return pairs;
+}
+
+// A change in one family can push unrelated rails into one another. Generate
+// at most two narrowly targeted alternatives and one collateral-only fallback;
+// test the same routed crossing measure the renderer uses before accepting any.
+function chooseCorridorLayout(planar, rows, originFamily, pairs, relationships, routeScoring) {
+  if (!routeScoring) return planar;
+  const copyPoints = () => new Map([...planar].map(([id, point]) => [id, { ...point }]));
+  const copyRows = () => rows.map(row => row.map(block => ({ ...block })));
+  const childrenByOrigin = new Map();
+  for (const [id, family] of originFamily) {
+    if (!childrenByOrigin.has(family)) childrenByOrigin.set(family, []);
+    childrenByOrigin.get(family).push(id);
+  }
+  const violation = (pair, points) => {
+    const a = points.get(pair.first), b = points.get(pair.second);
+    if (!a || !b || Math.abs(a.y - b.y) > .02) return 0;
+    const mid = (a.x + b.x) / 2;
+    const direction = a.x < b.x ? -1 : 1;
+    const overhang = (parents, family, side) => [...parents, ...(childrenByOrigin.get(family) || [])]
+      .reduce((sum, id) => sum + Math.max(0, side * (mid - points.get(id).x)), 0);
+    return overhang(pair.firstParents, pair.firstFamily, direction)
+      + overhang(pair.secondParents, pair.secondFamily, -direction);
+  };
+  const wrong = pairs.map(pair => ({ pair, severity: violation(pair, planar) }))
+    .filter(({ severity }) => severity > .05);
+  const baseline = routeScoring.score(planar);
+  let selected = planar;
+  let selectedScore = baseline;
+  let quality = Number.POSITIVE_INFINITY;
+  const choices = wrong.length ? [new Set([wrong[0].pair])] : [];
+  if (wrong.length > 1) {
+    choices.push(new Set([wrong[0].pair, ...[...wrong].sort((a, b) => b.severity - a.severity)
+      .slice(0, 3).map(({ pair }) => pair)]));
+  }
+  for (const choice of choices) {
+    const next = copyPoints();
+    fixOriginFamilyCorridors(next, copyRows(), originFamily, pairs.filter(pair => choice.has(pair)));
+    // Prioritize the nearest visibly crossed ancestry before considering more
+    // distant collateral corrections. Keep the original layout if it cannot
+    // be corrected without making the entire view worse.
+    const nearest = violation(wrong[0].pair, next);
+    if (nearest >= wrong[0].severity - .05) continue;
+    const score = routeScoring.score(next);
+    if (score <= baseline && (nearest < quality - .05 || (nearest <= quality + .05 && score < selectedScore))) {
+      selected = next;
+      selectedScore = score;
+      quality = nearest;
+    }
+  }
+  if (selected === planar) {
+    const collateral = copyPoints();
+    const improvements = reduceCollateralCorridorConflicts(collateral, copyRows(), relationships);
+    if (improvements && routeScoring.score(collateral) < baseline) selected = collateral;
+  }
+  routeScoring.select(selected);
+  return selected;
+}
+
+// Keep the baseline pack and move only households whose origin contradicts
+// their side of an existing couple. Space is opened locally, not by recentering
+// or rescaling a complete generation each time a branch is revealed.
+function fixOriginFamilyCorridors(planar, rows, originFamily, pairs) {
+  const byMember = new Map();
+  const rowsByBlock = new Map();
+  rows.forEach(row => row.forEach(block => {
+    rowsByBlock.set(block, row);
+    block.ids.forEach(id => byMember.set(id, block));
+  }));
+  const extent = block => {
+    const xs = block.ids.map(id => planar.get(id).x);
+    return { min: Math.min(...xs), max: Math.max(...xs) };
+  };
+  const locked = new Set();
+  function relocate(block, pivot, direction, edge = pivot) {
+    const bounds = extent(block);
+    const alreadyFits = direction < 0 ? bounds.max < pivot : bounds.min > pivot;
+    if (alreadyFits) { locked.add(block); return; }
+    if (locked.has(block)) return;
+    const row = rowsByBlock.get(block);
+    const neighbors = row.filter(other => other !== block)
+      .map(other => ({ other, ...extent(other) })).sort((a, b) => a.min - b.min);
+    const width = bounds.max - bounds.min;
+    const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+    const wanted = direction > 0 ? edge + gap : edge - gap - width;
+    const plans = [];
+    const consider = start => {
+      if (!Number.isFinite(start) || (direction > 0 ? start < pivot : start + width > pivot)) return;
+      let edge = direction > 0 ? start + width : start;
+      let cost = Math.abs(start - wanted);
+      const moves = [];
+      const scan = direction > 0 ? neighbors : [...neighbors].reverse();
+      for (const other of scan) {
+        if (direction > 0 ? other.max <= start - gap + 1e-6 : other.min >= start + width + gap - 1e-6) continue;
+        const dx = direction > 0 ? Math.max(0, edge + gap - other.min) : Math.min(0, edge - gap - other.max);
+        if (!dx) break;
+        if (locked.has(other.other) || other.other.pinned) return;
+        edge = direction > 0 ? other.max + dx : other.min + dx;
+        moves.push([other.other, dx]);
+        cost += Math.abs(dx) * other.other.ids.length / 4;
+      }
+      plans.push({ start, moves, cost });
+    };
+    consider(wanted);
+    for (const other of neighbors) {
+      consider(other.min - width - gap);
+      consider(other.max + gap);
+    }
+    const plan = plans.sort((a, b) => a.cost - b.cost)[0];
+    if (!plan) return;
+    for (const [moved, dx] of [[block, plan.start - bounds.min], ...plan.moves]) {
+      moved.ids.forEach(id => { planar.get(id).x += dx; });
+    }
+    locked.add(block);
+  }
+
+  for (const pair of pairs) {
+    const reversed = planar.get(pair.first).x > planar.get(pair.second).x;
+    const [left, right] = reversed ? [pair.second, pair.first] : [pair.first, pair.second];
+    const [leftFamily, rightFamily] = reversed
+      ? [pair.secondFamily, pair.firstFamily] : [pair.firstFamily, pair.secondFamily];
+    const [leftParents, rightParents] = reversed
+      ? [pair.secondParents, pair.firstParents] : [pair.firstParents, pair.secondParents];
+    const couple = byMember.get(left);
+    if (!couple || couple !== byMember.get(right)) continue;
+    const midpoint = (planar.get(left).x + planar.get(right).x) / 2;
+    locked.add(couple);
+    const row = rowsByBlock.get(couple);
+    for (const [family, direction] of [[leftFamily, -1], [rightFamily, 1]]) {
+      const blocks = row.filter(block => block !== couple && block.ids.some(id => originFamily.get(id) === family)
+        && !block.ids.some(id => originFamily.get(id) === (family === leftFamily ? rightFamily : leftFamily)));
+      // Preserve the existing sibling order as groups are brought outward.
+      blocks.sort((a, b) => direction * (extent(a).min - extent(b).min));
+      let edge = direction < 0 ? planar.get(left).x : planar.get(right).x;
+      for (const block of blocks) {
+        relocate(block, midpoint, direction, edge);
+        const { min, max } = extent(block);
+        if (direction < 0 && max < midpoint) edge = Math.min(edge, min);
+        if (direction > 0 && min > midpoint) edge = Math.max(edge, max);
+      }
+    }
+    for (const [parents, direction] of [[leftParents, -1], [rightParents, 1]]) {
+      const block = byMember.get([...parents][0]);
+      if (!block || ![...parents].every(id => byMember.get(id) === block)) continue;
+      relocate(block, midpoint, direction);
+    }
+  }
+  for (const block of locked) block.pinned = true;
 }
 
 // Move a one-child household beneath its visible parent(s) when there is
@@ -477,4 +812,119 @@ export function reduceFamilyBlockCrossings(planar, rows, relationships, passes=4
     if(!changed)break;
   }
   return swaps;
+}
+
+// Improve collateral routes independently of the direct-ancestry anchors.
+// Whole family blocks may trade places or slide within spare existing space;
+// no couple, household, pinned plaque, or generation is split.
+export function reduceCollateralCorridorConflicts(planar, rows, relationships) {
+  const bands = new Map();
+  const incident = new Map();
+  for (const { type, from, to, familyId } of relationships) {
+    const parent = planar.get(from), child = planar.get(to);
+    if (type !== 'parent' || !parent || !child || Math.abs(parent.y - child.y) < .02) continue;
+    const bandId = rowKey(parent.y) + ':' + rowKey(child.y);
+    if (!bands.has(bandId)) bands.set(bandId, new Map());
+    const band = bands.get(bandId);
+    const key = familyId || 'parent:' + from;
+    if (!band.has(key)) band.set(key, { parents: new Set(), children: new Set(), band });
+    const group = band.get(key);
+    group.parents.add(from);
+    group.children.add(to);
+    for (const id of [from, to]) {
+      if (!incident.has(id)) incident.set(id, new Set());
+      incident.get(id).add(group);
+    }
+  }
+  function refresh(group) {
+    const bounds = ids => {
+      const xs = [...ids].map(id => planar.get(id).x);
+      return { min: Math.min(...xs), max: Math.max(...xs), center: average(xs) };
+    };
+    group.parent = bounds(group.parents);
+    group.child = bounds(group.children);
+    group.min = Math.min(group.parent.min, group.child.min);
+    group.max = Math.max(group.parent.max, group.child.max);
+  }
+  const intersects = (a, b) => [...a].some(id => b.has(id));
+  function penalty(a, b) {
+    const overlap = Math.min(a.max, b.max) - Math.max(a.min, b.min);
+    if (overlap <= .01 || intersects(a.parents, b.parents) || intersects(a.children, b.children)) return 0;
+    const parentOrder = Math.sign(a.parent.center - b.parent.center);
+    const childOrder = Math.sign(a.child.center - b.child.center);
+    const inversion = parentOrder && childOrder && parentOrder !== childOrder ? 8 : 0;
+    // Overlapping branch spans indicate possible rail/descent intersections;
+    // shorter overlaps are preferable without outweighing endpoint inversions.
+    return inversion + Math.min(6, Math.log1p(overlap));
+  }
+  for (const band of bands.values()) for (const group of band.values()) refresh(group);
+
+  const groupsFor = blocks => new Set(blocks.flatMap(block => block.ids
+    .flatMap(id => [...(incident.get(id) || [])])));
+  const extent = block => {
+    const xs = block.ids.map(id => planar.get(id).x);
+    return { min: Math.min(...xs), max: Math.max(...xs) };
+  };
+  const score = groups => {
+    let total = 0;
+    const counted = new Set();
+    for (const group of groups) {
+      for (const other of group.band.values()) {
+        if (group !== other && !counted.has(other)) total += penalty(group, other);
+      }
+      counted.add(group);
+    }
+    return total;
+  };
+  const shift = (block, dx) => block.ids.forEach(id => { planar.get(id).x += dx; });
+  function tryMoves(moves) {
+    const groups = groupsFor(moves.map(([block]) => block));
+    if (!groups.size) return false;
+    const before = score(groups);
+    if (before <= .01) return false;
+    const originals = moves.flatMap(([block]) => block.ids.map(id => [id, planar.get(id).x]));
+    for (const [block, dx] of moves) shift(block, dx);
+    groups.forEach(refresh);
+    if (score(groups) < before - .01) return true;
+    originals.forEach(([id, x]) => { planar.get(id).x = x; });
+    groups.forEach(refresh);
+    return false;
+  }
+
+  const orderedRows = rows.map(row => row.filter(block => block.ids.length)
+    .sort((a, b) => extent(a).min - extent(b).min));
+  let improvements = 0;
+  for (let pass = 0; pass < 2; pass++) {
+    const before = improvements;
+    for (const row of pass ? [...orderedRows].reverse() : orderedRows) {
+      const indices = row.map((_, index) => index);
+      if (pass) indices.reverse();
+      for (const i of indices) {
+        const a = row[i], b = row[i + 1];
+        if (a.pinned) continue;
+        const { min, max } = extent(a);
+        if (b && !b.pinned) {
+          const next = extent(b);
+          if (max <= next.min && tryMoves([[a, next.max - max], [b, min - next.min]])) {
+            row[i] = b;
+            row[i + 1] = a;
+            improvements++;
+            continue;
+          }
+        }
+        // Limit shifts to existing row space, leaving the row edges and the
+        // ordinary gap between household blocks intact.
+        const previous = row[i - 1];
+        if (!previous || !b) continue;
+        const left = Math.max(0, Math.min(FAMILY_VIEW_SPACING.EXTRA_BLOCK_GAP,
+          min - extent(previous).max - FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP));
+        const right = Math.max(0, Math.min(FAMILY_VIEW_SPACING.EXTRA_BLOCK_GAP,
+          extent(b).min - max - FAMILY_VIEW_SPACING.FAMILY_BLOCK_GAP));
+        const directions = pass ? [right, -left] : [-left, right];
+        if (directions.some(dx => Math.abs(dx) > .05 && tryMoves([[a, dx]]))) improvements++;
+      }
+    }
+    if (improvements === before) break;
+  }
+  return improvements;
 }

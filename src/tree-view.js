@@ -146,25 +146,88 @@ export function branchControlFamilies(visibleIds, expandedFamilyIds, people = []
   return controls.sort((a, b) => a.familyId.localeCompare(b.familyId));
 }
 
-// Hidden parent families are controlled from the child, not by drawing a line
-// to an ancestor that is not currently visible.
-export function parentBranchControls(visibleIds, people = [], relationships = []) {
+// Ancestor arrows belong to each person's plaque, never to the average
+// position of siblings who happen to share an origin family.
+export function parentBranchControls(visibleIds, people = [], relationships = [], closedIds = new Set()) {
   const known = new Set(people.map(person => person.id));
-  const visible = visibleIds instanceof Set ? visibleIds : new Set(visibleIds || []);
-  const families = familyExpansionGroups(known, relationships);
-  const controls = [];
-  for (const family of families.values()) {
-    const visibleChildren = family.childIds.filter(id => visible.has(id));
-    const hiddenParents = family.parentIds.filter(id => !visible.has(id));
-    if (!visibleChildren.length || !hiddenParents.length) continue;
-    controls.push({
-      familyId: family.familyId,
-      childIds: visibleChildren,
-      parentIds: family.parentIds,
-      action: 'expand-parents',
-    });
+  const names = new Map(people.map(person => [person.id, person.name]));
+  const parentsByChild = new Map();
+  for (const link of relationships) {
+    if (link.type !== 'parent' || !visibleIds.has(link.to) || !known.has(link.from) || link.from === link.to) continue;
+    if (!parentsByChild.has(link.to)) parentsByChild.set(link.to, new Set());
+    parentsByChild.get(link.to).add(link.from);
   }
-  return controls.sort((a, b) => a.familyId.localeCompare(b.familyId));
+  return [...parentsByChild].map(([personId, parents]) => ({
+    personId,
+    name: names.get(personId),
+    parentIds: [...parents],
+    expanded: !closedIds.has(personId) && [...parents].some(id => visibleIds.has(id)),
+  }));
+}
+
+export function closedAncestorLink(link, closedIds) {
+  return (link.type === 'parent' || link.type === 'alternate-parent') && closedIds.has(link.to);
+}
+
+// Only hide nodes cut off by closing an origin edge. In a pedigree with
+// more than one route to a relative, keep the remaining route and its cards.
+export function idsAfterAncestorFolds(candidateIds, closedIds, relationships, rootId) {
+  if (!closedIds.size || !candidateIds.has(rootId)) return candidateIds;
+  const adjacent = new Map();
+  const parents = new Map();
+  for (const link of relationships) {
+    if (link.type !== 'parent' && link.type !== 'spouse') continue;
+    if (!candidateIds.has(link.from) || !candidateIds.has(link.to)) continue;
+    if (!adjacent.has(link.from)) adjacent.set(link.from, []);
+    if (!adjacent.has(link.to)) adjacent.set(link.to, []);
+    adjacent.get(link.from).push([link.to, link]);
+    adjacent.get(link.to).push([link.from, link]);
+    if (link.type === 'parent') {
+      if (!parents.has(link.to)) parents.set(link.to, []);
+      parents.get(link.to).push(link.from);
+    }
+  }
+  const traceUp = (starts, respectFolds) => {
+    const seen = new Set(starts), queue = [...seen];
+    for (let i = 0; i < queue.length; i++) {
+      if (respectFolds && closedIds.has(queue[i])) continue;
+      for (const id of parents.get(queue[i]) || []) {
+        if (seen.has(id)) continue;
+        seen.add(id);
+        queue.push(id);
+      }
+    }
+    return seen;
+  };
+  // A shared ancestor must not reopen a folded branch by walking *down*
+  // the other path through that ancestor. Remove exclusive ancestry first.
+  const keptAncestors = traceUp([rootId], true);
+  const excluded = traceUp(
+    [...closedIds].flatMap(id => parents.get(id) || []), false,
+  );
+  for (const id of keptAncestors) excluded.delete(id);
+  const walk = (start, respectFolds) => {
+    const seen = new Set([start]), queue = [start];
+    for (let i = 0; i < queue.length; i++) {
+      for (const [id, link] of adjacent.get(queue[i]) || []) {
+        if (seen.has(id) || (respectFolds && (excluded.has(id) || closedAncestorLink(link, closedIds)))) continue;
+        seen.add(id);
+        queue.push(id);
+      }
+    }
+    return seen;
+  };
+  const connected = walk(rootId, false);
+  const visible = walk(rootId, true);
+  // Disconnected cards already present in the lineage window aren't part of
+  // this fold. If there is an explicit fold there, handle its component too.
+  for (const id of closedIds) {
+    if (!candidateIds.has(id) || connected.has(id)) continue;
+    for (const member of walk(id, false)) connected.add(member);
+    for (const member of walk(id, true)) visible.add(member);
+  }
+  for (const id of candidateIds) if (!connected.has(id)) visible.add(id);
+  return visible;
 }
 
 export function descendantFamilyIds(rootFamilyId, people = [], relationships = []) {

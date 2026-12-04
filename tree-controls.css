@@ -59,3 +59,42 @@
 @media (max-width: 540px) {
   .profile-picker .picker-crop-layout.with-people { grid-template-columns: minmax(0, 1fr); }
 }
+
+.tree-ancestor-arrows { position: absolute; inset: 0; z-index: 11; pointer-events: none; }
+.tree-ancestor-arrow {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  transform: translate(-50%, -50%);
+  border: 0;
+  background: transparent;
+  color: #653128;
+  cursor: pointer;
+  pointer-events: auto;
+  touch-action: manipulation;
+}
+.tree-ancestor-arrow::before {
+  content: "";
+  grid-area: 1 / 1;
+  width: 20px;
+  height: 20px;
+  border: 1px solid #703f32;
+  border-radius: 50%;
+  background: #f4e2be;
+  box-shadow: 0 1px 4px #301f2040;
+}
+.tree-ancestor-arrow::after {
+  content: "";
+  grid-area: 1 / 1;
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(2px) rotate(225deg);
+}
+.tree-ancestor-arrow[aria-expanded="true"]::after { transform: translateY(-2px) rotate(45deg); }
+.tree-ancestor-arrow:hover::before { background: #fff3d6; }
+.tree-ancestor-arrow:focus-visible { outline: 2px solid #653128; outline-offset: 1px; border-radius: 50%; }

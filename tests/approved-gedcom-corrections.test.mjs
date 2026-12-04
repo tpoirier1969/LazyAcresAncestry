@@ -104,6 +104,17 @@ assert.deepEqual(shape(after.families.get(donnaLuczakFamily)),shape({husb:donnaN
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352548405292')),donnaGauzaFamily);
 assert.deepEqual(shape(after.families.get(donnaGauzaFamily)),shape({husb:donnaNewPeople[3],wife:null,children:['I352548405292']}));
 assert.deepEqual(shape(after.families.get('F1974')),shape(before.families.get('F1974')));
+const twinsSource='S_LAA_PA_BIRTH_INDEX_TWINS_1911';
+assert.ok(after.sources.has(twinsSource));
+for (const [id,cert] of [['I352464242903','176279'],['I352464242908','176280']]) {
+  assert.equal(after.individuals.get(id).birth.date,'9 Nov 1911');
+  assert.equal(after.individuals.get(id).birth.place,'Union Township, Lawrence County, Pennsylvania, USA');
+  assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),primaryFamilyOfOrigin(before.individuals.get(id)));
+  const block=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ INDI'));
+  assert.ok(block.includes('SOUR @'+twinsSource+'@')&&block.includes(cert));
+}
+assert.deepEqual(shape(after.families.get('F2094')),shape(before.families.get('F2094')));
+
 assert.ok(after.sources.has('S_LAA_DRAUGAS_1939_LIEPINAITIS_FUNERAL'));
 assert.ok(effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @I352464221724@ INDI')).includes('S_LAA_DRAUGAS_1939_LIEPINAITIS_FUNERAL'));
 assert.deepEqual(shape(after.families.get('F2400')),shape(before.families.get('F2400')));

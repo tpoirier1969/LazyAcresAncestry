@@ -153,7 +153,10 @@ assert.deepEqual(after.warnings,[]);
 for (const [id,apid] of [['I40538615166','1,7602::65767041'],['I40538615167','1,7602::65767038']]) {
  const prior=before.individuals.get(id), current=after.individuals.get(id);
  assert.ok(prior.citations.some(c=>c.apids.includes(apid)));
- assert.deepEqual(current.citations,prior.citations.filter(c=>!c.apids.includes(apid)));
+ const newlyReviewed=id==='I40538615166';
+ const independentlyAdded=['S_LAA_LA_TOURAINE_19080704_BUCCO','S_LAA_US_CENSUS_1920_MICHIGAMME_1A'];
+ assert.deepEqual(current.citations.filter(c=>!newlyReviewed||!independentlyAdded.includes(c.sourceId)),
+   prior.citations.filter(c=>!c.apids.includes(apid)&&(!newlyReviewed||!c.apids.includes('1,6061::40509676'))));
  assert.deepEqual(current.names,prior.names);
  assert.deepEqual(current.birth,prior.birth);
  assert.deepEqual(current.famc,prior.famc);
@@ -444,3 +447,18 @@ assert.ok(pietro1903.rawLines.some(l=>l.includes('line 42: Peter Bucco, 35')));
 assert.deepEqual(pietro1903.famc,rawPietro1903.famc);
 assert.deepEqual(pietro1903.fams,rawPietro1903.fams);
 assert.equal(after.individuals.get('I352093461329').rawLines.filter(l=>l==='1 BIRT').length,1);
+
+const paola1908=after.individuals.get('I40538616824'), matteo1908=after.individuals.get('I40538615173'), antonio1908=after.individuals.get('I40538615166');
+for(const [x,alias,listLine] of [[paola1908,'Paola /Stella/',14],[matteo1908,'Matteo /Bucco/',15]]){
+ assert.ok(x.rawLines.some(l=>l==='1 NAME '+alias));
+ assert.ok(x.rawLines.some(l=>l.includes('list 3, p. 18, line '+listLine+':')));
+ assert.deepEqual(x.famc,before.individuals.get(x.id).famc);
+}
+assert.deepEqual(paola1908.fams,before.individuals.get(paola1908.id).fams);
+assert.ok(matteo1908.fams.includes('F2429')&&matteo1908.fams.includes('F2428'));
+assert.ok(paola1908.rawLines.some(l=>l.includes('Gaetano Stella in Andreis as brother-in-law')));
+assert.ok(!antonio1908.rawLines.join('\n').includes('1 RESI\n2 DATE 1920\n2 PLAC Michigamme'));
+assert.ok(!antonio1908.rawLines.join('\n').includes('1 EVEN\n2 TYPE Arrival\n2 DATE 1908'));
+assert.ok(!antonio1908.citations.some(c=>c.apids.includes('1,6061::40509676')));
+assert.ok(antonio1908.rawLines.some(l=>l.includes('his own arrival date remains unresolved')));
+assert.deepEqual(antonio1908.famc,before.individuals.get(antonio1908.id).famc);

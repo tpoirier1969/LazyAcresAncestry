@@ -354,3 +354,14 @@ for (const [id,name] of [['I40538616276','Mårten Mattsson'],['I40538616784','An
  assert.deepEqual(x.famc,before.individuals.get(id).famc);
  assert.deepEqual(x.fams,before.individuals.get(id).fams);
 }
+
+const ohioMerico=after.individuals.get('I352093461331');
+assert.equal(ohioMerico.birth.date,'4 Nov 1907');
+assert.equal(ohioMerico.birth.place,'Flushing, Ohio');
+assert.equal(ohioMerico.rawLines.filter(line=>line==='1 BIRT').length,1);
+assert.ok(ohioMerico.citations.some(c=>c.context==='birt'&&c.sourceId==='S_LAA_US_CENSUS_1910_FLUSHING_11A'));
+assert.ok(ohioMerico.citations.some(c=>c.context==='birt'&&c.apids.includes('1,2238::193791367')));
+assert.equal(primaryFamilyOfOrigin(ohioMerico),'F345');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352096265212')),'F715');
+assert.deepEqual(ohioMerico.fams,before.individuals.get(ohioMerico.id).fams);
+assert.ok(after.individuals.get('I352093458973').rawLines.some(l=>l.includes('line 42: Peter Bucco, 35')));

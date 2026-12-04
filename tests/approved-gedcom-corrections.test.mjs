@@ -105,6 +105,15 @@ assert.deepEqual(shape(after.families.get('F2400')),shape(before.families.get('F
 assert.equal(after.families.get('F2400').marriage.date,'28 September 1800');
 assert.equal(after.families.get('F336').marriage.date,'1837');
 assert.ok(after.sources.has('S_LAA_BASIA_ZERKOW_PAKULSKI_GAUZA'));
+// The 1940 namesake is too young to be Joseph’s father; correct only the two copied residences.
+const donnaFatherId='I352475391979';
+const donnaFatherAfter=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+donnaFatherId+'@ INDI'));
+assert.doesNotMatch(donnaFatherAfter,/1 RESI\n2 DATE (?:1935|1940)\n/);
+assert.match(donnaFatherAfter,/1 DEAT\n2 DATE 15 Jun 1913/);
+assert.match(donnaFatherAfter,/sheet 18B, line 69/);
+assert.deepEqual(shape(after.families.get('F2007')),shape(before.families.get('F2007')));
+assert.ok(after.sources.has('S_LAA_CT_WATERTOWN_1940_LIEPONAITIS'));
+
 
 for (const [child,fam,h,w] of perhoOrigins) {
  assert.deepEqual(shape(after.families.get(fam)),shape({husb:h,wife:w,children:[child]}));

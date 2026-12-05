@@ -362,5 +362,24 @@ for (const person of [njMary, njRoy]) {
 }
 assert.ok(effective.sources.has('S_LAA_NJ_STATE_DEATH_INDEX_MCMICHAEL'));
 assert.deepEqual(effective.families.get('F182'), raw.families.get('F182'));
+const peterMcM = effective.individuals.get('I352464435558');
+const edwinMcM = effective.individuals.get('I352464435563');
+assert.deepEqual(peterMcM.birth, raw.individuals.get(peterMcM.id).birth);
+assert.deepEqual(peterMcM.death, raw.individuals.get(peterMcM.id).death);
+assert.match(peterMcM.rawLines.join('\n'), /1 BIRT\n2 DATE 18 Nov 1917/);
+assert.match(peterMcM.rawLines.join('\n'), /1 BIRT\n2 DATE 18 Nov 1916/);
+assert.match(peterMcM.rawLines.join('\n'), /0012035/);
+assert.ok(edwinMcM.alternateNames.includes('Edwin F. McMichael'));
+assert.deepEqual(edwinMcM.death, raw.individuals.get(edwinMcM.id).death);
+assert.match(edwinMcM.rawLines.join('\n'), /1 EDUC Lehigh University, class of 1948\n2 DATE 1 FEB 1948/);
+for (const p of [peterMcM, edwinMcM]) {
+  assert.deepEqual(p.famc, raw.individuals.get(p.id).famc);
+  assert.deepEqual(p.fams, raw.individuals.get(p.id).fams);
+}
+const weddingMcM = effective.families.get('F1205');
+const archiveWeddingMcM = raw.families.get('F1205');
+for (const k of ['husband','wife','children']) assert.deepEqual(weddingMcM[k],archiveWeddingMcM[k]);
+assert.match(weddingMcM.rawLines.join('\n'), /31 JAN 1948\n2 PLAC Trinity Methodist Church, Rahway/);
+assert.deepEqual(effective.families.get('F182'), raw.families.get('F182'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

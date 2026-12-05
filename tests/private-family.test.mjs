@@ -102,6 +102,22 @@ for (const unsafe of [
   { ...fixture, families: [{ id: 'F_MISSING_PUBLIC', husb: 'I1', children: fixture.families[0].children }] },
 ]) assert.throws(() => mergePrivateFamily(base,unsafe), /not applied/);
 
+// A source can establish a parent link without establishing its pedigree kind.
+const documented = {
+  people: [{ id: fixtureId, name: 'Documented Child Fixture' }],
+  families: [{ id: 'F_LAA_PRIVATE_DOCUMENTED', husb: 'I1', children: [{ id: fixtureId, pedigree: null }] }],
+};
+const documentedResult = mergePrivateFamily(base, documented);
+assert.deepEqual(documentedResult.relationships.at(-1), {
+  type: 'parent', from: 'I1', to: fixtureId, familyId: 'F_LAA_PRIVATE_DOCUMENTED', pedigree: null,
+});
+assert.throws(() => mergePrivateFamily(base, {
+  ...documented, families: [...documented.families, ...fixture.families],
+}), /not applied/, 'a documented primary family cannot duplicate a birth family');
+assert.throws(() => mergePrivateFamily(base, {
+  ...documented, families: [{ ...documented.families[0], children: [{ id: fixtureId }] }],
+}), /not applied/, 'missing pedigree is not mistaken for explicit unknown pedigree');
+
 const sql = fs.readFileSync(new URL('../supabase/migrations/20261204214000_private_family_graph.sql', import.meta.url),'utf8');
 assert.match(sql,/enable row level security/i);
 assert.match(sql,/revoke all on table .* from public, anon, authenticated/i);

@@ -4,7 +4,7 @@ export const ARCHIVE_SESSION_KEY = 'lazy-acres-ancestry-archive-session';
 
 const personId = /^I_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
 const familyId = /^F_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
-const pedigrees = new Set(['birth', 'adopted', 'step', 'foster', 'guardian']);
+const pedigrees = new Set([null, 'birth', 'adopted', 'step', 'foster', 'guardian']);
 const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const fail = () => { throw Error('Private family data was not applied'); };
 
@@ -148,17 +148,19 @@ export function mergePrivateFamily(base, payload) {
     for (const c of f.children) {
       if (!isObject(c) || !people.has(c.id) || publicIds.has(c.id) ||
           parents.includes(c.id) || children.includes(c.id) || !pedigrees.has(c.pedigree)) fail();
-      if (c.pedigree === 'birth') {
+      // Explicit null means documented parentage with the kind of link unknown.
+      const primary = c.pedigree === null || c.pedigree === 'birth';
+      if (primary) {
         if (parentByChild.has(c.id)) fail();
         parentByChild.add(c.id);
       }
       children.push(c.id);
       for (const id of parents) {
         relationships.push({
-          type: c.pedigree === 'birth' ? 'parent' : 'alternate-parent',
+          type: primary ? 'parent' : 'alternate-parent',
           from: id, to: c.id, familyId: f.id, pedigree: c.pedigree,
         });
-        if (c.pedigree === 'birth') join(id, c.id);
+        if (primary) join(id, c.id);
       }
     }
     families.set(f.id, { ...original, id: f.id, husb, wife, children,

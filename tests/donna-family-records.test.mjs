@@ -329,5 +329,23 @@ assert.ok(!albertStadler.death.place);
 assert.ok(effective.sources.has(stadlerObituary));
 assert.ok(!effective.sources.get(stadlerObituary).rawLines.join('\n').includes('http'));
 assert.deepEqual(effective.families.get('F1956'), raw.families.get('F1956'));
+
+const alo = effective.individuals.get('I352464252415');
+const ire = effective.individuals.get('I352464438533');
+const groSource = 'S_LAA_GRO_OWCZARZAK_DEATH_INDEX';
+assert.ok(effective.sources.has(groSource));
+assert.equal(alo.death.place, 'Doncaster registration district, South Yorkshire, England');
+assert.equal(alo.death.date, '1977');
+assert.match(alo.rawLines.join('\n'), /Doncaster, volume 3, page 592/);
+assert.deepEqual(ire.death, raw.individuals.get(ire.id).death);
+assert.match(ire.rawLines.join('\n'), /Barnsley, register 411B, page 153/);
+assert.ok(alo.alternateNames.includes('Alois Charles Owczarzak'));
+assert.ok(ire.alternateNames.includes('Irene Owczarzak'));
+for (const p of [alo, ire]) {
+  assert.deepEqual(p.birth, raw.individuals.get(p.id).birth);
+  assert.deepEqual(p.famc, raw.individuals.get(p.id).famc);
+  assert.deepEqual(p.fams, raw.individuals.get(p.id).fams);
+}
+assert.deepEqual(effective.families.get('F1959'), raw.families.get('F1959'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

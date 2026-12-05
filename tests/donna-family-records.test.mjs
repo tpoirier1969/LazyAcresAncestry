@@ -304,5 +304,17 @@ for (const [id, reference, sourceId] of [
 }
 const gertrudeBoron = effective.individuals.get('I352465264973');
 assert.match(gertrudeBoron.rawLines.join('\n'), /18 December 1916 rather than the archived 15 December/);
+
+const maryDarcy = effective.individuals.get('I352464594220');
+const archivedMaryDarcy = raw.individuals.get('I352464594220');
+assert.deepEqual(maryDarcy.birth, archivedMaryDarcy.birth);
+assert.deepEqual(maryDarcy.death, archivedMaryDarcy.death);
+assert.deepEqual(maryDarcy.famc, archivedMaryDarcy.famc);
+assert.deepEqual(maryDarcy.fams, archivedMaryDarcy.fams);
+assert.ok(maryDarcy.alternateNames.includes('Mary Traverso'));
+assert.match(maryDarcy.rawLines.join('\n'), /April 19 county and May 3 city memorials/);
+assert.ok(effective.sources.has('S_LAA_SIR17_DARCY_TRAVERSO_2021'));
+assert.ok(effective.sources.has('S_LAA_SANTA_ROSA_MARY_TRAVERSO_2016'));
+assert.deepEqual(effective.families.get('F1032'), raw.families.get('F1032'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

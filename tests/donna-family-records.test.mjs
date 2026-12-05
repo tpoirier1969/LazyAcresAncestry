@@ -347,5 +347,20 @@ for (const p of [alo, ire]) {
   assert.deepEqual(p.fams, raw.individuals.get(p.id).fams);
 }
 assert.deepEqual(effective.families.get('F1959'), raw.families.get('F1959'));
+const njMary = effective.individuals.get('I352464253034');
+const njRoy = effective.individuals.get('I352464435557');
+assert.equal(njMary.death.date, raw.individuals.get(njMary.id).death.date);
+assert.equal(njMary.death.place, 'Sayreville, Middlesex County, New Jersey, USA');
+assert.match(raw.individuals.get(njMary.id).death.place, /^Rahway,/);
+assert.match(njMary.rawLines.join('\n'), /48429.*1260 \(Sayreville\).*1278/);
+assert.deepEqual(njRoy.death, raw.individuals.get(njRoy.id).death);
+assert.match(njRoy.rawLines.join('\n'), /51388.*12786/);
+for (const person of [njMary, njRoy]) {
+  assert.deepEqual(person.famc, raw.individuals.get(person.id).famc);
+  assert.deepEqual(person.fams, raw.individuals.get(person.id).fams);
+  assert.deepEqual(person.birth, raw.individuals.get(person.id).birth);
+}
+assert.ok(effective.sources.has('S_LAA_NJ_STATE_DEATH_INDEX_MCMICHAEL'));
+assert.deepEqual(effective.families.get('F182'), raw.families.get('F182'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

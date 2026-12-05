@@ -1357,3 +1357,16 @@ const wroFamily=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @F1559@ FAM
 assert.match(wroFamily,/1 MARR\n2 DATE 1888/);
 assert.match(wroFamily,/1 MARR\n2 DATE 19 Oct 1891[\s\S]*Laurent Wróblewski[\s\S]*Walenty Woblowski/);
 assert.ok(after.sources.has('S_LAA_ST_ALBERTUS_MARRIAGE_1891_CEBULSKA'));
+
+const wroBaptisms=[['I352503217671','13 OCT 1895'],['I352503217664','7 JUN 1897']];
+for (const [person,date] of wroBaptisms) {
+ const r=after.individuals.get(person);
+ assert.ok(r.rawLines.includes('1 BAPM'));
+ assert.ok(r.rawLines.includes('2 DATE '+date));
+ assert.deepEqual(r.famc,before.individuals.get(person).famc);
+ assert.equal(r.birth.date,before.individuals.get(person).birth.date);
+}
+assert.deepEqual(shape(after.families.get('F1559')),shape(before.families.get('F1559')));
+assert.deepEqual(after.individuals.get('I352503217665').rawLines,before.individuals.get('I352503217665').rawLines);
+assert.deepEqual(after.individuals.get('I352503217667').rawLines,before.individuals.get('I352503217667').rawLines);
+assert.ok(after.sources.has('S_LAA_ST_ALBERTUS_WROBLEWSKI_BAPTISMS'));

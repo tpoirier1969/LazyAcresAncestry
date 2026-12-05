@@ -1053,7 +1053,9 @@ export class GlobeScene {
     if (!placement) return;
     const ctx = this.ctx;
     ctx.save();
-    ctx.globalAlpha = clamp((apparentWidth - 6) / 34, 0.28, 1);
+    // Detailed plaques hide relationship lines behind their portrait and name.
+    // Smaller people switch to overview dots; neither representation fades.
+    ctx.globalAlpha = 1;
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = 'high';
     ctx.transform(

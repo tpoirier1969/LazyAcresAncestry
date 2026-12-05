@@ -69,6 +69,10 @@ function drawPortrait(ctx, w, {cx,cy,rx,ry}, person, metal) {
   ctx.clip();
   const image = person.photo ? loadImage(person.photo) : null;
   if (image?.complete && image.naturalWidth) {
+    // A translucent source (such as a cutout PNG) still needs a solid
+    // backing inside the portrait opening; keep the exterior transparent.
+    ctx.fillStyle = '#e8d1a5';
+    ctx.fillRect(cx - rx, cy - ry, rx * 2, ry * 2);
     drawCover(ctx, image, cx - rx * 0.845, cy - ry * 0.845, rx * 1.69, ry * 1.69);
   } else {
     drawFallbackPortrait(ctx, cx, cy, rx * 0.845, ry * 0.845, person.sex);

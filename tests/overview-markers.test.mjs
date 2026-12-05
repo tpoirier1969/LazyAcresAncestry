@@ -25,3 +25,34 @@ assert.equal(scene.personAt(211, 400).id, 'second', 'the visible dot has tappabl
 assert.equal(scene.personAt(220, 400), null);
 
 console.log('overview markers remain visible and individually selectable at extreme zoom');
+
+// Just above the dot threshold, a plaque must conceal the branch drawn
+// behind it. Cover both small and full-size photo textures and fallback art.
+const sceneDraws = [];
+const textureDraws = [];
+const gradient = { addColorStop() {} };
+function textureContext() {
+  return new Proxy({
+    createLinearGradient() { return gradient; },
+    createRadialGradient() { return gradient; },
+    measureText() { return {width: 0}; },
+    clip() { textureDraws.push('clip'); },
+    fillRect() { if (this.fillStyle === '#e8d1a5') textureDraws.push('matte'); },
+    drawImage() { textureDraws.push('photo'); },
+  }, { get(target, key) { return target[key] ?? (() => {}); } });
+}
+globalThis.document = { createElement() { return { getContext: textureContext }; } };
+globalThis.Image = class { complete = true; naturalWidth = 32; naturalHeight = 32; };
+Object.assign(ctx, {
+  transform() {},
+  drawImage(texture) { sceneDraws.push({width: texture.width, alpha: this.globalAlpha}); },
+});
+for (const [focal, textureWidth] of [[10500, 260], [17000, 520]]) {
+  for (const photo of [null, 'synthetic-transparent-portrait.png']) {
+    const before = textureDraws.length;
+    scene.drawPlaque({person: {id: String(focal) + String(photo), name: 'Test portrait', photo}, unit, projected},
+      {...camera, focal});
+    assert.deepEqual(sceneDraws.at(-1), {width: textureWidth, alpha: 1});
+    if (photo) assert.deepEqual(textureDraws.slice(before), ['clip', 'matte', 'photo']);
+  }
+}

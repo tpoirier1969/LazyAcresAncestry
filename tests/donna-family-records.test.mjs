@@ -428,12 +428,38 @@ for (const [id, alias] of [
   ['I352464437372', 'Herbert Owczarzak'],
 ]) {
   const p = effective.individuals.get(id);
-  for (const k of ['name','famc','fams','birth','death']) assert.deepEqual(p[k],raw.individuals.get(id)[k]);
+  for (const k of ['name','famc','fams','death']) assert.deepEqual(p[k],raw.individuals.get(id)[k]);
+  if (id!=='I352464252568') assert.deepEqual(p.birth,raw.individuals.get(id).birth);
   assert.ok(p.alternateNames.includes(alias));
   assert.match(p.rawLines.join('\n'), /1 BURI\n2 PLAC Holy Cross Cemetery/);
   assert.match(p.rawLines.join('\n'), /lot 20, section W/);
 }
 assert.deepEqual(effective.families.get('F1658'),raw.families.get('F1658'));
 assert.ok(effective.sources.has('S_LAA_HOLY_CROSS_OWCZARZAK_BURIAL_INDEX'));
+const stAl = effective.families.get('F2269');
+for (const k of ['husband','wife']) assert.deepEqual(stAl[k],raw.families.get('F2269')[k]);
+assert.deepEqual(stAl.marriage,{date:'1882',place:'Środa Wielkopolska, Poland'});
+assert.deepEqual(new Set(stAl.children),new Set([...raw.families.get('F2269').children,'I_LAA_KATARZYNA_OWCZARCZAK_18920123','I_LAA_EDMUND_OWCZARZAK_19030613']));
+const jcParish = effective.individuals.get('I352464252568');
+const emParish = effective.individuals.get('I352464252093');
+assert.equal(jcParish.birth.date,'18 MAR 1895');
+assert.ok(jcParish.rawLines.includes('2 DATE 18 Mar 1896'));
+assert.equal(emParish.birth.date,'8 MAY 1902');
+assert.ok(emParish.rawLines.includes('2 DATE 28 May 1902'));
+for (const [id,d] of [['I352464252657','5 MAR 1893'],['I352464252415','8 MAY 1898'],['I352464252278','15 APR 1900'],['I352464221714','28 JAN 1905']]) {
+ const q=effective.individuals.get(id);
+ for(const k of ['name','famc','fams','birth']) assert.deepEqual(q[k],raw.individuals.get(id)[k]);
+ if (id==='I352464252415') assert.equal(q.death.place,'Doncaster registration district, South Yorkshire, England');
+ else assert.deepEqual(q.death,raw.individuals.get(id).death);
+ assert.ok(q.rawLines.join('\n').includes('1 BAPM\n2 DATE '+d));
+}
+const kaParish=effective.individuals.get('I_LAA_KATARZYNA_OWCZARCZAK_18920123');
+const edParish=effective.individuals.get('I_LAA_EDMUND_OWCZARZAK_19030613');
+assert.equal(kaParish.birth.date,'23 JAN 1892');
+assert.equal(edParish.birth.date,'13 JUN 1903');
+assert.equal(edParish.death.date,'31 MAR 1907');
+assert.ok(edParish.rawLines.join('\n').includes('1 BURI\n2 DATE 3 APR 1907'));
+for(const r of [kaParish,edParish]) assert.equal(primaryFamilyOfOrigin(r),'F2269');
+assert.deepEqual(effective.individuals.get('I352464438780'),raw.individuals.get('I352464438780'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

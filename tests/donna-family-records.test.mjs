@@ -422,5 +422,18 @@ assert.match(henryCorbett.rawLines.join('\n'), /Pueblo Chieftain on 22 March 199
 assert.ok(effective.sources.has('S_LAA_PUEBLO_CHIEFTAIN_HENRY_CORBETT_1992_INDEX'));
 assert.match(henryCorbett.rawLines.join('\n'), /Henry F\. and Annie F\./);
 assert.ok(effective.sources.has('S_LAA_QUINCY_BIRTH_REGISTER_HENRY_CORBETT_1916'));
+for (const [id, alias] of [
+  ['I352464252568', 'John Owczarzak'],
+  ['I352464437370', 'Gertrude Overpack'],
+  ['I352464437372', 'Herbert Owczarzak'],
+]) {
+  const p = effective.individuals.get(id);
+  for (const k of ['name','famc','fams','birth','death']) assert.deepEqual(p[k],raw.individuals.get(id)[k]);
+  assert.ok(p.alternateNames.includes(alias));
+  assert.match(p.rawLines.join('\n'), /1 BURI\n2 PLAC Holy Cross Cemetery/);
+  assert.match(p.rawLines.join('\n'), /lot 20, section W/);
+}
+assert.deepEqual(effective.families.get('F1658'),raw.families.get('F1658'));
+assert.ok(effective.sources.has('S_LAA_HOLY_CROSS_OWCZARZAK_BURIAL_INDEX'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

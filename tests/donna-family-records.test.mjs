@@ -469,5 +469,16 @@ assert.equal(pelagiaShip.death.place,'At sea, on a voyage from Bremen to Baltimo
 assert.match(pelagiaShip.rawLines.join('\n'), /Reported age seven differs/);
 assert.ok(stAl.citations.some(c=>c.sourceId==='S_LAA_BASIA_SRODA_OWCZARZAK_1882_1891'));
 assert.match(stAl.rawLines.join('\n'), /Lucas Owczarzak and Magdalena Filary.*Martin Cebulski and Antonina Olejniczak/);
+
+assert.ok(effective.sources.has('S_LAA_NARA_1940_DETROIT_HARTLAND_SCHAEFER'));
+for (const [id,line] of [['I352464252657',15],['I352464437119',13],['I352507557714',14]]) {
+  const p = effective.individuals.get(id);
+  const archival = raw.individuals.get(id);
+  for (const k of ['name','birth','death','famc','fams']) assert.deepEqual(p[k],archival[k]);
+  assert.match(p.rawLines.join('\n'), new RegExp('sheet 64A, household 217, line '+line));
+}
+assert.match(effective.individuals.get('I352464252657').rawLines.join('\n'), /Joseph Schaefer, age 48, Michigan-born, widowed/);
+assert.deepEqual(effective.families.get('F1586'),raw.families.get('F1586'));
+assert.deepEqual(effective.families.get('F1579'),raw.families.get('F1579'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

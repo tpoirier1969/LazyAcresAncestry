@@ -546,3 +546,20 @@ for (const [id, marker] of [['I352464242908', 'IMG0669'], ['I352464594277', 'IMG
   assert.deepEqual(person.fams, raw.individuals.get(id).fams);
 }
 assert.ok(effective.sources.has('S_LAA_LAUDERDALE_MEMORIAL_MITCHELL_MARKERS'));
+
+const annHamblin = effective.individuals.get('I352464594310');
+const annOriginal = raw.individuals.get(annHamblin.id);
+assert.deepEqual(annHamblin.birth, annOriginal.birth);
+assert.equal(annOriginal.death.date, undefined);
+assert.equal(annHamblin.death.date, '12 AUG 2007');
+assert.match(annHamblin.rawLines.join('\n'), /1 BURI\n2 DATE 16 AUG 2007\n2 PLAC Tridell Cemetery/);
+assert.match(annHamblin.rawLines.join('\n'), /Unnamed female Hamblin/);
+assert.deepEqual(annHamblin.famc, annOriginal.famc);
+assert.deepEqual(annHamblin.fams, annOriginal.fams);
+for (const id of ['F1931', 'F1789', 'F1835']) {
+  const family = effective.families.get(id);
+  const original = raw.families.get(id);
+  assert.deepEqual([family.husb, family.wife, family.children, family.marriage], [original.husb, original.wife, original.children, original.marriage]);
+}
+assert.ok(effective.sources.has('S_LAA_UTAH_HAMBLIN_BIRTH_INDEX_H65'));
+assert.ok(effective.sources.has('S_LAA_UTAH_TRIDELL_ANN_HAMBLIN_WISCH'));

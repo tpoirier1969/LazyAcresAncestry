@@ -89,5 +89,32 @@ assert.deepEqual(dennis.birth, archivedDennis.birth);
 assert.deepEqual(dennis.death, archivedDennis.death);
 assert.match(dennis.rawLines.join('\n'), /1 OBJE @O2236@/);
 assert(effective.sources.has('S_LAA_UCSD_DENNIS_SMALLWOOD_MEMORIAL'));
+// Original census locates the household; preserve the archived family and identifiers.
+const southfieldSource = 'S_LAA_NARA_1950_SOUTHFIELD_OZARZAK';
+for (const [id, line, image] of [
+  ['I352464252278', '4', 'O1042'],
+  ['I352464438784', '5', 'O1095'],
+  ['I352464438792', '6', 'O1467'],
+  ['I352464438793', '7', 'O2925'],
+]) {
+  const person = effective.individuals.get(id);
+  const originalPerson = raw.individuals.get(id);
+  const lines = person.rawLines.join('\n');
+  assert(lines.includes('SOUR @' + southfieldSource + '@'));
+  assert(lines.includes('dwelling 569, line ' + line + '.'));
+  assert(lines.includes('1 OBJE @' + image + '@'));
+  assert.deepEqual(person.famc, originalPerson.famc);
+  assert.deepEqual(person.birth, originalPerson.birth);
+}
+const sheila = effective.individuals.get('I352464438793');
+assert(sheila.alternateNames.includes('Sheila Bice'));
+assert.equal(sheila.death.date, '31 May 2003');
+assert.equal(sheila.death.place, 'Southfield, Oakland, Michigan, USA');
+assert.match(sheila.rawLines.join('\n'), /Providence Hospital/);
+assert.match(effective.individuals.get('I352464438792').rawLines.join('\n'), /1 OCCU Bricklayer in home construction/);
+assert(effective.sources.has(southfieldSource));
+assert(effective.sources.has('S_LAA_FARMINGTON_OBSERVER_BICE_20030605'));
+assert.deepEqual(effective.families.get('F2022').children, raw.families.get('F2022').children);
+assert.deepEqual(effective.families.get('F1078').children, raw.families.get('F1078').children);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

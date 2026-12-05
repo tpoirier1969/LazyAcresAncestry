@@ -286,5 +286,23 @@ for (const [id, line1920, line1930] of [
   assert.deepEqual(current.death, archived.death);
   assert.deepEqual(current.famc, archived.famc);
 }
+
+assert.ok(effective.sources.has('S_LAA_PA_ARCHIVES_BORON_BIRTH_INDEXES'));
+assert.ok(effective.sources.has('S_LAA_PA_ARCHIVES_GABRIEL_BORON_1958'));
+for (const [id, reference, sourceId] of [
+  ['I352465264971', 'file 222823', 'S_LAA_PA_ARCHIVES_BORON_BIRTH_INDEXES'],
+  ['I352465264980', 'file 155792', 'S_LAA_PA_ARCHIVES_BORON_BIRTH_INDEXES'],
+  ['I352465264973', 'file 212426', 'S_LAA_PA_ARCHIVES_BORON_BIRTH_INDEXES'],
+  ['I352465264966', 'state file 46327', 'S_LAA_PA_ARCHIVES_GABRIEL_BORON_1958'],
+]) {
+  const current = effective.individuals.get(id), archived = raw.individuals.get(id);
+  const lines = current.rawLines.join('\n');
+  assert.ok(lines.includes(reference) && lines.includes(sourceId));
+  assert.deepEqual(current.birth, archived.birth);
+  assert.deepEqual(current.death, archived.death);
+  assert.deepEqual(current.famc, archived.famc);
+}
+const gertrudeBoron = effective.individuals.get('I352465264973');
+assert.match(gertrudeBoron.rawLines.join('\n'), /18 December 1916 rather than the archived 15 December/);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

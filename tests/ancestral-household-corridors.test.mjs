@@ -96,6 +96,10 @@ for (const scene of [homeScene, donnaScene]) {
   const base = layoutSample(scene.people, scene.radius, scene.relationships);
   const baselinePositions = spreadFamilyLayout(base, scene.people, scene.relationships, scene.radius, scene.fullRelationships);
   const { familyGroups } = buildRelationshipGroups(scene.relationships, scene.visibleIds, scene.people);
+  const arrowIds = scene.parentBranchFamilies.map(({personId}) => personId);
+  const renderedRoutes = planFamilyRoutes(familyGroups, id => scene.surfaceXY(scene.positions.get(id)), arrowIds);
+  assert.equal(crossingCount(scene.relationshipPlan.familyRoutes), crossingCount(renderedRoutes),
+    'the scored route uses the same points as a route rebuilt from the rendered layout');
   const baselineRoutes = planFamilyRoutes(familyGroups,
     id => scene.surfaceXY(baselinePositions.get(id)), scene.parentBranchFamilies.map(({personId}) => personId));
   assert.ok(crossingCount(scene.relationshipPlan.familyRoutes) <= crossingCount(baselineRoutes),

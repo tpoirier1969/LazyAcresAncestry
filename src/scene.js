@@ -153,8 +153,13 @@ export class GlobeScene extends CoreGlobeScene {
         const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
         const plans = new WeakMap();
         scoring = {
-          score(points) {
-            const routes = planFamilyRoutes(familyGroups, id => points.get(id), ancestorArrowIds);
+          score: points => {
+            // Compare the same surface coordinates the renderer and route worker use.
+            // Near ties can choose different crossings after sphere projection.
+            const routes = planFamilyRoutes(familyGroups, id => {
+              const p = points.get(id);
+              return p ? this.surfaceXY(tangentPoint(p.x, p.y, this.radius)) : null;
+            }, ancestorArrowIds);
             plans.set(points, routes);
             return routes.reduce((sum, route) => sum
               + Object.values(route.crossings || {}).flat().length, 0);

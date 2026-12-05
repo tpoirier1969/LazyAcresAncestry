@@ -27,6 +27,8 @@ const rantaChildren=new Map([
 const thomasRantaSon='I_LAA_THOMAS_HENRIKSSON_RANTA_18230706';
 const rantaOrigins=[{"kid":"I_LAA_ANNA_THOMASDOTTER_SALO_RANTA","dad":"I_LAA_THOMAS_MATTSSON_BENGTILA_SALO_1769","mom":"I_LAA_ANNA_THOMASDOTTER_MIKKOLA_SALO_1773","fam":"F_LAA_THOMAS_BENGTILA_ANNA_MIKKOLA","birth":"8 AUG 1797","bapt":"13 AUG 1797","marr":"15 DEC 1791","vbr":40,"vm":149,"house":98,"page":16,"old":188,"oldpage":17,"houseName":"Salo","father":"Thomas Mattsson /Bengtilä Salo/","mother":"Anna Thomasdotter /Mikkola/","dobFather":"6 AUG 1769","dobMother":"29 APR 1773","variants":[]},{"kid":"I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA","dad":"I40538615718","mom":"I_LAA_MARIA_THOMASDOTTER_MIKKOLA_JUSSILA_1775","fam":"F_LAA_LARS_TAKALO_EILOLA_MARIA_MIKKOLA","birth":"21 APR 1800","bapt":null,"marr":"18 FEB 1795","vbr":46,"vm":150,"house":120,"page":38,"old":211,"oldpage":40,"houseName":"Jussila","father":null,"mother":"Maria Thomasdotter /Mikkola/","dobFather":null,"dobMother":"12 MAR 1775","variants":["Wallborg Larsdotter /Takalo-Eilola/","Wallborg Larsdotter /Jussila/"]}];
 const rantaNext=[{"h":"I_LAA_HENRIK_RANTA_EILOLA_17920627","w":"I_LAA_ANNA_THOMASDOTTER_SALO_RANTA","f":"F_LAA_HENRIK_RANTA_ANNA_SALO","c":"I_LAA_ANNA_ELISABETHA_HENRIKSDOTTER_RANTA_18211201","birth":"1 DEC 1821","marriage":"22 OCT 1821","scan":90},{"h":"I_LAA_THOMAS_RANTA_EILOLA_17960128","w":"I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA","f":"F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA","c":"I_LAA_MARIA_THOMASDOTTER_RANTA_18211202","birth":"2 DEC 1821","marriage":"20 FEB 1821","scan":91}];
+const ohrAnna = 'I40538616805', ohrLena = 'I40538615582';
+const ohrMoved = [ohrAnna, ohrLena];
 const eliasFamily='F_LAA_ELIAS_RANTA_EILOLA_MIKKOLA';
 const eliasWife='I_LAA_LISA_THOMASDOTTER_MIKKOLA_17850522';
 const eliasChildren=new Map([["I_LAA_CARIN_ELIASDOTTER_RANTA_18060914", "14 SEP 1806", "60"], ["I_LAA_ELISABETH_ELIASDOTTER_RANTA_18081028", "28 OCT 1808", "64"], ["I_LAA_ANNA_CHRISTINA_ELIASDOTTER_RANTA_18110213", "13 FEB 1811", "67"], ["I_LAA_MARIA_BRITA_ELIASDOTTER_RANTA_18130414", "14 APR 1813", "71"]].map(([id,date,scan])=>[id,{date,scan}]));
@@ -200,6 +202,8 @@ for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
+  case 'F276': expected.children=expected.children.filter(id=>!ohrMoved.includes(id)); break;
+  case 'F277': expected.children.push(...ohrMoved); break;
   case 'F370': expected.children=replaceChild(expected.children,elsaPajari,parikkalaMaria); break;
   case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)).concat(before.families.get('F40').children,before.families.get('F41').children); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
@@ -237,6 +241,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F276'&&r.type!=='spouse'&&ohrMoved.includes(r.to)) continue;
  if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
  if(r.familyId==='F1253'&&r.type!=='spouse'&&r.to==='I352058970749') continue;
  if(r.familyId==='F395'&&r.type!=='spouse'&&r.to==='I79003190525') continue;
@@ -1255,3 +1260,33 @@ for(const [id,alias,dob,bapt] of [['I352058969970','I350034390538','02 JAN 1815'
 }
 assert.equal(after.individuals.get('I352058969969').death.date,'05 MAY 1820');
 assert.ok(after.individuals.get('I352058969969').rawLines.includes('2 DATE 21 MAY 1820'));
+
+// Karstula p. 282 distinguishes the two identically named fathers in Ohramäki.
+const ohrPhotos = person => person.rawLines.filter(line => line.startsWith('1 OBJE '));
+assert.equal(after.families.get('F276').husb, 'I40538616806');
+assert.equal(after.families.get('F277').husb, 'I352470357795');
+assert.equal(after.families.get('F276').wife, 'I40538616163');
+assert.equal(after.families.get('F277').wife, 'I40538616163');
+assert.deepEqual(after.families.get('F276').children, before.families.get('F276').children.filter(id => !ohrMoved.includes(id)));
+assert.deepEqual(after.families.get('F277').children, ohrMoved);
+for (const [id, descendantFamily, source] of [[ohrAnna, 'F659', 'S_LAA_KARSTULA_ANNA_KAISA_1862'], [ohrLena, 'F2529', 'S_LAA_KARSTULA_LENA_1868']]) {
+ const p = after.individuals.get(id);
+ const old = before.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(old), 'F276');
+ assert.equal(primaryFamilyOfOrigin(p), 'F277');
+ assert.deepEqual(p.fams, old.fams);
+ assert.deepEqual(ohrPhotos(p), ohrPhotos(old));
+ assert.equal(p.birth.date,old.birth.date);
+ assert.deepEqual(after.families.get(descendantFamily).children, before.families.get(descendantFamily).children);
+ assert.ok(after.sources.has(source));
+ assert.ok(p.rawLines.includes('2 SOUR @'+source+'@'));
+ assert.ok(p.rawLines.includes('1 SOUR @S_LAA_KARSTULA_OHRAMAKI_CHILDREN_282@'));
+}
+for (const id of ['I352256223206','I352226176922']) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)), 'F276', 'ambiguous Johanna IDs are not reassigned');
+assert.match(after.families.get('F276').rawLines.join('\n'),/Unverified legacy event/);
+assert.equal(after.families.get('F277').marriage.date, before.families.get('F277').marriage.date);
+assert.deepEqual(validateGedcomFamilyGraph(after), []);
+
+assert.ok(after.sources.has('S_LAA_NJ_MARRIAGE_INDEX_SEMPLE_MCMICHAEL_1948'));
+assert.ok(after.families.get('F1205').rawLines.includes('2 SOUR @S_LAA_NJ_MARRIAGE_INDEX_SEMPLE_MCMICHAEL_1948@'));
+assert.equal(after.families.get('F1205').marriage.date,'31 JAN 1948');

@@ -244,8 +244,11 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     coupleLanes.push(route);
   }
 
+  // Projection can introduce tiny differences between children in the same row.
+  // Group those sub-pixel ties before applying the lane and family tiebreakers.
+  const rowOrder = y => Math.round(y * 1e6);
   candidates.sort((a, b) => (
-    a.childAnchorY - b.childAnchorY
+    rowOrder(a.childAnchorY) - rowOrder(b.childAnchorY)
     || (Number(a.lane) || 0) - (Number(b.lane) || 0)
     || a.minX - b.minX
     || a.maxX - b.maxX

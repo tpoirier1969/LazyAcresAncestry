@@ -256,5 +256,16 @@ for (const [id, record] of indexedPolishChildren) {
   assert.deepEqual(current.famc, archived.famc);
 }
 assert.ok(effective.sources.has('S_LAA_BASIA_KRETKOW_ZERKOW_IZYDORCZYK_SIBLINGS'));
+for (const id of ['I352465264966', 'I352464381743', 'I352465264973', 'I352465264968', 'I352465264971']) {
+  const current = effective.individuals.get(id), archived = raw.individuals.get(id);
+  assert.match(current.rawLines.join('\n'), /2 DATE 11 APR 1940[\s\S]*?S_LAA_NARA_1940_NEW_CASTLE_BORON/);
+  assert.deepEqual(current.birth, archived.birth);
+  assert.deepEqual(current.death, archived.death);
+  assert.deepEqual(current.famc, archived.famc);
+}
+assert.match(sophieBoron.rawLines.join('\n'), /1 OCCU Sorter in a bronze works/);
+const josephBoron = effective.individuals.get('I352465264971').rawLines.join('\n');
+assert.match(josephBoron, /1 OCCU Truck driver/);
+assert.match(josephBoron, /distinct from Sophie’s later husband Joseph Kapraly/);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

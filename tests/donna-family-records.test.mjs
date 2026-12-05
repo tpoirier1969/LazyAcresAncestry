@@ -267,5 +267,24 @@ assert.match(sophieBoron.rawLines.join('\n'), /1 OCCU Sorter in a bronze works/)
 const josephBoron = effective.individuals.get('I352465264971').rawLines.join('\n');
 assert.match(josephBoron, /1 OCCU Truck driver/);
 assert.match(josephBoron, /distinct from Sophie’s later husband Joseph Kapraly/);
+
+const boronCensus1920 = 'S_LAA_NARA_1920_NEW_CASTLE_BORON';
+const boronCensus1930 = 'S_LAA_NARA_1930_NEW_CASTLE_BORON';
+assert.match(effective.sources.get(boronCensus1920).rawLines.join('\n'), /T625 reel 1586, dwelling 164, family 200/);
+assert.match(effective.sources.get(boronCensus1930).rawLines.join('\n'), /T626 reel 2060, dwelling 146, family 159/);
+for (const [id, line1920, line1930] of [
+  ['I352465264966', 32, 44], ['I352464381743', 33, 45], ['I352465264971', 34, 46],
+  ['I352465264980', 35, 47], ['I352465264973', 36, 48], ['I352465264968', null, 49],
+]) {
+  const current = effective.individuals.get(id), archived = raw.individuals.get(id);
+  const lines = current.rawLines.join('\n');
+  const place = 'New Castle, Lawrence County, Pennsylvania, USA';
+  if (line1920 === null) assert.ok(!lines.includes(boronCensus1920));
+  else assert.ok(lines.includes(`1 RESI\n2 DATE 10 JAN 1920\n2 PLAC ${place}\n2 SOUR @${boronCensus1920}@\n3 PAGE Line ${line1920}:`));
+  assert.ok(lines.includes(`1 RESI\n2 DATE 10 APR 1930\n2 PLAC ${place}\n2 SOUR @${boronCensus1930}@\n3 PAGE Line ${line1930}:`));
+  assert.deepEqual(current.birth, archived.birth);
+  assert.deepEqual(current.death, archived.death);
+  assert.deepEqual(current.famc, archived.famc);
+}
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

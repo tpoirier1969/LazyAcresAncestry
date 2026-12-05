@@ -55,6 +55,7 @@ assert(janice.alternateNames.includes('Janice Marie Badder'));
 assert(janice.alternateNames.includes('Janice M Gugdzial'));
 assert.equal(lauretta.name, 'Lauretta A Guzdzial');
 assert(lauretta.alternateNames.includes('Lauretta A Gugdzial'));
+assert(lauretta.alternateNames.includes('Laurie Mazur'));
 assert.deepEqual(lauretta.death, raw.individuals.get(lauretta.id).death);
 assert.deepEqual(effective.families.get('F2021').children, raw.families.get('F2021').children);
 assert.match(janice.rawLines.join('\n'), /S_LAA_NARA_1950_SOUTHFIELD_GUZDZIAL/);

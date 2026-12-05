@@ -160,5 +160,12 @@ assert.equal((elderLines.match(/2 TYPE Arrival\n2 DATE 1913/g) || []).length, 1)
 assert.deepEqual(elderJoseph.birth, raw.individuals.get(elderJoseph.id).birth);
 assert.deepEqual(elderJoseph.famc, raw.individuals.get(elderJoseph.id).famc);
 assert.deepEqual(effective.families.get('F2007').children, raw.families.get('F2007').children);
+const stateCard = 'S_LAA_MICHIGAN_WWI_JOE_LIEPINAITIE_450492';
+assert(effective.sources.has(stateCard));
+assert.match(elderLines, /1 _MILT\n2 DATE 11 May 1918\n2 PLAC Detroit, Wayne, Michigan, USA/);
+assert.match(elderLines, /2 DATE 14 DEC 1918\n2 NOTE Appointed sergeant/);
+assert.match(elderLines, /No overseas service recorded on this card/);
+assert.match(elderLines, /Card corroborates 25 February 1887/);
+assert.match(raw.individuals.get(elderJoseph.id).rawLines.join('\n'), /2 DATE 11 May 1918\n2 PLAC St. Louis/);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

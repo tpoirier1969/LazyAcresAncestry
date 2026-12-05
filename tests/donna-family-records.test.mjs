@@ -138,5 +138,27 @@ for (const [id,line] of [['I352464367185','10'], ['I352464229895','11']]) {
   assert(notes.includes('dwelling 220, line ' + line));
 }
 assert(effective.sources.has('S_LAA_NARA_1950_DETROIT_SAMUELS'));
+const originalSources = {
+  'I352464221724': ['1920', '1930'],
+  'I352464229895': ['1930', '1940'],
+  'I352464367000': ['1930', '1940'],
+  'I352435524214': ['1940'],
+};
+for (const [id, years] of Object.entries(originalSources)) {
+  const person = effective.individuals.get(id);
+  for (const year of years) {
+    const key = 'S_LAA_NARA_' + year + '_DETROIT_LIEPINAITIS';
+    assert(effective.sources.has(key));
+    assert(person.rawLines.join('\n').includes('SOUR @' + key + '@'));
+  }
+}
+const elderJoseph = effective.individuals.get('I352464221724');
+const elderLines = elderJoseph.rawLines.join('\n');
+assert.match(elderLines, /1 OCCU Laborer in an automobile factory/);
+assert.match(elderLines, /1 OCCU Carpenter in automobile manufacturing/);
+assert.equal((elderLines.match(/2 TYPE Arrival\n2 DATE 1913/g) || []).length, 1);
+assert.deepEqual(elderJoseph.birth, raw.individuals.get(elderJoseph.id).birth);
+assert.deepEqual(elderJoseph.famc, raw.individuals.get(elderJoseph.id).famc);
+assert.deepEqual(effective.families.get('F2007').children, raw.families.get('F2007').children);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

@@ -1311,3 +1311,17 @@ assert.deepEqual(validateGedcomFamilyGraph(after), []);
 assert.ok(after.sources.has('S_LAA_NJ_MARRIAGE_INDEX_SEMPLE_MCMICHAEL_1948'));
 assert.ok(after.families.get('F1205').rawLines.includes('2 SOUR @S_LAA_NJ_MARRIAGE_INDEX_SEMPLE_MCMICHAEL_1948@'));
 assert.equal(after.families.get('F1205').marriage.date,'31 JAN 1948');
+
+const poirierBerthier = after.families.get('F596');
+assert.deepEqual(shape(poirierBerthier),shape(before.families.get('F596')));
+assert.equal(poirierBerthier.marriage.date,'25 Jan 1796');
+assert.equal(poirierBerthier.rawLines.filter(line=>line==='1 MARR').length,1);
+assert.ok(poirierBerthier.rawLines.some(line=>line.startsWith('1 NOTE The archival export gives a second marriage in 1826')));
+assert.equal(after.families.get('F2346').marriage.date,'17 OCT 1826');
+assert.ok(after.sources.has('S_LAA_BERTHIER_BACON_MARRIAGE_1826'));
+assert.ok(after.sources.has('S_LAA_BERTHIER_POIRIER_REPERTOIRE_1807'));
+assert.equal(after.individuals.get('I40538615031').death.date,before.individuals.get('I40538615031').death.date);
+const lauretta = after.individuals.get('I352466056882');
+assert.equal(lauretta.death.date,before.individuals.get(lauretta.id).death.date);
+assert.ok(lauretta.rawLines.some(line=>line.startsWith('3 PAGE Janice Badder died on 13 April 2024')));
+assert.ok(after.sources.has('S_LAA_BADDER_FUNERAL_NOTICE_2024'));

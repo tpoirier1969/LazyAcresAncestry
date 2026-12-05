@@ -381,5 +381,16 @@ const archiveWeddingMcM = raw.families.get('F1205');
 for (const k of ['husband','wife','children']) assert.deepEqual(weddingMcM[k],archiveWeddingMcM[k]);
 assert.match(weddingMcM.rawLines.join('\n'), /31 JAN 1948\n2 PLAC Trinity Methodist Church, Rahway/);
 assert.deepEqual(effective.families.get('F182'), raw.families.get('F182'));
+const leonMcM = effective.individuals.get('I352464435559');
+const lillianMcM = effective.individuals.get('I352464435837');
+assert.ok(leonMcM.alternateNames.includes('Roy Leon McMichael'));
+assert.ok(lillianMcM.alternateNames.includes('Lillian Nelsina McMichael'));
+for (const p of [leonMcM, lillianMcM]) {
+  for (const k of ['name','famc','fams','birth','death']) assert.deepEqual(p[k],raw.individuals.get(p.id)[k]);
+}
+const leonWedding = effective.families.get('F1200');
+for (const k of ['husband','wife','children']) assert.deepEqual(leonWedding[k],raw.families.get('F1200')[k]);
+assert.match(leonWedding.rawLines.join('\n'), /23 Apr 1938\n2 PLAC First Presbyterian Church, Woodbridge/);
+assert.ok(effective.sources.has('S_LAA_WOODBRIDGE_LEADER_JOURNAL_NIER_MCMICHAEL_1938'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

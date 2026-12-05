@@ -225,5 +225,22 @@ for (const id of ['F2444', 'F2094']) {
 }
 assert.match(effective.families.get('F2444').rawLines.join('\n'), /Kretków Roman Catholic marriage, entry 3 of 1867/);
 assert.match(effective.families.get('F2094').rawLines.join('\n'), /Żerków civil register entry 30 of 1899/);
+const kapralyFamily = effective.families.get('F_LAA_JOSEPH_KAPRALY_SOPHIE_BORON');
+assert.equal(kapralyFamily.husb, 'I_LAA_JOSEPH_J_KAPRALY');
+assert.equal(kapralyFamily.wife, 'I352465264968');
+assert.deepEqual(kapralyFamily.children, ['I_LAA_SUSAN_MARIE_MCCONNELL']);
+assert.ok(!kapralyFamily.marriage?.date);
+assert.deepEqual(effective.families.get('F1709'), raw.families.get('F1709'));
+const sophieBoron = effective.individuals.get(kapralyFamily.wife);
+assert.deepEqual(sophieBoron.famc, raw.individuals.get(sophieBoron.id).famc);
+assert.ok(sophieBoron.fams.includes(kapralyFamily.id));
+assert.ok(sophieBoron.alternateNames.includes('Sophie Kapraly'));
+const susan = effective.individuals.get(kapralyFamily.children[0]);
+assert.equal(susan.birth.date, '18 OCT 1950');
+assert.equal(susan.death.date, '9 JAN 2021');
+assert.equal(susan.fams.length, 0);
+assert.ok(effective.sources.has('S_LAA_NARA_1950_NEW_CASTLE_BORON'));
+assert.ok(effective.sources.has('S_LAA_MCCONNELL_FAMILY_NOTICE_2021'));
+assert.ok(!effective.sources.get('S_LAA_MCCONNELL_FAMILY_NOTICE_2021').rawLines.join('\n').includes('http'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

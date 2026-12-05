@@ -1322,7 +1322,8 @@ assert.ok(poirierBerthier.rawLines.some(line=>line.startsWith('1 NOTE The archiv
 assert.equal(after.families.get('F2346').marriage.date,'17 OCT 1826');
 assert.ok(after.sources.has('S_LAA_BERTHIER_BACON_MARRIAGE_1826'));
 assert.ok(after.sources.has('S_LAA_BERTHIER_POIRIER_REPERTOIRE_1807'));
-assert.equal(after.individuals.get('I40538615031').death.date,before.individuals.get('I40538615031').death.date);
+assert.equal(before.individuals.get('I40538615031').death.date,'13 August 1826');
+assert.equal(after.individuals.get('I40538615031').death.date,undefined);
 const lauretta = after.individuals.get('I352466056882');
 assert.equal(lauretta.death.date,before.individuals.get(lauretta.id).death.date);
 assert.ok(lauretta.rawLines.some(line=>line.startsWith('3 PAGE Janice Badder died on 13 April 2024')));
@@ -1344,3 +1345,15 @@ assert.deepEqual(after.families.get('F1928').rawLines,before.families.get('F1928
 assert.equal(after.families.get('F385').marriage.date,'30 DEC 1828');
 assert.equal(after.families.get('F385').rawLines.filter(line=>line==='1 MARR').length,1);
 assert.ok(after.families.get('F385').rawLines.some(line=>line.includes('20 April 1837')));
+
+// Conflicting historical transcriptions do not transfer dates or identity.
+const baconRecord=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @I40538615031@ INDI'));
+const baconFamily=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @F2346@ FAM'));
+assert.doesNotMatch(baconRecord,/^1 (?:DEAT|BURI)(?: |$)/m);
+assert.match(baconRecord,/13 August 1826.*1,70699::4078741/);
+assert.match(baconFamily,/1 MARR\n2 DATE 17 OCT 1826/);
+assert.ok(after.sources.has('S_LAA_BACON_BURIAL_CONFLICT_1826_1832'));
+const wroFamily=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @F1559@ FAM'));
+assert.match(wroFamily,/1 MARR\n2 DATE 1888/);
+assert.match(wroFamily,/1 MARR\n2 DATE 19 Oct 1891[\s\S]*Laurent Wróblewski[\s\S]*Walenty Woblowski/);
+assert.ok(after.sources.has('S_LAA_ST_ALBERTUS_MARRIAGE_1891_CEBULSKA'));

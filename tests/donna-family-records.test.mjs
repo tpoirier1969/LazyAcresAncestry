@@ -316,5 +316,18 @@ assert.match(maryDarcy.rawLines.join('\n'), /April 19 county and May 3 city memo
 assert.ok(effective.sources.has('S_LAA_SIR17_DARCY_TRAVERSO_2021'));
 assert.ok(effective.sources.has('S_LAA_SANTA_ROSA_MARY_TRAVERSO_2016'));
 assert.deepEqual(effective.families.get('F1032'), raw.families.get('F1032'));
+
+const stadlerObituary = 'S_LAA_NORTHVILLE_RECORD_HENRIETTA_STADLER_2001';
+const henriettaStadler = effective.individuals.get('I352464242903');
+const albertStadler = effective.individuals.get('I352464594281');
+assert.ok(henriettaStadler.alternateNames.includes('Henrietta A. Stadler'));
+assert.equal(henriettaStadler.birth.place, 'Union Township, Lawrence County, Pennsylvania, USA');
+assert.deepEqual(henriettaStadler.death, raw.individuals.get(henriettaStadler.id).death);
+assert.match(henriettaStadler.rawLines.join('\n'), /1 BURI\n2 PLAC Mount Olivet Cemetery, Detroit/);
+assert.equal(albertStadler.death.date, '1993');
+assert.ok(!albertStadler.death.place);
+assert.ok(effective.sources.has(stadlerObituary));
+assert.ok(!effective.sources.get(stadlerObituary).rawLines.join('\n').includes('http'));
+assert.deepEqual(effective.families.get('F1956'), raw.families.get('F1956'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

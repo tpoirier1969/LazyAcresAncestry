@@ -403,5 +403,17 @@ for (const k of ['husband','wife','children','marriage']) assert.deepEqual(peter
 assert.match(peterMarriageMcM.rawLines.join('\n'), /Dorothy Tompkins and Peter A\. McMichael/);
 assert.match(leonWedding.rawLines.join('\n'), /Lillian Nier and Roy L\. McMichael/);
 assert.ok(effective.sources.has('S_LAA_NJ_DEATH_INDEX_DOROTHY_MCMICHAEL_1988'));
+for (const [id, alias, source, observation] of [
+  ['I352464436762', 'Peter Frank Schultz', 'S_LAA_BURTON_PETER_SCHULTZ_1941', /age code 146/],
+  ['I352464252915', 'Frances M. Schultz', 'S_LAA_KOKOMO_INDEX_FRANCES_SCHULTZ_1970', /died 13 December 1970/],
+  ['I352464436763', 'Rita Patricia (Pat) Corbett', 'S_LAA_CRYSTAL_LAKE_INDEX_RITA_CORBETT_1994', /age 81 conflicts with archival age 72/],
+]) {
+  const p = effective.individuals.get(id);
+  for (const k of ['name','famc','fams','birth','death']) assert.deepEqual(p[k],raw.individuals.get(id)[k]);
+  assert.ok(p.alternateNames.includes(alias));
+  assert.ok(effective.sources.has(source));
+  assert.match(p.rawLines.join('\n'), observation);
+}
+for (const f of ['F1518','F1519','F1244']) assert.deepEqual(effective.families.get(f),raw.families.get(f));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

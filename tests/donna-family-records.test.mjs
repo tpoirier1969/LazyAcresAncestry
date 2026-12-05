@@ -167,5 +167,19 @@ assert.match(elderLines, /2 DATE 14 DEC 1918\n2 NOTE Appointed sergeant/);
 assert.match(elderLines, /No overseas service recorded on this card/);
 assert.match(elderLines, /Card corroborates 25 February 1887/);
 assert.match(raw.individuals.get(elderJoseph.id).rawLines.join('\n'), /2 DATE 11 May 1918\n2 PLAC St. Louis/);
+const miamiSource = 'S_LAA_NARA_1950_MIAMI_BEACH_DYSARZ';
+assert.ok(effective.sources.has(miamiSource));
+for (const id of ['I352464591391', 'I352464242894', 'I352464734257']) {
+  const profile = effective.individuals.get(id);
+  assert.ok(profile.rawLines.join('\n').includes('2 SOUR @' + miamiSource + '@'));
+  assert.deepEqual(profile.birth, raw.individuals.get(id).birth);
+  assert.deepEqual(profile.famc, raw.individuals.get(id).famc);
+  assert.deepEqual(profile.fams, raw.individuals.get(id).fams);
+}
+const art = effective.individuals.get('I352464734257').rawLines.join('\n');
+assert.match(art, /1 OCCU Pianist\n2 DATE 1950/);
+assert.match(art, /does not establish whether the concert went ahead/);
+assert.ok(effective.sources.has('S_LAA_MIDLAND_REPORTER_TELEGRAM_ART_DARCY_1992'));
+assert.deepEqual(effective.families.get('F1274'), raw.families.get('F1274'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

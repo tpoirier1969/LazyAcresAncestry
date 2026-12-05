@@ -242,5 +242,19 @@ assert.equal(susan.fams.length, 0);
 assert.ok(effective.sources.has('S_LAA_NARA_1950_NEW_CASTLE_BORON'));
 assert.ok(effective.sources.has('S_LAA_MCCONNELL_FAMILY_NOTICE_2021'));
 assert.ok(!effective.sources.get('S_LAA_MCCONNELL_FAMILY_NOTICE_2021').rawLines.join('\n').includes('http'));
+const indexedPolishChildren = [
+  ['I352464242887', '1546631'], ['I352464381734', '1507623'],
+  ['I352464381736', '1549241'], ['I352464381737', '922418'],
+  ['I352464381733', '1242910'], ['I352464381738', '1013294'],
+  ['I352464381743', '1150628'],
+];
+for (const [id, record] of indexedPolishChildren) {
+  const current = effective.individuals.get(id), archived = raw.individuals.get(id);
+  assert.ok(current.rawLines.join('\n').includes('BaSIA ' + record));
+  assert.deepEqual(current.birth, archived.birth);
+  assert.deepEqual(current.death, archived.death);
+  assert.deepEqual(current.famc, archived.famc);
+}
+assert.ok(effective.sources.has('S_LAA_BASIA_KRETKOW_ZERKOW_IZYDORCZYK_SIBLINGS'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

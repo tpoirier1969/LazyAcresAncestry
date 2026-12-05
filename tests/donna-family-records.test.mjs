@@ -181,5 +181,21 @@ assert.match(art, /1 OCCU Pianist\n2 DATE 1950/);
 assert.match(art, /does not establish whether the concert went ahead/);
 assert.ok(effective.sources.has('S_LAA_MIDLAND_REPORTER_TELEGRAM_ART_DARCY_1992'));
 assert.deepEqual(effective.families.get('F1274'), raw.families.get('F1274'));
+const bielicki1940 = 'S_LAA_NARA_1940_DETROIT_BIELICKI';
+const bielicki1950 = 'S_LAA_NARA_1950_DETROIT_BIELICKI';
+for (const sourceId of [bielicki1940, bielicki1950]) assert.ok(effective.sources.has(sourceId));
+for (const id of ['I352464591365', 'I352464242891', 'I352464242904', 'I352465259841']) {
+  const person = effective.individuals.get(id);
+  assert.deepEqual(person.fams, raw.individuals.get(id).fams);
+  assert.deepEqual(person.famc, raw.individuals.get(id).famc);
+  assert.deepEqual(person.birth, raw.individuals.get(id).birth);
+}
+assert.match(effective.individuals.get('I352464591365').rawLines.join('\n'), /1 OCCU Property management/);
+assert.match(effective.individuals.get('I352464242891').rawLines.join('\n'), /1 OCCU Bookkeeping machine operator/);
+const harry = effective.individuals.get('I352464242904').rawLines.join('\n');
+assert.match(harry, /1 NAME Harry \/Darcy\//);
+assert.match(harry, /2 DATE 5 APR 1940/);
+assert.match(harry, /does not resolve the competing biological parent claims/);
+for (const id of ['F1276', 'F2094', 'F2083', 'F1987']) assert.deepEqual(effective.families.get(id), raw.families.get(id));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

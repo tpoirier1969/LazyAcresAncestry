@@ -495,5 +495,22 @@ assert.deepEqual(effective.individuals.get('I352465259841'),raw.individuals.get(
 for (const fid of ['F2094','F2083','F1987'])
   for (const k of ['husb','wife','children','marriage'])
     assert.deepEqual(effective.families.get(fid)[k],raw.families.get(fid)[k]);
+
+for (const [id,need] of [
+  ['I352464221714', /Harry, age five, Michigan-born, son in the household of Frank and Maggie/],
+  ['I352464229812', /Mary, three, Pennsylvania-born, daughter[\s\S]+Maryanna, twelve, Pennsylvania-born/],
+  ['I352464242887', /Michael, 26, recorded as brother of the head/]
+]) {
+  const current=effective.individuals.get(id);
+  for(const k of ['name','birth','death','famc','fams']) assert.deepEqual(current[k],raw.individuals.get(id)[k]);
+  assert.match(current.rawLines.join('\n'),need);
+}
+for (const id of ['S_LAA_NARA_1910_PITTSBURGH_IZYDORCZYK','S_LAA_NARA_1910_DETROIT_OWCZARZAK'])
+  assert.ok(effective.sources.has(id));
+assert.deepEqual(effective.families.get('F915'),raw.families.get('F915'));
+
+assert.ok(effective.sources.has('S_LAA_MACOMB_OBITUARY_INDEX_SCHAFFER_1970_1971'));
+assert.match(effective.individuals.get('I352464221714').rawLines.join('\n'), /Jerome J\. Schaffer, age 65, indexed on 30 October 1970/);
+assert.match(effective.individuals.get('I352464229812').rawLines.join('\n'), /Darzy is the index’s possible maiden name, not proof of an additional marriage/);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

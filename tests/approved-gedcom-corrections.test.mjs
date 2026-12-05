@@ -203,6 +203,7 @@ for(const [id,f] of before.families){
  if(mapFamily(id)!==id) continue;
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
+  case 'F1452': expected.children=replaceChild(expected.children,'I40538616866',null); break;
   case 'F276': expected.children=expected.children.filter(id=>!ohrMoved.includes(id)); break;
   case 'F277': expected.children.push(...ohrMoved); break;
   case 'F2034': expected.children=replaceChild(expected.children,'I40538616806','I352470357795'); break;
@@ -243,6 +244,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F1452'&&r.type!=='spouse'&&r.to==='I40538616866') continue;
  if(r.familyId==='F276'&&r.type!=='spouse'&&ohrMoved.includes(r.to)) continue;
  if(r.familyId==='F2034'&&r.type!=='spouse'&&r.to==='I40538616806') continue;
  if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
@@ -1325,3 +1327,20 @@ const lauretta = after.individuals.get('I352466056882');
 assert.equal(lauretta.death.date,before.individuals.get(lauretta.id).death.date);
 assert.ok(lauretta.rawLines.some(line=>line.startsWith('3 PAGE Janice Badder died on 13 April 2024')));
 assert.ok(after.sources.has('S_LAA_BADDER_FUNERAL_NOTICE_2024'));
+
+const takaJohan=after.individuals.get('I40538616866');
+assert.equal(primaryFamilyOfOrigin(takaJohan),'F816');
+assert.deepEqual(takaJohan.famc,[{familyId:'F816',pedigree:'birth'}]);
+assert.equal(takaJohan.birth.date,'23 NOV 1797');
+assert.equal(takaJohan.death.date,'1 OCT 1856');
+assert.equal(takaJohan.rawLines.filter(line=>line==='1 BIRT').length,1);
+assert.equal(takaJohan.rawLines.filter(line=>line==='1 DEAT').length,1);
+assert.ok(takaJohan.rawLines.includes('1 OBJE @O1235@')&&takaJohan.rawLines.includes('1 OBJE @O876@'));
+assert.ok(takaJohan.rawLines.some(l=>l.includes('24 September 1856')));
+assert.ok(!after.individuals.has('I352249822068'));
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352049312856')),'F721');
+assert.deepEqual(after.families.get('F385').children,before.families.get('F385').children);
+assert.deepEqual(after.families.get('F1928').rawLines,before.families.get('F1928').rawLines);
+assert.equal(after.families.get('F385').marriage.date,'30 DEC 1828');
+assert.equal(after.families.get('F385').rawLines.filter(line=>line==='1 MARR').length,1);
+assert.ok(after.families.get('F385').rawLines.some(line=>line.includes('20 April 1837')));

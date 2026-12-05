@@ -480,5 +480,20 @@ for (const [id,line] of [['I352464252657',15],['I352464437119',13],['I3525075577
 assert.match(effective.individuals.get('I352464252657').rawLines.join('\n'), /Joseph Schaefer, age 48, Michigan-born, widowed/);
 assert.deepEqual(effective.families.get('F1586'),raw.families.get('F1586'));
 assert.deepEqual(effective.families.get('F1579'),raw.families.get('F1579'));
+
+const harryOriginals = effective.individuals.get('I352464242904');
+assert.match(harryOriginals.rawLines.join('\n'), /Henryk, age about four, Michigan-born, recorded as son/);
+assert.match(harryOriginals.rawLines.join('\n'), /Harry Izydorczyk, 14, Michigan-born/);
+assert.match(harryOriginals.rawLines.join('\n'), /Harry A\. Darcy, age 34/);
+for (const sid of ['1920_DETROIT_PETRONELA','1930_DETROIT_HARRY_BIELICKI','1950_FORT_WORTH_DARCY']) {
+  assert.ok(effective.sources.has('S_LAA_NARA_'+sid));
+  assert.ok(harryOriginals.rawLines.includes('2 SOUR @S_LAA_NARA_'+sid+'@'));
+}
+for (const k of ['name','birth','death','famc','fams'])
+  assert.deepEqual(harryOriginals[k],raw.individuals.get(harryOriginals.id)[k]);
+assert.deepEqual(effective.individuals.get('I352465259841'),raw.individuals.get('I352465259841'));
+for (const fid of ['F2094','F2083','F1987'])
+  for (const k of ['husb','wife','children','marriage'])
+    assert.deepEqual(effective.families.get(fid)[k],raw.families.get(fid)[k]);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

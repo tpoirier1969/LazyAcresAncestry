@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parseGedcomFamilies, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
+import { parseGedcomFamilies, primaryFamilyOfOrigin, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 import { reconcileGedcom } from '../src/gedcom-reconciliation.js';
 
 const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilola - Bucco - Sortonen - Perreault - Stella families..ged', import.meta.url), 'utf8');
@@ -116,5 +116,27 @@ assert(effective.sources.has(southfieldSource));
 assert(effective.sources.has('S_LAA_FARMINGTON_OBSERVER_BICE_20030605'));
 assert.deepEqual(effective.families.get('F2022').children, raw.families.get('F2022').children);
 assert.deepEqual(effective.families.get('F1078').children, raw.families.get('F1078').children);
+const samuelsHousehold = effective.families.get('F1020');
+const originalSamuels = raw.families.get('F1020');
+assert.equal(samuelsHousehold.husb, originalSamuels.husb);
+assert.equal(samuelsHousehold.wife, originalSamuels.wife);
+assert.deepEqual(samuelsHousehold.children, ['I352464367000', 'I352435524214']);
+assert.match(samuelsHousehold.rawLines.join('\n'), /_FREL adopted/);
+assert.deepEqual(effective.families.get('F1018').children, raw.families.get('F1018').children);
+assert.deepEqual(effective.families.get('F2007').children, raw.families.get('F2007').children);
+for (const [id, relationship] of [['I352464367000','stepson'], ['I352435524214','stepdaughter']]) {
+  const child = effective.individuals.get(id);
+  assert.deepEqual(child.famc, [{familyId:'F1018',pedigree:null},{familyId:'F1020',pedigree:'step'}]);
+  assert.equal(primaryFamilyOfOrigin(child), 'F1018');
+  assert(child.rawLines.join('\n').includes(relationship));
+  assert(effective.relationships.some(r => r.familyId === 'F1020' && r.from === samuelsHousehold.husb &&
+     r.to === id && r.type === 'alternate-parent' && r.pedigree === 'step'));
+}
+for (const [id,line] of [['I352464367185','10'], ['I352464229895','11']]) {
+  const notes = effective.individuals.get(id).rawLines.join('\n');
+  assert.match(notes, /S_LAA_NARA_1950_DETROIT_SAMUELS/);
+  assert(notes.includes('dwelling 220, line ' + line));
+}
+assert(effective.sources.has('S_LAA_NARA_1950_DETROIT_SAMUELS'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

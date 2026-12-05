@@ -209,6 +209,7 @@ for(const [id,f] of before.families){
   case 'F1982': expected.husb='I40538615771'; break;
   case 'F587': expected.children=replaceChild(expected.children,rouvillePoirier,null); break;
   case 'F47': expected.children.push(...donnaNewPeople.slice(0,2)); break;
+  case 'F1020': expected.children.push('I352435524214'); break; // documented secondary stepfamily, not a birth-family reassignment
   case 'F1617': expected.husb=saintNorbertPoirier; break;
   case 'F1673': expected.husb='I48588906722'; break;
   case 'F715': expected.children=replaceChild(replaceChild(expected.children,johnBucco,null),'I352094788860',null); break;

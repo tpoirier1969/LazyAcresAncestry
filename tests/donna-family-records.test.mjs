@@ -530,3 +530,19 @@ for(const fid of ['F1751','F2021','F2022','F2024'])
     assert.deepEqual(effective.families.get(fid)[k],raw.families.get(fid)[k]);
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');
+
+const stellaBurial = effective.individuals.get('I40538616824');
+assert.match(stellaBurial.rawLines.join('\n'), /1 BURI\n2 DATE 31 DEC 1927\n2 PLAC St\. John's Cemetery/);
+assert.match(stellaBurial.rawLines.join('\n'), /Paulina Bucco, 1887–1927, shares lot and block 31-28 St\.J\./);
+assert.deepEqual(stellaBurial.famc, raw.individuals.get(stellaBurial.id).famc);
+assert.ok(effective.sources.has('S_LAA_ISHPEMING_CEMETERY_2025'));
+for (const [id, marker] of [['I352464242908', 'IMG0669'], ['I352464594277', 'IMG0670']]) {
+  const person = effective.individuals.get(id);
+  const entry = person.rawLines.join('\n');
+  assert.match(entry, /1 BURI\n2 PLAC Lauderdale Memorial Park/);
+  assert.equal(person.rawLines.filter(line => line === '1 BURI').length, 1);
+  assert.ok(entry.includes(marker));
+  assert.deepEqual(person.death, raw.individuals.get(id).death);
+  assert.deepEqual(person.fams, raw.individuals.get(id).fams);
+}
+assert.ok(effective.sources.has('S_LAA_LAUDERDALE_MEMORIAL_MITCHELL_MARKERS'));

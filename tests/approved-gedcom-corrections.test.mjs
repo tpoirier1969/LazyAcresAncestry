@@ -204,6 +204,7 @@ for(const [id,f] of before.families){
  switch(id){
   case 'F276': expected.children=expected.children.filter(id=>!ohrMoved.includes(id)); break;
   case 'F277': expected.children.push(...ohrMoved); break;
+  case 'F2034': expected.children=replaceChild(expected.children,'I40538616806','I352470357795'); break;
   case 'F370': expected.children=replaceChild(expected.children,elsaPajari,parikkalaMaria); break;
   case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)).concat(before.families.get('F40').children,before.families.get('F41').children); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
@@ -242,6 +243,7 @@ const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
  if(r.familyId==='F276'&&r.type!=='spouse'&&ohrMoved.includes(r.to)) continue;
+ if(r.familyId==='F2034'&&r.type!=='spouse'&&r.to==='I40538616806') continue;
  if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
  if(r.familyId==='F1253'&&r.type!=='spouse'&&r.to==='I352058970749') continue;
  if(r.familyId==='F395'&&r.type!=='spouse'&&r.to==='I79003190525') continue;
@@ -1285,6 +1287,18 @@ for (const [id, descendantFamily, source] of [[ohrAnna, 'F659', 'S_LAA_KARSTULA_
 for (const id of ['I352256223206','I352226176922']) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)), 'F276', 'ambiguous Johanna IDs are not reassigned');
 assert.match(after.families.get('F276').rawLines.join('\n'),/Unverified legacy event/);
 assert.equal(after.families.get('F277').marriage.date, before.families.get('F277').marriage.date);
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352470357795')), 'F2034');
+assert.ok(!after.individuals.get('I40538616806').famc.some(f => f.familyId==='F2034'));
+for (const [id, familyId] of [['I40538616806','F276'],['I352470357795','F277']]) {
+ const p=after.individuals.get(id), old=before.individuals.get(id);
+ assert.deepEqual(ohrPhotos(p),ohrPhotos(old));
+ assert.deepEqual(p.fams,old.fams);
+ assert.equal(p.birth.date,old.birth.date);
+ assert.ok(p.fams.includes(familyId));
+}
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I352052734520')), 'F2034');
+assert.ok(after.sources.has('S_LAA_KARSTULA_AHOLA_CONFIRMATION_1849'));
+assert.ok(after.individuals.get('I352470357795').rawLines.includes('1 SOUR @S_LAA_KARSTULA_AHOLA_CHILDREN_220@'));
 assert.deepEqual(validateGedcomFamilyGraph(after), []);
 
 assert.ok(after.sources.has('S_LAA_NJ_MARRIAGE_INDEX_SEMPLE_MCMICHAEL_1948'));

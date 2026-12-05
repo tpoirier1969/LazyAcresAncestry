@@ -415,5 +415,12 @@ for (const [id, alias, source, observation] of [
   assert.match(p.rawLines.join('\n'), observation);
 }
 for (const f of ['F1518','F1519','F1244']) assert.deepEqual(effective.families.get(f),raw.families.get(f));
+const henryCorbett = effective.individuals.get('I352464437957');
+for (const k of ['name','famc','fams','birth','death']) assert.deepEqual(henryCorbett[k],raw.individuals.get(henryCorbett.id)[k]);
+assert.ok(henryCorbett.alternateNames.includes('Henry F. Corbett'));
+assert.match(henryCorbett.rawLines.join('\n'), /Pueblo Chieftain on 22 March 1992/);
+assert.ok(effective.sources.has('S_LAA_PUEBLO_CHIEFTAIN_HENRY_CORBETT_1992_INDEX'));
+assert.match(henryCorbett.rawLines.join('\n'), /Henry F\. and Annie F\./);
+assert.ok(effective.sources.has('S_LAA_QUINCY_BIRTH_REGISTER_HENRY_CORBETT_1916'));
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');

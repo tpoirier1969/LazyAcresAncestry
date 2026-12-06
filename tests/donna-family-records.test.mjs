@@ -17,8 +17,16 @@ assert.match(albert1950.rawLines.join('\n'), /1 OCCU Assembler at a tile company
 assert.match(mary1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_LEWANDOWSKI_1950/);
 assert.equal(mary1950.birth.date, '4 AUG 1900');
 assert.deepEqual([lewandowskiFamily.husb, lewandowskiFamily.wife, lewandowskiFamily.children],
-  ['I_LAA_ALBERT_ANTHONY_LEWANDOWSKI_1965', 'I_LAA_MARY_ANN_CEBULSKI_19000804', []]);
+  ['I_LAA_ALBERT_ANTHONY_LEWANDOWSKI_1965', 'I_LAA_MARY_ANN_CEBULSKI_19000804', ['I_LAA_ERWIN_S_LEWANDOWSKI_19210204']]);
 assert(effective.sources.has('S_LAA_OWOSSO_LEWANDOWSKI_1950'));
+
+const erwin = effective.individuals.get('I_LAA_ERWIN_S_LEWANDOWSKI_19210204');
+assert.equal(erwin.birth.date, '4 FEB 1921');
+assert.equal(erwin.death.date, '4 SEP 2003');
+assert.equal(primaryFamilyOfOrigin(erwin), 'F_LAA_ALBERT_LEWANDOWSKI_MARY_CEBULSKI');
+assert.match(erwin.rawLines.join('\n'), /1 OCCU Airplane mechanic in the U.S. Army Air Forces during World War II/);
+assert.doesNotMatch(erwin.rawLines.join('\n'), /^1 (OBJE|BURI|FAMS)\b/m, 'no image, confirmed burial or spouse inferred');
+assert(effective.sources.has('S_LAA_OWOSSO_ERWIN_S_LEWANDOWSKI_2003'));
 
 const celia1950 = effective.individuals.get('I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501');
 assert.match(celia1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_CELIA_CEBULSKI_1950/);

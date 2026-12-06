@@ -1544,3 +1544,20 @@ assert.equal(william.birth.date,'ABT 1903');
 assert.equal(william.death.date,'7 JUL 1957');
 assert.ok(!william.death.place);
 assert.match(after.sources.get('S_LAA_UTICA_WILLIAM_CEBULSKI_1957_INDEX').publisher,/10 July 1957, printed page 18/);
+
+
+// Original BC returns enrich the existing F59 and F709 households without new memberships.
+const alfredMackie = after.individuals.get('I352256223215');
+const violaJunttila = after.individuals.get('I352469526289');
+assert(alfredMackie.alternateNames.includes('Alfred Victor Mackie'));
+assert(violaJunttila.alternateNames.includes('Viola May Junttila'));
+assert.match(alfredMackie.rawLines.join('\n'), /North Shore Crematorium|North Vancouver/);
+assert.match(alfredMackie.rawLines.join('\n'), /Tanner, leather goods/);
+const mackieJunttila = after.families.get('F709');
+assert.equal(mackieJunttila.marriage.date, '24 AUG 1929');
+assert.equal(mackieJunttila.marriage.place, 'Burnaby, British Columbia, Canada');
+assert.deepEqual(shape(mackieJunttila), shape(before.families.get('F709')));
+assert.deepEqual(shape(after.families.get('F59')), shape(before.families.get('F59')));
+assert.match(after.families.get('F59').rawLines.join('\n'), /Hanna Orhamaki/);
+assert(after.sources.has('S_LAA_BC_MACKIE_JUNTTILA_MARR_1929'));
+assert(after.sources.has('S_LAA_BC_ALFRED_VICTOR_MACKIE_DEATH_1984'));

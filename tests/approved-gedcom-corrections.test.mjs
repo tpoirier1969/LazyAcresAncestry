@@ -1379,3 +1379,26 @@ assert.match(after.sources.get(hilmaMarriageSource).publisher,/^https:\/\/search
 assert.deepEqual(after.individuals.get('I352503217665').rawLines,before.individuals.get('I352503217665').rawLines);
 assert.deepEqual(after.individuals.get('I352503217667').rawLines,before.individuals.get('I352503217667').rawLines);
 assert.ok(after.sources.has('S_LAA_ST_ALBERTUS_WROBLEWSKI_BAPTISMS'));
+
+const henrySkogmanId='I352256231557';
+const henrySkogman=after.individuals.get(henrySkogmanId);
+const henryArchived=before.individuals.get(henrySkogmanId);
+const henryDeathSource='S_LAA_BC_DEATH_HENRY_SKOGMAN_1956';
+for(const key of ['birth','death','famc','fams']) assert.deepEqual(henrySkogman[key],henryArchived[key],key);
+assert.deepEqual(ohrPhotos(henrySkogman),ohrPhotos(henryArchived));
+assert.ok(henrySkogman.rawLines.includes('2 DATE 18 JUN 1956'));
+assert.ok(henrySkogman.rawLines.includes('2 PLAC Ocean View Cemetery, Burnaby, British Columbia, Canada'));
+assert.ok(henrySkogman.rawLines.includes('1 OCCU Miner'));
+assert.ok(henrySkogman.rawLines.includes('1 OCCU Self-employed fisherman'));
+assert.equal(henrySkogman.rawLines.filter(l=>l==='2 SOUR @'+henryDeathSource+'@').length,3);
+assert.match(after.sources.get(henryDeathSource).publisher,/3ae3b3c4-732d-46cd-81c8-5e4d36be6853$/);
+
+const makieCensusSource='S_LAA_CANADA_CENSUS_MAKIE_1901';
+assert.deepEqual(shape(after.families.get('F59')),shape(before.families.get('F59')));
+assert.ok(after.families.get('F59').rawLines.includes('1 SOUR @'+makieCensusSource+'@'));
+assert.ok(after.individuals.get('I352256223207').rawLines.includes('1 SOUR @'+makieCensusSource+'@'));
+assert.match(after.sources.get(makieCensusSource).publisher,/oocihm\.lac_reel_t6429\/773$/);
+for(const id of ['I352256222323','I352226176922']) {
+  for(const key of ['name','birth','death','famc','fams']) assert.deepEqual(after.individuals.get(id)[key],before.individuals.get(id)[key],id+' '+key);
+  assert.deepEqual(ohrPhotos(after.individuals.get(id)),ohrPhotos(before.individuals.get(id)));
+}

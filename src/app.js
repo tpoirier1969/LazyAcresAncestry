@@ -2,6 +2,7 @@ import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
+import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
 import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
@@ -54,6 +55,7 @@ const PEOPLE_INDEX_BATCH = 50;
 let alphabeticalPeople = [];
 let portraitPeople = [];
 let privateFamilyAccess = false;
+let privatePhotoViewer;
 let peopleIndexPage = 0;
 const peopleIndexRelationshipCache = new Map();
 
@@ -74,6 +76,7 @@ async function boot() {
   publicFamily = await loadFamily();
   family = await addAuthorizedPrivateFamily(publicFamily, config, privateSession);
   privateFamilyAccess = family.privateFamilyAccess === true;
+  if (privateFamilyAccess) privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
   byId = new Map(family.people.map(person => [person.id, person]));
   placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
@@ -96,7 +99,14 @@ async function boot() {
   if (target) selectPerson(target.id, { zoomToPerson: true });
   else if (homePerson) {
     selectPerson(homePerson.id, { resetZoom: true });
-    if (requestedPerson) source.textContent = 'Requested person not found · showing home person';
+    if (requestedPerson && !privateFamilyAccess && /^I_LAA_PRIVATE_[A-Z0-9_]+$/.test(normalizeId(requestedPerson))) {
+      const signIn = document.createElement('a');
+      signIn.href = PRIVATE_FAMILY_SIGN_IN;
+      signIn.textContent = 'Sign In';
+      signIn.target = '_blank';
+      signIn.rel = 'noopener noreferrer';
+      source.replaceChildren(PRIVATE_FAMILY_NOTICE + ' ', signIn);
+    } else if (requestedPerson) source.textContent = 'Requested person not found · showing home person';
   }
 }
 
@@ -217,6 +227,7 @@ function showPerson(person) {
       <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div></div>
     </div>
     <div class="panel-actions">
+      ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}
       ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
@@ -233,6 +244,7 @@ function showPerson(person) {
     <p class="panel-note">Click another person to bring them to the center of the visible map. <strong>Return to ${escapeHtml(homePerson?.name || 'home')}</strong> restores the home view.</p>`;
   openPanel();
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
+  document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
   document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
   document.getElementById('personPlacesBtn')?.addEventListener('click', () => void showPlaces({ personId: person.id }));
   document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person));
@@ -442,7 +454,7 @@ function showPeopleIndex() {
     <h2>Family index</h2>
     <p class="panel-note">${privateFamilyAccess
       ? 'Private relatives: signed in'
-      : '<a href="photos.html#login" target="_blank" rel="noopener noreferrer">Sign in to see private relatives</a>'}</p>
+      : `${PRIVATE_FAMILY_NOTICE} <a href="${PRIVATE_FAMILY_SIGN_IN}" target="_blank" rel="noopener noreferrer">Sign In</a>`}</p>
     <div class="people-filters">
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>

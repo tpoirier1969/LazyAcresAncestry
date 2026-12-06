@@ -6,3 +6,11 @@
 .people-index-pager button:disabled{opacity:.4;cursor:default}
 .people-index-pager button:focus-visible{outline:2px solid #68401d;outline-offset:2px}
 .people-index-pager span{font-size:11px;white-space:nowrap;color:#6c4a2c}
+
+/* Protected photo viewer: the authenticated request supplies its own ephemeral image source. */
+.family-private-gallery{max-width:min(42rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;padding:1.2rem;border:1px solid #897052;border-radius:.45rem;background:#f3e6c9;color:#302416}
+.family-private-gallery::backdrop{background:#0009}
+.family-private-gallery h2{margin:.55em 0}
+.family-private-photo-list figure{margin:0 0 1rem;padding:.8rem;border:1px solid #b59e7b}
+.family-private-photo-list img{display:block;max-width:100%;max-height:65dvh;object-fit:contain;margin:0 auto .6rem}
+.family-private-photo-list figcaption p{margin:.35rem 0;overflow-wrap:anywhere}

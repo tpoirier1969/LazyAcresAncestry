@@ -211,3 +211,13 @@ The prototype publishes from canonical `main` through GitHub Pages during testin
 ## Integrated archive
 
 The root is the shared landing page; `family-tree.html` retains the existing atlas and `photos.html` reads Supabase. Public gallery exposes only explicitly published records with thumbnails. Allowlisted researchers can sign in and save notes; spreadsheet sync and thumbnail processing are pending.
+
+## Protected family photos
+
+Approved family accounts can open **Private photos** on a person’s tree profile. The app reuses the existing archive sign-in and the approved-family allowlist. It requests the metadata and bytes separately using the current session. Protected assets never enter the existing public archive catalog or its preview cache. An anonymous or unapproved account cannot read the metadata or open the image, even with its exact object path.
+
+Before any ingest, verify the person and source, document attribution, provenance and the basis that permits copying/display, and compare the original’s SHA-256 and visible image against the existing archive and protected catalog. Restrictive source terms mean **source-link only**. Register those entries with `rights_basis = 'source_only'`, no original/thumbnail path and a stable SHA-256 photo key (hash of the source locator if original bytes may not be copied). Authorized relatives then see the credited original link on the profile, not a hosted copy. Unclear or unavailable **public** rights do not authorize public redistribution; do not attach restricted files, thumbnails, links to protected objects, or record identifiers in public assets. Use an authorized non-client upload workflow, the private `lazy_acres_ancestry_private_photos` bucket, a content-addressed `<sha256>/original.<ext>` path and optional `thumbnail.<ext>` under the same hash. Use privately cached or no-cache uploads and record the approved person IDs and evidence in the corresponding protected table; an unregistered object is not available to family viewers. Do not publish independently shareable signed URLs. Delete a withdrawn private registration immediately to revoke family reads; remove its object through the Storage API if authorized.
+
+The family-index notice and private deep-link notice refer to protected records. This change does **not** make the pre-existing archival GEDCOM or its historic Git commits private. Those assets were already public; any change to their access or hosting is a separate decision.
+
+Local verification: run the deterministic tests plus `tests/private-photos-rls.pg.cjs` against PGlite and `tests/private-family.browser.cjs` against a locally served checkout with synthetic fixtures. Do not add real restricted bytes or names to test fixtures.

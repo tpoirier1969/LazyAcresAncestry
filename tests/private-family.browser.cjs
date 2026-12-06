@@ -7,6 +7,8 @@ assert(['127.0.0.1','localhost','[::1]'].includes(entry.hostname));
 const key = 'lazy-acres-ancestry-archive-session';
 const id = 'I_LAA_PRIVATE_BROWSER_FIXTURE';
 const name = 'Synthetic Private Test Relative';
+const sha = 'a'.repeat(64), photoPath = sha + '/original.png';
+const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jR/cAAAAASUVORK5CYII=','base64');
 const payload = {
   people: [{ id, name, sex: 'U' }],
   families: [{ id: 'F1018', children: [{ id, pedigree: 'birth' }] }],
@@ -21,6 +23,7 @@ const payload = {
     const context = await browser.newContext({ viewport: { width: 990, height: 800 } });
     const types = [];
     const privacyCalls = [];
+    const photoCalls = [];
     await context.route('**/*', async route => {
       const req = route.request();
       const u = new URL(req.url());
@@ -31,6 +34,20 @@ const payload = {
         'access-control-allow-methods': 'GET, POST, OPTIONS',
       } };
       if (req.method() === 'OPTIONS') return route.fulfill({ ...options, status: 204 });
+      if (u.pathname.endsWith('_private_photos')) {
+        photoCalls.push('metadata');
+        assert.equal(req.headers().authorization, 'Bearer fixture-approved');
+        assert.equal(u.searchParams.get('person_ids'), 'cs.{'+id+'}');
+        return route.fulfill({ ...options, json:[{sha256:sha,title:'Synthetic authorized photo',
+          source_url:'https://example.invalid/source',original_path:photoPath},
+          {title:'Synthetic external source',rights_basis:'source_only',source_url:'https://example.invalid/no-copy',original_path:null,thumbnail_path:null}] });
+      }
+      if (u.pathname.includes('/storage/v1/object/authenticated/')) {
+        photoCalls.push('image');
+        assert.equal(req.headers().authorization, 'Bearer fixture-approved');
+        assert.equal(u.pathname, '/storage/v1/object/authenticated/lazy_acres_ancestry_private_photos/'+photoPath);
+        return route.fulfill({...options, contentType:'image/png', body:png});
+      }
       assert(!decodeURIComponent(req.url()).includes(id));
       assert(!(req.postData() || '').includes(id));
       if (u.pathname.endsWith('_private_family_graph')) {
@@ -52,7 +69,15 @@ const payload = {
     assert.equal(await select.count(), 0);
     assert.equal(privacyCalls.length, 0);
     await page.locator('[data-action="people"]').click();
-    await page.getByRole('link', {name:'Sign in to see private relatives'}).waitFor();
+    const notice = page.getByText('Information about living family members is private. Sign in with an authorized account to view their details.');
+    await notice.waitFor();
+    const loginLink = page.getByRole('link', {name:'Sign In',exact:true});
+    assert.equal(await loginLink.getAttribute('href'),'photos.html#login');
+    assert.equal(photoCalls.length,0);
+    const login = await context.newPage();
+    await login.goto(new URL('photos.html#login',entry).href);
+    await login.locator('#login[open]').waitFor();
+    await login.close();
     await page.getByRole('button', {name:'Close people list'}).click();
 
     // The actual archive uses the shared key. Use another same-origin tab to
@@ -69,6 +94,8 @@ const payload = {
     await page.locator('#searchInput').fill(name);
     assert.equal(await select.count(),0);
     assert.equal(privacyCalls.at(-1),'Bearer fixture-unapproved');
+    assert.equal(await page.getByRole('button',{name:'Private photos'}).count(),0);
+    assert.equal(photoCalls.length,0);
 
     await change('fixture-approved');
     await page.locator('#searchInput').fill(name);
@@ -76,7 +103,21 @@ const payload = {
     await select.click();
     const panel = page.locator('#personPanel');
     await panel.getByRole('heading',{ name }).waitFor();
-    assert.equal(await panel.getByRole('button', { name:/Photos|Notes|Places/ }).count(),0);
+    assert.equal(await panel.getByRole('button', { name:/^Photos|Notes|Places/ }).count(),0);
+    await panel.getByRole('button',{name:'Private photos'}).click();
+    const gallery=page.getByRole('dialog',{name:'Private photos'});
+    await gallery.getByText('Synthetic authorized photo').waitFor();
+    await gallery.getByText('Source link only. No copy is hosted here.').waitFor();
+    assert.equal(await gallery.getByRole('link',{name:'Original source'}).count(),2);
+    assert.equal(await gallery.getByRole('button',{name:'View photo'}).count(),1);
+    assert.deepEqual(photoCalls,['metadata']);
+    await gallery.getByRole('button',{name:'View photo'}).click();
+    const exhibit=gallery.getByRole('img',{name:'Synthetic authorized photo'});
+    await exhibit.waitFor();
+    assert.match(await exhibit.getAttribute('src'),/^blob:/);
+    assert.deepEqual(photoCalls,['metadata','image']);
+    await gallery.getByRole('button',{name:'Close',exact:true}).click();
+    assert.equal(await gallery.count(),0);
     assert.equal(privacyCalls.at(-1),'Bearer fixture-approved');
     await panel.getByRole('button', {name:'Close person details'}).click();
     await page.locator('[data-action="people"]').click();
@@ -89,10 +130,14 @@ const payload = {
     assert.equal(privacyCalls.length,2);
     assert(types.every(path => !path.includes(id)));
 
+    assert.deepEqual(photoCalls,['metadata','image']);
+    await page.goto(new URL('family-tree.html?person='+id,entry).href);
+    await page.locator('#sourcePill').getByRole('link',{name:'Sign In',exact:true}).waitFor();
+    assert.equal(await panel.getByRole('heading',{ name }).count(),0);
     const cacheContainsPrivate = await page.evaluate(async () => {
       for (const n of await caches.keys()) {
         const cache = await caches.open(n);
-        if ((await cache.keys()).some(r => /private_family_graph/.test(r.url))) return true;
+        if ((await cache.keys()).some(r => /private_family_graph|private_photos/.test(r.url))) return true;
       }
       return false;
     });

@@ -422,4 +422,10 @@ for(const [label,k,suggest] of editableFields){const l=element('label',label),be
 const note=element('textarea');note.rows=3;note.maxLength=3000;const nl=element('label','Reason / evidence');nl.append(note);form.append(nl);mountAgeDating(r,inputs,note,form);const submit=element('button','Submit for review');submit.type='submit';const status=element('p');status.setAttribute('role','status');form.append(submit,status);form.onsubmit=async e=>{e.preventDefault();if(!session)return;const groups=proposalGroups(inputs.map(x=>({...x,after:x.t.value})));if(!groups.length){status.textContent='No changed fields.';return;}submit.disabled=true;try{const u=await api('/auth/v1/user');await api('/rest/v1/'+prefix+'photo_annotations',{method:'POST',body:groups.map(changes=>({photo_id:r.id,author_id:u.id,annotation_type:'general',note:note.value.trim()||'Proposed metadata changes',proposed_changes:{fields:changes},status:editor?'proposed':'needs_review'}))});proposalDialog.close();if(current===r)await loadNotes(r);}catch(e){status.textContent=e.message;}finally{submit.disabled=false;}};proposalDialog.showModal();}
 
 window.lazyAcresHasUnsavedChanges=()=>hasUnsavedContribution()||Boolean($('proposalDialog')?.open);
-await restore();await load();
+function openLoginFromLink() {
+  if (location.hash === '#login' && !session) $('login').open = true;
+}
+window.addEventListener('hashchange',openLoginFromLink);
+await restore();
+openLoginFromLink();
+await load();

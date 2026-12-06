@@ -7,6 +7,19 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const albert1950 = effective.individuals.get('I_LAA_ALBERT_ANTHONY_LEWANDOWSKI_1965');
+const mary1950 = effective.individuals.get('I_LAA_MARY_ANN_CEBULSKI_19000804');
+const lewandowskiFamily = effective.families.get('F_LAA_ALBERT_LEWANDOWSKI_MARY_CEBULSKI');
+assert.equal(albert1950.birth.date, 'ABT 1889');
+assert(!albert1950.birth.place, 'census country label is not a verified hometown');
+assert.equal(albert1950.death.date, '1965');
+assert.match(albert1950.rawLines.join('\n'), /1 OCCU Assembler at a tile company\n2 DATE 1950/);
+assert.match(mary1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_LEWANDOWSKI_1950/);
+assert.equal(mary1950.birth.date, '4 AUG 1900');
+assert.deepEqual([lewandowskiFamily.husb, lewandowskiFamily.wife, lewandowskiFamily.children],
+  ['I_LAA_ALBERT_ANTHONY_LEWANDOWSKI_1965', 'I_LAA_MARY_ANN_CEBULSKI_19000804', []]);
+assert(effective.sources.has('S_LAA_OWOSSO_LEWANDOWSKI_1950'));
+
 const celia1950 = effective.individuals.get('I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501');
 assert.match(celia1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_CELIA_CEBULSKI_1950/);
 assert(!celia1950.birth?.place, 'the 1950 country label does not establish a precise birthplace');

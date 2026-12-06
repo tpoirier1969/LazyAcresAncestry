@@ -72,7 +72,8 @@ const celiaPersonId='I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501', cebulskiFamilyI
 const francesCebulskiId='I_LAA_FRANCES_CEBULSKI_19071013', helenJanegoId='I_LAA_HELEN_A_CEBULSKI_19151201', frankJanegoId='I_LAA_FRANK_R_JANEGO_19160920', janegoFamilyId='F_LAA_FRANK_JANEGO_HELEN_CEBULSKI';
 const morellBucheleId='I_LAA_MORELL_O_BUCHELE_1902', bucheleFamilyId='F_LAA_MORELL_BUCHELE_FRANCES_CEBULSKI';
 const stefanCebulskiId='I_LAA_STEFAN_CEBULSKI_18980804';
-const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(firstEliasFather,firstEliasMother,donnaNewPeople,pakulskiPeople,ellisPeople,kapralyPeople,celiaPersonId,josephCebulskiId,robertCebulskiId,helenKussyId,maryAnnCebulskiId,albertLewandowskiId,francesCebulskiId,helenJanegoId,frankJanegoId,morellBucheleId,stefanCebulskiId,split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832','I_LAA_MARGUERITE_DUGAS_ARSENAULT','I_LAA_ABRAHAM_ARSENAULT_1678','I_LAA_JEANNE_GODET_ARSENAULT','I_LAA_PAUL_ARSENEAU_GODET','I_LAA_MAGDELAINE_HEBERT_ARSENEAU','I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820','I_LAA_JOHAN_JOHANSSON_HARONEN_1851','I_LAA_JOHAN_JAKOB_MATTSSON_HOSIASLUOMA_1843','I_LAA_MARIA_LOVISA_SAMUELSDOTTER_HOSIASLUOMA_1843','I_LAA_HEDVIG_SOFIA_HOSIASLUOMA_18651118','I_LAA_MATTIAS_HOSIASLUOMA_18680708','I_LAA_SAMUEL_JOHANSSON_ARO_1819','I_LAA_SERAPHIA_JOHANSDOTTER_ARO_1820','I_LAA_JOHAN_SIMONSSON_PERNU_1785','I_LAA_MARIA_CARLSDOTTER_KAYRA_1785','I_LAA_MARGARETA_JOHANSDOTTER_PUITTI_18110117','I_LAA_GILBERT_BEAUGRAND_CHAMPAGNE_SOREL','I_LAA_ANGELIQUE_ST_MARTIN_SOREL','I_LAA_LEOCADIE_AUBUCHON_SOREL','I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221', 'I_LAA_KATARZYNA_OWCZARCZAK_18920123', 'I_LAA_EDMUND_OWCZARZAK_19030613'));
+const williamCebulskiId='I_LAA_WILLIAM_CEBULSKI_19570707';
+const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!==retired).map(map).concat(firstEliasFather,firstEliasMother,donnaNewPeople,pakulskiPeople,ellisPeople,kapralyPeople,celiaPersonId,josephCebulskiId,robertCebulskiId,helenKussyId,maryAnnCebulskiId,albertLewandowskiId,francesCebulskiId,helenJanegoId,frankJanegoId,morellBucheleId,stefanCebulskiId,williamCebulskiId,split,father,mother,rantaWife,eliasWife,kemiMother,kemiBrother,moliis,moliisFather,moliisMother,kastariFather,kastariMother,olderKastariFather,olderKastariMother,kalapudasSistersFather,kalapudasSistersMother,earlierKastariFather,earlierKastariMother,niemiFather,niemiMother,niemiTwin,niemiWife,juhoSivula,ristiinaSivula,mattiSivula,britaJusola,luigiBuccoRosa,anastasiaRosa,...johanDaughters,parikkalaMaria,herralaFather,herralaMother,...deeperHerrala.slice(0,2),...deeperLehtola.slice(0,2),earlierHouseholds.flatMap(x=>[x.h,x.w]),[...kastariChildren.keys()],[...rantaChildren.keys()],[...eliasChildren.keys()],rantaNext.flatMap(x=>[x.w,x.c]),thomasRantaSon,rantaOrigins.flatMap(x=>[x.dad,x.mom]),perhoOrigins.flatMap(x=>x.slice(2)),perhoKids.map(x=>x[0]),saintNorbertPoirier,'I_LAA_ERIC_ERIKSSON_EKOLUOMA_1794','I_LAA_LISA_JACOBSDOTTER_NAARASLUOMA_1790','I_LAA_CAISA_LISA_ERICSDOTTER_EKOLUOMA_1816','I_LAA_JACOB_ERICSSON_EKOLUOMA_1823','I_LAA_HERMAN_ERICSSON_EKOLUOMA_1828','I_LAA_SUSANNA_ERICSDOTTER_EKOLUOMA_1832','I_LAA_MARGUERITE_DUGAS_ARSENAULT','I_LAA_ABRAHAM_ARSENAULT_1678','I_LAA_JEANNE_GODET_ARSENAULT','I_LAA_PAUL_ARSENEAU_GODET','I_LAA_MAGDELAINE_HEBERT_ARSENEAU','I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820','I_LAA_JOHAN_JOHANSSON_HARONEN_1851','I_LAA_JOHAN_JAKOB_MATTSSON_HOSIASLUOMA_1843','I_LAA_MARIA_LOVISA_SAMUELSDOTTER_HOSIASLUOMA_1843','I_LAA_HEDVIG_SOFIA_HOSIASLUOMA_18651118','I_LAA_MATTIAS_HOSIASLUOMA_18680708','I_LAA_SAMUEL_JOHANSSON_ARO_1819','I_LAA_SERAPHIA_JOHANSDOTTER_ARO_1820','I_LAA_JOHAN_SIMONSSON_PERNU_1785','I_LAA_MARIA_CARLSDOTTER_KAYRA_1785','I_LAA_MARGARETA_JOHANSDOTTER_PUITTI_18110117','I_LAA_GILBERT_BEAUGRAND_CHAMPAGNE_SOREL','I_LAA_ANGELIQUE_ST_MARTIN_SOREL','I_LAA_LEOCADIE_AUBUCHON_SOREL','I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221', 'I_LAA_KATARZYNA_OWCZARCZAK_18920123', 'I_LAA_EDMUND_OWCZARZAK_19030613'));
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat(firstEliasOrigin,donnaLuczakFamily,donnaGauzaFamily,pakulskiHouseholds,ellisHouseholds,kapralyHousehold,cebulskiFamilyId,lewandowskiFamilyId,robertOriginId,janegoFamilyId,bucheleFamilyId,origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA','F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS','F_LAA_ABRAHAM_ARSENAULT_JEANNE_GODET','F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT','F_LAA_JOHAN_HARONEN_BEATA_HELLMAN','F_LAA_JOHAN_HOSIASLUOMA_MARIA_SAMUELSDOTTER','F_LAA_SAMUEL_ARO_SERAPHIA_JOHANSDOTTER','F_LAA_JOHAN_SIMONSSON_MARIA_CARLSDOTTER_PERNU','F_LAA_GILBERT_BEAUGRAND_ANGELIQUE_ST_MARTIN','F_LAA_SIMON_CHAMPAGNE_LEOCADIE_AUBUCHON')),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
@@ -1386,7 +1387,10 @@ assert.deepEqual(shape(after.families.get('F712')),shape(before.families.get('F7
 assert.ok(after.families.get('F712').rawLines.some(l=>l.includes('S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913')));
 assert.ok(after.sources.has('S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913'));
 const hannahBefore1911=before.individuals.get('I352256223206').rawLines;
-const hannahAfter1911=after.individuals.get('I352256223206').rawLines;
+const hannahAfter1911=after.individuals.get('I352256223206').rawLines.filter(line=>![
+  '2 SOUR @S_LAA_BC_DEATH_INDEX_HANNAH_MACKIE_1944@',
+  '3 PAGE Exact provincial index entry 1944-09-643950; the certificate has not been inspected.',
+].includes(line));
 const hannah1911Index=hannahAfter1911.indexOf('1 FAMS @F59@')+1;
 assert.deepEqual(hannahAfter1911.slice(hannah1911Index,hannah1911Index+7),[
   '1 RESI','2 DATE 1911','2 PLAC Chase River, Nanaimo District, British Columbia, Canada',
@@ -1436,7 +1440,7 @@ assert.ok(frankCebulski.fams.includes('F_LAA_FRANK_CEBULSKI_CECILIA_JANKOWIAK'))
 assert.ok(frankCebulski.rawLines.includes('2 SOUR @S_LAA_OWOSSO_FRANK_CEBULSKI_1931@'));
 assert.ok(celiaCebulski.fams.includes('F_LAA_FRANK_CEBULSKI_CECILIA_JANKOWIAK'));
 assert.equal(celiaCebulski.death.date,'1 MAY 1956');
-assert.deepEqual([cebulskiMarriage.husb,cebulskiMarriage.wife,cebulskiMarriage.children],['I352464381960',celiaPersonId,[maryAnnCebulskiId,josephCebulskiId,francesCebulskiId,helenJanegoId,stefanCebulskiId]]);
+assert.deepEqual([cebulskiMarriage.husb,cebulskiMarriage.wife,cebulskiMarriage.children],['I352464381960',celiaPersonId,[maryAnnCebulskiId,josephCebulskiId,francesCebulskiId,helenJanegoId,stefanCebulskiId,williamCebulskiId]]);
 assert.equal(cebulskiMarriage.marriage.date,'18 OCT 1897');
 assert.ok(cebulskiMarriage.rawLines.includes('2 SOUR @S_LAA_ST_ALBERTUS_CEBULSKI_JANKOWIAK_1897@'));
 assert.match(after.sources.get('S_LAA_OWOSSO_CELIA_CEBULSKI_1956').publisher,/AlYvAAAAIBAJ/);
@@ -1520,3 +1524,21 @@ assert.equal(stefan.death.date,'BEF 4 MAY 1987');
 assert.ok(stefan.rawLines.includes('2 DATE 7 AUG 1898'));
 assert.match(after.sources.get('S_LAA_ST_ALBERTUS_STEFAN_CEBULSKI_1898').url,/#page=339$/);
 assert.ok(celiaCebulski.rawLines.includes('2 DATE FROM 1920'));
+
+for(const [id,source,num] of [
+ ['I352256223206','S_LAA_BC_DEATH_INDEX_HANNAH_MACKIE_1944','1944-09-643950'],
+ ['I352256222323','S_LAA_BC_DEATH_INDEX_VICTOR_MACKIE_1930','1930-09-442681'],
+]) {
+ const person=after.individuals.get(id);
+ assert.ok(person.rawLines.includes('2 SOUR @'+source+'@'));
+ assert.equal(new URL(after.sources.get(source).url).searchParams.get('as.registration_num'),num);
+ for(const k of ['name','birth','death','famc','fams']) assert.deepEqual(person[k],before.individuals.get(id)[k]);
+ assert.deepEqual(ohrPhotos(person),ohrPhotos(before.individuals.get(id)));
+}
+
+const william=after.individuals.get(williamCebulskiId);
+assert.equal(primaryFamilyOfOrigin(william),cebulskiFamilyId);
+assert.equal(william.birth.date,'ABT 1903');
+assert.equal(william.death.date,'7 JUL 1957');
+assert.ok(!william.death.place);
+assert.match(after.sources.get('S_LAA_UTICA_WILLIAM_CEBULSKI_1957_INDEX').publisher,/10 July 1957, printed page 18/);

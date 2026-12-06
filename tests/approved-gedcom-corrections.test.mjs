@@ -1351,6 +1351,8 @@ const takaJohan=after.individuals.get('I40538616866');
 assert.equal(primaryFamilyOfOrigin(takaJohan),'F816');
 assert.deepEqual(takaJohan.famc,[{familyId:'F816',pedigree:'birth'}]);
 assert.equal(takaJohan.birth.date,'23 NOV 1797');
+assert.ok(takaJohan.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_TAKA_EILOLA_TRANSITION@'));
+assert.ok(after.sources.has('S_LAA_MERIJARVI_TAKA_EILOLA_TRANSITION'));
 assert.equal(takaJohan.death.date,'1 OCT 1856');
 assert.equal(takaJohan.rawLines.filter(line=>line==='1 BIRT').length,1);
 assert.equal(takaJohan.rawLines.filter(line=>line==='1 DEAT').length,1);

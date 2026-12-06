@@ -24,8 +24,10 @@ const erwin = effective.individuals.get('I_LAA_ERWIN_S_LEWANDOWSKI_19210204');
 assert.equal(erwin.birth.date, '4 FEB 1921');
 assert.equal(erwin.death.date, '4 SEP 2003');
 assert.equal(primaryFamilyOfOrigin(erwin), 'F_LAA_ALBERT_LEWANDOWSKI_MARY_CEBULSKI');
-assert.match(erwin.rawLines.join('\n'), /1 OCCU Airplane mechanic in the U.S. Army Air Forces during World War II/);
-assert.doesNotMatch(erwin.rawLines.join('\n'), /^1 (OBJE|BURI|FAMS)\b/m, 'no image, confirmed burial or spouse inferred');
+assert.match(erwin.rawLines.join('\n'), /1 OCCU Airplane mechanic and corporal, U.S. Army Air Forces, World War II/);
+assert.match(erwin.rawLines.join('\n'), /1 BURI\n2 PLAC St\. Paul Cemetery, Owosso[^]*?S_LAA_ERWIN_LEWANDOWSKI_VA_NGL/);
+assert.doesNotMatch(erwin.rawLines.join('\n'), /1 BURI\n2 DATE|^1 (OBJE|FAMS)\b/m, 'no burial date, image or spouse inferred');
+assert(effective.sources.has('S_LAA_ERWIN_LEWANDOWSKI_VA_NGL'));
 assert(effective.sources.has('S_LAA_OWOSSO_ERWIN_S_LEWANDOWSKI_2003'));
 
 const celia1950 = effective.individuals.get('I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501');

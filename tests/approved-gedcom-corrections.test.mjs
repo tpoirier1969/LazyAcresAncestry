@@ -1498,3 +1498,16 @@ for(const id of ['I352256223206','I352256222323','I352256223207']) {
   for(const key of ['birth','death','famc','fams']) assert.deepEqual(person[key],before.individuals.get(id)[key]);
 }
 assert.ok(after.individuals.get('I352256222323').rawLines.includes('1 OCCU Carpenter, house construction'));
+
+const ilmiMarriageSource='S_LAA_BC_MARRIAGE_ILMI_MAKI_VERNER_MAKI_1912';
+const ilmiFamilyBefore=before.families.get('F1359'),ilmiFamilyAfter=after.families.get('F1359');
+assert.deepEqual([ilmiFamilyAfter.husb,ilmiFamilyAfter.wife,ilmiFamilyAfter.children],[ilmiFamilyBefore.husb,ilmiFamilyBefore.wife,ilmiFamilyBefore.children]);
+assert.equal(ilmiFamilyAfter.marriage.date,'26 OCT 1912');
+assert.ok(ilmiFamilyAfter.rawLines.includes('2 SOUR @'+ilmiMarriageSource+'@'));
+assert.match(after.sources.get(ilmiMarriageSource).url,/a2967447-59a8-4bd2-948c-fffb06cdc620$/);
+for(const id of ['I352256231549','I352469525513']) {
+  for(const k of ['birth','death','famc','fams']) assert.deepEqual(after.individuals.get(id)[k],before.individuals.get(id)[k]);
+  assert.deepEqual(ohrPhotos(after.individuals.get(id)),ohrPhotos(before.individuals.get(id)));
+}
+assert.ok(after.individuals.get('I352469525513').rawLines.includes('1 OCCU Miner'));
+assert.ok(after.individuals.has('I352470358678'),'Do not merge possible short-profile duplicate from name alone');

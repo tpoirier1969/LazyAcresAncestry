@@ -417,6 +417,10 @@ export const approvedRecordCorrections = [
       [
         "1 BIRT\n2 DATE 27 MAY 1754\n1 DEAT",
         "1 BIRT\n2 DATE 27 MAY 1754\n2 PLAC Pyhäjoki, Finland\n2 SOUR Parish communion register, published transcription\n3 PAGE Pyhäjoki 1756, p. 113; birth register data (SL); https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756\n1 DEAT"
+      ],
+      [
+        "1 DEAT\n2 DATE 19 APR 1825\n2 PLAC Merijarvi, Oulu, Finland",
+        "1 DEAT\n2 DATE 19 APR 1825\n2 PLAC Merijarvi, Oulu, Finland\n2 SOUR @S_LAA_MERIJARVI_JOHAN_ESKILSSON_DEATH_1825@\n3 PAGE Scan 177, right page, April: Johan Eskilsson Tako Eilola, died 19 April 1825.\n1 BURI\n2 DATE 1 MAY 1825\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_JOHAN_ESKILSSON_DEATH_1825@\n3 PAGE Same entry, burial column: 1 May 1825."
       ]
     ]
   },
@@ -772,6 +776,7 @@ const approvedNewRecords = [
   "0 @S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913@ SOUR\n1 TITL British Columbia civil marriage return: Henry Skogman and Hilma Mackie, Nanaimo, 7 March 1913\n1 AUTH British Columbia Vital Statistics, BC Archives\n1 PUBL https://search-collections.royalbcmuseum.bc.ca/Image/Genealogy/e773360b-017d-4f79-8f86-4a288ae26103\n1 NOTE GR 2962, vol. 099, registration 1913-09-099778, microfilm B11381",
 
   "0 @S_LAA_MERIJARVI_TAKA_EILOLA_CHILDHOOD@ SOUR\n1 TITL Merijärvi communion register, 1788-1810, Takalo-Eilola, page 39, scan 210\n1 PUBL https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/210.htm",
+  "0 @S_LAA_MERIJARVI_JOHAN_ESKILSSON_DEATH_1825@ SOUR\n1 TITL Merijärvi deaths and burials, 1825, Johan Eskilsson Tako Eilola, scan 177\n1 PUBL https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/177.htm",
   "0 @S_LAA_MERIJARVI_TAKA_EILOLA_TRANSITION@ SOUR\n1 TITL Merijärvi communion register, 1811-1831, No. 14 Takalo-Eilola, page 35, scan 207\n1 PUBL https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/207.htm",
   "0 @S_LAA_MERIJARVI_TAKA_EILOLA_ADULT@ SOUR\n1 TITL Merijärvi communion register, 1832-1854, No. 14 Takalo-Eilola, scan 244\n1 PUBL https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1832-1854_ik336/244.htm",
   "0 @S_LAA_MERIJARVI_RANTA_EILOLA_BIRTH_1812@ SOUR\n1 TITL Merijärvi baptism register, August 1812, scan 70\n1 PUBL https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/70.htm",

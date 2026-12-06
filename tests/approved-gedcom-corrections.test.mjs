@@ -1596,6 +1596,10 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.ok(b.includes('2 DATE '+['11 FEB 1810','5 JUL 1813','5 JUN 1816'][i]));
  assert.match(b,/2 SOUR @S_LAA_MERIJARVI_PARKKALA_BAPTISMS_1810_1816@/);
  assert.match(b,/2 SOUR @S_LAA_MERIJARVI_PARKKALA_HOUSEHOLD_1811_1831@/);
- if(i===1) assert.match(b,/1 DEAT\n2 DATE JUN 1820/);
+ if(i===1){
+   assert.match(b,/1 DEAT\n2 DATE 19 JUN 1820\n2 SOUR @S_LAA_MERIJARVI_PEHR_PARKKALA_BURIAL_1820@/);
+   assert.match(b,/1 BURI\n2 DATE 24 JUN 1820\n2 PLAC Merijärvi parish, Finland\n2 SOUR @S_LAA_MERIJARVI_PEHR_PARKKALA_BURIAL_1820@/);
+   assert.ok(after.sources.has('S_LAA_MERIJARVI_PEHR_PARKKALA_BURIAL_1820'));
+ }
  if(i===0) assert.match(b,/1 NAME Carin \/Parkkala\//);
 }

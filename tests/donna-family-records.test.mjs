@@ -6,6 +6,19 @@ import { reconcileGedcom } from '../src/gedcom-reconciliation.js';
 const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilola - Bucco - Sortonen - Perreault - Stella families..ged', import.meta.url), 'utf8');
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
+
+const eduard = effective.individuals.get('I_LAA_EDUARD_WROBLEWSKI_18980811');
+assert(!raw.individuals.has(eduard.id), 'Eduard was missing from the archival tree');
+assert.equal(eduard.name, 'Eduard Wróblewski');
+assert.equal(eduard.birth.date, '11 AUG 1898');
+assert(!eduard.birth.place, 'the baptism location is not a separate birthplace');
+assert.match(eduard.rawLines.join('\n'), /1 BAPM\n2 DATE 14 AUG 1898\n2 PLAC St\. Albertus/);
+assert.match(eduard.rawLines.join('\n'), /S_LAA_ST_ALBERTUS_WROBLEWSKI_BAPTISMS/);
+assert.deepEqual(eduard.famc.map(entry => entry.familyId), ['F1559']);
+assert.deepEqual(effective.families.get('F1559').children, [...raw.families.get('F1559').children, eduard.id]);
+assert.equal(effective.families.get('F1559').husb, raw.families.get('F1559').husb);
+assert.equal(effective.families.get('F1559').wife, raw.families.get('F1559').wife);
+
 const diana = effective.individuals.get('I352435524214');
 assert.equal(diana.birth.date, '29 JUL 1939');
 assert.equal(diana.death.date, '28 OCT 2025');

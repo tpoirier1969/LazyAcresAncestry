@@ -30,6 +30,19 @@ assert.doesNotMatch(erwin.rawLines.join('\n'), /1 BURI\n2 DATE|^1 (OBJE|FAMS)\b/
 assert(effective.sources.has('S_LAA_ERWIN_LEWANDOWSKI_VA_NGL'));
 assert(effective.sources.has('S_LAA_OWOSSO_ERWIN_S_LEWANDOWSKI_2003'));
 
+const janego1950Id = 'S_LAA_OWOSSO_JANEGO_1950';
+const janegoFrank = effective.individuals.get('I_LAA_FRANK_R_JANEGO_19160920');
+const janegoHelen = effective.individuals.get('I_LAA_HELEN_A_CEBULSKI_19151201');
+for (const spouse of [janegoFrank, janegoHelen]) {
+  assert.match(spouse.rawLines.join('\n'), /1 RESI\n2 DATE 1950\n2 PLAC Owosso[^]*?S_LAA_OWOSSO_JANEGO_1950/);
+}
+assert.match(janegoFrank.rawLines.join('\n'), /1 OCCU Trimmed car interiors at an automobile plant\n2 DATE 1950/);
+assert.match(janegoHelen.rawLines.join('\n'), /1 OCCU Motor inspector at an electric-motor plant\n2 DATE 1950/);
+assert.equal(janegoFrank.birth.date, '20 SEP 1916');
+assert.equal(janegoHelen.birth.date, '1 DEC 1915');
+assert.deepEqual(effective.families.get('F_LAA_FRANK_JANEGO_HELEN_CEBULSKI').children, []);
+assert(effective.sources.has(janego1950Id));
+
 const celia1950 = effective.individuals.get('I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501');
 assert.match(celia1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_CELIA_CEBULSKI_1950/);
 assert(!celia1950.birth?.place, 'the 1950 country label does not establish a precise birthplace');

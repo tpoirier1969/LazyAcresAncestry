@@ -227,6 +227,7 @@ for(const [id,f] of before.families){
   case 'F2034': expected.children=replaceChild(expected.children,'I40538616806','I352470357795'); break;
   case 'F370': expected.children=replaceChild(expected.children,elsaPajari,parikkalaMaria); break;
   case 'F39': expected.children=expected.children.filter(child=>!niemiReassigned.includes(child)).concat(before.families.get('F40').children,before.families.get('F41').children); break;
+  case 'F375': expected.children.push(...before.families.get('F2666').children); break;
   case 'F988': expected.children=replaceChild(expected.children,'I350002089607',null); break;
   case 'F725': expected.husb=split; break;
   case 'F792': expected.children=replaceChild(expected.children,'I352049443923',split); break;
@@ -1570,3 +1571,19 @@ assert.deepEqual(shape(after.families.get('F59')), shape(before.families.get('F5
 assert.match(after.families.get('F59').rawLines.join('\n'), /Hanna Orhamaki/);
 assert(after.sources.has('S_LAA_BC_MACKIE_JUNTTILA_MARR_1929'));
 assert(after.sources.has('S_LAA_BC_ALFRED_VICTOR_MACKIE_DEATH_1984'));
+
+const parkChildren=['I40538616292','I352250924506','I352250924055'];
+const parkFamily=effective.split(/(?=^0 @)/m).find(x=>x.startsWith('0 @F375@ FAM'));
+assert.ok(!after.families.has('F2666'));
+assert.match(parkFamily,/1 HUSB @I40538616291@\n1 WIFE @I40538616296@/);
+assert.deepEqual([...parkFamily.matchAll(/^1 CHIL @(\w+)@/gm)].map(x=>x[1]).sort(),[...parkChildren].sort());
+for(const id of parkChildren) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F375');
+for(const id of parkChildren.slice(1)){
+ const rec=effective.split(/(?=^0 @)/m).find(x=>x.startsWith('0 @'+id+'@ INDI'));
+ assert.match(rec,/2 SOUR @S_LAA_MERIJARVI_PARKKALA_BAPTISMS_1819_1825@/);
+ assert.match(rec,/2 SOUR @S_LAA_MERIJARVI_PARKKALA_HOUSEHOLD_1811_1831@/);
+}
+const parkMerge=approvedFamilyMerges.find(x=>x.remove==='F2666');
+const parkHeader=/(0 @F2666@ FAM\r?\n1 HUSB @I40538616291@)/;
+assert.throws(()=>reconcileGedcom(raw.replace(parkHeader,'$1\n1 WIFE @I40538616292@'),[],[parkMerge]),/spouses no longer match/);
+assert.throws(()=>reconcileGedcom(raw.replace(parkHeader,'$1\n1 CHIL @I40538616292@'),[],[parkMerge]),/spouses no longer match/);

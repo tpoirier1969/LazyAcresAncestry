@@ -209,6 +209,7 @@ export function parseGedcomFamilies(text) {
       else if (line.tag === 'ABBR') record.abbreviation = line.value;
       else if (line.tag === 'AUTH') record.author = line.value;
       else if (line.tag === 'PUBL') record.publisher = line.value;
+      else if (line.tag === 'WWW') record.url = line.value;
       else if (line.tag === 'REPO') record.repositoryId = cleanRef(line.value);
     }
   });
@@ -291,6 +292,16 @@ export function ancestryRecordUrlFromApid(apid) {
   return `https://www.ancestry.com/discoveryui-content/view/${encodeURIComponent(recordId)}:${encodeURIComponent(databaseId)}`;
 }
 
+function archivedSourceUrl(value) {
+  if (typeof value !== 'string' || !/^https:\/\/[^\s]+$/i.test(value)) return '';
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.username && !url.password ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+
 export function savedRecordsForIndividual(individual, sources) {
   if (!individual) return [];
   const grouped = new Map();
@@ -304,6 +315,7 @@ export function savedRecordsForIndividual(individual, sources) {
       apids: new Set(),
       author: source?.author || '',
       publisher: source?.publisher || '',
+      sourceUrl: archivedSourceUrl(source?.url),
     };
     if (citation.context) existing.contexts.add(citation.context);
     if (citation.page) existing.pages.add(citation.page);
@@ -320,7 +332,7 @@ export function savedRecordsForIndividual(individual, sources) {
     if (record.publisher) details.push(`Publisher: ${record.publisher}`);
     const url = [...record.apids]
       .map(ancestryRecordUrlFromApid)
-      .find(Boolean) || '';
+      .find(Boolean) || record.sourceUrl;
     return {
       title: record.title,
       kind: record.kind,

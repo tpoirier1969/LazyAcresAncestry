@@ -1367,6 +1367,15 @@ for (const [person,date] of wroBaptisms) {
  assert.equal(r.birth.date,before.individuals.get(person).birth.date);
 }
 assert.deepEqual(shape(after.families.get('F1559')),shape(before.families.get('F1559')));
+assert.deepEqual(shape(after.families.get('F712')),shape(before.families.get('F712')));
+assert.ok(after.families.get('F712').rawLines.some(l=>l.includes('S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913')));
+assert.ok(after.sources.has('S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913'));
+assert.deepEqual(after.individuals.get('I352256223206').rawLines,before.individuals.get('I352256223206').rawLines);
+const hilmaMarriageSource='S_LAA_BC_MARRIAGE_HILMA_MACKIE_1913';
+assert.deepEqual(after.individuals.get('I352256223207').famc,before.individuals.get('I352256223207').famc);
+assert.deepEqual(after.individuals.get('I352256223207').birth,before.individuals.get('I352256223207').birth);
+assert.ok(after.individuals.get('I352256223207').rawLines.includes('1 SOUR @'+hilmaMarriageSource+'@'));
+assert.match(after.sources.get(hilmaMarriageSource).publisher,/^https:\/\/search-collections\.royalbcmuseum\.bc\.ca\/Image\/Genealogy\//);
 assert.deepEqual(after.individuals.get('I352503217665').rawLines,before.individuals.get('I352503217665').rawLines);
 assert.deepEqual(after.individuals.get('I352503217667').rawLines,before.individuals.get('I352503217667').rawLines);
 assert.ok(after.sources.has('S_LAA_ST_ALBERTUS_WROBLEWSKI_BAPTISMS'));

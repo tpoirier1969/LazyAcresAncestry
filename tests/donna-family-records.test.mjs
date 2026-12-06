@@ -7,6 +7,16 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const celia1950 = effective.individuals.get('I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501');
+assert.match(celia1950.rawLines.join('\n'), /1 RESI\n2 DATE 1950[^]*?S_LAA_OWOSSO_CELIA_CEBULSKI_1950/);
+assert(!celia1950.birth?.place, 'the 1950 country label does not establish a precise birthplace');
+assert.equal(celia1950.death.date, '1 MAY 1956');
+assert(effective.sources.has('S_LAA_OWOSSO_CELIA_CEBULSKI_1950'));
+const joseph1950 = effective.individuals.get('I_LAA_JOSEPH_F_CEBULSKI_1910');
+assert.match(joseph1950.rawLines.join('\n'), /1 OCCU Maintenance in automobile manufacturing\n2 DATE 1950/);
+assert.equal(joseph1950.death.date, '1962');
+assert.deepEqual(effective.families.get('F_LAA_JOSEPH_CEBULSKI_HELEN_KUSSY').children, ['I_LAA_ROBERT_D_CEBULSKI_19500203']);
+
 const eduard = effective.individuals.get('I_LAA_EDUARD_WROBLEWSKI_18980811');
 assert(!raw.individuals.has(eduard.id), 'Eduard was missing from the archival tree');
 assert.equal(eduard.name, 'Eduard Wróblewski');

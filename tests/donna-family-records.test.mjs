@@ -718,3 +718,13 @@ assert.match(juneBlock, /1 RESI\n2 DATE BEF 29 JAN 2006\n2 PLAC San Diego area, 
 assert.match(juneBlock, /Leo and Lauretta Gentner Ozarzak/);
 assert.match(juneBlock, /1 DEAT\n2 DATE 29 Jan 2006\n2 PLAC San Diego County, California, USA\n2 SOUR @S_LAA_CRAWFORD_AVALANCHE_JUNE_SMALLWOOD_2006@/);
 for (const k of ['birth','death','famc','fams']) assert.deepEqual(juneObit[k],juneArchive[k]);
+
+const infantLeo = effective.individuals.get('I352464438794');
+const infantArchive = raw.individuals.get(infantLeo.id);
+const infantLeoBlock = infantLeo.rawLines.join('\n');
+assert.ok(effective.sources.has('S_LAA_MI_LEO_OWCZARZAK_INFANT_DEATH_1924'));
+assert.match(infantLeoBlock, /1 NAME Leo \/Owczarzak\//);
+assert.match(infantLeoBlock, /1 BURI\n2 DATE 13 AUG 1924\n2 PLAC Mount Olivet Cemetery/);
+assert.match(infantLeoBlock, /parents Leo Owczarzak and Lauretta Gentner/);
+for (const k of ['name','birth','death','famc','fams']) assert.deepEqual(infantLeo[k],infantArchive[k]);
+assert.equal(primaryFamilyOfOrigin(infantLeo),'F2022');

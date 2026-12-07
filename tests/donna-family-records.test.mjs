@@ -708,3 +708,13 @@ for (const id of ['I352464595858','I352464438785']) {
 }
 assert.match(effective.individuals.get('I352464595858').rawLines.join('\n'), /1 OCCU Builder/);
 assert.deepEqual(effective.families.get('F2024'),raw.families.get('F2024'));
+
+const juneSource = 'S_LAA_CRAWFORD_AVALANCHE_JUNE_SMALLWOOD_2006';
+const juneObit = effective.individuals.get('I352464438785');
+const juneArchive = raw.individuals.get(juneObit.id);
+const juneBlock = juneObit.rawLines.join('\n');
+assert.ok(effective.sources.has(juneSource));
+assert.match(juneBlock, /1 RESI\n2 DATE BEF 29 JAN 2006\n2 PLAC San Diego area, California, USA/);
+assert.match(juneBlock, /Leo and Lauretta Gentner Ozarzak/);
+assert.match(juneBlock, /1 DEAT\n2 DATE 29 Jan 2006\n2 PLAC San Diego County, California, USA\n2 SOUR @S_LAA_CRAWFORD_AVALANCHE_JUNE_SMALLWOOD_2006@/);
+for (const k of ['birth','death','famc','fams']) assert.deepEqual(juneObit[k],juneArchive[k]);

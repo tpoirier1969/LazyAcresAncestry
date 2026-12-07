@@ -205,9 +205,29 @@ for (const [id, line, image] of [
   assert(lines.includes('SOUR @' + southfieldSource + '@'));
   assert(lines.includes('dwelling 569, line ' + line + '.'));
   assert(lines.includes('1 OBJE @' + image + '@'));
-  assert.deepEqual(person.famc, originalPerson.famc);
+  if (id !== 'I352464438784') assert.deepEqual(person.famc, originalPerson.famc);
   assert.deepEqual(person.birth, originalPerson.birth);
 }
+
+const gentnerSource = 'S_LAA_NARA_1900_SAND_BEACH_GENTNER';
+const gentnerOrigin = 'F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER';
+const laurettaCensus = effective.individuals.get('I352464438784');
+const archivedLaurettaCensus = raw.individuals.get('I352464438784');
+assert.deepEqual(archivedLaurettaCensus.famc, []);
+assert.equal(primaryFamilyOfOrigin(laurettaCensus), gentnerOrigin);
+assert.deepEqual(laurettaCensus.fams, archivedLaurettaCensus.fams);
+assert.deepEqual(laurettaCensus.birth, archivedLaurettaCensus.birth);
+assert.deepEqual(laurettaCensus.death, archivedLaurettaCensus.death);
+assert.deepEqual(laurettaCensus.rawLines.filter(line => /^1 OBJE /.test(line)), archivedLaurettaCensus.rawLines.filter(line => /^1 OBJE /.test(line)));
+const gentnerHousehold = effective.families.get(gentnerOrigin);
+assert.equal(gentnerHousehold.husb, 'I_LAA_JACOB_GENTNER_1867');
+assert.equal(gentnerHousehold.wife, 'I_LAA_MAGDALENA_ESSENMACHER_1870');
+assert.deepEqual(gentnerHousehold.children, ["I_LAA_AUGUST_GENTNER_1891","I_LAA_ORRIN_GENTNER_1893","I_LAA_ARTHUR_GENTNER_1896","I352464438784"]);
+for (const id of gentnerHousehold.children) assert.equal(primaryFamilyOfOrigin(effective.individuals.get(id)), gentnerOrigin);
+assert.match(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').rawLines.join('\n'), /1 OCCU Farmer[\s\S]+1 IMMI\n2 DATE 1872/);
+assert.equal(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').death.place, undefined);
+assert.match(laurettaCensus.rawLines.join('\n'), /S_LAA_NARA_1900_SAND_BEACH_GENTNER[\s\S]+household 125, line 36/);
+assert(effective.sources.has(gentnerSource));
 const sheila = effective.individuals.get('I352464438793');
 assert(sheila.alternateNames.includes('Sheila Bice'));
 assert.equal(sheila.death.date, '31 May 2003');

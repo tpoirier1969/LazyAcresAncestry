@@ -7,6 +7,20 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const joseph1914 = effective.individuals.get('I352464242896');
+const josephArchive = raw.individuals.get('I352464242896');
+const josephLines = joseph1914.rawLines.join('\n');
+assert.match(josephLines, /^1 NAME Joseph \/Izydorczyk\/$/m);
+assert.equal(joseph1914.birth.date, '11 Feb 1913');
+assert.equal(joseph1914.birth.place, 'New Castle, Lawrence County, Pennsylvania, USA');
+assert.equal(josephLines.match(/^1 BIRT$/gm)?.length, 1);
+assert.match(josephLines, /1 BURI\n2 PLAC Mount Olivet Cemetery/);
+assert.match(josephLines, /archival 12 February transcription/);
+assert.match(josephLines, /S_LAA_MI_JOSEPH_IZYDORCZYK_DEATH_1914/);
+assert.deepEqual(joseph1914.death.date, josephArchive.death.date);
+assert.deepEqual(joseph1914.famc, josephArchive.famc);
+assert.deepEqual(joseph1914.fams, josephArchive.fams);
+
 const frankDarcyJr = effective.individuals.get('I352464242907');
 const frankDarcyRaw = raw.individuals.get('I352464242907');
 assert.equal(frankDarcyJr.birth.date, frankDarcyRaw.birth.date);

@@ -664,3 +664,18 @@ for (const id of ['F1931', 'F1789', 'F1835']) {
 }
 assert.ok(effective.sources.has('S_LAA_UTAH_HAMBLIN_BIRTH_INDEX_H65'));
 assert.ok(effective.sources.has('S_LAA_UTAH_TRIDELL_ANN_HAMBLIN_WISCH'));
+
+for (const [id, year, work] of [
+  ['I352465264966', '1903', 'Laborer in a car shop'],
+  ['I352464381743', '1910', 'Garment factory laborer'],
+]) {
+  const person = effective.individuals.get(id);
+  const original = raw.individuals.get(id);
+  const block = person.rawLines.join('\n');
+  assert.ok(block.includes('1 OCCU ' + work));
+  assert.ok(block.includes('1 IMMI\n2 DATE ABT ' + year + '\n2 PLAC United States'));
+  const immigration = block.split('1 IMMI\n')[1];
+  assert.match(immigration, /S_LAA_NARA_1920_NEW_CASTLE_BORON/);
+  if (year === '1910') assert.match(immigration, /S_LAA_NARA_1930_NEW_CASTLE_BORON/);
+  for (const k of ['birth','death','famc','fams']) assert.deepEqual(person[k],original[k]);
+}

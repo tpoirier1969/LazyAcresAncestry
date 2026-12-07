@@ -227,6 +227,13 @@ assert.deepEqual(gentnerHousehold.children, ["I_LAA_AUGUST_GENTNER_1891","I_LAA_
 for (const id of gentnerHousehold.children) assert.equal(primaryFamilyOfOrigin(effective.individuals.get(id)), gentnerOrigin);
 assert.match(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').rawLines.join('\n'), /1 OCCU Farmer[\s\S]+1 IMMI\n2 DATE 1872/);
 assert.equal(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').death.place, undefined);
+assert.match(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').rawLines.join(' '), /1 OCCU Carpenter 2 DATE 1925/);
+const magdalenaObituary = effective.individuals.get('I_LAA_MAGDALENA_ESSENMACHER_1870');
+assert.equal(magdalenaObituary.birth.date, 'MAR 1870');
+assert.equal(magdalenaObituary.death.date, '2 AUG 1925');
+assert.match(magdalenaObituary.death.place, /^Harbor Beach Hospital, Harbor Beach/);
+assert.match(magdalenaObituary.rawLines.join(' '), /2 DATE ABT 1921 2 PLAC Detroit/);
+assert(effective.sources.has('S_LAA_HARBOR_BEACH_TIMES_MAGDALENA_GENTNER_19250807'));
 assert.match(laurettaCensus.rawLines.join('\n'), /S_LAA_NARA_1900_SAND_BEACH_GENTNER[\s\S]+household 125, line 36/);
 assert(effective.sources.has(gentnerSource));
 assert(effective.sources.has('S_LAA_NARA_1910_SAND_BEACH_GENTNER'));

@@ -7,6 +7,16 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const frankDarcyJr = effective.individuals.get('I352464242907');
+const frankDarcyRaw = raw.individuals.get('I352464242907');
+assert.equal(frankDarcyJr.birth.date, frankDarcyRaw.birth.date);
+assert.equal(frankDarcyJr.birth.place, 'Pittsburgh, Allegheny County, Pennsylvania, USA');
+assert.equal(frankDarcyRaw.birth.place, 'New Castle, Lawrence, Pennsylvania, USA');
+assert.match(frankDarcyJr.rawLines.join('\n'), /certificate 139792/);
+assert.deepEqual(frankDarcyJr.famc, frankDarcyRaw.famc);
+assert.deepEqual(frankDarcyJr.fams, frankDarcyRaw.fams);
+assert.deepEqual(frankDarcyJr.death, frankDarcyRaw.death);
+
 const annBielicki = effective.individuals.get('I352464242891');
 const annLines = annBielicki.rawLines.join('\n');
 assert.equal(annBielicki.death.date, '20 Jan 1978');

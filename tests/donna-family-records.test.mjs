@@ -695,3 +695,16 @@ assert.equal(boronMarriage.marriage.date, '1940');
 assert.deepEqual(boronMarriage.children, []);
 assert.equal(effective.individuals.get('I_LAA_HELEN_R_BILLYK').death.date, 'BEF 20 APR 1993');
 assert.ok(effective.sources.has('S_LAA_NCPL_BORON_FAMILY_NEW_CASTLE_NEWS'));
+
+const smallwoodNotice = 'S_LAA_CRAWFORD_AVALANCHE_EUGENE_SMALLWOOD_1997';
+assert.ok(effective.sources.has(smallwoodNotice));
+for (const id of ['I352464595858','I352464438785']) {
+  const p = effective.individuals.get(id), orig = raw.individuals.get(id);
+  const block = p.rawLines.join('\n');
+  assert.match(block, /1 RESI\n2 DATE 1964\n2 PLAC Lovells/);
+  assert.match(block, /1 EVEN\n2 TYPE Home purchase\n2 DATE MAY 1993\n2 PLAC Grayling Township/);
+  assert.ok(block.includes('2 SOUR @' + smallwoodNotice + '@'));
+  for (const k of ['birth','death','famc','fams']) assert.deepEqual(p[k],orig[k]);
+}
+assert.match(effective.individuals.get('I352464595858').rawLines.join('\n'), /1 OCCU Builder/);
+assert.deepEqual(effective.families.get('F2024'),raw.families.get('F2024'));

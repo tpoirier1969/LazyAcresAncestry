@@ -18,7 +18,9 @@ const details = document.getElementById('personPanel');
 const scaleReadout = document.getElementById('scaleReadout');
 const homePersonBtn = document.getElementById('homePersonBtn');
 const appVersion = document.getElementById('appVersion');
-const rail = document.querySelector('.rail');
+const rail = document.getElementById('atlasRail');
+const railToggle = document.getElementById('railToggle');
+const compactRail = window.matchMedia('(max-width: 860px)');
 const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
 const NOTE_AUTHOR_KEY = 'lazy_acres_ancestry_note_author';
@@ -60,6 +62,7 @@ let peopleIndexPage = 0;
 const peopleIndexRelationshipCache = new Map();
 
 if (appVersion) appVersion.textContent = `v${APP_VERSION}`;
+wireRailToggle();
 
 boot().catch(error => {
   console.error(error);
@@ -108,6 +111,8 @@ async function boot() {
       source.replaceChildren(PRIVATE_FAMILY_NOTICE + ' ', signIn);
     } else if (requestedPerson) source.textContent = 'Requested person not found · showing home person';
   }
+  // Keep loading, retry and access notices available even on a small screen.
+  source.classList.toggle('source-ready', source.textContent === family.source);
 }
 
 function wireSearch() {
@@ -144,6 +149,30 @@ function advanceMissingPortrait(afterId=lastMissingPortraitId){
   lastMissingPortraitId=next.id;
   selectPerson(next.id,{zoomToPerson:true});
 }
+function setRailOpen(open, { restoreFocus = false } = {}) {
+  open = compactRail.matches && open;
+  rail.classList.toggle('is-open', open);
+  railToggle.setAttribute('aria-expanded', String(open));
+  if (restoreFocus) railToggle.focus();
+}
+
+function wireRailToggle() {
+  const isOpen = () => rail.classList.contains('is-open');
+  railToggle.addEventListener('click', () => setRailOpen(!isOpen()));
+  document.addEventListener('click', event => {
+    if (!isOpen() || rail.contains(event.target) || railToggle.contains(event.target)) return;
+    setRailOpen(false, { restoreFocus: rail.contains(document.activeElement) });
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !isOpen()) return;
+    event.preventDefault();
+    setRailOpen(false, { restoreFocus: true });
+  });
+  compactRail.addEventListener('change', () => setRailOpen(false, {
+    restoreFocus: compactRail.matches && rail.contains(document.activeElement),
+  }));
+}
+
 function wireNavigation() {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
@@ -171,6 +200,9 @@ function wireNavigation() {
   rail.addEventListener('click', event => {
     const button = event.target.closest('button[data-action]');
     if (!button) return;
+    if (rail.classList.contains('is-open')) {
+      setRailOpen(false, { restoreFocus: button.dataset.action !== 'search' });
+    }
     rail.querySelectorAll('button').forEach(item => item.classList.toggle('active', item === button));
     switch (button.dataset.action) {
       case 'home': goHome(); break;

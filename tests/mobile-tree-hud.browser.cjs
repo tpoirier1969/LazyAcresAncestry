@@ -65,13 +65,44 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     const reset = page.getByRole('button', { name: 'Reset expansions' });
     await reset.waitFor();
     const home = page.locator('#homePersonBtn');
+    const menu = page.getByRole('button', { name: 'Family atlas menu' });
+    const rail = page.locator('#atlasRail');
+    const counter = page.locator('.tree-window-count');
+    const source = page.locator('#sourcePill');
+    const search = page.locator('#searchInput');
+    assert.equal(await rail.isVisible(), false);
+    assert.equal(await menu.getAttribute('aria-controls'), 'atlasRail');
+    assert.equal(await menu.getAttribute('aria-expanded'), 'false');
+    await menu.tap();
+    assert.equal(await rail.isVisible(), true);
+    assert.equal(await menu.getAttribute('aria-expanded'), 'true');
+    await menu.tap();
+    assert.equal(await rail.isVisible(), false);
+    await menu.focus();
+    await menu.press('Enter');
+    await rail.waitFor({ state: 'visible', timeout: 4000 });
+    assert.equal(await rail.isVisible(), true);
+    await rail.getByRole('button', { name: 'Home' }).focus();
+    await page.keyboard.press('Escape');
+    assert.equal(await menu.getAttribute('aria-expanded'), 'false');
+    assert.equal(await menu.evaluate(button => button === document.activeElement), true);
+    await menu.tap();
+    await search.tap();
+    await search.blur();
+    assert.equal(await rail.isVisible(), false);
+    await menu.tap();
+    await rail.getByRole('button', { name: 'Search' }).tap();
+    assert.equal(await rail.isVisible(), false);
+    assert.equal(await search.evaluate(input => input === document.activeElement), true);
+    await search.blur();
 
-    for (const width of [320, 355, 375, 390, 430, 680]) {
+    for (const width of [320, 355, 375, 390, 430, 680, 720, 860]) {
       await page.setViewportSize({ width, height: 800 });
-      const hud = [
-        page.locator('.search-shell label'), page.locator('#sourcePill'), home,
-        missing, review, reset, page.locator('.tree-window-count'),
-      ];
+      assert.equal(await rail.isVisible(), false);
+      assert.equal(await counter.isVisible(), false);
+      assert.equal(await source.isVisible(), false);
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+      const hud = [menu, page.locator('.search-shell label'), home, missing, review, reset];
       const boxes = await Promise.all(hud.map(element => element.boundingBox()));
       for (const rect of boxes) {
         assert(rect && rect.width > 0 && rect.height > 0, `missing control at ${width}px`);
@@ -84,10 +115,21 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
 
     // Desktop keeps its established independent positioning.
     await page.setViewportSize({ width: 1280, height: 800 });
+    assert.equal(await menu.isVisible(), false);
+    assert.equal(await rail.isVisible(), true);
+    assert.equal(await counter.isVisible(), true);
+    assert.equal(await source.isVisible(), true);
     const desktopPortrait = await missing.boundingBox();
     const desktopReset = await reset.boundingBox();
     assert.deepEqual([desktopPortrait.x, desktopPortrait.y], [84, 188]);
     assert.deepEqual([desktopReset.x, desktopReset.y], [98, 178]);
+
+    await page.setViewportSize({ width: 390, height: 340 });
+    await menu.tap();
+    const media = rail.getByRole('button', { name: 'Media' });
+    await media.scrollIntoViewIfNeeded();
+    assert(await rail.evaluate(node => node.scrollTop > 0 && node.scrollWidth === node.clientWidth));
+    await menu.tap();
 
     await page.setViewportSize({ width: 320, height: 800 });
     await reset.tap();
@@ -103,7 +145,6 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     await close.waitFor();
     assert.equal(await page.evaluate(() => window.testScene.focusedId === window.testScene.homeId), true);
     await close.tap();
-    const search = page.locator('#searchInput');
     await search.tap();
     await search.fill('Tod');
     const results = page.locator('#searchResults');
@@ -112,7 +153,7 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     await close.waitFor();
     assert.equal(await results.isVisible(), false);
     assert.deepEqual(errors, []);
-    console.log('Tree HUD fits 320–680px; Reset, Review dismissed, Missing portraits and Return to Tod are tappable at 320px.');
+    console.log('Mobile menu toggles by touch and keyboard, counters are hidden through 860px, and desktop/portrait controls still work.');
   } finally {
     await browser.close();
   }

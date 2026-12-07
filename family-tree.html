@@ -12,6 +12,9 @@
 </head>
 <body>
   <header class="topbar">
+    <button class="rail-toggle" id="railToggle" type="button" aria-label="Family atlas menu" aria-controls="atlasRail" aria-expanded="false">
+      <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
     <div class="brand"><span class="tree-mark" aria-hidden="true">♜</span><div><strong>Lazy Acres Ancestry <small class="brand-version" id="appVersion" aria-label="App version"></small></strong><span>family atlas prototype</span></div></div>
     <div class="search-shell">
       <label><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search people…" autocomplete="off" /></label>
@@ -28,7 +31,7 @@
       <div class="places-map-status" role="status">Loading historical map locations…</div>
     </section>
     <div class="person-hover" id="personHover" role="tooltip" hidden></div>
-    <nav class="rail" aria-label="Family atlas sections">
+    <nav class="rail" id="atlasRail" aria-label="Family atlas sections">
       <button class="active" type="button" data-action="home"><span>⌂</span>Home</button>
       <button type="button" data-action="search"><span>⌕</span>Search</button>
       <button type="button" data-action="people"><span>♙</span>People</button>

@@ -7,6 +7,16 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const annBielicki = effective.individuals.get('I352464242891');
+const annLines = annBielicki.rawLines.join('\n');
+assert.equal(annBielicki.death.date, '20 Jan 1978');
+assert.equal(annLines.match(/^1 DEAT$/gm)?.length, 1);
+assert.match(annLines, /uncited 29 January 1978/);
+assert.match(annLines, /californiadeathrecords\.com\/death\/ann_bielicki_born_1905_died_1978_5125807/);
+assert.match(raw.individuals.get('I352464242891').rawLines.join('\n'), /^2 DATE 29 Jan 1978$/m);
+assert.deepEqual(annBielicki.famc, raw.individuals.get('I352464242891').famc);
+assert.deepEqual(annBielicki.fams, raw.individuals.get('I352464242891').fams);
+
 const albert1950 = effective.individuals.get('I_LAA_ALBERT_ANTHONY_LEWANDOWSKI_1965');
 const mary1950 = effective.individuals.get('I_LAA_MARY_ANN_CEBULSKI_19000804');
 const lewandowskiFamily = effective.families.get('F_LAA_ALBERT_LEWANDOWSKI_MARY_CEBULSKI');

@@ -241,6 +241,20 @@ for (const id of gentnerLaterChildren) assert(effective.individuals.get(id).rawL
 assert.match(effective.individuals.get('I_LAA_GENEVIEVE_M_GENTNER_1903').rawLines.join('\n'), /Daughter marked G/);
 assert.equal(effective.individuals.get('I_LAA_EDNA_IRENE_GENTNER_1900').death.date, '4 MAY 1986');
 
+const zickelHousehold = effective.families.get('F_LAA_HARRY_ZICKEL_GENEVIEVE_GENTNER');
+const harryZickel = effective.individuals.get('I_LAA_HARRY_PARKER_ZICKEL');
+const genevieveZickel = effective.individuals.get('I_LAA_GENEVIEVE_M_GENTNER_1903');
+assert.equal(zickelHousehold.husb, harryZickel.id);
+assert.equal(zickelHousehold.wife, genevieveZickel.id);
+assert.deepEqual(zickelHousehold.children, []);
+assert.equal(zickelHousehold.marriage?.date, undefined);
+assert.equal(primaryFamilyOfOrigin(genevieveZickel), gentnerOrigin);
+assert(genevieveZickel.fams.includes(zickelHousehold.id));
+assert(genevieveZickel.alternateNames.includes('Genevieve M. Zickel'));
+assert.equal(harryZickel.death.date, '1965');
+assert.equal(harryZickel.death.place, undefined);
+assert(effective.sources.has('S_LAA_HARBOR_BEACH_TIMES_ZICKEL_1965'));
+
 const h1950 = effective.families.get('F_LAA_GERALD_HIGGINS_BERNETTA_GENTNER');
 const b1950 = effective.families.get('F_LAA_ALOYSIUS_BARNOFF_EDNA_GENTNER');
 assert.equal(h1950.husb, 'I_LAA_GERALD_W_HIGGINS_1906');

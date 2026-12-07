@@ -679,3 +679,19 @@ for (const [id, year, work] of [
   if (year === '1910') assert.match(immigration, /S_LAA_NARA_1930_NEW_CASTLE_BORON/);
   for (const k of ['birth','death','famc','fams']) assert.deepEqual(person[k],original[k]);
 }
+
+for (const [id, indexed] of [
+  ['I352465264966', '146459'], ['I352464381743', '213984'],
+  ['I352465264973', '258824'], ['I352465264971', '214303'],
+]) {
+  const p = effective.individuals.get(id), a = raw.individuals.get(id);
+  assert.ok(p.rawLines.some(line => line.includes(indexed)));
+  for (const k of ['birth', 'death', 'famc']) assert.deepEqual(p[k],a[k]);
+}
+const boronMarriage = effective.families.get('F_LAA_JOSEPH_M_BORON_HELEN_BILLYK');
+assert.equal(boronMarriage.husb, 'I352465264971');
+assert.equal(boronMarriage.wife, 'I_LAA_HELEN_R_BILLYK');
+assert.equal(boronMarriage.marriage.date, '1940');
+assert.deepEqual(boronMarriage.children, []);
+assert.equal(effective.individuals.get('I_LAA_HELEN_R_BILLYK').death.date, 'BEF 20 APR 1993');
+assert.ok(effective.sources.has('S_LAA_NCPL_BORON_FAMILY_NEW_CASTLE_NEWS'));

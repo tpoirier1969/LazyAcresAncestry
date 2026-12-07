@@ -7,6 +7,14 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+const stanleyDarcy = effective.individuals.get('I352464242899');
+const stanleyRaw = raw.individuals.get('I352464242899');
+assert.match(stanleyDarcy.rawLines.join('\n'), /S_LAA_NARA_1920_DETROIT_PETRONELA[\s\S]+lines 54 and 61\. Stanislaw, five, born in Michigan/);
+assert.deepEqual(stanleyDarcy.birth, stanleyRaw.birth);
+assert.deepEqual(stanleyDarcy.death, stanleyRaw.death);
+assert.deepEqual(stanleyDarcy.famc, stanleyRaw.famc);
+assert.deepEqual(stanleyDarcy.fams, stanleyRaw.fams);
+
 const joseph1914 = effective.individuals.get('I352464242896');
 const josephArchive = raw.individuals.get('I352464242896');
 const josephLines = joseph1914.rawLines.join('\n');

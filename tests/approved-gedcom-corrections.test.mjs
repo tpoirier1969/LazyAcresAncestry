@@ -1603,3 +1603,17 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  }
  if(i===0) assert.match(b,/1 NAME Carin \/Parkkala\//);
 }
+
+// Henry’s original 1910 census: preserve the archive and separate the inference.
+{
+ const ishRaw = before.individuals.get('I40538616850');
+ const ishEffective = after.individuals.get('I40538616850');
+ const history = ishEffective.rawLines.join('\n');
+ assert.match(history,/1 OCCU Saloon keeper\n2 DATE APR 1910/);
+ assert.match(history,/2 ADDR 116 Division Street/);
+ assert.match(history,/Strong candidate for his saloon; the map does not name its operator/);
+ assert.match(history,/1 OCCU Farmer, draft card/);
+ assert(ishEffective.rawLines.includes('1 NAME Henry /Hauppila/'));
+ for (const key of ['famc','fams','birth','death','media']) assert.deepEqual(ishEffective[key],ishRaw[key]);
+ assert(!ishRaw.rawLines.includes('1 OCCU Saloon keeper'));
+}

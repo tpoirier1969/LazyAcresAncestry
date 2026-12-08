@@ -302,6 +302,7 @@ function showPerson(person) {
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>
+      ${!person.living && !person.privateRelative ? (person.burials || []).map(event => `<div><dt>Burial</dt><dd>${[event.date, event.place].filter(Boolean).map(escapeHtml).join('<br>')}</dd></div>`).join('') : ''}
       <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
     </dl>

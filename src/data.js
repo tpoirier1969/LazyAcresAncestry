@@ -78,7 +78,12 @@ export async function loadFamily() {
   }
   markHistoricalResearchAncestry(family);
   attachPortraits(family);
-  for (const person of family.people) attachHistoricalDistinctions(person, parsed.individuals.get(person.id));
+  for (const person of family.people) {
+    const individual = parsed.individuals.get(person.id);
+    const burials = individual?.burials?.filter(event => event.date || event.place);
+    if (!person.living && burials?.length) person.burials = burials;
+    attachHistoricalDistinctions(person, individual);
+  }
   return family;
 }
 

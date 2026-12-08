@@ -43,6 +43,12 @@ function normalizeRecord(record, index) {
   addDetail(detailParts, 'Date', record.date);
   addDetail(detailParts, 'Repository', record.repository ?? record.repo);
   addDetail(detailParts, 'Text', record.text ?? record.data);
+  // Publish the structured grave locator, not the rest of the archived
+  // citation text (which can mention other people).
+  const locator = typeof record.detail === 'string'
+    ? /^Contexts: buri · Page: (Section [A-Z0-9-]{1,12}, lot [A-Z0-9-]{1,12}, space [A-Z0-9-]{1,12})(?=[;.]|$)/i.exec(record.detail)?.[1]
+    : null;
+  if (locator) detailParts.push(locator);
   const url = safeHttpUrl(record.url ?? record.href);
   return {
     title,

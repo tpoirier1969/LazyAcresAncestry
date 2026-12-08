@@ -35,6 +35,7 @@ function emptyIndividual(id) {
     famc: [],
     birth: {},
     death: {},
+    burials: [],
     adoptions: [],
     citations: [],
     rawLines: [],
@@ -167,6 +168,8 @@ export function parseGedcomFamilies(text) {
             currentFamc = { familyId: id, pedigree: null };
             record.famc.push(currentFamc);
           }
+        } else if (line.tag === 'BURI') {
+          record.burials.push({});
         } else if (line.tag === 'ADOP') {
           adoption = { familyId: null, by: null };
           record.adoptions.push(adoption);
@@ -178,6 +181,10 @@ export function parseGedcomFamilies(text) {
         } else if (context === 'DEAT') {
           if (line.tag === 'DATE') record.death.date = line.value;
           if (line.tag === 'PLAC') record.death.place = line.value;
+        } else if (context === 'BURI' && line.level === 2) {
+          const burial = record.burials.at(-1);
+          if (line.tag === 'DATE') burial.date = line.value;
+          if (line.tag === 'PLAC') burial.place = line.value;
         } else if (context === 'FAMC' && currentFamc && line.tag === 'PEDI') {
           currentFamc.pedigree = line.value.toLowerCase();
         } else if (context === 'ADOP' && adoption) {

@@ -426,3 +426,53 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   }
   return { visible, controls, lateralLinks, idsByPerson };
 }
+
+
+// An expanded sibling can legitimately remain visible when the parents are
+// folded. Connect those households with an explicitly lateral relationship,
+// not an invented parent or spouse. Retain only the component of the target
+// that can actually be drawn, leaving expansion choices intact for reopening.
+export function connectedBranchView(visibleIds, relationships, closedIds, targetId) {
+  const ids=new Set(visibleIds);
+  if(!ids.has(targetId)) return {visible:ids,lateralLinks:[]};
+  const leader=new Map([...ids].map(id=>[id,id]));
+  const find=id=>{
+    let root=id;
+    while(leader.get(root)!==root)root=leader.get(root);
+    while(id!==root){const next=leader.get(id);leader.set(id,root);id=next;}
+    return root;
+  };
+  const join=(a,b)=>{
+    const x=find(a),y=find(b);
+    if(x===y)return false;
+    leader.set(y,x);return true;
+  };
+  const childrenByParent=new Map();
+  for(const link of relationships){
+    if(link.type==='parent'&&ids.has(link.to)){
+      if(!childrenByParent.has(link.from))childrenByParent.set(link.from,new Set());
+      childrenByParent.get(link.from).add(link.to);
+    }
+    if(ids.has(link.from)&&ids.has(link.to)
+      &&(link.type==='parent'||link.type==='spouse')&&!closedAncestorLink(link,closedIds)){
+      join(link.from,link.to);
+    }
+  }
+  const pairs=new Map();
+  for(const children of childrenByParent.values()){
+    const list=[...children].sort();
+    for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++){
+      const from=list[i],to=list[j],key=JSON.stringify([from,to]);
+      if(!pairs.has(key))pairs.set(key,{from,to,shared:0});
+      pairs.get(key).shared++;
+    }
+  }
+  // Prefer full siblings; add only bridges, not a web of redundant rails.
+  const candidates=[...pairs.values()].sort((a,b)=>b.shared-a.shared
+    ||Number(b.from===targetId||b.to===targetId)-Number(a.from===targetId||a.to===targetId)
+    ||String(a.from).localeCompare(String(b.from))||String(a.to).localeCompare(String(b.to)));
+  const lateralLinks=[];
+  for(const {from,to} of candidates)if(join(from,to))lateralLinks.push({from,to});
+  const root=find(targetId),visible=new Set([...ids].filter(id=>find(id)===root));
+  return {visible,lateralLinks:lateralLinks.filter(l=>visible.has(l.from)&&visible.has(l.to))};
+}

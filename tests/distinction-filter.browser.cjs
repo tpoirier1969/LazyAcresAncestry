@@ -25,18 +25,26 @@ try {for(const width of [390,1280]) {
  await p.locator('#atlasRail [data-action="people"]').click();
  await p.getByRole('heading',{name:'Family index'}).waitFor();
  const filter=p.getByLabel('Distinction'), counts={};
- for(const v of ['royalty','nobility','military','clergy','indigenous','settlement']){
+ for(const v of ['royalty','nobility','military','clergy','indigenous','filles-du-roi','settlement']){
   await filter.selectOption(v);
   const total=(await p.locator('#peopleCount').innerText()).match(/of (\d+) matches/)?.[1];
   assert(total!==undefined,v);counts[v]=Number(total);
   const num=await p.locator('#peopleIndex button').count();
   assert(num<=50);
+  if(v==='filles-du-roi')assert.equal(counts[v],10);
   if(v==='indigenous'){assert.equal(num,0);assert.equal(counts[v],0);}
   else assert(counts[v]>0,v);
  }
  await p.locator('#peopleIndex button').first().click();
  const proof=p.locator('#personPanel').getByText('Europe to the Americas',{exact:true});await proof.waitFor();
  assert.match(await proof.locator('..').innerText(),/Residence|Naturalization/);
+ const peopleButton=p.locator('#atlasRail [data-action="people"]');
+ if(width<500 && !await peopleButton.isVisible())await p.locator('#atlasRailToggle,.rail-toggle').first().click();
+ await peopleButton.click();
+ await p.getByLabel('Distinction').selectOption('filles-du-roi');
+ await p.locator('#peopleIndex button[data-id="I40538615025"]').click();
+ await p.locator('#personPanel').getByText('Fille du roi',{exact:true}).waitFor();
+ await p.getByRole('link',{name:'Société d’histoire des Filles du Roy, entry 472'}).waitFor();
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width);
  assert.deepEqual(errors,[]);
  console.log(width,JSON.stringify(counts));await c.close();

@@ -75,6 +75,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const mitre = { clergyRole:'Archbishop' };
       const shield = { militaryRole:'Army veteran' };
       const ship = { atlanticSettlement:true };
+      const fille = { filleDuRoi:{arrivalYear:1670,rosterEntry:472} };
       const feather = { documentedIndigenousAncestry:{fraction:.25} };
       const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
         .getImageData(0, 0, size, geometry.height).data;
@@ -95,9 +96,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         blue(size*.50,geometry.height-size*.08),
       ];
       const bounds = Object.fromEntries(Object.entries({
-        noble, crown, mitre, shield, ship, feather,
-        nobleCombination:{...noble, ...mitre, ...shield, ...ship, ...feather},
-        crownCombination:{...crown, ...mitre, ...shield, ...ship, ...feather},
+        noble, crown, mitre, shield, ship, feather, fille,
+        nobleCombination:{...noble, ...mitre, ...shield, ...ship, ...feather, ...fille},
+        crownCombination:{...crown, ...mitre, ...shield, ...ship, ...feather, ...fille},
       }).map(([key, flags]) => {
         const data = read(flags);
         const mounted = flags.militaryRole && key !== 'shield';
@@ -126,8 +127,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert(mitre.y1-mitre.y0 > mitre.size*.20, 'the mitre stays readable');
     assert(shield.x1-shield.x0 > shield.size*.94 && shield.y1 > shield.height*.96,
       'the shield frames both portrait and nameplate');
-    assert(ship.x1-ship.x0 > ship.size*.28, 'the ship silhouette stays readable');
+    assert(ship.x1-ship.x0 > ship.size*.40, 'the ship silhouette stays readable');
     assert(feather.y1-feather.y0 > feather.size*.40, 'the pendant is readily visible');
+    const fille = badges.bounds.fille;
+    assert(fille.x1-fille.x0 > fille.size*.22 && fille.y1-fille.y0 > fille.size*.17, 'the chest badge is readable');
     for (const [badge, part] of Object.entries(badges.bounds)) {
       assert(part.x0>0 && part.y0>0 && part.x1<part.size-1 && part.y1<part.height-1,
         badge+' artwork must not be clipped');

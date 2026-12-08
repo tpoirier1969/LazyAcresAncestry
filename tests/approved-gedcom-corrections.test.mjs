@@ -255,6 +255,7 @@ for(const [id,f] of before.families){
   case 'F2345': expected.children.push('I_LAA_MARIA_GABRIELSDOTTER_PERAMAKI_1820'); break;
   case 'F765': expected.wife=britaJusola; expected.children=expected.children.filter(id=>id!=='I40538615796'&&!mislinkedJoranssons.includes(id)); break;
   case 'F795': expected.children=replaceChild(expected.children,'I79014378163',null).concat('I40538615796',johanDaughters); break;
+  case 'F2383': expected.children=replaceChild(expected.children,'I350181028221',null); break; // the 1706 marriage documents a different Marie Aubois
  }
  assert.deepEqual(shape(after.families.get(id)),shape(expected),id+' family membership');
 }
@@ -280,6 +281,7 @@ for(const r of before.relationships){
  if(r.familyId==='F1673'&&r.type==='spouse'&&[r.from,r.to].includes('I40538615019')) continue;
  if(r.familyId==='F988'&&r.type!=='spouse'&&r.to==='I350002089607') continue;
  if(r.familyId==='F2342'&&r.type!=='spouse'&&['I48588906705','I48588906722'].includes(r.to)) continue;
+ if(r.familyId==='F2383'&&r.type==='parent'&&r.to==='I350181028221') continue;
  if(changedFamilies.has(r.familyId)||(r.type!=='spouse'&&changedChildren.has(r.to))) continue;
  const mapped={...r,from:map(r.from),to:map(r.to),familyId:mapFamily(r.familyId)};
  // The two duplicate Pölkki families are consolidated; an alternate copy becomes the same primary parent link.

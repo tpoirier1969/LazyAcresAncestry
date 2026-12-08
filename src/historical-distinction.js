@@ -45,6 +45,22 @@ export const HISTORICAL_PORTRAITS = {
 // Explicit evidence only. Do not infer ethnicity from names, appearance, or
 // a speculative link. A future documented fraction is entered with provenance.
 export const DOCUMENTED_INDIGENOUS_ANCESTRY = {};
+
+// Identified historical individuals, not a name-matching rule or an inherited
+// distinction. Each match was cross-checked against the recorded spouse.
+const FILLES_DU_ROI_ROSTER = 'https://www.histoirefillesroy.ca/wp-content/uploads/2023/01/2023-01-15-mise-a-jour-recension.pdf';
+const FILLES_DU_ROI = Object.freeze({
+  I40538615025: [1670, 472], // Marguerite Housseau and Jean Meunier
+  I40538616666: [1666, 826], // Andrée Remondière and Thomas Rondeau
+  I350123959218: [1671, 818], // Madeleine Raclos and Nicolas Perreault
+  I350022561757: [1671, 551], // Marguerite de Laplace and Pierre Lesiège
+  I350122432013: [1670, 333], // Marguerite Dusson and Jean Lavallée dit Petitjean
+  I350025058931: [1668, 131], // Jeanne (Marguerite) Boucault and Louis Coulombe
+  I350187306520: [1670, 592], // Élisabeth Agnès Lefebvre and François Thibault
+  I352251012733: [1667, 235], // Françoise Conflans and Charles Rancin
+  I350025262566: [1671, 100], // Renée Biret/Birette and Pierre Balan dit Lacombe (entries 100–102)
+  I48574664157: [1670, 380], // Anne Galet/Gallet and Sylvain Veau
+});
 // The original claim remains in the archive. Origo Gentis Langobardorum
 // §§1–2 names Gambara as the chiefs' mother and calls Agilmund the first
 // named king; it does not document a queenship for her.
@@ -143,6 +159,11 @@ export function attachHistoricalDistinctions(person, individual) {
     if (nobleTitle) person.nobleTitle = nobleTitle;
   }
   Object.assign(person, recordedServiceRoles(individual));
+  const filleDuRoi = FILLES_DU_ROI[person.id];
+  if (filleDuRoi && !person.living && !person.privateRelative) {
+    const [arrivalYear, rosterEntry] = filleDuRoi;
+    person.filleDuRoi = { arrivalYear, rosterEntry, source: FILLES_DU_ROI_ROSTER };
+  }
   const ancestry = DOCUMENTED_INDIGENOUS_ANCESTRY[person.id];
   if (ancestry && Number.isFinite(ancestry.fraction) && ancestry.fraction >= .25 && ancestry.fraction <= 1 && ancestry.source) person.documentedIndigenousAncestry = ancestry;
 }

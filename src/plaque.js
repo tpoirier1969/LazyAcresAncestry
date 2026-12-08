@@ -40,6 +40,7 @@ export function plaqueTexture(person, size = 520) {
     person.royalTitle || '',
     person.nobleTitle || '',
     Boolean(person.atlanticSettlement),
+    Boolean(person.filleDuRoi),
     Boolean(person.ancestryResearch),
     person.clergyRole || '',
     person.militaryRole || '',
@@ -78,6 +79,7 @@ export function plaqueTexture(person, size = 520) {
   if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
   if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
   if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork.portrait, noble);
+  if (person.filleDuRoi) drawTrousseauChest(ctx, size, artwork.portrait);
   if (person.documentedIndigenousAncestry?.fraction >= .25) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
     const x = size * .79, y = artwork.barTop - size * .085;
@@ -172,15 +174,85 @@ function drawMilitaryShield(ctx, w, {height}) {
 }
 
 function drawSettlementShip(ctx,w,{cy,ry},noble) {
-  // The lower-left space is reserved for the larger fleur on titled plaques.
-  ctx.save();ctx.translate(w*(noble ? .833 : .16),cy+ry*(noble ? .43 : .72));ctx.scale(w*.235,w*.235);
-  ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#30424b';ctx.lineWidth=.075;
-  ctx.fillStyle='#fff0c0';ctx.beginPath();
-  ctx.moveTo(-.34,.10);ctx.quadraticCurveTo(-.19,-.11,-.12,-.48);ctx.lineTo(.22,.07);ctx.closePath();ctx.fill();ctx.stroke();
-  ctx.beginPath();ctx.moveTo(.19,-.39);ctx.lineTo(.19,.22);ctx.stroke();
-  ctx.fillStyle='#365363';ctx.beginPath();ctx.moveTo(-.58,.17);ctx.lineTo(.62,.17);
-  ctx.quadraticCurveTo(.45,.48,0,.49);ctx.quadraticCurveTo(-.35,.49,-.58,.17);ctx.closePath();ctx.fill();ctx.stroke();
-  ctx.strokeStyle='#f7d78a';ctx.lineWidth=.045;ctx.beginPath();ctx.moveTo(-.40,.27);ctx.lineTo(.43,.27);ctx.stroke();
+  // A three-masted square-rigger, with fine rigging and a gilded hull edge.
+  // Nobility keeps the lower-left seat; the ship then mirrors its placement,
+  // not its artwork, and sits above the photo count.
+  ctx.save();
+  ctx.translate(w*(noble ? .75 : .25),cy+ry*(noble ? .64 : .73));
+  ctx.scale(w*.334,w*.334);
+  ctx.lineCap='round'; ctx.lineJoin='round';
+  ctx.strokeStyle='#4a3728'; ctx.lineWidth=.023;
+  ctx.beginPath();
+  ctx.moveTo(-.66,.095); ctx.lineTo(-.21,-.51); ctx.lineTo(.04,-.69);
+  ctx.lineTo(.34,-.503); ctx.lineTo(.63,.04);
+  ctx.moveTo(-.35,.155); ctx.lineTo(-.21,-.51); ctx.lineTo(.13,.16);
+  ctx.moveTo(-.18,.155); ctx.lineTo(.04,-.69); ctx.lineTo(.31,.16);
+  ctx.moveTo(.13,.155); ctx.lineTo(.34,-.503); ctx.lineTo(.53,.11);
+  ctx.moveTo(-.21,-.51); ctx.lineTo(-.21,.15);
+  ctx.moveTo(.04,-.69); ctx.lineTo(.04,.15);
+  ctx.moveTo(.34,-.503); ctx.lineTo(.34,.15);
+  ctx.stroke();
+
+  const sail=ctx.createLinearGradient(-.16,-.62,.25,.16);
+  sail.addColorStop(0,'#fff5d8'); sail.addColorStop(.60,'#e7d4a4'); sail.addColorStop(1,'#aa9161');
+  ctx.strokeStyle='#725836'; ctx.lineWidth=.019; ctx.fillStyle=sail;
+  const square=(x,y,half,h) => {
+    ctx.beginPath(); ctx.moveTo(x-half,y);
+    ctx.quadraticCurveTo(x,y-.020,x+half,y+.021);
+    ctx.quadraticCurveTo(x+half*.74,y+h*.50,x+half*.85,y+h);
+    ctx.quadraticCurveTo(x-half*.05,y+h*.77,x-half*.87,y+h*.96);
+    ctx.quadraticCurveTo(x-half*1.07,y+h*.51,x-half,y);
+    ctx.fill();ctx.stroke();
+  };
+  square(-.214,-.373,.112,.133); square(-.212,-.198,.155,.239);
+  square(.038,-.528,.109,.138); square(.038,-.360,.14,.164); square(.043,-.159,.17,.218);
+  square(.337,-.383,.101,.142); square(.345,-.196,.133,.221);
+  ctx.beginPath();
+  ctx.moveTo(-.58,.074); ctx.lineTo(-.267,-.451);
+  ctx.quadraticCurveTo(-.38,-.15,-.34,.067);ctx.quadraticCurveTo(-.48,.10,-.58,.074);
+  ctx.fill();ctx.stroke();
+  ctx.fillStyle='#903e32';ctx.beginPath();
+  ctx.moveTo(.041,-.688);ctx.quadraticCurveTo(.130,-.663,.218,-.696);ctx.lineTo(.165,-.634);
+  ctx.quadraticCurveTo(.100,-.623,.041,-.649);ctx.fill();
+
+  const hull=ctx.createLinearGradient(0,.028,0,.331);
+  hull.addColorStop(0,'#57636c');hull.addColorStop(.53,'#2d3f4b');hull.addColorStop(1,'#182c38');
+  ctx.strokeStyle='#392c1c';ctx.lineWidth=.031;ctx.fillStyle=hull;
+  ctx.beginPath();
+  ctx.moveTo(-.656,.071);ctx.quadraticCurveTo(-.56,.132,-.384,.147);
+  ctx.lineTo(.383,.127); ctx.lineTo(.466,.079); ctx.lineTo(.606,.056);
+  ctx.lineTo(.579,.212); ctx.quadraticCurveTo(.36,.327,-.323,.313);
+  ctx.quadraticCurveTo(-.529,.273,-.656,.071);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.strokeStyle='#cfad67';ctx.lineWidth=.021;ctx.beginPath();
+  ctx.moveTo(-.541,.181);ctx.quadraticCurveTo(-.18,.249,.365,.189);
+  ctx.lineTo(.553,.131);ctx.stroke();
+  ctx.strokeStyle='#836740';ctx.lineWidth=.014;ctx.beginPath();
+  ctx.moveTo(-.400,.258);ctx.quadraticCurveTo(-.105,.297,.350,.250);ctx.stroke();
+  ctx.restore();
+}
+
+// A traveling trousseau chest distinguishes the Filles du Roi from both
+// royalty and the more general Atlantic passage symbol.
+function drawTrousseauChest(ctx, w, {cy,ry}) {
+  ctx.save();
+  ctx.translate(w*.842,cy+ry*.015);
+  ctx.scale(w*.215,w*.215);
+  ctx.lineJoin='round'; ctx.lineWidth=.068; ctx.strokeStyle='#342716';
+  const lid=ctx.createLinearGradient(0,-.58,0,.44);
+  lid.addColorStop(0,'#6a9c96'); lid.addColorStop(.36,'#36746d'); lid.addColorStop(1,'#1c4948');
+  ctx.fillStyle=lid;
+  ctx.beginPath();
+  ctx.moveTo(-.57,.40); ctx.lineTo(-.57,-.27);
+  ctx.quadraticCurveTo(-.54,-.54,0,-.54);
+  ctx.quadraticCurveTo(.54,-.54,.57,-.27);
+  ctx.lineTo(.57,.40); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.lineWidth=.067; ctx.strokeStyle='#efca7e';
+  ctx.beginPath(); ctx.moveTo(-.51,-.145); ctx.lineTo(.51,-.145);
+  ctx.moveTo(-.37,-.405); ctx.lineTo(-.37,.36);
+  ctx.moveTo(.37,-.405); ctx.lineTo(.37,.36); ctx.stroke();
+  ctx.fillStyle='#f4d68b'; ctx.fillRect(-.117,-.09,.234,.27);
+  ctx.fillStyle='#46351a'; ctx.beginPath(); ctx.arc(0,.001,.042,0,2*Math.PI); ctx.fill();
+  ctx.fillRect(-.022,.014,.044,.069);
   ctx.restore();
 }
 

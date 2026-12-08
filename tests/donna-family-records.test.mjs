@@ -797,3 +797,15 @@ assert.match(infantLeoBlock, /1 BURI\n2 DATE 13 AUG 1924\n2 PLAC Mount Olivet Ce
 assert.match(infantLeoBlock, /parents Leo Owczarzak and Lauretta Gentner/);
 for (const k of ['name','birth','death','famc','fams']) assert.deepEqual(infantLeo[k],infantArchive[k]);
 assert.equal(primaryFamilyOfOrigin(infantLeo),'F2022');
+
+// Verify the documented deceased members of Orrin and Mary Rose’s household.
+const orrinId = 'I_LAA_ORRIN_GENTNER_1893';
+const orrinFamilyId = 'F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK';
+const orrinFamily = effective.families.get(orrinFamilyId);
+assert.deepEqual([orrinFamily.husb, orrinFamily.wife, orrinFamily.children], [orrinId, 'I_LAA_MARY_ROSE_COOK_1896', ['I_LAA_BEATRICE_A_GENTNER_1924', 'I_LAA_MARVIN_A_GENTNER_1926']]);
+assert.equal(primaryFamilyOfOrigin(effective.individuals.get(orrinId)), 'F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER');
+for (const id of orrinFamily.children) assert.equal(primaryFamilyOfOrigin(effective.individuals.get(id)), orrinFamilyId);
+assert.equal(effective.individuals.get(orrinFamily.wife).death.date, '3 FEB 1999');
+assert.match(orrinFamily.rawLines.join('\n'), /S_LAA_MARY_ROSE_GENTNER_NOTICE_1999/);
+assert.doesNotMatch(orrinFamily.rawLines.join('\n'), /^1 MARR/m);
+assert(effective.sources.has('S_LAA_MARY_ROSE_GENTNER_NOTICE_1999'));

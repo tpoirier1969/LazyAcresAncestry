@@ -133,7 +133,7 @@ export function branchControlRadius(hit) {
 // Reserve a screen-space position only if it fits away from projected
 // plaques, overview dots, and earlier controls. Work on actual tilted
 // quadrilaterals rather than the deliberately generous person hit circles.
-export function branchControlClearance(hits, width, height) {
+export function branchControlClearance(hits, width, height, overlays = []) {
   const polygons = [], dots = [], controls = [];
   const addPolygon = (p,u0,u1,v0,v1) => {
     const point=(u,v)=>[p.e+p.a*u+p.c*v,p.f+p.b*u+p.d*v];
@@ -164,6 +164,8 @@ export function branchControlClearance(hits, width, height) {
     fits(x,y,r) {
       const rr=r+1.5;
       return x>=rr && y>=rr && x<=width-rr && y<=height-rr
+        && !overlays.some(({left,right,top,bottom}) =>
+          x+rr>left && x-rr<right && y+rr>top && y-rr<bottom)
         && !dots.some(p=>(x-p.x)**2+(y-p.y)**2<(p.r+rr)**2)
         && !controls.some(p=>(x-p.x)**2+(y-p.y)**2<(p.r+rr)**2)
         && !polygons.some(p=>overlaps(x,y,rr,p));

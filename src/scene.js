@@ -653,7 +653,15 @@ export class GlobeScene extends CoreGlobeScene {
     const ctx = this.ctx;
     const hitsById = new Map(this.hitAreas.filter(hit => hit.placement).map(hit => [hit.id, hit]));
 
-    const clearance = branchControlClearance(this.hitAreas, this.canvas.clientWidth, this.canvas.clientHeight);
+    const canvasBounds = this.canvas.getBoundingClientRect();
+    const overlays = [...(this.branchOverlayRoot?.querySelectorAll(
+      '.rail, .tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud button, .tree-hud .density-warning',
+    ) || [])].flatMap(element => {
+      const {left, right, top, bottom, width, height} = element.getBoundingClientRect();
+      return width && height ? [{left:left-canvasBounds.left, right:right-canvasBounds.left,
+        top:top-canvasBounds.top, bottom:bottom-canvasBounds.top}] : [];
+    });
+    const clearance = branchControlClearance(this.hitAreas, this.canvas.clientWidth, this.canvas.clientHeight, overlays);
     this.syncAncestorButtons(hitsById, clearance);
     this.syncSiblingButtons(hitsById, clearance);
     const spouseHits = new Map();
@@ -788,9 +796,9 @@ export class GlobeScene extends CoreGlobeScene {
       const edge = Math.hypot(c, d);
       if (!edge) continue;
       const radius = branchControlRadius(hit);
-      const point = [0,4,8].map(extra => {
+      const point = [[0,0],[0,4],[0,8],[-8,3],[8,3],[-14,6],[14,6]].map(([side,extra]) => {
         const shift = hit.height/2+(radius+3+extra)/edge;
-        return {x:hit.x-c*shift,y:hit.y-d*shift};
+        return {x:hit.x-c*shift+d/edge*side,y:hit.y-d*shift-c/edge*side};
       }).find(p=>clearance.fits(p.x,p.y,radius));
       if (!point) continue;
       const {x,y}=point;
@@ -989,6 +997,7 @@ export class GlobeScene extends CoreGlobeScene {
     layer.className = 'tree-ancestor-arrows';
     shell.appendChild(layer);
     this.ancestorButtonLayer = layer;
+    this.branchOverlayRoot = shell;
 
     const controls = document.createElement('div');
     controls.className = 'tree-view-controls';

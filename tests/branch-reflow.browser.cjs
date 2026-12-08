@@ -44,7 +44,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
         const size = ids => idsAfterAncestorFolds(s.visibleIds, new Set(ids), s.fullRelationships, s.homeId).size;
         const [a, b] = parents(s.homeId).sort((a,b) => size([b]) - size([a]));
         const grandparents = parents(b).sort((first,second) => size([a,first]) - size([a,second]));
-        return { a, b, grandparents, rowPitch: LAYOUT_GAPS.GENERATION_GAP * 1.20 };
+        const greatGrandparent = parents(grandparents[0]).find(id => s.visibleIds.has(id) && parents(id).length);
+        return { a, b, grandparents, greatGrandparent, rowPitch: LAYOUT_GAPS.GENERATION_GAP * 1.20 };
       });
 
       const read = id => page.evaluate(id => new Promise(resolve => requestAnimationFrame(() => {
@@ -99,7 +100,49 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       assert(nested.span < folded.span * 0.9);
       const back = await toggle(choices.grandparents[0], true);
       assert.equal(back.count, folded.count);
+      if (width < 500) {
+        // Pan a branch control to the edge of the real Reset expansions
+        // overlay. The adjacent free slot must remain tappable.
+        await page.evaluate(id => {
+          const scene = window.testScene;
+          const reset = document.querySelector('.tree-reset').getBoundingClientRect();
+          const canvas = scene.canvas.getBoundingClientRect();
+          const hit = scene.hitAreas.find(h => h.id === id);
+          const arrow = scene.ancestorButtons.get(id).getBoundingClientRect();
+          const anchorOffset = {
+            x: arrow.x + arrow.width / 2 - canvas.left - hit.placement.anchor.x,
+            y: arrow.y + arrow.height / 2 - canvas.top - hit.placement.anchor.y,
+          };
+          const target = {
+            x: reset.right - canvas.left - anchorOffset.x - 1,
+            y: reset.top + reset.height / 2 - canvas.top - anchorOffset.y,
+          };
+          scene.focus(id, {resetZoom:true, targetPoint:target});
+          scene.focusedId = scene.homeId;
+        }, choices.grandparents[0]);
+        const arrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${choices.grandparents[0]}"]`);
+        await arrow.waitFor({state:'visible'});
+        const nearOverlay = await arrow.evaluate(button => {
+          const r = button.getBoundingClientRect();
+          const reset = document.querySelector('.tree-reset').getBoundingClientRect();
+          const x = r.x + r.width / 2, y = r.y + r.height / 2;
+          return { tappable: document.elementFromPoint(x,y) === button,
+            distance: Math.hypot(x-reset.right,y-reset.top-reset.height/2) };
+        });
+        assert(nearOverlay.tappable && nearOverlay.distance < 38, JSON.stringify(nearOverlay));
+        if (process.env.BRANCH_SCREENSHOT) await page.screenshot({path:process.env.BRANCH_SCREENSHOT});
+        await arrow.tap();
+        assert.equal(await arrow.getAttribute('aria-expanded'), 'false');
+        await bringIntoView(choices.grandparents[0]);
+        await toggle(choices.grandparents[0], true);
+      }
       assert(Math.abs(back.span - folded.span) < .01);
+      assert(choices.greatGrandparent, 'the same branch reaches a third ancestor generation');
+      await bringIntoView(choices.greatGrandparent);
+      const deeperFold = await toggle(choices.greatGrandparent, false);
+      assert(deeperFold.count < folded.count);
+      const deeperOpen = await toggle(choices.greatGrandparent, true);
+      assert.equal(deeperOpen.count, folded.count);
       await bringIntoView(choices.a);
       const restored = await toggle(choices.a, true);
       assert.equal(restored.count, open.count);
@@ -194,7 +237,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
         dotted:false,
       });
       assert.deepEqual(errors, []);
-      console.log(`${width}px branch reflow: ${open.count} → ${folded.count} → ${nested.count}, anchored on both folds`);
+      console.log(`${width}px branch reflow: ${open.count} → ${folded.count} → ${nested.count}, anchored across three ancestor generations`);
       await page.close();
     }
   } finally {

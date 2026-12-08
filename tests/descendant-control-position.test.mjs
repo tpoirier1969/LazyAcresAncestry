@@ -26,3 +26,6 @@ assert.equal(clearance.fits(145,140,5),true);
 clearance.reserve(145,140,5);
 assert.equal(clearance.fits(153,141,5),false,'nearby controls do not collide');
 assert.equal(clearance.fits(3,55,5),false,'do not crop control at viewport edges');
+const hudClearance=branchControlClearance([],390,750,[{left:16,right:129,top:62,bottom:96}]);
+assert.equal(hudClearance.fits(126,80,5),false,'a toolbar button cannot conceal a branch control');
+assert.equal(hudClearance.fits(136,80,5),true,'the adjacent tree canvas is still available');

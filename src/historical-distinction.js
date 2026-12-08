@@ -181,6 +181,9 @@ export function attachHistoricalDistinctions(person, individual) {
 // Do not derive a badge through an explicitly disputed parental link, even
 // if it is temporarily retained in the tree for further research. F266's
 // Anne Marie Comeau has not been established as Honoré Savoie's wife.
+// A founder is 1 for badge purposes, then 1/2^n along each recorded line.
+// A fifth-generation descendant is exactly 1/32; the sixth is below it.
+const MAX_FEATHER_DESCENT_GENERATIONS = 5;
 const DISPUTED_DESCENT_LINKS = new Set([
   'F266|I350179551515|I350179551330',
 ]);
@@ -203,13 +206,28 @@ export function withIndigenousDescent(family) {
     if (!descendants.has(from)) descendants.set(from, []);
     descendants.get(from).push(to);
   }
+  const documented = [...known.values()].filter(direct).sort((a,b) => a.id.localeCompare(b.id));
+  const documentedIds = new Set(documented.map(person => person.id));
+  const laterIdentities = new Set();
+  // A separately documented identity later on the same line retains its
+  // own badge, but must not restart its ancestor's five-generation window.
+  for (const person of documented) {
+    const visited = new Set([person.id]);
+    for (const id of visited) for (const child of descendants.get(id) || []) {
+      if (visited.has(child)) continue;
+      if (documentedIds.has(child)) laterIdentities.add(child);
+      visited.add(child);
+    }
+  }
   const nearest = new Map(), queue = [];
-  for (const person of [...known.values()].filter(direct).sort((a,b) => a.id.localeCompare(b.id))) {
+  for (const person of documented) {
+    if (laterIdentities.has(person.id) || person.ancestryResearch) continue;
     nearest.set(person.id,{ancestor:person, generations:0});
-    if (!person.ancestryResearch) queue.push(person.id);
+    queue.push(person.id);
   }
   for (let i=0; i<queue.length; i++) {
     const id=queue[i], origin=nearest.get(id);
+    if (origin.generations >= MAX_FEATHER_DESCENT_GENERATIONS) continue;
     for (const child of descendants.get(id) || []) {
       if (nearest.has(child)) continue;
       nearest.set(child,{ancestor:origin.ancestor,generations:origin.generations+1});

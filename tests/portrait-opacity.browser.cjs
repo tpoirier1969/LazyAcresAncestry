@@ -52,10 +52,16 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return { oval: sample(cx, cy + ry * .53), exterior: sample(3, 3), gold: gold.length };
       };
-      return { red: render('#e00000'), blue: render('#0012e0') };
+      const red = render('#e00000'), blue = render('#0012e0');
+      const plain = scene.hitAreas.at(-1);
+      scene.drawPlaque({ person:{...person,indigenousIdentity:{kind:'self-identified'}}, unit, projected:{z:7.2} },camera);
+      const pendant = scene.hitAreas.at(-1);
+      return { red,blue,unchangedAnchor: JSON.stringify(plain.placement) === JSON.stringify(pendant.placement)
+        && plain.height === pendant.height && plain.r === pendant.r };
     });
     console.log(JSON.stringify(result));
     assert.deepEqual(result.red.oval, result.blue.oval, 'relationship color must not show through the lower portrait oval');
+    assert.equal(result.unchangedAnchor,true,'a hanging feather must not shift the plaque or its controls');
     assert.equal(result.red.oval[0], result.red.oval[1]);
     assert.equal(result.red.oval[1], result.red.oval[2]);
     assert.deepEqual(result.red.exterior, [224, 0, 0, 255], 'outside the artwork the underlying color remains visible');
@@ -66,6 +72,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const { plaqueArtworkGeometry, plaqueTexture, shieldInsetGeometry } = await import('/src/plaque.js');
       const size = 520;
       const geometry = plaqueArtworkGeometry(size);
+      const sampleHeight = geometry.height + Math.ceil(size*.45);
       const person = {
         id:'badge-clearance', name:'Alexandria Wilhelmina Valois with a Long Name', sex:'F',
         birth:{date:'15 March 1216'}, death:{date:'8 February 1250'}, photoCount:14,
@@ -78,9 +85,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const fille = { filleDuRoi:{arrivalYear:1670,rosterEntry:472} };
       const feather = { indigenousIdentity:{kind:'self-identified'} };
       const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
-        .getImageData(0, 0, size, geometry.height).data;
+        .getImageData(0, 0, size, sampleHeight).data;
       const baseline = read({});
       const shieldBaseline = read(shield);
+      const shipImage = read(ship);
+      const hullAt = (Math.round(geometry.barTop-size*.029)*size+Math.round(size*.195))*4;
+      const [r,g,b,alpha] = shipImage.slice(hullAt,hullAt+4);
+      const warmWood = alpha===255 && r>150 && r-g>15 && g-b>20;
       const inset = shieldInsetGeometry(size);
       // The blue field must surround the actual composition on every side,
       // including above the portrait and below the centered nameplate.
@@ -103,8 +114,8 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         const data = read(flags);
         const mounted = flags.militaryRole && key !== 'shield';
         const reference = mounted ? shieldBaseline : key === 'shield' ? new Uint8ClampedArray(baseline.length) : baseline;
-        let x0=size, x1=-1, y0=geometry.height, y1=-1, face=0, text=0;
-        for (let y=0;y<geometry.height;y++) for (let x=0;x<size;x++) {
+        let x0=size, x1=-1, y0=sampleHeight, y1=-1, face=0, text=0;
+        for (let y=0;y<sampleHeight;y++) for (let x=0;x<size;x++) {
           const at = (y*size+x)*4;
           if ([0,1,2,3].every(channel => data[at+channel] === reference[at+channel])) continue;
           x0=Math.min(x0,x); x1=Math.max(x1,x); y0=Math.min(y0,y); y1=Math.max(y1,y);
@@ -113,9 +124,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
           if (insideX>=size*.36&&insideX<=size*.65&&Math.abs(insideY-geometry.portrait.cy)<=size*.18) face++;
           if (insideX>=size*.13&&insideX<=size*.87&&insideY>=geometry.barTop+size*.044&&insideY<=geometry.barTop+size*.28) text++;
         }
-        return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,height:geometry.height}];
+        return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, surrounds };
+      return { bounds, surrounds, warmWood };
     });
     const { noble, crown, mitre, shield, ship, feather } = badges.bounds;
     assert.deepEqual(badges.surrounds,[true,true,true,true],
@@ -128,7 +139,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert(shield.x1-shield.x0 > shield.size*.94 && shield.y1 > shield.height*.96,
       'the shield frames both portrait and nameplate');
     assert(ship.x1-ship.x0 > ship.size*.40, 'the ship silhouette stays readable');
-    assert(feather.y1-feather.y0 > feather.size*.40, 'the pendant is readily visible');
+    assert(feather.y1-feather.y0 > feather.size*.46, 'the pendant is about 15 percent larger');
+    assert(feather.y0 > feather.plateBottom-feather.size*.06 && feather.y1 > feather.plateBottom+feather.size*.39,
+      'the pendant attaches at the lower cap and hangs below the nameplate');
+    assert(ship.y1 >= ship.plate-3 && badges.warmWood, 'the warm light-wood ship sits on the nameplate');
     const fille = badges.bounds.fille;
     assert(fille.x1-fille.x0 > fille.size*.22 && fille.y1-fille.y0 > fille.size*.17, 'the chest badge is readable');
     for (const [badge, part] of Object.entries(badges.bounds)) {

@@ -1108,7 +1108,7 @@ export class GlobeScene {
     const tex = plaqueTexture(person, textureSize);
     const artwork = plaqueArtworkGeometry(tex.width);
     const expandedFrame = extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding);
-    const placement = rigidPlaquePlacement(expandedFrame, tex.width, tex.height);
+    const placement = rigidPlaquePlacement(expandedFrame, tex.width, artwork.height);
     if (!placement) return;
     const ctx = this.ctx;
     ctx.save();
@@ -1128,7 +1128,7 @@ export class GlobeScene {
     if (highlighted) {
       // Follow the enlarged oval and unchanged nameplate, in artwork pixels.
       const w = tex.width;
-      const h = tex.height;
+      const h = artwork.height;
       const {cx,cy,rx,ry} = artwork.portrait;
       const py = cy - h/2;
       const barY = artwork.barTop - h/2;
@@ -1167,14 +1167,15 @@ export class GlobeScene {
       ctx.strokeStyle = onRelationshipPath ? '#fff4a3' : selected ? '#ffe3a2' : '#e5c887';
       ctx.stroke();
     }
-    ctx.drawImage(tex, -tex.width / 2, -tex.height / 2);
+    // Optional pendant pixels extend down from the same plaque anchor.
+    ctx.drawImage(tex, -tex.width / 2, -artwork.height / 2);
     ctx.restore();
     this.hitAreas.push({
       id: person.id,
       x: placement.center.x,
       y: placement.center.y,
       r: Math.max(13, Math.max(placement.width, placement.height) * 0.56),
-      placement, width:tex.width, height:tex.height, small:apparentWidth<26,
+      placement, width:tex.width, height:artwork.height, small:apparentWidth<26,
       z: projected.z,
     });
   }

@@ -118,3 +118,16 @@ assert.equal(badge(approvedTree,'blocked').generations,3);
 assert.equal(badge(publicTree,'private'),undefined,'public data was not mutated by approved overlay');
 assert.equal(badge(family,'desc'),undefined,'inputs do not store derived badges');
 assert.equal(badge(withIndigenousDescent({...approvedTree,privateFamilyAccess:false}),'private'),undefined);
+
+const fiveSeries = Array.from({length:8},(_,i)=>({
+  id:'depth-'+i,name:'Depth '+i,...([0,4].includes(i)?{indigenousIdentity:{kind:'self-identified'}}:{})
+}));
+const depthTree = withIndigenousDescent({
+  people:fiveSeries,
+  relationships:fiveSeries.slice(1).map((person,i)=>edge(fiveSeries[i].id,person.id)),
+});
+assert.equal(badge(depthTree,'depth-5').generations,5,'1/32 is included');
+assert.equal(badge(depthTree,'depth-5').ancestorId,'depth-0','later self-identification does not restart a line');
+assert.equal(badge(depthTree,'depth-4').kind,'self-identified','personal identification remains distinct');
+assert.equal(badge(depthTree,'depth-6'),undefined,'1/64 is below the badge threshold');
+assert.equal(badge(depthTree,'depth-7'),undefined);

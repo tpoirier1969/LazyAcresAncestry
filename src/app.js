@@ -381,9 +381,10 @@ function renderIndigenousDistinction(identity) {
   const detail = inherited
     ? `Through <a href="?person=${encodeURIComponent(identity.ancestorId)}">${escapeHtml(identity.ancestorName)}</a> in the recorded tree`
     : (identity.kind === 'self-identified' ? 'Self-identified' : 'Recorded in a historical source');
+  const caveat = inherited ? '<br><small>Badge convention only; not a verified ancestry percentage.</small>' : '';
   const source = identity.source
     ? `<br><a href="${escapeHtml(identity.source)}" target="_blank" rel="noopener noreferrer">${escapeHtml(identity.sourceTitle || 'Identity source')}</a>` : '';
-  return `<div><dt>${heading}</dt><dd>${detail}${identity.description ? `<br>${escapeHtml(identity.description)}` : ''}${source}</dd></div>`;
+  return `<div><dt>${heading}</dt><dd>${detail}${identity.description ? `<br>${escapeHtml(identity.description)}` : ''}${source}${caveat}</dd></div>`;
 }
 
 function renderProfileImage(person) {

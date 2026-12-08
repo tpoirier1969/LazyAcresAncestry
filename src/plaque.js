@@ -52,7 +52,9 @@ export function plaqueTexture(person, size = 520) {
   const canvas = document.createElement('canvas');
   canvas.width = size;
   const artwork = plaqueArtworkGeometry(size);
-  canvas.height = artwork.height;
+  // A pendant needs transparent texture below the normal plaque. The
+  // projection still uses the standard artwork geometry and anchor.
+  canvas.height = artwork.height + (person.indigenousIdentity ? Math.ceil(size * .45) : 0);
   const ctx = canvas.getContext('2d');
   const noble = Boolean(person.nobleTitle && !person.royalTitle);
   ctx.save();
@@ -70,6 +72,7 @@ export function plaqueTexture(person, size = 520) {
   ctx.restore();
   // Mount the fleur along the lower-left rim and tuck its stem under the plate.
   if (noble) drawNobleFleur(ctx, size, artwork);
+  if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork, noble);
   ctx.save();
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   ctx.translate(0, artwork.topPadding);
@@ -78,11 +81,14 @@ export function plaqueTexture(person, size = 520) {
   ctx.restore();
   if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
   if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
-  if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork.portrait, noble);
+
   if (person.filleDuRoi) drawTrousseauChest(ctx, size, artwork.portrait);
   if (person.indigenousIdentity) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
-    const x = size * .79, y = artwork.barTop - size * .085;
+    // When nobility moves the ship to the right, keep the photo count above it.
+    const sharingSide = noble && person.atlanticSettlement;
+    const x = size * (sharingSide ? .89 : .79);
+    const y = artwork.barTop - size * (sharingSide ? .392 : .085);
     ctx.save();
     ctx.font = 'bold ' + Math.round(size * .105) + 'px Georgia, serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -173,15 +179,20 @@ function drawMilitaryShield(ctx, w, {height}) {
   ctx.restore();
 }
 
-function drawSettlementShip(ctx,w,{cy,ry},noble) {
-  // A three-masted square-rigger, with fine rigging and a gilded hull edge.
-  // Nobility keeps the lower-left seat; the ship then mirrors its placement,
-  // not its artwork, and sits above the photo count.
+function drawSettlementShip(ctx,w,{barTop},noble) {
+  // The light wooden hull sits on the nameplate. A dark, bronze-rimmed
+  // seal separates the sails from the parchment and the portrait.
   ctx.save();
-  ctx.translate(w*(noble ? .75 : .25),cy+ry*(noble ? .64 : .73));
+  ctx.translate(w*(noble ? .720 : .262),barTop-w*.334*.309);
   ctx.scale(w*.334,w*.334);
   ctx.lineCap='round'; ctx.lineJoin='round';
-  ctx.strokeStyle='#4a3728'; ctx.lineWidth=.023;
+  const enamel=ctx.createRadialGradient(-.29,-.45,.05,0,-.12,.80);
+  enamel.addColorStop(0,'#655242'); enamel.addColorStop(.76,'#3b312a'); enamel.addColorStop(1,'#251f1b');
+  ctx.fillStyle=enamel; ctx.strokeStyle='#4c301b'; ctx.lineWidth=.055;
+  ctx.beginPath(); ctx.ellipse(0,-.176,.722,.574,0,0,2*Math.PI); ctx.fill(); ctx.stroke();
+  ctx.strokeStyle='#cfaa68'; ctx.lineWidth=.024;
+  ctx.beginPath(); ctx.ellipse(0,-.176,.683,.538,0,0,2*Math.PI); ctx.stroke();
+  ctx.strokeStyle='#c6ab7e'; ctx.lineWidth=.021;
   ctx.beginPath();
   ctx.moveTo(-.66,.095); ctx.lineTo(-.21,-.51); ctx.lineTo(.04,-.69);
   ctx.lineTo(.34,-.503); ctx.lineTo(.63,.04);
@@ -216,17 +227,17 @@ function drawSettlementShip(ctx,w,{cy,ry},noble) {
   ctx.quadraticCurveTo(.100,-.623,.041,-.649);ctx.fill();
 
   const hull=ctx.createLinearGradient(0,.028,0,.331);
-  hull.addColorStop(0,'#57636c');hull.addColorStop(.53,'#2d3f4b');hull.addColorStop(1,'#182c38');
+  hull.addColorStop(0,'#f0cf91'); hull.addColorStop(.45,'#c98f55'); hull.addColorStop(1,'#8e5734');
   ctx.strokeStyle='#392c1c';ctx.lineWidth=.031;ctx.fillStyle=hull;
   ctx.beginPath();
   ctx.moveTo(-.656,.071);ctx.quadraticCurveTo(-.56,.132,-.384,.147);
   ctx.lineTo(.383,.127); ctx.lineTo(.466,.079); ctx.lineTo(.606,.056);
   ctx.lineTo(.579,.212); ctx.quadraticCurveTo(.36,.327,-.323,.313);
   ctx.quadraticCurveTo(-.529,.273,-.656,.071);ctx.closePath();ctx.fill();ctx.stroke();
-  ctx.strokeStyle='#cfad67';ctx.lineWidth=.021;ctx.beginPath();
+  ctx.strokeStyle='#ffe3a4';ctx.lineWidth=.023;ctx.beginPath();
   ctx.moveTo(-.541,.181);ctx.quadraticCurveTo(-.18,.249,.365,.189);
   ctx.lineTo(.553,.131);ctx.stroke();
-  ctx.strokeStyle='#836740';ctx.lineWidth=.014;ctx.beginPath();
+  ctx.strokeStyle='#784723';ctx.lineWidth=.019;ctx.beginPath();
   ctx.moveTo(-.400,.258);ctx.quadraticCurveTo(-.105,.297,.350,.250);ctx.stroke();
   ctx.restore();
 }
@@ -257,8 +268,12 @@ function drawTrousseauChest(ctx, w, {cy,ry}) {
 }
 
 function drawEagleFeather(ctx,w,artwork) {
-  // Larger pendant from the outer cap, clear of the name and its date line.
-  ctx.save();ctx.translate(w*.945,artwork.barTop-w*.094);ctx.rotate(.025);ctx.scale(w*.83,w*1.20);
+  // Anchor to the underside of the right cap. Grow the entire feather by
+  // 15% and hang it below the nameplate without moving the person's card.
+  const plateBottom=artwork.barTop+artwork.baseHeight*.31;
+  ctx.save();ctx.translate(w*.936,plateBottom-w*.012);ctx.rotate(.042);ctx.scale(w*.9545,w*1.38);
+  ctx.fillStyle='#b28851';ctx.strokeStyle='#483421';ctx.lineWidth=.009;
+  ctx.beginPath();ctx.arc(0,.005,.030,0,2*Math.PI);ctx.fill();ctx.stroke();
   ctx.lineJoin='round';ctx.strokeStyle='#462d1f';ctx.lineWidth=.012;
   ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(.013,.037,.006,.084);ctx.stroke();
   ctx.fillStyle='#f9eed5';ctx.beginPath();ctx.moveTo(.006,.073);

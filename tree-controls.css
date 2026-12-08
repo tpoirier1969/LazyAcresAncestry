@@ -1,4 +1,4 @@
-.tree-view-controls{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:100%;min-width:0;pointer-events:none}.tree-view-controls button,.tree-window-count,.density-warning{pointer-events:auto;border:1px solid rgba(91,60,31,.42);background:rgba(239,218,171,.92);box-shadow:0 5px 14px rgba(56,37,19,.13);color:#594025;font:12px Georgia,"Times New Roman",serif;padding:8px 10px}.tree-window-count{pointer-events:none;line-height:1.25;background:rgba(242,224,187,.88)}.tree-view-controls button{cursor:pointer;font-weight:700}.tree-view-controls button:hover,.tree-view-controls button:focus-visible{background:#f2dfb0;outline:2px solid rgba(112,78,40,.18);outline-offset:1px}.density-warning{max-width:390px;line-height:1.28;background:rgba(236,211,158,.94)}.density-warning.severe{border-color:rgba(125,57,39,.60);background:rgba(235,198,144,.96);color:#6b3225}.tree-view-controls [hidden]{display:none!important}
+.tree-view-controls{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:100%;min-width:0;pointer-events:none}.tree-view-controls button,.density-warning{pointer-events:auto;border:1px solid rgba(91,60,31,.42);background:rgba(239,218,171,.92);box-shadow:0 5px 14px rgba(56,37,19,.13);color:#594025;font:12px Georgia,"Times New Roman",serif;padding:8px 10px}.tree-view-controls button{cursor:pointer;font-weight:700}.tree-view-controls button:hover,.tree-view-controls button:focus-visible{background:#f2dfb0;outline:2px solid rgba(112,78,40,.18);outline-offset:1px}.density-warning{max-width:390px;line-height:1.28;background:rgba(236,211,158,.94)}.density-warning.severe{border-color:rgba(125,57,39,.60);background:rgba(235,198,144,.96);color:#6b3225}.tree-view-controls [hidden]{display:none!important}
 .rail-toggle { display: none; }
 /* All HUD controls share a responsive layout rather than independently
    occupying fixed screen coordinates. Empty space stays draggable. */
@@ -78,7 +78,7 @@
   }
   .rail.is-open { display: flex; }
   .rail button { flex: 0 0 auto; min-height: 44px; }
-  .tree-window-count, .tree-hud .source-pill.source-ready { display: none; }
+  .tree-hud .source-pill.source-ready { display: none; }
   .tree-hud {
     position: absolute;
     inset: 58px 12px auto 12px;
@@ -101,7 +101,7 @@
     min-height: 34px;
   }
   .tree-hud .source-pill, .tree-hud .home-person, .tree-hud .portrait-queue button,
-  .tree-view-controls button, .tree-window-count, .density-warning {
+  .tree-view-controls button, .density-warning {
     min-width: 0;
     max-width: 100%;
     overflow-wrap: anywhere;

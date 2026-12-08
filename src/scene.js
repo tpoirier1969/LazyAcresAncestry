@@ -753,7 +753,6 @@ export class GlobeScene extends CoreGlobeScene {
     controls.innerHTML = `
       <button type="button" class="tree-reset" hidden>Reset expansions</button>
       <button type="button" class="tree-layout-mode" aria-pressed="false" title="Compare experimental household layout with the original">Branch layout</button>
-      <div class="tree-window-count" aria-live="polite"></div>
       <div class="density-warning" hidden role="status" aria-live="polite"></div>`;
     (shell.querySelector('.tree-hud') || shell).appendChild(controls);
 
@@ -763,7 +762,6 @@ export class GlobeScene extends CoreGlobeScene {
       if (this.relationshipPath || !this.fullPeople.length) return;
       this.switchBranchLayout();
     });
-    this.treeWindowCount = controls.querySelector('.tree-window-count');
     this.densityWarning = controls.querySelector('.density-warning');
 
     this.resetTreeButton?.addEventListener('click', () => {
@@ -927,10 +925,6 @@ export class GlobeScene extends CoreGlobeScene {
       this.layoutModeButton.disabled = Boolean(this.relationshipPath);
     }
     this.resetTreeButton.hidden = this.expandedFamilyIds.size === 0 && this.revealedParentIds.size === 0 && this.closedAncestorIds.size === 0 && !this.siblingChoices?.size && this.activeFamilySide === this.viewTargetId;
-    if (this.treeWindowCount) {
-      const targetName = this.fullPeople.find(person => person.id === this.viewTargetId)?.name || 'target person';
-      this.treeWindowCount.textContent = `${this.people.length.toLocaleString()} of ${this.fullPeople.length.toLocaleString()} shown · lineage-first around ${targetName} · cousins through 2nd · branch arrows reveal more`;
-    }
   }
 
   updateDensityWarning(count) {

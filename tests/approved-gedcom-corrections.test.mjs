@@ -1629,3 +1629,16 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.ok(after.sources.has('S_LAA_MERIJARVI_RANTA_EILOLA_1781_1787_P26'));
  for (const key of ['famc', 'fams', 'death', 'media']) assert.deepEqual(carin[key], archivalCarin[key]);
 }
+
+// The original Pyhäjoki marriage belongs to the established F633 couple.
+{
+ const earlier = before.families.get('F633');
+ const family = after.families.get('F633');
+ assert.ok(!earlier.marriage?.date);
+ assert.equal(family.marriage.date, '19 FEB 1738');
+ const effectiveFamily = effective.split(/(?=^0 @)/m).find(b => b.startsWith('0 @F633@ FAM'));
+ assert.match(effectiveFamily, /1 HUSB @I40538616835@\n1 WIFE @I40538616646@\n1 MARR\n2 DATE 19 FEB 1738/);
+ assert.match(effectiveFamily, /2 SOUR @S_LAA_PYHAJOKI_MARRIAGES_1734_1762_P385@/);
+ assert.ok(after.sources.has('S_LAA_PYHAJOKI_MARRIAGES_1734_1762_P385'));
+ assert.deepEqual(family.children, [...new Set(earlier.children.map(map))]);
+}

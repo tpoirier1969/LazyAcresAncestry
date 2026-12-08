@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -257,6 +257,20 @@ export class GlobeScene extends CoreGlobeScene {
           this.branchLayout.set(id, tangentPoint(nextX, y, this.radius));
           occupied.push({x: nextX, y});
         }
+      }
+    }
+    // Packing and cached-slot reuse must both obey outward sibling order.
+    // Recalculate relationship routes whenever the final positions change.
+    if (!this.relationshipPath) {
+      const planar = new Map(people.map(({id}) => [id, this.surfaceXY(this.branchLayout.get(id))]).filter(([,point])=>point));
+      const explicit = [...(this.siblingChoices || new Map())].filter(([,open])=>open).map(([id])=>id).reverse();
+      const ordered = enforceOutwardSiblingOrder(planar, relationships, this.fullRelationships,
+        [siblingAnchorId, ...explicit, this.activeFamilySide, this.viewTargetId]);
+      for (const [id, point] of ordered) {
+        const previous=planar.get(id);
+        if (Math.abs(point.x-previous.x)<1e-7) continue;
+        this.branchLayout.set(id,tangentPoint(point.x,point.y,this.radius));
+        selectedRoutes=null;
       }
     }
     this.positions = new Map(people.map(({id}) => [id, this.branchLayout.get(id)]).filter(([, point]) => point));

@@ -1204,3 +1204,102 @@ export function improveRoutedHouseholdOrder(input, relationships, score, anchorI
   }
   return best;
 }
+
+
+// Siblings of a displayed spouse grow outward from that spouse, never
+// across their partner. Apply this after *every* packing/reflow, including
+// the original layout and small cached-slot changes. A household stays
+// intact; incompatible constraints from multiple marriages/pedigree loops
+// yield to the explicitly expanded branch and the current focal couple.
+export function enforceOutwardSiblingOrder(input, relationships, referenceRelationships = relationships, priorities = []) {
+  const known = new Set(input.keys()), rows = new Map();
+  for (const [id,p] of input) {
+    const key = rowKey(p.y);
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(id);
+  }
+  const spouses = buildSpouseAdjacency(relationships);
+  const parents = new Map(), children = new Map();
+  for (const {type,from,to} of referenceRelationships) {
+    if (type !== 'parent' || !known.has(to)) continue;
+    if (!parents.has(to)) parents.set(to,new Set());
+    if (!children.has(from)) children.set(from,new Set());
+    parents.get(to).add(from); children.get(from).add(to);
+  }
+  const rank = new Map([...new Set(priorities.filter(id=>known.has(id)))].map((id,i)=>[id,i]));
+  const out = new Map(input);
+  for (const row of rows.values()) {
+    if (row.length < 3) continue;
+    const rowSet = new Set(row), units = [], unitFor = new Map();
+    const sorted = [...row].sort((a,b)=>input.get(a).x-input.get(b).x);
+    for (const id of sorted) {
+      if (unitFor.has(id)) continue;
+      const members=[id], unit={members};
+      unitFor.set(id,unit);
+      for(let i=0;i<members.length;i++)for(const mate of spouses.get(members[i])||[]){
+        if(rowSet.has(mate)&&!unitFor.has(mate)){members.push(mate);unitFor.set(mate,unit);}
+      }
+      members.sort((a,b)=>input.get(a).x-input.get(b).x);
+      unit.left=input.get(members[0]).x;
+      unit.right=input.get(members[members.length-1]).x;
+      units.push(unit);
+    }
+    const edges=new Map(units.map(u=>[u,new Set()]));
+    const hasPath=(from,to)=>{
+      const seen=new Set([from]),queue=[from];
+      for(let i=0;i<queue.length;i++){
+        if(queue[i]===to)return true;
+        for(const next of edges.get(queue[i]))if(!seen.has(next)){seen.add(next);queue.push(next);}
+      }
+      return false;
+    };
+    const owners=[...sorted].sort((a,b)=>(rank.get(a)??Infinity)-(rank.get(b)??Infinity)||sorted.indexOf(a)-sorted.indexOf(b));
+    const acceptedOwners=[];
+    for(const id of owners){
+      const u=unitFor.get(id), x=input.get(id).x;
+      const mates=[...(spouses.get(id)||[])].filter(mate=>rowSet.has(mate));
+      if(!mates.length)continue;
+      const left=mates.some(mate=>input.get(mate).x<x-1e-6);
+      const right=mates.some(mate=>input.get(mate).x>x+1e-6);
+      // A person between multiple partners has no single outward side.
+      if(left===right)continue;
+      const siblings=new Set();
+      for(const p of parents.get(id)||[])for(const sibling of children.get(p)||[]){
+        if(sibling!==id&&rowSet.has(sibling)&&unitFor.get(sibling)!==u)siblings.add(unitFor.get(sibling));
+      }
+      if(!siblings.size)continue;
+      let accepted=false;
+      for(const siblingUnit of siblings){
+        const from=left?u:siblingUnit,to=left?siblingUnit:u;
+        if(hasPath(to,from))continue;
+        edges.get(from).add(to);accepted=true;
+      }
+      if(accepted)acceptedOwners.push(id);
+    }
+    if(!acceptedOwners.length)continue;
+    // Stable topological sort: keep existing household order wherever it
+    // satisfies the constraints; never split a couple to satisfy a sibling.
+    const indegree=new Map(units.map(u=>[u,0]));
+    for(const targets of edges.values())for(const u of targets)indegree.set(u,indegree.get(u)+1);
+    const remaining=new Set(units), ordered=[];
+    while(remaining.size){
+      const next=units.find(u=>remaining.has(u)&&indegree.get(u)===0);
+      if(!next)break;
+      remaining.delete(next);ordered.push(next);
+      for(const u of edges.get(next))indegree.set(u,indegree.get(u)-1);
+    }
+    if(ordered.length!==units.length||ordered.every((u,i)=>u===units[i]))continue;
+    const gaps=units.slice(1).map((u,i)=>Math.max(FAMILY_VIEW_SPACING.MIN_PERSON_GAP,u.left-units[i].right));
+    let cursor=units[0].left;
+    const nextX=new Map();
+    for(const [i,u] of ordered.entries()){
+      for(const id of u.members)nextX.set(id,cursor+input.get(id).x-u.left);
+      cursor+=u.right-u.left+(gaps[i]||0);
+    }
+    // Preserve the explicit branch anchor's position on the globe.
+    const anchor=owners.find(id=>rank.has(id))||acceptedOwners[0];
+    const shift=input.get(anchor).x-nextX.get(anchor);
+    for(const [id,x] of nextX)out.set(id,{...input.get(id),x:x+shift});
+  }
+  return out;
+}

@@ -27,10 +27,15 @@ jobs:
           done
       - name: Run deterministic tests
         run: |
+          failed=0
           for test in tests/*.test.mjs; do
             echo "Running $test"
-            node "$test"
+            if ! node "$test"; then
+              echo "::error file=$test::Deterministic test failed"
+              failed=1
+            fi
           done
+          exit "$failed"
       - name: Verify protected family and photo row access
         run: |
           npm install --prefix "$RUNNER_TEMP/protected-family-rls" --no-save --ignore-scripts @electric-sql/pglite@0.3.14

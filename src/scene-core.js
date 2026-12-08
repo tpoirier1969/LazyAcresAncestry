@@ -1082,7 +1082,7 @@ export class GlobeScene {
     if (apparentWidth < 20 || apparentHeight < 8) {
       const radius = clamp(Math.min(apparentWidth, apparentHeight) * .32, 3.5, 5.5);
       this.drawOverviewMarker(person.id, projected, radius,
-        selected || person.id === this.focusedId, highlighted);
+        selected || person.id === this.focusedId, highlighted, Boolean(person.ancestryResearch));
       return;
     }
     const textureSize = apparentWidth < 30 ? 260 : 520;
@@ -1140,6 +1140,10 @@ export class GlobeScene {
       ctx.strokeStyle = onRelationshipPath ? '#fff4a3' : selected ? '#ffe3a2' : '#e5c887';
       ctx.stroke();
     }
+    if (person.ancestryResearch) {
+      ctx.filter = 'grayscale(1)';
+      ctx.globalAlpha = .78;
+    }
     ctx.drawImage(tex, -tex.width / 2, -tex.height / 2);
     ctx.restore();
     this.hitAreas.push({
@@ -1152,13 +1156,13 @@ export class GlobeScene {
     });
   }
 
-  drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted) {
+  drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted, research = false) {
     const ctx = this.ctx;
     const markerRadius = selected ? radius + 1.5 : radius;
     ctx.save();
     ctx.beginPath();
     ctx.arc(x, y, markerRadius, 0, Math.PI * 2);
-    ctx.fillStyle = selected ? '#9e431d' : highlighted ? '#9a671d' : '#65402c';
+    ctx.fillStyle = research ? '#777773' : selected ? '#9e431d' : highlighted ? '#9a671d' : '#65402c';
     ctx.fill();
     ctx.strokeStyle = '#f9e5b5';
     ctx.lineWidth = selected ? 1.75 : 1.25;
@@ -1261,6 +1265,7 @@ export class GlobeScene {
           <div class="hover-lifespan">${escapeHtml(birthYear)}–${escapeHtml(deathYear)}</div>
         </div>
       </div>
+      ${person.ancestryResearch ? '<div class="hover-kin"><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong><br>'+escapeHtml(person.ancestryResearch.note)+'</div>' : ''}
       <div class="hover-events">
         <div class="hover-event"><span>Born</span><div>${escapeHtml(birth || 'Unknown')}</div></div>
         <div class="hover-event"><span>Died</span><div>${escapeHtml(death || 'No death recorded')}</div></div>

@@ -256,7 +256,7 @@ function showPerson(person) {
     <div class="panel-kicker">FOCUSED PERSON</div>
     <div class="person-heading">
       ${renderProfileImage(person)}
-      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div></div>
+      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div>${person.ancestryResearch ? '<p><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong></p><p>'+escapeHtml(person.ancestryResearch.note)+'</p>' : ''}</div>
     </div>
     <div class="panel-actions">
       ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}

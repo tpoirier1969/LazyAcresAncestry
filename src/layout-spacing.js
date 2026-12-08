@@ -1065,7 +1065,7 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
         const members=[...u.members];
         if(sort&&members.length===2&&side>0) {
           // Put each spouse toward their own visible parents.
-          members.sort((a,b)=>preferred([a],side)-preferred([b],side)||u.members.indexOf(a)-u.members.indexOf(b));
+          members.sort((a,b)=>preferred([a],side)-preferred([b],side)||coupleSexOrder(byId.get(a),byId.get(b))||u.members.indexOf(a)-u.members.indexOf(b));
         }
         return {members,width:(members.length-1)*COUPLE,desiredCenter:preferred(members,side)};
       });
@@ -1105,12 +1105,12 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
         }
       }
     }
-    return {crossings,span};
+    return {crossings,span,orientation:coupleOrientationPenalty(points,people,relationships)};
   }
   let best=null,bestScore=null;
   function save(){
     const s=score();
-    if(!bestScore||s.crossings<bestScore.crossings||(s.crossings===bestScore.crossings&&s.span<bestScore.span)){
+    if(!bestScore||s.crossings<bestScore.crossings||(s.crossings===bestScore.crossings&&(s.orientation<bestScore.orientation||(s.orientation===bestScore.orientation&&s.span<bestScore.span)))){
       bestScore=s;best=new Map([...points].map(([id,p])=>[id,{...p}]));
     }
   }
@@ -1312,4 +1312,37 @@ export function enforceOutwardSiblingOrder(input, relationships, referenceRelati
     for(const [id,x] of nextX)out.set(id,{...input.get(id),x:x+shift});
   }
   return out;
+}
+
+function coupleSexOrder(a,b) {
+  const x=String(a?.sex||'').toUpperCase(),y=String(b?.sex||'').toUpperCase();
+  return x==='M'&&y==='F'?-1:x==='F'&&y==='M'?1:0;
+}
+export function coupleOrientationPenalty(points,people,relationships) {
+  const byId=new Map(people.map(p=>[p.id,p]));
+  let penalty=0;
+  for(const {type,from,to} of relationships){
+    if(type!=='spouse')continue;
+    const a=points.get(from),b=points.get(to),order=coupleSexOrder(byId.get(from),byId.get(to));
+    if(a&&b&&Math.abs(a.y-b.y)<.02&&order&&(a.x-b.x)*order<0)penalty++;
+  }
+  return penalty;
+}
+// Prefer conventional orientation only when actual routed geometry is no worse.
+export function preferCoupleOrientation(input,people,relationships,score,normalize=p=>p,budget=48) {
+  const byId=new Map(people.map(p=>[p.id,p])),spouses=buildSpouseAdjacency(relationships);
+  let best=input,bestScore=score(best),attempts=0;
+  for(const {type,from,to} of relationships){
+    if(type!=='spouse'||attempts>=budget||spouses.get(from)?.size!==1||spouses.get(to)?.size!==1)continue;
+    const a=best.get(from),b=best.get(to),order=coupleSexOrder(byId.get(from),byId.get(to));
+    if(!a||!b||!order||Math.abs(a.y-b.y)>.02||(a.x-b.x)*order>=0)continue;
+    attempts++;
+    const trial=new Map([...best].map(([id,p])=>[id,{...p}]));
+    [trial.get(from).x,trial.get(to).x]=[b.x,a.x];
+    const candidate=normalize(trial),cost=score(candidate);
+    if(cost<=bestScore+1e-7&&coupleOrientationPenalty(candidate,people,relationships)<coupleOrientationPenalty(best,people,relationships)){
+      best=candidate;bestScore=cost;
+    }
+  }
+  return best;
 }

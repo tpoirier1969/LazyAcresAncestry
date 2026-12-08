@@ -75,6 +75,7 @@ export async function loadFamily() {
   if (frankJr && parsed.relationships.some(link => link.from === 'I40538616080' && link.to === frankJr.id && link.type !== 'spouse')) {
     frankJr.name = 'Frank Maki Jr.';
   }
+  markHistoricalResearchAncestry(family);
   attachPortraits(family);
   return family;
 }
@@ -138,4 +139,35 @@ function includeCompleteGedcom(proof, parsed) {
   };
   proof.source = `Complete GEDCOM · ${proof.people.length} people`;
   return proof;
+}
+
+// Display-only research annotations. Never change archival kinship records.
+export function markHistoricalResearchAncestry(family) {
+  const branchRoot='I350156877220'; // Jeanne de Roucy
+  const bridgeChild='I350156877103'; // Jean Baptiste Coutu de la Valtrie
+  const focus='I40538616551'; // archival root
+  const parents=new Map();
+  for(const link of family.relationships){
+    if(link.type!=='parent')continue;
+    if(!parents.has(link.to))parents.set(link.to,[]);
+    parents.get(link.to).push(link.from);
+  }
+  if(!(parents.get(bridgeChild)||[]).includes(branchRoot))return;
+  function ancestry(start,skipBridge=false){
+    const seen=new Set([start]),queue=[start];
+    for(let i=0;i<queue.length;i++)for(const p of parents.get(queue[i])||[]){
+      if(skipBridge&&queue[i]===bridgeChild&&p===branchRoot)continue;
+      if(!seen.has(p)){seen.add(p);queue.push(p);}
+    }
+    return seen;
+  }
+  const branch=ancestry(branchRoot),alternative=ancestry(focus,true);
+  for(const person of family.people){
+    if(!branch.has(person.id)||alternative.has(person.id))continue;
+    person.ancestryResearch={
+      status:'historical-hypothesis',
+      label:'Research ancestry — unverified',
+      note:'Preserved Coutu–de Roucy/Lombard ancestral tradition. Descent is not established; some recorded links have conflicting chronology and require review. This label concerns the claimed connection to the family, not necessarily the existence of the historical person.',
+    };
+  }
 }

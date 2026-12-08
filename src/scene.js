@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -278,6 +278,7 @@ export class GlobeScene extends CoreGlobeScene {
           id => points.get(id), ancestorArrowIds, [...this.visibleIds]));
         ordered = improveRoutedHouseholdOrder(ordered, relationships, score,
           siblingAnchorId || ancestorAnchorId || this.viewTargetId, 64, normalize);
+        ordered = preferCoupleOrientation(ordered, people, relationships, score, normalize);
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);
@@ -614,8 +615,10 @@ export class GlobeScene extends CoreGlobeScene {
       ctx.stroke();
       ctx.restore();
 
+      const parents = family.parentIds.map(id => this.fullPeople.find(p => p.id === id)?.name).filter(Boolean);
+      const label = `${action === 'collapse' ? 'Collapse' : 'Show'} children of ${parents.join(' and ') || 'this family'}`;
       this.branchControlAreas.push({
-        familyId: family.familyId,
+        familyId: family.familyId, label,
         action,
         x,
         y,
@@ -623,6 +626,20 @@ export class GlobeScene extends CoreGlobeScene {
         z: Math.min(...parentHits.map(hit => hit.z)),
       });
     }
+  }
+
+  updateHover(event) {
+    const rect = this.canvas.getBoundingClientRect();
+    const x = Number.isFinite(event.offsetX) ? event.offsetX : event.clientX - rect.left;
+    const y = Number.isFinite(event.offsetY) ? event.offsetY : event.clientY - rect.top;
+    const hit = this.branchControlAreas?.filter(area => Math.hypot(x-area.x,y-area.y)<=area.r).sort((a,b)=>a.z-b.z)[0];
+    if (hit && event.pointerType !== 'touch') {
+      this.clearHover();
+      this.canvas.title = hit.label;
+      return;
+    }
+    this.canvas.removeAttribute('title');
+    super.updateHover(event);
   }
 
   pick(x, y) {

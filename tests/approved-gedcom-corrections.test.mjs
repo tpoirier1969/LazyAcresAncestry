@@ -1627,6 +1627,10 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.equal((record.match(/^1 BIRT$/gm) || []).length, 1);
  assert.match(record, /1 BIRT\n2 DATE 1708\n2 SOUR @S_LAA_MERIJARVI_RANTA_EILOLA_1781_1787_P26@/);
  assert.ok(after.sources.has('S_LAA_MERIJARVI_RANTA_EILOLA_1781_1787_P26'));
+ assert.equal((record.match(/^1 DEAT$/gm) || []).length, 1);
+ assert.match(record, /1 DEAT\n2 DATE 4 DEC 1800\n2 PLAC Merijarvi, Oulu, Finland\n2 SOUR @S_LAA_MERIJARVI_RANTA_EILOLA_1788_1810_P37@/);
+ assert.ok(after.sources.has('S_LAA_MERIJARVI_RANTA_EILOLA_1788_1810_P37'));
+ assert.ok(!carin.rawLines.includes('1 BURI'));
  for (const key of ['famc', 'fams', 'death', 'media']) assert.deepEqual(carin[key], archivalCarin[key]);
 }
 

@@ -1713,3 +1713,17 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.match(amelia, /1 BIRT\n2 DATE 28 May 1902/);
  assert.ok(amelia.includes('3 _APID 1,60525::125246351'));
 }
+
+// Merijärvi originals distinguish baptism and burial from birth and death.
+for (const [id, tag, date, scan] of [
+ ['I_LAA_ELIAS_RANTA_EILOLA_17840922', 'CHR', '22 SEP 1784', 13],
+ ['I_LAA_HENRIK_RANTA_EILOLA_17920627', 'CHR', '30 JUN 1792', 29],
+ ['I_LAA_MATTS_RANTA_EILOLA_18011120', 'BURI', '3 APR 1803', 167],
+]) {
+ const record = after.individuals.get(id).rawLines.join('\n');
+ const event = record.split('\n1 '+tag+'\n')[1].split('\n1 ')[0];
+ assert.ok(event.startsWith('2 DATE '+date+'\n2 PLAC Merijärvi, Finland'));
+ assert.ok(event.includes('2 SOUR @S_LAA_MERIJARVI_VITAL_1782_1840@'));
+ assert.ok(event.includes('/'+scan+'.htm'));
+ assert.ok(record.includes('1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@'));
+}

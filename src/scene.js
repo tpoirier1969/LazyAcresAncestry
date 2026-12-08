@@ -143,7 +143,7 @@ export class GlobeScene extends CoreGlobeScene {
       && [...previousVisibleIds].filter(id => !this.visibleIds.has(id)).length
         + people.filter(person => !previousVisibleIds.has(person.id)).length <= 5;
     const experimental = this.experimentalBranchLayout && !this.relationshipPath;
-    const visibleChanged = previousVisibleIds.size !== this.visibleIds.size || [...this.visibleIds].some(id=>!previousVisibleIds.has(id));
+    const visibleChanged = !previousVisibleIds || previousVisibleIds.size !== this.visibleIds.size || [...this.visibleIds].some(id=>!previousVisibleIds.has(id));
     const reflow = this.branchLayout.size === 0 || reconnectsMisplacedCards || (experimental && !restoreLayout && visibleChanged) || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
       this.packedBranchIds, this.visibleIds, id => this.surfaceXY(this.branchLayout.get(id)),
     ));

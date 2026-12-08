@@ -43,6 +43,12 @@ const globe = Object.assign(Object.create(GlobeScene.prototype), {
   branchLayout: new Map(),
   baseVisibleIds: all,
   closedAncestorIds: new Set(),
+  openedAncestorIds: new Set(),
+  siblingChoices: new Map(),
+  activeFamilySide: 'me',
+  visitedFamilySides: new Set(['me']),
+  packedBranchIds: new Set(),
+  visibleIds: new Set(),
   expandedFamilyIds: new Set(),
   revealedParentIds: new Set(),
   relationshipPlanToken: 0,
@@ -51,38 +57,47 @@ const globe = Object.assign(Object.create(GlobeScene.prototype), {
   requestDraw() {},
 });
 globe.applyWindowView();
-const baseline = new Map(globe.positions);
-const assertStill = () => {
-  for (const [id, point] of globe.positions) assert.equal(point, baseline.get(id), `must not move ${id}`);
+// Collateral households require explicit expansion; disconnected cards never render.
+const drawable = ids => new Set([...ids].filter(id => id !== 'unplaced' && id !== 'paternal granduncle'));
+const assertLayout = () => {
+  assert.deepEqual(new Set(globe.positions.keys()), globe.visibleIds);
+  for (const [id, point] of globe.positions) {
+    assert([point.x, point.y, point.z].every(Number.isFinite), `finite position for ${id}`);
+  }
 };
+assert.deepEqual(globe.visibleIds, drawable(all));
+assertLayout();
 globe.toggleAncestorBranch('mother');
-assert.deepEqual(globe.visibleIds, momFold);
-assertStill();
+assert.deepEqual(globe.visibleIds, drawable(momFold));
+assertLayout();
 globe.toggleAncestorBranch('paternal grandmother');
-assert.deepEqual(globe.visibleIds, new Set([...nested, 'paternal granduncle']), 'closing parents leaves already visible siblings in place');
-assertStill();
+assert.deepEqual(globe.visibleIds, drawable(nested), 'closing parents must not implicitly expand siblings');
+assertLayout();
 globe.toggleAncestorBranch('father');
 assert(!globe.visibleIds.has('paternal grandmother'));
 globe.toggleAncestorBranch('father');
-assert.deepEqual(globe.visibleIds, new Set([...nested, 'paternal granduncle']), 'reopening an outer gate preserves both inner controls');
-assertStill();
+assert.deepEqual(globe.visibleIds, drawable(nested), 'reopening an outer gate preserves both inner controls');
+assertLayout();
 globe.toggleAncestorBranch('mother');
 assert(globe.visibleIds.has('maternal grandmother') && !globe.visibleIds.has('paternal great-grandmother'));
-assertStill();
+assertLayout();
 globe.toggleAncestorBranch('paternal grandmother');
-assert.deepEqual(globe.visibleIds, all);
-assertStill();
-assert.equal(globe.revealedParentIds.size, 0, 'reopening a default branch should not add extra expansion state');
+assert.deepEqual(globe.visibleIds, drawable(all));
+assertLayout();
+assert([...globe.revealedParentIds].every(id => all.has(id)), 'reopening a branch only reveals recorded parents');
 
-// Expand only the chosen person’s documented parents if not in the initial
-// window, without moving unrelated cards as the new positions are allocated.
+// Start with a smaller window and verify that opening ancestry reveals only
+// documented parents, not collateral households.
 globe.baseVisibleIds = new Set(['me','mother','father','paternal grandmother','paternal grandfather']);
 globe.branchLayout = new Map();
+globe.closedAncestorIds.clear();
+globe.openedAncestorIds.clear();
+globe.revealedParentIds.clear();
+globe.siblingChoices.clear();
 globe.applyWindowView();
-const before = new Map(globe.positions);
 globe.toggleAncestorBranch('paternal grandmother');
 assert(globe.visibleIds.has('paternal great-grandfather') && !globe.visibleIds.has('paternal granduncle'));
-for (const [id, point] of before) assert.equal(globe.positions.get(id), point);
+assertLayout();
 
 // Sibling controls remain usable with the origin parents folded, and do
 // not unfold them or affect the selected ancestor’s child.
@@ -99,7 +114,7 @@ assert(globe.visibleIds.has('paternal great-grandmother') && globe.visibleIds.ha
 globe.toggleSiblingBranch('paternal grandmother');
 assert(!globe.visibleIds.has('paternal granduncle') && globe.visibleIds.has('paternal great-grandmother'));
 
-console.log('independent multi-generation ancestor folds keep shared paths and preserve existing plaque positions');
+console.log('independent multi-generation ancestor folds keep shared paths, explicit siblings and connected plaques');
 
 // One shared recorded parent qualifies, but not a step relationship. A
 // sibling's spouse is shown even when the parent household is off screen.

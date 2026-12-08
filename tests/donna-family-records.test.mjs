@@ -7,6 +7,17 @@ const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilo
 const raw = parseGedcomFamilies(original);
 const effective = parseGedcomFamilies(reconcileGedcom(original));
 
+// F1955 contained two exports of the same Wayne register entry. Preserve the
+// more complete dated event and test the location the application actually reads.
+const archivedMitchell = raw.families.get('F1955');
+const datedMitchell = effective.families.get('F1955');
+assert.equal(archivedMitchell.marriage.place, 'Wayne');
+assert.deepEqual(datedMitchell.marriage, {date: '4 Aug 1934', place: 'Detroit, Wayne, Michigan, USA'});
+for (const field of ['husb', 'wife', 'children']) assert.deepEqual(datedMitchell[field], archivedMitchell[field]);
+const mitchellBlock = reconcileGedcom(original).split(/(?=^0 @)/m).find(block=>block.startsWith('0 @F1955@ FAM'));
+assert.equal(mitchellBlock.match(/^1 MARR$/gm)?.length, 1);
+for (const ref of ['_HPID 1,9093::1944267', '_WPID 1,9093::4755543']) assert(mitchellBlock.includes(ref));
+
 const stanleyDarcy = effective.individuals.get('I352464242899');
 const stanleyRaw = raw.individuals.get('I352464242899');
 assert.match(stanleyDarcy.rawLines.join('\n'), /S_LAA_NARA_1920_DETROIT_PETRONELA[\s\S]+lines 54 and 61\. Stanislaw, five, born in Michigan/);

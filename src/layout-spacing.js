@@ -979,3 +979,143 @@ export function revealedSiblingSlots(anchorId, missing, siblingIds, relationship
   }
   return slots;
 }
+
+
+// Experimental branch-first layout. Keep the established generation assignment,
+// but re-pack visible households as units rather than fitting each new plaque
+// into a previously occupied slot. Barycentric sweeps alternate directions.
+export function layoutExpandedBranches(positions, people, relationships, radius, targetId) {
+  if (!positions?.size) return positions;
+  const seed = new Map([...positions].map(([id, unit]) => [id, surfaceXY(unit, radius)]).filter(([,p]) => p));
+  const points = new Map([...seed].map(([id,p]) => [id,{...p}]));
+  const rows = new Map(), neighbors = new Map();
+  const byId = new Map(people.map(p=>[p.id,p]));
+  for (const [id,p] of points) {
+    const key=rowKey(p.y);
+    if(!rows.has(key)) rows.set(key,[]);
+    rows.get(key).push(id);
+    neighbors.set(id,[]);
+  }
+  const spouses=buildSpouseAdjacency(relationships);
+  const origins=buildOriginFamilyMap(relationships);
+  const edges=[];
+  for(const link of relationships){
+    if(link.type!=='parent'||!points.has(link.from)||!points.has(link.to)) continue;
+    const a=points.get(link.from),b=points.get(link.to);
+    if(Math.abs(a.y-b.y)<.02) continue;
+    neighbors.get(link.from).push(link.to);
+    neighbors.get(link.to).push(link.from);
+    edges.push({a:link.from,b:link.to,family:link.familyId});
+  }
+  const levels=[...rows.entries()].sort((a,b)=>Number(a[0])-Number(b[0])).map(([key,ids])=>{
+    const seen=new Set(), units=[];
+    for(const start of [...ids].sort((a,b)=>seed.get(a).x-seed.get(b).x||String(a).localeCompare(String(b)))){
+      if(seen.has(start)) continue;
+      const members=[], stack=[start];seen.add(start);
+      while(stack.length){
+        const id=stack.pop();members.push(id);
+        for(const other of spouses.get(id)||[]){
+          if(!seen.has(other)&&points.has(other)&&rowKey(points.get(other).y)===key){
+            seen.add(other);stack.push(other);
+          }
+        }
+      }
+      members.sort((a,b)=>seed.get(a).x-seed.get(b).x||String(a).localeCompare(String(b)));
+      const anchor=[...members].sort((a,b)=>lineagePriority(byId.get(a))-lineagePriority(byId.get(b))||Number(!origins.has(a))-Number(!origins.has(b))||String(a).localeCompare(String(b)))[0];
+      units.push({members,key:origins.get(anchor)||'unit:'+anchor});
+    }
+    const groups=new Map();
+    for(const u of units){
+      if(!groups.has(u.key)) groups.set(u.key,[]);
+      groups.get(u.key).push(u);
+    }
+    return {y:Number(key),groups:[...groups.values()]};
+  });
+  const COUPLE=2.45, SIBLING=3.05, HOUSEHOLD=4.9;
+  const center=ids=>average(ids.map(id=>points.get(id).x));
+  const preferred=(ids,side)=>{
+    const values=[];
+    for(const id of ids) for(const other of neighbors.get(id)||[]){
+      const p=points.get(other), a=points.get(id);
+      if(side===0||Math.sign(p.y-a.y)===side) values.push(p.x);
+    }
+    if(!values.length) return center(ids);
+    values.sort((a,b)=>a-b);
+    return values.length%2?values[(values.length-1)/2]:(values[values.length/2-1]+values[values.length/2])/2;
+  };
+  function packRow(row,side,sort){
+    const groups=row.groups.map(group=>{
+      const units=group.map(u=>{
+        const members=[...u.members];
+        if(sort&&members.length===2&&side>0) {
+          // Put each spouse toward their own visible parents.
+          members.sort((a,b)=>preferred([a],side)-preferred([b],side)||u.members.indexOf(a)-u.members.indexOf(b));
+        }
+        return {members,width:(members.length-1)*COUPLE,desiredCenter:preferred(members,side)};
+      });
+      if(sort)units.sort((a,b)=>a.desiredCenter-b.desiredCenter);
+      const ids=units.flatMap(u=>u.members);
+      return {units,width:units.reduce((sum,u)=>sum+u.width,0)+Math.max(0,units.length-1)*SIBLING,desiredCenter:preferred(ids,side)};
+    });
+    groups.sort((a,b)=>a.desiredCenter-b.desiredCenter);
+    const centers=packCenters(groups,HOUSEHOLD);
+    groups.forEach((g,i)=>{
+      let x=centers[i]-g.width/2;
+      for(const u of g.units){
+        for(const id of u.members){points.get(id).x=x;x+=COUPLE;}
+        x+=SIBLING-COUPLE;
+      }
+    });
+  }
+  // A fast ordering objective: unrelated inter-generation edge inversions
+  // dominate, then prefer short spans. Only compare edges between the same
+  // two generation rows, so a shared family rail is not counted as a crossing.
+  const bands=new Map();
+  for(const e of edges){
+    const key=rowKey(points.get(e.a).y)+'|'+rowKey(points.get(e.b).y);
+    if(!bands.has(key))bands.set(key,[]);
+    bands.get(key).push(e);
+  }
+  function score(){
+    let crossings=0,span=0;
+    for(const band of bands.values()){
+      for(let i=0;i<band.length;i++){
+        const e=band[i],a=points.get(e.a).x,b=points.get(e.b).x;
+        span+=Math.abs(a-b);
+        for(let j=0;j<i;j++){
+          const f=band[j];
+          if(e.a===f.a||e.b===f.b||(e.family&&e.family===f.family))continue;
+          if((a-points.get(f.a).x)*(b-points.get(f.b).x)<-1e-5)crossings++;
+        }
+      }
+    }
+    return {crossings,span};
+  }
+  let best=null,bestScore=null;
+  function save(){
+    const s=score();
+    if(!bestScore||s.crossings<bestScore.crossings||(s.crossings===bestScore.crossings&&s.span<bestScore.span)){
+      bestScore=s;best=new Map([...points].map(([id,p])=>[id,{...p}]));
+    }
+  }
+  for(const row of levels)packRow(row,0,false);
+  save();
+  for(let pass=0;pass<6;pass++){
+    const side=pass%2?1:-1;
+    for(const row of side<0?levels:[...levels].reverse())packRow(row,side,true);
+    save();
+  }
+  const anchor=targetId&&best.has(targetId)?targetId:people.find(p=>p.role==='root'&&best.has(p.id))?.id;
+  const shift=anchor?seed.get(anchor).x-best.get(anchor).x:0;
+  // More space between generations leaves room for branch controls and rails.
+  const anchorY=anchor?seed.get(anchor).y:0;
+  const result=new Map();
+  for(const [id,p] of best){
+    const x=p.x+shift,y=anchorY+(p.y-anchorY)*1.20;
+    // The tangent chart is only injective before the antipode. Fall back for
+    // extremely wide views instead of wrapping people through one another.
+    if(Math.hypot(x,y)>=radius*Math.PI*.90)return positions;
+    result.set(id,tangentPoint(x,y,radius));
+  }
+  return result;
+}

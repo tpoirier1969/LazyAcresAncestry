@@ -378,7 +378,7 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   };
   // Closing a person's ancestors does not close their own lateral branch.
   // Retain only siblings/spouses already in the window, not a new expansion.
-  for (const id of closedAncestors) if (visible.has(id)) addHouseholds(siblingsOf(id), candidateIds);
+  for (const id of closedAncestors) if (visible.has(id) && choices.get(id) !== false) addHouseholds(siblingsOf(id), candidateIds);
 
   const rootPartners = [...(spouses.get(rootId) || [])].filter(id => visible.has(id));
   const direct = new Set([

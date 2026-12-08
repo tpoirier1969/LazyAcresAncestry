@@ -1,5 +1,6 @@
 // Serve the repository locally, then run with Node and Playwright installed.
 // Optional: TREE_ENTRY, PLAYWRIGHT_MODULE and CHROMIUM_EXECUTABLE.
+// Run with TREE_VIEWPORT_WIDTH=320 for the off-center pinch regression.
 const assert = require('node:assert/strict');
 const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const entry = new URL(process.env.TREE_ENTRY || 'http://127.0.0.1:8127/family-tree.html');
@@ -11,8 +12,9 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     args: ['--disable-webgl'],
   });
   try {
+    const width = Number(process.env.TREE_VIEWPORT_WIDTH || 390);
     const page = await browser.newPage({
-      viewport: { width: 390, height: 800 }, isMobile: true,
+      viewport: { width, height: 800 }, isMobile: true,
       hasTouch: true, reducedMotion: 'reduce',
     });
     const errors = [];
@@ -34,7 +36,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     await close.tap();
 
     const cdp = await page.context().newCDPSession(page);
-    const pinchPoints = span => [0, 1].map(id => ({ x: 216 + (id ? 1 : -1) * span / 2, y: 505, id }));
+    const pinchX = width >= 640 ? width * .675 : 216;
+    const pinchPoints = span => [0, 1].map(id => ({ x: pinchX + (id ? 1 : -1) * span / 2, y: 505, id }));
     const gesture = (type, span) => cdp.send('Input.dispatchTouchEvent', {
       type, touchPoints: span ? pinchPoints(span) : [],
     });
@@ -62,7 +65,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       await page.evaluate(gap => testScene.focus(testScene.homeId,{fitGap:gap}),gap);
       await page.waitForFunction(gap=>!testScene.focusFrame&&Math.abs(testScene.cameraGap-gap)<.1,gap);
     };
-    await setGap(13);
+    await setGap(width >= 640 ? 24 : 13);
     const compact = await page.evaluate(() => {
       const s = testScene, canvas = s.canvas.getBoundingClientRect();
       const labels = s.hitAreas.filter(hit => hit.compactLabel);
@@ -108,6 +111,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     const near = await snapshot();
     assert(near.cards > 0 && near.gap < far.gap, 'zooming back in restores portraits and names: ' + JSON.stringify({initial, far, near}));
     assert.equal(near.people, initial.people, 'zoom does not change the active branch');
+    assert.equal(await close.isVisible(), false, 'recovery does not open a profile');
+    if (process.env.NEAR_SCREENSHOT) await page.screenshot({path:process.env.NEAR_SCREENSHOT});
 
     for (let step = 0; step < 2; step++) {
       await gesture('touchStart', 192);

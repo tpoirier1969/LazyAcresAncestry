@@ -678,6 +678,9 @@ export class GlobeScene {
     const frame = this.pinchFrame(this.pinch.ids);
     if (!frame) return;
     const gap = clamp(this.cameraGap * this.pinch.distance / frame.distance, MIN_GAP, ABSOLUTE_MAX_GAP);
+    const previous = gap < this.cameraGap
+      ? { gap: this.cameraGap, yaw: this.yaw, pitch: this.pitch }
+      : null;
     // Use the previous separation so a change of direction responds
     // immediately, even after reaching either zoom limit.
     this.pinch.distance = frame.distance;
@@ -687,7 +690,42 @@ export class GlobeScene {
       this.applyZoomAnchor();
       this.zoomAnchor = null;
     }
+    if (previous) this.keepTreeInPinchView(previous, frame);
     this.requestDraw();
+  }
+
+  keepTreeInPinchView(previous, frame) {
+    const camera = this.camera();
+    const onScreen = (local, view, yaw, pitch) => {
+      if (!local) return null;
+      const unit = rotatePoint(local, yaw, pitch);
+      const projected = projectSpherePoint(unit, view, RADIUS);
+      return isVisible(unit, projected) && this.projectedInViewport(projected, view, 0)
+        ? projected : null;
+    };
+    if (this.people.some(person =>
+      onScreen(this.positions.get(person.id), camera, this.yaw, this.pitch)
+    )) return;
+
+    // An empty-map pinch can magnify the background until the whole branch
+    // slides out. Only rescue a branch that was on-screen before this step.
+    const previousCamera = this.cameraAt(previous.gap);
+    let nearest = null;
+    let distance = Infinity;
+    for (const person of this.people) {
+      const local = this.positions.get(person.id);
+      const point = onScreen(local, previousCamera, previous.yaw, previous.pitch);
+      if (!point) continue;
+      const d = Math.hypot(point.x - frame.x, point.y - frame.y);
+      if (d < distance) {
+        distance = d;
+        nearest = local;
+      }
+    }
+    if (!nearest) return;
+    this.zoomAnchor = { local: nearest, x: frame.x, y: frame.y };
+    if (this.applyZoomAnchor(camera)) this.pinch.local = nearest;
+    this.zoomAnchor = null;
   }
 
   endPointer(event, canceled) {

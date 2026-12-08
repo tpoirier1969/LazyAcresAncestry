@@ -1672,3 +1672,22 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  for (const source of ['S_LAA_PYHAJOKI_DEATHS_1763_1793_P517', 'S_LAA_PYHAJOKI_NEVANPERA_1769_1774_SCAN141']) assert.ok(after.sources.has(source));
  for (const key of ['famc', 'fams', 'birth', 'media']) assert.deepEqual(person[key], archival[key]);
 }
+
+// Two original Michigan death certificates provide the couple's burial dates.
+{
+ const cases = [
+  ['I352464243688', 'S_LAA_MI_FRANK_OWCZARZAK_DEATH_1935', '26 OCT 1935', '125245398'],
+  ['I352464243831', 'S_LAA_MI_MAGDALENA_OWCZARZAK_DEATH_1931', '13 FEB 1931', '125245331'],
+ ];
+ for (const [id, source, burial, oldCitation] of cases) {
+  const archival = before.individuals.get(id);
+  const person = after.individuals.get(id);
+  const record = person.rawLines.join('\n');
+  assert.ok(record.includes('1 BURI\n2 DATE '+burial+'\n2 PLAC Mount Olivet Cemetery'));
+  assert.equal((record.match(/^1 BURI$/gm) || []).length, 1);
+  assert.ok(record.includes('3 _APID 1,60525::'+oldCitation+'\n2 SOUR @'+source+'@'));
+  assert.ok(after.sources.has(source));
+  for (const key of ['famc','fams','birth','death','media']) assert.deepEqual(person[key], archival[key]);
+ }
+ assert.ok(after.individuals.get(cases[0][0]).rawLines.includes('1 OCCU Sewer Department foreman, Department of Public Works'));
+}

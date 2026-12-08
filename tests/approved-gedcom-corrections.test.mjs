@@ -1647,6 +1647,18 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.deepEqual(family.children, [...new Set(earlier.children.map(map))]);
 }
 
+// The 1928 parish transcription supplies only Kazimieras's own facts.
+{
+ const archival = before.individuals.get('I352563669424');
+ const person = after.individuals.get('I352563669424');
+ const record = person.rawLines.join('\n');
+ assert.equal(person.birth.date, archival.birth.date);
+ assert.equal(person.birth.place, 'Dūmeliai, Lithuania');
+ assert.ok(record.includes('1 OCCU Carpenter\n2 DATE 5 AUG 1928\n2 SOUR @S_LAA_KETURVALAKIAI_1928_LIEPINAITIS_JAKUBYNAITE@'));
+ assert.ok(record.includes('1 RESI\n2 DATE 5 AUG 1928\n2 PLAC Pagernavė, Lankeliškiai parish, Vilkaviškis, Lithuania'));
+ for (const key of ['famc', 'fams', 'death', 'media']) assert.deepEqual(person[key], archival[key]);
+}
+
 // Distinguish Johan Storman's death from the following April burial.
 {
  const archival = before.individuals.get('I40538616835');

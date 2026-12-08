@@ -1691,3 +1691,25 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  }
  assert.ok(after.individuals.get(cases[0][0]).rawLines.includes('1 OCCU Sewer Department foreman, Department of Public Works'));
 }
+
+// Detroit certificates add two exact burials without altering either household.
+{
+ const checks = [
+  ['I352464252093', 'S_LAA_MI_AMELIA_OWCZARZAK_DEATH_1923', '6 JUL 1923', 'Housekeeper'],
+  ['I352503389851', 'S_LAA_MI_JACOB_OWCZARZAK_DEATH_1930', '13 MAY 1930', 'Day laborer'],
+ ];
+ for (const [id, source, date, occupation] of checks) {
+  const archival = before.individuals.get(id);
+  const person = after.individuals.get(id);
+  const record = person.rawLines.join('\n');
+  assert.ok(record.includes('1 BURI\n2 DATE '+date+'\n2 PLAC Mount Olivet Cemetery'));
+  assert.equal((record.match(/^1 BURI$/gm) || []).length, 1);
+  assert.ok(record.includes('1 OCCU '+occupation+'\n2 SOUR @'+source+'@'));
+  assert.ok(after.sources.has(source));
+  for (const key of ['famc','fams','death','media']) assert.deepEqual(person[key], archival[key]);
+ }
+ const amelia = after.individuals.get(checks[0][0]).rawLines.join('\n');
+ assert.match(amelia, /1 BIRT\n2 DATE 8 MAY 1902/);
+ assert.match(amelia, /1 BIRT\n2 DATE 28 May 1902/);
+ assert.ok(amelia.includes('3 _APID 1,60525::125246351'));
+}

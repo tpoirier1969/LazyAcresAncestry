@@ -1,19 +1,43 @@
-.tree-view-controls{position:absolute;z-index:13;left:98px;top:94px;display:flex;align-items:center;gap:8px;max-width:min(860px,calc(100vw - 130px));pointer-events:none}.tree-view-controls button,.tree-window-count,.density-warning{pointer-events:auto;border:1px solid rgba(91,60,31,.42);background:rgba(239,218,171,.92);box-shadow:0 5px 14px rgba(56,37,19,.13);color:#594025;font:12px Georgia,"Times New Roman",serif;padding:8px 10px}.tree-window-count{pointer-events:none;line-height:1.25;background:rgba(242,224,187,.88)}.tree-view-controls button{cursor:pointer;font-weight:700}.tree-view-controls button:hover,.tree-view-controls button:focus-visible{background:#f2dfb0;outline:2px solid rgba(112,78,40,.18);outline-offset:1px}.density-warning{max-width:390px;line-height:1.28;background:rgba(236,211,158,.94)}.density-warning.severe{border-color:rgba(125,57,39,.60);background:rgba(235,198,144,.96);color:#6b3225}.tree-view-controls [hidden]{display:none!important}
+.tree-view-controls{position:static;display:flex;flex-wrap:wrap;align-items:center;gap:8px;max-width:100%;min-width:0;pointer-events:none}.tree-view-controls button,.tree-window-count,.density-warning{pointer-events:auto;border:1px solid rgba(91,60,31,.42);background:rgba(239,218,171,.92);box-shadow:0 5px 14px rgba(56,37,19,.13);color:#594025;font:12px Georgia,"Times New Roman",serif;padding:8px 10px}.tree-window-count{pointer-events:none;line-height:1.25;background:rgba(242,224,187,.88)}.tree-view-controls button{cursor:pointer;font-weight:700}.tree-view-controls button:hover,.tree-view-controls button:focus-visible{background:#f2dfb0;outline:2px solid rgba(112,78,40,.18);outline-offset:1px}.density-warning{max-width:390px;line-height:1.28;background:rgba(236,211,158,.94)}.density-warning.severe{border-color:rgba(125,57,39,.60);background:rgba(235,198,144,.96);color:#6b3225}.tree-view-controls [hidden]{display:none!important}
 .rail-toggle { display: none; }
-.tree-hud { display: contents; }
-.portrait-queue {
-  position: fixed;
-  top: 188px;
-  left: 84px;
-  right: 12px;
-  z-index: 1000;
+/* All HUD controls share a responsive layout rather than independently
+   occupying fixed screen coordinates. Empty space stays draggable. */
+.tree-hud {
+  position: absolute;
+  inset: 14px 18px auto 98px;
+  z-index: 13;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 8px;
+  pointer-events: none;
+}
+.tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud .home-person {
+  position: static;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.tree-hud .source-pill { grid-column: 1; grid-row: 1; justify-self: start; }
+.tree-hud .source-pill a, .tree-hud .source-pill button, .tree-hud .home-person { pointer-events: auto; }
+.tree-hud .scale-pill { grid-column: 2; grid-row: 1; justify-self: end; }
+.tree-hud .home-person { grid-column: 1 / -1; grid-row: 2; justify-self: start; }
+.tree-hud .tree-view-controls { grid-column: 1 / -1; grid-row: 3; }
+.tree-hud .portrait-queue { grid-column: 1 / -1; grid-row: 4; }
+.tree-hud .tree-view-controls > *, .tree-hud .portrait-queue > * {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.tree-hud .portrait-queue {
   display: flex;
   flex-wrap: wrap;
   gap: 4px;
-  width: max-content;
-  max-width: calc(100vw - 96px);
   pointer-events: none;
 }
+.tree-hud [hidden] { display: none !important; }
+.places-mode .tree-hud { top: 10px; }
+
 .portrait-queue button {
   pointer-events: auto;
   padding: 8px 12px;
@@ -72,6 +96,7 @@
   }
   .tree-hud .home-person, .tree-hud .source-pill button { pointer-events: auto; }
   .tree-hud .portrait-queue, .tree-hud .tree-view-controls { display: contents; }
+  .tree-hud .scale-pill { display: none; }
   .tree-hud .home-person, .tree-hud .portrait-queue button, .tree-view-controls button {
     min-height: 34px;
   }

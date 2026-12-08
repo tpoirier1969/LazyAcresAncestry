@@ -361,59 +361,68 @@ function addVisible(visible, id) {
 
 // Sibling controls use recorded primary parent links, including shared-parent
 // half siblings. These links guide visibility only; no genealogy is modified.
-export function siblingBranchView(candidateIds, ancestryVisible, choices, closedAncestors, people, relationships, rootId) {
+export function siblingBranchView(candidateIds, ancestryVisible, choices, closedAncestors, people, relationships, rootId, options = {}) {
   const known = new Set(people.map(person => person.id));
   const names = new Map(people.map(person => [person.id, person.name]));
   const { parents, children } = parentChildMaps(known, relationships);
   const spouses = spouseNeighbors(known, relationships);
-  const visible = new Set(ancestryVisible);
+  const visible = new Set(), direct = new Set();
   const siblingsOf = id => [...new Set([...(parents.get(id) || [])].flatMap(parent => [...children.get(parent)]))]
     .filter(relative => relative !== id);
-  const addHouseholds = (siblings, allowed) => {
-    for (const id of siblings) {
-      if (allowed && !allowed.has(id)) continue;
-      visible.add(id);
-      for (const mate of spouses.get(id) || []) if (!allowed || allowed.has(mate)) visible.add(mate);
+  const addHousehold = (id, allowed = null) => {
+    if (!known.has(id) || (allowed && !allowed.has(id))) return;
+    visible.add(id);
+    for (const mate of spouses.get(id) || []) if (!allowed || allowed.has(mate)) visible.add(mate);
+  };
+
+  // Preloaded collateral relatives are candidates, not visibility permission.
+  // Follow the direct line up and down separately; only explicit sideways
+  // controls may expose collateral households.
+  const rootPartners = [...(spouses.get(rootId) || [])].filter(id => ancestryVisible.has(id));
+  const walk = (starts, adjacency, upward) => {
+    const seen = new Set(), queue = [...starts];
+    for (let i = 0; i < queue.length; i++) {
+      const id = queue[i];
+      if (seen.has(id) || !ancestryVisible.has(id)) continue;
+      seen.add(id); direct.add(id);
+      addHousehold(id, ancestryVisible);
+      if (upward && closedAncestors.has(id)) continue;
+      for (const next of adjacency.get(id) || []) if (ancestryVisible.has(next)) queue.push(next);
     }
   };
-  // Closing a person's ancestors does not close their own lateral branch.
-  // Retain only siblings/spouses already in the window, not a new expansion.
-  for (const id of closedAncestors) if (visible.has(id) && choices.get(id) !== false) addHouseholds(siblingsOf(id), candidateIds);
+  walk([rootId, ...rootPartners], parents, true);
+  walk([rootId], children, false);
 
-  const rootPartners = [...(spouses.get(rootId) || [])].filter(id => visible.has(id));
-  const direct = new Set([
-    ...generationDepths(rootId, parents).keys(),
-    ...generationDepths(rootId, children).keys(),
-    ...rootPartners.flatMap(id => [...generationDepths(id, parents).keys()]),
-  ]);
-  // A single left-to-right pass keeps state ordered by the person's most
-  // recent click. Choices for an off-screen anchor are retained for later.
-  for (const [id, open] of choices) {
-    if (!visible.has(id)) continue;
-    const siblings = siblingsOf(id);
-    if (open) {
-      addHouseholds(siblings);
-      continue;
+  const openedParents = options.openedAncestorIds || new Set();
+  const expandedFamilies = options.expandedFamilyIds || new Set();
+  const families = familyExpansionGroups(known, relationships);
+  let changed = true;
+  while (changed) {
+    const before = visible.size;
+    for (const [id, open] of choices) {
+      if (!open || !visible.has(id)) continue;
+      for (const sibling of siblingsOf(id)) addHousehold(sibling);
     }
-    const keep = new Set([id, ...(parents.get(id) || []), ...(children.get(id) || []), ...(spouses.get(id) || [])]);
-    const removable = siblings.filter(sibling => !keep.has(sibling) && !direct.has(sibling));
-    removable.forEach(sibling => visible.delete(sibling));
-    for (const sibling of removable) for (const mate of spouses.get(sibling) || []) {
-      if (!keep.has(mate) && !direct.has(mate) && ![...(spouses.get(mate) || [])].some(other => visible.has(other))) {
-        visible.delete(mate);
-      }
+    for (const id of openedParents) {
+      if (!visible.has(id) || closedAncestors.has(id)) continue;
+      for (const parent of parents.get(id) || []) if (candidateIds.has(parent)) addHousehold(parent, candidateIds);
     }
+    for (const familyId of expandedFamilies) {
+      const family = families.get(familyId);
+      if (!family || !family.parentIds.some(id => visible.has(id))) continue;
+      for (const id of [...family.parentIds, ...family.childIds]) addHousehold(id);
+    }
+    changed = visible.size > before;
   }
-  const controls = [];
-  const lateralLinks = [];
-  const idsByPerson = new Map();
+
+  const controls = [], lateralLinks = [], idsByPerson = new Map();
   for (const id of visible) {
     const siblings = siblingsOf(id);
     if (!siblings.length) continue;
     idsByPerson.set(id, siblings);
-    const hasParent = [...parents.get(id)].some(parent => visible.has(parent));
+    const hasParent = [...parents.get(id)].some(parent => visible.has(parent) && !closedAncestors.has(id));
     for (const sibling of siblings) {
-      if (visible.has(sibling) && id < sibling && (!hasParent
+      if (visible.has(sibling) && id < sibling && (!hasParent || closedAncestors.has(sibling)
           || ![...parents.get(sibling)].some(parent => visible.has(parent) && parents.get(id).has(parent)))) {
         lateralLinks.push({ from: id, to: sibling });
       }
@@ -426,7 +435,6 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   }
   return { visible, controls, lateralLinks, idsByPerson };
 }
-
 
 // An expanded sibling can legitimately remain visible when the parents are
 // folded. Connect those households with an explicitly lateral relationship,

@@ -73,6 +73,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.baseVisibleIds = new Set();
     this.expandedFamilyIds = new Set();
     this.revealedParentIds = new Set();
+    this.openedAncestorIds = new Set();
     this.closedAncestorIds = new Set();
     this.siblingChoices = new Map();
     this.activeFamilySide = null;
@@ -91,8 +92,6 @@ export class GlobeScene extends CoreGlobeScene {
     this.lastDensityCount = null;
     this.lineageHighlight = null;
     this.relationshipView = null;
-    this.experimentalBranchLayout = false;
-    try { this.experimentalBranchLayout = globalThis.localStorage?.getItem('laa-branch-layout') === 'expanded'; } catch {}
     this.installTreeViewControls();
   }
 
@@ -103,6 +102,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.viewTargetId = initialPersonId && people.some(person => person.id === initialPersonId) ? initialPersonId : this.homeId;
     this.expandedFamilyIds.clear();
     this.revealedParentIds.clear();
+    this.openedAncestorIds.clear();
     this.closedAncestorIds.clear();
     this.siblingChoices?.clear();
     this.resetFamilySide();
@@ -162,7 +162,7 @@ export class GlobeScene extends CoreGlobeScene {
     const smallSiblingChange = siblingAnchorId && previousVisibleIds
       && [...previousVisibleIds].filter(id => !this.visibleIds.has(id)).length
         + people.filter(person => !previousVisibleIds.has(person.id)).length <= 5;
-    const experimental = this.experimentalBranchLayout && !this.relationshipPath;
+    const experimental = !this.relationshipPath;
     const visibleChanged = !previousVisibleIds || previousVisibleIds.size !== this.visibleIds.size || [...this.visibleIds].some(id=>!previousVisibleIds.has(id));
     const topologyChanged = relationships.some(link=>!previousEdges.has(edgeKey(link))) || previousEdges.size !== new Set(relationships.map(edgeKey)).size;
     const reflow = this.branchLayout.size === 0 || reconnectsMisplacedCards || (experimental && !restoreLayout && (visibleChanged || topologyChanged)) || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
@@ -369,6 +369,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.viewTargetId = id;
     this.expandedFamilyIds.clear();
     this.revealedParentIds.clear();
+    this.openedAncestorIds.clear();
     this.closedAncestorIds.clear();
     this.siblingChoices?.clear();
     this.resetFamilySide();
@@ -389,6 +390,7 @@ export class GlobeScene extends CoreGlobeScene {
         baseVisibleIds: new Set(this.baseVisibleIds),
         expandedFamilyIds: new Set(this.expandedFamilyIds),
         revealedParentIds: new Set(this.revealedParentIds),
+        openedAncestorIds: new Set(this.openedAncestorIds),
         closedAncestorIds: new Set(this.closedAncestorIds),
         siblingChoices: new Map(this.siblingChoices),
         activeFamilySide: this.activeFamilySide,
@@ -412,6 +414,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.baseVisibleIds = ids;
     this.expandedFamilyIds.clear();
     this.revealedParentIds.clear();
+    this.openedAncestorIds.clear();
     this.closedAncestorIds.clear();
     this.siblingChoices?.clear();
     this.resetFamilySide();
@@ -434,6 +437,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.baseVisibleIds = saved.baseVisibleIds;
     this.expandedFamilyIds = saved.expandedFamilyIds;
     this.revealedParentIds = saved.revealedParentIds;
+    this.openedAncestorIds = saved.openedAncestorIds;
     this.closedAncestorIds = saved.closedAncestorIds;
     this.siblingChoices = saved.siblingChoices;
     this.activeFamilySide = saved.activeFamilySide;
@@ -756,6 +760,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.visitedFamilySides.add(personId);
       if (parentIds) {
         this.closedAncestorIds.delete(personId);
+        this.openedAncestorIds.add(personId);
         for (const id of parentIds) this.revealedParentIds.add(id);
       } else {
         // Sibling-only requests do not implicitly open the parents.
@@ -785,8 +790,12 @@ export class GlobeScene extends CoreGlobeScene {
     if (!control) return;
     this.siblingChoices ||= new Map();
     const switched = this.activateFamilySide(personId);
+    const open = switched || !control.expanded;
+    if (!open) {
+      for (const id of this.lateralSiblingIds?.get(personId) || []) this.siblingChoices.delete(id);
+    }
     this.siblingChoices.delete(personId);
-    this.siblingChoices.set(personId, switched || !control.expanded);
+    this.siblingChoices.set(personId, open);
     this.applyWindowView({ preserveViewport: true, anchorId: personId, siblingAnchorId: personId });
   }
 
@@ -797,10 +806,13 @@ export class GlobeScene extends CoreGlobeScene {
       this.applyWindowView({ preserveViewport: true, anchorId: personId });
       return;
     }
-    if (control.expanded) this.closedAncestorIds.add(personId);
-    else {
-      const wasFolded = this.closedAncestorIds.delete(personId);
-      if (!wasFolded) for (const id of control.parentIds) this.revealedParentIds.add(id);
+    if (control.expanded) {
+      this.closedAncestorIds.add(personId);
+      this.openedAncestorIds.delete(personId);
+    } else {
+      this.closedAncestorIds.delete(personId);
+      this.openedAncestorIds.add(personId);
+      for (const id of control.parentIds) this.revealedParentIds.add(id);
     }
     this.applyWindowView({ preserveViewport: true, anchorId: personId });
   }
@@ -831,45 +843,21 @@ export class GlobeScene extends CoreGlobeScene {
     controls.className = 'tree-view-controls';
     controls.innerHTML = `
       <button type="button" class="tree-reset" hidden>Reset expansions</button>
-      <button type="button" class="tree-layout-mode" aria-pressed="false" title="Compare experimental household layout with the original">Branch layout</button>
       <div class="density-warning" hidden role="status" aria-live="polite"></div>`;
     (shell.querySelector('.tree-hud') || shell).appendChild(controls);
 
     this.resetTreeButton = controls.querySelector('.tree-reset');
-    this.layoutModeButton = controls.querySelector('.tree-layout-mode');
-    this.layoutModeButton?.addEventListener('click', () => {
-      if (this.relationshipPath || !this.fullPeople.length) return;
-      this.switchBranchLayout();
-    });
     this.densityWarning = controls.querySelector('.density-warning');
 
     this.resetTreeButton?.addEventListener('click', () => {
       this.expandedFamilyIds.clear();
       this.revealedParentIds.clear();
+      this.openedAncestorIds.clear();
       this.closedAncestorIds.clear();
       this.siblingChoices?.clear();
       this.resetFamilySide();
       this.applyWindowView({ preserveViewport: true });
     });
-  }
-
-  // A layout change is presentation-only: never rebuild the lineage window
-  // or recalculate which branches are expanded just to compare layouts.
-  switchBranchLayout() {
-    if (this.relationshipPath || !this.fullPeople.length) return;
-    const people = this.people.slice();
-    const relationships = this.relationships.slice();
-    const viewport = this.captureBranchViewport(this.visibleIds, [this.focusedId, this.activeFamilySide]);
-    this.experimentalBranchLayout = !this.experimentalBranchLayout;
-    try { globalThis.localStorage?.setItem('laa-branch-layout', this.experimentalBranchLayout ? 'expanded' : 'original'); } catch {}
-    this.branchLayout = new Map();
-    this.packedBranchIds = new Set();
-    this.lateralLayoutLinks = this.siblingBridgeLinks;
-    this.setVisibleFamily(people, relationships);
-    this.restoreBranchViewport(viewport);
-    this.lastDensityCount = null;
-    this.updateTreeViewControls();
-    this.requestDraw();
   }
 
   // Preserve a surviving person at their existing screen coordinate, even
@@ -952,14 +940,11 @@ export class GlobeScene extends CoreGlobeScene {
       : idsAfterAncestorFolds(candidateIds, effectiveFolds, this.fullRelationships, this.viewTargetId);
     const siblings = this.relationshipPath ? { visible: ancestryVisibleIds, controls: [], lateralLinks: [] }
       : siblingBranchView(candidateIds, ancestryVisibleIds, side.choices, effectiveFolds,
-          this.fullPeople, this.fullRelationships, this.viewTargetId);
+          this.fullPeople, this.fullRelationships, this.viewTargetId, {
+            openedAncestorIds: this.openedAncestorIds,
+            expandedFamilyIds: this.expandedFamilyIds,
+          });
     let actualIds = siblings.visible;
-    if (!this.relationshipPath && this.expandedFamilyIds.size && this.siblingChoices?.size) {
-      // A sibling added by the lateral control can have an explicit child
-      // expansion of their own. Don't require their parents to be open.
-      const expanded = visibleIdsForExpandedFamilies(actualIds, this.expandedFamilyIds, this.fullPeople, this.fullRelationships);
-      for (const id of expanded) if (!candidateIds.has(id)) actualIds.add(id);
-    }
     this.siblingBridgeLinks = [];
     if (!this.relationshipPath) {
       const connected = connectedBranchView(actualIds, this.fullRelationships, effectiveFolds, this.viewTargetId);
@@ -1004,11 +989,6 @@ export class GlobeScene extends CoreGlobeScene {
 
   updateTreeViewControls() {
     if (!this.resetTreeButton) return;
-    if (this.layoutModeButton) {
-      this.layoutModeButton.textContent = this.experimentalBranchLayout ? 'Original layout' : 'Branch layout';
-      this.layoutModeButton.setAttribute('aria-pressed', String(this.experimentalBranchLayout));
-      this.layoutModeButton.disabled = Boolean(this.relationshipPath);
-    }
     this.resetTreeButton.hidden = this.expandedFamilyIds.size === 0 && this.revealedParentIds.size === 0 && this.closedAncestorIds.size === 0 && !this.siblingChoices?.size && this.activeFamilySide === this.viewTargetId;
   }
 

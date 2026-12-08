@@ -129,5 +129,6 @@ const depthTree = withIndigenousDescent({
 assert.equal(badge(depthTree,'depth-5').generations,5,'1/32 is included');
 assert.equal(badge(depthTree,'depth-5').ancestorId,'depth-0','later self-identification does not restart a line');
 assert.equal(badge(depthTree,'depth-4').kind,'self-identified','personal identification remains distinct');
-assert.equal(badge(depthTree,'depth-6'),undefined,'1/64 is below the badge threshold');
-assert.equal(badge(depthTree,'depth-7'),undefined);
+assert.equal(badge(depthTree,'depth-6').generations,6,'1/64 is included');
+assert.equal(badge(depthTree,'depth-6').ancestorId,'depth-0','an identification later on the line does not reset the count');
+assert.equal(badge(depthTree,'depth-7'),undefined,'1/128 is below the badge threshold');

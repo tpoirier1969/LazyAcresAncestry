@@ -182,8 +182,8 @@ export function attachHistoricalDistinctions(person, individual) {
 // if it is temporarily retained in the tree for further research. F266's
 // Anne Marie Comeau has not been established as Honoré Savoie's wife.
 // A founder is 1 for badge purposes, then 1/2^n along each recorded line.
-// A fifth-generation descendant is exactly 1/32; the sixth is below it.
-const MAX_FEATHER_DESCENT_GENERATIONS = 5;
+// A sixth-generation descendant is exactly 1/64; the seventh is below it.
+const MAX_FEATHER_DESCENT_GENERATIONS = 6;
 const DISPUTED_DESCENT_LINKS = new Set([
   'F266|I350179551515|I350179551330',
 ]);
@@ -210,7 +210,7 @@ export function withIndigenousDescent(family) {
   const documentedIds = new Set(documented.map(person => person.id));
   const laterIdentities = new Set();
   // A separately documented identity later on the same line retains its
-  // own badge, but must not restart its ancestor's five-generation window.
+  // own badge, but must not restart its ancestor's eligibility window.
   for (const person of documented) {
     const visited = new Set([person.id]);
     for (const id of visited) for (const child of descendants.get(id) || []) {

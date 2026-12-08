@@ -1617,3 +1617,15 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  for (const key of ['famc','fams','birth','death','media']) assert.deepEqual(ishEffective[key],ishRaw[key]);
  assert(!ishRaw.rawLines.includes('1 OCCU Saloon keeper'));
 }
+
+// The Ranta-Eilola communion book supports Carin's year, not an exact day.
+{
+ const archivalCarin = before.individuals.get('I40538616646');
+ const carin = after.individuals.get('I40538616646');
+ assert.match(archivalCarin.rawLines.join('\n'), /1 BIRT\n2 DATE 1 NOV 1718\n1 BIRT\n2 DATE 1708/);
+ const record = carin.rawLines.join('\n');
+ assert.equal((record.match(/^1 BIRT$/gm) || []).length, 1);
+ assert.match(record, /1 BIRT\n2 DATE 1708\n2 SOUR @S_LAA_MERIJARVI_RANTA_EILOLA_1781_1787_P26@/);
+ assert.ok(after.sources.has('S_LAA_MERIJARVI_RANTA_EILOLA_1781_1787_P26'));
+ for (const key of ['famc', 'fams', 'death', 'media']) assert.deepEqual(carin[key], archivalCarin[key]);
+}

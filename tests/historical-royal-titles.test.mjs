@@ -19,3 +19,15 @@ for (const [id, name, title, source] of pair) {
 }
 const salian = tree.people.find(person => person.id === pair[0][0]);
 assert.match(salian.historicalPortrait?.description, /manuscript|miniature/i);
+
+const artois = tree.people.find(p => p.id === 'I350039327941');
+assert.equal(artois.name, 'Robert I of Artois');
+assert.equal(artois.nobleTitle, 'Count of Artois');
+assert.ok(!artois.royalTitle, 'the incorrect imported kingship is not a distinction');
+assert(artois.rawGedcom.saved_records.some(record => /thesauri\.unicaen\.fr/.test(record.url)));
+assert(artois.rawGedcom.saved_records.some(record => /archivespasdecalais\.fr/.test(record.url)));
+const links = tree.relationships.filter(link => link.from === artois.id || link.to === artois.id);
+assert(links.some(link => link.type === 'parent' && link.from === 'I350039328018' && link.to === artois.id));
+assert(links.some(link => link.type === 'parent' && link.from === 'I350057370801' && link.to === artois.id));
+assert(links.some(link => link.type === 'spouse' &&
+  [link.from, link.to].includes('I350057339026') && link.familyId === 'F2193'));

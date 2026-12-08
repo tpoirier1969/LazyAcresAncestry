@@ -74,8 +74,6 @@ export function recordedNobleTitle(individual) {
     if (title) explicit.push(title);
     const name = line.match(/^1 NAME (.+)$/i)?.[1];
     if (!name) continue;
-    // CNRS authority 53364 verifies Count of Artois, not the conflated alternate claim.
-    if (individual.id === 'I350039327941' && /\bKing of West Francia\b/i.test(name)) continue;
     const suffix = name.match(/\/[^/]*\/\s*(.+)$/)?.[1];
     if (suffix) suffixes.push(suffix);
   }

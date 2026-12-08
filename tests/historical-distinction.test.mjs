@@ -73,6 +73,6 @@ const kingAndDuke = {id:'test-king-duke'};
 attachHistoricalDistinctions(kingAndDuke, {rawLines:['1 TITL King of France', '1 TITL Duke of Burgundy']});
 assert.equal(kingAndDuke.royalTitle, 'King of France');
 assert.equal(kingAndDuke.nobleTitle, undefined);
-const artois = {id:'I350039327941',rawLines:["1 NAME Robert /Capet I. Valois I. Cte d'Artois/ I, Count of Poitiers, Count of Paris, Marquis of Neustria & Orleans King of West Francia", '1 NAME Robert (The Good) /Unk./ I, Count of Artois']};
+const artois = {id:'test-count',rawLines:['1 NAME Robert I /of Artois/', '1 TITL Count of Artois', '1 NAME Robert /alternate/ Count of Poitiers']};
 assert.equal(recordedNobleTitle(artois), 'Count of Artois');
 assert.equal(recordedRoyalTitle(artois), null);

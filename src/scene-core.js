@@ -888,7 +888,7 @@ export class GlobeScene {
         }))
         .filter(part => part.sampled.length);
     });
-    const emphasized = this.relationshipPath && route.children.some(child =>
+    const emphasized = this.relationshipPath && this.relationshipPath.kind !== 'surname-line' && route.children.some(child =>
       route.parents.some(parentId =>
         this.relationshipPath.highlightedParentChild.has(parentId + '>' + child.id)));
     if (emphasized) {
@@ -1090,12 +1090,13 @@ export class GlobeScene {
     const apparentWidth = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
     const apparentHeight = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
     const lineage = this.lineageHighlight;
-    const onRelationshipPath = Boolean(this.relationshipPath?.visibleIds?.has(person.id));
-    const highlighted = onRelationshipPath || (lineage && (person.id === lineage.selected
+    const inSurnameLine = this.relationshipPath?.kind === 'surname-line';
+    const onRelationshipPath = !inSurnameLine && Boolean(this.relationshipPath?.visibleIds?.has(person.id));
+    const highlighted = onRelationshipPath || (inSurnameLine && person.id === this.focusedId) || (lineage && (person.id === lineage.selected
       || lineage.ancestors.has(person.id) || lineage.descendants.has(person.id)));
     const selected = onRelationshipPath
       ? person.id === this.relationshipPath.firstId || person.id === this.relationshipPath.secondId
-      : person.id === lineage?.selected;
+      : person.id === (inSurnameLine ? this.focusedId : lineage?.selected);
     // Keep the person at the same globe position when their plaque is too
     // small to read. Use the same representation during and after a gesture.
     if (apparentWidth < 20 || apparentHeight < 8) {

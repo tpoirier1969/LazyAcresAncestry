@@ -81,6 +81,7 @@ export async function loadFamily() {
   attachPortraits(family);
   for (const person of family.people) {
     const individual = parsed.individuals.get(person.id);
+    person.recordedSurnames = individual?.surnames || [];
     const burials = individual?.burials?.filter(event => event.date || event.place);
     if (!person.living && burials?.length) person.burials = burials;
     attachHistoricalDistinctions(person, individual);

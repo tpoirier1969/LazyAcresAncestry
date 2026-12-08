@@ -30,6 +30,7 @@ function emptyIndividual(id) {
     name: '',
     names: [],
     alternateNames: [],
+    surnames: [],
     sex: 'U',
     fams: [],
     famc: [],
@@ -152,6 +153,8 @@ export function parseGedcomFamilies(text) {
         currentFamc = null;
         adoption = null;
         if (line.tag === 'NAME') {
+          const surname = line.value.match(/\/([^/]+)\//)?.[1]?.trim();
+          if (surname && !record.surnames.includes(surname)) record.surnames.push(surname);
           const name = displayName(line.value);
           if (name) {
             record.names.push(name);

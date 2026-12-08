@@ -7,6 +7,7 @@ import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN
 import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
+import { findSurnameLine } from './surname-line.js';
 import { GlobeScene } from './scene.js';
 import { browserTreeViewStore } from './browser-tree-view.js';
 import { familyExpansionGroups } from './tree-view.js';
@@ -23,6 +24,9 @@ const homePersonBtn = document.getElementById('homePersonBtn');
 const appVersion = document.getElementById('appVersion');
 const rail = document.getElementById('atlasRail');
 const railToggle = document.getElementById('railToggle');
+const lineButton = rail.querySelector('[data-action="extend-line"]');
+const lineStatus = document.getElementById('lineFocusStatus');
+let linePrevious = null;
 const compactRail = window.matchMedia('(max-width: 860px)');
 const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
@@ -243,6 +247,7 @@ function wireNavigation() {
     rail.querySelectorAll('button').forEach(item => item.classList.toggle('active', item === button));
     switch (button.dataset.action) {
       case 'home': goHome(); break;
+      case 'extend-line': toggleSurnameLine(); break;
       case 'search': search.focus(); search.select(); break;
       case 'people': showPeopleIndex(); break;
       case 'places': void showPlaces(); break;
@@ -250,6 +255,57 @@ function wireNavigation() {
       default: showSectionStatus(button.dataset.action);
     }
   });
+}
+
+function setLineStatus(text = '') {
+  lineStatus.textContent = text;
+  lineStatus.hidden = !text;
+}
+function leaveSurnameLine({restorePanel = false} = {}) {
+  if (!linePrevious) { setLineStatus(); return; }
+  const previous = linePrevious;
+  linePrevious = null;
+  scene.exitRelationshipPath();
+  lineButton.setAttribute('aria-pressed', 'false');
+  lineButton.querySelector('b').textContent = 'Extend this line';
+  lineButton.classList.remove('active');
+  setLineStatus();
+  if (restorePanel) {
+    selectedPerson = previous.person;
+    if (previous.panelOpen && selectedPerson) showPerson(selectedPerson);
+    else details.classList.remove('open');
+  }
+}
+function toggleSurnameLine() {
+  if (linePrevious) { leaveSurnameLine({restorePanel:true}); return; }
+  const start = selectedPerson || byId.get(scene.focusedId) || homePerson;
+  if (!start) return;
+  const result = findSurnameLine(start.id, family.people, family.relationships);
+  const stopMessage = {
+    'unknown-surname':'No recorded surname for this person.',
+    'no-recorded-parent':'No recorded parent continues this line.',
+    'surname-gap':'No recorded surname or alias links to the next generation.',
+    'ambiguous':'Stopped where more than one parent matches.',
+    'cycle':'Stopped at a repeated ancestor.',
+  };
+  if (!result || result.path.length < 2) {
+    lineButton.classList.remove('active');
+    setLineStatus(stopMessage[result?.stop] || 'No recorded surname line.');
+    return;
+  }
+  placesView?.hide();
+  if (scene.relationshipView) scene.exitRelationshipPath();
+  linePrevious = {person:start,panelOpen:details.classList.contains('open')};
+  details.classList.remove('open');
+  lineButton.setAttribute('aria-pressed', 'true');
+  lineButton.querySelector('b').textContent = 'Back to tree';
+  const count = result.path.length - 1;
+  const caution = result.stop === 'ambiguous' || result.stop === 'surname-gap' || result.stop === 'cycle'
+    ? ' ' + stopMessage[result.stop] : '';
+  setLineStatus(result.label + ' line · ' + count + (count === 1 ? ' generation' : ' generations') + caution);
+  const point = visibleMapFocusPoint();
+  point.y = canvas.getBoundingClientRect().height * .72;
+  scene.showRelationshipPath(result, point);
 }
 
 function goHome() {
@@ -263,7 +319,9 @@ function selectPerson(id, options = {}) {
   const person = byId.get(id);
   if (!person) return;
   placesView?.hide();
-  if (scene.relationshipView) scene.exitRelationshipPath();
+  if (linePrevious && (!scene.visibleIds.has(id) || options.resetZoom)) leaveSurnameLine();
+  else if (!linePrevious && scene.relationshipView) scene.exitRelationshipPath();
+  if (!linePrevious) setLineStatus();
   selectedPerson = person;
   showPerson(person);
   scene.focus(id, {
@@ -358,6 +416,7 @@ function wireRelationshipFinder(person) {
       output.textContent = relationshipName;
       return;
     }
+    if (linePrevious) leaveSurnameLine();
     scene.showRelationshipPath(result, visibleMapFocusPoint());
     const chain = result.segments.map(segment =>
       segment.ids.map(id => escapeHtml(byId.get(id)?.name || id)).join(' & ')

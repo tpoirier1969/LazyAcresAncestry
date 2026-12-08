@@ -506,6 +506,12 @@ export class GlobeScene extends CoreGlobeScene {
     this.branchLayout = new Map();
     this.packedBranchIds = new Set();
     this.applyWindowView();
+    if (result.kind === 'surname-line') {
+      // Start with readable plaques at the recent end, not fourteen
+      // generations reduced to anonymous dots on a phone screen.
+      this.focus(result.firstId, { targetPoint, zoomToPerson: true });
+      return;
+    }
     const middle = result.path[Math.floor(result.path.length / 2)];
     // Frame the middle of the path and pull back for longer connections.
     // The relationship-specific people remain visible independently of zoom.
@@ -1080,7 +1086,9 @@ export class GlobeScene extends CoreGlobeScene {
     const drawAnchor = this.relationshipPath
       ? this.relationshipPath.path[Math.floor(this.relationshipPath.path.length / 2)]
       : this.viewTargetId;
-    const drawableRelationships = this.fullRelationships.filter(link => !hiddenOrigin(link));
+    const drawableRelationships = this.relationshipPath?.kind === 'surname-line'
+      ? this.relationshipPath.links
+      : this.fullRelationships.filter(link => !hiddenOrigin(link));
     actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
     this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
     this.siblingBranchFamilies = this.relationshipPath ? []

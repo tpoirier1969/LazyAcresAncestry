@@ -34,6 +34,7 @@
     <nav class="rail" id="atlasRail" aria-label="Family atlas sections">
       <button class="active" type="button" data-action="home"><span>⌂</span>Home</button>
       <button type="button" data-action="search"><span>⌕</span>Search</button>
+      <button type="button" data-action="extend-line" aria-pressed="false"><span aria-hidden="true">⇧</span><b>Extend this line</b></button>
       <button type="button" data-action="people"><span>♙</span>People</button>
       <button type="button" data-action="places"><span>⌖</span>Places</button>
       <button type="button" data-action="stories"><span>▧</span>Stories</button>
@@ -45,6 +46,7 @@
       <div class="portrait-queue"></div>
       <div class="scale-pill" id="scaleReadout"></div>
     </div>
+    <div class="line-focus-status" id="lineFocusStatus" role="status" hidden></div>
     <div class="interaction-hint"><strong>Drag</strong> to rotate · <strong>Wheel</strong> to move closer/farther · <strong>Hover</strong> for details · <strong>Click</strong> a person</div>
     <div class="atlas-caption"><span>FAMILIES</span><span>ACROSS TIME</span></div>
   </main>

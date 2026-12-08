@@ -21,6 +21,7 @@ import {
   GlobeScene as CoreGlobeScene,
   buildRelationshipGroups,
   planFamilyRoutes,
+  renderedRouteLayoutScore,
   RELATIONSHIP_COLORS,
   relationshipLineMetrics,
 } from './scene-core.js';
@@ -185,8 +186,7 @@ export class GlobeScene extends CoreGlobeScene {
               return p ? this.surfaceXY(tangentPoint(p.x, p.y, this.radius)) : null;
             }, ancestorArrowIds);
             plans.set(points, routes);
-            return routes.reduce((sum, route) => sum
-              + Object.values(route.crossings || {}).flat().length, 0);
+            return renderedRouteLayoutScore(routes);
           },
           select(points) { selectedRoutes = plans.get(points); },
         };
@@ -194,11 +194,11 @@ export class GlobeScene extends CoreGlobeScene {
       let proposed = spreadFamilyLayout(base, people, relationships, this.radius,
         this.fullRelationships, this.viewTargetId, scoring);
       if (experimental && reflow) {
-        const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId, this.siblingBridgeLinks);
+        const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId, this.siblingBridgeLinks, scoring);
         if (people.length <= 350 && candidate !== proposed) {
           const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
           const routesFor = positions => planFamilyRoutes(familyGroups, id=>this.surfaceXY(positions.get(id)), ancestorArrowIds);
-          const crossings = routes=>routes.reduce((sum,route)=>sum+Object.values(route.crossings||{}).flat().length,0);
+          const crossings = renderedRouteLayoutScore;
           const originalRoutes = selectedRoutes || routesFor(proposed);
           const candidateRoutes = routesFor(candidate);
           // Prefer the more spacious household layout only when it does not

@@ -64,8 +64,8 @@ const FAMILY_ROUTE_EPSILON = 1e-5;
 const ANCESTOR_ARROW_SAFE_SCALE = 26 / PLAQUE.width;
 const ARROW_PLAQUE_ARTWORK = plaqueArtworkGeometry(520);
 const ANCESTOR_ARROW_TOP = PLAQUE.height * (0.5 + ARROW_PLAQUE_ARTWORK.topPadding / ARROW_PLAQUE_ARTWORK.baseHeight);
-const ANCESTOR_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 29 / ANCESTOR_ARROW_SAFE_SCALE;
-const ANCESTOR_ARROW_X_MARGIN = 17 / ANCESTOR_ARROW_SAFE_SCALE;
+const ANCESTOR_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 39 / ANCESTOR_ARROW_SAFE_SCALE;
+const ANCESTOR_ARROW_X_MARGIN = 23 / ANCESTOR_ARROW_SAFE_SCALE;
 const FAMILY_CONFLICT_BOUNDS_PADDING = Math.max(
   FAMILY_PARALLEL_GAP,
   FAMILY_VERTICAL_CLEARANCE,
@@ -262,9 +262,10 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     const sourceXs = familySourceCandidates(route);
     if (shouldSnapSingleChildRoute(route)) {
       const direct = {...route,directSingleChild:true,stemLength:route.generationSpan,routeSlot:0,sourceSlot:0,railY:route.children[0].point.y};
+      const clearanceCost = foreignArrowClearanceCost(direct, arrowPoints);
       const cost = familyRouteConflictScore(direct,direct.railY,neighbors);
-      if(cost===0)return cacheRouteConflictGeometry({...direct,cost});
-      options.push({...direct,cost});
+      if(cost===0 && clearanceCost===0)return cacheRouteConflictGeometry({...direct,cost,clearanceCost});
+      options.push({...direct,cost,clearanceCost});
     }
     const ownChildren = new Set(route.children.map(entry => entry.id));
     const foreignArrows = arrowPoints.filter(({id, point}) => (
@@ -290,11 +291,11 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const collision = familyRouteConflictScore(candidateRoute, railY, neighbors);
         const stemDeviation = Math.abs(stemLength - route.stemRange.preferred);
         const trunkShift = Math.abs(sourceX - route.source.x);
-        const arrowPenalty = foreignArrowClearanceCost(candidateRoute, foreignArrows);
-        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8+arrowPenalty});
+        const arrowPenalty = foreignArrowClearanceCost(candidateRoute, arrowPoints);
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8,clearanceCost:arrowPenalty});
       });
     });
-    options.sort((a,b)=>a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
+    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
     return cacheRouteConflictGeometry(options[0]);
   };
   const planned=[];
@@ -307,13 +308,16 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const nearby=planned.filter((r,k)=>k!==i&&routeBoundsOverlap(old.conflictBounds,r.conflictBounds,
           Math.max(original.generationSpan,FAMILY_TRUNK_SHIFT_MAX)+FAMILY_CONFLICT_BOUNDS_PADDING));
         if(!nearby.length)continue;
-        const previous=familyRouteConflictScore(old,old.railY,nearby)
-          + foreignArrowClearanceCost(old,arrowPoints);
-        if(previous<=0)continue;
+        const oldClearance = foreignArrowClearanceCost(old,arrowPoints);
+        const previous = familyRouteConflictScore(old,old.railY,nearby);
+        if(previous<=0 && oldClearance<=0)continue;
         const next=chooseRoute(original,nearby);
-        const nextScore=familyRouteConflictScore(next,next.railY,nearby)
-          + foreignArrowClearanceCost(next,arrowPoints);
-        if(nextScore+1e-7<previous){planned[i]=next;changed=true;}
+        const newClearance = foreignArrowClearanceCost(next,arrowPoints);
+        const nextScore=familyRouteConflictScore(next,next.railY,nearby);
+        if(newClearance < oldClearance - 1e-7 ||
+          (Math.abs(newClearance-oldClearance)<1e-7 && nextScore+1e-7<previous)){
+          planned[i]=next;changed=true;
+        }
       }
       if(!changed)break;
     }
@@ -324,19 +328,33 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
 }
 
 
+// Unrelated controls and artwork must be clear of every segment, not
+// just the main rail. A route may enter its own child's ancestor control.
 function foreignArrowClearanceCost(route, arrowPoints) {
-  if (route.directSingleChild || route.maxX - route.minX < FAMILY_ROUTE_EPSILON) return 0;
-  const ownChildren = new Set(route.children.map(entry => entry.id));
+  const own = new Set([...route.parents, ...route.children.map(entry => entry.id)]);
   let cost = 0;
+  const segments = familyRouteParts(route);
   for (const {id, point} of arrowPoints) {
-    if (ownChildren.has(id)) continue;
-    if (point.x < route.minX - ANCESTOR_ARROW_X_MARGIN || point.x > route.maxX + ANCESTOR_ARROW_X_MARGIN) continue;
-    const above = route.railY - point.y;
-    if (above < -0.15 || above >= ANCESTOR_ARROW_RAIL_CLEARANCE - FAMILY_ROUTE_EPSILON) continue;
-    // Prefer lifting past the arrow, not squeezing down across the nameplate.
-    cost += 280 + (ANCESTOR_ARROW_RAIL_CLEARANCE - above) * 180;
+    if (own.has(id)) continue;
+    for (const {points: [[x1,y1],[x2,y2]]} of segments) {
+      const left = Math.min(x1,x2), right = Math.max(x1,x2);
+      const bottom = Math.min(y1,y2), top = Math.max(y1,y2);
+      if (right < point.x - ANCESTOR_ARROW_X_MARGIN ||
+          left > point.x + ANCESTOR_ARROW_X_MARGIN ||
+          top < point.y - PLAQUE.height * .55 ||
+          bottom >= point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - FAMILY_ROUTE_EPSILON) continue;
+      cost += 280 + Math.max(0,point.y+ANCESTOR_ARROW_RAIL_CLEARANCE-bottom)*180;
+    }
   }
   return cost;
+}
+
+// Real rendered rail intersections, including different origin families
+// with a shared parent, must count when selecting a household placement.
+export function renderedRouteLayoutScore(routes) {
+  return routes.reduce((sum, route) => sum
+    + (route.clearanceCost || 0) * 100
+    + Object.values(route.crossings || {}).flat().length, 0);
 }
 
 export class GlobeScene {

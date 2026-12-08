@@ -984,7 +984,7 @@ export function revealedSiblingSlots(anchorId, missing, siblingIds, relationship
 // Experimental branch-first layout. Keep the established generation assignment,
 // but re-pack visible households as units rather than fitting each new plaque
 // into a previously occupied slot. Barycentric sweeps alternate directions.
-export function layoutExpandedBranches(positions, people, relationships, radius, targetId, lateralLinks = []) {
+export function layoutExpandedBranches(positions, people, relationships, radius, targetId, lateralLinks = [], routeScoring = null) {
   if (!positions?.size) return positions;
   const seed = new Map([...positions].map(([id, unit]) => [id, surfaceXY(unit, radius)]).filter(([,p]) => p));
   const points = new Map([...seed].map(([id,p]) => [id,{...p}]));
@@ -1125,13 +1125,82 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
   const shift=anchor?seed.get(anchor).x-best.get(anchor).x:0;
   // More space between generations leaves room for branch controls and rails.
   const anchorY=anchor?seed.get(anchor).y:0;
+  let finalPoints = new Map([...best].map(([id,p]) => [id,{x:p.x+shift,y:anchorY+(p.y-anchorY)*1.20}]));
+  if (routeScoring && people.length <= 80) {
+    finalPoints = improveRoutedHouseholdOrder(finalPoints, relationships, routeScoring.score, anchor);
+  }
   const result=new Map();
-  for(const [id,p] of best){
-    const x=p.x+shift,y=anchorY+(p.y-anchorY)*1.20;
+  for(const [id,{x,y}] of finalPoints){
     // The tangent chart is only injective before the antipode. Fall back for
     // extremely wide views instead of wrapping people through one another.
     if(Math.hypot(x,y)>=radius*Math.PI*.90)return positions;
     result.set(id,tangentPoint(x,y,radius));
   }
   return result;
+}
+
+// Try adjacent whole-household exchanges and spouse orientation reversals
+// against the actual routed lines. Shared-parent half-sibling families
+// cannot be evaluated accurately by a simple parent-child inversion count.
+export function improveRoutedHouseholdOrder(input, relationships, score, anchorId, budget = 48) {
+  const rows = new Map(), spouses = buildSpouseAdjacency(relationships);
+  for (const [id,p] of input) {
+    const key=rowKey(p.y);
+    if(!rows.has(key))rows.set(key,[]);
+    rows.get(key).push(id);
+  }
+  let best = new Map([...input].map(([id,p])=>[id,{...p}]));
+  let bestScore = score(best), attempts=0;
+  if(bestScore===0)return best;
+  const anchorX=best.get(anchorId)?.x;
+  const copy=()=>new Map([...best].map(([id,p])=>[id,{...p}]));
+  function consider(candidate) {
+    if(attempts>=budget)return false;
+    attempts++;
+    if(anchorX!==undefined){
+      const shift=anchorX-candidate.get(anchorId).x;
+      for(const p of candidate.values())p.x+=shift;
+    }
+    const cost=score(candidate);
+    if(cost>=bestScore-1e-7)return false;
+    best=candidate;bestScore=cost;return true;
+  }
+  for(let pass=0;pass<3&&attempts<budget&&bestScore>0;pass++){
+    let changed=false;
+    for(const ids of rows.values()){
+      if(attempts>=budget||bestScore===0)break;
+      const row=new Set(ids),seen=new Set(),units=[];
+      for(const id of [...ids].sort((a,b)=>best.get(a).x-best.get(b).x)){
+        if(seen.has(id))continue;
+        const stack=[id],members=[];seen.add(id);
+        while(stack.length){
+          const next=stack.pop();members.push(next);
+          for(const mate of spouses.get(next)||[])if(row.has(mate)&&!seen.has(mate)){
+            seen.add(mate);stack.push(mate);
+          }
+        }
+        units.push(members.sort((a,b)=>best.get(a).x-best.get(b).x));
+      }
+      const bounds=u=>[Math.min(...u.map(id=>best.get(id).x)),Math.max(...u.map(id=>best.get(id).x))];
+      units.sort((a,b)=>bounds(a)[0]-bounds(b)[0]);
+      for(let i=0;i<units.length-1&&attempts<budget&&bestScore>0;i++){
+        const a=units[i],b=units[i+1],[al,ar]=bounds(a),[bl,br]=bounds(b);
+        if(ar>=bl)continue;
+        const candidate=copy();
+        // Preserve the outer bounds, internal gaps and couple adjacency.
+        for(const id of b)candidate.get(id).x+=al-bl;
+        for(const id of a)candidate.get(id).x+=br-ar;
+        if(consider(candidate)){changed=true;units[i]=b;units[i+1]=a;}
+      }
+      for(const u of units){
+        if(attempts>=budget||bestScore===0)break;
+        if(u.length!==2)continue;
+        const [a,b]=u,candidate=copy();
+        [candidate.get(a).x,candidate.get(b).x]=[candidate.get(b).x,candidate.get(a).x];
+        if(consider(candidate))changed=true;
+      }
+    }
+    if(!changed)break;
+  }
+  return best;
 }

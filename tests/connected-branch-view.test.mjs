@@ -28,7 +28,7 @@ const globe=Object.assign(Object.create(GlobeScene.prototype),{
  experimentalBranchLayout:true,relationships:[],positions:new Map(),branchLayout:new Map(),
  packedBranchIds:new Set(),baseVisibleIds:ids,closedAncestorIds:new Set(['home']),
  expandedFamilyIds:new Set(),revealedParentIds:new Set(),siblingChoices:new Map([['home',true]]),
- relationshipPlanToken:0,radius:225,captureBranchViewport:()=>null,clearHover(){},requestDraw(){}
+ relationshipPlanToken:0,captureBranchViewport:()=>null,clearHover(){},requestDraw(){}
 });
 globe.applyWindowView();
 assert.deepEqual([...globe.visibleIds].sort(),['home','mate','niece','sibling']);

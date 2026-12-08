@@ -7,6 +7,7 @@ import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
   DEFAULT_VISIBLE_PEOPLE,
   branchControlFamilies,
+  descendantControlPosition,
   descendantFamilyIds,
   lineageWindowIds,
   parentBranchControls,
@@ -565,27 +566,26 @@ export class GlobeScene extends CoreGlobeScene {
 
     this.syncAncestorButtons(hitsById);
     this.syncSiblingButtons(hitsById);
+    const spouseHits = new Map();
+    for (const [a,b] of this.relationshipPlan?.spousePairs || []) {
+      if (!hitsById.has(a) || !hitsById.has(b)) continue;
+      if (!spouseHits.has(a)) spouseHits.set(a, []);
+      if (!spouseHits.has(b)) spouseHits.set(b, []);
+      spouseHits.get(a).push(hitsById.get(b));
+      spouseHits.get(b).push(hitsById.get(a));
+    }
+    const outsideSlots = new Map();
     for (const family of this.branchFamilies) {
       const parentHits = family.visibleParentIds.map(id => hitsById.get(id)).filter(Boolean);
       if (!parentHits.length) continue;
       if (parentHits.every(hit => hit.r < BRANCH_CONTROL_MIN_HIT_RADIUS)) continue;
 
-      let x;
-      let y;
-      let baseRadius;
-      if (parentHits.length >= 2) {
-        x = parentHits.reduce((sum, hit) => sum + hit.x, 0) / parentHits.length;
-        y = parentHits.reduce((sum, hit) => sum + hit.y, 0) / parentHits.length;
-        baseRadius = Math.max(...parentHits.map(hit => hit.r));
-        y += Math.max(11, baseRadius * 0.60);
-      } else {
-        const hit = parentHits[0];
-        x = hit.x + Math.max(14, hit.r * 0.72);
-        y = hit.y + Math.max(4, hit.r * 0.18);
-        baseRadius = hit.r;
-      }
-
-      const radius = Math.max(9, Math.min(13, baseRadius * 0.24));
+      const singleId = family.visibleParentIds.length === 1 ? family.visibleParentIds[0] : null;
+      const slot = singleId ? (outsideSlots.get(singleId) || 0) : 0;
+      const position = descendantControlPosition(family, parentHits, spouseHits.get(singleId) || [], slot);
+      if (!position) continue;
+      if (singleId) outsideSlots.set(singleId, slot + 1);
+      const { x, y, radius, side, partnerArrow, arrowY } = position;
       const action = family.action;
 
       ctx.save();
@@ -615,6 +615,28 @@ export class GlobeScene extends CoreGlobeScene {
       ctx.stroke();
       ctx.restore();
 
+      if (partnerArrow) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(x, arrowY, radius, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(244,226,190,.97)';
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(112,63,50,.92)';
+        ctx.lineWidth = 1.35;
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.lineWidth = Math.max(1.7, radius * 0.18);
+        const direction = action === 'collapse' ? -side : side;
+        ctx.moveTo(x - direction * radius * .16, arrowY - radius * .38);
+        ctx.lineTo(x + direction * radius * .25, arrowY);
+        ctx.lineTo(x - direction * radius * .16, arrowY + radius * .38);
+        ctx.stroke();
+        ctx.restore();
+        const other = family.parentIds.filter(id => !family.visibleParentIds.includes(id)).map(id => this.fullPeople.find(p => p.id === id)?.name).filter(Boolean);
+        this.branchControlAreas.push({familyId:family.familyId, action, label:`${action === 'collapse' ? 'Collapse' : 'Show'} other family with ${other.join(' and ')}`, x, y:arrowY, r:radius+3, z:Math.min(...parentHits.map(hit => hit.z))});
+      }
       const parents = family.parentIds.map(id => this.fullPeople.find(p => p.id === id)?.name).filter(Boolean);
       const label = `${action === 'collapse' ? 'Collapse' : 'Show'} children of ${parents.join(' and ') || 'this family'}`;
       this.branchControlAreas.push({

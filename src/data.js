@@ -1,6 +1,7 @@
 import { reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
+import { attachHistoricalDistinctions } from './historical-distinction.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
 import { buildProofFamily } from './proof-family.js';
 
@@ -77,6 +78,7 @@ export async function loadFamily() {
   }
   markHistoricalResearchAncestry(family);
   attachPortraits(family);
+  for (const person of family.people) attachHistoricalDistinctions(person, parsed.individuals.get(person.id));
   return family;
 }
 

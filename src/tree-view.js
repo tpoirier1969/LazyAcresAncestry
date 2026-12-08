@@ -124,6 +124,27 @@ export function visibleIdsForExpandedFamilies(baseVisibleIds, expandedFamilyIds,
   return visible;
 }
 
+// Position a child control on its own household, never in another couple's gap.
+// The companion outward arrow denotes a recorded but currently hidden co-parent.
+export function descendantControlPosition(family, parentHits, spouseHits, slot = 0) {
+  if (!parentHits.length || parentHits.length !== family.visibleParentIds.length) return null;
+  const baseRadius = Math.max(...parentHits.map(hit => hit.r));
+  const radius = Math.max(9, Math.min(13, baseRadius * 0.24));
+  if (parentHits.length >= 2) {
+    return { x: parentHits.reduce((sum, hit) => sum + hit.x, 0) / parentHits.length,
+      y: parentHits.reduce((sum, hit) => sum + hit.y, 0) / parentHits.length + Math.max(11, baseRadius * 0.60),
+      radius, side: 0, partnerArrow: false };
+  }
+  const hit = parentHits[0];
+  const nearest = [...spouseHits].sort((a,b)=>Math.hypot(a.x-hit.x,a.y-hit.y)-Math.hypot(b.x-hit.x,b.y-hit.y))[0];
+  const side = nearest ? (nearest.x >= hit.x ? -1 : 1) : 1;
+  const partnerArrow = family.parentIds.length > family.visibleParentIds.length;
+  const halfWidth = hit.placement ? Math.abs(hit.placement.a * hit.width / 2) + Math.abs(hit.placement.c * hit.height / 2) : hit.r;
+  const x = hit.x + side * (Math.max(14, halfWidth + radius + 4) + slot * (2*radius+8));
+  const arrowY = hit.y + Math.max(12, hit.r * 0.42);
+  return { x, y: arrowY + (partnerArrow ? 2*radius+5 : 0), radius, side, partnerArrow, arrowY };
+}
+
 export function branchControlFamilies(visibleIds, expandedFamilyIds, people = [], relationships = []) {
   const knownIds = new Set(people.map(person => person.id));
   const visible = visibleIds instanceof Set ? visibleIds : new Set(visibleIds || []);

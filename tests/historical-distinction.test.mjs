@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import { attachHistoricalDistinctions, recordedRoyalTitle, HISTORICAL_PORTRAITS } from '../src/historical-distinction.js';
+const individual = raw => ({rawLines:[raw]});
+assert.ok(recordedRoyalTitle(individual('1 NAME Philippe /Capet/ I, King')));
+assert.ok(recordedRoyalTitle(individual('1 NAME Charlemagne /Carolingian/ Emperor')));
+assert.ok(recordedRoyalTitle(individual('1 NAME Eleanor /Ramnulfids/ Duchess of Aquitaine, queen of England, Queen of France')));
+assert.equal(recordedRoyalTitle(individual('1 NAME Jane /Prince/')),null);
+assert.equal(recordedRoyalTitle(individual('1 NAME Anne /Roy/ fille du roi')),null);
+assert.equal(recordedRoyalTitle(individual('1 NAME Abraham /Dugas/ Gunsmith for King Louis XIII')),null);
+const p={id:'I350039331543'};
+attachHistoricalDistinctions(p,individual('1 NAME Charlemagne /Carolingian/ Emperor'));
+assert.equal(p.photo,HISTORICAL_PORTRAITS[p.id].url);assert.ok(p.royalTitle);
+assert.equal(p.documentedIndigenousAncestry,undefined);
+const existing={id:p.id,photo:'existing.jpg'};
+attachHistoricalDistinctions(existing,individual('1 NAME Charlemagne /Carolingian/ Emperor'));
+assert.equal(existing.photo,'existing.jpg');

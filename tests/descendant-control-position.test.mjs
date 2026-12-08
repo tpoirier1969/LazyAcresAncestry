@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import { descendantControlPosition } from '../src/tree-view.js';
+const left = {x:100,y:100,r:30}, right = {x:200,y:100,r:30};
+const family = {parentIds:['mother','otherFather'],visibleParentIds:['mother']};
+const p = descendantControlPosition(family,[right],[left]);
+assert.equal(p.side,1); assert.ok(p.x>right.x); assert.ok(p.partnerArrow); assert.ok(p.y>p.arrowY);
+const q = descendantControlPosition(family,[left],[right]);
+assert.equal(q.side,-1); assert.ok(q.x<left.x);
+const unknown = descendantControlPosition({parentIds:['mother'],visibleParentIds:['mother']},[right],[left]);
+assert.equal(unknown.partnerArrow,false); assert.ok(unknown.x>right.x);
+const current = descendantControlPosition({parentIds:['a','b'],visibleParentIds:['a','b']},[left,right],[]);
+assert.equal(current.x,150); assert.equal(current.partnerArrow,false);
+assert.equal(descendantControlPosition({parentIds:['a','b'],visibleParentIds:['a','b']},[left],[]),null);
+assert.ok(descendantControlPosition(family,[right],[left],1).x>p.x);

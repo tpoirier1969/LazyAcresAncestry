@@ -31,6 +31,8 @@ export function plaqueTexture(person, size = 520) {
     person.sex || 'U',
     person.birth?.date || '',
     person.death?.date || '',
+    person.royalTitle || '',
+    person.documentedIndigenousAncestry?.fraction || 0,
     size,
   ].join('|');
   if (CACHE.has(key)) return CACHE.get(key);
@@ -46,6 +48,8 @@ export function plaqueTexture(person, size = 520) {
   drawWoodPlaque(ctx, canvas.width, artwork.baseHeight, metal);
   drawText(ctx, canvas.width, artwork.baseHeight, person, metal);
   ctx.restore();
+  if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
+  if (person.documentedIndigenousAncestry?.fraction >= .25) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
     const x = size * .79, y = artwork.barTop - size * .085;
     ctx.save();
@@ -58,6 +62,26 @@ export function plaqueTexture(person, size = 520) {
   }
   CACHE.set(key, canvas);
   return canvas;
+}
+
+function drawRoyalCrown(ctx,w,{cx,cy,ry}) {
+  ctx.save();
+  ctx.translate(cx, Math.max(w*.048,cy-ry*1.02));
+  ctx.scale(w*.13,w*.13);
+  ctx.fillStyle='#d6a743'; ctx.strokeStyle='#65431c'; ctx.lineWidth=.045;
+  ctx.beginPath(); ctx.moveTo(-.59,.32); ctx.lineTo(-.76,-.40); ctx.lineTo(-.28,-.08);
+  ctx.lineTo(0,-.64); ctx.lineTo(.28,-.08); ctx.lineTo(.76,-.40); ctx.lineTo(.59,.32); ctx.closePath(); ctx.fill(); ctx.stroke();
+  ctx.fillStyle='#f9e2a0'; ctx.fillRect(-.57,.16,1.14,.13); ctx.strokeRect(-.57,.16,1.14,.13);
+  for(const x of [-.36,0,.36]){ctx.beginPath();ctx.arc(x,.05,.08,0,Math.PI*2);ctx.fillStyle='#8b3328';ctx.fill();ctx.stroke();}
+  ctx.restore();
+}
+function drawEagleFeather(ctx,w,artwork) {
+  // Hang from the outside cap; retain the existing texture and text bounds.
+  ctx.save();ctx.translate(w*.935,artwork.barTop+w*.055);ctx.rotate(.14);ctx.scale(w,w);
+  ctx.strokeStyle='#68492e';ctx.lineWidth=.005;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(-.02,.05,0,.095);ctx.stroke();
+  ctx.fillStyle='#f0e6ce';ctx.beginPath();ctx.moveTo(0,.055);ctx.bezierCurveTo(-.055,.13,-.033,.23,0,.27);ctx.bezierCurveTo(.037,.23,.054,.13,0,.055);ctx.fill();ctx.stroke();
+  ctx.fillStyle='#4b3929';ctx.beginPath();ctx.moveTo(-.027,.205);ctx.quadraticCurveTo(0,.23,.027,.205);ctx.quadraticCurveTo(.019,.245,0,.27);ctx.quadraticCurveTo(-.019,.245,-.027,.205);ctx.fill();
+  ctx.beginPath();ctx.moveTo(0,.045);ctx.lineTo(0,.26);ctx.stroke();ctx.restore();
 }
 
 function drawPortrait(ctx, w, {cx,cy,rx,ry}, person, metal) {
@@ -412,6 +436,7 @@ function loadImage(src) {
   if (IMAGES.has(src)) return IMAGES.get(src);
   const image = new Image();
   image.decoding = 'async';
+  if (src.startsWith('https://upload.wikimedia.org/')) image.crossOrigin = 'anonymous';
   image.onload = () => {
     CACHE.clear();
     window.dispatchEvent(new Event('ancestry-photo-loaded'));

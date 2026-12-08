@@ -124,15 +124,63 @@ export function visibleIdsForExpandedFamilies(baseVisibleIds, expandedFamilyIds,
   return visible;
 }
 
+// Arrow ink follows the apparent plaque width, not the minimum hit radius.
+export function branchControlRadius(hit) {
+  const raw = hit.placement ? hit.placement.width * .17 : hit.r * .24;
+  return Math.max(4.5, Math.min(10, raw));
+}
+
+// Reserve a screen-space position only if it fits away from projected
+// plaques, overview dots, and earlier controls. Work on actual tilted
+// quadrilaterals rather than the deliberately generous person hit circles.
+export function branchControlClearance(hits, width, height) {
+  const polygons = [], dots = [], controls = [];
+  const addPolygon = (p,u0,u1,v0,v1) => {
+    const point=(u,v)=>[p.e+p.a*u+p.c*v,p.f+p.b*u+p.d*v];
+    const corners=[point(u0,v0),point(u1,v0),point(u1,v1),point(u0,v1)];
+    polygons.push({corners,x0:Math.min(...corners.map(c=>c[0])),x1:Math.max(...corners.map(c=>c[0])),
+      y0:Math.min(...corners.map(c=>c[1])),y1:Math.max(...corners.map(c=>c[1]))});
+  };
+  for(const hit of hits) {
+    if(!hit.placement) {dots.push({x:hit.x,y:hit.y,r:hit.markerRadius??hit.r});continue;}
+    const u=hit.width/2,v=hit.height/2;
+    addPolygon(hit.placement,-u,u,-v,v);
+    if(hit.artHeight>hit.height) addPolygon(hit.placement,u*.45,u,v,hit.artHeight-v);
+  }
+  const overlaps=(x,y,rr,{corners,x0,x1,y0,y1})=>{
+    if(x+rr<x0||x-rr>x1||y+rr<y0||y-rr>y1)return false;
+    let positive=false,negative=false;
+    for(let i=0;i<4;i++){
+      const [a,b]=corners[i], [c,d]=corners[(i+1)%4];
+      const dx=c-a,dy=d-b,ex=x-a,ey=y-b;
+      const cross=dx*ey-dy*ex;
+      positive ||= cross>0; negative ||= cross<0;
+      const t=Math.max(0,Math.min(1,(ex*dx+ey*dy)/(dx*dx+dy*dy)));
+      if((ex-t*dx)**2+(ey-t*dy)**2<rr*rr)return true;
+    }
+    return !(positive&&negative);
+  };
+  return {
+    fits(x,y,r) {
+      const rr=r+1.5;
+      return x>=rr && y>=rr && x<=width-rr && y<=height-rr
+        && !dots.some(p=>(x-p.x)**2+(y-p.y)**2<(p.r+rr)**2)
+        && !controls.some(p=>(x-p.x)**2+(y-p.y)**2<(p.r+rr)**2)
+        && !polygons.some(p=>overlaps(x,y,rr,p));
+    },
+    reserve(x,y,r){controls.push({x,y,r});},
+  };
+}
+
 // Position a child control on its own household, never in another couple's gap.
 // The companion outward arrow denotes a recorded but currently hidden co-parent.
 export function descendantControlPosition(family, parentHits, spouseHits, slot = 0) {
   if (!parentHits.length || parentHits.length !== family.visibleParentIds.length) return null;
   const baseRadius = Math.max(...parentHits.map(hit => hit.r));
-  const radius = Math.max(9, Math.min(13, baseRadius * 0.24));
+  const radius = Math.min(...parentHits.map(branchControlRadius));
   if (parentHits.length >= 2) {
     return { x: parentHits.reduce((sum, hit) => sum + hit.x, 0) / parentHits.length,
-      y: parentHits.reduce((sum, hit) => sum + hit.y, 0) / parentHits.length + Math.max(11, baseRadius * 0.60),
+      y: parentHits.reduce((sum, hit) => sum + hit.y, 0) / parentHits.length + Math.max(radius + 2, baseRadius * 0.60),
       radius, side: 0, partnerArrow: false };
   }
   const hit = parentHits[0];
@@ -140,8 +188,8 @@ export function descendantControlPosition(family, parentHits, spouseHits, slot =
   const side = nearest ? (nearest.x >= hit.x ? -1 : 1) : 1;
   const partnerArrow = family.parentIds.length > family.visibleParentIds.length;
   const halfWidth = hit.placement ? Math.abs(hit.placement.a * hit.width / 2) + Math.abs(hit.placement.c * hit.height / 2) : hit.r;
-  const x = hit.x + side * (Math.max(14, halfWidth + radius + 4) + slot * (2*radius+8));
-  const arrowY = hit.y + Math.max(27, hit.r * 0.60);
+  const x = hit.x + side * (Math.max(radius+4, halfWidth + radius + 4) + slot * (2*radius+8));
+  const arrowY = hit.y + Math.max(radius*2 + 3, hit.r * 0.60);
   return { x, y: arrowY + (partnerArrow ? 2*radius+5 : 0), radius, side, partnerArrow, arrowY };
 }
 

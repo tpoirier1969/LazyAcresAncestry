@@ -152,8 +152,9 @@
   position: absolute;
   display: grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  --tree-arrow-radius: 10px;
+  width: calc(2 * var(--tree-arrow-radius) + 8px);
+  height: calc(2 * var(--tree-arrow-radius) + 8px);
   padding: 0;
   transform: translate(-50%, -50%);
   border: 0;
@@ -166,8 +167,8 @@
 .tree-ancestor-arrow::before {
   content: "";
   grid-area: 1 / 1;
-  width: 20px;
-  height: 20px;
+  width: calc(2 * var(--tree-arrow-radius));
+  height: calc(2 * var(--tree-arrow-radius));
   border: 1px solid #703f32;
   border-radius: 50%;
   background: #f4e2be;
@@ -176,10 +177,10 @@
 .tree-ancestor-arrow::after {
   content: "";
   grid-area: 1 / 1;
-  width: 6px;
-  height: 6px;
+  width: calc(.6 * var(--tree-arrow-radius));
+  height: calc(.6 * var(--tree-arrow-radius));
   border: solid currentColor;
-  border-width: 0 2px 2px 0;
+  border-width: 0 max(1px,.17 * var(--tree-arrow-radius)) max(1px,.17 * var(--tree-arrow-radius)) 0;
   transform: translateY(2px) rotate(225deg);
 }
 .tree-ancestor-arrow[aria-expanded="true"]::after { transform: translateY(-2px) rotate(45deg); }

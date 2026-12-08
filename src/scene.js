@@ -7,6 +7,8 @@ import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
   DEFAULT_VISIBLE_PEOPLE,
   branchControlFamilies,
+  branchControlRadius,
+  branchControlClearance,
   descendantControlPosition,
   descendantFamilyIds,
   lineageWindowIds,
@@ -32,7 +34,6 @@ import {
 const ROUTE_WORKER_THRESHOLD = 450;
 const DENSITY_WARNING_COUNT = 110;
 const DENSITY_SEVERE_COUNT = 180;
-const BRANCH_CONTROL_MIN_HIT_RADIUS = 16;
 
 // Small folds keep existing slots; a full layout is worth the movement when
 // a substantial number of plaques have changed since the last compact layout.
@@ -651,8 +652,9 @@ export class GlobeScene extends CoreGlobeScene {
     const ctx = this.ctx;
     const hitsById = new Map(this.hitAreas.filter(hit => hit.placement).map(hit => [hit.id, hit]));
 
-    this.syncAncestorButtons(hitsById);
-    this.syncSiblingButtons(hitsById);
+    const clearance = branchControlClearance(this.hitAreas, this.canvas.clientWidth, this.canvas.clientHeight);
+    this.syncAncestorButtons(hitsById, clearance);
+    this.syncSiblingButtons(hitsById, clearance);
     const spouseHits = new Map();
     for (const [a,b] of this.relationshipPlan?.spousePairs || []) {
       if (!hitsById.has(a) || !hitsById.has(b)) continue;
@@ -665,14 +667,25 @@ export class GlobeScene extends CoreGlobeScene {
     for (const family of this.branchFamilies) {
       const parentHits = family.visibleParentIds.map(id => hitsById.get(id)).filter(Boolean);
       if (!parentHits.length) continue;
-      if (parentHits.every(hit => hit.r < BRANCH_CONTROL_MIN_HIT_RADIUS)) continue;
+      if (parentHits.every(hit => hit.small)) continue;
 
       const singleId = family.visibleParentIds.length === 1 ? family.visibleParentIds[0] : null;
       const slot = singleId ? (outsideSlots.get(singleId) || 0) : 0;
       const position = descendantControlPosition(family, parentHits, spouseHits.get(singleId) || [], slot);
       if (!position) continue;
       if (singleId) outsideSlots.set(singleId, slot + 1);
-      const { x, y, radius, side, partnerArrow, arrowY } = position;
+      const {radius,side,partnerArrow} = position;
+      // Move the pair together and keep it on its own side of the marriage.
+      const candidates = side
+        ? [[0,0],[0,6],[0,-6],[side*8,0],[side*14,4],[side*20,0]]
+        : [[0,0],[0,6],[0,-6],[0,12],[0,18]];
+      const offset = candidates.find(([dx,dy]) =>
+        clearance.fits(position.x+dx,position.y+dy,radius) &&
+        (!partnerArrow || clearance.fits(position.x+dx,position.arrowY+dy,radius)));
+      if (!offset) continue;
+      const [dx,dy]=offset, x=position.x+dx, y=position.y+dy, arrowY=position.arrowY+dy;
+      clearance.reserve(x,y,radius);
+      if (partnerArrow) clearance.reserve(x,arrowY,radius);
       const action = family.action;
 
       ctx.save();
@@ -685,14 +698,14 @@ export class GlobeScene extends CoreGlobeScene {
       ctx.fill();
       ctx.shadowColor = 'transparent';
       ctx.strokeStyle = 'rgba(112,63,50,.92)';
-      ctx.lineWidth = 1.35;
+      ctx.lineWidth = Math.max(.8, radius * .135);
       ctx.stroke();
 
       ctx.beginPath();
       ctx.lineCap = 'round';
       ctx.lineJoin = 'round';
       ctx.strokeStyle = 'rgba(101,49,40,.98)';
-      ctx.lineWidth = Math.max(1.7, radius * 0.18);
+      ctx.lineWidth = Math.max(1, radius * 0.18);
       // Arrows point outward when opening, inward when closing.
       const upward = action === 'collapse';
       const direction = upward ? -1 : 1;
@@ -709,7 +722,7 @@ export class GlobeScene extends CoreGlobeScene {
         ctx.fillStyle = 'rgba(244,226,190,.97)';
         ctx.fill();
         ctx.strokeStyle = 'rgba(112,63,50,.92)';
-        ctx.lineWidth = 1.35;
+        ctx.lineWidth = Math.max(.8, radius * .135);
         ctx.stroke();
         ctx.beginPath();
         ctx.lineCap = 'round';
@@ -762,11 +775,10 @@ export class GlobeScene extends CoreGlobeScene {
     super.pick(x, y);
   }
 
-  syncAncestorButtons(hitsById) {
+  syncAncestorButtons(hitsById, clearance) {
     if (!this.ancestorButtonLayer) return;
     const drawable = new Set();
     const layer = this.ancestorButtonLayer;
-    const width = layer.clientWidth, height = layer.clientHeight;
     for (const control of this.parentBranchFamilies) {
       const hit = hitsById.get(control.personId);
       if (!hit?.placement || hit.small) continue;
@@ -774,9 +786,14 @@ export class GlobeScene extends CoreGlobeScene {
       const { c, d } = hit.placement;
       const edge = Math.hypot(c, d);
       if (!edge) continue;
-      const x = hit.x - c * (hit.height / 2 + 13 / edge);
-      const y = hit.y - d * (hit.height / 2 + 13 / edge);
-      if (x < 14 || y < 14 || x > width - 14 || y > height - 14) continue;
+      const radius = branchControlRadius(hit);
+      const point = [0,4,8].map(extra => {
+        const shift = hit.height/2+(radius+3+extra)/edge;
+        return {x:hit.x-c*shift,y:hit.y-d*shift};
+      }).find(p=>clearance.fits(p.x,p.y,radius));
+      if (!point) continue;
+      const {x,y}=point;
+      clearance.reserve(x,y,radius);
       drawable.add(control.personId);
       let button = this.ancestorButtons.get(control.personId);
       if (!button) {
@@ -795,6 +812,7 @@ export class GlobeScene extends CoreGlobeScene {
         button.setAttribute('aria-label', label);
         button.title = label;
       }
+      button.style.setProperty('--tree-arrow-radius',`${radius}px`);
       button.style.left = `${x}px`;
       button.style.top = `${y}px`;
     }
@@ -805,7 +823,7 @@ export class GlobeScene extends CoreGlobeScene {
     }
   }
 
-  syncSiblingButtons(hitsById) {
+  syncSiblingButtons(hitsById, clearance) {
     const layer = this.ancestorButtonLayer;
     if (!layer) return;
     const drawable = new Set();
@@ -823,16 +841,18 @@ export class GlobeScene extends CoreGlobeScene {
       const { a, b } = hit.placement;
       const edge = Math.hypot(a, b);
       if (!edge) continue;
-      const horizontal = hit.width / 2 + 14 / edge;
+      const radius = branchControlRadius(hit);
       const projectedSpouses = nearbySpouses.get(control.personId) || [];
-      const options = [1, -1].map(side => {
-        const x = hit.x + side * a * horizontal, y = hit.y + side * b * horizontal;
-        const clearance = Math.min(...projectedSpouses.map(spouse => Math.hypot(spouse.x - x, spouse.y - y)));
-        return { x, y, side, clearance };
-      }).filter(({ x, y }) => x >= 14 && y >= 14 && x <= layer.clientWidth - 14 && y <= layer.clientHeight - 14);
-      options.sort((first, second) => (second.clearance - first.clearance) || second.side - first.side);
+      const options = [0,5,10].flatMap(extra => [1,-1].map(side => {
+        const horizontal = hit.width/2+(radius+4+extra)/edge;
+        const x=hit.x+side*a*horizontal, y=hit.y+side*b*horizontal;
+        const space=Math.min(...projectedSpouses.map(spouse=>Math.hypot(spouse.x-x,spouse.y-y)));
+        return {x,y,side,extra,space};
+      })).filter(p=>clearance.fits(p.x,p.y,radius));
+      options.sort((first,second)=>first.extra-second.extra || second.space-first.space || second.side-first.side);
       if (!options.length) continue;
-      const { x, y, side } = options[0];
+      const {x,y,side}=options[0];
+      clearance.reserve(x,y,radius);
       drawable.add(control.personId);
       let button = this.siblingButtons.get(control.personId);
       if (!button) {
@@ -851,6 +871,7 @@ export class GlobeScene extends CoreGlobeScene {
       button.setAttribute('aria-label', label);
       button.title = label;
       button.dataset.side = side < 0 ? 'left' : 'right';
+      button.style.setProperty('--tree-arrow-radius',`${radius}px`);
       button.style.left = `${x}px`;
       button.style.top = `${y}px`;
     }

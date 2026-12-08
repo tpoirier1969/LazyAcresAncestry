@@ -12,3 +12,17 @@ const current = descendantControlPosition({parentIds:['a','b'],visibleParentIds:
 assert.equal(current.x,150); assert.equal(current.partnerArrow,false);
 assert.equal(descendantControlPosition({parentIds:['a','b'],visibleParentIds:['a','b']},[left],[]),null);
 assert.ok(descendantControlPosition(family,[right],[left],1).x>p.x);
+
+const {branchControlClearance,branchControlRadius}=await import('../src/tree-view.js');
+assert.equal(branchControlRadius({placement:{width:140}}),10);
+assert.ok(branchControlRadius({placement:{width:32}})<6);
+const plaque={id:'p',width:30,height:64,placement:{a:1,b:.3,c:.27,d:1,e:45,f:85,width:31}};
+const clearance=branchControlClearance([plaque,{x:130,y:60,r:13,markerRadius:4}],180,180);
+assert.equal(clearance.fits(45,85,5),false,'no ink inside a tilted plaque');
+assert.equal(clearance.fits(66,117,5),false,'no ink across the edge of a tilted plaque');
+assert.equal(clearance.fits(137,60,5),false,'overview marker stays clear');
+assert.equal(clearance.fits(142,60,5),true,'do not use the oversized dot hit area as ink');
+assert.equal(clearance.fits(145,140,5),true);
+clearance.reserve(145,140,5);
+assert.equal(clearance.fits(153,141,5),false,'nearby controls do not collide');
+assert.equal(clearance.fits(3,55,5),false,'do not crop control at viewport edges');

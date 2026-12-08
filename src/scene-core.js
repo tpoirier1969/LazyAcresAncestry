@@ -1176,7 +1176,7 @@ export class GlobeScene {
       x: placement.center.x,
       y: placement.center.y,
       r: Math.max(13, Math.max(placement.width, placement.height) * 0.56),
-      placement, width:tex.width, height:artwork.height, small:apparentWidth<26,
+      placement, width:tex.width, height:artwork.height, artHeight:tex.height, small:apparentWidth<26,
       z: projected.z,
     });
   }

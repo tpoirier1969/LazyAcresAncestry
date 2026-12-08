@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { closedAncestorLink, idsAfterAncestorFolds, parentBranchControls, siblingBranchView } from '../src/tree-view.js';
+import { closedAncestorLink, idsAfterAncestorFolds, parentBranchControls, siblingBranchView, branchControlClearance } from '../src/tree-view.js';
 import { GlobeScene } from '../src/scene.js';
 
 const people = ['me', 'mother', 'father', 'maternal grandmother', 'maternal grandfather', 'paternal grandmother', 'paternal grandfather', 'paternal great-grandmother', 'paternal great-grandfather', 'paternal granduncle', 'shared ancestor', 'unplaced'].map(id => ({id, name: id}));
@@ -142,7 +142,7 @@ const buttons = [];
 const previousDocument = globalThis.document;
 globalThis.document = { createElement() {
   const attrs = new Map();
-  return { style: {}, dataset: {}, setAttribute: (k,v) => attrs.set(k,v),
+  return { style: {setProperty(k,v){this[k]=v;}}, dataset: {}, setAttribute: (k,v) => attrs.set(k,v),
     getAttribute: k => attrs.get(k), addEventListener(event, listener) { this[event] = listener; }, remove() {} };
 } };
 try {
@@ -156,11 +156,12 @@ try {
     toggleSiblingBranch: id => assert.equal(id, 'home'),
   });
   const hits = new Map([
-    ['home',{x:120,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1}}],
-    ['partner',{x:170,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1}}],
+    ['home',{x:120,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1,e:120,f:100,width:50}}],
+    ['partner',{x:170,y:100,width:50,height:24,placement:{a:1,b:0,c:0,d:1,e:170,f:100,width:50}}],
   ]);
-  ui.syncAncestorButtons(hits);
-  ui.syncSiblingButtons(hits);
+  const clearance=branchControlClearance([...hits.values()],390,750);
+  ui.syncAncestorButtons(hits,clearance);
+  ui.syncSiblingButtons(hits,clearance);
   assert.equal(buttons.length, 2);
   assert.equal(buttons[1].type, 'button');
   assert.equal(buttons[1].dataset.side, 'left');

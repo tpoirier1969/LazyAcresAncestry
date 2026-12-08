@@ -67,7 +67,7 @@ export function plaqueTexture(person, size = 520) {
 function drawRoyalCrown(ctx,w,{cx,cy,ry}) {
   ctx.save();
   ctx.translate(cx, Math.max(w*.048,cy-ry*1.02));
-  ctx.scale(w*.13,w*.13);
+  ctx.scale(w*.105,w*.105);
   ctx.fillStyle='#d6a743'; ctx.strokeStyle='#65431c'; ctx.lineWidth=.045;
   ctx.beginPath(); ctx.moveTo(-.59,.32); ctx.lineTo(-.76,-.40); ctx.lineTo(-.28,-.08);
   ctx.lineTo(0,-.64); ctx.lineTo(.28,-.08); ctx.lineTo(.76,-.40); ctx.lineTo(.59,.32); ctx.closePath(); ctx.fill(); ctx.stroke();

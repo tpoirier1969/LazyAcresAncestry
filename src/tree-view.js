@@ -141,7 +141,7 @@ export function descendantControlPosition(family, parentHits, spouseHits, slot =
   const partnerArrow = family.parentIds.length > family.visibleParentIds.length;
   const halfWidth = hit.placement ? Math.abs(hit.placement.a * hit.width / 2) + Math.abs(hit.placement.c * hit.height / 2) : hit.r;
   const x = hit.x + side * (Math.max(14, halfWidth + radius + 4) + slot * (2*radius+8));
-  const arrowY = hit.y + Math.max(12, hit.r * 0.42);
+  const arrowY = hit.y + Math.max(27, hit.r * 0.60);
   return { x, y: arrowY + (partnerArrow ? 2*radius+5 : 0), radius, side, partnerArrow, arrowY };
 }
 

@@ -7,7 +7,14 @@ const portrait = (file, hash, description) => ({
 const charlemagne = portrait('Albrecht Dürer - Emperor Charlemagne.jpg','b/b3','Albrecht Dürer, early 16th-century retrospective painting');
 const louisVII = portrait('Decaisne - Louis VII of France.jpg','3/37','Henri Decaisne, 19th-century Versailles retrospective portrait');
 const louisVIII = portrait('Lehmann - Louis VIII of France.jpg','e/ef','Henri Lehmann, 19th-century Versailles retrospective portrait');
+const pepin = portrait('Pepin le Bref.jpg','b/b3','Jean Fouquet, 15th-century manuscript illustration');
 export const HISTORICAL_PORTRAITS = {
+  I350039331113:portrait('King Hugh Capet.jpg','2/20','Carl von Steuben, 19th-century Versailles retrospective portrait'),
+  I350039331800:pepin,
+  I350039396149:pepin,
+  I350146216731:portrait('Henry2.jpg','4/46','Anonymous medieval manuscript portrait'),
+  I350157018120:portrait('Konrad2.jpg','0/08','Anonymous 11th-century miniature'),
+  I350157016757:portrait('Henry4, Holy Roman Emperor.jpg','2/24','Anonymous 12th-century manuscript portrait'),
   I350039331543:charlemagne,
   I350057370809:portrait('Louis IX of France.jpg','4/4b','Anonymous 14th-century manuscript image'),
   I350039331064:portrait('Blondel - Robert II of France.jpg','a/a4','Merry-Joseph Blondel, 19th-century Versailles retrospective portrait'),

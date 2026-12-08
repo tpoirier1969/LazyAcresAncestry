@@ -1,13 +1,14 @@
 import { planFamilyRoutes } from './scene-core.js';
 
 self.onmessage = event => {
-  const { token, familyGroups = [], positions = [], ancestorArrowIds = [], radius } = event.data || {};
+  const { token, familyGroups = [], positions = [], ancestorArrowIds = [], visiblePersonIds = [], radius } = event.data || {};
   try {
     const byId = new Map(positions);
     const routes = planFamilyRoutes(
       familyGroups,
       id => surfaceXY(byId.get(id), radius),
       ancestorArrowIds,
+      visiblePersonIds,
     );
     self.postMessage({ token, routes });
   } catch (error) {

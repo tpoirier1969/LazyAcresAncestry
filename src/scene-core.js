@@ -54,6 +54,8 @@ export const FAMILY_VERTICAL_CLEARANCE = PLAQUE.width * 0.62;
 export const FAMILY_SINGLE_CHILD_SNAP_MAX = PLAQUE.width * 0.52;
 export const FAMILY_TRUNK_SHIFT_MAX = PLAQUE.width * 0.62;
 const FAMILY_PARENT_CLEARANCE = PLAQUE.height * 0.72;
+const NAMEPLATE_HALF_CLEARANCE = PLAQUE.width * .56;
+const SIBLING_DASH_PATTERN = [4, 4];
 const FAMILY_ROUTE_OVERLAP_MARGIN = PLAQUE.width * 0.12;
 const FAMILY_CROSSING_MARGIN = PLAQUE.width * 0.14;
 const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.84;
@@ -136,8 +138,8 @@ export function shouldSnapSingleChildRoute(route) {
   const child = route.children[0].point;
   if (!child) return false;
   if (Math.abs(child.x - route.source.x) > FAMILY_SINGLE_CHILD_SNAP_MAX) return false;
-  return child.x >= route.parentMinX - FAMILY_ROUTE_OVERLAP_MARGIN
-    && child.x <= route.parentMaxX + FAMILY_ROUTE_OVERLAP_MARGIN;
+  return child.x >= route.parentMinX + NAMEPLATE_HALF_CLEARANCE
+    && child.x <= route.parentMaxX - NAMEPLATE_HALF_CLEARANCE;
 }
 
 export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
@@ -179,10 +181,13 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
   return score;
 }
 
-export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []) {
+export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = [], visiblePersonIds = []) {
   const candidates = [];
-  const arrowPoints = ancestorArrowIds
-    .map(id => ({ id, point: pointForId(id) }))
+  const arrowIds = new Set(ancestorArrowIds);
+  const obstacleIds = new Set([...visiblePersonIds, ...ancestorArrowIds,
+    ...familyGroups.flatMap(group => [...group.parents, ...group.children])]);
+  const arrowPoints = [...obstacleIds]
+    .map(id => ({ id, point: pointForId(id), hasArrow: arrowIds.has(id) }))
     .filter(entry => entry.point);
 
   familyGroups.forEach(group => {
@@ -300,7 +305,7 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
   };
   const planned=[];
   for(const route of candidates)planned.push(chooseRoute(route,planned));
-  if(planned.length>=8){
+  if(planned.length>=2){
     for(let pass=0;pass<2;pass++){
       let changed=false;
       for(let j=0;j<planned.length;j++){
@@ -331,19 +336,28 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
 // Unrelated controls and artwork must be clear of every segment, not
 // just the main rail. A route may enter its own child's ancestor control.
 function foreignArrowClearanceCost(route, arrowPoints) {
-  const own = new Set([...route.parents, ...route.children.map(entry => entry.id)]);
+  const ownParents = new Set(route.parents);
+  const ownChildren = new Set(route.children.map(entry => entry.id));
   let cost = 0;
   const segments = familyRouteParts(route);
-  for (const {id, point} of arrowPoints) {
-    if (own.has(id)) continue;
-    for (const {points: [[x1,y1],[x2,y2]]} of segments) {
+  for (const {id, point, hasArrow} of arrowPoints) {
+    for (const {key, points: [[x1,y1],[x2,y2]]} of segments) {
+      // Only the intended endpoint may enter its own plaque. In particular
+      // the trunk between two parents may not enter either nameplate.
+      if (ownParents.has(id) && (key === 'partners' || key.startsWith('partner:') ||
+          (route.parents.length === 1 && key === 'trunk'))) continue;
+      if (ownChildren.has(id) && key.startsWith('child:') &&
+          route.children[Number(key.split(':')[1])]?.id === id) continue;
+      const ownEndpoint = ownParents.has(id) || ownChildren.has(id);
+      const margin = ownEndpoint ? NAMEPLATE_HALF_CLEARANCE
+        : Math.max(NAMEPLATE_HALF_CLEARANCE, hasArrow ? ANCESTOR_ARROW_X_MARGIN : 0);
+      const ceiling = point.y + (hasArrow && !ownEndpoint ? ANCESTOR_ARROW_RAIL_CLEARANCE : ANCESTOR_ARROW_TOP + .10);
       const left = Math.min(x1,x2), right = Math.max(x1,x2);
       const bottom = Math.min(y1,y2), top = Math.max(y1,y2);
-      if (right < point.x - ANCESTOR_ARROW_X_MARGIN ||
-          left > point.x + ANCESTOR_ARROW_X_MARGIN ||
-          top < point.y - PLAQUE.height * .55 ||
-          bottom >= point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - FAMILY_ROUTE_EPSILON) continue;
-      cost += 280 + Math.max(0,point.y+ANCESTOR_ARROW_RAIL_CLEARANCE-bottom)*180;
+      if (right < point.x - margin || left > point.x + margin ||
+          top < point.y - PLAQUE.height * .60 ||
+          bottom >= ceiling - FAMILY_ROUTE_EPSILON) continue;
+      cost += 280 + Math.max(0,ceiling-bottom)*180;
     }
   }
   return cost;
@@ -352,9 +366,14 @@ function foreignArrowClearanceCost(route, arrowPoints) {
 // Real rendered rail intersections, including different origin families
 // with a shared parent, must count when selecting a household placement.
 export function renderedRouteLayoutScore(routes) {
-  return routes.reduce((sum, route) => sum
-    + (route.clearanceCost || 0) * 100
-    + Object.values(route.crossings || {}).flat().length, 0);
+  let score = 0;
+  for (let i=0; i<routes.length; i++) {
+    const route = routes[i];
+    score += (route.clearanceCost || 0) * 100;
+    score += Object.values(route.crossings || {}).flat().length * 52;
+    score += familyRouteConflictScore(route,route.railY,routes.slice(0,i));
+  }
+  return score;
 }
 
 export class GlobeScene {
@@ -845,6 +864,7 @@ export class GlobeScene {
         .map(points => ({
           sampled: this.sampleSurfacePolyline(points, camera, moving),
           color: RELATIONSHIP_COLORS[part.color],
+          dotted: part.key === 'rail' && route.children.length > 1,
           width,
         }))
         .filter(part => part.sampled.length);
@@ -865,13 +885,14 @@ export class GlobeScene {
       RELATIONSHIP_COLORS.halo,
       part.width + metrics.haloExtra,
       moving,
+      { dotted: part.dotted },
     ));
     sampledParts.forEach(part => this.strokeSampledSurfacePolyline(
       part.sampled,
       part.color,
       part.width,
       moving,
-      { shadow: true },
+      { shadow: true, dotted: part.dotted },
     ));
   }
 
@@ -974,7 +995,7 @@ export class GlobeScene {
     return sampled;
   }
 
-  strokeSampledSurfacePolyline(sampled, stroke, width, moving, { shadow = false } = {}) {
+  strokeSampledSurfacePolyline(sampled, stroke, width, moving, { shadow = false, dotted = false } = {}) {
     if (!sampled.length) return;
     const ctx = this.ctx;
     ctx.save();
@@ -982,6 +1003,7 @@ export class GlobeScene {
     ctx.lineJoin = 'round';
     ctx.strokeStyle = stroke;
     ctx.lineWidth = width;
+    if (dotted) ctx.setLineDash(SIBLING_DASH_PATTERN);
     if (shadow && !moving) {
       ctx.shadowColor = RELATIONSHIP_COLORS.shadow;
       ctx.shadowBlur = 2.2;
@@ -1407,7 +1429,7 @@ function familySourceCandidates(route) {
   if (route.parentPoints?.length < 2 || (route.children?.length <= 1 && !route.parentBarLane)) return [route.source.x];
   const midpoint = route.source.x;
   const halfSpan = Math.max(0, (route.parentMaxX - route.parentMinX) / 2);
-  const maxShift = Math.min(FAMILY_TRUNK_SHIFT_MAX, halfSpan * 0.72);
+  const maxShift = Math.min(FAMILY_TRUNK_SHIFT_MAX, Math.max(0, halfSpan - NAMEPLATE_HALF_CLEARANCE - .04));
   if (maxShift < 1e-6) return [midpoint];
 
   const childMean = average(route.children.map(entry => entry.point.x));

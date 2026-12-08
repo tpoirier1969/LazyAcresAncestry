@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -184,7 +184,7 @@ export class GlobeScene extends CoreGlobeScene {
             const routes = planFamilyRoutes(familyGroups, id => {
               const p = points.get(id);
               return p ? this.surfaceXY(tangentPoint(p.x, p.y, this.radius)) : null;
-            }, ancestorArrowIds);
+            }, ancestorArrowIds, [...this.visibleIds]);
             plans.set(points, routes);
             return renderedRouteLayoutScore(routes);
           },
@@ -197,7 +197,7 @@ export class GlobeScene extends CoreGlobeScene {
         const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId, this.siblingBridgeLinks, scoring);
         if (people.length <= 350 && candidate !== proposed) {
           const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
-          const routesFor = positions => planFamilyRoutes(familyGroups, id=>this.surfaceXY(positions.get(id)), ancestorArrowIds);
+          const routesFor = positions => planFamilyRoutes(familyGroups, id=>this.surfaceXY(positions.get(id)), ancestorArrowIds, [...this.visibleIds]);
           const crossings = renderedRouteLayoutScore;
           const originalRoutes = selectedRoutes || routesFor(proposed);
           const candidateRoutes = routesFor(candidate);
@@ -264,11 +264,22 @@ export class GlobeScene extends CoreGlobeScene {
     if (!this.relationshipPath) {
       const planar = new Map(people.map(({id}) => [id, this.surfaceXY(this.branchLayout.get(id))]).filter(([,point])=>point));
       const explicit = [...(this.siblingChoices || new Map())].filter(([,open])=>open).map(([id])=>id).reverse();
-      const ordered = enforceOutwardSiblingOrder(planar, relationships, this.fullRelationships,
-        [siblingAnchorId, ...explicit, this.activeFamilySide, this.viewTargetId]);
+      const priorities = [siblingAnchorId, ...explicit, this.activeFamilySide, this.viewTargetId];
+      const normalize = points => enforceOutwardSiblingOrder(points, relationships, this.fullRelationships, priorities);
+      let ordered = normalize(planar);
+      // The outward rule can move a previously optimized family across
+      // another corridor. Optimize the FINAL positions, with outward order
+      // applied to every trial, so the two layout rules work together.
+      if (people.length <= 80 && (reflow || visibleChanged || topologyChanged)) {
+        const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
+        const score = points => renderedRouteLayoutScore(planFamilyRoutes(familyGroups,
+          id => points.get(id), ancestorArrowIds, [...this.visibleIds]));
+        ordered = improveRoutedHouseholdOrder(ordered, relationships, score,
+          siblingAnchorId || ancestorAnchorId || this.viewTargetId, 64, normalize);
+      }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);
-        if (Math.abs(point.x-previous.x)<1e-7) continue;
+        if (Math.abs(point.x-previous.x)<1e-7 && Math.abs(point.y-previous.y)<1e-7) continue;
         this.branchLayout.set(id,tangentPoint(point.x,point.y,this.radius));
         selectedRoutes=null;
       }
@@ -329,6 +340,7 @@ export class GlobeScene extends CoreGlobeScene {
         familyGroups,
         positions: [...this.positions.entries()],
         ancestorArrowIds,
+        visiblePersonIds: [...this.visibleIds],
         radius: this.radius,
       });
       return;
@@ -338,6 +350,7 @@ export class GlobeScene extends CoreGlobeScene {
       familyGroups,
       id => this.surfaceXY(this.positions.get(id)),
       ancestorArrowIds,
+      [...this.visibleIds],
     );
     if (token !== this.relationshipPlanToken) return;
     this.relationshipPlan = { ...basePlan, familyRoutes, ready: true };
@@ -477,12 +490,13 @@ export class GlobeScene extends CoreGlobeScene {
     // descent lines and never creates a genealogical edge.
     const ctx=this.ctx;
     ctx.save();
-    ctx.setLineDash([5,4]);
+    ctx.setLineDash([4,4]);
     for(const {from,to} of this.siblingBridgeLinks){
       const a=this.surfaceXY(this.positions.get(from)), b=this.surfaceXY(this.positions.get(to));
       if(!a||!b)continue;
       const railY=Math.max(a.y,b.y)+1.65;
-      this.drawSurfacePolyline([[a.x,a.y],[a.x,railY],[b.x,railY],[b.x,b.y]],camera,'rgba(97,92,69,.9)',1.9,1.15);
+      const metrics = relationshipLineMetrics(camera.centerZ - this.radius);
+      this.drawSurfacePolyline([[a.x,a.y],[a.x,railY],[b.x,railY],[b.x,b.y]],camera,RELATIONSHIP_COLORS.rail,metrics.primary,metrics.haloExtra);
     }
     ctx.restore();
   }

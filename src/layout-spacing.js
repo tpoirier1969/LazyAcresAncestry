@@ -1142,7 +1142,7 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
 // Try adjacent whole-household exchanges and spouse orientation reversals
 // against the actual routed lines. Shared-parent half-sibling families
 // cannot be evaluated accurately by a simple parent-child inversion count.
-export function improveRoutedHouseholdOrder(input, relationships, score, anchorId, budget = 48) {
+export function improveRoutedHouseholdOrder(input, relationships, score, anchorId, budget = 48, normalize = points => points) {
   const rows = new Map(), spouses = buildSpouseAdjacency(relationships);
   for (const [id,p] of input) {
     const key=rowKey(p.y);
@@ -1157,6 +1157,7 @@ export function improveRoutedHouseholdOrder(input, relationships, score, anchorI
   function consider(candidate) {
     if(attempts>=budget)return false;
     attempts++;
+    candidate = normalize(candidate);
     if(anchorX!==undefined){
       const shift=anchorX-candidate.get(anchorId).x;
       for(const p of candidate.values())p.x+=shift;
@@ -1184,13 +1185,22 @@ export function improveRoutedHouseholdOrder(input, relationships, score, anchorI
       const bounds=u=>[Math.min(...u.map(id=>best.get(id).x)),Math.max(...u.map(id=>best.get(id).x))];
       units.sort((a,b)=>bounds(a)[0]-bounds(b)[0]);
       for(let i=0;i<units.length-1&&attempts<budget&&bestScore>0;i++){
-        const a=units[i],b=units[i+1],[al,ar]=bounds(a),[bl,br]=bounds(b);
-        if(ar>=bl)continue;
-        const candidate=copy();
-        // Preserve the outer bounds, internal gaps and couple adjacency.
-        for(const id of b)candidate.get(id).x+=al-bl;
-        for(const id of a)candidate.get(id).x+=br-ar;
-        if(consider(candidate)){changed=true;units[i]=b;units[i+1]=a;}
+        for(let j=i+1;j<units.length&&attempts<budget&&bestScore>0;j++){
+          const a=units[i],b=units[j],[al,ar]=bounds(a),[bl,br]=bounds(b);
+          if(ar>=bl)continue;
+          // Exchange two complete households, shifting intervening units
+          // by the width difference rather than overlapping their plaques.
+          const candidate=copy();
+          for(const id of b)candidate.get(id).x+=al-bl;
+          for(const id of a)candidate.get(id).x+=br-ar;
+          const delta=(br-bl)-(ar-al);
+          for(let k=i+1;k<j;k++)for(const id of units[k])candidate.get(id).x+=delta;
+          if(consider(candidate)){
+            changed=true;
+            units.sort((a,b)=>bounds(a)[0]-bounds(b)[0]);
+            break;
+          }
+        }
       }
       for(const u of units){
         if(attempts>=budget||bestScore===0)break;

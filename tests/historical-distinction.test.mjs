@@ -6,6 +6,22 @@ assert.ok(recordedRoyalTitle(individual('1 NAME Charlemagne /Carolingian/ Empero
 assert.ok(recordedRoyalTitle(individual('1 NAME Eleanor /Ramnulfids/ Duchess of Aquitaine, queen of England, Queen of France')));
 assert.equal(recordedRoyalTitle(individual('1 NAME Jane /Prince/')),null);
 assert.equal(recordedRoyalTitle(individual('1 NAME Anne /Roy/ fille du roi')),null);
+for(const [id,name,arrivalYear,rosterEntry] of [
+  ['I48574661187','Anne /Roy/',1670,881],
+]){
+  const person={id,living:false};
+  const input=individual('1 NAME '+name+' fille du roi');
+  attachHistoricalDistinctions(person,input);
+  assert.deepEqual(person.filleDuRoi,{arrivalYear,rosterEntry,source:'https://www.histoirefillesroy.ca/wp-content/uploads/2023/01/2023-01-15-mise-a-jour-recension.pdf'});
+  assert.equal(person.royalTitle,undefined);
+  const namesake={id:'different-'+id,living:false};
+  attachHistoricalDistinctions(namesake,input);
+  assert.equal(namesake.filleDuRoi,undefined);
+  for(const protectedPerson of [{id,living:true},{id,privateRelative:true}]){
+    attachHistoricalDistinctions(protectedPerson,input);
+    assert.equal(protectedPerson.filleDuRoi,undefined);
+  }
+}
 assert.equal(recordedRoyalTitle(individual('1 NAME Abraham /Dugas/ Gunsmith for King Louis XIII')),null);
 const p={id:'I350039331543'};
 attachHistoricalDistinctions(p,individual('1 NAME Charlemagne /Carolingian/ Emperor'));

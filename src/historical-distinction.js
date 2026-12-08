@@ -75,6 +75,7 @@ const FILLES_DU_ROI = Object.freeze({
   I352251012733: [1667, 235], // Françoise Conflans and Charles Rancin
   I350025262566: [1671, 100], // Renée Biret/Birette and Pierre Balan dit Lacombe (entries 100–102)
   I48574664157: [1670, 380], // Anne Galet/Gallet and Sylvain Veau
+  I48574661187: [1670, 881], // Anne Roy and Nicolas Bouchard, 30 September 1670
 });
 // The original claim remains in the archive. Origo Gentis Langobardorum
 // §§1–2 names Gambara as the chiefs' mother and calls Agilmund the first

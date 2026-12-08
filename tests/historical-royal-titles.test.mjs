@@ -46,6 +46,7 @@ const fillesDuRoi = [
   ['I350122432013', 'F1772', 1670, 333], ['I350025058931', 'F1918', 1668, 131],
   ['I350187306520', 'F2003', 1670, 592], ['I352251012733', 'F942', 1667, 235],
   ['I350025262566', 'F2233', 1671, 100], ['I48574664157', 'F559', 1670, 380],
+  ['I48574661187', 'F1417', 1670, 881],
 ];
 assert.equal(tree.people.filter(person => person.filleDuRoi).length, fillesDuRoi.length);
 for (const [id, family, arrivalYear, rosterEntry] of fillesDuRoi) {

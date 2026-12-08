@@ -1744,7 +1744,7 @@ for (const [id, birth, baptism, scan] of laterRantaChildren) {
   assert.ok(record.includes('1 BURI\n2 DATE 6 JUN 1837\n2 PLAC Merijärvi, Finland'));
   assert.ok(record.includes('/182.htm'));
   assert.ok(record.includes(' SOUR @S_LAA_MERIJARVI_1832_1838_RANTA_EILOLA_P19@'));
- } else assert.ok(!record.includes('1 DEAT'));
+ } else if (id!=='I_LAA_THOMAS_THOMASSON_RANTA_18350413') assert.ok(!record.includes('1 DEAT'));
 }
 
 for (const [personId, date] of [['I_LAA_LARS_RANTA_EILOLA_17861011', '12 OCT 1786'], ['I_LAA_THOMAS_RANTA_EILOLA_17960128', '31 JAN 1796']]) {
@@ -1752,3 +1752,15 @@ for (const [personId, date] of [['I_LAA_LARS_RANTA_EILOLA_17861011', '12 OCT 178
  assert.ok(record.includes('1 CHR\n2 DATE '+date));
  assert.ok(record.includes('1 FAMC @F_LAA_HENRIK_RANTA_EILOLA@'));
 }
+
+// Separate death and burial columns for the Ranta-Eilola mother and son.
+for (const [id, death, burial, scan] of [["I_LAA_THOMAS_THOMASSON_RANTA_18350413","18 SEP 1849","30 SEP 1849",93],["I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA","24 OCT 1863","1 NOV 1863",101]]) {
+ const person = after.individuals.get(id);
+ const record = person.rawLines.join('\n');
+ assert.equal(person.death.date, death);
+ assert.ok(record.includes('1 BURI\n2 DATE '+burial+'\n2 PLAC Merijärvi, Finland'));
+ assert.ok(record.includes(' SOUR @S_LAA_MERIJARVI_VITAL_1841_1867@'));
+ assert.ok(record.includes('/'+scan+'.htm'));
+}
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I_LAA_THOMAS_THOMASSON_RANTA_18350413')), 'F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA');
+assert.ok(after.individuals.get('I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA').fams.includes('F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA'));

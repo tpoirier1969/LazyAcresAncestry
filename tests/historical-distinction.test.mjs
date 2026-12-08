@@ -36,6 +36,9 @@ for (const [id, work] of [
   ['I350146034694', /effigy.*Library of Congress/],
   ['I352548097066', /Retrospective.*Becket Leaves/],
   ['I352548097868', /Matthew Paris.*retrospective/],
+  ['I352545065634', /Cologne Kings’ Chronicle.*KBR MS 467/],
+  ['I352548638654', /Henry I with Reading Abbey.*Royal MS 14 C VII/],
+  ['I352548638795', /1851 retrospective illustration of Matilda of Scotland/],
 ]) {
   const asset = HISTORICAL_PORTRAITS[id];
   assert.match(asset.description, work);

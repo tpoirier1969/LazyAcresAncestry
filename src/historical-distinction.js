@@ -29,7 +29,10 @@ export const HISTORICAL_PORTRAITS = {
   I350057371036:louisVIII,
   I352548097066:portrait('Henry the Young King.jpg','7/72','Retrospective manuscript illustration from the Becket Leaves, British Library Loan MS 88'),
   I352548097868:portrait('John of England (John Lackland).jpg','0/0c','Matthew Paris, 13th-century retrospective portrait, British Library Royal MS 14 C VII, folio 9'),
-  I352548097355:portrait('Richard Leon.jpg','c/c6','Anonymous manuscript image, circa 1255')
+  I352548097355:portrait('Richard Leon.jpg','c/c6','Anonymous manuscript image, circa 1255'),
+  I352545065634:portrait('Konrad III Miniatur 13 Jahrhundert (cropped).jpg','0/00','Retrospective miniature from the Cologne Kings’ Chronicle, circa 1240 (KBR MS 467), cropped'),
+  I352548638654:portrait('BL MS Royal 14 C VII f.8v (Henry I).jpg','8/84','Retrospective 13th-century miniature of Henry I with Reading Abbey, Matthew Paris (British Library, Royal MS 14 C VII, fol. 8v)'),
+  I352548638795:portrait('Edith Matilda of Scots.JPG','5/5c','1851 retrospective illustration of Matilda of Scotland, published in Mary Howitt’s Biographical Sketches of the Queens of Great Britain')
 };
 // Explicit evidence only. Do not infer ethnicity from names, appearance, or
 // a speculative link. A future documented fraction is entered with provenance.

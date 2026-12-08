@@ -14,12 +14,15 @@ import {
   idsAfterAncestorFolds,
   siblingBranchView,
   connectedBranchView,
+  drawableComponentIds,
   visibleIdsForExpandedFamilies,
 } from './tree-view.js';
 import {
   GlobeScene as CoreGlobeScene,
   buildRelationshipGroups,
   planFamilyRoutes,
+  RELATIONSHIP_COLORS,
+  relationshipLineMetrics,
 } from './scene-core.js';
 
 const ROUTE_WORKER_THRESHOLD = 450;
@@ -114,6 +117,17 @@ export class GlobeScene extends CoreGlobeScene {
   }
 
   setVisibleFamily(people, relationships = [], restoreLayout = false, ancestorAnchorId = null, siblingAnchorId = null) {
+    // The rendering boundary enforces one connected component, even if a
+    // caller supplies detached households or switches layouts directly.
+    const anchor = this.relationshipPath
+      ? this.relationshipPath.path[Math.floor(this.relationshipPath.path.length / 2)]
+      : this.viewTargetId;
+    const connected = drawableComponentIds(people.map(person => person.id), relationships,
+      this.siblingBridgeLinks || [], anchor);
+    people = people.filter(person => connected.has(person.id));
+    relationships = relationships.filter(link => connected.has(link.from) && connected.has(link.to));
+    this.siblingBridgeLinks = (this.siblingBridgeLinks || []).filter(link => connected.has(link.from) && connected.has(link.to));
+    this.lateralLayoutLinks = this.siblingBridgeLinks;
     this.clearHover();
     this.routeWorker?.terminate();
     this.routeWorker = null;
@@ -439,7 +453,11 @@ export class GlobeScene extends CoreGlobeScene {
 
   drawRelationships(camera) {
     super.drawRelationships(camera);
-    if (!this.experimentalBranchLayout || this.relationshipPath || !this.siblingBridgeLinks?.length) return;
+    // A worker may still be planning routes, or a legacy family record may
+    // contain a parent edge not covered by a grouped route. Draw real edges
+    // as a fallback rather than showing cards without their connectors.
+    this.drawUnroutedRelationships(camera);
+    if (this.relationshipPath || !this.siblingBridgeLinks?.length) return;
     // The dashed bracket denotes shared parentage when the parent plaques
     // are folded. It is intentionally distinct from the solid marriage and
     // descent lines and never creates a genealogical edge.
@@ -453,6 +471,39 @@ export class GlobeScene extends CoreGlobeScene {
       this.drawSurfacePolyline([[a.x,a.y],[a.x,railY],[b.x,railY],[b.x,b.y]],camera,'rgba(97,92,69,.9)',1.9,1.15);
     }
     ctx.restore();
+  }
+
+  drawUnroutedRelationships(camera) {
+    const plan = this.relationshipPlan;
+    const parentEdges = new Set(), routedCouples = new Set();
+    for (const route of plan.familyRoutes || []) {
+      for (const parent of route.parents) {
+        for (const child of route.children) parentEdges.add(parent + '>' + child.id);
+      }
+      for (let i = 0; i < route.parents.length; i++) {
+        for (let j = i + 1; j < route.parents.length; j++) {
+          routedCouples.add(pairKey(route.parents[i], route.parents[j]));
+        }
+      }
+    }
+    for (const [a, b] of plan.spousePairs || []) {
+      const key = pairKey(a, b);
+      if (plan.familyPairKeys.has(key) && !routedCouples.has(key)) this.drawCoupleBar(a, b, camera);
+    }
+    const metrics = relationshipLineMetrics(camera.centerZ - this.radius);
+    const drawn = new Set();
+    for (const link of this.relationships) {
+      if (link.type !== 'parent') continue;
+      const key = link.from + '>' + link.to;
+      if (parentEdges.has(key) || drawn.has(key)) continue;
+      const a = this.surfaceXY(this.positions.get(link.from));
+      const b = this.surfaceXY(this.positions.get(link.to));
+      if (!a || !b) continue;
+      drawn.add(key);
+      const y = (a.y + b.y) / 2;
+      this.drawSurfacePolyline([[a.x,a.y],[a.x,y],[b.x,y],[b.x,b.y]],
+        camera, RELATIONSHIP_COLORS.descent, metrics.primary, metrics.haloExtra);
+    }
   }
 
   drawPeople(camera) {
@@ -887,6 +938,12 @@ export class GlobeScene extends CoreGlobeScene {
       actualIds = connected.visible;
       this.siblingBridgeLinks = connected.lateralLinks;
     }
+    const drawAnchor = this.relationshipPath
+      ? this.relationshipPath.path[Math.floor(this.relationshipPath.path.length / 2)]
+      : this.viewTargetId;
+    const drawableRelationships = this.fullRelationships.filter(link => !closedAncestorLink(link, effectiveFolds));
+    actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
+    this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
     this.siblingBranchFamilies = siblings.controls.filter(control=>actualIds.has(control.personId));
     this.lateralLayoutLinks = this.relationshipPath ? [] : this.siblingBridgeLinks;
     this.lateralSiblingIds = siblings.idsByPerson;

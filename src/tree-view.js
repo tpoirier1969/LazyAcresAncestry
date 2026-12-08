@@ -476,3 +476,29 @@ export function connectedBranchView(visibleIds, relationships, closedIds, target
   const root=find(targetId),visible=new Set([...ids].filter(id=>find(id)===root));
   return {visible,lateralLinks:lateralLinks.filter(l=>visible.has(l.from)&&visible.has(l.to))};
 }
+
+// Last-line invariant for every layout and relationship-path view. Only edges
+// that the renderer is able to draw may connect a plaque to the focal tree.
+export function drawableComponentIds(ids, relationships, bridges, anchorId) {
+  const known = new Set(ids);
+  if (!known.size) return known;
+  const anchor = known.has(anchorId) ? anchorId : known.values().next().value;
+  const adjacency = new Map([...known].map(id => [id, new Set()]));
+  const join = (from, to) => {
+    if (!known.has(from) || !known.has(to) || from === to) return;
+    adjacency.get(from).add(to);
+    adjacency.get(to).add(from);
+  };
+  for (const link of relationships) {
+    if (link.type === 'parent' || link.type === 'spouse') join(link.from, link.to);
+  }
+  for (const link of bridges) join(link.from, link.to);
+  const visible = new Set([anchor]), queue = [anchor];
+  for (let i = 0; i < queue.length; i++) {
+    for (const id of adjacency.get(queue[i])) if (!visible.has(id)) {
+      visible.add(id);
+      queue.push(id);
+    }
+  }
+  return visible;
+}

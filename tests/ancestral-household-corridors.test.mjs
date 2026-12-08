@@ -26,6 +26,9 @@ function makeScene(target) {
   const scene = Object.assign(Object.create(GlobeScene.prototype), {
     relationshipPlanToken: 0,
     expandedFamilyIds: new Set(), closedAncestorIds: new Set(), revealedParentIds: new Set(),
+    openedAncestorIds: new Set(), siblingChoices: new Map(),
+    visitedFamilySides: new Set(), activeFamilySide: null,
+    visibleIds: new Set(), packedBranchIds: new Set(),
     captureBranchViewport: () => null, clearHover() {}, requestDraw() {},
   });
   scene.setFamily(family.people, family.relationships, target);

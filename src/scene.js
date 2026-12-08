@@ -1112,6 +1112,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.expandedFamilyIds,
       this.fullPeople,
       this.fullRelationships,
+      visibleRelationships,
     );
     if (this.relationshipPath) {
       this.parentBranchFamilies = [];

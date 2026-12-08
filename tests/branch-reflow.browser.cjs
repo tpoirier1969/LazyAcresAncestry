@@ -25,6 +25,17 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       await page.goto(entry.href);
       await page.locator('#personPanel.open #personCloseInner').click();
 
+      const sharedControls = await page.evaluate(() => {
+        const s = window.testScene;
+        const parents = s.relationships.filter(r => r.type==='parent' && r.to===s.homeId);
+        const familyIds = new Set(parents.map(r=>r.familyId));
+        return {parents:parents.length,
+          duplicate:s.branchFamilies.some(c=>c.action==='expand'&&familyIds.has(c.familyId)),
+          sibling:s.siblingBranchFamilies.some(c=>c.personId===s.homeId&&c.actionableIds.length)};
+      });
+      assert.deepEqual(sharedControls,{parents:2,duplicate:false,sibling:true},
+        'an already-shown child uses the sibling control, not a duplicate down arrow on its parents');
+
       const choices = await page.evaluate(async () => {
         const s = window.testScene;
         const { idsAfterAncestorFolds } = await import('./src/tree-view.js');

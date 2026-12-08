@@ -145,12 +145,13 @@ export function descendantControlPosition(family, parentHits, spouseHits, slot =
   return { x, y: arrowY + (partnerArrow ? 2*radius+5 : 0), radius, side, partnerArrow, arrowY };
 }
 
-export function branchControlFamilies(visibleIds, expandedFamilyIds, people = [], relationships = []) {
+export function branchControlFamilies(visibleIds, expandedFamilyIds, people = [], relationships = [], displayedRelationships = relationships) {
   const knownIds = new Set(people.map(person => person.id));
   const visible = visibleIds instanceof Set ? visibleIds : new Set(visibleIds || []);
   const expanded = expandedFamilyIds instanceof Set ? expandedFamilyIds : new Set(expandedFamilyIds || []);
   const families = familyExpansionGroups(knownIds, relationships);
   const controls = [];
+  const shownChildGroups = familyExpansionGroups(knownIds, displayedRelationships);
 
   for (const family of families.values()) {
     const visibleParents = family.parentIds.filter(id => visible.has(id));
@@ -159,6 +160,10 @@ export function branchControlFamilies(visibleIds, expandedFamilyIds, people = []
       controls.push({ ...family, visibleParentIds: visibleParents, action: 'collapse' });
       continue;
     }
+    // Once a child is actually shown under this couple, its own sibling
+    // arrow reveals the rest. Keep outward controls for other households.
+    const displayedChild = shownChildGroups.get(family.familyId)?.childIds.some(id => visible.has(id));
+    if (visibleParents.length >= 2 && displayedChild) continue;
     if (family.childIds.some(id => !visible.has(id))) {
       controls.push({ ...family, visibleParentIds: visibleParents, action: 'expand' });
     }

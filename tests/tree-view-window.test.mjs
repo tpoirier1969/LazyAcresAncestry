@@ -115,6 +115,17 @@ assert.equal(initialControls.some(control => control.familyId === 'FB' && contro
 assert.equal(initialControls.some(control => control.familyId === 'FA'), false,
   'a family whose immediate child is already visible should not show a redundant expansion arrow');
 
+const extraChildLinks = [
+  ...relationships, ...['A','SA'].map(from => ({type:'parent',from,to:'X',familyId:'FA'})),
+];
+assert.equal(branchControlFamilies(base,new Set(),people,extraChildLinks).some(c=>c.familyId==='FA'),false,
+  'when one child is drawn but another is not, the child’s siblings arrow replaces the parents’ down arrow');
+assert.equal(branchControlFamilies(new Set(['A','B']),new Set(),people,extraChildLinks).some(c=>c.familyId==='FA'&&c.action==='expand'),true,
+  'a different or hidden partner’s outward control still works');
+assert.equal(branchControlFamilies(base,new Set(),people,extraChildLinks,
+  extraChildLinks.filter(edge=>edge.type!=='parent'||edge.to!=='B')).some(c=>c.familyId==='FA'&&c.action==='expand'),true,
+  'show the family arrow when a visible child is not drawn under that family');
+
 const oneLayer = visibleIdsForExpandedFamilies(base, new Set(['FB']), people, relationships);
 assert.equal(oneLayer.has('C'), true, 'expanding a family boundary reveals its immediate child generation');
 assert.equal(oneLayer.has('SC'), true, 'the newly revealed child keeps its spouse visible as a family unit');

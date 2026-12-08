@@ -69,7 +69,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert.ok(result.red.gold > 10 && result.blue.gold > 10,
       'the gilded crown must retain its gold coloring on a speculative plaque');
     const badges = await page.evaluate(async () => {
-      const { plaqueArtworkGeometry, plaqueTexture, shieldInsetGeometry } = await import('/src/plaque.js');
+      const { plaqueArtworkGeometry, plaqueTexture, shieldInsetGeometry, traceMilitaryShield } = await import('/src/plaque.js');
       const size = 520;
       const geometry = plaqueArtworkGeometry(size);
       const sampleHeight = geometry.height + Math.ceil(size*.45);
@@ -93,6 +93,12 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const [r,g,b,alpha] = shipImage.slice(hullAt,hullAt+4);
       const warmWood = alpha===255 && r>150 && r-g>15 && g-b>20;
       const inset = shieldInsetGeometry(size);
+      const shieldPath = document.createElement('canvas').getContext('2d');
+      traceMilitaryShield(shieldPath, size, geometry.height);
+      const bottomY = inset.y + inset.scale * (geometry.barTop + geometry.baseHeight * .31);
+      const plateInside = [0.052,0.948].every(x =>
+        shieldPath.isPointInPath(inset.x + inset.scale * size * x, bottomY - 2));
+      const relativeRoom = .80 / inset.scale;
       // The blue field must surround the actual composition on every side,
       // including above the portrait and below the centered nameplate.
       const blue = (x,y) => {
@@ -100,7 +106,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         const [r,g,b,a] = shieldBaseline.slice(i,i+4);
         return a===255 && r<g && g<b;
       };
-      const crestPixel = (Math.round(size*.057)*size+Math.round(size*.70))*4;
+      const crestPixel = (Math.round(size*.068)*size+Math.round(size*.439))*4;
       const [cr,cg,cb,ca] = shieldBaseline.slice(crestPixel,crestPixel+4);
       const crest = ca>230 && cr>cg && cg>cb;
       const surrounds = [
@@ -129,10 +135,12 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, surrounds, warmWood, crest };
+      return { bounds, surrounds, warmWood, crest, plateInside, relativeRoom };
     });
     const { noble, crown, mitre, shield, ship, feather } = badges.bounds;
-    assert(badges.crest, 'Cast-bronze crest is visible above the shield');
+    assert(badges.crest, 'Hooked gold beak visibly contrasts with the blue head');
+    assert(badges.plateInside, 'Both lower plate corners sit inside the curved shield');
+    assert(badges.relativeRoom >= 1.09 && badges.relativeRoom <= 1.11, 'Give the field about 10% more room relative to the insets');
     assert.deepEqual(badges.surrounds,[true,true,true,true],
       'the visible shield field surrounds the whole portrait and nameplate');
     assert(noble.x1-noble.x0 > noble.size*.47 && noble.y1-noble.y0 > noble.size*.43,

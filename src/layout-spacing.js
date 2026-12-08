@@ -984,7 +984,7 @@ export function revealedSiblingSlots(anchorId, missing, siblingIds, relationship
 // Experimental branch-first layout. Keep the established generation assignment,
 // but re-pack visible households as units rather than fitting each new plaque
 // into a previously occupied slot. Barycentric sweeps alternate directions.
-export function layoutExpandedBranches(positions, people, relationships, radius, targetId) {
+export function layoutExpandedBranches(positions, people, relationships, radius, targetId, lateralLinks = []) {
   if (!positions?.size) return positions;
   const seed = new Map([...positions].map(([id, unit]) => [id, surfaceXY(unit, radius)]).filter(([,p]) => p));
   const points = new Map([...seed].map(([id,p]) => [id,{...p}]));
@@ -998,6 +998,22 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
   }
   const spouses=buildSpouseAdjacency(relationships);
   const origins=buildOriginFamilyMap(relationships);
+  const siblingAdj=new Map();
+  for(const {from,to} of lateralLinks){
+    if(!points.has(from)||!points.has(to))continue;
+    for(const [a,b] of [[from,to],[to,from]]){
+      if(!siblingAdj.has(a))siblingAdj.set(a,[]);
+      siblingAdj.get(a).push(b);neighbors.get(a).push(b);
+    }
+  }
+  const siblingKeys=new Map();
+  for(const id of [...siblingAdj.keys()].sort()){
+    if(siblingKeys.has(id))continue;
+    const stack=[id];siblingKeys.set(id,'siblings:'+id);
+    while(stack.length){for(const next of siblingAdj.get(stack.pop())||[]){
+      if(!siblingKeys.has(next)){siblingKeys.set(next,'siblings:'+id);stack.push(next);}
+    }}
+  }
   const edges=[];
   for(const link of relationships){
     if(link.type!=='parent'||!points.has(link.from)||!points.has(link.to)) continue;
@@ -1021,8 +1037,8 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
         }
       }
       members.sort((a,b)=>seed.get(a).x-seed.get(b).x||String(a).localeCompare(String(b)));
-      const anchor=[...members].sort((a,b)=>lineagePriority(byId.get(a))-lineagePriority(byId.get(b))||Number(!origins.has(a))-Number(!origins.has(b))||String(a).localeCompare(String(b)))[0];
-      units.push({members,key:origins.get(anchor)||'unit:'+anchor});
+      const anchor=[...members].sort((a,b)=>Number(!siblingKeys.has(a))-Number(!siblingKeys.has(b))||lineagePriority(byId.get(a))-lineagePriority(byId.get(b))||Number(!origins.has(a))-Number(!origins.has(b))||String(a).localeCompare(String(b)))[0];
+      units.push({members,key:siblingKeys.get(anchor)||origins.get(anchor)||'unit:'+anchor});
     }
     const groups=new Map();
     for(const u of units){

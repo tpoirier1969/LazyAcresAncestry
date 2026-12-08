@@ -76,7 +76,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const shield = { militaryRole:'Army veteran' };
       const ship = { atlanticSettlement:true };
       const fille = { filleDuRoi:{arrivalYear:1670,rosterEntry:472} };
-      const feather = { documentedIndigenousAncestry:{fraction:.25} };
+      const feather = { indigenousIdentity:{kind:'self-identified'} };
       const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
         .getImageData(0, 0, size, geometry.height).data;
       const baseline = read({});

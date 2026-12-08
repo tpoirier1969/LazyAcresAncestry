@@ -291,7 +291,7 @@ function showPerson(person) {
     <div class="panel-kicker">FOCUSED PERSON</div>
     <div class="person-heading">
       ${renderProfileImage(person)}
-      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div>${person.royalTitle ? '<p>Recorded royal title: '+escapeHtml(person.royalTitle)+'</p>' : ''}${person.nobleTitle && !person.royalTitle ? '<p>Recorded noble rank or knighthood: '+escapeHtml(person.nobleTitle)+'</p>' : ''}${person.clergyRole ? '<p>Recorded clergy role: '+escapeHtml(person.clergyRole)+'</p>' : ''}${person.militaryRole ? '<p>Recorded military service: '+escapeHtml(person.militaryRole)+'</p>' : ''}${person.documentedIndigenousAncestry ? '<p>Documented Indigenous ancestry: '+Math.round(person.documentedIndigenousAncestry.fraction*100)+'%</p>' : ''}${person.historicalPortrait && person.photo === person.historicalPortrait.url ? '<p><a href="'+escapeHtml(person.historicalPortrait.source)+'" target="_blank" rel="noopener noreferrer">Historical portrait source</a> · '+escapeHtml(person.historicalPortrait.description)+'</p>' : ''}${person.ancestryResearch ? '<p><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong></p><p>'+escapeHtml(person.ancestryResearch.note)+'</p>' : ''}</div>
+      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div>${person.royalTitle ? '<p>Recorded royal title: '+escapeHtml(person.royalTitle)+'</p>' : ''}${person.nobleTitle && !person.royalTitle ? '<p>Recorded noble rank or knighthood: '+escapeHtml(person.nobleTitle)+'</p>' : ''}${person.clergyRole ? '<p>Recorded clergy role: '+escapeHtml(person.clergyRole)+'</p>' : ''}${person.militaryRole ? '<p>Recorded military service: '+escapeHtml(person.militaryRole)+'</p>' : ''}${person.historicalPortrait && person.photo === person.historicalPortrait.url ? '<p><a href="'+escapeHtml(person.historicalPortrait.source)+'" target="_blank" rel="noopener noreferrer">Historical portrait source</a> · '+escapeHtml(person.historicalPortrait.description)+'</p>' : ''}${person.ancestryResearch ? '<p><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong></p><p>'+escapeHtml(person.ancestryResearch.note)+'</p>' : ''}</div>
     </div>
     <div class="panel-actions">
       ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}
@@ -304,6 +304,7 @@ function showPerson(person) {
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>
       ${!person.living && !person.privateRelative ? (person.burials || []).map(event => `<div><dt>Burial</dt><dd>${[event.date, event.place].filter(Boolean).map(escapeHtml).join('<br>')}</dd></div>`).join('') : ''}
       ${person.atlanticSettlement ? `<div><dt>Europe to the Americas</dt><dd>${escapeHtml(person.atlanticSettlement.birthPlace)} → ${escapeHtml(person.atlanticSettlement.settlementPlace)}<br>${escapeHtml(person.atlanticSettlement.evidence)}</dd></div>` : ''}
+      ${person.indigenousIdentity ? `<div><dt>Indigenous identity</dt><dd>${person.indigenousIdentity.kind === 'self-identified' ? 'Self-identified' : 'Recorded in a historical source'}${person.indigenousIdentity.description ? `<br>${escapeHtml(person.indigenousIdentity.description)}` : ''}${person.indigenousIdentity.source ? `<br><a href="${escapeHtml(person.indigenousIdentity.source)}" target="_blank" rel="noopener noreferrer">${escapeHtml(person.indigenousIdentity.sourceTitle || 'Identity source')}</a>` : ''}</dd></div>` : ''}
       ${person.filleDuRoi ? `<div><dt>Fille du roi</dt><dd>Arrived in New France in ${person.filleDuRoi.arrivalYear}<br><a href="${escapeHtml(person.filleDuRoi.source)}" target="_blank" rel="noopener noreferrer">Société d’histoire des Filles du Roy, entry ${person.filleDuRoi.rosterEntry}</a></dd></div>` : ''}
       <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
@@ -530,7 +531,7 @@ function showPeopleIndex() {
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>
       <label>Relation distance<select id="filterDistance"><option value="all">Any distance</option><option value="0">Home person</option><option value="1">1 step</option><option value="2">2 steps</option><option value="3">3 steps</option><option value="4+">4+ steps</option></select></label>
-      <label>Distinction<select id="filterDistinction"><option value="all">All distinctions</option><option value="royalty">Royalty</option><option value="nobility">Nobility and knighthood</option><option value="military">Military service</option><option value="clergy">Clergy</option><option value="indigenous">Documented Indigenous ancestry</option><option value="settlement">Europe to the Americas</option><option value="filles-du-roi">Filles du Roi</option></select></label>
+      <label>Distinction<select id="filterDistinction"><option value="all">All distinctions</option><option value="royalty">Royalty</option><option value="nobility">Nobility and knighthood</option><option value="military">Military service</option><option value="clergy">Clergy</option><option value="indigenous">Indigenous identity</option><option value="settlement">Europe to the Americas</option><option value="filles-du-roi">Filles du Roi</option></select></label>
       <label>Name<input id="filterName" type="search" autocomplete="off" placeholder="Filter names"></label>
     </div>
     <div class="people-count" id="peopleCount"></div>
@@ -574,7 +575,7 @@ function renderPeopleList() {
     nobility: person => !person.royalTitle && Boolean(person.nobleTitle),
     military: person => Boolean(person.militaryRole),
     clergy: person => Boolean(person.clergyRole),
-    indigenous: person => person.documentedIndigenousAncestry?.fraction >= .25,
+    indigenous: person => Boolean(person.indigenousIdentity),
     settlement: person => Boolean(person.atlanticSettlement),
     'filles-du-roi': person => Boolean(person.filleDuRoi),
   }[distinction];

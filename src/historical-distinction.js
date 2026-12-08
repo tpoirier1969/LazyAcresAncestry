@@ -42,9 +42,17 @@ export const HISTORICAL_PORTRAITS = {
   I352548638654:portrait('BL MS Royal 14 C VII f.8v (Henry I).jpg','8/84','Retrospective 13th-century miniature of Henry I with Reading Abbey, Matthew Paris (British Library, Royal MS 14 C VII, fol. 8v)'),
   I352548638795:portrait('Edith Matilda of Scots.JPG','5/5c','1851 retrospective illustration of Matilda of Scotland, published in Mary Howitt’s Biographical Sketches of the Queens of Great Britain')
 };
-// Explicit evidence only. Do not infer ethnicity from names, appearance, or
-// a speculative link. A future documented fraction is entered with provenance.
-export const DOCUMENTED_INDIGENOUS_ANCESTRY = {};
+// Mark documented identity, not a calculated ancestry fraction or a
+// descendant's inferred identity. Keep self-identification separate from
+// an historical record's description. This public roster is deceased only.
+const PUBLIC_INDIGENOUS_IDENTITIES = Object.freeze({
+  I350181028221: Object.freeze({
+    kind: 'historical-record',
+    source: 'https://archives.novascotia.ca/acadian/archives/?ID=1211',
+    sourceTitle: '1706 Port-Royal marriage register',
+    description: 'The register identifies Marie, wife of Jean Roy, as Indigenous of Acadia. The original does not name a specific nation.',
+  }),
+});
 
 // Identified historical individuals, not a name-matching rule or an inherited
 // distinction. Each match was cross-checked against the recorded spouse.
@@ -164,6 +172,6 @@ export function attachHistoricalDistinctions(person, individual) {
     const [arrivalYear, rosterEntry] = filleDuRoi;
     person.filleDuRoi = { arrivalYear, rosterEntry, source: FILLES_DU_ROI_ROSTER };
   }
-  const ancestry = DOCUMENTED_INDIGENOUS_ANCESTRY[person.id];
-  if (ancestry && Number.isFinite(ancestry.fraction) && ancestry.fraction >= .25 && ancestry.fraction <= 1 && ancestry.source) person.documentedIndigenousAncestry = ancestry;
+  const identity = PUBLIC_INDIGENOUS_IDENTITIES[person.id];
+  if (identity && !person.living && !person.privateRelative) person.indigenousIdentity = identity;
 }

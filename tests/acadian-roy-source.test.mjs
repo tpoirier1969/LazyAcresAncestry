@@ -10,8 +10,14 @@ const tree = await loadFamily();
 const marie = tree.people.find(p => p.id === 'I350181028221');
 const role = (id, from, to, type) => tree.relationships.some(link =>
   link.familyId === id && link.from === from && link.to === to && link.type === type);
-assert(marie && !marie.documentedIndigenousAncestry,
-  'the original identifies an Indigenous woman, without stating an ancestry percentage');
+assert.equal(marie.indigenousIdentity.kind, 'historical-record',
+  'the original identifies the correct Marie, without stating an ancestry percentage');
+assert.match(marie.indigenousIdentity.source, /ID=1211$/);
+assert.equal(marie.indigenousIdentity.fraction, undefined);
+for (const id of ['I350181029132','I350179551789','I350179551515','I350179551330']) {
+  assert(!tree.people.find(person => person.id === id).indigenousIdentity,
+    'a relative does not inherit an identity badge from a documented link');
+}
 assert(marie.rawGedcom.saved_records.some(record => record.url.endsWith('ID=1211')));
 assert(marie.rawGedcom.saved_records.some(record => record.url.endsWith('ID=239')));
 assert(!tree.families.find(f => f.id === 'F2383').children.includes(marie.id));

@@ -10,7 +10,7 @@ assert.equal(recordedRoyalTitle(individual('1 NAME Abraham /Dugas/ Gunsmith for 
 const p={id:'I350039331543'};
 attachHistoricalDistinctions(p,individual('1 NAME Charlemagne /Carolingian/ Emperor'));
 assert.equal(p.photo,HISTORICAL_PORTRAITS[p.id].url);assert.ok(p.royalTitle);
-assert.equal(p.documentedIndigenousAncestry,undefined);
+assert.equal(p.indigenousIdentity,undefined);
 const existing={id:p.id,photo:'existing.jpg'};
 attachHistoricalDistinctions(existing,individual('1 NAME Charlemagne /Carolingian/ Emperor'));
 assert.equal(existing.photo,'existing.jpg');
@@ -76,3 +76,13 @@ assert.equal(kingAndDuke.nobleTitle, undefined);
 const artois = {id:'test-count',rawLines:['1 NAME Robert I /of Artois/', '1 TITL Count of Artois', '1 NAME Robert /alternate/ Count of Poitiers']};
 assert.equal(recordedNobleTitle(artois), 'Count of Artois');
 assert.equal(recordedRoyalTitle(artois), null);
+
+const historicMarie = {id:'I350181028221', living:false};
+attachHistoricalDistinctions(historicMarie, individual('1 NAME Marie /Aubois/'));
+assert.equal(historicMarie.indigenousIdentity.kind, 'historical-record');
+assert.equal(historicMarie.indigenousIdentity.fraction, undefined);
+for (const person of [{id:historicMarie.id,living:true},{id:historicMarie.id,privateRelative:true},
+  {id:'unverified-claim'},{id:'unrelated-surname'}]) {
+  attachHistoricalDistinctions(person, individual('1 NOTE Possible Indigenous ancestry'));
+  assert.equal(person.indigenousIdentity,undefined);
+}

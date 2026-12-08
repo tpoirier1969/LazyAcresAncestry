@@ -44,7 +44,7 @@ export function plaqueTexture(person, size = 520) {
     Boolean(person.ancestryResearch),
     person.clergyRole || '',
     person.militaryRole || '',
-    person.documentedIndigenousAncestry?.fraction || 0,
+    Boolean(person.indigenousIdentity),
     size,
   ].join('|');
   if (CACHE.has(key)) return CACHE.get(key);
@@ -80,7 +80,7 @@ export function plaqueTexture(person, size = 520) {
   if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
   if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork.portrait, noble);
   if (person.filleDuRoi) drawTrousseauChest(ctx, size, artwork.portrait);
-  if (person.documentedIndigenousAncestry?.fraction >= .25) drawEagleFeather(ctx, size, artwork);
+  if (person.indigenousIdentity) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
     const x = size * .79, y = artwork.barTop - size * .085;
     ctx.save();

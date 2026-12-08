@@ -180,19 +180,13 @@ function drawMilitaryShield(ctx, w, {height}) {
 }
 
 function drawSettlementShip(ctx,w,{barTop},noble) {
-  // The light wooden hull sits on the nameplate. A dark, bronze-rimmed
-  // seal separates the sails from the parchment and the portrait.
+  // Keep the light wooden hull on the nameplate. The ship is a cutout,
+  // with contrast on its own edges rather than a surrounding badge field.
   ctx.save();
   ctx.translate(w*(noble ? .720 : .262),barTop-w*.334*.309);
   ctx.scale(w*.334,w*.334);
   ctx.lineCap='round'; ctx.lineJoin='round';
-  const enamel=ctx.createRadialGradient(-.29,-.45,.05,0,-.12,.80);
-  enamel.addColorStop(0,'#655242'); enamel.addColorStop(.76,'#3b312a'); enamel.addColorStop(1,'#251f1b');
-  ctx.fillStyle=enamel; ctx.strokeStyle='#4c301b'; ctx.lineWidth=.055;
-  ctx.beginPath(); ctx.ellipse(0,-.176,.722,.574,0,0,2*Math.PI); ctx.fill(); ctx.stroke();
-  ctx.strokeStyle='#cfaa68'; ctx.lineWidth=.024;
-  ctx.beginPath(); ctx.ellipse(0,-.176,.683,.538,0,0,2*Math.PI); ctx.stroke();
-  ctx.strokeStyle='#c6ab7e'; ctx.lineWidth=.021;
+  ctx.strokeStyle='#533b26'; ctx.lineWidth=.030;
   ctx.beginPath();
   ctx.moveTo(-.66,.095); ctx.lineTo(-.21,-.51); ctx.lineTo(.04,-.69);
   ctx.lineTo(.34,-.503); ctx.lineTo(.63,.04);
@@ -203,6 +197,7 @@ function drawSettlementShip(ctx,w,{barTop},noble) {
   ctx.moveTo(.04,-.69); ctx.lineTo(.04,.15);
   ctx.moveTo(.34,-.503); ctx.lineTo(.34,.15);
   ctx.stroke();
+  ctx.strokeStyle='#dcc69e'; ctx.lineWidth=.013; ctx.stroke();
 
   const sail=ctx.createLinearGradient(-.16,-.62,.25,.16);
   sail.addColorStop(0,'#fff5d8'); sail.addColorStop(.60,'#e7d4a4'); sail.addColorStop(1,'#aa9161');

@@ -31,3 +31,11 @@ assert(links.some(link => link.type === 'parent' && link.from === 'I350039328018
 assert(links.some(link => link.type === 'parent' && link.from === 'I350057370801' && link.to === artois.id));
 assert(links.some(link => link.type === 'spouse' &&
   [link.from, link.to].includes('I350057339026') && link.familyId === 'F2193'));
+
+assert.equal(artois.photo, artois.historicalPortrait.url, 'reuse the known image as the default display portrait');
+assert.match(artois.historicalPortrait.url, /\/archive\/c\/c0\/20251104054451%21RobertArtois_maly\.jpg$/);
+assert.match(artois.historicalPortrait.description, /retrospective.*Ms\. 450.*191r.*O456/);
+assert.equal(artois.historicalPortrait.rights, 'Public domain historical artwork');
+const original = fs.readFileSync(new URL(file, dir), 'utf8').replace(/\r\n/g, '\n');
+assert.match(original, /0 @I350039327941@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O456@/);
+assert.match(original, /0 @O456@ OBJE\n(?:(?!\n0 )[\s\S])*?3 _SIZE 7894\n3 _WDTH 163\n3 _HGHT 148\n2 TITL RobertArtois_maly/);

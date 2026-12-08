@@ -9,6 +9,14 @@ const louisVII = portrait('Decaisne - Louis VII of France.jpg','3/37','Henri Dec
 const louisVIII = portrait('Lehmann - Louis VIII of France.jpg','e/ef','Henri Lehmann, 19th-century Versailles retrospective portrait');
 const pepin = portrait('Pepin le Bref.jpg','b/b3','Jean Fouquet, 15th-century manuscript illustration');
 export const HISTORICAL_PORTRAITS = {
+  // The archived O456 object names this same 7,894-byte, 163×148 crop.
+  // Pin the archived revision, not the newer reprocessed image at the file name.
+  I350039327941: {
+    url: 'https://upload.wikimedia.org/wikipedia/commons/archive/c/c0/20251104054451%21RobertArtois_maly.jpg',
+    source: 'https://commons.wikimedia.org/wiki/File:RobertArtois_maly.jpg#filehistory',
+    description: '14th-century retrospective manuscript miniature, Toulouse Bibliothèque municipale Ms. 450, fol. 191r (archival GEDCOM media O456)',
+    rights: 'Public domain historical artwork',
+  },
   I350039331113:portrait('King Hugh Capet.jpg','2/20','Carl von Steuben, 19th-century Versailles retrospective portrait'),
   I350039331800:pepin,
   I350039396149:pepin,

@@ -48,6 +48,7 @@ export const HISTORICAL_PORTRAITS = {
 const PUBLIC_INDIGENOUS_IDENTITIES = Object.freeze({
   I350181028221: Object.freeze({
     kind: 'historical-record',
+    displayName: 'Marie Aubois',
     source: 'https://archives.novascotia.ca/acadian/archives/?ID=1211',
     sourceTitle: '1706 Port-Royal marriage register',
     description: 'The register identifies Marie, wife of Jean Roy, as Indigenous of Acadia. The original does not name a specific nation.',
@@ -174,4 +175,62 @@ export function attachHistoricalDistinctions(person, individual) {
   }
   const identity = PUBLIC_INDIGENOUS_IDENTITIES[person.id];
   if (identity && !person.living && !person.privateRelative) person.indigenousIdentity = identity;
+}
+
+
+// Do not derive a badge through an explicitly disputed parental link, even
+// if it is temporarily retained in the tree for further research. F266's
+// Anne Marie Comeau has not been established as Honoré Savoie's wife.
+const DISPUTED_DESCENT_LINKS = new Set([
+  'F266|I350179551515|I350179551330',
+]);
+
+// Build separate attribution for descendants over the recorded birth-family
+// graph. The return value never mutates public people when an approved
+// protected-family session adds living relatives to the working graph.
+export function withIndigenousDescent(family) {
+  const approved = family.privateFamilyAccess === true;
+  const permitted = person => approved || !(person.living || person.privateRelative);
+  const direct = person => ['self-identified','historical-record'].includes(person.indigenousIdentity?.kind);
+  const known = new Map(family.people.filter(permitted).map(person => [person.id, person]));
+  const descendants = new Map();
+  for (const {from,to,type,familyId,pedigree} of family.relationships) {
+    const parent = known.get(from), child = known.get(to);
+    if (type !== 'parent' || !parent || !child || parent.ancestryResearch || child.ancestryResearch) continue;
+    const origin = String(pedigree || '').trim().toLowerCase();
+    if (origin && !['birth','biological','natural'].includes(origin)) continue;
+    if (DISPUTED_DESCENT_LINKS.has(`${familyId}|${from}|${to}`)) continue;
+    if (!descendants.has(from)) descendants.set(from, []);
+    descendants.get(from).push(to);
+  }
+  const nearest = new Map(), queue = [];
+  for (const person of [...known.values()].filter(direct).sort((a,b) => a.id.localeCompare(b.id))) {
+    nearest.set(person.id,{ancestor:person, generations:0});
+    if (!person.ancestryResearch) queue.push(person.id);
+  }
+  for (let i=0; i<queue.length; i++) {
+    const id=queue[i], origin=nearest.get(id);
+    for (const child of descendants.get(id) || []) {
+      if (nearest.has(child)) continue;
+      nearest.set(child,{ancestor:origin.ancestor,generations:origin.generations+1});
+      queue.push(child);
+    }
+  }
+  const people = family.people.map(person => {
+    if (permitted(person) && direct(person)) return person;
+    const inherited = nearest.get(person.id);
+    if (!inherited) {
+      if (!person.indigenousIdentity) return person;
+      const {indigenousIdentity, ...other} = person;
+      return other;
+    }
+    const {ancestor,generations} = inherited;
+    const evidence = ancestor.indigenousIdentity;
+    return {...person, indigenousIdentity:{
+      kind:'documented-descent', ancestorId:ancestor.id,
+      ancestorName:evidence.displayName || ancestor.name, generations,
+      source:evidence.source, sourceTitle:evidence.sourceTitle,
+    }};
+  });
+  return {...family,people};
 }

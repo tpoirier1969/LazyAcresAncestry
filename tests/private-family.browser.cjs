@@ -11,7 +11,8 @@ const sha = 'a'.repeat(64), photoPath = sha + '/original.png';
 const png = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jR/cAAAAASUVORK5CYII=','base64');
 const payload = {
   people: [{ id, name, sex: 'U' }],
-  families: [{ id: 'F1018', children: [{ id, pedigree: 'birth' }] }],
+  // Synthetic fixture only: Marie Aubois’s recorded family anchors a protected descendant.
+  families: [{ id: 'F2166', children: [{ id, pedigree: 'birth' }] }],
 };
 
 (async () => {
@@ -103,6 +104,8 @@ const payload = {
     await select.click();
     const panel = page.locator('#personPanel');
     await panel.getByRole('heading',{ name }).waitFor();
+    await panel.getByText('Indigenous descent',{exact:true}).waitFor();
+    assert.match(await panel.getByText('Indigenous descent',{exact:true}).locator('..').innerText(),/Through Marie Aubois/);
     assert.equal(await panel.getByRole('button', { name:/^Photos|Notes|Places/ }).count(),0);
     await panel.getByRole('button',{name:'Private photos'}).click();
     const gallery=page.getByRole('dialog',{name:'Private photos'});
@@ -127,6 +130,7 @@ const payload = {
       const rememberedView = await page.evaluate(() => localStorage.getItem('lazy_acres_ancestry_tree_view') || '');
       assert(!rememberedView.includes(id));
       assert(!rememberedView.includes(name));
+      assert(!rememberedView.includes('documented-descent'));
     };
     // Cover both save-on-interaction and pagehide when leaving a private view.
     await assertPrivateViewNotStored();

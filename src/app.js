@@ -1,6 +1,7 @@
 import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
+import { withIndigenousDescent } from './historical-distinction.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
 import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
@@ -82,6 +83,7 @@ async function boot() {
   family = await addAuthorizedPrivateFamily(publicFamily, config, privateSession);
   privateFamilyAccess = family.privateFamilyAccess === true;
   if (privateFamilyAccess) privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
+  if (privateFamilyAccess) family = withIndigenousDescent(family);
   byId = new Map(family.people.map(person => [person.id, person]));
   placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
@@ -304,7 +306,7 @@ function showPerson(person) {
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>
       ${!person.living && !person.privateRelative ? (person.burials || []).map(event => `<div><dt>Burial</dt><dd>${[event.date, event.place].filter(Boolean).map(escapeHtml).join('<br>')}</dd></div>`).join('') : ''}
       ${person.atlanticSettlement ? `<div><dt>Europe to the Americas</dt><dd>${escapeHtml(person.atlanticSettlement.birthPlace)} → ${escapeHtml(person.atlanticSettlement.settlementPlace)}<br>${escapeHtml(person.atlanticSettlement.evidence)}</dd></div>` : ''}
-      ${person.indigenousIdentity ? `<div><dt>Indigenous identity</dt><dd>${person.indigenousIdentity.kind === 'self-identified' ? 'Self-identified' : 'Recorded in a historical source'}${person.indigenousIdentity.description ? `<br>${escapeHtml(person.indigenousIdentity.description)}` : ''}${person.indigenousIdentity.source ? `<br><a href="${escapeHtml(person.indigenousIdentity.source)}" target="_blank" rel="noopener noreferrer">${escapeHtml(person.indigenousIdentity.sourceTitle || 'Identity source')}</a>` : ''}</dd></div>` : ''}
+      ${renderIndigenousDistinction(person.indigenousIdentity)}
       ${person.filleDuRoi ? `<div><dt>Fille du roi</dt><dd>Arrived in New France in ${person.filleDuRoi.arrivalYear}<br><a href="${escapeHtml(person.filleDuRoi.source)}" target="_blank" rel="noopener noreferrer">Société d’histoire des Filles du Roy, entry ${person.filleDuRoi.rosterEntry}</a></dd></div>` : ''}
       <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
@@ -370,6 +372,18 @@ function wireRelationshipFinder(person) {
       input.value = '';
     });
   });
+}
+
+function renderIndigenousDistinction(identity) {
+  if (!identity) return '';
+  const inherited = identity.kind === 'documented-descent';
+  const heading = inherited ? 'Indigenous descent' : 'Indigenous identity';
+  const detail = inherited
+    ? `Through <a href="?person=${encodeURIComponent(identity.ancestorId)}">${escapeHtml(identity.ancestorName)}</a> in the recorded tree`
+    : (identity.kind === 'self-identified' ? 'Self-identified' : 'Recorded in a historical source');
+  const source = identity.source
+    ? `<br><a href="${escapeHtml(identity.source)}" target="_blank" rel="noopener noreferrer">${escapeHtml(identity.sourceTitle || 'Identity source')}</a>` : '';
+  return `<div><dt>${heading}</dt><dd>${detail}${identity.description ? `<br>${escapeHtml(identity.description)}` : ''}${source}</dd></div>`;
 }
 
 function renderProfileImage(person) {
@@ -531,7 +545,7 @@ function showPeopleIndex() {
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>
       <label>Relation distance<select id="filterDistance"><option value="all">Any distance</option><option value="0">Home person</option><option value="1">1 step</option><option value="2">2 steps</option><option value="3">3 steps</option><option value="4+">4+ steps</option></select></label>
-      <label>Distinction<select id="filterDistinction"><option value="all">All distinctions</option><option value="royalty">Royalty</option><option value="nobility">Nobility and knighthood</option><option value="military">Military service</option><option value="clergy">Clergy</option><option value="indigenous">Indigenous identity</option><option value="settlement">Europe to the Americas</option><option value="filles-du-roi">Filles du Roi</option></select></label>
+      <label>Distinction<select id="filterDistinction"><option value="all">All distinctions</option><option value="royalty">Royalty</option><option value="nobility">Nobility and knighthood</option><option value="military">Military service</option><option value="clergy">Clergy</option><option value="indigenous">Indigenous identity or descent</option><option value="settlement">Europe to the Americas</option><option value="filles-du-roi">Filles du Roi</option></select></label>
       <label>Name<input id="filterName" type="search" autocomplete="off" placeholder="Filter names"></label>
     </div>
     <div class="people-count" id="peopleCount"></div>

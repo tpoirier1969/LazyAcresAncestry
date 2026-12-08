@@ -14,10 +14,19 @@ assert.equal(marie.indigenousIdentity.kind, 'historical-record',
   'the original identifies the correct Marie, without stating an ancestry percentage');
 assert.match(marie.indigenousIdentity.source, /ID=1211$/);
 assert.equal(marie.indigenousIdentity.fraction, undefined);
-for (const id of ['I350181029132','I350179551789','I350179551515','I350179551330']) {
-  assert(!tree.people.find(person => person.id === id).indigenousIdentity,
-    'a relative does not inherit an identity badge from a documented link');
+for (const [id, generations] of [['I350179551789',1], ['I350179551515',2]]) {
+  const descendant = tree.people.find(person => person.id === id).indigenousIdentity;
+  assert.equal(descendant.kind, 'documented-descent');
+  assert.equal(descendant.ancestorId, marie.id);
+  assert.equal(descendant.generations, generations);
+  assert.equal(descendant.source,marie.indigenousIdentity.source);
 }
+for (const id of ['I350181028218','I350181029132','I350179551330']) {
+  assert(!tree.people.find(person => person.id === id).indigenousIdentity,
+    'marriage, a rejected origin link, and disputed maternity do not pass on the feather');
+}
+assert(tree.people.filter(person => person.indigenousIdentity).every(person => !person.living && !person.privateRelative),
+  'the public tree does not expose a living descendant’s identity marker');
 assert(marie.rawGedcom.saved_records.some(record => record.url.endsWith('ID=1211')));
 assert(marie.rawGedcom.saved_records.some(record => record.url.endsWith('ID=239')));
 assert(!tree.families.find(f => f.id === 'F2383').children.includes(marie.id));

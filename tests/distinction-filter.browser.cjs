@@ -32,7 +32,7 @@ try {for(const width of [390,1280]) {
   const num=await p.locator('#peopleIndex button').count();
   assert(num<=50);
   if(v==='filles-du-roi')assert.equal(counts[v],10);
-  if(v==='indigenous'){assert.equal(num,1);assert.equal(counts[v],1);}
+  if(v==='indigenous'){assert.equal(num,3);assert.equal(counts[v],3);}
   else assert(counts[v]>0,v);
  }
  await p.locator('#peopleIndex button').first().click();
@@ -54,6 +54,16 @@ try {for(const width of [390,1280]) {
  assert.match(await indigenous.locator('..').innerText(),/Recorded in a historical source/);
  assert.doesNotMatch(await indigenous.locator('..').innerText(),/%|Self-identified/);
  await p.getByRole('link',{name:'1706 Port-Royal marriage register'}).waitFor();
+ if(width<500 && !await peopleButton.isVisible())await p.locator('#atlasRailToggle,.rail-toggle').first().click();
+ await peopleButton.click();
+ await p.getByLabel('Distinction').selectOption('indigenous');
+ await p.locator('#peopleIndex button[data-id="I350179551789"]').click();
+ const descent=p.locator('#personPanel').getByText('Indigenous descent',{exact:true});
+ await descent.waitFor();
+ assert.match(await descent.locator('..').innerText(),/Through Marie Aubois in the recorded tree/);
+ assert.doesNotMatch(await descent.locator('..').innerText(),/Self-identified|%/);
+ assert.equal(await descent.locator('..').getByRole('link',{name:'Marie Aubois'}).getAttribute('href'),'?person=I350181028221');
+
  assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width);
  assert.deepEqual(errors,[]);
  console.log(width,JSON.stringify(counts));await c.close();

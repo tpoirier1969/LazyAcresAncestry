@@ -2,7 +2,7 @@ import { reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { settleAcrossAtlantic } from './europe-americas.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
-import { attachHistoricalDistinctions } from './historical-distinction.js';
+import { attachHistoricalDistinctions, withIndigenousDescent } from './historical-distinction.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
 import { buildProofFamily } from './proof-family.js';
 
@@ -89,7 +89,7 @@ export async function loadFamily() {
       if (settlement) person.atlanticSettlement = settlement;
     }
   }
-  return family;
+  return withIndigenousDescent(family);
 }
 
 function attachPortraits(family) {

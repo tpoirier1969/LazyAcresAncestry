@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { attachHistoricalDistinctions, recordedRoyalTitle, recordedNobleTitle, recordedServiceRoles, HISTORICAL_PORTRAITS } from '../src/historical-distinction.js';
+import { attachHistoricalDistinctions, recordedRoyalTitle, recordedNobleTitle, recordedServiceRoles, withIndigenousDescent, HISTORICAL_PORTRAITS } from '../src/historical-distinction.js';
 const individual = raw => ({rawLines:[raw]});
 assert.ok(recordedRoyalTitle(individual('1 NAME Philippe /Capet/ I, King')));
 assert.ok(recordedRoyalTitle(individual('1 NAME Charlemagne /Carolingian/ Emperor')));
@@ -86,3 +86,35 @@ for (const person of [{id:historicMarie.id,living:true},{id:historicMarie.id,pri
   attachHistoricalDistinctions(person, individual('1 NOTE Possible Indigenous ancestry'));
   assert.equal(person.indigenousIdentity,undefined);
 }
+
+const testPeople = [
+  {id:'root',name:'A root',indigenousIdentity:{kind:'self-identified'}},
+  {id:'other',name:'B root',indigenousIdentity:{kind:'historical-record'}},
+  {id:'desc',name:'Descendant'},
+  {id:'longer',name:'Longer descendant'},
+  {id:'mate',name:'Spouse'}, {id:'adopted',name:'Adopted'},
+  {id:'alt',name:'Alternate'}, {id:'foster',name:'Foster'},
+  {id:'private',name:'Protected descendant',living:true,privateRelative:true},
+  {id:'blocked',name:'Below protected endpoint'},
+  {id:'speculation',name:'Speculative link',ancestryResearch:{}},
+];
+const edge=(from,to,pedigree='birth',type='parent')=>({from,to,pedigree,type});
+const family = {people:testPeople,relationships:[
+  edge('root','desc'),edge('other','desc'),edge('desc','longer'),edge('longer','root'),
+  edge('desc','mate',null,'spouse'),edge('root','adopted','adopted'),
+  edge('root','alt','birth','alternate-parent'),edge('root','foster','foster'),
+  edge('desc','private'),edge('private','blocked'),edge('root','speculation'),
+]};
+const badge=(graph,id)=>graph.people.find(p=>p.id===id).indigenousIdentity;
+const publicTree=withIndigenousDescent(family);
+assert.equal(badge(publicTree,'root').kind,'self-identified');
+assert.equal(badge(publicTree,'desc').kind,'documented-descent');
+assert.equal(badge(publicTree,'desc').ancestorId,'other', 'equal-distance sources resolve consistently by stable ID');
+assert.equal(badge(publicTree,'longer').generations,2);
+for(const id of ['mate','adopted','alt','foster','private','blocked','speculation'])assert.equal(badge(publicTree,id),undefined);
+const approvedTree=withIndigenousDescent({...publicTree,privateFamilyAccess:true});
+assert.equal(badge(approvedTree,'private').generations,2);
+assert.equal(badge(approvedTree,'blocked').generations,3);
+assert.equal(badge(publicTree,'private'),undefined,'public data was not mutated by approved overlay');
+assert.equal(badge(family,'desc'),undefined,'inputs do not store derived badges');
+assert.equal(badge(withIndigenousDescent({...approvedTree,privateFamilyAccess:false}),'private'),undefined);

@@ -1642,3 +1642,17 @@ for(const [i,p] of newParkkalaSiblings.entries()){
  assert.ok(after.sources.has('S_LAA_PYHAJOKI_MARRIAGES_1734_1762_P385'));
  assert.deepEqual(family.children, [...new Set(earlier.children.map(map))]);
 }
+
+// Distinguish Johan Storman's death from the following April burial.
+{
+ const archival = before.individuals.get('I40538616835');
+ const person = after.individuals.get('I40538616835');
+ assert.match(archival.rawLines.join('\n'), /1 DEAT\n2 DATE 25 MAR 1774/);
+ assert.ok(!archival.rawLines.includes('1 BURI'));
+ const record = person.rawLines.join('\n');
+ assert.equal((record.match(/^1 DEAT$/gm) || []).length, 1);
+ assert.match(record, /1 DEAT\n2 DATE 25 MAR 1774/);
+ assert.match(record, /1 BURI\n2 DATE 4 APR 1774\n2 SOUR @S_LAA_PYHAJOKI_DEATHS_1763_1793_P517@/);
+ for (const source of ['S_LAA_PYHAJOKI_DEATHS_1763_1793_P517', 'S_LAA_PYHAJOKI_NEVANPERA_1769_1774_SCAN141']) assert.ok(after.sources.has(source));
+ for (const key of ['famc', 'fams', 'birth', 'media']) assert.deepEqual(person[key], archival[key]);
+}

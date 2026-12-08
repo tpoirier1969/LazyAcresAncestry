@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { attachHistoricalDistinctions, recordedRoyalTitle, recordedNobleTitle, recordedServiceRoles, withIndigenousDescent, HISTORICAL_PORTRAITS } from '../src/historical-distinction.js';
+import { attachHistoricalDistinctions, recordedRoyalTitle, recordedNobleTitle, recordedServiceRoles, withIndigenousDescent, historicalPortraitCrop, HISTORICAL_PORTRAITS } from '../src/historical-distinction.js';
 const individual = raw => ({rawLines:[raw]});
 assert.ok(recordedRoyalTitle(individual('1 NAME Philippe /Capet/ I, King')));
 assert.ok(recordedRoyalTitle(individual('1 NAME Charlemagne /Carolingian/ Emperor')));
@@ -14,6 +14,14 @@ assert.equal(p.indigenousIdentity,undefined);
 const existing={id:p.id,photo:'existing.jpg'};
 attachHistoricalDistinctions(existing,individual('1 NAME Charlemagne /Carolingian/ Emperor'));
 assert.equal(existing.photo,'existing.jpg');
+
+const matilda = {id:'I350057339026'};
+attachHistoricalDistinctions(matilda,individual('1 NAME Matilda /of Brabant/ Countess of Artois'));
+assert.equal(matilda.photo,'https://upload.wikimedia.org/wikipedia/commons/8/88/Matilda_Robert_Artois.jpg');
+assert.match(matilda.historicalPortrait.description,/KBR MS IV 684, fol\. 21r/);
+const [cx,cy,cw,ch]=historicalPortraitCrop(matilda);
+assert.ok(cx>505/1007 && cx+cw<710/1007 && cy<215/768&&cy+ch>215/768);
+assert.equal(historicalPortraitCrop({...matilda,photo:'selected.jpg'}),null,'Never crop an existing selected portrait with a historical image region');
 
 assert.deepEqual(recordedServiceRoles({rawLines:['1 OCCU Parish priest','1 EVEN','2 TYPE Military service']}),{clergyRole:'Parish priest',militaryRole:'Military service'});
 assert.equal(recordedServiceRoles(individual('1 NAME John /Smith/ Colonel')).militaryRole,'Colonel');

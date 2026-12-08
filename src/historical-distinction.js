@@ -9,6 +9,12 @@ const louisVII = portrait('Decaisne - Louis VII of France.jpg','3/37','Henri Dec
 const louisVIII = portrait('Lehmann - Louis VIII of France.jpg','e/ef','Henri Lehmann, 19th-century Versailles retrospective portrait');
 const pepin = portrait('Pepin le Bref.jpg','b/b3','Jean Fouquet, 15th-century manuscript illustration');
 export const HISTORICAL_PORTRAITS = {
+  // Bride in the full wedding scene; see KBR MS IV 684, fol. 21r (p. 34).
+  // The archive's public-domain source remains whole and linked for inspection.
+  I350057339026: {
+    ...portrait('Matilda Robert Artois.jpg','8/88','Matilda marrying Robert I of Artois in a fifteenth-century retrospective miniature, KBR MS IV 684, fol. 21r'),
+    focalCrop: [515/1007, 128/768, 142/1007, 195/768],
+  },
   // The archived O456 object names this same 7,894-byte, 163×148 crop.
   // Pin the archived revision, not the newer reprocessed image at the file name.
   I350039327941: {
@@ -153,6 +159,11 @@ export function recordedServiceRoles(individual) {
     }
   }
   return result;
+}
+
+export function historicalPortraitCrop(person) {
+  return person.photo && person.photo === person.historicalPortrait?.url
+    ? person.historicalPortrait.focalCrop || null : null;
 }
 
 export function attachHistoricalDistinctions(person, individual) {

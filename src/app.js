@@ -1,7 +1,7 @@
 import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
-import { withIndigenousDescent } from './historical-distinction.js';
+import { historicalPortraitCrop, withIndigenousDescent } from './historical-distinction.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
 import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
@@ -449,7 +449,10 @@ function renderIndigenousDistinction(identity) {
 function renderProfileImage(person) {
   if (person.privateRelative) return '<span class="person-profile person-profile-placeholder" aria-label="Private relative">•</span>';
   if (person.photo) {
-    return `<button class="person-profile person-profile-button" id="profilePhotoBtn" type="button" aria-label="Open ${escapeHtml(person.name)} photo gallery"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"></button>`;
+    const crop = historicalPortraitCrop(person);
+    const region = crop ? [crop[1],1-crop[0]-crop[2],1-crop[1]-crop[3],crop[0]].map(value => (value*100).toFixed(3)+'%').join(' ') : '';
+    const framing = region ? ` style="object-view-box:inset(${region})"` : '';
+    return `<button class="person-profile person-profile-button" id="profilePhotoBtn" type="button" aria-label="Open ${escapeHtml(person.name)} photo gallery"><img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}"${framing}></button>`;
   }
   const initial = (person.name || '?').trim().charAt(0).toUpperCase() || '?';
   return `<button class="person-profile person-profile-placeholder person-profile-button" id="profilePhotoBtn" type="button" aria-label="View ${escapeHtml(person.name)} photos">${escapeHtml(initial)}</button>`;

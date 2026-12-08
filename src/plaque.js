@@ -1,4 +1,5 @@
 import { plaqueMetalForSex } from './plaque-metal.js';
+import { historicalPortraitCrop } from './historical-distinction.js';
 
 const CACHE = new Map();
 const IMAGES = new Map();
@@ -32,6 +33,7 @@ export function plaqueTexture(person, size = 520) {
   const key = [
     person.id,
     person.photo || '',
+    historicalPortraitCrop(person)?.join(',') || '',
     person.photoCount || 0,
     person.name || '',
     person.sex || 'U',
@@ -363,7 +365,7 @@ function drawPortrait(ctx, w, {cx,cy,rx,ry}, person, metal) {
     // backing inside the portrait opening; keep the exterior transparent.
     ctx.fillStyle = '#e8d1a5';
     ctx.fillRect(cx - rx, cy - ry, rx * 2, ry * 2);
-    drawCover(ctx, image, cx - rx * 0.845, cy - ry * 0.845, rx * 1.69, ry * 1.69);
+    drawCover(ctx, image, cx - rx * 0.845, cy - ry * 0.845, rx * 1.69, ry * 1.69, historicalPortraitCrop(person));
   } else {
     drawFallbackPortrait(ctx, cx, cy, rx * 0.845, ry * 0.845, person.sex);
   }
@@ -712,11 +714,14 @@ function loadImage(src) {
   return image;
 }
 
-function drawCover(ctx, image, x, y, w, h) {
-  const scale = Math.max(w / image.naturalWidth, h / image.naturalHeight);
+function drawCover(ctx, image, x, y, w, h, crop) {
+  const [left, top, width, height] = crop || [0, 0, 1, 1];
+  const sourceWidth = image.naturalWidth * width;
+  const sourceHeight = image.naturalHeight * height;
+  const scale = Math.max(w / sourceWidth, h / sourceHeight);
   const sw = w / scale;
   const sh = h / scale;
-  const sx = (image.naturalWidth - sw) / 2;
-  const sy = Math.max(0, (image.naturalHeight - sh) * 0.25);
+  const sx = image.naturalWidth * left + (sourceWidth - sw) / 2;
+  const sy = image.naturalHeight * top + Math.max(0, (sourceHeight - sh) * (crop ? .5 : .25));
   ctx.drawImage(image, sx, sy, sw, sh, x, y, w, h);
 }

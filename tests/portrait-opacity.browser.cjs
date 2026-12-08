@@ -100,8 +100,11 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         const [r,g,b,a] = shieldBaseline.slice(i,i+4);
         return a===255 && r<g && g<b;
       };
+      const crestPixel = (Math.round(size*.057)*size+Math.round(size*.70))*4;
+      const [cr,cg,cb,ca] = shieldBaseline.slice(crestPixel,crestPixel+4);
+      const crest = ca>230 && cr>cg && cg>cb;
       const surrounds = [
-        blue(size*.50,size*.073),
+        blue(size*.22,size*.285),
         blue(size*.096,inset.y+geometry.portrait.cy*inset.scale),
         blue(size*.904,inset.y+geometry.portrait.cy*inset.scale),
         blue(size*.50,geometry.height-size*.08),
@@ -126,9 +129,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, surrounds, warmWood };
+      return { bounds, surrounds, warmWood, crest };
     });
     const { noble, crown, mitre, shield, ship, feather } = badges.bounds;
+    assert(badges.crest, 'Cast-bronze crest is visible above the shield');
     assert.deepEqual(badges.surrounds,[true,true,true,true],
       'the visible shield field surrounds the whole portrait and nameplate');
     assert(noble.x1-noble.x0 > noble.size*.47 && noble.y1-noble.y0 > noble.size*.43,

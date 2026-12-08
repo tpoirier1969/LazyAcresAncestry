@@ -24,7 +24,7 @@ export function plaqueArtworkGeometry(w) {
 // Keep the shield within the standard plaque footprint. Its contents sit
 // inside the field, not over its rim, so neighboring plaques do not move.
 export function shieldInsetGeometry(w) {
-  return { scale: .83, x: w * .085, y: w * .060 };
+  return { scale: .80, x: w * .10, y: w * .137 };
 }
 
 export function plaqueTexture(person, size = 520) {
@@ -153,29 +153,91 @@ function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
 }
 
 export function traceMilitaryShield(ctx, w, height, inset = 0) {
-  const left = w * .025 + inset, right = w * .975 - inset;
-  const top = w * .030 + inset, shoulders = w * .112 + inset;
+  const left = w * .027 + inset, right = w * .973 - inset;
+  const shoulder = w * .251 + inset, crest = w * .151 + inset;
   const base = height - w * .022 - inset;
-  const lowerSide = height - w * .300 - inset;
+  const taper = height - w * .365 - inset;
   ctx.beginPath();
-  ctx.moveTo(left, shoulders);
-  ctx.quadraticCurveTo(w*.24, top+w*.005, w*.5, top);
-  ctx.quadraticCurveTo(w*.76, top+w*.005, right, shoulders);
-  ctx.lineTo(right-w*.025, lowerSide);
-  ctx.bezierCurveTo(right-w*.027,base-w*.139,w*.76,base-w*.072,w*.5,base);
-  ctx.bezierCurveTo(w*.24,base-w*.072,left+w*.027,base-w*.139,left+w*.025,lowerSide);
+  ctx.moveTo(left, shoulder);
+  ctx.bezierCurveTo(w*.21, shoulder-w*.019, w*.332, crest+w*.052, w*.5, crest);
+  ctx.bezierCurveTo(w*.668, crest+w*.052, w*.79, shoulder-w*.019, right, shoulder);
+  ctx.lineTo(right-w*.029, taper);
+  ctx.bezierCurveTo(right-w*.031, base-w*.183, w*.684, base-w*.095, w*.5, base);
+  ctx.bezierCurveTo(w*.316, base-w*.095, left+w*.031, base-w*.183, left+w*.029, taper);
   ctx.closePath();
+}
+
+function drawEagleCrest(ctx, w) {
+  // An original bronze-and-enamel ornament, not a military insignia.
+  ctx.save();
+  ctx.scale(w,w);
+  ctx.lineCap='round'; ctx.lineJoin='round';
+  const metal=ctx.createLinearGradient(0,.024,0,.166);
+  metal.addColorStop(0,'#f5dfa0'); metal.addColorStop(.38,'#c6a66c');
+  metal.addColorStop(.69,'#8b673e'); metal.addColorStop(1,'#54371f');
+  for(const flip of [-1,1]){
+    ctx.save(); ctx.translate(.5,0); ctx.scale(flip,1);
+    ctx.fillStyle=metal; ctx.strokeStyle='#372919'; ctx.lineWidth=.008;
+    ctx.beginPath(); ctx.moveTo(.026,.111);
+    ctx.bezierCurveTo(.085,.113,.104,.018,.226,.038);
+    ctx.quadraticCurveTo(.318,.060,.466,.036);
+    ctx.quadraticCurveTo(.453,.067,.399,.083);
+    ctx.quadraticCurveTo(.425,.082,.428,.089);
+    ctx.quadraticCurveTo(.392,.113,.353,.115);
+    ctx.quadraticCurveTo(.370,.117,.374,.122);
+    ctx.quadraticCurveTo(.331,.144,.275,.140);
+    ctx.quadraticCurveTo(.300,.148,.294,.152);
+    ctx.quadraticCurveTo(.238,.168,.176,.147);
+    ctx.quadraticCurveTo(.115,.164,.026,.132); ctx.closePath();
+    ctx.fill();ctx.stroke();
+    ctx.strokeStyle='#f0d494';ctx.lineWidth=.006;ctx.beginPath();
+    ctx.moveTo(.042,.116);ctx.bezierCurveTo(.104,.107,.114,.025,.228,.049);
+    ctx.quadraticCurveTo(.343,.069,.446,.044);ctx.stroke();
+    ctx.strokeStyle='#654725';ctx.lineWidth=.005;
+    for(let i=0;i<5;i++){
+      const x=.143+i*.035;
+      ctx.beginPath();ctx.moveTo(x,.077+i*.001);
+      ctx.quadraticCurveTo(x+.035,.109,x+.081,.142-i*.012);ctx.stroke();
+    }
+    ctx.restore();
+  }
+  ctx.strokeStyle='#302418';ctx.lineWidth=.008;ctx.fillStyle=metal;
+  ctx.beginPath();
+  ctx.moveTo(.474,.117);ctx.lineTo(.454,.153);ctx.lineTo(.480,.150);
+  ctx.lineTo(.500,.167);ctx.lineTo(.520,.151);ctx.lineTo(.546,.153);ctx.lineTo(.528,.115);
+  ctx.closePath();ctx.fill();ctx.stroke();
+  const breast=ctx.createLinearGradient(.466,.034,.538,.122);
+  breast.addColorStop(0,'#a6b7b5');breast.addColorStop(.42,'#5a7880');breast.addColorStop(1,'#233c4c');
+  ctx.fillStyle=breast;ctx.beginPath();
+  ctx.moveTo(.481,.064);ctx.bezierCurveTo(.476,.046,.479,.027,.495,.022);
+  ctx.quadraticCurveTo(.510,.019,.524,.033);ctx.quadraticCurveTo(.533,.037,.535,.049);
+  ctx.lineTo(.522,.048);ctx.quadraticCurveTo(.522,.060,.532,.075);
+  ctx.bezierCurveTo(.550,.103,.529,.132,.501,.141);
+  ctx.bezierCurveTo(.469,.130,.459,.095,.481,.064);
+  ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.fillStyle='#f1d188';ctx.beginPath();
+  ctx.moveTo(.487,.034);ctx.quadraticCurveTo(.461,.033,.467,.053);
+  ctx.quadraticCurveTo(.473,.045,.486,.046);ctx.fill();
+  ctx.fillStyle='#201c18';ctx.beginPath();ctx.arc(.493,.035,.004,0,Math.PI*2);ctx.fill();
+  ctx.strokeStyle='#c1d0c8';ctx.lineWidth=.004;
+  for(const y of [.078,.094,.109]){
+    ctx.beginPath();ctx.moveTo(.482,y);ctx.quadraticCurveTo(.501,y+.013,.522,y-.002);ctx.stroke();
+  }
+  ctx.restore();
 }
 
 function drawMilitaryShield(ctx, w, {height}) {
   ctx.save();
   const field=ctx.createLinearGradient(0,0,w,height);
-  field.addColorStop(0,'#536f7d'); field.addColorStop(.40,'#304a5d');
-  field.addColorStop(.78,'#22394c'); field.addColorStop(1,'#152b3a');
+  field.addColorStop(0,'#567889'); field.addColorStop(.40,'#304e63');
+  field.addColorStop(.78,'#203a50'); field.addColorStop(1,'#152737');
   traceMilitaryShield(ctx, w, height); ctx.fillStyle=field; ctx.fill();
   ctx.strokeStyle='#2f271c'; ctx.lineWidth=w*.016; ctx.stroke();
-  traceMilitaryShield(ctx, w, height, w*.022); ctx.strokeStyle='#e7c77f'; ctx.lineWidth=w*.014; ctx.stroke();
-  traceMilitaryShield(ctx, w, height, w*.039); ctx.strokeStyle='#8e7245'; ctx.lineWidth=w*.004; ctx.stroke();
+  const trim=ctx.createLinearGradient(0,0,w,height);
+  trim.addColorStop(0,'#eddaa1');trim.addColorStop(.44,'#a27c47');trim.addColorStop(.7,'#dfc184');trim.addColorStop(1,'#8e6437');
+  traceMilitaryShield(ctx, w, height, w*.022); ctx.strokeStyle=trim; ctx.lineWidth=w*.016; ctx.stroke();
+  traceMilitaryShield(ctx, w, height, w*.039); ctx.strokeStyle='#9f865d'; ctx.lineWidth=w*.004; ctx.stroke();
+  drawEagleCrest(ctx,w);
   ctx.restore();
 }
 

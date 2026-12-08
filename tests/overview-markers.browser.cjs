@@ -47,7 +47,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
           scene.personAt(hit.x, hit.y)?.id === hit.id);
         resolve({
           gap: scene.cameraGap,
-          cards: scene.hitAreas.filter(hit => hit.placement).length,
+          cards: scene.hitAreas.filter(hit => hit.placement && !hit.compactLabel).length,
+          names: scene.hitAreas.filter(hit => hit.compactLabel).length,
           markers: scene.hitAreas.filter(hit => hit.markerRadius).length,
           people: scene.people.length,
           dot: dot && { id: dot.id, x: dot.x + rect.left, y: dot.y + rect.top },
@@ -55,7 +56,35 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       })
     )));
     const initial = await snapshot();
-    assert(initial.cards > 0, 'detailed person cards at the starting view');
+    assert(initial.cards > 0 && initial.names === 0, 'detailed person cards at the starting view');
+
+    const setGap = async gap => {
+      await page.evaluate(gap => testScene.focus(testScene.homeId,{fitGap:gap}),gap);
+      await page.waitForFunction(gap=>!testScene.focusFrame&&Math.abs(testScene.cameraGap-gap)<.1,gap);
+    };
+    await setGap(13);
+    const compact = await page.evaluate(() => {
+      const s = testScene, canvas = s.canvas.getBoundingClientRect();
+      const labels = s.hitAreas.filter(hit => hit.compactLabel);
+      const intersect = labels.some((a,i) => labels.slice(i+1).some(b =>
+        Math.abs(a.x-b.x)<(a.width+b.width)/2 && Math.abs(a.y-b.y)<(a.height+b.height)/2));
+      const search = document.querySelector('.search-shell label').getBoundingClientRect();
+      const searchCoversArrow = [...s.ancestorButtons.values(), ...s.siblingButtons.values()].some(button => {
+        const r = button.getBoundingClientRect();
+        const x = r.x+r.width/2, y = r.y+r.height/2;
+        return x>search.left && x<search.right && y>search.top && y<search.bottom;
+      });
+      const target = labels.find(h => s.personAt(h.x,h.y)?.id===h.id &&
+        document.elementFromPoint(h.x+canvas.left,h.y+canvas.top)===s.canvas);
+      return {count:labels.length,intersect,searchCoversArrow,target:target&&{id:target.id,x:target.x+canvas.left,y:target.y+canvas.top}};
+    });
+    assert(compact.count > 2 && !compact.intersect && !compact.searchCoversArrow && compact.target, JSON.stringify(compact));
+    if (process.env.COMPACT_SCREENSHOT) await page.screenshot({path:process.env.COMPACT_SCREENSHOT});
+    await page.touchscreen.tap(compact.target.x,compact.target.y);
+    await close.waitFor();
+    assert.equal(await page.evaluate(() => testScene.focusedId),compact.target.id);
+    await close.tap();
+    await setGap(initial.gap);
     await gesture('touchStart', 192);
     await gesture('touchMove', 20);
     const intermediate = await snapshot();
@@ -64,7 +93,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     await gesture('touchStart', 192);
     await gesture('touchMove', 20);
     const far = await snapshot();
-    assert(far.gap > 400 && far.markers > 0 && far.cards === 0 && far.dot,
+    assert(far.gap > 400 && far.markers > 0 && far.cards === 0 && far.names === 0 && far.dot,
       'at far zoom, find a visible, individually selectable person dot');
     await gesture('touchEnd');
     assert.equal((await snapshot()).markers, far.markers, 'finishing the gesture keeps the same markers');

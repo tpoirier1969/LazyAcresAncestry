@@ -34,6 +34,37 @@ const OVERVIEW_GAP = 155;
 const ABSOLUTE_MAX_GAP = TREE_CAMERA_GAP.max;
 const RELATIONSHIP_PLAN_DEFER_THRESHOLD = 700;
 
+// The middle distance needs readable names more than miniature portraits.
+// Use the same classification in the renderer and the full-line camera fit.
+function plaqueDisplay(frame, gap) {
+  const width = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
+  const height = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
+  const middleDistance = gap > DEFAULT_GAP * 1.25;
+  const mode = width < (middleDistance ? 24 : 20) || height < 8 ? 'dot'
+    : middleDistance && width < 62 ? 'name' : 'portrait';
+  return {mode,width,height};
+}
+
+function compactName(ctx, name, maxWidth) {
+  if (ctx.measureText(name).width <= maxWidth) return name;
+  const parts = name.trim().split(/\s+/);
+  const first = parts[0];
+  const last = parts.at(-1);
+  const firstInitial = Array.from(first)[0] || '';
+  const lastInitial = Array.from(last)[0] || '';
+  const candidates = parts.length > 1
+    ? [`${first} ${lastInitial}.`, first, `${firstInitial}. ${last}`] : [];
+  for (const candidate of candidates) {
+    if (ctx.measureText(candidate).width <= maxWidth) return candidate;
+  }
+  const chars = Array.from(first);
+  while (chars.length > 2 && ctx.measureText(chars.join('') + '…').width > maxWidth) chars.pop();
+  const shortened = chars.join('') + '…';
+  return ctx.measureText(shortened).width <= maxWidth ? shortened
+    : parts.length > 1 ? firstInitial + lastInitial : firstInitial;
+}
+
+
 export const HOVER_DELAY_MS = 1250;
 export const RELATIONSHIP_LINE_WIDTH = 3.35;
 export const RELATIONSHIP_OVERVIEW_LINE_WIDTH = 1.55;
@@ -800,11 +831,11 @@ export class GlobeScene {
         if (!frame) return null;
         // Match the renderer: tiny cards become overview markers; larger
         // cards must fit as full projected artwork, not just as center points.
-        const mini = Math.hypot(frame.xAxis.x,frame.xAxis.y)*2<20 || Math.hypot(frame.yAxis.x,frame.yAxis.y)*2<8;
-        const expanded = mini ? null : extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding);
+        const {mode,width} = plaqueDisplay(frame,gap);
+        const expanded = mode === 'portrait' ? extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding) : null;
         const x = expanded?.center.x ?? projected.x, y = expanded?.center.y ?? projected.y;
-        const rx = expanded ? Math.abs(expanded.xAxis.x)+Math.abs(expanded.yAxis.x)+4 : 8;
-        const ry = expanded ? Math.abs(expanded.xAxis.y)+Math.abs(expanded.yAxis.y)*1.12+4 : 8;
+        const rx = expanded ? Math.abs(expanded.xAxis.x)+Math.abs(expanded.yAxis.x)+4 : mode === 'name' ? width/2+4 : 8;
+        const ry = expanded ? Math.abs(expanded.xAxis.y)+Math.abs(expanded.yAxis.y)*1.12+4 : mode === 'name' ? 13 : 8;
         x0=Math.min(x0,x-rx);x1=Math.max(x1,x+rx);y0=Math.min(y0,y-ry);y1=Math.max(y1,y+ry);
       }
       return {pose,x0,x1,y0,y1};
@@ -1145,8 +1176,7 @@ export class GlobeScene {
   drawPlaque({ person, unit, projected }, camera) {
     const frame = projectedTangentFrame(unit, camera, RADIUS, PLAQUE.width, PLAQUE.height);
     if (!frame) return;
-    const apparentWidth = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
-    const apparentHeight = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
+    const {mode,width:apparentWidth,height:apparentHeight} = plaqueDisplay(frame,this.cameraGap);
     const lineage = this.lineageHighlight;
     const inSurnameLine = this.relationshipPath?.kind === 'surname-line';
     const onRelationshipPath = !inSurnameLine && Boolean(this.relationshipPath?.visibleIds?.has(person.id));
@@ -1157,10 +1187,14 @@ export class GlobeScene {
       : person.id === (inSurnameLine ? this.focusedId : lineage?.selected);
     // Keep the person at the same globe position when their plaque is too
     // small to read. Use the same representation during and after a gesture.
-    if (apparentWidth < 20 || apparentHeight < 8) {
+    if (mode === 'dot') {
       const radius = clamp(Math.min(apparentWidth, apparentHeight) * .32, 3.5, 5.5);
       this.drawOverviewMarker(person.id, projected, radius,
         selected || person.id === this.focusedId, highlighted, Boolean(person.ancestryResearch));
+      return;
+    }
+    if (mode === 'name') {
+      this.drawCompactPlaque(person, projected, apparentWidth, selected, highlighted);
       return;
     }
     const textureSize = apparentWidth < 30 ? 260 : 520;
@@ -1237,6 +1271,29 @@ export class GlobeScene {
       placement, width:tex.width, height:artwork.height, artHeight:tex.height, small:apparentWidth<26,
       z: projected.z,
     });
+  }
+
+  drawCompactPlaque(person, {x,y,z}, width, selected, highlighted) {
+    const height = 18;
+    const ctx = this.ctx;
+    ctx.save();
+    ctx.font = 'bold 10px Georgia, serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    const label = compactName(ctx, person.name?.trim() || '?', width - 6);
+    ctx.beginPath();
+    ctx.roundRect(x-width/2,y-height/2,width,height,3);
+    ctx.fillStyle = person.ancestryResearch ? '#ddd8cc' : selected ? '#f2d283' : '#f3e4bc';
+    ctx.fill();
+    ctx.lineWidth = highlighted ? 1.6 : 1;
+    ctx.strokeStyle = highlighted ? '#a47122' : '#755038';
+    ctx.stroke();
+    ctx.fillStyle = '#392616';
+    ctx.fillText(label,x,y+.5);
+    ctx.restore();
+    const placement = rigidPlaquePlacement({center:{x,y},xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}},width,height);
+    this.hitAreas.push({id:person.id,x,y,z,width,height,r:Math.max(13,width/2),
+      placement,small:width<26,compactLabel:label});
   }
 
   drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted, research = false) {

@@ -654,9 +654,12 @@ export class GlobeScene extends CoreGlobeScene {
     const hitsById = new Map(this.hitAreas.filter(hit => hit.placement).map(hit => [hit.id, hit]));
 
     const canvasBounds = this.canvas.getBoundingClientRect();
-    const overlays = [...(this.branchOverlayRoot?.querySelectorAll(
-      '.rail, .tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud button, .tree-hud .density-warning',
-    ) || [])].flatMap(element => {
+    const overlays = [
+      ...(this.branchOverlayRoot?.querySelectorAll(
+        '.rail, .tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud button, .tree-hud .density-warning',
+      ) || []),
+      ...(this.branchSearchRoot?.querySelectorAll('label, .search-results') || []),
+    ].flatMap(element => {
       const {left, right, top, bottom, width, height} = element.getBoundingClientRect();
       return width && height ? [{left:left-canvasBounds.left, right:right-canvasBounds.left,
         top:top-canvasBounds.top, bottom:bottom-canvasBounds.top}] : [];
@@ -998,6 +1001,7 @@ export class GlobeScene extends CoreGlobeScene {
     shell.appendChild(layer);
     this.ancestorButtonLayer = layer;
     this.branchOverlayRoot = shell;
+    this.branchSearchRoot = shell.ownerDocument.querySelector('.search-shell');
 
     const controls = document.createElement('div');
     controls.className = 'tree-view-controls';

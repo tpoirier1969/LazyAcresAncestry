@@ -56,3 +56,16 @@ for (const [focal, textureWidth] of [[10500, 260], [17000, 520]]) {
     if (photo) assert.deepEqual(textureDraws.slice(before), ['clip', 'matte', 'photo']);
   }
 }
+
+// A middle-distance plaque uses only a readable name and is still selectable.
+const paintedNames = [];
+Object.assign(ctx, {
+  roundRect() {},
+  measureText(value) { return {width: value.length * 5}; },
+  fillText(value) { paintedNames.push(value); },
+});
+scene.cameraGap = 16;
+scene.hitAreas = [];
+scene.drawPlaque({ person:{id:'compact',name:'Ray Lincoln'}, unit, projected }, {...camera,focal:16000});
+assert.match(paintedNames[0], /^Ray(?: L\.)?$/);
+assert.equal(scene.personAt(195,400)?.compactLabel,paintedNames[0]);

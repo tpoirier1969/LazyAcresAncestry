@@ -120,6 +120,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
           scene.focus(id, {resetZoom:true, targetPoint:target});
           scene.focusedId = scene.homeId;
         }, choices.grandparents[0]);
+        await page.waitForFunction(() => !window.testScene.focusFrame);
         const arrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${choices.grandparents[0]}"]`);
         await arrow.waitFor({state:'visible'});
         const nearOverlay = await arrow.evaluate(button => {

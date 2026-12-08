@@ -37,6 +37,7 @@ const canvas = {
   getBoundingClientRect: () => ({ left: 0, top: 0, width: 1200, height: 800 }),
   addEventListener: (type, handler) => listeners.set(type, handler),
   setPointerCapture: () => {},
+  removeAttribute(name) { delete this[name]; },
 };
 
 const { GlobeScene, HOVER_DELAY_MS } = await import('../src/scene.js');

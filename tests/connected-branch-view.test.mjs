@@ -27,11 +27,14 @@ const globe=Object.assign(Object.create(GlobeScene.prototype),{
  fullPeople:people,fullRelationships:links,viewTargetId:'home',focusedId:'home',
  experimentalBranchLayout:true,relationships:[],positions:new Map(),branchLayout:new Map(),
  packedBranchIds:new Set(),baseVisibleIds:ids,closedAncestorIds:new Set(['home']),
- expandedFamilyIds:new Set(),revealedParentIds:new Set(),siblingChoices:new Map([['home',true]]),
+ expandedFamilyIds:new Set(),revealedParentIds:new Set(),openedAncestorIds:new Set(),siblingChoices:new Map([['home',true]]),
  relationshipPlanToken:0,captureBranchViewport:()=>null,clearHover(){},requestDraw(){}
 });
 globe.applyWindowView();
-assert.deepEqual([...globe.visibleIds].sort(),['home','mate','niece','sibling']);
+assert.deepEqual([...globe.visibleIds].sort(),['home','mate','sibling'], 'a sibling arrow opens the sibling and spouse, not their descendants');
+assert(!globe.visibleIds.has('niece'));
+globe.toggleFamilyBranch('sibling-family','expand');
+assert.deepEqual([...globe.visibleIds].sort(),['home','mate','niece','sibling'], 'the separate descendant arrow reveals the niece');
 assert.deepEqual(globe.siblingBridgeLinks,[{from:'home',to:'sibling'}]);
 assert(globe.positions.has('sibling')&&!globe.positions.has('orphan'));
 console.log('Folded sibling households have explicit bridges; unreachable cards are excluded without changing the genealogy.');

@@ -30,7 +30,7 @@ assert.match(
 );
 assert.match(
   source,
-  /branch arrows reveal more/,
+  /branch arrows reveal more/i,
   'the compact tree status must explain the inline branch-arrow interaction',
 );
 assert.doesNotMatch(

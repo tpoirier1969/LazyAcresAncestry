@@ -1776,3 +1776,16 @@ for (const [id, burial, place, citation, linkKey] of [["I352503217661","18 DEC 1
  for (const key of [linkKey,'birth','death','media']) assert.deepEqual(person[key],old[key]);
 }
 assert.ok(after.individuals.get('I352503217661').rawLines.includes('1 OCCU Laborer'));
+
+// Corroborate the widow’s death and burial without preferring a disputed birth date.
+{ const beforePerson=before.individuals.get('I352464381961');
+ const person=after.individuals.get('I352464381961');
+ const record=person.rawLines.join('\n');
+ assert.deepEqual(person.birth,beforePerson.birth);
+ assert.deepEqual(person.death,beforePerson.death);
+ for (const key of ['famc','fams','media']) assert.deepEqual(person[key],beforePerson[key]);
+ assert.ok(record.includes('1 BURI\n2 DATE 21 OCT 1941\n2 PLAC Mount Olivet Cemetery'));
+ assert.ok(record.includes('1 OCCU Housewife'));
+ assert.ok(record.includes('6 November 1866') && record.includes('16 November 1866'));
+ assert.ok(record.includes(' SOUR @S_LAA_MI_CATHERINE_CEBULSKA_WROBLEWSKI_DEATH_1941@'));
+}

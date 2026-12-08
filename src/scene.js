@@ -13,6 +13,7 @@ import {
   closedAncestorLink,
   idsAfterAncestorFolds,
   siblingBranchView,
+  connectedBranchView,
   visibleIdsForExpandedFamilies,
 } from './tree-view.js';
 import {
@@ -73,6 +74,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.siblingButtons = new Map();
     this.siblingBranchFamilies = [];
     this.lateralLayoutLinks = [];
+    this.siblingBridgeLinks = [];
     this.branchFamilies = [];
     this.parentBranchFamilies = [];
     this.branchControlAreas = [];
@@ -144,7 +146,8 @@ export class GlobeScene extends CoreGlobeScene {
         + people.filter(person => !previousVisibleIds.has(person.id)).length <= 5;
     const experimental = this.experimentalBranchLayout && !this.relationshipPath;
     const visibleChanged = !previousVisibleIds || previousVisibleIds.size !== this.visibleIds.size || [...this.visibleIds].some(id=>!previousVisibleIds.has(id));
-    const reflow = this.branchLayout.size === 0 || reconnectsMisplacedCards || (experimental && !restoreLayout && visibleChanged) || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
+    const topologyChanged = relationships.some(link=>!previousEdges.has(edgeKey(link))) || previousEdges.size !== new Set(relationships.map(edgeKey)).size;
+    const reflow = this.branchLayout.size === 0 || reconnectsMisplacedCards || (experimental && !restoreLayout && (visibleChanged || topologyChanged)) || (!restoreLayout && !addsParentHousehold && !smallSiblingChange && needsBranchReflow(
       this.packedBranchIds, this.visibleIds, id => this.surfaceXY(this.branchLayout.get(id)),
     ));
     const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
@@ -174,7 +177,7 @@ export class GlobeScene extends CoreGlobeScene {
       let proposed = spreadFamilyLayout(base, people, relationships, this.radius,
         this.fullRelationships, this.viewTargetId, scoring);
       if (experimental && reflow) {
-        const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId);
+        const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId, this.siblingBridgeLinks);
         if (people.length <= 350 && candidate !== proposed) {
           const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
           const routesFor = positions => planFamilyRoutes(familyGroups, id=>this.surfaceXY(positions.get(id)), ancestorArrowIds);
@@ -427,6 +430,20 @@ export class GlobeScene extends CoreGlobeScene {
 
   drawRelationships(camera) {
     super.drawRelationships(camera);
+    if (!this.experimentalBranchLayout || this.relationshipPath || !this.siblingBridgeLinks?.length) return;
+    // The dashed bracket denotes shared parentage when the parent plaques
+    // are folded. It is intentionally distinct from the solid marriage and
+    // descent lines and never creates a genealogical edge.
+    const ctx=this.ctx;
+    ctx.save();
+    ctx.setLineDash([5,4]);
+    for(const {from,to} of this.siblingBridgeLinks){
+      const a=this.surfaceXY(this.positions.get(from)), b=this.surfaceXY(this.positions.get(to));
+      if(!a||!b)continue;
+      const railY=Math.max(a.y,b.y)+1.65;
+      this.drawSurfacePolyline([[a.x,a.y],[a.x,railY],[b.x,railY],[b.x,b.y]],camera,'rgba(97,92,69,.9)',1.9,1.15);
+    }
+    ctx.restore();
   }
 
   drawPeople(camera) {
@@ -777,15 +794,22 @@ export class GlobeScene extends CoreGlobeScene {
     const siblings = this.relationshipPath ? { visible: ancestryVisibleIds, controls: [], lateralLinks: [] }
       : siblingBranchView(candidateIds, ancestryVisibleIds, this.siblingChoices || new Map(), this.closedAncestorIds,
           this.fullPeople, this.fullRelationships, this.viewTargetId);
-    const actualIds = siblings.visible;
+    let actualIds = siblings.visible;
     if (!this.relationshipPath && this.expandedFamilyIds.size && this.siblingChoices?.size) {
       // A sibling added by the lateral control can have an explicit child
       // expansion of their own. Don't require their parents to be open.
       const expanded = visibleIdsForExpandedFamilies(actualIds, this.expandedFamilyIds, this.fullPeople, this.fullRelationships);
       for (const id of expanded) if (!candidateIds.has(id)) actualIds.add(id);
     }
-    this.siblingBranchFamilies = siblings.controls;
-    this.lateralLayoutLinks = siblings.lateralLinks;
+    this.siblingBridgeLinks = [];
+    if (this.experimentalBranchLayout && !this.relationshipPath) {
+      const connected = connectedBranchView(actualIds, this.fullRelationships, this.closedAncestorIds, this.viewTargetId);
+      actualIds = connected.visible;
+      this.siblingBridgeLinks = connected.lateralLinks;
+    }
+    this.siblingBranchFamilies = siblings.controls.filter(control=>actualIds.has(control.personId));
+    this.lateralLayoutLinks = this.experimentalBranchLayout && !this.relationshipPath
+      ? this.siblingBridgeLinks : siblings.lateralLinks;
     this.lateralSiblingIds = siblings.idsByPerson;
     if (this.focusedId && !actualIds.has(this.focusedId)) {
       this.focusedId = this.relationshipPath ? null : this.viewTargetId;
@@ -798,7 +822,7 @@ export class GlobeScene extends CoreGlobeScene {
     );
     this.parentBranchFamilies = parentBranchControls(actualIds, this.fullPeople, this.fullRelationships, this.closedAncestorIds);
     this.branchFamilies = branchControlFamilies(
-      new Set([...candidateIds, ...actualIds]),
+      this.experimentalBranchLayout && !this.relationshipPath ? actualIds : new Set([...candidateIds, ...actualIds]),
       this.expandedFamilyIds,
       this.fullPeople,
       this.fullRelationships,

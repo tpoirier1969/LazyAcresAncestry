@@ -13,6 +13,8 @@ import {
   closedAncestorLink,
   idsAfterAncestorFolds,
   siblingBranchView,
+  siblingControlsForVisible,
+  collapseSiblingChoices,
   connectedBranchView,
   drawableComponentIds,
   visibleIdsForExpandedFamilies,
@@ -717,12 +719,11 @@ export class GlobeScene extends CoreGlobeScene {
         layer.appendChild(button);
       }
       const expanded = String(control.expanded);
-      if (button.getAttribute('aria-expanded') !== expanded) {
-        const label = `${control.expanded ? 'Hide' : 'Show'} siblings and their spouses for ${control.name}`;
-        button.setAttribute('aria-expanded', expanded);
-        button.setAttribute('aria-label', label);
-        button.title = label;
-      }
+      const label = control.activateSide ? `Show sibling branch for ${control.name}`
+        : `${control.expanded ? 'Hide expanded siblings' : control.shownCount ? 'Show remaining siblings' : 'Show siblings'} and their spouses for ${control.name}`;
+      button.setAttribute('aria-expanded', expanded);
+      button.setAttribute('aria-label', label);
+      button.title = label;
       button.dataset.side = side < 0 ? 'left' : 'right';
       button.style.left = `${x}px`;
       button.style.top = `${y}px`;
@@ -792,10 +793,12 @@ export class GlobeScene extends CoreGlobeScene {
     const switched = this.activateFamilySide(personId);
     const open = switched || !control.expanded;
     if (!open) {
-      for (const id of this.lateralSiblingIds?.get(personId) || []) this.siblingChoices.delete(id);
+      collapseSiblingChoices(this.siblingChoices, personId, control.shownIds,
+        this.fullPeople, this.fullRelationships);
+    } else {
+      this.siblingChoices.delete(personId);
+      this.siblingChoices.set(personId, true);
     }
-    this.siblingChoices.delete(personId);
-    this.siblingChoices.set(personId, open);
     this.applyWindowView({ preserveViewport: true, anchorId: personId, siblingAnchorId: personId });
   }
 
@@ -957,7 +960,10 @@ export class GlobeScene extends CoreGlobeScene {
     const drawableRelationships = this.fullRelationships.filter(link => !closedAncestorLink(link, effectiveFolds));
     actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
     this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
-    this.siblingBranchFamilies = siblings.controls.filter(control=>actualIds.has(control.personId));
+    this.siblingBranchFamilies = this.relationshipPath ? []
+      : siblingControlsForVisible(siblings.controls, actualIds, siblings.idsByPerson).map(control =>
+        side.sides.has(control.personId) && control.personId !== side.active
+          ? { ...control, expanded: false, shownIds: [], activateSide: true } : control);
     this.lateralLayoutLinks = this.relationshipPath ? [] : this.siblingBridgeLinks;
     this.lateralSiblingIds = siblings.idsByPerson;
     if (this.focusedId && !actualIds.has(this.focusedId)) {

@@ -396,24 +396,31 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   const openedParents = options.openedAncestorIds || new Set();
   const expandedFamilies = options.expandedFamilyIds || new Set();
   const families = familyExpansionGroups(known, relationships);
-  let changed = true;
-  while (changed) {
-    const before = visible.size;
-    for (const [id, open] of choices) {
-      if (!open || !visible.has(id)) continue;
-      for (const sibling of siblingsOf(id)) addHousehold(sibling);
+  const expand = (includeSiblings) => {
+    let changed = true;
+    while (changed) {
+      const before = visible.size;
+      if (includeSiblings) for (const [id, open] of choices) {
+        if (!open || !visible.has(id)) continue;
+        for (const sibling of siblingsOf(id)) addHousehold(sibling);
+      }
+      for (const id of openedParents) {
+        if (!visible.has(id) || closedAncestors.has(id)) continue;
+        for (const parent of parents.get(id) || []) if (candidateIds.has(parent)) addHousehold(parent, candidateIds);
+      }
+      for (const familyId of expandedFamilies) {
+        const family = families.get(familyId);
+        if (!family || !family.parentIds.some(id => visible.has(id))) continue;
+        for (const id of [...family.parentIds, ...family.childIds]) addHousehold(id);
+      }
+      changed = visible.size > before;
     }
-    for (const id of openedParents) {
-      if (!visible.has(id) || closedAncestors.has(id)) continue;
-      for (const parent of parents.get(id) || []) if (candidateIds.has(parent)) addHousehold(parent, candidateIds);
-    }
-    for (const familyId of expandedFamilies) {
-      const family = families.get(familyId);
-      if (!family || !family.parentIds.some(id => visible.has(id))) continue;
-      for (const id of [...family.parentIds, ...family.childIds]) addHousehold(id);
-    }
-    changed = visible.size > before;
-  }
+  };
+  // Relatives already present through independent ancestor/descendant
+  // controls must not be removed by a sibling toggle.
+  expand(false);
+  const independent = new Set(visible);
+  expand(true);
 
   const controls = [], lateralLinks = [], idsByPerson = new Map();
   for (const id of visible) {
@@ -427,13 +434,39 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
         lateralLinks.push({ from: id, to: sibling });
       }
     }
-    const actionable = siblings.filter(sibling => sibling !== rootId && !direct.has(sibling));
+    const actionable = siblings.filter(sibling => sibling !== rootId && !direct.has(sibling) && !independent.has(sibling));
     if (!actionable.length) continue;
-    controls.push({ personId: id, name: names.get(id),
-      expanded: actionable.every(sibling => visible.has(sibling) && [...(spouses.get(sibling) || [])].every(mate => visible.has(mate))),
-    });
+    controls.push({ personId: id, name: names.get(id), actionableIds: actionable });
   }
-  return { visible, controls, lateralLinks, idsByPerson };
+  return { visible, controls: siblingControlsForVisible(controls, visible, idsByPerson), lateralLinks, idsByPerson, independent };
+}
+
+// Recalculate from the FINAL connected tree, not the pre-pruning candidate
+// set. One visible actionable sibling is enough to make this a collapse
+// control, even if some half-siblings or spouses are missing.
+export function siblingControlsForVisible(controls, visible, idsByPerson) {
+  return controls.filter(c => visible.has(c.personId)).map(c => {
+    const shownIds = c.actionableIds.filter(id => visible.has(id));
+    const shownCount = (idsByPerson.get(c.personId) || []).filter(id => visible.has(id)).length;
+    return { ...c, shownIds, shownCount, expanded: shownIds.length > 0 };
+  });
+}
+
+// Clear any explicit permission which would otherwise immediately reveal
+// the same sibling again, including overlapping half-sibling requests.
+export function collapseSiblingChoices(choices, personId, shownIds, people, relationships) {
+  const targets = new Set(shownIds);
+  const known = new Set(people.map(p => p.id));
+  const {parents, children} = parentChildMaps(known, relationships);
+  for (const [anchor, open] of choices) {
+    if (!open) continue;
+    if (anchor === personId || targets.has(anchor) ||
+        [...(parents.get(anchor) || [])].some(parent =>
+          [...(children.get(parent) || [])].some(id => id !== anchor && targets.has(id)))) {
+      choices.delete(anchor);
+    }
+  }
+  choices.set(personId, false);
 }
 
 // An expanded sibling can legitimately remain visible when the parents are

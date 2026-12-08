@@ -49,6 +49,36 @@ export function recordedRoyalTitle(individual) {
   }
   return null;
 }
+// Match explicit role fields only; never infer service from a relative's
+// occupation, a surname, a war-era date, or an ambiguous civilian rank.
+export function recordedServiceRoles(individual) {
+  const result = {};
+  let event = false;
+  for (const line of individual?.rawLines || []) {
+    if (/^1\s/.test(line)) event = /^1 EVEN(?:\s|$)/i.test(line);
+    const field = line.match(/^1 (?:OCCU|TITL|MILI|_MILT) (.+)$/i)?.[1];
+    const name = line.match(/^1 NAME (.+)$/i)?.[1] || '';
+    const suffix = name.match(/\/[^/]*\/\s*(.+)$/)?.[1];
+    const prefix = name.match(/^(?:Rev(?:erend)?\.?|Father|Fr\.|Bishop|Archbishop|Pope)\s+/i)?.[0]?.trim();
+    const militaryEvent = /^1 (?:MILI|_MILT)(?:\s|$)/i.test(line)
+      ? field || 'Military service' : null;
+    const eventType = event ? line.match(/^2 TYPE (.+)$/i)?.[1] : null;
+    for (const value of [field, suffix, prefix, eventType, militaryEvent].filter(Boolean)) {
+      const role = value.trim();
+      if (/^(?:retired\s+)?(?:catholic\s+|orthodox\s+|anglican\s+|lutheran\s+|methodist\s+|baptist\s+|parish\s+|ordained\s+|roman catholic\s+)?(?:priest|pastor|bishop|archbishop|cardinal|pope|vicar|chaplain|clergyman|clergy|curé|prêtre|pappi|präst|reverend|rev\.?|father|fr\.)(?:$|[\s,;(])/i.test(role) ||
+          /^(?:ordained|christian|church|religious|methodist|baptist|presbyterian|lutheran|protestant) minister\b/i.test(role)) {
+        result.clergyRole ||= role;
+      }
+      if (/^(?:retired\s+)?(?:soldier|soldat|sotilas|military (?:service|veteran|officer|personnel)|armed forces|army (?:service|officer|veteran|soldier)|navy (?:service|officer|veteran|sailor)|air force (?:service|officer|veteran|pilot)|marine corps|war veteran|infantryman|cavalryman|enlisted in (?:the )?(?:army|navy|air force|marines))\b/i.test(role) ||
+          /^(?:U\.?S\.?\s+|Canadian\s+|British\s+|French\s+)?(?:Army|Navy|Air Force|Marine Corps|Coast Guard)\b(?:\s*[,;]|\s*$|\s+(?:veteran|service|officer|enlisted|reserve))/i.test(role) ||
+          /^(?:sergeant|corporal|colonel|lieutenant colonel|brigadier general|major general|lieutenant general)\b/i.test(role) || value === militaryEvent) {
+        result.militaryRole ||= role;
+      }
+    }
+  }
+  return result;
+}
+
 export function attachHistoricalDistinctions(person, individual) {
   const image = HISTORICAL_PORTRAITS[person.id];
   if (image) {
@@ -57,6 +87,7 @@ export function attachHistoricalDistinctions(person, individual) {
   }
   const title = recordedRoyalTitle(individual);
   if (title) person.royalTitle = title;
+  Object.assign(person, recordedServiceRoles(individual));
   const ancestry = DOCUMENTED_INDIGENOUS_ANCESTRY[person.id];
   if (ancestry && Number.isFinite(ancestry.fraction) && ancestry.fraction >= .25 && ancestry.fraction <= 1 && ancestry.source) person.documentedIndigenousAncestry = ancestry;
 }

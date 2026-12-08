@@ -33,17 +33,32 @@ const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
   assert.ok(!result.visible.includes('I352435523781'),'unrelated spouse line stays hidden');
   assert.equal(result.controls,0);
   assert.equal(await p.locator('#personPanel').evaluate(el=>el.classList.contains('open')),false);
-  await p.waitForFunction(()=>window.__checkedLineScene.hitAreas.some(h=>h.id==='I40538616551'&&h.placement)&&!window.__checkedLineScene.focusFrame);
+  await p.waitForFunction(()=>window.__checkedLineScene.hitAreas.length===29&&!window.__checkedLineScene.focusFrame);
+  const framing = await p.evaluate(()=>{
+   const s=window.__checkedLineScene, rect=s.canvas.getBoundingClientRect();
+   const top=Math.max(rect.top,document.querySelector('.tree-hud').getBoundingClientRect().bottom,
+    document.querySelector('.search-shell').getBoundingClientRect().bottom)-rect.top;
+   const bottom=Math.min(rect.bottom,document.querySelector('.line-focus-status').getBoundingClientRect().top,
+    document.querySelector('.interaction-hint').getBoundingClientRect().top)-rect.top;
+   return {outside:s.hitAreas.filter(h=>h.x<0||h.x>rect.width||h.y<top||h.y>bottom).map(h=>h.id),
+    selected:s.focusedId, gap:s.cameraGap, oldGap:s.relationshipView.camera.gap};
+  });
+  assert.deepEqual(framing.outside,[]);
+  assert.equal(framing.selected,'I40538616551');
+  assert(framing.gap>framing.oldGap,JSON.stringify(framing));
   if(process.env.SHOT_DIR) await p.screenshot({path:process.env.SHOT_DIR+'/surname-'+width+'.png'});
+  await p.mouse.move(width*.55,440);
+  await p.mouse.wheel(0,-280);
+  await p.waitForFunction(gap=>Math.abs(window.__checkedLineScene.cameraGap-gap)>.2,framing.gap);
   if(width<500)await p.getByRole('button',{name:'Family atlas menu'}).click();
   await p.getByRole('button',{name:'Back to tree'}).click();
   assert.equal(await p.locator('#personPanel').evaluate(el=>el.classList.contains('open')),true);
   await p.getByRole('status').filter({hasText:'Poirier line'}).waitFor({state:'hidden'});
   const restored=await p.evaluate(()=>{
-   const s=window.__checkedLineScene;return {view:s.viewTargetId,temporary:!!s.relationshipView,ordinary:[...s.baseVisibleIds]};
+   const s=window.__checkedLineScene;return {view:s.viewTargetId,temporary:!!s.relationshipView,ordinary:[...s.baseVisibleIds],gap:s.cameraGap};
   });
-  assert.deepEqual(restored,{view:'I40538616551',temporary:false,ordinary:result.ordinary});
-  console.log(width+'px: 14 exact generations, 29 cards, no side branches; previous view restored');
+  assert.deepEqual(restored,{view:'I40538616551',temporary:false,ordinary:result.ordinary,gap:framing.oldGap});
+  console.log(width+'px: 14 generations fit within the usable screen; previous view restored');
   await p.close();
  }}finally{await browser.close()}
 })().catch(e=>{console.error(e.stack);process.exitCode=1});

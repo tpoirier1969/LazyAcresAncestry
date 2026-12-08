@@ -156,18 +156,17 @@ function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
 
 export function traceMilitaryShield(ctx, w, height, inset = 0) {
   const left = w * .018 + inset, right = w * .982 - inset;
-  const shoulder = w * .231 + inset, scallop = w * .154 + inset;
+  const shoulder = w * .235 + inset, peak = w * .128 + inset;
   const mid = height - w * .68 - inset, base = height - w * .020 - inset;
   ctx.beginPath();
+  // Raised center point, sweeping shoulders and a single long taper.
   ctx.moveTo(left, shoulder);
-  ctx.bezierCurveTo(w*.102,shoulder-w*.002,w*.169,scallop,w*.216,scallop);
-  ctx.bezierCurveTo(w*.287,scallop,w*.359,shoulder+w*.025,w*.5,shoulder-w*.032);
-  ctx.bezierCurveTo(w*.641,shoulder+w*.025,w*.713,scallop,w*.784,scallop);
-  ctx.bezierCurveTo(w*.831,scallop,w*.898,shoulder-w*.002,right,shoulder);
-  ctx.bezierCurveTo(right-w*.017,shoulder+w*.17,right-w*.004,mid-w*.16,right-w*.036,mid);
-  ctx.bezierCurveTo(right-w*.029,base-w*.302,w*.818,base-w*.108,w*.5,base);
-  ctx.bezierCurveTo(w*.182,base-w*.108,left+w*.029,base-w*.302,left+w*.036,mid);
-  ctx.bezierCurveTo(left+w*.004,mid-w*.16,left+w*.017,shoulder+w*.17,left,shoulder);
+  ctx.bezierCurveTo(w*.177,shoulder+w*.021,w*.373,peak+w*.088,w*.5,peak);
+  ctx.bezierCurveTo(w*.627,peak+w*.088,w*.823,shoulder+w*.021,right,shoulder);
+  ctx.bezierCurveTo(right-w*.011,shoulder+w*.19,right-w*.029,mid-w*.11,right-w*.054,mid);
+  ctx.bezierCurveTo(right-w*.075,base-w*.306,w*.860,base-w*.117,w*.5,base);
+  ctx.bezierCurveTo(w*.140,base-w*.117,left+w*.075,base-w*.306,left+w*.054,mid);
+  ctx.bezierCurveTo(left+w*.029,mid-w*.11,left+w*.011,shoulder+w*.19,left,shoulder);
   ctx.closePath();
 }
 

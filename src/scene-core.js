@@ -774,6 +774,64 @@ export class GlobeScene {
       iterations: 10,
     });
     const target = centered.solved ? centered : front;
+    this.animateCameraTo(target,targetGap);
+  }
+
+  fitVisibleLine(focusedId, bounds) {
+    const units = [...this.positions.values()];
+    const {left,right,top,bottom} = bounds || {};
+    if (!units.length || ![left,right,top,bottom].every(Number.isFinite) ||
+        right <= left || bottom <= top) return false;
+    const xy = units.map(u=>this.surfaceXY(u));
+    const midway = key => (Math.min(...xy.map(p=>p[key]))+Math.max(...xy.map(p=>p[key])))/2;
+    const center = tangentPoint(midway('x'),midway('y'),RADIUS);
+    const front = yawPitchToFront(center);
+    const desired = {x:(left+right)/2,y:(top+bottom)/2};
+    const artwork = plaqueArtworkGeometry(520);
+    const projectionAt = (gap,target) => {
+      const camera = this.cameraAt(gap);
+      const centered = solveFocusedZoomAnchor({local:center,...front,camera,radius:RADIUS,target,iterations:12});
+      const pose = centered.solved ? centered : front;
+      let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+      for(const local of units) {
+        const unit = rotatePoint(local,pose.yaw,pose.pitch);
+        const projected = projectSpherePoint(unit,camera,RADIUS);
+        const frame = projected && projectedTangentFrame(unit,camera,RADIUS,PLAQUE.width,PLAQUE.height);
+        if (!frame) return null;
+        // Match the renderer: tiny cards become overview markers; larger
+        // cards must fit as full projected artwork, not just as center points.
+        const mini = Math.hypot(frame.xAxis.x,frame.xAxis.y)*2<20 || Math.hypot(frame.yAxis.x,frame.yAxis.y)*2<8;
+        const expanded = mini ? null : extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding);
+        const x = expanded?.center.x ?? projected.x, y = expanded?.center.y ?? projected.y;
+        const rx = expanded ? Math.abs(expanded.xAxis.x)+Math.abs(expanded.yAxis.x)+4 : 8;
+        const ry = expanded ? Math.abs(expanded.xAxis.y)+Math.abs(expanded.yAxis.y)*1.12+4 : 8;
+        x0=Math.min(x0,x-rx);x1=Math.max(x1,x+rx);y0=Math.min(y0,y-ry);y1=Math.max(y1,y+ry);
+      }
+      return {pose,x0,x1,y0,y1};
+    };
+    const at = gap => {
+      const projected = projectionAt(gap,desired);
+      if (!projected) return null;
+      const corrected = { x:desired.x*2-(projected.x0+projected.x1)/2,
+        y:desired.y*2-(projected.y0+projected.y1)/2 };
+      return projectionAt(gap,corrected) || projected;
+    };
+    const fits = p => p && p.x0>=left && p.x1<=right && p.y0>=top && p.y1<=bottom;
+    let lo=DEFAULT_GAP,hi=ABSOLUTE_MAX_GAP,best=at(hi);
+    if (!fits(best)) return false;
+    for(let i=0;i<17;i++){
+      const gap=(lo+hi)/2,candidate=at(gap);
+      if(fits(candidate)){hi=gap;best=candidate;}else lo=gap;
+    }
+    this.clearHover();
+    this.stopMotion();
+    this.cancelFocus();
+    this.focusedId=focusedId;
+    this.animateCameraTo(best.pose,hi);
+    return true;
+  }
+
+  animateCameraTo(target,targetGap) {
     const behavior = cameraBehavior(this.cameraGap, MIN_GAP, OVERVIEW_GAP);
     const from = { yaw: this.yaw, pitch: this.pitch, gap: this.cameraGap };
     if (this.reduceMotion) {

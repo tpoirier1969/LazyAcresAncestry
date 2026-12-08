@@ -470,7 +470,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView();
   }
 
-  showRelationshipPath(result, targetPoint = null) {
+  showRelationshipPath(result, targetPoint = null, fitBounds = null) {
     if (!this.relationshipView) {
       this.relationshipView = {
         baseVisibleIds: new Set(this.baseVisibleIds),
@@ -508,9 +508,10 @@ export class GlobeScene extends CoreGlobeScene {
     this.packedBranchIds = new Set();
     this.applyWindowView();
     if (result.kind === 'surname-line') {
-      // Start with readable plaques at the recent end, not fourteen
-      // generations reduced to anonymous dots on a phone screen.
-      this.focus(result.firstId, { targetPoint, zoomToPerson: true });
+      // The surname view opens with all its generations visible. Keep the
+      // selected person highlighted; only the camera fits the whole group.
+      if (this.fitVisibleLine(result.firstId,fitBounds)) return;
+      this.focus(result.path[Math.floor(result.path.length/2)], { targetPoint, fitGap:155 });
       return;
     }
     const middle = result.path[Math.floor(result.path.length / 2)];

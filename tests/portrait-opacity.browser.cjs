@@ -95,6 +95,10 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const inset = shieldInsetGeometry(size);
       const shieldPath = document.createElement('canvas').getContext('2d');
       traceMilitaryShield(shieldPath, size, geometry.height);
+      const raisedPeak = shieldPath.isPointInPath(size*.5,size*.15)
+        && !shieldPath.isPointInPath(size*.2,size*.15)
+        && shieldPath.isPointInPath(size*.07,size*.26)
+        && shieldPath.isPointInPath(size*.5,geometry.height-size*.055);
       const bottomY = inset.y + inset.scale * (geometry.barTop + geometry.baseHeight * .31);
       const plateInside = [0.052,0.948].every(x =>
         shieldPath.isPointInPath(inset.x + inset.scale * size * x, bottomY - 2));
@@ -135,10 +139,11 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, surrounds, warmWood, crest, plateInside, relativeRoom };
+      return { bounds, surrounds, warmWood, crest, plateInside, relativeRoom, raisedPeak };
     });
     const { noble, crown, mitre, shield, ship, feather } = badges.bounds;
     assert(badges.crest, 'Hooked gold beak visibly contrasts with the blue head');
+    assert(badges.raisedPeak, 'the shield has a raised central point and a long pointed taper');
     assert(badges.plateInside, 'Both lower plate corners sit inside the curved shield');
     assert(badges.relativeRoom >= 1.09 && badges.relativeRoom <= 1.11, 'Give the field about 10% more room relative to the insets');
     assert.deepEqual(badges.surrounds,[true,true,true,true],

@@ -303,9 +303,16 @@ function toggleSurnameLine() {
   const caution = result.stop === 'ambiguous' || result.stop === 'surname-gap' || result.stop === 'cycle'
     ? ' ' + stopMessage[result.stop] : '';
   setLineStatus(result.label + ' line · ' + count + (count === 1 ? ' generation' : ' generations') + caution);
-  const point = visibleMapFocusPoint();
-  point.y = canvas.getBoundingClientRect().height * .72;
-  scene.showRelationshipPath(result, point);
+  const rect = canvas.getBoundingClientRect();
+  const bottomOf = selector => document.querySelector(selector)?.getBoundingClientRect().bottom ?? rect.top;
+  const topOf = selector => document.querySelector(selector)?.getBoundingClientRect().top ?? rect.bottom;
+  const bounds = {
+    left:(rail?.offsetWidth || 0)+12,
+    right:rect.width-12,
+    top:Math.max(rect.top,bottomOf('.tree-hud'),bottomOf('.search-shell'))-rect.top+10,
+    bottom:Math.min(rect.bottom,topOf('.line-focus-status'),topOf('.interaction-hint'))-rect.top-10,
+  };
+  scene.showRelationshipPath(result, visibleMapFocusPoint(),bounds);
 }
 
 function goHome() {

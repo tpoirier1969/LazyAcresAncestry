@@ -1764,3 +1764,15 @@ for (const [id, death, burial, scan] of [["I_LAA_THOMAS_THOMASSON_RANTA_18350413
 }
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I_LAA_THOMAS_THOMASSON_RANTA_18350413')), 'F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA');
 assert.ok(after.individuals.get('I_LAA_WALLBORG_LARSDOTTER_TOPPILA_RANTA').fams.includes('F_LAA_THOMAS_RANTA_WALLBORG_TOPPILA'));
+
+// Detroit death records corroborate the Wroblewski father and child without modifying links.
+for (const [id, burial, place, citation, linkKey] of [["I352503217661","18 DEC 1922","Mount Olivet Cemetery","S_LAA_MI_WALENTY_WROBLEWSKI_DEATH_1922","fams"],["I352503217666","21 OCT 1902","Mount Elliott Cemetery","S_LAA_MI_CATHERINE_WROBLEWSKI_INFANT_1902","famc"]]) {
+ const person=after.individuals.get(id);
+ const old=before.individuals.get(id);
+ const record=person.rawLines.join('\n');
+ assert.ok(record.includes('1 BURI\n2 DATE '+burial+'\n2 PLAC '+place));
+ assert.ok(record.includes('2 SOUR @'+citation+'@'));
+ assert.ok(after.sources.has(citation));
+ for (const key of [linkKey,'birth','death','media']) assert.deepEqual(person[key],old[key]);
+}
+assert.ok(after.individuals.get('I352503217661').rawLines.includes('1 OCCU Laborer'));

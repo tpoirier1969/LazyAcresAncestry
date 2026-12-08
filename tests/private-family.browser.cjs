@@ -123,7 +123,15 @@ const payload = {
     await page.locator('[data-action="people"]').click();
     await page.getByText('Private relatives: signed in').waitFor();
 
+    const assertPrivateViewNotStored = async () => {
+      const rememberedView = await page.evaluate(() => localStorage.getItem('lazy_acres_ancestry_tree_view') || '');
+      assert(!rememberedView.includes(id));
+      assert(!rememberedView.includes(name));
+    };
+    // Cover both save-on-interaction and pagehide when leaving a private view.
+    await assertPrivateViewNotStored();
     await change(null);
+    await assertPrivateViewNotStored();
     await page.locator('#searchInput').fill(name);
     assert.equal(await select.count(),0);
     assert.equal(await panel.getByRole('heading',{ name }).count(),0);

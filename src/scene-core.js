@@ -9,7 +9,7 @@ import {
   tangentPoint,
   yawPitchToFront,
 } from './geometry.js';
-import { cameraBehavior } from './camera-behavior.js';
+import { cameraBehavior, TREE_CAMERA_GAP } from './camera-behavior.js';
 import { plaqueTexture, plaqueArtworkGeometry } from './plaque.js';
 import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaque-projection.js';
 import { layoutSample } from './layout.js';
@@ -29,9 +29,9 @@ const RADIUS = Math.max(225, requiredSphereRadius({
   spacingFactor: 1.8,
 }));
 const DEFAULT_GAP = 7.2;
-const MIN_GAP = 3.8;
+const MIN_GAP = TREE_CAMERA_GAP.min;
 const OVERVIEW_GAP = 155;
-const ABSOLUTE_MAX_GAP = 520;
+const ABSOLUTE_MAX_GAP = TREE_CAMERA_GAP.max;
 const RELATIONSHIP_PLAN_DEFER_THRESHOLD = 700;
 
 export const HOVER_DELAY_MS = 1250;
@@ -58,7 +58,9 @@ const NAMEPLATE_HALF_CLEARANCE = PLAQUE.width * .56;
 const SIBLING_DASH_PATTERN = [4, 4];
 const FAMILY_ROUTE_OVERLAP_MARGIN = PLAQUE.width * 0.12;
 const FAMILY_CROSSING_MARGIN = PLAQUE.width * 0.14;
-const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.84;
+// Keep the offset below the bottom of the plaque (0.60 heights plus
+// clearance) without spending the space reserved for the descent rail.
+const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.74;
 const FAMILY_OVERPASS_STEP = PLAQUE.height * 0.35;
 const FAMILY_ROUTE_EPSILON = 1e-5;
 // Physical plaque top plus fixed-size overlay/line clearance at the least
@@ -155,8 +157,12 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
       for (const b of existing) {
         if (a.kind === 'horizontal' && b.kind === 'horizontal') {
           const overlap = intervalOverlapLength(a.x1, a.x2, b.x1, b.x2);
-          if (overlap > 0 && Math.abs(a.y1 - b.y1) < FAMILY_PARALLEL_GAP) {
-            score += 120 + overlap * 12;
+          const gap = Math.abs(a.y1 - b.y1);
+          if (overlap > 0 && gap < FAMILY_PARALLEL_GAP) {
+            // A nearly coincident connector is substantially harder to read
+            // than a nearby but visibly separate one.
+            const similarity = 1 - gap / FAMILY_PARALLEL_GAP;
+            score += (300 + overlap * 12) * similarity;
           }
           continue;
         }
@@ -235,7 +241,6 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     if (route.parentPoints.length < 2) continue;
     const occupied = new Set(coupleLanes
       .filter(other => Math.abs(other.source.y - route.source.y) < FAMILY_ROUTE_EPSILON
-        && !other.parents.some(id => route.parents.includes(id))
         && (Math.abs(other.parentMinX - route.parentMinX) > FAMILY_ROUTE_EPSILON || Math.abs(other.parentMaxX - route.parentMaxX) > FAMILY_ROUTE_EPSILON)
         && intervalOverlapLength(other.parentMinX, other.parentMaxX, route.parentMinX, route.parentMaxX) > FAMILY_ROUTE_EPSILON)
       .map(other => other.parentBarLane));
@@ -282,7 +287,12 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     const extraSlots = foreignArrows.map(({point}) => (
       (point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - route.childAnchorY) * direction
     )).filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
-    const stems = [...new Set([...familyStemCandidates(route.stemRange), ...extraSlots])];
+    const nearbyRailSlots = neighbors.filter(other => (
+      other.maxX > route.minX && other.minX < route.maxX
+    )).flatMap(other => [other.railY - FAMILY_PARALLEL_GAP, other.railY + FAMILY_PARALLEL_GAP])
+      .map(y => (y - route.childAnchorY) * direction)
+      .filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
+    const stems = [...new Set([...familyStemCandidates(route.stemRange), ...extraSlots, ...nearbyRailSlots])];
     stems.forEach((stemLength, stemIndex) => {
       const railY = railYForStem(route, stemLength);
       sourceXs.forEach((sourceX, sourceIndex) => {
@@ -354,10 +364,16 @@ function foreignArrowClearanceCost(route, arrowPoints) {
       const ceiling = point.y + (hasArrow && !ownEndpoint ? ANCESTOR_ARROW_RAIL_CLEARANCE : ANCESTOR_ARROW_TOP + .10);
       const left = Math.min(x1,x2), right = Math.max(x1,x2);
       const bottom = Math.min(y1,y2), top = Math.max(y1,y2);
+      const floor = point.y - PLAQUE.height * .60;
       if (right < point.x - margin || left > point.x + margin ||
-          top < point.y - PLAQUE.height * .60 ||
-          bottom >= ceiling - FAMILY_ROUTE_EPSILON) continue;
-      cost += 280 + Math.max(0,ceiling-bottom)*180;
+          top < floor || bottom >= ceiling - FAMILY_ROUTE_EPSILON) continue;
+      const depth = Math.abs(top - bottom) < FAMILY_ROUTE_EPSILON
+        ? ceiling - bottom
+        : Math.min(top, ceiling) - Math.max(bottom, floor);
+      // Only count the segment inside the actual obstacle. Penalizing a
+      // whole stem down to its rail used to reward coincident high rails
+      // in dense rows even when the competing stems cleared equally well.
+      cost += 280 + Math.max(0, depth) * 180;
     }
   }
   return cost;

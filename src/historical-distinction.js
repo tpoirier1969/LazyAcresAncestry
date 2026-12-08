@@ -12,6 +12,7 @@ export const HISTORICAL_PORTRAITS = {
   I350039331113:portrait('King Hugh Capet.jpg','2/20','Carl von Steuben, 19th-century Versailles retrospective portrait'),
   I350039331800:pepin,
   I350039396149:pepin,
+  I350146034694:portrait('Enameled stone effigy of Eleanor of Aquitane from her tomb in the Abbey of Fontevrand, France LCCN98508792.jpg','8/8a','1901 print of Eleanor of Aquitaine’s Fontevraud tomb effigy (Library of Congress)'),
   I350146216731:portrait('Henry2.jpg','4/46','Anonymous medieval manuscript portrait'),
   I350157018120:portrait('Konrad2.jpg','0/08','Anonymous 11th-century miniature'),
   I350157016757:portrait('Henry4, Holy Roman Emperor.jpg','2/24','Anonymous 12th-century manuscript portrait'),
@@ -26,11 +27,20 @@ export const HISTORICAL_PORTRAITS = {
   I350039328083:portrait('Louis-Félix Amiel-Philippe II dit Philippe-Auguste Roi de France (1165-1223).jpg','9/9d','Louis-Félix Amiel, 19th-century Versailles retrospective portrait'),
   I350039328018:louisVIII,
   I350057371036:louisVIII,
+  I352548097066:portrait('Henry the Young King.jpg','7/72','Retrospective manuscript illustration from the Becket Leaves, British Library Loan MS 88'),
+  I352548097868:portrait('John of England (John Lackland).jpg','0/0c','Matthew Paris, 13th-century retrospective portrait, British Library Royal MS 14 C VII, folio 9'),
   I352548097355:portrait('Richard Leon.jpg','c/c6','Anonymous manuscript image, circa 1255')
 };
 // Explicit evidence only. Do not infer ethnicity from names, appearance, or
 // a speculative link. A future documented fraction is entered with provenance.
 export const DOCUMENTED_INDIGENOUS_ANCESTRY = {};
+// The original claim remains in the archive. Origo Gentis Langobardorum
+// §§1–2 names Gambara as the chiefs' mother and calls Agilmund the first
+// named king; it does not document a queenship for her.
+const UNVERIFIED_ROYAL_TITLES = {
+  I350158017181: 'https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Origo_Gentis_Langobardorum*.html',
+};
+
 export function recordedRoyalTitle(individual) {
   if (!individual) return null;
   const lines = individual.rawLines || [];
@@ -65,13 +75,18 @@ export function recordedServiceRoles(individual) {
     const eventType = event ? line.match(/^2 TYPE (.+)$/i)?.[1] : null;
     for (const value of [field, suffix, prefix, eventType, militaryEvent].filter(Boolean)) {
       const role = value.trim();
+      // A bishop-elect is not itself an ordained role. Some historical records
+      // list an actual subsequent office after this designation.
+      const laterArchbishop = role.match(/^bishop[- ]elect of [^,;]+[,;]\s*(archbishop of [^,;]+)(?:[,;]|$)/i)?.[1];
+      if (laterArchbishop) result.clergyRole ||= laterArchbishop;
       if (/^(?:retired\s+)?(?:catholic\s+|orthodox\s+|anglican\s+|lutheran\s+|methodist\s+|baptist\s+|parish\s+|ordained\s+|roman catholic\s+)?(?:priest|pastor|bishop|archbishop|cardinal|pope|vicar|chaplain|clergyman|clergy|curé|prêtre|pappi|präst|reverend|rev\.?|father|fr\.)(?:$|[\s,;(])/i.test(role) ||
           /^(?:ordained|christian|church|religious|methodist|baptist|presbyterian|lutheran|protestant) minister\b/i.test(role)) {
         result.clergyRole ||= role;
       }
       if (/^(?:retired\s+)?(?:soldier|soldat|sotilas|military (?:service|veteran|officer|personnel)|armed forces|army (?:service|officer|veteran|soldier)|navy (?:service|officer|veteran|sailor)|air force (?:service|officer|veteran|pilot)|marine corps|war veteran|infantryman|cavalryman|enlisted in (?:the )?(?:army|navy|air force|marines))\b/i.test(role) ||
           /^(?:U\.?S\.?\s+|Canadian\s+|British\s+|French\s+)?(?:Army|Navy|Air Force|Marine Corps|Coast Guard)\b(?:\s*[,;]|\s*$|\s+(?:veteran|service|officer|enlisted|reserve))/i.test(role) ||
-          /^(?:sergeant|corporal|colonel|lieutenant colonel|brigadier general|major general|lieutenant general)\b/i.test(role) || value === militaryEvent) {
+          /^(?:(?:master|staff|technical) sergeant|sergeant|corporal|colonel|lieutenant colonel|brigadier general|major general|lieutenant general)\b/i.test(role) ||
+          /\b(?:corporal|sergeant)\s*,\s*U\.?S\.?\s+Army Air (?:Corps|Forces)\b/i.test(role) || value === militaryEvent) {
         result.militaryRole ||= role;
       }
     }
@@ -85,7 +100,7 @@ export function attachHistoricalDistinctions(person, individual) {
     person.historicalPortrait = image;
     if (!person.photo) person.photo = image.url;
   }
-  const title = recordedRoyalTitle(individual);
+  const title = UNVERIFIED_ROYAL_TITLES[person.id] ? null : recordedRoyalTitle(individual);
   if (title) person.royalTitle = title;
   Object.assign(person, recordedServiceRoles(individual));
   const ancestry = DOCUMENTED_INDIGENOUS_ANCESTRY[person.id];

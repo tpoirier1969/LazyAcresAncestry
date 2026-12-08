@@ -333,10 +333,86 @@ function chooseCorridorLayout(planar, rows, originFamily, pairs, relationships, 
   return selected;
 }
 
+export function ancestryCorridorPenalties(points, relationships, targetId) {
+  const pairs = buildLineagePairs(targetId, relationships, buildSpouseAdjacency(relationships));
+  const origins = buildOriginFamilyMap(relationships);
+  const children = new Map();
+  for (const [id, family] of origins) {
+    if (!children.has(family)) children.set(family, []);
+    children.get(family).push(id);
+  }
+  return pairs.map(({ first, second, firstParents, secondParents, firstFamily, secondFamily }) => {
+    const a = points.get(first), b = points.get(second);
+    if (!a || !b) return 0;
+    const pivot = (a.x + b.x) / 2;
+    const direction = a.x < b.x ? -1 : 1;
+    const excess = (parents, family, side) => [...new Set([...parents, ...(children.get(family) || [])])]
+      .reduce((sum, id) => {
+        const point = points.get(id);
+        return point ? sum + Math.max(0, side * (pivot - point.x) + 1e-4) : sum;
+      }, 0);
+    return excess(firstParents, firstFamily, direction) + excess(secondParents, secondFamily, -direction);
+  });
+}
+
+export function preserveAncestorCorridors(points, relationships, targetId, carryAncestry = false, pairIndex = null) {
+  const spouses = buildSpouseAdjacency(relationships);
+  const pairs = buildLineagePairs(targetId, relationships, spouses);
+  if (pairIndex !== null) pairs.splice(0, pairs.length, ...pairs.slice(pairIndex, pairIndex + 1));
+  if (!pairs.length) return points;
+  const candidate = new Map([...points].map(([id, point]) => [id, { ...point }]));
+  const rows = new Map();
+  const assigned = new Set();
+  for (const [id, point] of candidate) {
+    if (assigned.has(id)) continue;
+    const row = rowKey(point.y);
+    const ids = [id];
+    assigned.add(id);
+    for (const member of ids) for (const spouse of spouses.get(member) || []) {
+      const spousePoint = candidate.get(spouse);
+      if (assigned.has(spouse) || !spousePoint || rowKey(spousePoint.y) !== row) continue;
+      ids.push(spouse);
+      assigned.add(spouse);
+    }
+    if (!rows.has(row)) rows.set(row, []);
+    rows.get(row).push({ ids });
+  }
+  const reserved = fixOriginFamilyCorridors(candidate, [...rows.values()], buildOriginFamilyMap(relationships), pairs, true);
+  if (carryAncestry) {
+    const childrenByParent = new Map();
+    for (const {type, from, to} of relationships) if (type === 'parent') {
+      if (!childrenByParent.has(from)) childrenByParent.set(from, new Set());
+      childrenByParent.get(from).add(to);
+    }
+    const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+    const bounds = block => {
+      const xs = block.ids.map(id => candidate.get(id).x);
+      return { left: Math.min(...xs), right: Math.max(...xs) };
+    };
+    for (const [, blocks] of [...rows].sort(([a],[b]) => Number(a) - Number(b))) {
+      blocks.sort((a,b) => bounds(a).left - bounds(b).left);
+      for (const [i, block] of blocks.entries()) {
+        if (reserved.has(block) || block.ids.includes(targetId)) continue;
+        const children = new Set(block.ids.flatMap(id => [...(childrenByParent.get(id) || [])]));
+        const dxs = [...children].filter(id => candidate.has(id)).map(id => candidate.get(id).x - points.get(id).x);
+        if (!dxs.length || dxs.some(dx => dx > 0) && dxs.some(dx => dx < 0)) continue;
+        const desired = average(dxs);
+        if (Math.abs(desired) < 1e-7) continue;
+        const {left,right} = bounds(block);
+        const lo = blocks[i-1] ? Math.min(0, bounds(blocks[i-1]).right + gap - left) : -Infinity;
+        const hi = blocks[i+1] ? Math.max(0, bounds(blocks[i+1]).left - gap - right) : Infinity;
+        const dx = Math.max(lo, Math.min(hi, desired));
+        for (const id of block.ids) candidate.get(id).x += dx;
+      }
+    }
+  }
+  return candidate;
+}
+
 // Keep the baseline pack and move only households whose origin contradicts
 // their side of an existing couple. Space is opened locally, not by recentering
 // or rescaling a complete generation each time a branch is revealed.
-function fixOriginFamilyCorridors(planar, rows, originFamily, pairs) {
+function fixOriginFamilyCorridors(planar, rows, originFamily, pairs, alignChildCouple = false) {
   const byMember = new Map();
   const rowsByBlock = new Map();
   rows.forEach(row => row.forEach(block => {
@@ -399,9 +475,28 @@ function fixOriginFamilyCorridors(planar, rows, originFamily, pairs) {
       ? [pair.secondParents, pair.firstParents] : [pair.firstParents, pair.secondParents];
     const couple = byMember.get(left);
     if (!couple || couple !== byMember.get(right)) continue;
-    const midpoint = (planar.get(left).x + planar.get(right).x) / 2;
-    locked.add(couple);
+    let midpoint = (planar.get(left).x + planar.get(right).x) / 2;
     const row = rowsByBlock.get(couple);
+    // When a whole older ancestry corridor is already in the right order,
+    // align its younger couple to the boundary instead of pulling the upper
+    // household across unrelated lines and losing its established ancestry.
+    if (alignChildCouple && !locked.has(couple) && [...leftParents, ...rightParents].every(id => planar.has(id))) {
+      const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+      const gutter = gap * .3;
+      const lower = Math.max(...[...leftParents].map(id => planar.get(id).x)) + gutter;
+      const upper = Math.min(...[...rightParents].map(id => planar.get(id).x)) - gutter;
+      const coupleBounds = extent(couple);
+      const before = row.filter(block => block !== couple).map(extent).filter(bounds => bounds.max < coupleBounds.min);
+      const after = row.filter(block => block !== couple).map(extent).filter(bounds => bounds.min > coupleBounds.max);
+      const minShift = Math.max(...before.map(bounds => bounds.max + gap - coupleBounds.min), -gap * 1.5);
+      const maxShift = Math.min(...after.map(bounds => bounds.min - gap - coupleBounds.max), gap * 1.5);
+      const delta = Math.min(Math.max(midpoint, lower), upper) - midpoint;
+      if (lower <= upper && delta >= minShift && delta <= maxShift) {
+        for (const id of couple.ids) planar.get(id).x += delta;
+        midpoint += delta;
+      }
+    }
+    locked.add(couple);
     for (const [family, direction] of [[leftFamily, -1], [rightFamily, 1]]) {
       const blocks = row.filter(block => block !== couple && block.ids.some(id => originFamily.get(id) === family)
         && !block.ids.some(id => originFamily.get(id) === (family === leftFamily ? rightFamily : leftFamily)));
@@ -422,6 +517,7 @@ function fixOriginFamilyCorridors(planar, rows, originFamily, pairs) {
     }
   }
   for (const block of locked) block.pinned = true;
+  return locked;
 }
 
 // Move a one-child household beneath its visible parent(s) when there is

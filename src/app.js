@@ -7,6 +7,8 @@ import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
 import { GlobeScene } from './scene.js';
+import { browserTreeViewStore } from './browser-tree-view.js';
+import { familyExpansionGroups } from './tree-view.js';
 import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait } from './profile-photos.js';
 import { buildPlaceIndex, countPlacesByPerson } from './places.js';
 
@@ -85,14 +87,19 @@ async function boot() {
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
   portraitPeople = alphabeticalPeople.filter(person => !person.privateRelative);
   homePerson = family.people.find(person => person.role === 'root') || family.people[0] || null;
-  const requestedPerson = new URLSearchParams(location.search).get('person');
+  const params = new URLSearchParams(location.search);
+  const requestedPerson = params.get('person');
+  const publicIds = new Set(publicFamily.people.filter(person => !person.privateRelative).map(person => person.id));
+  const publicFamilyIds = new Set(familyExpansionGroups(publicIds, publicFamily.relationships).keys());
+  const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds);
+  const savedView = params.has('person') ? null : viewStore.load();
   const normalizeId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
   const target = requestedPerson && family.people.find(p => normalizeId(p.id) === normalizeId(requestedPerson));
   distances = computeDistances(homePerson?.id);
   source.textContent = 'Preparing family tree…';
   // Paint the requested branch directly rather than building the home branch first.
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-  scene.setFamily(family.people, family.relationships, target?.id);
+  scene.setFamily(family.people, family.relationships, target?.id || savedView?.viewTargetId, savedView);
   source.textContent = family.source;
   void profilePhotos.initialize(publicFamily.people).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
@@ -100,7 +107,10 @@ async function boot() {
   wireNavigation();
   startVersionChecker(APP_VERSION);
   if (target) selectPerson(target.id, { zoomToPerson: true });
-  else if (homePerson) {
+  else if (savedView) {
+    selectedPerson = byId.get(savedView.selectedId || scene.focusedId) || homePerson;
+    if (savedView.panelOpen && selectedPerson) showPerson(selectedPerson);
+  } else if (homePerson) {
     selectPerson(homePerson.id, { resetZoom: true });
     if (requestedPerson && !privateFamilyAccess && /^I_LAA_PRIVATE_[A-Z0-9_]+$/.test(normalizeId(requestedPerson))) {
       const signIn = document.createElement('a');
@@ -113,7 +123,32 @@ async function boot() {
   }
   // Keep loading, retry and access notices available even on a small screen.
   source.classList.toggle('source-ready', source.textContent === family.source);
+  rememberBrowserTreeView(viewStore, publicIds);
 }
+
+function rememberBrowserTreeView(store, publicIds) {
+  let timer;
+  const flush = () => {
+    clearTimeout(timer);
+    // A private branch must not replace the last share-safe view.
+    if ([...scene.visibleIds].some(id => !publicIds.has(id))) return;
+    const view = scene.captureBrowserView();
+    if (!view) return;
+    store.save({ ...view,
+      selectedId: selectedPerson?.id ?? null,
+      panelOpen: details.classList.contains('open') && Boolean(details.querySelector('.person-heading')),
+    });
+  };
+  const schedule = () => {
+    clearTimeout(timer);
+    timer = setTimeout(flush, 200);
+  };
+  scene.onTreeViewDraw = schedule;
+  new MutationObserver(schedule).observe(details, { attributes: true, attributeFilter: ['class'], childList: true });
+  window.addEventListener('pagehide', flush);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
+}
+
 
 function wireSearch() {
   search.addEventListener('input', () => renderSearchResults(search.value));
@@ -429,7 +464,8 @@ function renderNoteCard(note) {
 
 function readNotes(personId) {
   const key = notesKey(personId);
-  const stored = localStorage.getItem(key);
+  let stored;
+  try { stored = localStorage.getItem(key); } catch { return []; }
   if (stored) {
     try {
       const parsed = JSON.parse(stored);
@@ -442,7 +478,7 @@ function readNotes(personId) {
   const legacy = localStorage.getItem(legacyNoteKey(personId));
   if (!legacy) return [];
   const migrated = [{ id: `legacy-${personId}`, author: 'Previous browser note', body: legacy, createdAt: null }];
-  writeNotes(personId, migrated);
+  try { writeNotes(personId, migrated); } catch { /* Keep legacy data readable even without write access. */ }
   return migrated;
 }
 

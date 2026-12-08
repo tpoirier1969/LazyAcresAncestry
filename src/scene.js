@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -98,7 +98,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.installTreeViewControls();
   }
 
-  setFamily(people, relationships = [], initialPersonId = null) {
+  setFamily(people, relationships = [], initialPersonId = null, savedView = null) {
     this.fullPeople = people;
     this.fullRelationships = relationships;
     this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
@@ -117,7 +117,48 @@ export class GlobeScene extends CoreGlobeScene {
       this.fullRelationships,
       DEFAULT_VISIBLE_PEOPLE,
     );
-    this.applyWindowView();
+    if (savedView) {
+      this.expandedFamilyIds = new Set(savedView.expandedFamilyIds);
+      this.revealedParentIds = new Set(savedView.revealedParentIds);
+      this.openedAncestorIds = new Set(savedView.openedAncestorIds);
+      this.closedAncestorIds = new Set(savedView.closedAncestorIds);
+      this.siblingChoices = new Map(savedView.siblingChoices);
+      this.activeFamilySide = savedView.activeFamilySide;
+      this.visitedFamilySides = new Set(savedView.visitedFamilySides);
+      this.focusedId = savedView.focusedId;
+    }
+    this.applyWindowView({ keepFocused: Boolean(savedView) });
+    if (savedView?.camera && savedView.focusedId === this.focusedId) {
+      this.yaw = this.targetYaw = savedView.camera.yaw;
+      this.pitch = this.targetPitch = savedView.camera.pitch;
+      this.cameraGap = this.targetCameraGap = savedView.camera.gap;
+      this.setLineageHighlight(this.focusedId);
+    } else if (savedView && this.focusedId) {
+      // An altered tree may no longer show the saved focus. Start at the
+      // visible fallback instead of restoring a camera aimed at empty space.
+      this.focus(this.focusedId, { resetZoom: true });
+    }
+  }
+
+  draw() {
+    super.draw();
+    this.onTreeViewDraw?.();
+  }
+
+  captureBrowserView() {
+    if (!this.viewTargetId || this.relationshipView) return null;
+    return {
+      viewTargetId: this.viewTargetId,
+      focusedId: this.focusedId,
+      expandedFamilyIds: [...this.expandedFamilyIds],
+      revealedParentIds: [...this.revealedParentIds],
+      openedAncestorIds: [...this.openedAncestorIds],
+      closedAncestorIds: [...this.closedAncestorIds],
+      siblingChoices: [...this.siblingChoices],
+      activeFamilySide: this.activeFamilySide,
+      visitedFamilySides: [...this.visitedFamilySides],
+      camera: { yaw: this.yaw, pitch: this.pitch, gap: this.cameraGap },
+    };
   }
 
   setVisibleFamily(people, relationships = [], restoreLayout = false, ancestorAnchorId = null, siblingAnchorId = null) {
@@ -173,6 +214,7 @@ export class GlobeScene extends CoreGlobeScene {
     ));
     const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
     let selectedRoutes = null;
+    let compactFallback = null;
     if (reflow || missing.length) {
       const base = layoutSample(people, this.radius, relationships, this.lateralLayoutLinks, this.fullRelationships);
       // Keep alternate route planning bounded and off the worker-size path.
@@ -197,6 +239,9 @@ export class GlobeScene extends CoreGlobeScene {
       let proposed = spreadFamilyLayout(base, people, relationships, this.radius,
         this.fullRelationships, this.viewTargetId, scoring);
       if (experimental && reflow) {
+        if (people.length <= 80) {
+          compactFallback = spreadFamilyLayout(base, people, relationships, this.radius, this.fullRelationships, this.viewTargetId);
+        }
         const candidate = layoutExpandedBranches(proposed, people, relationships, this.radius, this.viewTargetId, this.siblingBridgeLinks, scoring);
         if (people.length <= 350 && candidate !== proposed) {
           const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
@@ -268,18 +313,54 @@ export class GlobeScene extends CoreGlobeScene {
       const planar = new Map(people.map(({id}) => [id, this.surfaceXY(this.branchLayout.get(id))]).filter(([,point])=>point));
       const explicit = [...(this.siblingChoices || new Map())].filter(([,open])=>open).map(([id])=>id).reverse();
       const priorities = [siblingAnchorId, ...explicit, this.activeFamilySide, this.viewTargetId];
-      const normalize = points => enforceOutwardSiblingOrder(points, relationships, this.fullRelationships, priorities);
+      const normalize = points => preserveAncestorCorridors(
+        enforceOutwardSiblingOrder(points, relationships, this.fullRelationships, priorities),
+        relationships, this.viewTargetId,
+      );
       let ordered = normalize(planar);
       // The outward rule can move a previously optimized family across
       // another corridor. Optimize the FINAL positions, with outward order
       // applied to every trial, so the two layout rules work together.
       if (people.length <= 80 && (reflow || visibleChanged || topologyChanged)) {
         const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
-        const score = points => renderedRouteLayoutScore(planFamilyRoutes(familyGroups,
-          id => points.get(id), ancestorArrowIds, [...this.visibleIds]));
+        const assess = points => {
+          const routes = planFamilyRoutes(familyGroups, id => {
+            const point = points.get(id);
+            return point ? this.surfaceXY(tangentPoint(point.x, point.y, this.radius)) : null;
+          }, ancestorArrowIds, [...this.visibleIds]);
+          const crossings = routes.reduce((sum, route) => (
+            sum + Object.values(route.crossings).reduce((count, intersections) => count + intersections.length, 0)
+          ), 0);
+          return {crossings, routing: renderedRouteLayoutScore(routes)};
+        };
+        const score = points => {
+          const {crossings, routing} = assess(points);
+          return crossings * 1000000 + routing;
+        };
         ordered = improveRoutedHouseholdOrder(ordered, relationships, score,
           siblingAnchorId || ancestorAnchorId || this.viewTargetId, 64, normalize);
         ordered = preferCoupleOrientation(ordered, people, relationships, score, normalize);
+        if (compactFallback) {
+          const compact = enforceOutwardSiblingOrder(new Map([...compactFallback].map(([id, point]) => [id, this.surfaceXY(point)])),
+            relationships, this.fullRelationships, priorities);
+          let selected = assess(ordered);
+          let penalties = ancestryCorridorPenalties(ordered, relationships, this.viewTargetId);
+          for (const pairIndex of [null, ...penalties.slice(0, 8).map((_, index) => index)]) {
+            for (const carryAncestry of [false, true]) {
+              const option = preserveAncestorCorridors(compact, relationships, this.viewTargetId, carryAncestry, pairIndex);
+              const candidate = assess(option);
+              const trial = ancestryCorridorPenalties(option, relationships, this.viewTargetId);
+              const firstDifference = trial.findIndex((value,index) => Math.abs(value - penalties[index]) > 1e-6);
+              const corridorOrder = firstDifference < 0 ? 0 : trial[firstDifference] - penalties[firstDifference];
+              if (candidate.crossings < selected.crossings || (candidate.crossings === selected.crossings
+                && (corridorOrder < 0 || (corridorOrder === 0 && candidate.routing < selected.routing)))) {
+                ordered = option;
+                selected = candidate;
+                penalties = trial;
+              }
+            }
+          }
+        }
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);

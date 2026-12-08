@@ -110,6 +110,10 @@ const planned = planFamilyRoutes(grouped.familyGroups, id => points.get(id));
 assert.equal(planned.length, 2);
 const route1 = planned.find(route => route.familyId === 'F1');
 const route2 = planned.find(route => route.familyId === 'F2');
+assert.equal(route1.parentBarLane, 0, 'the adjacent partnership remains at plaque level');
+assert.ok(route2.parentBarLane > 0 && route2.parentBarY < route2.source.y - 0.65,
+  'the outer partnership with a shared parent must go below the unrelated intervening plaque');
+assert.equal(route2.clearanceCost, 0, 'the shared-parent overpass must also clear foreign plaques');
 assert.ok(
   Math.abs(route1.railY - route2.railY) >= FAMILY_PARALLEL_GAP * 0.80,
   'overlapping family rails should be pushed onto visibly distinct heights when generation space permits',
@@ -117,9 +121,9 @@ assert.ok(
 
 const snapRoute = {
   source: { x: 0, y: 3 },
-  parentPoints: [{ x: -0.7, y: 3 }, { x: 0.7, y: 3 }],
-  parentMinX: -0.7,
-  parentMaxX: 0.7,
+  parentPoints: [{ x: -1.1, y: 3 }, { x: 1.1, y: 3 }],
+  parentMinX: -1.1,
+  parentMaxX: 1.1,
   children: [{ point: { x: FAMILY_SINGLE_CHILD_SNAP_MAX * 0.45, y: 0 } }],
 };
 assert.equal(shouldSnapSingleChildRoute(snapRoute), true, 'a tiny one-child dogleg beneath a couple should collapse to a straight descent');
@@ -132,8 +136,8 @@ assert.equal(shouldSnapSingleChildRoute(noSnapRoute), false, 'a meaningful horiz
 
 const snapGroups = [{ familyId: 'SNAP', parents: ['SP1', 'SP2'], children: ['SC'], lane: 0 }];
 const snapPoints = new Map([
-  ['SP1', { x: -0.6, y: 3 }],
-  ['SP2', { x: 0.6, y: 3 }],
+  ['SP1', { x: -0.9, y: 3 }],
+  ['SP2', { x: 0.9, y: 3 }],
   ['SC', { x: 0.12, y: 0 }],
 ]);
 const snapped = planFamilyRoutes(snapGroups, id => snapPoints.get(id))[0];
@@ -143,18 +147,23 @@ const corridorGroups = [
   { familyId: 'COR1', parents: ['P1A', 'P1B'], children: ['K1A', 'K1B'], lane: 0 },
   { familyId: 'COR2', parents: ['P2A', 'P2B'], children: ['K2A', 'K2B'], lane: 1 },
 ];
+// Force overlapping trunks in a compressed generation without placing
+// different records at identical plaque coordinates. The first couple has
+// no lateral clearance; the enclosing wider couple can shift its trunk.
 const corridorPoints = new Map([
-  ['P1A', { x: -0.8, y: 1.6 }],
-  ['P1B', { x: 0.8, y: 1.6 }],
-  ['P2A', { x: -0.8, y: 1.6 }],
-  ['P2B', { x: 0.8, y: 1.6 }],
-  ['K1A', { x: -1.0, y: 0 }],
-  ['K1B', { x: 1.0, y: 0 }],
+  ['P1A', { x: -0.68, y: 1.6 }],
+  ['P1B', { x: 0.68, y: 1.6 }],
+  ['P2A', { x: -1.0, y: 1.6 }],
+  ['P2B', { x: 1.0, y: 1.6 }],
+  ['K1A', { x: -2.9, y: 0 }],
+  ['K1B', { x: 2.9, y: 0 }],
   ['K2A', { x: -1.0, y: 0 }],
   ['K2B', { x: 1.0, y: 0 }],
 ]);
 const corridorRoutes = planFamilyRoutes(corridorGroups, id => corridorPoints.get(id));
 assert.equal(corridorRoutes.length, 2);
+assert.equal(corridorRoutes[1].stemRange.minimum, corridorRoutes[1].stemRange.maximum,
+  'the later couple has exactly one usable rail height');
 assert.ok(Math.abs(corridorRoutes[0].source.x) < 1e-9, 'an unobstructed family should keep its trunk at the couple midpoint');
 assert.ok(
   Math.abs(corridorRoutes[1].source.x) > 0.2,

@@ -27,3 +27,29 @@ const service={id:'test-service'};
 attachHistoricalDistinctions(service,{rawLines:['1 OCCU Pastor','1 OCCU Army veteran']});
 assert.equal(service.clergyRole,'Pastor');
 assert.equal(service.militaryRole,'Army veteran');
+
+assert.equal(recordedServiceRoles(individual('1 OCCU Master sergeant, U.S. Army Air Corps, World War II')).militaryRole,'Master sergeant, U.S. Army Air Corps, World War II');
+assert.equal(recordedServiceRoles(individual('1 OCCU Airplane mechanic and corporal, U.S. Army Air Forces, World War II')).militaryRole,'Airplane mechanic and corporal, U.S. Army Air Forces, World War II');
+assert.deepEqual(recordedServiceRoles(individual('1 OCCU Airplane mechanic')), {});
+assert.deepEqual(recordedServiceRoles(individual('1 OCCU Police staff sergeant')), {});
+for (const [id, work] of [
+  ['I350146034694', /effigy.*Library of Congress/],
+  ['I352548097066', /Retrospective.*Becket Leaves/],
+  ['I352548097868', /Matthew Paris.*retrospective/],
+]) {
+  const asset = HISTORICAL_PORTRAITS[id];
+  assert.match(asset.description, work);
+  assert.match(asset.source, /^https:\/\/commons\.wikimedia\.org\/wiki\/File:/);
+  assert.match(asset.rights, /Public domain/);
+  assert.equal(new URL(asset.url).pathname.split('/').at(-1), new URL(asset.source).pathname.split(':').at(-1));
+}
+
+assert.deepEqual(recordedServiceRoles(individual('1 NAME Geoffrey /Plantagenet/ Bishop-Elect of Lincoln, Archbishop of York')), {clergyRole:'Archbishop of York'});
+assert.deepEqual(recordedServiceRoles(individual('1 TITL Bishop-Elect of Lincoln')), {});
+assert.deepEqual(recordedServiceRoles(individual('1 OCCU Clerk to the Bishop-Elect of Lincoln, Archbishop of York')), {});
+
+const gambara = { id: 'I350158017181' };
+const gambaraInput = individual('1 NAME Gambara /Unk./ Queen of the Lombards');
+attachHistoricalDistinctions(gambara, gambaraInput);
+assert.equal(gambara.royalTitle, undefined);
+assert.equal(recordedRoyalTitle(gambaraInput), 'Queen of the Lombards');

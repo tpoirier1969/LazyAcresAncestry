@@ -1,0 +1,72 @@
+import { TREE_CAMERA_GAP } from './camera-behavior.js';
+
+// Browser-local preference, not a data store. Only stable IDs already in the
+// public tree are persisted. Temporary connection views do not replace it.
+const KEY = 'lazy_acres_ancestry_tree_view';
+const SCHEMA = 1;
+const MAX_IDS = 1500;
+const MAX_BYTES = 180_000;
+const PERSON_LISTS = ['revealedParentIds', 'openedAncestorIds', 'closedAncestorIds', 'visitedFamilySides'];
+
+export function browserTreeViewStore(host, peopleIds, familyIds) {
+  let last = '';
+  const clean = (value, strict) => {
+    if (!value || value.schema !== SCHEMA || !peopleIds.has(value.viewTargetId)) return null;
+    const seen = (id, allowed) => typeof id === 'string' && allowed.has(id);
+    const list = (items, allowed) => {
+      if (!Array.isArray(items) || items.length > MAX_IDS) return null;
+      if (strict && items.some(id => !seen(id, allowed))) return null;
+      return [...new Set(items.filter(id => seen(id, allowed)))];
+    };
+    const optional = id => id == null || peopleIds.has(id);
+    if (strict && ![value.focusedId, value.selectedId, value.activeFamilySide].every(optional)) return null;
+    const camera = value.camera;
+    if (![camera?.yaw, camera?.pitch, camera?.gap].every(Number.isFinite)
+        || Math.abs(camera.yaw) > 1e6 || Math.abs(camera.pitch) > Math.PI || !(camera.gap >= TREE_CAMERA_GAP.min && camera.gap <= TREE_CAMERA_GAP.max)) return null;
+    const lostFocus = value.focusedId != null && !peopleIds.has(value.focusedId);
+    const result = {
+      schema: SCHEMA,
+      viewTargetId: value.viewTargetId,
+      focusedId: peopleIds.has(value.focusedId) ? value.focusedId : value.viewTargetId,
+      selectedId: peopleIds.has(value.selectedId) ? value.selectedId : null,
+      panelOpen: value.panelOpen === true,
+      activeFamilySide: peopleIds.has(value.activeFamilySide) ? value.activeFamilySide : value.viewTargetId,
+      camera: lostFocus ? null : { yaw: camera.yaw, pitch: camera.pitch, gap: camera.gap },
+    };
+    for (const field of PERSON_LISTS) {
+      result[field] = list(value[field], peopleIds);
+      if (!result[field]) return null;
+    }
+    result.expandedFamilyIds = list(value.expandedFamilyIds, familyIds);
+    if (!result.expandedFamilyIds || !Array.isArray(value.siblingChoices) || value.siblingChoices.length > MAX_IDS) return null;
+    const choices = new Map();
+    for (const pair of value.siblingChoices) {
+      if (!Array.isArray(pair) || !seen(pair[0], peopleIds) || typeof pair[1] !== 'boolean') {
+        if (strict) return null;
+      } else choices.set(pair[0], pair[1]);
+    }
+    result.siblingChoices = [...choices];
+    return result;
+  };
+  return {
+    load() {
+      try {
+        const raw = host.localStorage.getItem(KEY);
+        if (!raw || raw.length > MAX_BYTES) return null;
+        const snapshot = clean(JSON.parse(raw), false);
+        if (snapshot) last = raw;
+        return snapshot;
+      } catch { return null; }
+    },
+    save(state) {
+      try {
+        const snapshot = clean({ ...state, schema: SCHEMA }, true);
+        if (!snapshot) return;
+        const raw = JSON.stringify(snapshot);
+        if (raw === last || raw.length > MAX_BYTES) return;
+        host.localStorage.setItem(KEY, raw);
+        last = raw;
+      } catch { /* Storage denial or a full quota must never stop the tree. */ }
+    },
+  };
+}

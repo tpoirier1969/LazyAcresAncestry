@@ -1,3 +1,5 @@
+export const TREE_CAMERA_GAP = Object.freeze({ min: 3.8, max: 520 });
+
 export function normalizedLogZoom(gap, minGap, maxGap) {
   const min = Math.max(1e-6, Math.min(minGap, maxGap));
   const max = Math.max(min + 1e-6, Math.max(minGap, maxGap));

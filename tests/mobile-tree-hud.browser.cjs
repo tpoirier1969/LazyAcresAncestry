@@ -113,16 +113,20 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       }));
     }
 
-    // Desktop keeps its established independent positioning.
+    // Desktop retains the source report and non-overlapping controls;
+    // the removed tree-window count is not reintroduced at any width.
     await page.setViewportSize({ width: 1280, height: 800 });
     assert.equal(await menu.isVisible(), false);
     assert.equal(await rail.isVisible(), true);
-    assert.equal(await counter.isVisible(), true);
+    assert.equal(await counter.count(), 0);
     assert.equal(await source.isVisible(), true);
     const desktopPortrait = await missing.boundingBox();
     const desktopReset = await reset.boundingBox();
-    assert.deepEqual([desktopPortrait.x, desktopPortrait.y], [84, 188]);
-    assert.deepEqual([desktopReset.x, desktopReset.y], [98, 178]);
+    assert(desktopPortrait && desktopReset, 'desktop portrait and reset controls are visible');
+    assert(!overlap(desktopPortrait, desktopReset), 'desktop portrait and reset controls do not overlap');
+    for (const box of [desktopPortrait, desktopReset]) {
+      assert(box.x >= 0 && box.x + box.width <= 1280 && box.y >= 0 && box.y + box.height <= 800);
+    }
 
     await page.setViewportSize({ width: 390, height: 340 });
     await menu.tap();

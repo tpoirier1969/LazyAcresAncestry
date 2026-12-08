@@ -28,11 +28,12 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       const choices = await page.evaluate(async () => {
         const s = window.testScene;
         const { idsAfterAncestorFolds } = await import('./src/tree-view.js');
+        const { LAYOUT_GAPS } = await import('./src/layout.js');
         const parents = id => [...new Set(s.fullRelationships.filter(r => r.type === 'parent' && r.to === id).map(r => r.from))];
         const size = ids => idsAfterAncestorFolds(s.visibleIds, new Set(ids), s.fullRelationships, s.homeId).size;
         const [a, b] = parents(s.homeId).sort((a,b) => size([b]) - size([a]));
         const grandparents = parents(b).sort((first,second) => size([a,first]) - size([a,second]));
-        return { a, b, grandparents };
+        return { a, b, grandparents, rowPitch: LAYOUT_GAPS.GENERATION_GAP * 1.20 };
       });
 
       const read = id => page.evaluate(id => new Promise(resolve => requestAnimationFrame(() => {
@@ -74,7 +75,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
         assert.equal(after.zoom, previous.zoom);
         assert.equal(after.focus, previous.focus);
         assert.deepEqual(after.order, previous.order);
-        assert(after.maxPitch <= 3.61);
+        assert(after.maxPitch <= choices.rowPitch + .02, 'the branch stays within the intended one-generation pitch');
         return after;
       };
 
@@ -116,6 +117,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       const clickBranch = async (id, sibling = false) => {
         const selector = sibling ? '.tree-sibling-arrow' : '.tree-ancestor-arrow:not(.tree-sibling-arrow)';
         const button = page.locator(`${selector}[data-person-id="${id}"]`);
+        assert(await page.evaluate(id => window.testScene.visibleIds.has(id), id), 'the branch arrow belongs to a visible person');
         await bringIntoView(id);
         await button.waitFor({ state: 'visible' });
         if (width < 500) await button.tap(); else await button.click();
@@ -124,13 +126,18 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       assert.deepEqual((await inspectHousehold()).rows, recordedParents.map(id => ({ id, above: true })));
       await clickBranch(recordedParents[0]);
       await clickBranch(recordedParents[1]);
-      await clickBranch(home);
       const siblingsBefore = (await inspectHousehold()).siblings;
       await clickBranch(recordedParents[0], true);
       await clickBranch(recordedParents[0], true);
       assert.deepEqual(await inspectHousehold(), {
         rows: recordedParents.map(id => ({ id, above: true })), siblings: siblingsBefore,
       });
+      // Switching couples hides the inactive side temporarily before its
+      // previous parent/sibling choices return on switching back.
+      await clickBranch(home);
+      assert.deepEqual((await inspectHousehold()).rows, []);
+      await clickBranch(person);
+      assert.deepEqual((await inspectHousehold()).rows, recordedParents.map(id => ({ id, above: true })));
       await clickBranch(person);
       assert.deepEqual((await inspectHousehold()).rows, []);
       await clickBranch(person);

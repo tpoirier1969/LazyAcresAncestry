@@ -75,14 +75,31 @@ const steps = [
   ['parents', 'I40538616551'],
   ['siblings', 'I352464229812'],
 ];
+const donna = 'I352435523781';
+const spouse = 'I40538616551';
+const countDonnaParents = () => scene.relationships.filter(r => r.type === 'parent' && r.to === donna).length;
+function assertParentRows() {
+  for (const {type,from,to} of scene.relationships) {
+    if (type !== 'parent') continue;
+    const a = scene.surfaceXY(scene.positions.get(from)), b = scene.surfaceXY(scene.positions.get(to));
+    assert(a.y > b.y + .05, 'no visible parent should be in their child’s row or below it');
+  }
+}
+let originalDonnaSiblings;
 for (const [control, id] of steps) {
+  if (control === 'parents' && id === spouse) {
+    assert.equal(countDonnaParents(), 2, 'both parents are attached before switching to the spouse’s branch');
+    originalDonnaSiblings = scene.siblingBranchFamilies.find(control => control.personId === donna)?.shownIds ?? [];
+  }
   if (control === 'parents') scene.toggleAncestorBranch(id);
   else scene.toggleSiblingBranch(id);
+  assertParentRows();
 }
-const parentsOfDonna = scene.relationships.filter(r => r.type === 'parent' && r.to === 'I352435523781');
-assert.equal(parentsOfDonna.length, 2);
-for (const {type,from,to} of scene.relationships) {
-  if (type !== 'parent') continue;
-  const a = scene.surfaceXY(scene.positions.get(from)), b = scene.surfaceXY(scene.positions.get(to));
-  assert(a.y > b.y + .05, 'no visible parent should be in their child’s row or below it');
-}
+assert.equal(scene.activeFamilySide, spouse);
+assert.equal(countDonnaParents(), 0, 'the inactive side is hidden while the spouse’s branch is in focus');
+assert.ok(!scene.closedAncestorIds.has(donna), 'switching sides must not overwrite the saved ancestor expansion');
+assert.ok(originalDonnaSiblings.every(id => !scene.visibleIds.has(id)), 'the inactive side’s collateral relatives stay hidden');
+scene.toggleAncestorBranch(donna);
+assert.equal(scene.activeFamilySide, donna);
+assert.equal(countDonnaParents(), 2, 'returning to the branch restores both recorded parents');
+assertParentRows();

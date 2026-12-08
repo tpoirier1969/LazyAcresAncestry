@@ -62,6 +62,33 @@ export function recordedRoyalTitle(individual) {
   }
   return null;
 }
+// Match explicit ranks, not courtesy prefixes, surnames, or ancestry.
+const NOBLE_RANK = /^(?:(?:\d+(?:st|nd|rd|th)|[IVXLCDM]+)\.?\s+)?(?:archduke|archduchess|duke|duchess|marquess|marchioness|marquis|marquise|earl|count|countess|viscount|viscountess|baron|baroness|duc|duchesse|comte|comtesse|vicomte|vicomtesse|baronne|herzog|gräfin|graf|seigneur)(?:(?:\s+(?:of|de|du|des|von|zu)\s+|\s+d['’])\S.*)?$/i;
+const KNIGHTHOOD = /^(?:knighthood|knight(?:\s+(?:bachelor|banneret|commander|grand cross|(?:of|in)\s+\S.*))?|knighted(?:\s+(?:by|in|as|at|for)\s+\S.*)?|chevalier(?:(?:\s+(?:de|du|des)\s+|\s+d['’])\S.*)?)$/i;
+const NON_ASSERTED_TITLE = /\b(?:alleged|apocryphal|claimed|legendary|possibly|probably|purported|reputed|speculative|uncertain|unconfirmed|unverified|disputed|supposed|pretender|titular)\b|\?|\b(?:ancestor|descendant|daughter|son|wife|husband|widow|widower|sister|brother|cousin|servant)\s+of\b/i;
+
+export function recordedNobleTitle(individual) {
+  const explicit = [], suffixes = [];
+  for (const line of individual?.rawLines || []) {
+    const title = line.match(/^1 TITL (.+)$/i)?.[1];
+    if (title) explicit.push(title);
+    const name = line.match(/^1 NAME (.+)$/i)?.[1];
+    if (!name) continue;
+    // CNRS authority 53364 verifies Count of Artois, not the conflated alternate claim.
+    if (individual.id === 'I350039327941' && /\bKing of West Francia\b/i.test(name)) continue;
+    const suffix = name.match(/\/[^/]*\/\s*(.+)$/)?.[1];
+    if (suffix) suffixes.push(suffix);
+  }
+  for (const field of [...explicit, ...suffixes]) {
+    if (NON_ASSERTED_TITLE.test(field)) continue;
+    for (const part of field.split(/[,;&]/)) {
+      const rank = part.trim();
+      if (NOBLE_RANK.test(rank) || KNIGHTHOOD.test(rank)) return rank;
+    }
+  }
+  return null;
+}
+
 // Match explicit role fields only; never infer service from a relative's
 // occupation, a surname, a war-era date, or an ambiguous civilian rank.
 export function recordedServiceRoles(individual) {
@@ -89,7 +116,7 @@ export function recordedServiceRoles(individual) {
       if (/^(?:retired\s+)?(?:soldier|soldat|sotilas|military (?:service|veteran|officer|personnel)|armed forces|army (?:service|officer|veteran|soldier)|navy (?:service|officer|veteran|sailor)|air force (?:service|officer|veteran|pilot)|marine corps|war veteran|infantryman|cavalryman|enlisted in (?:the )?(?:army|navy|air force|marines))\b/i.test(role) ||
           /^(?:U\.?S\.?\s+|Canadian\s+|British\s+|French\s+)?(?:Army|Navy|Air Force|Marine Corps|Coast Guard)\b(?:\s*[,;]|\s*$|\s+(?:veteran|service|officer|enlisted|reserve))/i.test(role) ||
           /^(?:(?:master|staff|technical) sergeant|sergeant|corporal|colonel|lieutenant colonel|brigadier general|major general|lieutenant general)\b/i.test(role) ||
-          /\b(?:corporal|sergeant)\s*,\s*U\.?S\.?\s+Army Air (?:Corps|Forces)\b/i.test(role) || value === militaryEvent) {
+          /\b(?:corporal|sergeant)\s*,\s*U\.?S\.?\s+Army Air (?:Corps|Forces)\b/i.test(role) || (value === militaryEvent && !KNIGHTHOOD.test(role))) {
         result.militaryRole ||= role;
       }
     }
@@ -105,6 +132,10 @@ export function attachHistoricalDistinctions(person, individual) {
   }
   const title = UNVERIFIED_ROYAL_TITLES[person.id] ? null : recordedRoyalTitle(individual);
   if (title) person.royalTitle = title;
+  else {
+    const nobleTitle = recordedNobleTitle(individual);
+    if (nobleTitle) person.nobleTitle = nobleTitle;
+  }
   Object.assign(person, recordedServiceRoles(individual));
   const ancestry = DOCUMENTED_INDIGENOUS_ANCESTRY[person.id];
   if (ancestry && Number.isFinite(ancestry.fraction) && ancestry.fraction >= .25 && ancestry.fraction <= 1 && ancestry.source) person.documentedIndigenousAncestry = ancestry;

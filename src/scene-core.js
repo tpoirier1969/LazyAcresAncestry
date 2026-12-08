@@ -1156,10 +1156,6 @@ export class GlobeScene {
       ctx.strokeStyle = onRelationshipPath ? '#fff4a3' : selected ? '#ffe3a2' : '#e5c887';
       ctx.stroke();
     }
-    if (person.ancestryResearch) {
-      ctx.filter = 'grayscale(1)';
-      ctx.globalAlpha = .78;
-    }
     ctx.drawImage(tex, -tex.width / 2, -tex.height / 2);
     ctx.restore();
     this.hitAreas.push({

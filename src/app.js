@@ -291,7 +291,7 @@ function showPerson(person) {
     <div class="panel-kicker">FOCUSED PERSON</div>
     <div class="person-heading">
       ${renderProfileImage(person)}
-      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div>${person.royalTitle ? '<p>Recorded royal title: '+escapeHtml(person.royalTitle)+'</p>' : ''}${person.clergyRole ? '<p>Recorded clergy role: '+escapeHtml(person.clergyRole)+'</p>' : ''}${person.militaryRole ? '<p>Recorded military service: '+escapeHtml(person.militaryRole)+'</p>' : ''}${person.documentedIndigenousAncestry ? '<p>Documented Indigenous ancestry: '+Math.round(person.documentedIndigenousAncestry.fraction*100)+'%</p>' : ''}${person.historicalPortrait && person.photo === person.historicalPortrait.url ? '<p><a href="'+escapeHtml(person.historicalPortrait.source)+'" target="_blank" rel="noopener noreferrer">Historical portrait source</a> · '+escapeHtml(person.historicalPortrait.description)+'</p>' : ''}${person.ancestryResearch ? '<p><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong></p><p>'+escapeHtml(person.ancestryResearch.note)+'</p>' : ''}</div>
+      <div><h2>${escapeHtml(person.name)}</h2><div class="person-relationship">${escapeHtml(relationship)}</div>${person.royalTitle ? '<p>Recorded royal title: '+escapeHtml(person.royalTitle)+'</p>' : ''}${person.nobleTitle && !person.royalTitle ? '<p>Recorded noble rank or knighthood: '+escapeHtml(person.nobleTitle)+'</p>' : ''}${person.clergyRole ? '<p>Recorded clergy role: '+escapeHtml(person.clergyRole)+'</p>' : ''}${person.militaryRole ? '<p>Recorded military service: '+escapeHtml(person.militaryRole)+'</p>' : ''}${person.documentedIndigenousAncestry ? '<p>Documented Indigenous ancestry: '+Math.round(person.documentedIndigenousAncestry.fraction*100)+'%</p>' : ''}${person.historicalPortrait && person.photo === person.historicalPortrait.url ? '<p><a href="'+escapeHtml(person.historicalPortrait.source)+'" target="_blank" rel="noopener noreferrer">Historical portrait source</a> · '+escapeHtml(person.historicalPortrait.description)+'</p>' : ''}${person.ancestryResearch ? '<p><strong>'+escapeHtml(person.ancestryResearch.label)+'</strong></p><p>'+escapeHtml(person.ancestryResearch.note)+'</p>' : ''}</div>
     </div>
     <div class="panel-actions">
       ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}
@@ -303,6 +303,7 @@ function showPerson(person) {
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>
       ${!person.living && !person.privateRelative ? (person.burials || []).map(event => `<div><dt>Burial</dt><dd>${[event.date, event.place].filter(Boolean).map(escapeHtml).join('<br>')}</dd></div>`).join('') : ''}
+      ${person.atlanticSettlement ? `<div><dt>Europe to the Americas</dt><dd>${escapeHtml(person.atlanticSettlement.birthPlace)} → ${escapeHtml(person.atlanticSettlement.settlementPlace)}<br>${escapeHtml(person.atlanticSettlement.evidence)}</dd></div>` : ''}
       <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
     </dl>
@@ -528,6 +529,7 @@ function showPeopleIndex() {
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>
       <label>Relation distance<select id="filterDistance"><option value="all">Any distance</option><option value="0">Home person</option><option value="1">1 step</option><option value="2">2 steps</option><option value="3">3 steps</option><option value="4+">4+ steps</option></select></label>
+      <label>Distinction<select id="filterDistinction"><option value="all">All distinctions</option><option value="royalty">Royalty</option><option value="nobility">Nobility and knighthood</option><option value="military">Military service</option><option value="clergy">Clergy</option><option value="indigenous">Documented Indigenous ancestry</option><option value="settlement">Europe to the Americas</option></select></label>
       <label>Name<input id="filterName" type="search" autocomplete="off" placeholder="Filter names"></label>
     </div>
     <div class="people-count" id="peopleCount"></div>
@@ -539,7 +541,7 @@ function showPeopleIndex() {
     </div>`;
   openPanel();
   peopleIndexPage = 0;
-  ['filterSide', 'filterCentury', 'filterDistance', 'filterName'].forEach(id =>
+  ['filterSide', 'filterCentury', 'filterDistance', 'filterDistinction', 'filterName'].forEach(id =>
     document.getElementById(id).addEventListener('input', () => {
       peopleIndexPage = 0;
       renderPeopleList();
@@ -565,7 +567,17 @@ function renderPeopleList() {
   const century = document.getElementById('filterCentury').value;
   const distance = document.getElementById('filterDistance').value;
   const name = document.getElementById('filterName').value.trim().toLowerCase();
+  const distinction = document.getElementById('filterDistinction').value;
+  const hasDistinction = {
+    royalty: person => Boolean(person.royalTitle),
+    nobility: person => !person.royalTitle && Boolean(person.nobleTitle),
+    military: person => Boolean(person.militaryRole),
+    clergy: person => Boolean(person.clergyRole),
+    indigenous: person => person.documentedIndigenousAncestry?.fraction >= .25,
+    settlement: person => Boolean(person.atlanticSettlement),
+  }[distinction];
   const matches = alphabeticalPeople.filter(person => {
+    if (hasDistinction && !hasDistinction(person)) return false;
     if (side !== 'all' && (person.branch || 'center') !== side) return false;
     if (century !== 'all' && String(centuryFrom(person.birth?.date)) !== century) return false;
     const d = distances.get(person.id);

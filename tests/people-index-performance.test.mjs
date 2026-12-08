@@ -16,11 +16,11 @@ const people = Array.from({ length: 9099 }, (_, i) => ({
 }));
 const nodes = new Map();
 for (const id of [
-  'filterSide', 'filterCentury', 'filterDistance', 'filterName',
+  'filterSide', 'filterCentury', 'filterDistance', 'filterDistinction', 'filterName',
   'peopleCount', 'peopleIndex', 'peopleIndexPage',
   'peopleIndexPrev', 'peopleIndexNext',
 ]) nodes.set(id, { value: '', innerHTML: '', textContent: '', disabled: false });
-for (const id of ['filterSide','filterCentury','filterDistance']) nodes.get(id).value = 'all';
+for (const id of ['filterSide','filterCentury','filterDistance','filterDistinction']) nodes.get(id).value = 'all';
 let computedLabels = 0;
 const ctx = vm.createContext({
   alphabeticalPeople: people,
@@ -68,5 +68,20 @@ vm.runInContext('peopleIndexPage = 1', ctx);
 render();
 assert.equal(renderedCount(), 49);
 assert.equal(nodes.get('peopleIndexNext').disabled, true);
+
+people[0].nobleTitle = 'Count';
+people[1].nobleTitle = 'Duke';
+people[1].royalTitle = 'King';
+nodes.get('filterName').value = '';
+nodes.get('filterDistinction').value = 'nobility';
+vm.runInContext('peopleIndexPage = 0', ctx);
+render();
+assert.equal(renderedCount(), 1);
+assert.match(nodes.get('peopleIndex').innerHTML, /person-00000/);
+assert.doesNotMatch(nodes.get('peopleIndex').innerHTML, /person-00001/);
+nodes.get('filterDistinction').value = 'royalty';
+render();
+assert.equal(renderedCount(), 1);
+assert.match(nodes.get('peopleIndex').innerHTML, /person-00001/);
 
 console.log('People menu remains bounded and searchable across 9,099 records');

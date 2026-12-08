@@ -1,0 +1,35 @@
+const assert=require('node:assert/strict');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+(async()=>{const base=process.env.BASE||'http://127.0.0.1:8287',proxy=process.env.BASE?new URL(process.env.HTTPS_PROXY||process.env.https_proxy):null;
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE,args:['--disable-webgl'],...(proxy?{proxy:{server:proxy.origin}}:{})});
+try {for(const width of [390,1280]) {
+ const c=await browser.newContext({viewport:{width,height:850},hasTouch:width<500,isMobile:width<500,reducedMotion:'reduce',ignoreHTTPSErrors:!!proxy});
+ await c.route('**/*',r=>new URL(r.request().url()).origin===base?r.continue():r.fulfill({json:[],headers:{'access-control-allow-origin':'*'}}));
+ const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.goto(base+(proxy?'/LazyAcresAncestry':'')+'/family-tree.html?person=I352545065634');
+ await p.getByRole('heading',{name:'Conrad III of Hohenstaufen'}).waitFor({timeout:30000});
+ assert.equal(await p.locator('#appVersion').textContent(),'v0.4.323');
+ await p.locator('#personCloseInner').click();
+ if(width<500){
+  const rail=p.locator('#atlasRail'),toggle=p.locator('#atlasRailToggle,.rail-toggle').first();
+  if(!await rail.locator('[data-action="people"]').isVisible())await toggle.click();
+ }
+ await p.locator('#atlasRail [data-action="people"]').click();
+ await p.getByRole('heading',{name:'Family index'}).waitFor();
+ const filter=p.getByLabel('Distinction'), counts={};
+ for(const v of ['royalty','nobility','military','clergy','indigenous','settlement']){
+  await filter.selectOption(v);
+  const total=(await p.locator('#peopleCount').innerText()).match(/of (\d+) matches/)?.[1];
+  assert(total!==undefined,v);counts[v]=Number(total);
+  const num=await p.locator('#peopleIndex button').count();
+  assert(num<=50);
+  if(v==='indigenous'){assert.equal(num,0);assert.equal(counts[v],0);}
+  else assert(counts[v]>0,v);
+ }
+ await p.locator('#peopleIndex button').first().click();
+ const proof=p.locator('#personPanel').getByText('Europe to the Americas',{exact:true});await proof.waitFor();
+ assert.match(await proof.locator('..').innerText(),/Residence|Naturalization/);
+ assert.equal(await p.evaluate(()=>document.documentElement.scrollWidth),width);
+ assert.deepEqual(errors,[]);
+ console.log(width,JSON.stringify(counts));await c.close();
+}}finally{await browser.close()}})().catch(e=>{console.error(e.message);process.exitCode=1})

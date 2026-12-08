@@ -1,5 +1,6 @@
 import { reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
+import { settleAcrossAtlantic } from './europe-americas.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
 import { attachHistoricalDistinctions } from './historical-distinction.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
@@ -83,6 +84,10 @@ export async function loadFamily() {
     const burials = individual?.burials?.filter(event => event.date || event.place);
     if (!person.living && burials?.length) person.burials = burials;
     attachHistoricalDistinctions(person, individual);
+    if (!person.living) {
+      const settlement = settleAcrossAtlantic(individual);
+      if (settlement) person.atlanticSettlement = settlement;
+    }
   }
   return family;
 }

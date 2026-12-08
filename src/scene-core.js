@@ -10,7 +10,7 @@ import {
   yawPitchToFront,
 } from './geometry.js';
 import { cameraBehavior, TREE_CAMERA_GAP } from './camera-behavior.js';
-import { plaqueTexture, plaqueArtworkGeometry } from './plaque.js';
+import { plaqueTexture, plaqueArtworkGeometry, traceMilitaryShield } from './plaque.js';
 import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaque-projection.js';
 import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
@@ -1137,18 +1137,26 @@ export class GlobeScene {
       gold.addColorStop(0, onRelationshipPath ? '#fff9b4' : selected ? '#f5d17a' : '#dfb960');
       gold.addColorStop(.55, onRelationshipPath ? '#ffe94d' : selected ? '#d8a646' : '#c49b4e');
       gold.addColorStop(1, onRelationshipPath ? '#d5a928' : selected ? '#aa792d' : '#9b773a');
-      ctx.beginPath();
-      ctx.ellipse(cx-w/2, py, rx*1.16, ry*1.13, 0, 0, Math.PI*2);
-      ctx.moveTo(-w*.465, barY);
-      ctx.lineTo(w*.465, barY);
-      ctx.quadraticCurveTo(w*.505, barY, w*.505, barY+w*.04);
-      ctx.lineTo(w*.505, barBottom-w*.04);
-      ctx.quadraticCurveTo(w*.505, barBottom, w*.465, barBottom);
-      ctx.lineTo(-w*.465, barBottom);
-      ctx.quadraticCurveTo(-w*.505, barBottom, -w*.505, barBottom-w*.04);
-      ctx.lineTo(-w*.505, barY+w*.04);
-      ctx.quadraticCurveTo(-w*.505, barY, -w*.465, barY);
-      ctx.closePath();
+      if (person.militaryRole) {
+        // Focus follows the shield rather than the old protruding rectangle.
+        ctx.save();
+        ctx.translate(-w/2, -h/2);
+        traceMilitaryShield(ctx, w, h, -w*.009);
+        ctx.restore();
+      } else {
+        ctx.beginPath();
+        ctx.ellipse(cx-w/2, py, rx*1.16, ry*1.13, 0, 0, Math.PI*2);
+        ctx.moveTo(-w*.465, barY);
+        ctx.lineTo(w*.465, barY);
+        ctx.quadraticCurveTo(w*.505, barY, w*.505, barY+w*.04);
+        ctx.lineTo(w*.505, barBottom-w*.04);
+        ctx.quadraticCurveTo(w*.505, barBottom, w*.465, barBottom);
+        ctx.lineTo(-w*.465, barBottom);
+        ctx.quadraticCurveTo(-w*.505, barBottom, -w*.505, barBottom-w*.04);
+        ctx.lineTo(-w*.505, barY+w*.04);
+        ctx.quadraticCurveTo(-w*.505, barY, -w*.465, barY);
+        ctx.closePath();
+      }
       ctx.fillStyle = gold;
       ctx.shadowColor = onRelationshipPath ? 'rgba(255,230,39,.95)'
         : selected ? 'rgba(227,178,71,.4)' : 'rgba(191,145,58,.22)';

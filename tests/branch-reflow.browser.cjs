@@ -142,6 +142,46 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       assert.deepEqual((await inspectHousehold()).rows, []);
       await clickBranch(person);
       assert.deepEqual((await inspectHousehold()).rows, recordedParents.map(id => ({ id, above: true })));
+      // Two recorded half-sibling households. Expanding Peter's father's
+      // children and then folding Peter's ancestors must keep the same
+      // four exact parent edges, without falling back to a dotted bridge.
+      const familyEntry = new URL(entry);
+      familyEntry.searchParams.set('person', 'I352464229895');
+      await page.goto(familyEntry.href);
+      await page.locator('#personPanel.open #personCloseInner').click();
+      const fixed = {mary:'I352464229895',peter:'I352503221680',agnes:'I352464367530',
+        mike:'I352503221679',simon:'I352464367529'};
+      await bringIntoView(fixed.agnes);
+      await page.waitForFunction(() => window.testScene.branchControlAreas.some(a =>
+        a.familyId==='F2517' && a.action==='expand'));
+      const descendant = await page.evaluate(() => {
+        const s = window.testScene;
+        const hit = s.branchControlAreas.find(a => a.familyId==='F2517' && a.action==='expand');
+        const rect = s.canvas.getBoundingClientRect();
+        return [rect.left+hit.x, rect.top+hit.y];
+      });
+      if (width < 500) await page.touchscreen.tap(...descendant); else await page.mouse.click(...descendant);
+      await page.waitForFunction(() => window.testScene.expandedFamilyIds.has('F2517'));
+      await bringIntoView(fixed.peter);
+      const peterArrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${fixed.peter}"]`);
+      assert.equal(await peterArrow.getAttribute('aria-expanded'), 'true');
+      if (width < 500) await peterArrow.tap(); else await peterArrow.click();
+      assert.equal(await peterArrow.getAttribute('aria-expanded'), 'false');
+      const pair = await page.evaluate(({mary,peter}) => {
+        const s = window.testScene;
+        return {
+          parents:s.relationships.filter(r => r.type==='parent' && [mary,peter].includes(r.to))
+            .map(r => [r.from,r.to,r.familyId].join(':')).sort(),
+          dotted:s.siblingBridgeLinks.some(l => [mary,peter].includes(l.from) && [mary,peter].includes(l.to)),
+        };
+      }, fixed);
+      assert.deepEqual(pair, {
+        parents:[
+          [fixed.agnes,fixed.mary,'F2534'], [fixed.simon,fixed.mary,'F2534'],
+          [fixed.agnes,fixed.peter,'F2517'], [fixed.mike,fixed.peter,'F2517'],
+        ].map(row => row.join(':')).sort(),
+        dotted:false,
+      });
       assert.deepEqual(errors, []);
       console.log(`${width}px branch reflow: ${open.count} → ${folded.count} → ${nested.count}, anchored on both folds`);
       await page.close();

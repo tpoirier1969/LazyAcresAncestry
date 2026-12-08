@@ -8,7 +8,15 @@ try {for(const width of [390,1280]) {
  const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));
  await p.goto(base+(proxy?'/LazyAcresAncestry':'')+'/family-tree.html?person=I352545065634');
  await p.getByRole('heading',{name:'Conrad III of Hohenstaufen'}).waitFor({timeout:30000});
- assert.equal(await p.locator('#appVersion').textContent(),'v0.4.323');
+ const deployed=await p.evaluate(async()=>{
+  const file=new URL('./src/version.js',document.baseURI);
+  file.searchParams.set('readback',String(Date.now()));
+  const response=await fetch(file,{cache:'no-store'});
+  return response.ok && (await response.text()).match(/APP_VERSION\s*=\s*['"]([^'"]+)['"]/i)?.[1];
+ });
+ assert.match(deployed,/^\d+\.\d+\.\d+$/);
+ if(process.env.EXPECTED_VERSION)assert.equal(deployed,process.env.EXPECTED_VERSION);
+ assert.equal(await p.locator('#appVersion').textContent(),'v'+deployed);
  await p.locator('#personCloseInner').click();
  if(width<500){
   const rail=p.locator('#atlasRail'),toggle=p.locator('#atlasRailToggle,.rail-toggle').first();

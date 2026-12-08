@@ -21,6 +21,12 @@ export function plaqueArtworkGeometry(w) {
     portrait:{cx:w/2,cy:originalCenterY+topPadding,rx,ry}};
 }
 
+// Keep the shield within the standard plaque footprint. Its contents sit
+// inside the field, not over its rim, so neighboring plaques do not move.
+export function shieldInsetGeometry(w) {
+  return { scale: .83, x: w * .085, y: w * .060 };
+}
+
 export function plaqueTexture(person, size = 520) {
   const metal = plaqueMetalForSex(person.sex);
   const key = [
@@ -48,7 +54,13 @@ export function plaqueTexture(person, size = 520) {
   canvas.height = artwork.height;
   const ctx = canvas.getContext('2d');
   const noble = Boolean(person.nobleTitle && !person.royalTitle);
-  if (person.militaryRole) drawMilitaryShield(ctx, size, artwork);
+  ctx.save();
+  if (person.militaryRole) {
+    drawMilitaryShield(ctx, size, artwork);
+    const inset = shieldInsetGeometry(size);
+    ctx.translate(inset.x, inset.y);
+    ctx.scale(inset.scale, inset.scale);
+  }
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
   // This also keeps the heraldic badges in color.
@@ -77,6 +89,7 @@ export function plaqueTexture(person, size = 520) {
     ctx.fillStyle = '#ffd45c'; ctx.fillText(String(person.photoCount), x, y);
     ctx.restore();
   }
+  ctx.restore();
   CACHE.set(key, canvas);
   return canvas;
 }
@@ -131,25 +144,30 @@ function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
   ctx.restore();
 }
 
-function drawMilitaryShield(ctx, w, {height, portrait}) {
-  // The portrait and nameplate are the charges on this shield. Keep the
-  // pointed outline within the original footprint and do not resize plaques.
+export function traceMilitaryShield(ctx, w, height, inset = 0) {
+  const left = w * .025 + inset, right = w * .975 - inset;
+  const top = w * .030 + inset, shoulders = w * .112 + inset;
+  const base = height - w * .022 - inset;
+  const lowerSide = height - w * .300 - inset;
+  ctx.beginPath();
+  ctx.moveTo(left, shoulders);
+  ctx.quadraticCurveTo(w*.24, top+w*.005, w*.5, top);
+  ctx.quadraticCurveTo(w*.76, top+w*.005, right, shoulders);
+  ctx.lineTo(right-w*.025, lowerSide);
+  ctx.bezierCurveTo(right-w*.027,base-w*.139,w*.76,base-w*.072,w*.5,base);
+  ctx.bezierCurveTo(w*.24,base-w*.072,left+w*.027,base-w*.139,left+w*.025,lowerSide);
+  ctx.closePath();
+}
+
+function drawMilitaryShield(ctx, w, {height}) {
   ctx.save();
-  const rim = (inset=0) => {
-    const top = portrait.cy - portrait.ry * .84 + inset;
-    const bottom = height - w * .023 - inset;
-    ctx.beginPath(); ctx.moveTo(w*.025+inset,top+w*.060);
-    ctx.quadraticCurveTo(w*.25, top+w*.012, w*.5, top-w*.019);
-    ctx.quadraticCurveTo(w*.75,top+w*.012,w*.975-inset,top+w*.060);
-    ctx.lineTo(w*.947-inset, height*.66);
-    ctx.bezierCurveTo(w*.918-inset,height*.84,w*.73,bottom-w*.028,w*.5,bottom);
-    ctx.bezierCurveTo(w*.27,bottom-w*.028,w*.082+inset,height*.84,w*.053+inset,height*.66);
-    ctx.closePath();
-  };
   const field=ctx.createLinearGradient(0,0,w,height);
-  field.addColorStop(0,'#58727b');field.addColorStop(.5,'#283b49');field.addColorStop(1,'#14242f');
-  rim();ctx.fillStyle=field;ctx.fill();ctx.strokeStyle='#302618';ctx.lineWidth=w*.014;ctx.stroke();
-  rim(w*.022);ctx.strokeStyle='#edcc83';ctx.lineWidth=w*.015;ctx.stroke();
+  field.addColorStop(0,'#536f7d'); field.addColorStop(.40,'#304a5d');
+  field.addColorStop(.78,'#22394c'); field.addColorStop(1,'#152b3a');
+  traceMilitaryShield(ctx, w, height); ctx.fillStyle=field; ctx.fill();
+  ctx.strokeStyle='#2f271c'; ctx.lineWidth=w*.016; ctx.stroke();
+  traceMilitaryShield(ctx, w, height, w*.022); ctx.strokeStyle='#e7c77f'; ctx.lineWidth=w*.014; ctx.stroke();
+  traceMilitaryShield(ctx, w, height, w*.039); ctx.strokeStyle='#8e7245'; ctx.lineWidth=w*.004; ctx.stroke();
   ctx.restore();
 }
 

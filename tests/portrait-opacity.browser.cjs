@@ -63,7 +63,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert.ok(result.red.gold > 10 && result.blue.gold > 10,
       'the gilded crown must retain its gold coloring on a speculative plaque');
     const badges = await page.evaluate(async () => {
-      const { plaqueArtworkGeometry, plaqueTexture } = await import('/src/plaque.js');
+      const { plaqueArtworkGeometry, plaqueTexture, shieldInsetGeometry } = await import('/src/plaque.js');
       const size = 520;
       const geometry = plaqueArtworkGeometry(size);
       const person = {
@@ -79,24 +79,46 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
         .getImageData(0, 0, size, geometry.height).data;
       const baseline = read({});
-      return Object.fromEntries(Object.entries({
+      const shieldBaseline = read(shield);
+      const inset = shieldInsetGeometry(size);
+      // The blue field must surround the actual composition on every side,
+      // including above the portrait and below the centered nameplate.
+      const blue = (x,y) => {
+        const i = (Math.round(y)*size+Math.round(x))*4;
+        const [r,g,b,a] = shieldBaseline.slice(i,i+4);
+        return a===255 && r<g && g<b;
+      };
+      const surrounds = [
+        blue(size*.50,size*.073),
+        blue(size*.096,inset.y+geometry.portrait.cy*inset.scale),
+        blue(size*.904,inset.y+geometry.portrait.cy*inset.scale),
+        blue(size*.50,geometry.height-size*.08),
+      ];
+      const bounds = Object.fromEntries(Object.entries({
         noble, crown, mitre, shield, ship, feather,
         nobleCombination:{...noble, ...mitre, ...shield, ...ship, ...feather},
         crownCombination:{...crown, ...mitre, ...shield, ...ship, ...feather},
       }).map(([key, flags]) => {
         const data = read(flags);
+        const mounted = flags.militaryRole && key !== 'shield';
+        const reference = mounted ? shieldBaseline : key === 'shield' ? new Uint8ClampedArray(baseline.length) : baseline;
         let x0=size, x1=-1, y0=geometry.height, y1=-1, face=0, text=0;
         for (let y=0;y<geometry.height;y++) for (let x=0;x<size;x++) {
           const at = (y*size+x)*4;
-          if ([0,1,2,3].every(channel => data[at+channel] === baseline[at+channel])) continue;
+          if ([0,1,2,3].every(channel => data[at+channel] === reference[at+channel])) continue;
           x0=Math.min(x0,x); x1=Math.max(x1,x); y0=Math.min(y0,y); y1=Math.max(y1,y);
-          if (x>=size*.36&&x<=size*.65&&Math.abs(y-geometry.portrait.cy)<=size*.18) face++;
-          if (x>=size*.13&&x<=size*.87&&y>=geometry.barTop+size*.044&&y<=geometry.barTop+size*.28) text++;
+          const insideX = mounted ? (x-inset.x)/inset.scale : x;
+          const insideY = mounted ? (y-inset.y)/inset.scale : y;
+          if (insideX>=size*.36&&insideX<=size*.65&&Math.abs(insideY-geometry.portrait.cy)<=size*.18) face++;
+          if (insideX>=size*.13&&insideX<=size*.87&&insideY>=geometry.barTop+size*.044&&insideY<=geometry.barTop+size*.28) text++;
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,height:geometry.height}];
       }));
+      return { bounds, surrounds };
     });
-    const { noble, crown, mitre, shield, ship, feather } = badges;
+    const { noble, crown, mitre, shield, ship, feather } = badges.bounds;
+    assert.deepEqual(badges.surrounds,[true,true,true,true],
+      'the visible shield field surrounds the whole portrait and nameplate');
     assert(noble.x1-noble.x0 > noble.size*.47 && noble.y1-noble.y0 > noble.size*.43,
       'the fleur must be roughly three times its old extent');
     assert(noble.y1 >= noble.plate-4, 'the fleur is seated against the nameplate');
@@ -106,11 +128,13 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       'the shield frames both portrait and nameplate');
     assert(ship.x1-ship.x0 > ship.size*.28, 'the ship silhouette stays readable');
     assert(feather.y1-feather.y0 > feather.size*.40, 'the pendant is readily visible');
-    for (const [badge, part] of Object.entries(badges)) {
+    for (const [badge, part] of Object.entries(badges.bounds)) {
       assert(part.x0>0 && part.y0>0 && part.x1<part.size-1 && part.y1<part.height-1,
         badge+' artwork must not be clipped');
-      assert.equal(part.face, 0, badge+' does not cover the center of the face');
-      assert.equal(part.text, 0, badge+' does not cover names or dates');
+      if (badge !== 'shield') {
+        assert.equal(part.face, 0, badge+' does not cover the center of the face');
+        assert.equal(part.text, 0, badge+' does not cover names or dates');
+      }
     }
   } finally { await browser.close(); }
 })().catch(error => { console.error(error.message); process.exitCode = 1; });

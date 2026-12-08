@@ -11,7 +11,7 @@ import {
   descendantFamilyIds,
   lineageWindowIds,
   parentBranchControls,
-  closedAncestorLink,
+  displayedOriginFilter,
   idsAfterAncestorFolds,
   siblingBranchView,
   siblingControlsForVisible,
@@ -1068,16 +1068,19 @@ export class GlobeScene extends CoreGlobeScene {
             expandedFamilyIds: this.expandedFamilyIds,
           });
     let actualIds = siblings.visible;
+    const inactiveSides = new Set([...side.sides].filter(id => id !== side.active));
+    const hiddenOrigin = displayedOriginFilter(actualIds, effectiveFolds,
+      this.relationshipPath ? null : this.expandedFamilyIds, this.fullRelationships, inactiveSides);
     this.siblingBridgeLinks = [];
     if (!this.relationshipPath) {
-      const connected = connectedBranchView(actualIds, this.fullRelationships, effectiveFolds, this.viewTargetId);
+      const connected = connectedBranchView(actualIds, this.fullRelationships, effectiveFolds, this.viewTargetId, hiddenOrigin);
       actualIds = connected.visible;
       this.siblingBridgeLinks = connected.lateralLinks;
     }
     const drawAnchor = this.relationshipPath
       ? this.relationshipPath.path[Math.floor(this.relationshipPath.path.length / 2)]
       : this.viewTargetId;
-    const drawableRelationships = this.fullRelationships.filter(link => !closedAncestorLink(link, effectiveFolds));
+    const drawableRelationships = this.fullRelationships.filter(link => !hiddenOrigin(link));
     actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
     this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
     this.siblingBranchFamilies = this.relationshipPath ? []
@@ -1092,8 +1095,8 @@ export class GlobeScene extends CoreGlobeScene {
     }
     const savedViewport = preserveViewport ? this.captureBranchViewport(actualIds, anchorIds || (anchorId ? [anchorId] : [])) : null;
     const visiblePeople = this.fullPeople.filter(person => actualIds.has(person.id));
-    const visibleRelationships = this.fullRelationships.filter(
-      link => actualIds.has(link.from) && actualIds.has(link.to) && !closedAncestorLink(link, effectiveFolds),
+    const visibleRelationships = drawableRelationships.filter(
+      link => actualIds.has(link.from) && actualIds.has(link.to),
     );
     this.parentBranchFamilies = parentBranchControls(actualIds, this.fullPeople, this.fullRelationships, effectiveFolds);
     this.branchFamilies = branchControlFamilies(

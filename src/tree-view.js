@@ -190,6 +190,26 @@ export function closedAncestorLink(link, closedIds) {
   return (link.type === 'parent' || link.type === 'alternate-parent') && closedIds.has(link.to);
 }
 
+
+// An explicit descendant expansion belongs to the parents. A child's
+// folded ancestry must not detach it from that same already-visible family.
+// Never reveal an older relative or restore a different family's edge.
+export function displayedOriginFilter(visible, closedIds, expandedFamilies, relationships, inactiveSides) {
+  if (!expandedFamilies?.size || !closedIds.size) return link => closedAncestorLink(link, closedIds);
+  const parentIds = new Map();
+  for (const {from,to,type,familyId} of relationships) {
+    if (!expandedFamilies.has(familyId) || (type !== 'parent' && type !== 'spouse')) continue;
+    if (!parentIds.has(familyId)) parentIds.set(familyId, new Set());
+    parentIds.get(familyId).add(from);
+    if (type === 'spouse') parentIds.get(familyId).add(to);
+  }
+  const complete = new Set([...parentIds].filter(([,ids]) =>
+    [...ids].every(id => visible.has(id))).map(([familyId]) => familyId));
+  return link => closedAncestorLink(link, closedIds)
+    && !(link.type === 'parent' && visible.has(link.to)
+      && complete.has(link.familyId) && !inactiveSides?.has(link.to));
+}
+
 // Only hide nodes cut off by closing an origin edge. In a pedigree with
 // more than one route to a relative, keep the remaining route and its cards.
 export function idsAfterAncestorFolds(candidateIds, closedIds, relationships, rootId) {
@@ -494,7 +514,8 @@ export function collapseSiblingChoices(choices, personId, shownIds, people, rela
 // folded. Connect those households with an explicitly lateral relationship,
 // not an invented parent or spouse. Retain only the component of the target
 // that can actually be drawn, leaving expansion choices intact for reopening.
-export function connectedBranchView(visibleIds, relationships, closedIds, targetId) {
+export function connectedBranchView(visibleIds, relationships, closedIds, targetId,
+    hiddenOrigin = link => closedAncestorLink(link, closedIds)) {
   const ids=new Set(visibleIds);
   if(!ids.has(targetId)) return {visible:ids,lateralLinks:[]};
   const leader=new Map([...ids].map(id=>[id,id]));
@@ -516,7 +537,7 @@ export function connectedBranchView(visibleIds, relationships, closedIds, target
       childrenByParent.get(link.from).add(link.to);
     }
     if(ids.has(link.from)&&ids.has(link.to)
-      &&(link.type==='parent'||link.type==='spouse')&&!closedAncestorLink(link,closedIds)){
+      &&(link.type==='parent'||link.type==='spouse')&&!hiddenOrigin(link)){
       join(link.from,link.to);
     }
   }

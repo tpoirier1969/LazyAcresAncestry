@@ -62,5 +62,55 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert.deepEqual(result.blue.exterior, [0, 18, 224, 255]);
     assert.ok(result.red.gold > 10 && result.blue.gold > 10,
       'the gilded crown must retain its gold coloring on a speculative plaque');
+    const badges = await page.evaluate(async () => {
+      const { plaqueArtworkGeometry, plaqueTexture } = await import('/src/plaque.js');
+      const size = 520;
+      const geometry = plaqueArtworkGeometry(size);
+      const person = {
+        id:'badge-clearance', name:'Alexandria Wilhelmina Valois with a Long Name', sex:'F',
+        birth:{date:'15 March 1216'}, death:{date:'8 February 1250'}, photoCount:14,
+      };
+      const noble = { nobleTitle:'Count of Artois' };
+      const crown = { royalTitle:'King' };
+      const mitre = { clergyRole:'Archbishop' };
+      const shield = { militaryRole:'Army veteran' };
+      const ship = { atlanticSettlement:true };
+      const feather = { documentedIndigenousAncestry:{fraction:.25} };
+      const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
+        .getImageData(0, 0, size, geometry.height).data;
+      const baseline = read({});
+      return Object.fromEntries(Object.entries({
+        noble, crown, mitre, shield, ship, feather,
+        nobleCombination:{...noble, ...mitre, ...shield, ...ship, ...feather},
+        crownCombination:{...crown, ...mitre, ...shield, ...ship, ...feather},
+      }).map(([key, flags]) => {
+        const data = read(flags);
+        let x0=size, x1=-1, y0=geometry.height, y1=-1, face=0, text=0;
+        for (let y=0;y<geometry.height;y++) for (let x=0;x<size;x++) {
+          const at = (y*size+x)*4;
+          if ([0,1,2,3].every(channel => data[at+channel] === baseline[at+channel])) continue;
+          x0=Math.min(x0,x); x1=Math.max(x1,x); y0=Math.min(y0,y); y1=Math.max(y1,y);
+          if (x>=size*.36&&x<=size*.65&&Math.abs(y-geometry.portrait.cy)<=size*.18) face++;
+          if (x>=size*.13&&x<=size*.87&&y>=geometry.barTop+size*.044&&y<=geometry.barTop+size*.28) text++;
+        }
+        return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,height:geometry.height}];
+      }));
+    });
+    const { noble, crown, mitre, shield, ship, feather } = badges;
+    assert(noble.x1-noble.x0 > noble.size*.47 && noble.y1-noble.y0 > noble.size*.43,
+      'the fleur must be roughly three times its old extent');
+    assert(noble.y1 >= noble.plate-4, 'the fleur is seated against the nameplate');
+    assert(crown.x1-crown.x0 > crown.size*.73, 'the crown fits across the oval');
+    assert(mitre.y1-mitre.y0 > mitre.size*.20, 'the mitre stays readable');
+    assert(shield.x1-shield.x0 > shield.size*.94 && shield.y1 > shield.height*.96,
+      'the shield frames both portrait and nameplate');
+    assert(ship.x1-ship.x0 > ship.size*.28, 'the ship silhouette stays readable');
+    assert(feather.y1-feather.y0 > feather.size*.40, 'the pendant is readily visible');
+    for (const [badge, part] of Object.entries(badges)) {
+      assert(part.x0>0 && part.y0>0 && part.x1<part.size-1 && part.y1<part.height-1,
+        badge+' artwork must not be clipped');
+      assert.equal(part.face, 0, badge+' does not cover the center of the face');
+      assert.equal(part.text, 0, badge+' does not cover names or dates');
+    }
   } finally { await browser.close(); }
 })().catch(error => { console.error(error.message); process.exitCode = 1; });

@@ -1,152 +1,290 @@
-export function describeRelationship(homeId, targetId, people = [], relationships = []) {
-  if (!homeId || !targetId) return 'Relationship unavailable';
-  if (homeId === targetId) return 'Home person';
+const EMPTY = [];
+const graphs = new WeakMap();
+const BIRTH_PEDIGREES = new Set(['birth', 'biological', 'natural']);
+const PARENT_TYPES = new Set(['parent', 'alternate-parent']);
+const ANCESTOR_CACHE_SIZE = 160;
 
+export function describeRelationship(homeId, targetId, people = EMPTY, relationships = EMPTY) {
+  if (homeId && homeId === targetId) return 'Home person';
+  return describePairRelationship(homeId, targetId, people, relationships);
+}
+
+// The second person is always named from the first person's perspective.
+// Keep this independent of the displayed path: a shorter marriage route
+// does not erase a documented common ancestor.
+export function describePairRelationship(firstId, secondId, people = EMPTY, relationships = EMPTY) {
+  if (!firstId || !secondId) return 'Relationship unavailable';
+  if (firstId === secondId) return 'Same person';
+  let graph = graphs.get(relationships);
+  if (!graph || graph.people !== people) {
+    graph = buildGraph(people, relationships);
+    graphs.set(relationships, graph);
+  }
+  if (!graph.byId.has(firstId) || !graph.byId.has(secondId)) return 'Relationship unavailable';
+  return relationshipLabel(graph, firstId, secondId);
+}
+
+function add(map, id, value) {
+  if (!map.has(id)) map.set(id, []);
+  map.get(id).push(value);
+}
+
+function components() {
+  const links = new Map();
+  const root = id => {
+    if (!links.has(id)) return id;
+    let current = id;
+    while (links.has(current)) current = links.get(current);
+    if (current !== links.get(id)) links.set(id, current);
+    return current;
+  };
+  return {
+    join(a, b) {
+      a = root(a); b = root(b);
+      if (a !== b) links.set(a, b);
+    },
+    together: (a, b) => root(a) === root(b),
+  };
+}
+
+function buildGraph(people, relationships) {
   const byId = new Map(people.map(person => [person.id, person]));
-  const parentsByChild = new Map();
-  const childrenByParent = new Map();
+  const ancestry = new Map();
+  const otherParents = new Map();
   const spouses = new Map();
-
+  const descent = components();
+  const family = components();
+  const household = components();
+  const all = components();
   for (const link of relationships) {
-    if (!link?.from || !link?.to) continue;
-    if (link.type === 'parent') {
-      if (!parentsByChild.has(link.to)) parentsByChild.set(link.to, new Set());
-      parentsByChild.get(link.to).add(link.from);
-      if (!childrenByParent.has(link.from)) childrenByParent.set(link.from, new Set());
-      childrenByParent.get(link.from).add(link.to);
-    } else if (link.type === 'spouse') {
-      addMapSet(spouses, link.from, link.to);
-      addMapSet(spouses, link.to, link.from);
+    const { from, to, type } = link;
+    if (from === to || !byId.has(from) || !byId.has(to)) continue;
+    if (type !== 'spouse' && !PARENT_TYPES.has(type)) continue;
+    all.join(from, to);
+    // The data flags the speculative ancestry cluster, not its existing
+    // internal relationships. Do not use a bridge into it to assert kinship.
+    if (Boolean(byId.get(from).ancestryResearch) !== Boolean(byId.get(to).ancestryResearch)) continue;
+    household.join(from, to);
+    if (type === 'spouse') {
+      family.join(from, to);
+      add(spouses, from, to); add(spouses, to, from);
+      continue;
+    }
+    const pedigree = String(link.pedigree || '').trim().toLowerCase();
+    const isOrdinaryDescent = BIRTH_PEDIGREES.has(pedigree) || (type === 'parent' && !pedigree);
+    add(isOrdinaryDescent ? ancestry : otherParents, to, { from, familyId: link.familyId, pedigree });
+    if (isOrdinaryDescent) {
+      descent.join(from, to);
+      family.join(from, to);
     }
   }
+  return { people, byId, ancestry, otherParents, spouses, descent, family, household, all, cache: new Map() };
+}
 
-  const target = byId.get(targetId);
-  const sex = target?.sex;
+function sideBit(sex) {
+  return sex === 'M' ? 1 : sex === 'F' ? 2 : 4;
+}
 
-  if (spouses.get(homeId)?.has(targetId)) return sexed(sex, 'Husband', 'Wife', 'Spouse');
-
-  const directParents = parentsByChild.get(homeId) || new Set();
-  if (directParents.has(targetId)) return sexed(sex, 'Father', 'Mother', 'Parent');
-
-  const directChildren = childrenByParent.get(homeId) || new Set();
-  if (directChildren.has(targetId)) return sexed(sex, 'Son', 'Daughter', 'Child');
-
-  if (shareParent(homeId, targetId, parentsByChild)) return sexed(sex, 'Brother', 'Sister', 'Sibling');
-
-  const ancestorPath = findAncestorPath(homeId, targetId, parentsByChild);
-  if (ancestorPath) {
-    const generation = ancestorPath.length;
-    const side = sideFromFirstHop(ancestorPath[0], byId);
-    return ancestorLabel(generation, sex, side);
+function ancestorIndex(graph, start) {
+  const cache = graph.cache;
+  let depths = cache.get(start);
+  if (depths) {
+    cache.delete(start);
+    cache.set(start, depths);
+    return depths;
   }
-
-  const descendantPath = findDescendantPath(homeId, targetId, childrenByParent);
-  if (descendantPath) return descendantLabel(descendantPath.length, sex);
-
-  const ancestors = enumerateAncestors(homeId, parentsByChild, 8);
-  for (const entry of ancestors) {
-    if (!shareParent(entry.id, targetId, parentsByChild)) continue;
-    const side = sideFromFirstHop(entry.firstHop, byId);
-    return auntUncleLabel(entry.generation, sex, side);
-  }
-
-  return 'Relationship not identified in current data';
-}
-
-function addMapSet(map, key, value) {
-  if (!map.has(key)) map.set(key, new Set());
-  map.get(key).add(value);
-}
-
-function shareParent(a, b, parentsByChild) {
-  const aParents = parentsByChild.get(a);
-  const bParents = parentsByChild.get(b);
-  if (!aParents || !bParents) return false;
-  for (const parent of aParents) if (bParents.has(parent)) return true;
-  return false;
-}
-
-function findAncestorPath(startId, targetId, parentsByChild, maxDepth = 12) {
-  const queue = [{ id: startId, path: [] }];
-  const seen = new Set([startId]);
-  while (queue.length) {
-    const current = queue.shift();
-    if (current.path.length >= maxDepth) continue;
-    for (const parent of parentsByChild.get(current.id) || []) {
-      if (seen.has(parent)) continue;
-      const path = [...current.path, parent];
-      if (parent === targetId) return path;
-      seen.add(parent);
-      queue.push({ id: parent, path });
+  depths = new Map([[start, { depth: 0, sides: 0 }]]);
+  const queue = [start];
+  for (let i = 0; i < queue.length; i++) {
+    const id = queue[i];
+    const current = depths.get(id);
+    for (const { from } of graph.ancestry.get(id) || EMPTY) {
+      const depth = current.depth + 1;
+      const sides = current.depth ? current.sides : sideBit(graph.byId.get(from).sex);
+      const known = depths.get(from);
+      if (!known) {
+        depths.set(from, { depth, sides });
+        queue.push(from);
+      } else if (known.depth === depth) {
+        known.sides |= sides;
+      }
     }
   }
-  return null;
+  if (cache.size >= ANCESTOR_CACHE_SIZE) cache.delete(cache.keys().next().value);
+  cache.set(start, depths);
+  return depths;
 }
 
-function findDescendantPath(startId, targetId, childrenByParent, maxDepth = 12) {
-  const queue = [{ id: startId, path: [] }];
-  const seen = new Set([startId]);
-  while (queue.length) {
-    const current = queue.shift();
-    if (current.path.length >= maxDepth) continue;
-    for (const child of childrenByParent.get(current.id) || []) {
-      if (seen.has(child)) continue;
-      const path = [...current.path, child];
-      if (child === targetId) return path;
-      seen.add(child);
-      queue.push({ id: child, path });
+function isParent(graph, parent, child) {
+  return (graph.ancestry.get(child) || EMPTY).some(link => link.from === parent);
+}
+
+function parentSet(links) {
+  return new Set(links.map(link => link.from));
+}
+
+function siblingKind(graph, a, b) {
+  const first = graph.ancestry.get(a) || EMPTY;
+  const second = graph.ancestry.get(b) || EMPTY;
+  const firstParents = parentSet(first);
+  const secondParents = parentSet(second);
+  const shared = [...firstParents].filter(id => secondParents.has(id));
+  if (!shared.length) return null;
+  if (shared.length !== 1) return 'sibling';
+
+  // Require an unambiguous, separately recorded co-parent for each child.
+  // Missing parents or different alternate family records prove nothing.
+  const units = links => {
+    const sharedRows = links.filter(link => link.from === shared[0]);
+    const unitIds = new Set(sharedRows.map(link => link.familyId || null));
+    if (unitIds.size !== 1) return EMPTY;
+    return [...parentSet(links.filter(link =>
+      link.from !== shared[0] && (link.familyId || null) === (sharedRows[0].familyId || null)))];
+  };
+  const otherFirst = units(first);
+  const otherSecond = units(second);
+  return otherFirst.length === 1 && otherSecond.length === 1 && otherFirst[0] !== otherSecond[0]
+    && firstParents.size === 2 && secondParents.size === 2 ? 'half' : 'sibling';
+}
+
+function ordinaryKinship(graph, a, b) {
+  if (a === b || !graph.descent.together(a, b)) return null;
+  const first = ancestorIndex(graph, a);
+  const second = ancestorIndex(graph, b);
+  const direct = first.get(b);
+  if (direct) return { a: direct.depth, b: 0, sides: direct.sides };
+  if (second.has(a)) return { a: 0, b: second.get(a).depth, sides: 0 };
+
+  let closest = null;
+  for (const [id, fromFirst] of first) {
+    const fromSecond = second.get(id);
+    if (!fromSecond) continue;
+    const a = fromFirst.depth, b = fromSecond.depth;
+    const distance = a + b, maximum = Math.max(a, b);
+    if (!closest || distance < closest.distance || (distance === closest.distance && maximum < closest.maximum)) {
+      closest = { a, b, sides: fromFirst.sides, distance, maximum };
+    } else if (distance === closest.distance && maximum === closest.maximum) {
+      closest.sides |= fromFirst.sides;
+      // A collapsed pedigree can make someone both an aunt and a niece.
+      // That does not affect cousin labels, which are symmetric.
+      if ((a === 1 || b === 1) && a !== closest.a) closest.multiple = true;
     }
   }
-  return null;
+  if (closest?.a === 1 && closest.b === 1) closest.half = siblingKind(graph, a, b) === 'half';
+  return closest;
 }
 
-function enumerateAncestors(startId, parentsByChild, maxDepth) {
-  const out = [];
-  const queue = [{ id: startId, generation: 0, firstHop: null }];
-  const seen = new Set([startId]);
-  while (queue.length) {
-    const current = queue.shift();
-    if (current.generation >= maxDepth) continue;
-    for (const parent of parentsByChild.get(current.id) || []) {
-      if (seen.has(parent)) continue;
-      const generation = current.generation + 1;
-      const firstHop = current.firstHop || parent;
-      out.push({ id: parent, generation, firstHop });
-      seen.add(parent);
-      queue.push({ id: parent, generation, firstHop });
-    }
+function relationshipLabel(graph, first, second) {
+  const sex = graph.byId.get(second).sex;
+  const mates = graph.spouses.get(first) || EMPTY;
+  const theirMates = graph.spouses.get(second) || EMPTY;
+  if (mates.includes(second)) return sexed(sex, 'Husband', 'Wife', 'Spouse');
+  const kin = ordinaryKinship(graph, first, second);
+  if (kin && kin.a + kin.b === 1) return formatKinship(kin, sex);
+
+  const otherDirect = (parent, child) => (graph.otherParents.get(child) || EMPTY).filter(link => link.from === parent);
+  const parentLabel = sexed(sex, 'Father', 'Mother', 'Parent');
+  const childLabel = sexed(sex, 'Son', 'Daughter', 'Child');
+  const parentLink = otherDirect(second, first);
+  const childLink = otherDirect(first, second);
+  if (parentLink.length) return householdLabel(parentLabel, parentLink);
+  if (childLink.length) return householdLabel(childLabel, childLink);
+  if (kin) return formatKinship(kin, sex);
+
+  const firstAdoptive = (graph.otherParents.get(first) || EMPTY).filter(link => link.pedigree === 'adopted');
+  const secondAdoptive = (graph.otherParents.get(second) || EMPTY).filter(link => link.pedigree === 'adopted');
+  if (firstAdoptive.some(({ from }) => isParent(graph, from, second) || secondAdoptive.some(link => link.from === from))
+    || secondAdoptive.some(({ from }) => isParent(graph, from, first))) return 'Sibling through adoption';
+
+  const firstParents = graph.ancestry.get(first) || EMPTY;
+  const secondParents = graph.ancestry.get(second) || EMPTY;
+  const spouseOf = (a, b) => (graph.spouses.get(a) || EMPTY).includes(b);
+  if (firstParents.some(({ from }) => spouseOf(from, second))) {
+    return sexed(sex, 'Stepfather', 'Stepmother', 'Stepparent');
   }
-  return out;
+  if (secondParents.some(({ from }) => spouseOf(from, first))) {
+    return sexed(sex, 'Stepson', 'Stepdaughter', 'Stepchild');
+  }
+  if (firstParents.some(({ from: p }) => secondParents.some(({ from: q }) => spouseOf(p, q)))) {
+    return sexed(sex, 'Stepbrother', 'Stepsister', 'Stepsibling');
+  }
+
+  if (graph.family.together(first, second)) {
+    if (mates.some(mate => isParent(graph, second, mate))) return parentLabel + '-in-law';
+    if (theirMates.some(mate => isParent(graph, first, mate))) return childLabel + '-in-law';
+    if (mates.some(mate => siblingKind(graph, mate, second))
+        || theirMates.some(mate => siblingKind(graph, first, mate))) {
+      return sexed(sex, 'Brother-in-law', 'Sister-in-law', 'Sibling-in-law');
+    }
+    const options = [];
+    for (const mate of theirMates) {
+      const relative = ordinaryKinship(graph, first, mate);
+      if (!relative) continue;
+      const name = formatKinship(relative, graph.byId.get(mate).sex, false).toLowerCase();
+      const byMarriage = relative.b === 1 && relative.a > 1 && !relative.multiple
+        ? formatKinship(relative, sex, false) + ' by marriage'
+        : "Spouse of your " + name;
+      options.push({ distance: relative.a + relative.b, label: byMarriage });
+    }
+    for (const mate of mates) {
+      const relative = ordinaryKinship(graph, mate, second);
+      if (!relative) continue;
+      const name = formatKinship(relative, sex, false).toLowerCase();
+      options.push({ distance: relative.a + relative.b, label: "Your spouse's " + name });
+    }
+    // A shared sibling can be the documented bridge between both spouses.
+    for (const mate of mates) for (const theirMate of theirMates) {
+      if (siblingKind(graph, mate, theirMate)) {
+        options.push({ distance: 3, label: "Spouse of your spouse's sibling" });
+      }
+    }
+    options.sort((a, b) => a.distance - b.distance);
+    if (options.length && options
+      .filter(({ distance }) => distance === options[0].distance).every(({ label }) => label === options[0].label)) {
+      return options[0].label;
+    }
+    if (!graph.descent.together(first, second)) return 'Connected through recorded marriage';
+    return 'Connected through recorded family links';
+  }
+  if (graph.household.together(first, second)) return 'Connected through adoption or another recorded household';
+  if (graph.all.together(first, second)) return 'Possible family connection (research ancestry is unverified)';
+  return 'No documented connection';
 }
 
-function sideFromFirstHop(firstHopId, byId) {
-  const sex = byId.get(firstHopId)?.sex;
-  if (sex === 'M') return 'Paternal';
-  if (sex === 'F') return 'Maternal';
-  return '';
+function householdLabel(base, links) {
+  const pedigrees = new Set(links.map(link => link.pedigree));
+  const sexedBase = base.toLowerCase();
+  if (pedigrees.size === 1) {
+    if (pedigrees.has('adopted')) return /^(father|mother|parent)$/.test(sexedBase)
+      ? 'Adoptive ' + sexedBase : 'Adopted ' + sexedBase;
+    if (pedigrees.has('foster')) return 'Foster ' + sexedBase;
+    if (pedigrees.has('step')) return 'Step' + sexedBase;
+    if (pedigrees.has('guardian') && /^(father|mother|parent)$/.test(sexedBase)) return 'Recorded guardian';
+  }
+  return 'Recorded alternate household connection';
 }
 
-function ancestorLabel(generation, sex, side) {
-  if (generation === 1) return sexed(sex, 'Father', 'Mother', 'Parent');
-  const base = sexed(sex, 'Grandfather', 'Grandmother', 'Grandparent');
-  if (generation === 2) return join(side, base);
-  if (generation === 3) return join(side, `Great-${base}`);
-  return join(side, `${ordinal(generation - 2)} Great-${base}`);
-}
-
-function descendantLabel(generation, sex) {
-  if (generation === 1) return sexed(sex, 'Son', 'Daughter', 'Child');
-  const base = sexed(sex, 'Grandson', 'Granddaughter', 'Grandchild');
-  if (generation === 2) return base;
-  if (generation === 3) return `Great-${base}`;
-  return `${ordinal(generation - 2)} Great-${base}`;
-}
-
-function auntUncleLabel(ancestorGeneration, sex, side) {
-  const base = sexed(sex, 'Uncle', 'Aunt', 'Aunt/Uncle');
-  if (ancestorGeneration <= 1) return join(side, base);
-  if (ancestorGeneration === 2) return join(side, `Great-${base}`);
-  return join(side, `${ordinal(ancestorGeneration - 1)} Great-${base}`);
+function formatKinship({ a, b, sides, half, multiple }, sex, withSide = true) {
+  if (multiple) return 'Related through more than one family line';
+  const side = withSide && (sides === 1 ? 'Paternal' : sides === 2 ? 'Maternal' : '');
+  const prefix = label => side ? side + ' ' + label : label;
+  if (b === 0) {
+    if (a === 1) return sexed(sex, 'Father', 'Mother', 'Parent');
+    return prefix(greatLabel(a - 2, sexed(sex, 'Grandfather', 'Grandmother', 'Grandparent')));
+  }
+  if (a === 0) {
+    if (b === 1) return sexed(sex, 'Son', 'Daughter', 'Child');
+    return greatLabel(b - 2, sexed(sex, 'Grandson', 'Granddaughter', 'Grandchild'));
+  }
+  if (a === 1 && b === 1) {
+    const label = sexed(sex, 'Brother', 'Sister', 'Sibling');
+    return half ? 'Half-' + label.toLowerCase() : label;
+  }
+  if (b === 1) return prefix(greatLabel(a - 2, sexed(sex, 'Uncle', 'Aunt', 'Aunt/Uncle')));
+  if (a === 1) return greatLabel(b - 2, sexed(sex, 'Nephew', 'Niece', 'Niece/Nephew'));
+  const degree = Math.min(a, b) - 1;
+  const removed = Math.abs(a - b);
+  return wordOrdinal(degree) + ' cousin' + (removed ? ' ' + removedPhrase(removed) : '');
 }
 
 function sexed(sex, male, female, neutral) {
@@ -154,165 +292,19 @@ function sexed(sex, male, female, neutral) {
   if (sex === 'F') return female;
   return neutral;
 }
-
-function join(prefix, label) {
-  return prefix ? `${prefix} ${label}` : label;
+function greatLabel(count, label) {
+  if (count <= 0) return label;
+  return (count === 1 ? '' : ordinal(count) + ' ') + 'Great-' + label;
 }
-
 function ordinal(value) {
   const mod100 = value % 100;
-  if (mod100 >= 11 && mod100 <= 13) return `${value}th`;
-  const suffix = value % 10 === 1 ? 'st' : value % 10 === 2 ? 'nd' : value % 10 === 3 ? 'rd' : 'th';
-  return `${value}${suffix}`;
+  if (mod100 >= 11 && mod100 <= 13) return value + 'th';
+  return value + (value % 10 === 1 ? 'st' : value % 10 === 2 ? 'nd' : value % 10 === 3 ? 'rd' : 'th');
 }
-
-
-/**
- * Describe the SECOND person's relationship to the FIRST, using the
- * complete GEDCOM graph rather than the subset currently visible.
- * Unproven links and ambiguous family-network paths get cautious labels.
- */
-export function describePairRelationship(firstId, secondId, people = [], relationships = [], path = null) {
-  if (!firstId || !secondId) return 'Relationship unavailable';
-  if (firstId === secondId) return 'Same person';
-
-  const peopleById = new Map(people.map(person => [person.id, person]));
-  const sex = peopleById.get(secondId)?.sex;
-  const parentLinks = new Map();
-  const partners = new Map();
-  const add = (map, a, b) => {
-    if (!map.has(a)) map.set(a, new Set());
-    map.get(a).add(b);
-  };
-  for (const link of relationships) {
-    if (link.type === 'parent') {
-      if (!parentLinks.has(link.to)) parentLinks.set(link.to, []);
-      parentLinks.get(link.to).push(link);
-    } else if (link.type === 'spouse') {
-      add(partners, link.from, link.to);
-      add(partners, link.to, link.from);
-    }
-  }
-  const parents = id => new Set((parentLinks.get(id) || []).map(link => link.from));
-  const sharesParent = (a, b) => [...parents(a)].some(p => parents(b).has(p));
-  const isParent = (a, b) => parents(b).has(a);
-  const isSpouse = (a, b) => partners.get(a)?.has(b) || false;
-  const hasSpouseStep = path?.some((id, i) => i > 0 && isSpouse(path[i - 1], id));
-
-  if (isSpouse(firstId, secondId)) return sexed(sex, 'Husband', 'Wife', 'Spouse');
-  if (sharesParent(firstId, secondId)) {
-    const firstParents = parents(firstId);
-    const secondParents = parents(secondId);
-    const shared = [...firstParents].filter(p => secondParents.has(p));
-    const distinctParents = [...firstParents].some(p => !secondParents.has(p))
-      && [...secondParents].some(p => !firstParents.has(p));
-    const label = sexed(sex, 'Brother', 'Sister', 'Sibling');
-    // One documented shared parent does not prove a half relationship
-    // when the other parent is simply unknown in the source GEDCOM.
-    return shared.length === 1 && distinctParents ? 'Half-' + label.toLowerCase() : label;
-  }
-
-  // Only call someone a step-relative when there is a documented marriage
-  // linking the parent households. A co-parent or vague network connection
-  // is insufficient evidence for that designation.
-  if (!isParent(secondId, firstId) && [...parents(firstId)].some(p => isSpouse(p, secondId))) {
-    return sexed(sex, 'Stepfather', 'Stepmother', 'Stepparent');
-  }
-  if (!isParent(firstId, secondId) && [...parents(secondId)].some(p => isSpouse(p, firstId))) {
-    return sexed(sex, 'Stepson', 'Stepdaughter', 'Stepchild');
-  }
-  if ([...parents(firstId)].some(p => [...parents(secondId)].some(q => isSpouse(p, q)))) {
-    return sexed(sex, 'Stepbrother', 'Stepsister', 'Stepsibling');
-  }
-
-  {
-    // Identify documented biological/genealogical ancestry independently
-    // of the camera path, which might use a shorter marriage connection.
-    const ancestors = id => {
-      const depths = new Map([[id, 0]]);
-      const queue = [id];
-      for (let i = 0; i < queue.length; i++) {
-        const current = queue[i];
-        for (const parent of parents(current)) {
-          if (depths.has(parent)) continue;
-          depths.set(parent, depths.get(current) + 1);
-          queue.push(parent);
-        }
-      }
-      return depths;
-    };
-    const firstAncestors = ancestors(firstId);
-    const secondAncestors = ancestors(secondId);
-    let nearest = null;
-    for (const [id, fromFirst] of firstAncestors) {
-      const fromSecond = secondAncestors.get(id);
-      if (fromSecond === undefined) continue;
-      const distance = fromFirst + fromSecond;
-      const maximum = Math.max(fromFirst, fromSecond);
-      if (!nearest || distance < nearest.distance
-        || (distance === nearest.distance && maximum < nearest.maximum)) {
-        nearest = { fromFirst, fromSecond, distance, maximum };
-      }
-    }
-    if (nearest) {
-      const { fromFirst: a, fromSecond: b } = nearest;
-      // The label names the SECOND person, from the FIRST person's perspective.
-      if (b === 0) return generationalAncestor(a, sex);
-      if (a === 0) return generationalDescendant(b, sex);
-      if (a === 1 && b === 1) return sexed(sex, 'Brother', 'Sister', 'Sibling');
-      if (b === 1) return collateralAncestor(a - 1, sex);
-      if (a === 1) return collateralDescendant(b - 1, sex);
-      const degree = Math.min(a, b) - 1;
-      const removed = Math.abs(a - b);
-      return wordOrdinal(degree) + ' cousin' + (removed ? ' ' + removedPhrase(removed) : '');
-    }
-  }
-
-  // Relationships by marriage are classified only when graph evidence
-  // establishes a recognizable immediate in-law relationship.
-  if ([...partners.get(firstId) || []].some(p => isParent(secondId, p))) {
-    return sexed(sex, 'Father-in-law', 'Mother-in-law', 'Parent-in-law');
-  }
-  if ([...partners.get(secondId) || []].some(p => isParent(firstId, p))) {
-    return sexed(sex, 'Son-in-law', 'Daughter-in-law', 'Child-in-law');
-  }
-  if ([...partners.get(firstId) || []].some(p => sharesParent(p, secondId))
-      || [...partners.get(secondId) || []].some(p => sharesParent(firstId, p))) {
-    return sexed(sex, 'Brother-in-law', 'Sister-in-law', 'Sibling-in-law');
-  }
-  if (hasSpouseStep) return 'Connected through marriage (exact relationship not established)';
-  return 'Family connection recorded (exact relationship not established)';
-}
-
-function generationalAncestor(depth, sex) {
-  if (depth === 1) return sexed(sex, 'Father', 'Mother', 'Parent');
-  const grand = sexed(sex, 'Grandfather', 'Grandmother', 'Grandparent');
-  return depth === 2 ? grand : 'Great-'.repeat(depth - 2) + grand.toLowerCase();
-}
-
-function generationalDescendant(depth, sex) {
-  if (depth === 1) return sexed(sex, 'Son', 'Daughter', 'Child');
-  const grand = sexed(sex, 'Grandson', 'Granddaughter', 'Grandchild');
-  return depth === 2 ? grand : 'Great-'.repeat(depth - 2) + grand;
-}
-
-function collateralAncestor(distance, sex) {
-  const base = sexed(sex, 'Uncle', 'Aunt', 'Aunt/Uncle');
-  if (distance === 1) return base;
-  return (distance === 2 ? 'Grand-' : 'Great-'.repeat(distance - 2) + 'grand-') + base.toLowerCase();
-}
-
-function collateralDescendant(distance, sex) {
-  const base = sexed(sex, 'Nephew', 'Niece', 'Niece/Nephew');
-  if (distance === 1) return base;
-  return (distance === 2 ? 'Grand-' : 'Great-'.repeat(distance - 2) + 'grand-') + base.toLowerCase();
-}
-
 function wordOrdinal(value) {
   const names = ['', 'First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth', 'Seventh', 'Eighth', 'Ninth', 'Tenth', 'Eleventh', 'Twelfth'];
   return names[value] || ordinal(value);
 }
-
 function removedPhrase(value) {
   if (value === 1) return 'once removed';
   if (value === 2) return 'twice removed';

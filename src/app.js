@@ -347,13 +347,13 @@ function wireRelationshipFinder(person) {
     matches.innerHTML = '';
     input.value = target.name;
     const output = document.getElementById('relationResult');
+    const relationshipName = describePairRelationship(
+      person.id, target.id, family.people, family.relationships,
+    );
     if (!result) {
-      output.textContent = 'No documented connection found in this GEDCOM.';
+      output.textContent = relationshipName;
       return;
     }
-    const relationshipName = describePairRelationship(
-      person.id, target.id, family.people, family.relationships, result.path,
-    );
     scene.showRelationshipPath(result, visibleMapFocusPoint());
     const chain = result.segments.map(segment =>
       segment.ids.map(id => escapeHtml(byId.get(id)?.name || id)).join(' & ')
@@ -597,8 +597,8 @@ function renderPeopleList() {
   document.getElementById('peopleIndexPrev').disabled = peopleIndexPage === 0;
   document.getElementById('peopleIndexNext').disabled = peopleIndexPage >= pageCount - 1;
   const list = document.getElementById('peopleIndex');
-  // Relationship calculations scan the family graph, so compute them only
-  // for the visible page, and never rebuild thousands of DOM nodes at once.
+  // Format labels only for the visible page; the relationship index is
+  // shared with the profile and hover card for the same full graph.
   list.innerHTML = shown.map(person => {
     if (!peopleIndexRelationshipCache.has(person.id)) {
       peopleIndexRelationshipCache.set(person.id,

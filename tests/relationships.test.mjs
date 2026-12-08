@@ -10,6 +10,8 @@ const people = [
   { id: 'pgm', sex: 'F' },
   { id: 'mgf', sex: 'M' },
   { id: 'pgu', sex: 'M' },
+  { id: 'pgu-parent', sex: 'U' },
+  { id: 'isolated', sex: 'U' },
   { id: 'son', sex: 'M' },
 ];
 
@@ -35,6 +37,8 @@ assert.equal(describeRelationship('tod', 'pgm', people, relationships), 'Paterna
 assert.equal(describeRelationship('tod', 'mgf', people, relationships), 'Maternal Grandfather');
 assert.equal(describeRelationship('tod', 'pgu', people, relationships), 'Paternal Great-Uncle');
 assert.equal(describeRelationship('tod', 'son', people, relationships), 'Son');
-assert.equal(describeRelationship('tod', 'missing', people, relationships), 'Relationship not identified in current data');
+assert.equal(describeRelationship('tod', 'missing', people, relationships), 'Relationship unavailable');
+
+assert.equal(describeRelationship('tod', 'isolated', people, relationships), 'No documented connection');
 
 console.log('relationship labels ok');

@@ -873,14 +873,17 @@ export class GlobeScene {
   drawFamilyRoute(route, camera) {
     const metrics = relationshipLineMetrics(camera.centerZ - RADIUS);
     const moving = Boolean(this.drag || this.motionFrame || this.focusFrame);
+    const solidRail = route.children.length > 1 ? closestChildRailSpan(route) : null;
     const sampledParts = familyRouteParts(route).flatMap(part => {
       const crossings = route.crossings?.[part.key] || [];
       const width = metrics.primary;
       return this.splitUnjoinedCrossings(part.points, crossings, camera, width)
-        .map(points => ({
+        .flatMap(points => part.key === 'rail' && solidRail
+          ? styledFamilyRail(points, solidRail) : [{points, dotted: false}])
+        .map(({points,dotted}) => ({
           sampled: this.sampleSurfacePolyline(points, camera, moving),
           color: RELATIONSHIP_COLORS[part.color],
-          dotted: part.key === 'rail' && route.children.length > 1,
+          dotted,
           width,
         }))
         .filter(part => part.sampled.length);
@@ -1255,7 +1258,8 @@ export class GlobeScene {
 
   renderHoverCard(person) {
     if (!this.hoverCard) return;
-    const relationship = describeRelationship(this.homeId, person.id, this.people, this.relationships);
+    const relationship = describeRelationship(this.homeId, person.id,
+      this.fullPeople || this.people, this.fullRelationships || this.relationships);
     const records = extractSavedRecords(person.rawGedcom);
     const connections = connectionCounts(person.id, this.relationships);
     const birth = eventLine(person.birth);
@@ -1469,6 +1473,29 @@ function familySourceCandidates(route) {
 
 function railYForStem(route, stemLength) {
   return route.childAnchorY + route.direction * stemLength;
+}
+
+// Parent trunks and the nearest child junction on each side form the solid
+// family connection. Only the horizontal extensions farther out are dotted.
+function closestChildRailSpan({ source, children }) {
+  let left = -Infinity;
+  let right = Infinity;
+  for (const {point} of children) {
+    const offset = point.x - source.x;
+    if (Math.abs(offset) < FAMILY_ROUTE_EPSILON) return [source.x, source.x];
+    if (offset < 0) left = Math.max(left, point.x);
+    else right = Math.min(right, point.x);
+  }
+  return [Number.isFinite(left) ? left : source.x, Number.isFinite(right) ? right : source.x];
+}
+
+function styledFamilyRail([[left,y],[right]], [solidLeft, solidRight]) {
+  return [
+    [left, Math.min(right, solidLeft), true],
+    [Math.max(left, solidLeft), Math.min(right, solidRight), false],
+    [Math.max(left, solidRight), right, true],
+  ].filter(([a,b]) => b - a > FAMILY_ROUTE_EPSILON)
+    .map(([a,b,dotted]) => ({points: [[a,y],[b,y]], dotted}));
 }
 
 export function familyRouteParts(route) {

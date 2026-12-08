@@ -47,20 +47,25 @@ export function plaqueTexture(person, size = 520) {
   const artwork = plaqueArtworkGeometry(size);
   canvas.height = artwork.height;
   const ctx = canvas.getContext('2d');
+  const noble = Boolean(person.nobleTitle && !person.royalTitle);
   if (person.militaryRole) drawMilitaryShield(ctx, size, artwork);
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
   // This also keeps the heraldic badges in color.
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   drawPortrait(ctx, canvas.width, artwork.portrait, person, metal);
+  ctx.restore();
+  // Mount the fleur along the lower-left rim and tuck its stem under the plate.
+  if (noble) drawNobleFleur(ctx, size, artwork);
+  ctx.save();
+  if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   ctx.translate(0, artwork.topPadding);
   drawWoodPlaque(ctx, canvas.width, artwork.baseHeight, metal);
   drawText(ctx, canvas.width, artwork.baseHeight, person, metal);
   ctx.restore();
   if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
-  else if (person.nobleTitle) drawNobleFleur(ctx, size, artwork.portrait);
   if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
-  if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork.portrait);
+  if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork.portrait, noble);
   if (person.documentedIndigenousAncestry?.fraction >= .25) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
     const x = size * .79, y = artwork.barTop - size * .085;
@@ -80,7 +85,7 @@ function drawRoyalCrown(ctx, w, {cx, cy, rx, ry}) {
   // Fit the crown to the oval's shoulders, within the existing artwork bounds.
   ctx.save();
   ctx.translate(cx, Math.max(w * .018, cy - ry - w * .050));
-  ctx.scale(rx, w);
+  ctx.scale(rx * 1.10, w);
   const gold = ctx.createLinearGradient(0, 0, 0, .206);
   gold.addColorStop(0, '#fff2a1'); gold.addColorStop(.42, '#f5cb53');
   gold.addColorStop(.77, '#b97a20'); gold.addColorStop(1, '#ffd66b');
@@ -100,9 +105,11 @@ function drawRoyalCrown(ctx, w, {cx, cy, rx, ry}) {
   ctx.restore();
 }
 
-function drawNobleFleur(ctx,w,{cx,cy,rx,ry}) {
-  ctx.save(); ctx.translate(cx-rx*.86, cy-ry*.64); ctx.scale(w*.13,w*.13);
-  ctx.fillStyle='#eac56e';ctx.strokeStyle='#533813';ctx.lineWidth=.08;
+function drawNobleFleur(ctx,w,{barTop}) {
+  ctx.save(); ctx.translate(w*.268, barTop-w*.205); ctx.scale(w*.39,w*.39);
+  const gold = ctx.createLinearGradient(-.48,-.60,.45,.55);
+  gold.addColorStop(0,'#fff3ad'); gold.addColorStop(.50,'#edbe55'); gold.addColorStop(1,'#af6e1a');
+  ctx.fillStyle=gold;ctx.strokeStyle='#432908';ctx.lineWidth=.065;ctx.lineJoin='round';
   ctx.beginPath();
   ctx.moveTo(0,-.62);ctx.quadraticCurveTo(.32,-.32,.13,.14);
   ctx.bezierCurveTo(.30,-.42,.70,-.34,.59,-.04);ctx.quadraticCurveTo(.51,.15,.35,.11);
@@ -116,7 +123,7 @@ function drawNobleFleur(ctx,w,{cx,cy,rx,ry}) {
 }
 
 function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
-  ctx.save();ctx.translate(cx-w*(crowned ? .30 : .235),Math.max(w*(crowned ? .29 : .14),cy-ry*.83));ctx.scale(w*.105,w*.105);
+  ctx.save();ctx.translate(cx-w*.30,Math.max(w*(crowned ? .39 : .24),cy-ry*(crowned ? .47 : .76)));ctx.scale(w*.175,w*.175);
   ctx.fillStyle='#f3e7ca';ctx.strokeStyle='#6b4926';ctx.lineWidth=.055;
   ctx.beginPath();ctx.moveTo(-.55,.45);ctx.lineTo(-.55,-.03);ctx.quadraticCurveTo(-.40,-.37,0,-.76);ctx.quadraticCurveTo(.40,-.37,.55,-.03);ctx.lineTo(.55,.45);ctx.closePath();ctx.fill();ctx.stroke();
   ctx.fillStyle='#c29a4d';ctx.fillRect(-.55,.24,1.1,.21);ctx.fillRect(-.065,-.48,.13,.72);
@@ -142,12 +149,13 @@ function drawMilitaryShield(ctx, w, {height, portrait}) {
   const field=ctx.createLinearGradient(0,0,w,height);
   field.addColorStop(0,'#58727b');field.addColorStop(.5,'#283b49');field.addColorStop(1,'#14242f');
   rim();ctx.fillStyle=field;ctx.fill();ctx.strokeStyle='#302618';ctx.lineWidth=w*.014;ctx.stroke();
-  rim(w*.017);ctx.strokeStyle='#dbbc73';ctx.lineWidth=w*.009;ctx.stroke();
+  rim(w*.022);ctx.strokeStyle='#edcc83';ctx.lineWidth=w*.015;ctx.stroke();
   ctx.restore();
 }
 
-function drawSettlementShip(ctx,w,{cx,cy,rx,ry}) {
-  ctx.save();ctx.translate(cx-rx*.84,cy+ry*.70);ctx.scale(w*.165,w*.165);
+function drawSettlementShip(ctx,w,{cy,ry},noble) {
+  // The lower-left space is reserved for the larger fleur on titled plaques.
+  ctx.save();ctx.translate(w*(noble ? .833 : .16),cy+ry*(noble ? .43 : .72));ctx.scale(w*.235,w*.235);
   ctx.lineCap='round';ctx.lineJoin='round';ctx.strokeStyle='#30424b';ctx.lineWidth=.075;
   ctx.fillStyle='#fff0c0';ctx.beginPath();
   ctx.moveTo(-.34,.10);ctx.quadraticCurveTo(-.19,-.11,-.12,-.48);ctx.lineTo(.22,.07);ctx.closePath();ctx.fill();ctx.stroke();
@@ -160,8 +168,8 @@ function drawSettlementShip(ctx,w,{cx,cy,rx,ry}) {
 
 function drawEagleFeather(ctx,w,artwork) {
   // Larger pendant from the outer cap, clear of the name and its date line.
-  ctx.save();ctx.translate(w*.949,artwork.barTop-w*.028);ctx.rotate(.15);ctx.scale(w,w);
-  ctx.lineJoin='round';ctx.strokeStyle='#462d1f';ctx.lineWidth=.009;
+  ctx.save();ctx.translate(w*.945,artwork.barTop-w*.094);ctx.rotate(.025);ctx.scale(w*.83,w*1.20);
+  ctx.lineJoin='round';ctx.strokeStyle='#462d1f';ctx.lineWidth=.012;
   ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(.013,.037,.006,.084);ctx.stroke();
   ctx.fillStyle='#f9eed5';ctx.beginPath();ctx.moveTo(.006,.073);
   ctx.bezierCurveTo(-.067,.121,-.094,.267,-.016,.349);

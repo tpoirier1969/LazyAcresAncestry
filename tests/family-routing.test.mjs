@@ -232,8 +232,8 @@ paintScene.drawFamilyRoute({
   parentMaxX: 0.6,
   directSingleChild: false,
   railY: 1,
-  minX: -2,
-  maxX: 2,
+  minX: -1,
+  maxX: 1,
   children: [
     { point: { x: -1, y: 0 } },
     { point: { x: 1, y: 0 } },
@@ -256,5 +256,30 @@ assert.deepEqual(
 assert.notEqual(RELATIONSHIP_COLORS.couple, RELATIONSHIP_COLORS.descent, 'couple and descent relationships should remain visually distinguishable');
 assert.notEqual(RELATIONSHIP_COLORS.descent, RELATIONSHIP_COLORS.rail, 'descent stems and family rails should have related but distinct brick-red tones');
 assert.notEqual(RELATIONSHIP_COLORS.continuation, RELATIONSHIP_COLORS.rail, 'omitted-parent continuations should use their own lighter treatment');
+
+const railStrokes = (childXs, split = null) => {
+  const railScene = Object.create(GlobeScene.prototype);
+  const paints = [];
+  railScene.sampleSurfacePolyline = points => points;
+  railScene.strokeSampledSurfacePolyline = (points, stroke, _width, _moving, style) => {
+    if (stroke === RELATIONSHIP_COLORS.rail) paints.push([points[0][0], points[1][0], style.dotted]);
+  };
+  if (split) railScene.splitUnjoinedCrossings = (points, crossings) =>
+    crossings.length ? split.map(([a,b]) => [[a,1],[b,1]]) : [points];
+  railScene.drawFamilyRoute({
+    source: {x: 0, y: 3},
+    parentPoints: [{x: -.6, y: 3}, {x: .6, y: 3}],
+    parentMinX: -.6, parentMaxX: .6,
+    railY: 1, minX: Math.min(0, ...childXs), maxX: Math.max(0,...childXs),
+    children: childXs.map(x => ({point: {x,y:0}})),
+    crossings: split ? {rail: [1]} : {},
+  }, closeCamera);
+  return paints;
+};
+assert.deepEqual(railStrokes([4,-4,1,-1]), [[-4,-1,true], [-1,1,false], [1,4,true]]);
+assert.deepEqual(railStrokes([1,4]), [[0,1,false], [1,4,true]]);
+assert.deepEqual(railStrokes([-4,-1]), [[-4,-1,true], [-1,0,false]]);
+assert.deepEqual(railStrokes([-4,0,4]), [[-4,0,true],[0,4,true]]);
+assert.deepEqual(railStrokes([-4,-1,1,4], [[-4,.8],[1.2,4]]), [[-4,-1,true],[-1,.8,false],[1.2,4,true]], 'crossing gap remains at the style boundary');
 
 console.log('GEDCOM family routes preserve topology, use descent corridors, suppress tiny doglegs, reduce route overlap, thin with zoom, and render without junction nodes');

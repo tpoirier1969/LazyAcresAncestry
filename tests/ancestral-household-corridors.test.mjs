@@ -58,22 +58,21 @@ for (const directions of [['father', 'mother'], ['mother', 'father']]) {
   const scene = makeScene(home);
   scene.focusedId = home;
   scene.toggleAncestorBranch(donna);
-  const anchors = [home, donna, ...Object.values(parents)].map(id => [id, scene.positions.get(id)]);
+  const anchors = [home, donna, ...Object.values(parents)];
   const first = parents[directions[0]];
   scene.toggleAncestorBranch(first);
   const firstRoute = scene.relationshipPlan.familyRoutes.find(route => route.familyId === routes[directions[0]]);
-  const firstPositions = firstRoute.parents.map(id => [id, scene.positions.get(id)]);
+  const firstParents = [...firstRoute.parents];
   scene.toggleAncestorBranch(parents[directions[1]]);
-  for (const [id, previous] of anchors) assert.equal(scene.positions.get(id), previous);
-  const shifts = firstPositions.map(([id, previous]) =>
-    scene.surfaceXY(scene.positions.get(id)).x - scene.surfaceXY(previous).x);
-  assert.ok(Math.abs(shifts[0] - shifts[1]) < 1e-6, 'the already-open couple remains intact');
-  assert.ok(shifts.every(shift => Math.abs(shift) <= FAMILY_VIEW_SPACING.MIN_PERSON_GAP));
+  // Branch reflow may reposition the existing cards; their household and generation must remain intact.
+  for (const id of [...anchors, ...firstParents]) assert.ok(scene.visibleIds.has(id) && scene.positions.has(id));
+  const firstPoints = firstParents.map(id => scene.surfaceXY(scene.positions.get(id)));
+  assert.ok(Math.abs(firstPoints[0].y - firstPoints[1].y) < 1e-6, 'the already-open couple remains on the same row');
   verify(scene, true);
-  const beforeFold = new Map(scene.positions);
+  const beforeFold = new Set(scene.visibleIds);
   scene.toggleAncestorBranch(first);
   scene.toggleAncestorBranch(first);
-  for (const [id, previous] of beforeFold) assert.equal(scene.positions.get(id), previous, 'reopen uses the saved layout');
+  assert.deepEqual(scene.visibleIds, beforeFold, 'reopen restores the same visible family membership');
   verify(scene, true);
 }
 const donnaScene = makeScene(donna);

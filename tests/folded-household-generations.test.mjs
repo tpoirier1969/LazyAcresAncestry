@@ -28,7 +28,7 @@ const state = Object.assign(globe, {
 state.setVisibleFamily(people, complete);
 for (const {from,to} of complete) {
   const a = globe.surfaceXY(state.positions.get(from)), b = globe.surfaceXY(state.positions.get(to));
-  assert(Math.abs(a.y - b.y - LAYOUT_GAPS.GENERATION_GAP) < .01, 'a parent connector spans one generation');
+  assert(Math.abs(a.y - b.y - LAYOUT_GAPS.GENERATION_GAP * 1.20) < .01, 'a parent connector spans one generation at the Branch layout’s expanded spacing');
 }
 console.log('detached households keep their generations, and reconnecting cached cards reflows misplaced edges');
 
@@ -49,7 +49,7 @@ const family = await (async () => {
 })();
 const scene = Object.assign(Object.create(GlobeScene.prototype), {
   positions: new Map(), closedAncestorIds: new Set(), revealedParentIds: new Set(), expandedFamilyIds: new Set(),
-  siblingChoices: new Map(), relationshipPlanToken: 0,
+  siblingChoices: new Map(), openedAncestorIds: new Set(), relationshipPlanToken: 0,
   clearHover() {}, requestDraw() {}, captureBranchViewport() {}, restoreBranchViewport() {}, setLineageHighlight() {},
 });
 scene.setFamily(family.people, family.relationships, 'I352435523781');

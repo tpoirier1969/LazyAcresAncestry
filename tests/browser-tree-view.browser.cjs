@@ -84,20 +84,22 @@ const key = 'lazy_acres_ancestry_tree_view';
       assert.equal(merged.focusedId,'I40538615173');
       assert.equal(merged.panelOpen,true);
       assert.equal(new URL(page.url()).searchParams.get('person'),'@i352330952184@','do not rewrite the historical bookmark');
+      // Close the live page before seeding the old snapshot; otherwise its
+      // pending save can overwrite the synthetic previous version's state.
+      await page.close();
+      page = await context.newPage();
+      const seed = new URL('/__seed-old-tree-view', entry);
+      await page.route(seed.href, route => route.fulfill({contentType:'text/html', body:'<!doctype html>'}));
+      await page.goto(seed.href);
       await page.evaluate(([key, state]) => localStorage.setItem(key, JSON.stringify({
         ...state, schema: 1, viewTargetId:'I352330952184', focusedId:'I352330952184',
         selectedId:'I352330952184', activeFamilySide:'I352330952184',
       })), [key, merged]);
-      // A same-page reload would flush the live canonical view on pagehide.
-      // Use a fresh tab to simulate reopening after the retired ID was saved.
-      const previousPage = page;
-      page = await context.newPage();
       await open();
       const restoredMerge = await read();
       assert.equal(restoredMerge.viewTargetId, 'I40538615173');
       assert.equal(restoredMerge.focusedId, 'I40538615173');
       assert.equal(restoredMerge.panelOpen, true);
-      await previousPage.close();
       const privateLink = new URL(entry.href);
       privateLink.searchParams.set('person','I_LAA_PRIVATE_DO_NOT_PERSIST');
       await open(privateLink.href);

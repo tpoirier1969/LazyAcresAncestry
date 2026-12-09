@@ -656,7 +656,7 @@ export class GlobeScene extends CoreGlobeScene {
     const canvasBounds = this.canvas.getBoundingClientRect();
     const overlays = [
       ...(this.branchOverlayRoot?.querySelectorAll(
-        '.rail, .tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud button, .tree-hud .density-warning',
+        '.rail, .tree-hud .source-pill, .tree-hud .scale-pill, .tree-hud button, .tree-hud .density-warning, .interaction-hint',
       ) || []),
       ...(this.branchSearchRoot?.querySelectorAll('label, .search-results') || []),
     ].flatMap(element => {

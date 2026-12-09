@@ -192,6 +192,20 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       assert(captionBox && hintBox && !overlap(captionBox, hintBox), `pointer footer at ${width}px`);
     }
     await pointer.close();
+    // An ancestor control landing on the footer must move or defer rather
+    // than obscure the navigation hint. This profile put a control there at 320px.
+    const rivest = new URL(entry.href);
+    rivest.searchParams.set('person', 'I40538616719');
+    await page.goto(rivest.href);
+    await page.locator('.person-heading h2').filter({hasText: /Rivest/i}).waitFor();
+    await close.tap();
+    const visibleArrows = page.locator('.tree-ancestor-arrow:visible');
+    await visibleArrows.first().waitFor();
+    const footer = await page.locator('.interaction-hint').boundingBox();
+    for (const arrow of await visibleArrows.all()) {
+      const box = await arrow.boundingBox();
+      assert(box && footer && !overlap(box, footer), 'a branch control obscures navigation help');
+    }
     assert.deepEqual(errors, []);
     console.log('Mobile menu toggles by touch and keyboard, counters are hidden through 860px, and desktop/portrait controls still work.');
   } finally {

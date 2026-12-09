@@ -823,6 +823,20 @@ assert.match(infantLeoBlock, /parents Leo Owczarzak and Lauretta Gentner/);
 for (const k of ['name','birth','death','famc','fams']) assert.deepEqual(infantLeo[k],infantArchive[k]);
 assert.equal(primaryFamilyOfOrigin(infantLeo),'F2022');
 
+const teddyId = 'I_LAA_THEODORE_GENTNER_1914';
+const teddyFamilyId = 'F_LAA_AUGUST_GENTNER_CAROLINE_HUNSINGER';
+const teddy = effective.individuals.get(teddyId);
+const teddyFamily = effective.families.get(teddyFamilyId);
+assert.equal(raw.individuals.has(teddyId), false);
+assert.equal(primaryFamilyOfOrigin(teddy), teddyFamilyId);
+assert.deepEqual([teddyFamily.husb, teddyFamily.wife], ['I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY', 'I_LAA_CAROLINE_HUNSINGER_GENTNER']);
+assert.deepEqual(teddyFamily.children, ['I_LAA_AGNES_MATILDA_GENTNER_KOSAL', 'I_LAA_JOSEPH_A_GENTNER_1926', 'I_LAA_LAVERNE_GENTNER_1924', teddyId]);
+assert.equal(teddy.birth.date, '25 NOV 1914');
+assert.equal(teddy.death.date, '21 APR 1949');
+assert.match(teddy.rawLines.join('\n'), /^1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery, Ruth/m);
+assert.match(teddy.rawLines.join('\n'), /^1 SOUR @S_LAA_TRIBUNE_AGNES_KOSAL_2003@$/m);
+assert.ok(effective.sources.has('S_LAA_GENTNER_COMPILATION_AUGUST_HOUSEHOLD'));
+
 // Verify the documented deceased members of Orrin and Mary Rose’s household.
 const orrinId = 'I_LAA_ORRIN_GENTNER_1893';
 const orrinFamilyId = 'F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK';

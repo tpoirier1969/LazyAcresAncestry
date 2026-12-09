@@ -33,10 +33,21 @@ const MAX_IDS = 1500;
 const MAX_BYTES = 180_000;
 const PERSON_LISTS = ['revealedParentIds', 'openedAncestorIds', 'closedAncestorIds', 'visitedFamilySides'];
 
-export function browserTreeViewStore(host, peopleIds, familyIds) {
+export function browserTreeViewStore(host, peopleIds, familyIds, retiredPerson = () => null) {
   let last = '';
   const clean = (value, strict) => {
-    if (!value || value.schema !== SCHEMA || !peopleIds.has(value.viewTargetId)) return null;
+    if (!value || value.schema !== SCHEMA) return null;
+    // An approved merge may retire the selected person between visits. Reuse
+    // the existing public alias policy on reads only, never on writes.
+    const personId = id => {
+      if (peopleIds.has(id)) return id;
+      if (strict || typeof id !== 'string' || !/^I\d+$/.test(id)) return null;
+      const retained = retiredPerson(id);
+      return peopleIds.has(retained) ? retained : null;
+    };
+    const viewTargetId = personId(value.viewTargetId);
+    if (!viewTargetId) return null;
+    const focusedId = personId(value.focusedId) ?? viewTargetId;
     const seen = (id, allowed) => typeof id === 'string' && allowed.has(id);
     const list = (items, allowed) => {
       if (!Array.isArray(items) || items.length > MAX_IDS) return null;
@@ -48,15 +59,16 @@ export function browserTreeViewStore(host, peopleIds, familyIds) {
     const camera = value.camera;
     if (![camera?.yaw, camera?.pitch, camera?.gap].every(Number.isFinite)
         || Math.abs(camera.yaw) > 1e6 || Math.abs(camera.pitch) > Math.PI || !(camera.gap >= TREE_CAMERA_GAP.min && camera.gap <= TREE_CAMERA_GAP.max)) return null;
-    const lostFocus = value.focusedId != null && !peopleIds.has(value.focusedId);
+    const changedFocus = viewTargetId !== value.viewTargetId
+      || (value.focusedId != null && focusedId !== value.focusedId);
     const result = {
       schema: SCHEMA,
-      viewTargetId: value.viewTargetId,
-      focusedId: peopleIds.has(value.focusedId) ? value.focusedId : value.viewTargetId,
-      selectedId: peopleIds.has(value.selectedId) ? value.selectedId : null,
+      viewTargetId,
+      focusedId,
+      selectedId: personId(value.selectedId),
       panelOpen: value.panelOpen === true,
-      activeFamilySide: peopleIds.has(value.activeFamilySide) ? value.activeFamilySide : value.viewTargetId,
-      camera: lostFocus ? null : { yaw: camera.yaw, pitch: camera.pitch, gap: camera.gap },
+      activeFamilySide: personId(value.activeFamilySide) ?? viewTargetId,
+      camera: changedFocus ? null : { yaw: camera.yaw, pitch: camera.pitch, gap: camera.gap },
     };
     for (const field of PERSON_LISTS) {
       result[field] = list(value[field], peopleIds);

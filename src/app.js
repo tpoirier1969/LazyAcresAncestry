@@ -98,7 +98,8 @@ async function boot() {
   const requestedPerson = params.get('person');
   const publicIds = new Set(publicFamily.people.filter(person => !person.privateRelative).map(person => person.id));
   const publicFamilyIds = new Set(familyExpansionGroups(publicIds, publicFamily.relationships).keys());
-  const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds);
+  const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds,
+    retiredId => resolveTreePersonLink(retiredId, publicFamily.people, publicIds, approvedMerges)?.id);
   const savedView = params.has('person') ? null : viewStore.load();
   const target = resolveTreePersonLink(requestedPerson, family.people, publicIds, approvedMerges);
   distances = computeDistances(homePerson?.id);

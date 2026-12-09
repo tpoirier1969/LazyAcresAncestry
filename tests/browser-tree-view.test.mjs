@@ -79,3 +79,29 @@ assert.equal(resolveTreePersonLink('I_LAA_PRIVATE_EXAMPLE',peopleByLink.slice(0,
 for (const id of ['I201','I301','I401','I501','I_LAA_PRIVATE_MISSING','I9999','']) {
   assert.equal(resolveTreePersonLink(id,peopleByLink,publicLinks,merges),null,id);
 }
+
+// Loading a legacy view follows only already-approved public deceased mergers.
+const migrationData = new Map();
+const migrationHost = {localStorage: {getItem: k => migrationData.get(k), setItem: (k, v) => migrationData.set(k, v)}};
+const migrate = browserTreeViewStore(migrationHost, new Set([...publicLinks, 'home', 'mother']), groups,
+  id => resolveTreePersonLink(id, peopleByLink, publicLinks, merges)?.id);
+const legacy = {...fixture, schema: 1, viewTargetId:'I111', focusedId:'I111', selectedId:'I111', activeFamilySide:'I111',
+  revealedParentIds:[], siblingChoices:[['mother', false]]};
+migrationData.set(key, JSON.stringify(legacy));
+const migrated = migrate.load();
+assert.equal(migrated.viewTargetId,'I10');
+assert.equal(migrated.focusedId,'I10');
+assert.equal(migrated.selectedId,'I10');
+assert.equal(migrated.activeFamilySide,'I10');
+assert.equal(migrated.camera,null,'a merged root must be recentered, not aimed at the retired layout');
+assert.deepEqual(migrated.closedAncestorIds,['mother']);
+assert.deepEqual(migrated.siblingChoices,[['mother', false]]);
+assert.equal(JSON.parse(migrationData.get(key)).viewTargetId,'I111','load alone does not write');
+migrate.save({...migrated,camera:fixture.camera});
+assert.equal(JSON.parse(migrationData.get(key)).viewTargetId,'I10');
+for (const id of ['I201','I301','I401','I501','I_LAA_PRIVATE_MISSING','I9999']) {
+  migrationData.set(key,JSON.stringify({...legacy,viewTargetId:id}));
+  assert.equal(migrate.load(),null,id);
+}
+migrate.save({...legacy,camera:fixture.camera});
+assert.equal(JSON.parse(migrationData.get(key)).viewTargetId,'I9999','save rejects retired IDs');

@@ -76,6 +76,7 @@ const FILLES_DU_ROI = Object.freeze({
   I350025262566: [1671, 100], // Renée Biret/Birette and Pierre Balan dit Lacombe (entries 100–102)
   I48574664157: [1670, 380], // Anne Galet/Gallet and Sylvain Veau
   I48574661187: [1670, 881], // Anne Roy and Nicolas Bouchard, 30 September 1670
+  I350134546048: [1667, 214], // Françoise Chevalier and Jacques Habert, distinct first marriage
   I350134546022: [1672, 594], // Marie Lecomte and Jacques Habert; Montréal burial confirms identity
 });
 // The original claim remains in the archive. Origo Gentis Langobardorum

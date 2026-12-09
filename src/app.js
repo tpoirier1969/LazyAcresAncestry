@@ -9,7 +9,8 @@ import { describeRelationship, describePairRelationship } from './relationships.
 import { findRelationshipPath } from './relationship-path.js';
 import { findSurnameLine } from './surname-line.js';
 import { GlobeScene } from './scene.js';
-import { browserTreeViewStore } from './browser-tree-view.js';
+import { browserTreeViewStore, normalizeTreePersonId, resolveTreePersonLink } from './browser-tree-view.js';
+import { approvedMerges } from './gedcom-reconciliation.js';
 import { familyExpansionGroups } from './tree-view.js';
 import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait } from './profile-photos.js';
 import { buildPlaceIndex, countPlacesByPerson } from './places.js';
@@ -99,8 +100,7 @@ async function boot() {
   const publicFamilyIds = new Set(familyExpansionGroups(publicIds, publicFamily.relationships).keys());
   const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds);
   const savedView = params.has('person') ? null : viewStore.load();
-  const normalizeId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
-  const target = requestedPerson && family.people.find(p => normalizeId(p.id) === normalizeId(requestedPerson));
+  const target = resolveTreePersonLink(requestedPerson, family.people, publicIds, approvedMerges);
   distances = computeDistances(homePerson?.id);
   source.textContent = 'Preparing family tree…';
   // Paint the requested branch directly rather than building the home branch first.
@@ -118,7 +118,7 @@ async function boot() {
     if (savedView.panelOpen && selectedPerson) showPerson(selectedPerson);
   } else if (homePerson) {
     selectPerson(homePerson.id, { resetZoom: true });
-    if (requestedPerson && !privateFamilyAccess && /^I_LAA_PRIVATE_[A-Z0-9_]+$/.test(normalizeId(requestedPerson))) {
+    if (requestedPerson && !privateFamilyAccess && /^I_LAA_PRIVATE_[A-Z0-9_]+$/.test(normalizeTreePersonId(requestedPerson))) {
       const signIn = document.createElement('a');
       signIn.href = PRIVATE_FAMILY_SIGN_IN;
       signIn.textContent = 'Sign In';

@@ -76,6 +76,23 @@ const key = 'lazy_acres_ancestry_tree_view';
       assert.equal(linked.viewTargetId, target, 'explicit link overrides saved root');
       assert.equal(linked.focusedId, target);
       assert.equal(linked.panelOpen, true);
+      const retired = new URL(entry.href);
+      retired.searchParams.set('person','@i352330952184@');
+      await open(retired.href);
+      const merged = await read();
+      assert.equal(merged.viewTargetId,'I40538615173','an approved merge preserves an old bookmark');
+      assert.equal(merged.focusedId,'I40538615173');
+      assert.equal(merged.panelOpen,true);
+      assert.equal(new URL(page.url()).searchParams.get('person'),'@i352330952184@','do not rewrite the historical bookmark');
+      const privateLink = new URL(entry.href);
+      privateLink.searchParams.set('person','I_LAA_PRIVATE_DO_NOT_PERSIST');
+      await open(privateLink.href);
+      assert.equal((await read()).viewTargetId,initial.viewTargetId,'protected direct links do not resolve anonymously');
+      await page.locator('#sourcePill').getByRole('link',{name:'Sign In'}).waitFor();
+      const snapshot = await page.evaluate(key => localStorage.getItem(key),key);
+      assert(!String(snapshot).includes('I_LAA_PRIVATE_DO_NOT_PERSIST'));
+
+
       await page.close();
       page = await context.newPage();
       await page.addInitScript(key => localStorage.setItem(key, '{corrupt'), key);

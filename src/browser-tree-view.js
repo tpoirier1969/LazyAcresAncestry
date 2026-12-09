@@ -1,5 +1,30 @@
 import { TREE_CAMERA_GAP } from './camera-behavior.js';
 
+export const normalizeTreePersonId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
+
+export function resolveTreePersonLink(requestedId, people, publicIds, approvedMerges) {
+  const requested = normalizeTreePersonId(requestedId);
+  if (!requested) return null;
+  const direct = people.find(person => normalizeTreePersonId(person.id) === requested);
+  if (direct) return direct; // The caller has already applied its access checks.
+  if (!/^I\d+$/.test(requested)) return null;
+
+  // A retired public GEDCOM ID may have a saved link from before an approved
+  // merge. Never add aliases to the tree or use them to reach protected people.
+  const aliases = new Map(approvedMerges.map(({ remove, keep }) =>
+    [normalizeTreePersonId(remove), normalizeTreePersonId(keep)]));
+  const seen = new Set();
+  let current = requested;
+  while (aliases.has(current)) {
+    if (seen.has(current)) return null;
+    seen.add(current);
+    current = aliases.get(current);
+    if (!/^I\d+$/.test(current)) return null;
+  }
+  if (current === requested || !publicIds.has(current)) return null;
+  return people.find(person => person.id === current && !person.privateRelative && !person.living) || null;
+}
+
 // Browser-local preference, not a data store. Only stable IDs already in the
 // public tree are persisted. Temporary connection views do not replace it.
 const KEY = 'lazy_acres_ancestry_tree_view';

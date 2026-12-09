@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { browserTreeViewStore } from '../src/browser-tree-view.js';
+import { browserTreeViewStore, resolveTreePersonLink } from '../src/browser-tree-view.js';
 
 const key = 'lazy_acres_ancestry_tree_view';
 const fixture = {
@@ -58,3 +58,24 @@ assert.doesNotThrow(() => blocked.save(fixture));
 const full = browserTreeViewStore({ localStorage: { setItem() { throw new Error('full'); } } }, people, groups);
 assert.doesNotThrow(() => full.save(fixture));
 console.log('Browser view survives storage round trips without persisting private IDs; stale and blocked storage are safe');
+
+
+const peopleByLink = [
+  {id:'I10'}, {id:'I20', living:true}, {id:'I30', privateRelative:true},
+  {id:'I_LAA_PRIVATE_EXAMPLE', privateRelative:true},
+];
+const publicLinks = new Set(['I10','I20']);
+const merges = [
+  {remove:'I111',keep:'I112'}, {remove:'I112',keep:'I10'},
+  {remove:'I201',keep:'I20'}, {remove:'I301',keep:'I30'},
+  {remove:'I401',keep:'I402'}, {remove:'I402',keep:'I401'},
+  {remove:'I501',keep:'I_LAA_PRIVATE_EXAMPLE'},
+  {remove:'I_LAA_PRIVATE_MISSING',keep:'I10'},
+];
+assert.equal(resolveTreePersonLink(' @i111@ ',peopleByLink,publicLinks,merges)?.id,'I10');
+assert.equal(resolveTreePersonLink('I20',peopleByLink,publicLinks,merges)?.id,'I20','a direct link keeps existing access behavior');
+assert.equal(resolveTreePersonLink('I_LAA_PRIVATE_EXAMPLE',peopleByLink,publicLinks,merges)?.id,'I_LAA_PRIVATE_EXAMPLE','the authorized population controls direct links');
+assert.equal(resolveTreePersonLink('I_LAA_PRIVATE_EXAMPLE',peopleByLink.slice(0,2),publicLinks,merges),null);
+for (const id of ['I201','I301','I401','I501','I_LAA_PRIVATE_MISSING','I9999','']) {
+  assert.equal(resolveTreePersonLink(id,peopleByLink,publicLinks,merges),null,id);
+}

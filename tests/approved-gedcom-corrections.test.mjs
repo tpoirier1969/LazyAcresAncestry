@@ -1959,3 +1959,18 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.ok(savedRecordsForIndividual(after.individuals.get(matts),after.sources).some(x=>x.url==='https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1841-1867_ik337/100.htm'));
  assert.ok(savedRecordsForIndividual(after.individuals.get(anna),after.sources).some(x=>x.url==='https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1841-1867_ik337/77.htm'));
 }
+
+{
+ const matts='I350064542943', origin='F809';
+ const row=(file,id)=>file.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ '));
+ const previous=row(raw,origin), current=row(effective,origin);
+ assert.deepEqual([...current.matchAll(/^1 (HUSB|WIFE|CHIL) .*$/gm)].map(m=>m[0]),[...previous.matchAll(/^1 (HUSB|WIFE|CHIL) .*$/gm)].map(m=>m[0]));
+ assert.match(current,/1 MARR\n2 DATE 9 JUL 1857\n2 PLAC Eilola farm, Merijärvi, Finland/);
+ assert.match(row(effective,'I350059626292'),/^1 FAMS @F1501@$/m);
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(matts)),origin);
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get('I350064542947')),origin);
+ assert.match(row(effective,matts),/1 BAPM\n2 DATE 7 DEC 1866/);
+ assert.match(row(effective,matts),/1 BURI\n2 DATE JAN 1867/);
+ assert.match(row(effective,matts),/^1 OBJE @O1379@$/m);
+ assert.equal(savedRecordsForIndividual(after.individuals.get(matts),after.sources).filter(x=>x.url?.includes('_ik337/')).length,2);
+}

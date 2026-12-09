@@ -1791,3 +1791,20 @@ assert.ok(after.individuals.get('I352503217661').rawLines.includes('1 OCCU Labor
  assert.ok(record.includes('6 November 1866') && record.includes('16 November 1866'));
  assert.ok(record.includes(' SOUR @S_LAA_MI_CATHERINE_CEBULSKA_WROBLEWSKI_DEATH_1941@'));
 }
+
+// The cited St-Paul register distinguishes Rivest's death from her burial.
+// Leave both unresolved parent links, the spouse, and the archive portrait intact.
+{
+ const id='I40538616719';
+ const old=before.individuals.get(id);
+ const person=after.individuals.get(id);
+ assert.equal(old.death.date,'19 Aug 1844');
+ assert.equal(person.death.date,'17 AUG 1844');
+ assert.ok(old.rawLines.includes('2 PLAC St-Paul, Joliette, Québec, Canada'));
+ assert.equal(person.death.place,'St-Paul, Joliette, Québec, Canada');
+ assert.deepEqual(person.burials,[{date:'19 AUG 1844',place:person.death.place}]);
+ for(const key of ['birth','famc','fams','media','alternateNames']) assert.deepEqual(person[key],old[key]);
+ assert.equal(person.citations.filter(c=>c.sourceId==='S_LAA_ST_PAUL_RIVEST_BURIAL_1844').length,2);
+ assert.equal(after.sources.get('S_LAA_ST_PAUL_RIVEST_BURIAL_1844').url,'https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivet_Therese&pid=112993');
+ for(const family of ['F51','F2595','F514']) assert.deepEqual(after.families.get(family),before.families.get(family));
+}

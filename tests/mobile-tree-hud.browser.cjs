@@ -21,6 +21,7 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       hint: node.innerText.replace(/\s+/g, ' '),
       coarse: matchMedia('(hover:none) and (pointer:coarse)').matches,
     }));
+    const caption = page.locator('.atlas-caption');
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.addInitScript(() => {
@@ -100,7 +101,7 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     assert.equal(await search.evaluate(input => input === document.activeElement), true);
     await search.blur();
 
-    for (const width of [320, 355, 375, 390, 430, 680, 720, 860]) {
+    for (const width of [320, 355, 360, 375, 390, 430, 520, 521, 680, 720, 860]) {
       await page.setViewportSize({ width, height: 800 });
       assert.equal(await rail.isVisible(), false);
       assert.equal(await counter.isVisible(), false);
@@ -111,6 +112,12 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       });
       const hintBox = await page.locator('.interaction-hint').boundingBox();
       assert(hintBox && hintBox.x >= 0 && hintBox.x + hintBox.width <= width);
+      const captionBox = await caption.boundingBox();
+      if (width <= 520) {
+        assert.equal(captionBox, null, `decorative caption must leave the narrow footer clear at ${width}px`);
+      } else {
+        assert(captionBox && !overlap(captionBox, hintBox), `caption overlaps the hint at ${width}px`);
+      }
       const hud = [menu, page.locator('.search-shell label'), home, missing, review, reset];
       const boxes = await Promise.all(hud.map(element => element.boundingBox()));
       for (const rect of boxes) {
@@ -129,6 +136,7 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     assert.equal(await rail.isVisible(), true);
     assert.equal(await counter.count(), 0);
     assert.equal(await source.isVisible(), true);
+    assert.equal(await caption.isVisible(), true);
     const desktopPortrait = await missing.boundingBox();
     const desktopReset = await reset.boundingBox();
     assert(desktopPortrait && desktopReset, 'desktop portrait and reset controls are visible');
@@ -176,6 +184,13 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     assert.deepEqual(await hintState(pointer), {
       hint: 'Drag to rotate · Wheel to zoom · Hover for details · Click a person', coarse: false,
     });
+    assert.equal(await pointer.locator('.atlas-caption').isVisible(), false);
+    for (const width of [521, 720, 1280]) {
+      await pointer.setViewportSize({ width, height: 800 });
+      const captionBox = await pointer.locator('.atlas-caption').boundingBox();
+      const hintBox = await pointer.locator('.interaction-hint').boundingBox();
+      assert(captionBox && hintBox && !overlap(captionBox, hintBox), `pointer footer at ${width}px`);
+    }
     await pointer.close();
     assert.deepEqual(errors, []);
     console.log('Mobile menu toggles by touch and keyboard, counters are hidden through 860px, and desktop/portrait controls still work.');

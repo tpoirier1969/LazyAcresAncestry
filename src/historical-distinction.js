@@ -77,6 +77,7 @@ const PUBLIC_INDIGENOUS_IDENTITIES = Object.freeze({
 // distinction. Each match was cross-checked against the recorded spouse.
 const FILLES_DU_ROI_ROSTER = 'https://www.histoirefillesroy.ca/wp-content/uploads/2023/01/2023-01-15-mise-a-jour-recension.pdf';
 const FILLES_DU_ROI = Object.freeze({
+  I_LAA_JEANNE_SAVONNET: [1670, 894], // Rivière-Ouelle marriage to François Miville
   I40538615025: [1670, 472], // Marguerite Housseau and Jean Meunier
   I40538616666: [1666, 826], // Andrée Remondière and Thomas Rondeau
   I350123959218: [1671, 818], // Madeleine Raclos and Nicolas Perreault

@@ -41,6 +41,7 @@ assert.match(original, /0 @I350039327941@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O4
 assert.match(original, /0 @O456@ OBJE\n(?:(?!\n0 )[\s\S])*?3 _SIZE 7894\n3 _WDTH 163\n3 _HGHT 148\n2 TITL RobertArtois_maly/);
 
 const fillesDuRoi = [
+  ['I_LAA_JEANNE_SAVONNET', 'F_LAA_MIVILLE_SAVONNET', 1670, 894],
   ['I40538615025', 'F292', 1670, 472], ['I40538616666', 'F641', 1666, 826],
   ['I350123959218', 'F1022', 1671, 818], ['I350022561757', 'F1699', 1671, 551],
   ['I350122432013', 'F1772', 1670, 333], ['I350025058931', 'F1918', 1668, 131],

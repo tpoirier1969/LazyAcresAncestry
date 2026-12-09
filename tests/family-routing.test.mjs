@@ -283,3 +283,20 @@ assert.deepEqual(railStrokes([-4,0,4]), [[-4,0,true],[0,4,true]]);
 assert.deepEqual(railStrokes([-4,-1,1,4], [[-4,.8],[1.2,4]]), [[-4,-1,true],[-1,.8,false],[1.2,4,true]], 'crossing gap remains at the style boundary');
 
 console.log('GEDCOM family routes preserve topology, use descent corridors, suppress tiny doglegs, reduce route overlap, thin with zoom, and render without junction nodes');
+
+// A visible first spouse with no visible child still blocks the second
+// household's couple bar, even though it has no route in coupleLanes.
+const priorSpouse = new Map([
+  ['newPartner', {x:-2.9,y:4.0}], ['priorPartner',{x:0,y:4.0}],
+  ['sharedParent',{x:2.9,y:4.0}], ['daughter',{x:1.45,y:0}],
+]);
+const laterHousehold = {familyId:'later', parents:['newPartner','sharedParent'],children:['daughter']};
+const [laterRoute] = planFamilyRoutes([laterHousehold], id=>priorSpouse.get(id), ['priorPartner'], [...priorSpouse.keys()]);
+assert.ok(laterRoute.parentBarY < 3.35,'the second union must descend below the intervening first spouse');
+assert.ok(Math.abs(laterRoute.source.x) >= .68,'the descent must not seem to originate under the intervening plaque');
+assert.equal(laterRoute.clearanceCost,0);
+const [foldedRoute] = planFamilyRoutes([laterHousehold], id=>priorSpouse.get(id), [],
+  ['newPartner','sharedParent','daughter']);
+assert.equal(foldedRoute.parentBarLane,0,'folding the unrelated spouse restores the compact couple bar');
+assert.deepEqual(laterRoute.parents,foldedRoute.parents);
+assert.deepEqual(laterRoute.children,foldedRoute.children);

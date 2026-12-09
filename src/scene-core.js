@@ -262,9 +262,9 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     });
   });
 
-  // Draw the shortest (typically adjacent) couple at plaque level. When
-  // two documented couples overlap on that row, route the enclosing pair
-  // below their own plaques instead of implying that all four are partners.
+  // A visible plaque between the parents blocks their rail even when that
+  // person has no displayed children (and therefore no planned route).
+  // Move the couple junction toward its own children, not through the plaque.
   const coupleLanes = [];
   for (const route of [...candidates].sort((a, b) =>
     (a.parentMaxX - a.parentMinX) - (b.parentMaxX - b.parentMinX)
@@ -275,7 +275,12 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         && (Math.abs(other.parentMinX - route.parentMinX) > FAMILY_ROUTE_EPSILON || Math.abs(other.parentMaxX - route.parentMaxX) > FAMILY_ROUTE_EPSILON)
         && intervalOverlapLength(other.parentMinX, other.parentMaxX, route.parentMinX, route.parentMaxX) > FAMILY_ROUTE_EPSILON)
       .map(other => other.parentBarLane));
-    let lane = 0;
+    const parentIds = new Set(route.parents);
+    route.parentObstacles = arrowPoints.filter(({id, point, hasArrow}) =>
+      !parentIds.has(id) && point.x > route.parentMinX && point.x < route.parentMaxX &&
+      route.source.y >= point.y - PLAQUE.height * .60 &&
+      route.source.y < point.y + (hasArrow ? ANCESTOR_ARROW_RAIL_CLEARANCE : ANCESTOR_ARROW_TOP + .10));
+    let lane = route.parentObstacles.length ? 1 : 0;
     while (occupied.has(lane)) lane += 1;
     route.parentBarLane = lane;
     route.parentBarY = route.source.y - route.direction * (
@@ -1612,6 +1617,26 @@ function familyStemCandidates(range) {
 function familySourceCandidates(route) {
   if (route.parentPoints?.length < 2 || (route.children?.length <= 1 && !route.parentBarLane)) return [route.source.x];
   const midpoint = route.source.x;
+  if (route.parentObstacles?.length) {
+    // Join in an open gap between plaques, never directly below a different
+    // spouse. The nearest usable gap can lie beyond the usual trunk shift.
+    const min = route.parentMinX + NAMEPLATE_HALF_CLEARANCE + .04;
+    const max = route.parentMaxX - NAMEPLATE_HALF_CLEARANCE - .04;
+    const gaps = [];
+    let left = min;
+    const sorted = [...route.parentObstacles].sort((a,b) => a.point.x - b.point.x);
+    for (const {point} of sorted) {
+      const right = Math.min(max, point.x - NAMEPLATE_HALF_CLEARANCE - .04);
+      if (right > left) gaps.push([left,right]);
+      left = Math.max(left, point.x + NAMEPLATE_HALF_CLEARANCE + .04);
+    }
+    if (max > left) gaps.push([left,max]);
+    const closest = average(route.children.map(({point}) => point.x));
+    const values = [...new Set(gaps.flatMap(([a,b]) => [
+      clamp(midpoint,a,b), clamp(closest,a,b), (a+b)/2,
+    ]))];
+    if (values.length) return values.sort((a,b) => Math.abs(a-midpoint)-Math.abs(b-midpoint)||a-b);
+  }
   const halfSpan = Math.max(0, (route.parentMaxX - route.parentMinX) / 2);
   const maxShift = Math.min(FAMILY_TRUNK_SHIFT_MAX, Math.max(0, halfSpan - NAMEPLATE_HALF_CLEARANCE - .04));
   if (maxShift < 1e-6) return [midpoint];

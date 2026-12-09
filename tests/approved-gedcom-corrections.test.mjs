@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {reconcileGedcom,approvedMerges,approvedFamilyMerges} from '../src/gedcom-reconciliation.js';
-import {parseGedcomFamilies,validateGedcomFamilyGraph,primaryFamilyOfOrigin} from '../src/gedcom-family-parser.js';
+import {parseGedcomFamilies,validateGedcomFamilyGraph,primaryFamilyOfOrigin,savedRecordsForIndividual} from '../src/gedcom-family-parser.js';
 
 const file=fs.readdirSync(new URL('../',import.meta.url)).find(x=>x.endsWith('.ged'));
 const raw=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
@@ -83,6 +83,12 @@ const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!=
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat('F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK',firstEliasOrigin,donnaLuczakFamily,donnaGauzaFamily,pakulskiHouseholds,ellisHouseholds,kapralyHousehold,'F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER','F_LAA_GERALD_HIGGINS_BERNETTA_GENTNER','F_LAA_ALOYSIUS_BARNOFF_EDNA_GENTNER','F_LAA_HARRY_ZICKEL_GENEVIEVE_GENTNER','F_LAA_JOSEPH_M_BORON_HELEN_BILLYK',cebulskiFamilyId,lewandowskiFamilyId,robertOriginId,janegoFamilyId,bucheleFamilyId,origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA','F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS','F_LAA_ABRAHAM_ARSENAULT_JEANNE_GODET','F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT','F_LAA_JOHAN_HARONEN_BEATA_HELLMAN','F_LAA_JOHAN_HOSIASLUOMA_MARIA_SAMUELSDOTTER','F_LAA_SAMUEL_ARO_SERAPHIA_JOHANSDOTTER','F_LAA_JOHAN_SIMONSSON_MARIA_CARLSDOTTER_PERNU','F_LAA_GILBERT_BEAUGRAND_ANGELIQUE_ST_MARTIN','F_LAA_SIMON_CHAMPAGNE_LEOCADIE_AUBUCHON')),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
+const edwinRecords = savedRecordsForIndividual(after.individuals.get('I352464435563'), after.sources);
+const epitomeRecord = edwinRecords.find(record => record.title === 'Lehigh University Epitome, 1948: Edwin McMichael elected to Phi Beta Kappa');
+assert.ok(epitomeRecord, 'The original yearbook should appear in Edwin’s Saved records');
+assert.equal(epitomeRecord.url, 'https://archive.org/details/epitomeyearbook172lehi/page/n311/mode/1up');
+assert.match(epitomeRecord.detail, /December 1947/);
+
 const josephCebulskiBlock=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+josephCebulskiId+'@ INDI'));
 assert.equal(primaryFamilyOfOrigin(after.individuals.get(josephCebulskiId)),cebulskiFamilyId);
 const frankCebulskiHousehold=effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+cebulskiFamilyId+'@ FAM'));

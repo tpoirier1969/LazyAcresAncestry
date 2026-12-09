@@ -1988,3 +1988,15 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.match(block('I350060941156'),/1 BURI\n2 DATE 18 FEB 1855/);
  assert.equal(savedRecordsForIndividual(after.individuals.get(jemina),after.sources).filter(x=>x.url?.includes('digihakemisto.net/item/')).length,2);
 }
+
+{
+ const first='F1501', greta='I350059626292';
+ const row=id=>effective.match(new RegExp('^0 @'+id+'@ [^\\n]+(?:\\n[1-9] [^\\n]*)*','m'))?.[0];
+ assert.match(row(first),/1 MARR\n2 DATE 23 May 1851\n2 PLAC Pyhäjoki, Oulu, Finland\n2 SOUR @S_LAA_PYHAJOKI_ALATALO_KIISKILA_MARRIAGE_1851@/);
+ assert.match(row(first),/^2 SOUR @S_429486533@$/m,'Preserve the archived wedding citation');
+ assert.match(row(greta),/1 BIRT\n2 DATE 6 Sep 1830\n2 PLAC Pyhajoki, Finland\n2 SOUR @S_LAA_PYHAJOKI_YLI_KIISKILA_HOUSEHOLD_1847_1855@/);
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(greta)),'F105');
+ assert.match(row(greta),/^1 FAMS @F1501@\n1 FAMS @F809@$/m);
+ assert.match(row('S_LAA_PYHAJOKI_ALATALO_KIISKILA_MARRIAGE_1851'),/5882134322\/7/);
+ assert.ok(savedRecordsForIndividual(after.individuals.get(greta),after.sources).some(x=>x.url?.endsWith('_ik79-80/176.htm')));
+}

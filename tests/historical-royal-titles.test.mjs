@@ -47,6 +47,7 @@ const fillesDuRoi = [
   ['I350187306520', 'F2003', 1670, 592], ['I352251012733', 'F942', 1667, 235],
   ['I350025262566', 'F2233', 1671, 100], ['I48574664157', 'F559', 1670, 380],
   ['I48574661187', 'F1417', 1670, 881],
+  ['I350134546022', 'F1264', 1672, 594],
 ];
 assert.equal(tree.people.filter(person => person.filleDuRoi).length, fillesDuRoi.length);
 for (const [id, family, arrivalYear, rosterEntry] of fillesDuRoi) {
@@ -62,3 +63,12 @@ for (const id of ['I40538615907', 'I40538616204', 'I40538615350']) {
   const person = tree.people.find(row => row.id === id);
   assert(person && !person.filleDuRoi, 'neither a Canadian-born namesake nor an earlier immigrant matches the roster');
 }
+
+const lecomte = tree.people.find(person => person.id === 'I350134546022');
+assert.equal(lecomte.birth.date, '1641');
+assert.equal(lecomte.death.date, 'BEF 22 NOV 1700');
+assert(lecomte.burials.some(event => event.date === '21 NOV 1700' && /Montréal/.test(event.place)));
+assert(tree.relationships.some(row => row.type === 'spouse' && row.familyId === 'F1264' &&
+  [row.from, row.to].includes('I48571016608') && [row.from, row.to].includes(lecomte.id)));
+assert(tree.relationships.some(row => row.type === 'spouse' && row.familyId === 'F1265' &&
+  [row.from, row.to].includes('I350134546048') && ![row.from, row.to].includes(lecomte.id)));

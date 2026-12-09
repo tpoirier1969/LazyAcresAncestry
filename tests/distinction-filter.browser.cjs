@@ -31,7 +31,7 @@ try {for(const width of [390,1280]) {
   assert(total!==undefined,v);counts[v]=Number(total);
   const num=await p.locator('#peopleIndex button').count();
   assert(num<=50);
-  if(v==='filles-du-roi')assert.equal(counts[v],11);
+  if(v==='filles-du-roi')assert.equal(counts[v],12);
   if(v==='indigenous'){assert.equal(num,3);assert.equal(counts[v],3);}
   else assert(counts[v]>0,v);
  }
@@ -42,7 +42,7 @@ try {for(const width of [390,1280]) {
  if(width<500 && !await peopleButton.isVisible())await p.locator('#atlasRailToggle,.rail-toggle').first().click();
  await peopleButton.click();
  await p.getByLabel('Distinction').selectOption('filles-du-roi');
- for(const [id,entry] of [['I40538615025',472],['I48574661187',881]]){
+ for(const [id,entry] of [['I40538615025',472],['I48574661187',881],['I350134546022',594]]){
   await p.locator('#peopleIndex button[data-id="'+id+'"]').click();
   await p.locator('#personPanel').getByText('Fille du roi',{exact:true}).waitFor();
   await p.getByRole('link',{name:'Société d’histoire des Filles du Roy, entry '+entry}).waitFor();

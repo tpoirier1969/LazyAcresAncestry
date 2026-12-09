@@ -830,12 +830,25 @@ const teddyFamily = effective.families.get(teddyFamilyId);
 assert.equal(raw.individuals.has(teddyId), false);
 assert.equal(primaryFamilyOfOrigin(teddy), teddyFamilyId);
 assert.deepEqual([teddyFamily.husb, teddyFamily.wife], ['I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY', 'I_LAA_CAROLINE_HUNSINGER_GENTNER']);
-assert.deepEqual(teddyFamily.children, ['I_LAA_AGNES_MATILDA_GENTNER_KOSAL', 'I_LAA_JOSEPH_A_GENTNER_1926', 'I_LAA_LAVERNE_GENTNER_1924', teddyId]);
+assert.deepEqual(teddyFamily.children, ['I_LAA_AGNES_MATILDA_GENTNER_KOSAL', 'I_LAA_JOSEPH_A_GENTNER_1926', 'I_LAA_LAVERNE_GENTNER_1924', teddyId, 'I_LAA_RITA_OMARA_GENTNER']);
 assert.equal(teddy.birth.date, '25 NOV 1914');
 assert.equal(teddy.death.date, '21 APR 1949');
 assert.match(teddy.rawLines.join('\n'), /^1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery, Ruth/m);
 assert.match(teddy.rawLines.join('\n'), /^1 SOUR @S_LAA_TRIBUNE_AGNES_KOSAL_2003@$/m);
 assert.ok(effective.sources.has('S_LAA_GENTNER_COMPILATION_AUGUST_HOUSEHOLD'));
+
+const ritaGentner = effective.individuals.get('I_LAA_RITA_OMARA_GENTNER');
+assert.equal(primaryFamilyOfOrigin(ritaGentner), teddyFamilyId);
+assert.equal(ritaGentner.death.date, 'BEF 13 NOV 2003');
+assert.doesNotMatch(ritaGentner.rawLines.join('\n'), /^1 (?:BIRT|FAMS|BURI)/m);
+const lanny = effective.individuals.get('I_LAA_LANNY_GENTNER_JOSEPH_JOYCE');
+const lannyFamilyId = 'F_LAA_JOSEPH_A_GENTNER_JOYCE_DROPIEWSKI';
+const lannyFamily = effective.families.get(lannyFamilyId);
+assert.equal(primaryFamilyOfOrigin(lanny), lannyFamilyId);
+assert.deepEqual([lannyFamily.husb,lannyFamily.wife,lannyFamily.children], ['I_LAA_JOSEPH_A_GENTNER_1926','I_LAA_JOYCE_E_DROPIEWSKI_GENTNER',[lanny.id]]);
+assert.equal(lanny.death.date,'BEF 29 OCT 2004');
+assert.doesNotMatch(lanny.rawLines.join('\n'), /^1 (?:BIRT|BURI)/m);
+assert.match(lanny.rawLines.join('\n'), /S_LAA_TRIBUNE_JOSEPH_A_GENTNER_2004.*\n.*\n2 SOUR @S_LAA_THUMBNET_JOYCE_GENTNER_2018@/);
 
 // Verify the documented deceased members of Orrin and Mary Rose’s household.
 const orrinId = 'I_LAA_ORRIN_GENTNER_1893';

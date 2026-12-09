@@ -83,6 +83,19 @@ const expectedPeople=uniqueSorted([...before.individuals.keys()].filter(id=>id!=
 assert.deepEqual([...after.individuals.keys()].sort(),expectedPeople,'Only approved people may be added or retired');
 assert.deepEqual([...after.families.keys()].sort(),uniqueSorted([...before.families.keys()].map(mapFamily).concat('F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK',firstEliasOrigin,donnaLuczakFamily,donnaGauzaFamily,pakulskiHouseholds,ellisHouseholds,kapralyHousehold,'F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER','F_LAA_GERALD_HIGGINS_BERNETTA_GENTNER','F_LAA_ALOYSIUS_BARNOFF_EDNA_GENTNER','F_LAA_HARRY_ZICKEL_GENEVIEVE_GENTNER','F_LAA_JOSEPH_M_BORON_HELEN_BILLYK',cebulskiFamilyId,lewandowskiFamilyId,robertOriginId,janegoFamilyId,bucheleFamilyId,origin,ranta,elsila,eliasFamily,kemiFamilies,moliisFamily,moliisOrigin,kastariOrigin,olderKastariOrigin,kalapudasSistersFamily,earlierKastariOrigin,niemiOrigin,johnBuccoFamily,niemiMarriage,sivulaParents,herralaFamily,deeperHerrala[2],deeperLehtola[2],earlierHouseholds.map(x=>x.f),rantaNext.map(x=>x.f),rantaOrigins.map(x=>x.fam),perhoOrigins.map(x=>x[1]),'F_LAA_ERIC_EKOLUOMA_LISA_NAARASLUOMA','F_LAA_PIERRE_ARSENAULT_MARGUERITE_DUGAS','F_LAA_ABRAHAM_ARSENAULT_JEANNE_GODET','F_LAA_PAUL_ARSENEAU_MAGDELAINE_HEBERT','F_LAA_JOHAN_HARONEN_BEATA_HELLMAN','F_LAA_JOHAN_HOSIASLUOMA_MARIA_SAMUELSDOTTER','F_LAA_SAMUEL_ARO_SERAPHIA_JOHANSDOTTER','F_LAA_JOHAN_SIMONSSON_MARIA_CARLSDOTTER_PERNU','F_LAA_GILBERT_BEAUGRAND_ANGELIQUE_ST_MARTIN','F_LAA_SIMON_CHAMPAGNE_LEOCADIE_AUBUCHON')),'Only approved households may be added or consolidated');
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
+
+const zickel = 'I_LAA_HARRY_PARKER_ZICKEL';
+const zickelFamily = 'F_LAA_HARRY_ZICKEL_GENEVIEVE_GENTNER';
+const zickelBlock = effective.split(/(?=^0 @)/m).find(b=>b.startsWith(`0 @${zickel}@ INDI`));
+const zickelFamilyBlock = effective.split(/(?=^0 @)/m).find(b=>b.startsWith(`0 @${zickelFamily}@ FAM`));
+assert.match(zickelBlock, /1 BIRT\n2 DATE 23 AUG 1902\n2 PLAC Detroit/);
+assert.match(zickelBlock, /1 DEAT\n2 DATE 15 AUG 1965\n2 SOUR/);
+assert.match(zickelBlock, /1 MILI U\.S\. Coast Guard Reserve, World War II/);
+assert.match(zickelBlock, /1 BURI\n2 PLAC Holy Sepulchre Catholic Cemetery/);
+assert.match(zickelFamilyBlock, /1 MARR\n2 DATE 26 NOV 1931\n2 NOTE/);
+assert.doesNotMatch(zickelFamilyBlock, /^1 CHIL /m, 'Do not publish potentially living descendants from a historical obituary');
+const zickelRecord = savedRecordsForIndividual(after.individuals.get(zickel), after.sources).find(r=>r.title.includes('Zickel obituary'));
+assert.match(zickelRecord.url, /7a91b5ed-b1ce-459c-970c-3437f53a013e/);
 const edwinRecords = savedRecordsForIndividual(after.individuals.get('I352464435563'), after.sources);
 const epitomeRecord = edwinRecords.find(record => record.title === 'Lehigh University Epitome, 1948: Edwin McMichael elected to Phi Beta Kappa');
 assert.ok(epitomeRecord, 'The original yearbook should appear in Edwin’s Saved records');

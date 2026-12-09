@@ -259,11 +259,12 @@ const genevieveZickel = effective.individuals.get('I_LAA_GENEVIEVE_M_GENTNER_190
 assert.equal(zickelHousehold.husb, harryZickel.id);
 assert.equal(zickelHousehold.wife, genevieveZickel.id);
 assert.deepEqual(zickelHousehold.children, []);
-assert.equal(zickelHousehold.marriage?.date, undefined);
+assert.equal(zickelHousehold.marriage?.date, '26 NOV 1931');
+assert.equal(zickelHousehold.marriage?.place, undefined);
 assert.equal(primaryFamilyOfOrigin(genevieveZickel), gentnerOrigin);
 assert(genevieveZickel.fams.includes(zickelHousehold.id));
 assert(genevieveZickel.alternateNames.includes('Genevieve M. Zickel'));
-assert.equal(harryZickel.death.date, '1965');
+assert.equal(harryZickel.death.date, '15 AUG 1965');
 assert.equal(harryZickel.death.place, undefined);
 assert(effective.sources.has('S_LAA_HARBOR_BEACH_TIMES_ZICKEL_1965'));
 

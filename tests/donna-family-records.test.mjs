@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseGedcomFamilies, primaryFamilyOfOrigin, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 import { reconcileGedcom } from '../src/gedcom-reconciliation.js';
+import { recordedServiceRoles } from '../src/historical-distinction.js';
 
 const original = fs.readFileSync(new URL('../Poirier - Hillman - Kauppila - Eilola - Bucco - Sortonen - Perreault - Stella families..ged', import.meta.url), 'utf8');
 const raw = parseGedcomFamilies(original);
@@ -552,6 +553,12 @@ assert.match(peterMcM.rawLines.join('\n'), /1 BIRT\n2 DATE 18 Nov 1917/);
 assert.match(peterMcM.rawLines.join('\n'), /1 BIRT\n2 DATE 18 Nov 1916/);
 assert.match(peterMcM.rawLines.join('\n'), /0012035/);
 assert.ok(edwinMcM.alternateNames.includes('Edwin F. McMichael'));
+assert.equal(recordedServiceRoles(edwinMcM).militaryRole, 'Captain, U.S. Army Air Corps');
+assert.equal(recordedServiceRoles(raw.individuals.get(edwinMcM.id)).militaryRole, undefined);
+assert.match(edwinMcM.rawLines.join('\n'), /21 missions over Europe before he was wounded/);
+assert.match(edwinMcM.rawLines.join('\n'), /1 OCCU Bank employee, J.P. Morgan\/Chase\n2 NOTE Lehigh reports employment of more than 40 years/);
+assert.deepEqual(edwinMcM.birth, raw.individuals.get(edwinMcM.id).birth);
+assert.deepEqual(edwinMcM.rawLines.filter(l => l.startsWith('1 OBJE ')),raw.individuals.get(edwinMcM.id).rawLines.filter(l => l.startsWith('1 OBJE ')));
 assert.deepEqual(edwinMcM.death, raw.individuals.get(edwinMcM.id).death);
 assert.match(edwinMcM.rawLines.join('\n'), /1 EDUC Lehigh University, class of 1948\n2 DATE 1 FEB 1948/);
 for (const p of [peterMcM, edwinMcM]) {

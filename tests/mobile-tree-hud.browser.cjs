@@ -17,6 +17,10 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       viewport: { width: 320, height: 800 }, isMobile: true,
       hasTouch: true, reducedMotion: 'reduce',
     });
+    const hintState = target => target.locator('.interaction-hint').evaluate(node => ({
+      hint: node.innerText.replace(/\s+/g, ' '),
+      coarse: matchMedia('(hover:none) and (pointer:coarse)').matches,
+    }));
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
     await page.addInitScript(() => {
@@ -102,6 +106,11 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
       assert.equal(await counter.isVisible(), false);
       assert.equal(await source.isVisible(), false);
       assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width);
+      assert.deepEqual(await hintState(page), {
+        hint: 'Drag to rotate · Pinch to zoom · Tap a person', coarse: true,
+      });
+      const hintBox = await page.locator('.interaction-hint').boundingBox();
+      assert(hintBox && hintBox.x >= 0 && hintBox.x + hintBox.width <= width);
       const hud = [menu, page.locator('.search-shell label'), home, missing, review, reset];
       const boxes = await Promise.all(hud.map(element => element.boundingBox()));
       for (const rect of boxes) {
@@ -156,6 +165,18 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     await results.getByRole('button').first().tap();
     await close.waitFor();
     assert.equal(await results.isVisible(), false);
+    // Device capability, not viewport width, selects the gesture help.
+    const pointer = await browser.newPage({ viewport: { width: 390, height: 800 } });
+    await pointer.route('**/*', route => {
+      const url = new URL(route.request().url());
+      return url.origin === entry.origin && !url.pathname.endsWith('/release-bootstrap.js')
+        ? route.continue() : route.abort();
+    });
+    await pointer.goto(entry.href);
+    assert.deepEqual(await hintState(pointer), {
+      hint: 'Drag to rotate · Wheel to zoom · Hover for details · Click a person', coarse: false,
+    });
+    await pointer.close();
     assert.deepEqual(errors, []);
     console.log('Mobile menu toggles by touch and keyboard, counters are hidden through 860px, and desktop/portrait controls still work.');
   } finally {

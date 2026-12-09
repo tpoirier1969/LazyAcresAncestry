@@ -540,7 +540,9 @@ assert.deepEqual(njRoy.death, raw.individuals.get(njRoy.id).death);
 assert.match(njRoy.rawLines.join('\n'), /51388.*12786/);
 const royObituary = 'S_LAA_ROY_MCMICHAEL_OBITUARY_1955';
 assert.match(njRoy.rawLines.join('\n'), /2 SOUR @S_LAA_ROY_MCMICHAEL_OBITUARY_1955@\n3 PAGE 8 December 1955, printed and PDF page 7, column 1/);
-assert.match(effective.sources.get(royObituary).rawLines.join('\n'), /1955-12-08\.pdf#page=7/);
+const royObituarySource = effective.sources.get(royObituary);
+assert.match(royObituarySource.title, /page 7, column 1/);
+assert.equal(royObituarySource.url, 'https://www.digifind-it.com/woodbridge/data/newspapers/IndependentLeader/1955/1955-12-08.pdf#page=7');
 assert.doesNotMatch(njMary.rawLines.join('\n'), /S_LAA_ROY_MCMICHAEL_OBITUARY_1955/);
 for (const person of [njMary, njRoy]) {
   assert.deepEqual(person.famc, raw.individuals.get(person.id).famc);

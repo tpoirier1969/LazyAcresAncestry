@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { parseGedcomFamilies } from '../src/gedcom-family-parser.js';
 import { approvedMerges, approvedFamilyMerges, reconcileGedcom } from '../src/gedcom-reconciliation.js';
 import { loadFamily } from '../src/data.js';
+import { resolveTreePersonLink } from '../src/browser-tree-view.js';
 
 const path = fs.readdirSync(new URL('../', import.meta.url)).find(p => p.endsWith('.ged'));
 const source = fs.readFileSync(new URL('../' + path, import.meta.url), 'utf8');
@@ -76,6 +77,19 @@ const families = new Map(tree.families.map(family => [family.id, family]));
 assert.equal(people.size, tree.people.length, 'duplicate person ID in app');
 assert.equal(families.size, tree.families.length, 'duplicate family ID in app');
 assertSameSet(people, new Set(effective.individuals.keys()), 'app people differ from effective GEDCOM IDs');
+// Every existing approved identity alias follows the same bookmark policy as
+// the app. A historical record still marked potentially living is excluded.
+const publicIds = new Set(tree.people.filter(p => !p.privateRelative).map(p => p.id));
+const personById = new Map(tree.people.map(p => [p.id, p]));
+for (const {remove} of approvedMerges) {
+  const keep = canonicalId(remove);
+  assert(!people.has(remove), 'retired bookmark ID must not come back as a second tree record');
+  const retained = personById.get(keep);
+  const expected = retained && publicIds.has(keep) && !retained.living ? keep : null;
+  const resolved = resolveTreePersonLink('@' + remove.toLowerCase() + '@', tree.people, publicIds, approvedMerges);
+  assert.equal(resolved?.id ?? null, expected, 'legacy bookmark policy for ' + remove);
+}
+
 assertSameSet(new Set(families.keys()), new Set(effective.families.keys()), 'app families differ from effective GEDCOM IDs');
 
 const expectedEdges = new Set();

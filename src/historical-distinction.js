@@ -9,6 +9,12 @@ const louisVII = portrait('Decaisne - Louis VII of France.jpg','3/37','Henri Dec
 const louisVIII = portrait('Lehmann - Louis VIII of France.jpg','e/ef','Henri Lehmann, 19th-century Versailles retrospective portrait');
 const pepin = portrait('Pepin le Bref.jpg','b/b3','Jean Fouquet, 15th-century manuscript illustration');
 export const HISTORICAL_PORTRAITS = {
+  // The archival O2203 image is a crop of this miniature. Transfer its
+  // head crop to the public-domain full image, without importing another copy.
+  I352546292797: {
+    ...portrait('Barbarossa.jpg','5/53','Frederick I Barbarossa, dedicatory miniature circa 1188 (Biblioteca Apostolica Vaticana, Vat. lat. 2001, fol. 1r); artwork already represented by archival media O2203'),
+    focalCrop: [183/591, 38/800, 157/591, 157/800],
+  },
   // The crowned central figure, not the patriarch or attendants. Keep the
   // complete source miniature and frame its subject with the existing crop.
   I352549396620: {

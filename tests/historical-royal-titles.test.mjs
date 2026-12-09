@@ -94,3 +94,22 @@ assert.deepEqual(fulk.historicalPortrait.focalCrop, [272/690, 132/809, 143/690, 
 assert(tree.relationships.some(row => row.type === 'spouse' && row.familyId === 'F1894' &&
   [row.from, row.to].includes('I352549396773') && [row.from, row.to].includes(fulk.id)));
 assert.match(original, /0 @I352549396620@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O721@/);
+
+
+const barbarossa = tree.people.find(person => person.id === 'I352546292797');
+assert.match(barbarossa.name, /Frederick I "Barbarossa"/);
+assert.equal(barbarossa.royalTitle, 'Holy Roman Emperor');
+assert.equal(barbarossa.birth.date, 'ABT 1122');
+assert(!barbarossa.birth.place);
+assert.deepEqual(barbarossa.death, { date: '10 JUN 1190', place: 'Saleph River, Cilicia' });
+assert(barbarossa.rawGedcom.alternate_names.some(name => /Barbarossa.*III$/.test(name)));
+assert(barbarossa.rawGedcom.saved_records.some(r => r.url === 'https://www.deutsche-biographie.de/sfz69823.html'));
+assert.equal(barbarossa.photo, barbarossa.historicalPortrait.url);
+assert.match(barbarossa.photo, /\/Barbarossa\.jpg$/);
+assert.match(barbarossa.historicalPortrait.description, /Vat\. lat\. 2001, fol\. 1r.*O2203/);
+assert.deepEqual(barbarossa.historicalPortrait.focalCrop, [183/591, 38/800, 157/591, 157/800]);
+const barbarossaParents = tree.relationships.filter(r => r.type === 'parent' && r.to === barbarossa.id);
+assert.equal(barbarossaParents.length, 2);
+assert(barbarossaParents.every(r => r.familyId === 'F1687'));
+assert.deepEqual(barbarossaParents.map(r => r.from).sort(), ['I352545065327','I352546292742']);
+assert.match(original, /0 @I352546292797@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O721@(?:(?!\n0 )[\s\S])*?\n1 OBJE @O2203@/);

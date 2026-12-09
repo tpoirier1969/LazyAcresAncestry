@@ -9,6 +9,12 @@ const louisVII = portrait('Decaisne - Louis VII of France.jpg','3/37','Henri Dec
 const louisVIII = portrait('Lehmann - Louis VIII of France.jpg','e/ef','Henri Lehmann, 19th-century Versailles retrospective portrait');
 const pepin = portrait('Pepin le Bref.jpg','b/b3','Jean Fouquet, 15th-century manuscript illustration');
 export const HISTORICAL_PORTRAITS = {
+  // The crowned central figure, not the patriarch or attendants. Keep the
+  // complete source miniature and frame its subject with the existing crop.
+  I352549396620: {
+    ...portrait('Couronnement de Foulque de Jérusalem.jpg','7/7c','Fulk of Anjou at his coronation, a thirteenth-century retrospective miniature from Acre (Bibliothèque nationale de France, Français 9084, fol. 169)'),
+    focalCrop: [272/690, 132/809, 143/690, 167/809],
+  },
   // Bride in the full wedding scene; see KBR MS IV 684, fol. 21r (p. 34).
   // The archive's public-domain source remains whole and linked for inspection.
   I350057339026: {

@@ -82,3 +82,15 @@ assert(chevalier.rawGedcom.saved_records.some(record => /septentrion\.qc\.ca/.te
 assert.match(original, /0 @I350134546048@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O219@/);
 assert.equal(tree.families.find(row => row.id === 'F1265').marriage.date, '19 APR 1668');
 assert(!tree.families.find(row => row.id === 'F1264').marriage.date, 'notarial contract not treated as parish wedding');
+
+
+const fulk = tree.people.find(person => person.id === 'I352549396620');
+assert.equal(fulk.royalTitle, 'King of Jerusalem');
+assert.equal(fulk.historicalPortrait.rights, 'Public domain historical artwork');
+assert.match(fulk.historicalPortrait.description, /retrospective miniature.*Français 9084, fol\. 169/);
+assert.equal(fulk.photo, fulk.historicalPortrait.url);
+assert.match(fulk.photo, /\/7\/7c\/Couronnement_de_Foulque_de_J%C3%A9rusalem\.jpg$/);
+assert.deepEqual(fulk.historicalPortrait.focalCrop, [272/690, 132/809, 143/690, 167/809]);
+assert(tree.relationships.some(row => row.type === 'spouse' && row.familyId === 'F1894' &&
+  [row.from, row.to].includes('I352549396773') && [row.from, row.to].includes(fulk.id)));
+assert.match(original, /0 @I352549396620@ INDI\n(?:(?!\n0 )[\s\S])*?\n1 OBJE @O721@/);

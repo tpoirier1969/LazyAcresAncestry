@@ -1943,3 +1943,19 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.match(record,/2 DATE 6 AUG 1949/);
  assert.equal(savedRecordsForIndividual(after.individuals.get(david),after.sources).find(x=>x.title.includes('Peshek Family Funeral Home'))?.url,'https://www.peshekfamilyfuneralhome.com/obituaries/david-gentner');
 }
+
+{
+ const matts='I350064542947', anna='I40538616842';
+ const block=id=>effective.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ '));
+ for(const id of [matts,anna]){
+  assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F809');
+  assert.deepEqual([...block(id).matchAll(/^1 OBJE .+$/gm)].map(m=>m[0]),[...raw.split(/(?=^0 @)/m).find(b=>b.startsWith('0 @'+id+'@ ')).matchAll(/^1 OBJE .+$/gm)].map(m=>m[0]));
+ }
+ assert.match(block(matts),/1 BURI\n2 DATE 10 MAY 1863/);
+ assert.match(block(anna),/1 BIRT\n2 DATE 27 Mar 1864/);
+ assert.equal((block(anna).match(/^1 BIRT$/gm)||[]).length,1);
+ assert.match(block(anna),/1 FAMS @F642@/);
+ assert.match(block(anna),/27 May 1864 conflicts/);
+ assert.ok(savedRecordsForIndividual(after.individuals.get(matts),after.sources).some(x=>x.url==='https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1841-1867_ik337/100.htm'));
+ assert.ok(savedRecordsForIndividual(after.individuals.get(anna),after.sources).some(x=>x.url==='https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1841-1867_ik337/77.htm'));
+}

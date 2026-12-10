@@ -356,8 +356,14 @@ assert.ok(effective.sources.has(miamiSource));
 for (const id of ['I352464591391', 'I352464242894', 'I352464734257']) {
   const profile = effective.individuals.get(id);
   assert.ok(profile.rawLines.join('\n').includes('2 SOUR @' + miamiSource + '@'));
-  assert.deepEqual(profile.birth, raw.individuals.get(id).birth);
-  assert.deepEqual(profile.famc, raw.individuals.get(id).famc);
+  if (id === 'I352464591391') {
+    assert.deepEqual(profile.birth, {date:'27 SEP 1897',place:'Buffalo, Erie, New York, USA'});
+    assert.deepEqual(profile.famc, [{familyId:'F_LAA_JOSEPH_DYSARZ_ANTONINA_MALEWSKA',pedigree:null}]);
+    assert.match(profile.rawLines.join('\n'), /S_LAA_PGSNYS_LEONARD_DYSARZ_BAPTISM_1897/);
+  } else {
+    assert.deepEqual(profile.birth, raw.individuals.get(id).birth);
+    assert.deepEqual(profile.famc, raw.individuals.get(id).famc);
+  }
   assert.deepEqual(profile.fams, raw.individuals.get(id).fams);
 }
 const art = effective.individuals.get('I352464734257').rawLines.join('\n');

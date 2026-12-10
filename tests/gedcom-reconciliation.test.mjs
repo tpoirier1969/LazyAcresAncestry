@@ -81,6 +81,18 @@ assertSameSet(people, new Set(effective.individuals.keys()), 'app people differ 
 // the app. A historical record still marked potentially living is excluded.
 const publicIds = new Set(tree.people.filter(p => !p.privateRelative).map(p => p.id));
 const personById = new Map(tree.people.map(p => [p.id, p]));
+const cussonHousehold = effective.families.get('F774');
+const originalCussonHousehold = parsed.families.get('F774');
+assert.deepEqual([cussonHousehold.husb, cussonHousehold.wife, cussonHousehold.children, cussonHousehold.marriage], [originalCussonHousehold.husb, originalCussonHousehold.wife, originalCussonHousehold.children, originalCussonHousehold.marriage]);
+assert.ok(cussonHousehold.rawLines.includes('1 MARC'), 'distinguish the contract from the performed marriage');
+for (const id of ['I352484824510', 'I352484824527']) {
+  const individual = effective.individuals.get(id);
+  assert.deepEqual(individual.famc, parsed.individuals.get(id).famc);
+  assert.ok(publicIds.has(id) && !personById.get(id).militaryRole);
+  const record = savedRecordsForIndividual(individual, effective.sources).find(entry => entry.title.includes('Batiscan marriage contract'));
+  assert.match(record.title, /3 March 1672$/);
+  assert.match(record.url, /erBq4k5cqUEFwg2ISrL8uQ/);
+}
 const pierreSoldier = personById.get('I40538615493');
 assert.equal(pierreSoldier.militaryRole, 'Soldier');
 assert.ok(publicIds.has(pierreSoldier.id) && !pierreSoldier.living);

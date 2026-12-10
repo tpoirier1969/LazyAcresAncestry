@@ -851,12 +851,24 @@ const teddyFamily = effective.families.get(teddyFamilyId);
 assert.equal(raw.individuals.has(teddyId), false);
 assert.equal(primaryFamilyOfOrigin(teddy), teddyFamilyId);
 assert.deepEqual([teddyFamily.husb, teddyFamily.wife], ['I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY', 'I_LAA_CAROLINE_HUNSINGER_GENTNER']);
-assert.deepEqual(teddyFamily.children, ['I_LAA_AGNES_MATILDA_GENTNER_KOSAL', 'I_LAA_JOSEPH_A_GENTNER_1926', 'I_LAA_LAVERNE_GENTNER_1924', teddyId, 'I_LAA_RITA_OMARA_GENTNER']);
+assert.deepEqual(teddyFamily.children, ['I_LAA_AGNES_MATILDA_GENTNER_KOSAL', 'I_LAA_JOSEPH_A_GENTNER_1926', 'I_LAA_LAVERNE_GENTNER_1924', teddyId, 'I_LAA_RITA_OMARA_GENTNER', 'I_LAA_WILFRED_GENTNER_1918']);
 assert.equal(teddy.birth.date, '25 NOV 1914');
 assert.equal(teddy.death.date, '21 APR 1949');
 assert.match(teddy.rawLines.join('\n'), /^1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery, Ruth/m);
 assert.match(teddy.rawLines.join('\n'), /^1 SOUR @S_LAA_TRIBUNE_AGNES_KOSAL_2003@$/m);
 assert.ok(effective.sources.has('S_LAA_GENTNER_COMPILATION_AUGUST_HOUSEHOLD'));
+
+const wilfredId = 'I_LAA_WILFRED_GENTNER_1918';
+const wilfred = effective.individuals.get(wilfredId);
+assert.equal(raw.individuals.has(wilfredId), false);
+assert.equal(primaryFamilyOfOrigin(wilfred), teddyFamilyId);
+assert.equal(wilfred.birth.date, '1918');
+assert.equal(wilfred.death.date, '1978');
+const wilfredRecord = wilfred.rawLines.join('\n');
+assert.match(wilfredRecord, /^1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery, Ruth/m);
+assert.match(wilfredRecord, /^1 SOUR @S_LAA_TRIBUNE_AGNES_KOSAL_2003@$/m);
+assert.match(wilfredRecord, /^1 SOUR @S_LAA_TRIBUNE_JOSEPH_A_GENTNER_2004@$/m);
+assert.doesNotMatch(wilfredRecord, /^1 (FAMS|MILI|OBJE)\b/m);
 
 const ritaGentner = effective.individuals.get('I_LAA_RITA_OMARA_GENTNER');
 assert.equal(primaryFamilyOfOrigin(ritaGentner), teddyFamilyId);

@@ -137,6 +137,22 @@ for (const [id, family] of rawFamilies) {
     assert.ok(edges.has(k),'approved identity merge lost spouse link '+k); affectedEdges.add(k);
   }
 }
+const lorraineOrigin = effective.families.get('F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK');
+const lorraineMarriage = effective.families.get('F_LAA_GEORGE_COSTELLO_LORRAINE_GENTNER');
+const lorraine = effective.individuals.get('I_LAA_LORRAINE_THERESA_GENTNER_1931');
+const george = effective.individuals.get('I_LAA_GEORGE_COSTELLO_SPOUSE_LORRAINE');
+assert.deepEqual(lorraineOrigin.children, [
+  'I_LAA_BEATRICE_A_GENTNER_1924', 'I_LAA_MARVIN_A_GENTNER_1926',
+  'I_LAA_LORRAINE_THERESA_GENTNER_1931',
+]);
+assert.deepEqual(lorraine.famc.map(link => link.familyId), [lorraineOrigin.id]);
+assert.deepEqual(lorraine.fams, [lorraineMarriage.id]);
+assert.deepEqual(george.fams, [lorraineMarriage.id]);
+assert.equal(lorraine.birth.date, '30 JUL 1931');
+assert.equal(lorraine.death.date, '28 MAR 2011');
+assert.equal(george.death.date, '2007');
+assert.equal(lorraineMarriage.marriage.date, '19 JUL 1952');
+assert.deepEqual(lorraineMarriage.children, []);
 console.log('GEDCOM_RECONCILIATION ' + JSON.stringify({
   rawPeople: rawPeople.size,
   treePeople: people.size,

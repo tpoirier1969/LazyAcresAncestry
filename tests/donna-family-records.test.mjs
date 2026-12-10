@@ -875,7 +875,7 @@ assert.match(lanny.rawLines.join('\n'), /S_LAA_TRIBUNE_JOSEPH_A_GENTNER_2004.*\n
 const orrinId = 'I_LAA_ORRIN_GENTNER_1893';
 const orrinFamilyId = 'F_LAA_ORRIN_GENTNER_MARY_ROSE_COOK';
 const orrinFamily = effective.families.get(orrinFamilyId);
-assert.deepEqual([orrinFamily.husb, orrinFamily.wife, orrinFamily.children], [orrinId, 'I_LAA_MARY_ROSE_COOK_1896', ['I_LAA_BEATRICE_A_GENTNER_1924', 'I_LAA_MARVIN_A_GENTNER_1926']]);
+assert.deepEqual([orrinFamily.husb, orrinFamily.wife, orrinFamily.children], [orrinId, 'I_LAA_MARY_ROSE_COOK_1896', ['I_LAA_BEATRICE_A_GENTNER_1924', 'I_LAA_MARVIN_A_GENTNER_1926', 'I_LAA_LORRAINE_THERESA_GENTNER_1931']]);
 assert.equal(primaryFamilyOfOrigin(effective.individuals.get(orrinId)), 'F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER');
 for (const id of orrinFamily.children) assert.equal(primaryFamilyOfOrigin(effective.individuals.get(id)), orrinFamilyId);
 const maryRose = effective.individuals.get(orrinFamily.wife);

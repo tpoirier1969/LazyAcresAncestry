@@ -946,7 +946,10 @@ const mathildaRuth = effective.individuals.get('I_LAA_MATHILDA_GENTNER_WIFE_OF_S
 const stephenMathilda = effective.families.get('F_LAA_STEPHEN_GENTNER_MATHILDA');
 assert.deepEqual([stephenMathilda.husb, stephenMathilda.wife], [stephenRuth.id, mathildaRuth.id]);
 assert.deepEqual(stephenMathilda.children, []);
-assert(!stephenMathilda.marriage?.date);
+assert.deepEqual(stephenMathilda.marriage, {date:'14 SEP 1909', place:'Saints Peter and Paul Catholic Church, Ruth, Sherman Township, Huron, Michigan, USA'});
+assert.match(mathildaRuth.rawLines.join('\n'), /1 NAME Tillie \/Honsinger\//);
+for (const person of [stephenRuth, mathildaRuth]) assert.ok(person.rawLines.join('\n').includes('@S_LAA_HURON_TRIBUNE_19090917_GENTNER@'));
+assert.ok(effective.sources.has('S_LAA_HURON_TRIBUNE_19090917_GENTNER'));
 assert.equal(primaryFamilyOfOrigin(stephenRuth), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
 assert.deepEqual(stephenRuth.fams, [stephenMathilda.id]);
 assert.deepEqual(mathildaRuth.fams, [stephenMathilda.id]);

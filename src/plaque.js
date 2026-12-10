@@ -1,3 +1,4 @@
+import { hasTreeBadge } from './manual-badges.js';
 import { plaqueMetalForSex } from './plaque-metal.js';
 import { historicalPortraitCrop } from './historical-distinction.js';
 
@@ -24,7 +25,7 @@ export function plaqueArtworkGeometry(w) {
 
 // Give the larger finial transparent bleed around the fixed plaque anchor.
 export function plaqueTexturePadding(person, size) {
-  const bleed = person.militaryRole ? Math.ceil(size * .045) : 0;
+  const bleed = hasTreeBadge(person,'military') ? Math.ceil(size * .045) : 0;
   return { left: bleed, top: bleed };
 }
 
@@ -39,14 +40,14 @@ export function plaqueTexture(person, size = 520) {
     person.sex || 'U',
     person.birth?.date || '',
     person.death?.date || '',
-    person.royalTitle || '',
-    person.nobleTitle || '',
-    Boolean(person.atlanticSettlement),
-    Boolean(person.filleDuRoi),
+    hasTreeBadge(person,'royalty'),
+    hasTreeBadge(person,'nobility'),
+    hasTreeBadge(person,'settlement'),
+    hasTreeBadge(person,'filles-du-roi'),
     Boolean(person.ancestryResearch),
-    person.clergyRole || '',
-    person.militaryRole || '',
-    Boolean(person.indigenousIdentity),
+    hasTreeBadge(person,'clergy'),
+    hasTreeBadge(person,'military'),
+    hasTreeBadge(person,'indigenous'),
     size,
   ].join('|');
   if (CACHE.has(key)) return CACHE.get(key);
@@ -57,10 +58,10 @@ export function plaqueTexture(person, size = 520) {
   const artwork = plaqueArtworkGeometry(size);
   // A pendant needs transparent texture below the normal plaque. The
   // projection still uses the standard artwork geometry and anchor.
-  canvas.height = padding.top + artwork.height + (person.indigenousIdentity ? Math.ceil(size * .45) : 0);
+  canvas.height = padding.top + artwork.height + (hasTreeBadge(person,'indigenous') ? Math.ceil(size * .45) : 0);
   const ctx = canvas.getContext('2d');
   ctx.translate(padding.left, padding.top);
-  const noble = Boolean(person.nobleTitle && !person.royalTitle);
+  const noble = hasTreeBadge(person,'nobility');
   ctx.save();
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
@@ -69,24 +70,24 @@ export function plaqueTexture(person, size = 520) {
   drawPortrait(ctx, size, artwork.portrait, person, metal);
   ctx.restore();
   // Keep the corner standard visible over the outer rim, before the nameplate.
-  if (person.militaryRole) drawMilitaryStandard(ctx, size, artwork);
+  if (hasTreeBadge(person,'military')) drawMilitaryStandard(ctx, size, artwork);
   // Mount the fleur along the lower-left rim and tuck its stem under the plate.
   if (noble) drawNobleFleur(ctx, size, artwork);
-  if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork, noble);
+  if (hasTreeBadge(person,'settlement')) drawSettlementShip(ctx, size, artwork, noble);
   ctx.save();
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   ctx.translate(0, artwork.topPadding);
   drawWoodPlaque(ctx, size, artwork.baseHeight, metal);
   drawText(ctx, size, artwork.baseHeight, person, metal);
   ctx.restore();
-  if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
-  if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
+  if (hasTreeBadge(person,'royalty')) drawRoyalCrown(ctx, size, artwork.portrait);
+  if (hasTreeBadge(person,'clergy')) drawClergyMitre(ctx, size, artwork.portrait, hasTreeBadge(person,'royalty'));
 
-  if (person.filleDuRoi) drawTrousseauChest(ctx, size, artwork.portrait);
-  if (person.indigenousIdentity) drawEagleFeather(ctx, size, artwork);
+  if (hasTreeBadge(person,'filles-du-roi')) drawTrousseauChest(ctx, size, artwork.portrait);
+  if (hasTreeBadge(person,'indigenous')) drawEagleFeather(ctx, size, artwork);
   if (person.photoCount > 0) {
     // When nobility moves the ship to the right, keep the photo count above it.
-    const sharingSide = noble && person.atlanticSettlement;
+    const sharingSide = noble && hasTreeBadge(person,'settlement');
     const x = size * (sharingSide ? .89 : .79);
     const y = artwork.barTop - size * (sharingSide ? .392 : .085);
     ctx.save();

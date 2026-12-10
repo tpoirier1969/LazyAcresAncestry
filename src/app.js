@@ -3,6 +3,8 @@ import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
 import { historicalPortraitCrop, withIndigenousDescent } from './historical-distinction.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
+import { TREE_BADGES, applyManualBadges, createManualBadgeStore, hasTreeBadge } from './manual-badges.js';
+import { openManualBadgeEditor } from './manual-badge-editor.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
 import { compactDateLabel, extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
@@ -66,6 +68,7 @@ let alphabeticalPeople = [];
 let portraitPeople = [];
 let privateFamilyAccess = false;
 let privatePhotoViewer;
+let manualBadgeStore;
 let peopleIndexPage = 0;
 const peopleIndexRelationshipCache = new Map();
 
@@ -89,6 +92,17 @@ async function boot() {
   privateFamilyAccess = family.privateFamilyAccess === true;
   if (privateFamilyAccess) privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
   if (privateFamilyAccess) family = withIndigenousDescent(family);
+  if (privateFamilyAccess) {
+    const store = createManualBadgeStore(config, privateSession);
+    try {
+      await store.load();
+      if (privateSession.valid()) {
+        family = { ...family, people: family.people.map(person => ({ ...person })) };
+        applyManualBadges(family, store.rows);
+        manualBadgeStore = store;
+      }
+    } catch (error) { console.warn('Manual badges unavailable', error); }
+  }
   byId = new Map(family.people.map(person => [person.id, person]));
   placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));
@@ -363,6 +377,7 @@ function showPerson(person) {
     </div>
     <div class="panel-actions">
       ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}
+      ${manualBadgeStore ? '<button type="button" id="personBadgesBtn">Edit badges</button>' : ''}
       ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
@@ -373,6 +388,8 @@ function showPerson(person) {
       ${!person.living && !person.privateRelative ? (person.burials || []).map(event => `<div><dt>Burial</dt><dd>${[event.date, event.place].filter(Boolean).map(escapeHtml).join('<br>')}</dd></div>`).join('') : ''}
       ${person.atlanticSettlement ? `<div><dt>Europe to the Americas</dt><dd>${escapeHtml(person.atlanticSettlement.birthPlace)} → ${escapeHtml(person.atlanticSettlement.settlementPlace)}<br>${escapeHtml(person.atlanticSettlement.evidence)}</dd></div>` : ''}
       ${renderIndigenousDistinction(person.indigenousIdentity)}
+      ${person.manualBadgeKinds?.length ? `<div><dt>Added by an editor</dt><dd>${person.manualBadgeKinds.map(kind=>escapeHtml(TREE_BADGES[kind])).join(', ')}${person.manualBadgeNote ? `<br>${escapeHtml(person.manualBadgeNote)}` : ''}</dd></div>` : ''}
+      ${person.manualFeatherFrom && !person.indigenousIdentity && !person.manualBadgeKinds?.includes('indigenous') ? `<div><dt>Manually marked Indigenous descent</dt><dd>Through ${escapeHtml(person.manualFeatherFrom.name)}. Not a claim of self-identification or a verified ancestry percentage.</dd></div>` : ''}
       ${person.filleDuRoi ? `<div><dt>Fille du roi</dt><dd>Arrived in New France in ${person.filleDuRoi.arrivalYear}<br><a href="${escapeHtml(person.filleDuRoi.source)}" target="_blank" rel="noopener noreferrer">Société d’histoire des Filles du Roy, entry ${person.filleDuRoi.rosterEntry}</a></dd></div>` : ''}
       <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
@@ -384,6 +401,19 @@ function showPerson(person) {
   openPanel();
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
   document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
+  const badgeButton = document.getElementById('personBadgesBtn');
+  badgeButton?.addEventListener('click', () => openManualBadgeEditor(person, {
+    store:manualBadgeStore, opener:badgeButton,
+    onSave() {
+      applyManualBadges(family,manualBadgeStore.rows);
+      scene.requestDraw();
+      if (document.getElementById('filterDistinction')) renderPeopleList();
+      if (selectedPerson?.id === person.id) {
+        showPerson(person);
+        document.getElementById('personBadgesBtn')?.focus();
+      }
+    },
+  }));
   document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
   document.getElementById('personPlacesBtn')?.addEventListener('click', () => void showPlaces({ personId: person.id }));
   document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person));
@@ -655,17 +685,8 @@ function renderPeopleList() {
   const distance = document.getElementById('filterDistance').value;
   const name = document.getElementById('filterName').value.trim().toLowerCase();
   const distinction = document.getElementById('filterDistinction').value;
-  const hasDistinction = {
-    royalty: person => Boolean(person.royalTitle),
-    nobility: person => !person.royalTitle && Boolean(person.nobleTitle),
-    military: person => Boolean(person.militaryRole),
-    clergy: person => Boolean(person.clergyRole),
-    indigenous: person => Boolean(person.indigenousIdentity),
-    settlement: person => Boolean(person.atlanticSettlement),
-    'filles-du-roi': person => Boolean(person.filleDuRoi),
-  }[distinction];
   const matches = alphabeticalPeople.filter(person => {
-    if (hasDistinction && !hasDistinction(person)) return false;
+    if (Object.hasOwn(TREE_BADGES,distinction) && !hasTreeBadge(person,distinction)) return false;
     if (side !== 'all' && (person.branch || 'center') !== side) return false;
     if (century !== 'all' && String(centuryFrom(person.birth?.date)) !== century) return false;
     const d = distances.get(person.id);

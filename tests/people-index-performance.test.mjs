@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 import { compactDateLabel } from '../src/gedcom.js';
+import { TREE_BADGES, hasTreeBadge } from '../src/manual-badges.js';
 
 const app = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8');
 const begin = app.indexOf('function renderPeopleList() {');
@@ -33,7 +34,7 @@ const ctx = vm.createContext({
   homePerson: { id: people[0].id },
   document: { getElementById(id) { return nodes.get(id); } },
   describeRelationship() { computedLabels++; return 'Relative'; },
-  compactDateLabel,
+  compactDateLabel, TREE_BADGES, hasTreeBadge,
   centuryFrom() { return 19; },
   escapeHtml(s) { return String(s); },
 });

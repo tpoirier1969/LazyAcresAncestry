@@ -1,0 +1,42 @@
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { PGlite } = require(process.env.PGLITE_MODULE || '@electric-sql/pglite');
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const pg = new PGlite();
+await pg.exec(`
+  create role anon;
+  create role authenticated;
+  create schema auth;
+  grant usage on schema auth to authenticated, anon;
+  create function auth.jwt() returns jsonb language sql stable as $$ select current_setting('request.jwt.claims',true)::jsonb $$;
+  create function auth.uid() returns uuid language sql stable as $$ select (auth.jwt()->>'sub')::uuid $$;
+  create table public.lazy_acres_ancestry_archive_editors(user_id uuid primary key);
+  insert into public.lazy_acres_ancestry_archive_editors values ('00000000-0000-0000-0000-000000000001');
+  alter table public.lazy_acres_ancestry_archive_editors enable row level security;
+  grant select on public.lazy_acres_ancestry_archive_editors to authenticated;
+  create policy fixture_self on public.lazy_acres_ancestry_archive_editors for select to authenticated using (user_id=auth.uid());
+`);
+await pg.exec(fs.readFileSync('supabase/migrations/20261210162753_manual_tree_badges.sql','utf8'));
+const t='public.lazy_acres_ancestry_tree_badge_assignments';
+const claims = (sub,anonymous=false) => pg.query('select set_config($1,$2,false)',['request.jwt.claims',JSON.stringify({sub,is_anonymous:anonymous})]);
+const editor='00000000-0000-0000-0000-000000000001', stranger='00000000-0000-0000-0000-000000000002';
+await pg.exec('set role authenticated'); await claims(editor);
+await pg.exec(`insert into ${t}(person_id,badges) values ('I_TEST',array['military']);`);
+await pg.exec(`insert into ${t}(person_id,badges,inherit_indigenous) values ('I_TEST',array['indigenous'],true) on conflict(person_id) do update set badges=excluded.badges,inherit_indigenous=excluded.inherit_indigenous;`);
+assert.deepEqual((await pg.query(`select badges,inherit_indigenous from ${t}`)).rows,[{badges:['indigenous'],inherit_indigenous:true}]);
+for (const [badge,id,inherit] of [['bogus','I_BAD',false],['military','F_BAD',false],['military','I_BAD',true]]){
+ await assert.rejects(pg.query(`insert into ${t}(person_id,badges,inherit_indigenous) values ($1,array[$2],$3)`,[id,badge,inherit]),x=>x.code==='23514');
+}
+await claims(stranger);
+assert.equal((await pg.query(`select * from ${t}`)).rows.length,0);
+assert.equal((await pg.query(`update ${t} set note='unexpected' where person_id='I_TEST' returning *`)).rows.length,0);
+assert.equal((await pg.query(`delete from ${t} where person_id='I_TEST' returning *`)).rows.length,0);
+await assert.rejects(pg.exec(`insert into ${t}(person_id,badges) values ('I_BAD',array['military']);`),x=>x.code==='42501');
+await claims(editor,true);
+assert.equal((await pg.query(`select * from ${t}`)).rows.length,0);
+await pg.exec('set role anon');
+await assert.rejects(pg.query(`select * from ${t}`),x=>x.code==='42501');
+await claims(editor);await pg.exec('set role authenticated');
+assert.equal((await pg.query(`delete from ${t} where person_id='I_TEST' returning *`)).rows.length,1);
+await pg.close();console.log('SQL approved editor CRUD works; anonymous, anonymous JWT and unapproved authenticated roles can neither read nor change records');

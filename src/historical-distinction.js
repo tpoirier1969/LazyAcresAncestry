@@ -210,19 +210,12 @@ export function attachHistoricalDistinctions(person, individual) {
 // Anne Marie Comeau has not been established as Honoré Savoie's wife.
 // A founder is 1 for badge purposes, then 1/2^n along each recorded line.
 // A sixth-generation descendant is exactly 1/64; the seventh is below it.
-const MAX_FEATHER_DESCENT_GENERATIONS = 6;
+export const MAX_FEATHER_DESCENT_GENERATIONS = 6;
 const DISPUTED_DESCENT_LINKS = new Set([
   'F266|I350179551515|I350179551330',
 ]);
 
-// Build separate attribution for descendants over the recorded birth-family
-// graph. The return value never mutates public people when an approved
-// protected-family session adds living relatives to the working graph.
-export function withIndigenousDescent(family) {
-  const approved = family.privateFamilyAccess === true;
-  const permitted = person => approved || !(person.living || person.privateRelative);
-  const direct = person => ['self-identified','historical-record'].includes(person.indigenousIdentity?.kind);
-  const known = new Map(family.people.filter(permitted).map(person => [person.id, person]));
+export function recordedFeatherDescendants(family, known) {
   const descendants = new Map();
   for (const {from,to,type,familyId,pedigree} of family.relationships) {
     const parent = known.get(from), child = known.get(to);
@@ -233,6 +226,18 @@ export function withIndigenousDescent(family) {
     if (!descendants.has(from)) descendants.set(from, []);
     descendants.get(from).push(to);
   }
+  return descendants;
+}
+
+// Build separate attribution for descendants over the recorded birth-family
+// graph. The return value never mutates public people when an approved
+// protected-family session adds living relatives to the working graph.
+export function withIndigenousDescent(family) {
+  const approved = family.privateFamilyAccess === true;
+  const permitted = person => approved || !(person.living || person.privateRelative);
+  const direct = person => ['self-identified','historical-record'].includes(person.indigenousIdentity?.kind);
+  const known = new Map(family.people.filter(permitted).map(person => [person.id, person]));
+  const descendants = recordedFeatherDescendants(family, known);
   const documented = [...known.values()].filter(direct).sort((a,b) => a.id.localeCompare(b.id));
   const documentedIds = new Set(documented.map(person => person.id));
   const laterIdentities = new Set();

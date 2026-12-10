@@ -245,3 +245,35 @@
   font: 10px/1.1 Georgia, serif;
 }
 .tree-badge-legend svg { display: block; width: 23px; height: 19px; }
+
+/* Profile badge editor: keeps the draft and its preview outside the tree layout. */
+.manual-badge-editor {
+  box-sizing: border-box;
+  width: min(42rem, calc(100vw - 1.25rem));
+  max-height: calc(100dvh - 1.25rem);
+  margin: auto;
+  padding: clamp(.75rem, 3vw, 1.4rem);
+  overflow-y: auto;
+  overflow-x: clip;
+  border: 1px solid #986e43;
+  border-radius: .6rem;
+  background: #f5e5cb;
+  color: #342416;
+}
+.manual-badge-editor::backdrop { background: #20140999; }
+.manual-badge-editor h2, .manual-badge-preview h3 { margin: 0 0 .6rem; overflow-wrap: anywhere; }
+.manual-badge-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1rem; }
+.manual-badge-editor fieldset { min-inline-size: 0; margin: 0 0 .65rem; padding: .4rem .65rem; border-color: #af8c66; }
+.manual-badge-editor label { display: flex; gap: .45rem; align-items: baseline; padding: .17rem 0; overflow-wrap: anywhere; }
+.manual-badge-editor label:has(textarea) { display: block; margin-top: .55rem; }
+.manual-badge-editor textarea { box-sizing: border-box; display: block; width: 100%; margin-top: .2rem; }
+.manual-badge-preview { text-align: center; }
+.manual-badge-preview canvas { display: block; width: auto; max-width: 100%; max-height: 13rem; margin: 0 auto; object-fit: contain; }
+.manual-badge-summary { margin: .3rem 0; overflow-wrap: anywhere; }
+.manual-badge-controls { display: flex; justify-content: flex-end; gap: .5rem; margin-top: .5rem; flex-wrap: wrap; }
+.manual-badge-error { color: #872618; margin: .3rem 0 0; }
+.manual-badge-error:empty { display: none; }
+@media (max-width: 540px) {
+  .manual-badge-layout { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
+  .manual-badge-preview canvas { max-height: 8.5rem; }
+}

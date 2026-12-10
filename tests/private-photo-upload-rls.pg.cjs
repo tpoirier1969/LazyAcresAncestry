@@ -20,7 +20,7 @@ const admin='00000000-0000-0000-0000-000000000011', editor='00000000-0000-0000-0
    alter table storage.objects enable row level security;grant select,insert,update,delete on storage.objects to authenticated,anon;
    create policy broad_fixture_policy on storage.objects for all to authenticated,anon using(true) with check(true);`);
   const d=path.join(__dirname,'../supabase/migrations');
-  for(const suffix of ['_protected_photo_archive.sql','_private_photo_upload.sql']){
+  for(const suffix of ['_protected_photo_archive.sql','_private_photo_upload.sql','_private_photo_collections.sql']){
    const f=fs.readdirSync(d).find(x=>x.endsWith(suffix));
    await db.exec(fs.readFileSync(path.join(d,f),'utf8'));
   }
@@ -34,11 +34,19 @@ const admin='00000000-0000-0000-0000-000000000011', editor='00000000-0000-0000-0
   const count=async()=>Number((await db.query(`select count(*) from public.${bucket}`)).rows[0].count);
   const prepare=(hash=h,people=['I1','I2'],data={title:'Synthetic portrait',confirmed_permission:true})=>
    db.query(`select public.${pre}prepare_private_photo($1,'image/jpeg',1234,$2,$3)`,[hash,people,JSON.stringify(data)]);
+  const collectionTable='public.'+pre+'private_photo_collections';
+  const collections=()=>db.query(`select id,name from ${collectionTable} order by name`);
+  const withCollection=(hash,id,name)=>db.query(`select public.${pre}prepare_private_photo_in_collection($1,'image/jpeg',1234,$2,$3,$4,$5)`,
+    [hash,['I1','I2'],JSON.stringify({title:'Synthetic portrait',confirmed_permission:true}),id,name]);
   const finish=()=>db.query(`select public.${pre}finish_private_photo($1)`,[h]);
   const storage=(p=photo,expected={size:1234,mimetype:'image/jpeg'})=>db.query('insert into storage.objects values($1,$2,$3)',[bucket,p,JSON.stringify(expected)]);
   const visible=async()=> (await db.query('select name from storage.objects where bucket_id=$1',[bucket])).rows;
   for(const [id,role,anonymous] of [[outsider,'anon',false],[outsider,'authenticated',false],[editor,'authenticated',false],[admin,'authenticated',true]]){
-    await assume(id,role,anonymous);await assert.rejects(prepare(),/permission|administrator/);await assert.rejects(storage(),/row.level security/);
+    await assume(id,role,anonymous);await assert.rejects(prepare(),/permission|administrator/);
+    await assert.rejects(withCollection(h,null,'Private album'),/permission|administrator/);
+    if(role==='anon')await assert.rejects(collections(),/permission/);
+    else assert.equal((await collections()).rows.length,id===editor?4:0);
+    await assert.rejects(storage(),/row.level security/);
   }
   await assume(admin);
   await assert.rejects(storage(),/row.level security/);
@@ -46,7 +54,16 @@ const admin='00000000-0000-0000-0000-000000000011', editor='00000000-0000-0000-0
   await assert.rejects(prepare(h,['I1}']),/Invalid photo/);
   await assert.rejects(prepare(h,['I1'],{title:'x'}),/missing permission/);
   await assert.rejects(prepare(h,['I1'],{title:'x',confirmed_permission:true,source_url:'https://test.invalid@untrusted.invalid/'}),/Invalid photo/);
-  assert.equal(Object.values((await prepare()).rows[0])[0],photo);
+  await assert.rejects(withCollection(h,'bad',null),/Collection not found/);
+  await assert.rejects(withCollection(h,'kim','Private album'),/Choose one collection/);
+  await assert.rejects(withCollection(h,null,'All collections'),/Invalid collection name/);
+  await assert.rejects(withCollection(existing,null,'Should not appear'),/already exists/);
+  assert.equal((await collections()).rows.length,4);
+  assert.equal(Object.values((await withCollection(h,'kim',null)).rows[0])[0],photo);
+  assert.equal(Object.values((await withCollection(h,null,' Private album ')).rows[0])[0],photo);
+  await withCollection(h,null,'private album');
+  const custom=(await collections()).rows.filter(r=>r.name==='Private album');
+  assert.equal(custom.length,1);assert.equal((await collections()).rows.length,5);
   assert.equal(await count(),0);
   await assert.rejects(finish(),/not been verified/);
   await assert.rejects(storage(h+'/thumbnail.webp'),/row.level security/);
@@ -56,6 +73,10 @@ const admin='00000000-0000-0000-0000-000000000011', editor='00000000-0000-0000-0
   await assume(editor);assert.equal(await count(),0);assert.deepEqual(await visible(),[]);await assert.rejects(finish(),/administrator/);
   await assume(admin);await finish();assert.equal(await count(),1);
   await assert.rejects(prepare(),/already exists/);
+  await assert.rejects(withCollection(h,null,'Should not appear'),/already exists/);
+  assert.equal((await collections()).rows.length,5);
+  assert.equal((await db.query(`select collection_id from public.${bucket}`)).rows[0].collection_id,custom[0].id);
+  await assert.rejects(db.query(`update public.${bucket} set collection_id='kim'`),/permission/);
   assert.deepEqual(await visible(),[{name:photo}]);
   assert.equal((await db.query(`select description,source_url,rights_basis from public.${bucket}`)).rows[0].rights_basis,'private_permission');
   await assume(editor);assert.equal(await count(),1);assert.deepEqual(await visible(),[{name:photo}]);

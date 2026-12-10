@@ -38,7 +38,7 @@ $('addPrivateCollection').onclick=async()=>{
   if(!resolver.valid())return;
   const merged=new Map(known.map(p=>[p.id,p]));
   for(const person of restricted?.people||[]) if(!merged.has(person.id))merged.set(person.id,person);
-  showPrivatePhotoUpload({config,session:resolver,people:[...merged.values()],onSaved:openPrivatePhotoCollection});
+  showPrivatePhotoUpload({config,session:resolver,people:[...merged.values()],initialCollection:selectedCollection,onSaved:openPrivatePhotoCollection});
 };
 const pageSize=48,storageKey='lazy-acres-ancestry-archive-session';
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}

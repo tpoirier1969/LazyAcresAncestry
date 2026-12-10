@@ -15,8 +15,10 @@ const request=async(url,opt)=>{
  assert.equal(opt.credentials,'omit');
  assert.equal(opt.redirect,'error');
  if(n.endsWith('can_upload_private_photo'))return Response.json(true);
- if(n.endsWith('prepare_private_photo')){
+ if(n.endsWith('prepare_private_photo_in_collection')){
   const b=JSON.parse(opt.body);
+  assert.equal(b.p_collection_id,'kim');
+  assert.equal(b.p_new_collection_name,null);
   assert.deepEqual(b.p_people,['I1','I2']);
   assert.equal(b.p_metadata.original_filename,original.name);
   assert.equal(b.p_metadata.capture_date_text,'Summer 1975');
@@ -34,7 +36,7 @@ const request=async(url,opt)=>{
 const opts={request,digest:webcrypto.subtle,decode:async()=>({close(){}})};
 assert.equal(await canUploadPrivatePhoto(C,session,request),true);
 assert.equal(await canUploadPrivatePhoto(C,{...session,valid:()=>false},()=>{throw Error('no request expected')}),false);
-assert.match(await savePrivatePhoto(C,session,{file:original,people:['I1','I2','I1'],fields},opts),/^[a-f0-9]{64}$/);
+assert.match(await savePrivatePhoto(C,session,{file:original,people:['I1','I2','I1'],fields,collectionId:'kim'},opts),/^[a-f0-9]{64}$/);
 assert.equal(routes.length,4);
 await assert.rejects(savePrivatePhoto(C,session,{file:original,people:['I1'],fields:{...fields,source_url:'javascript:alert(1)'}},opts),/HTTPS/);
 await assert.rejects(savePrivatePhoto(C,session,{file:original,people:['I1}'],fields},opts),/select the people/);

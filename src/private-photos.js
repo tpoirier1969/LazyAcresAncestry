@@ -5,6 +5,7 @@ export const PRIVATE_BUCKET = 'lazy_acres_ancestry_private_photos';
 const VALID_ID = /^I[A-Z0-9_]{1,95}$/i;
 const JPEG_PNG_WEBP = new Set(['image/jpeg', 'image/png', 'image/webp']);
 const SHA = /^[a-f0-9]{64}$/;
+const COLLECTION_ID = /^(?:unassigned|hillman-kauppila|bucco-poirier|kim|private-[a-f0-9-]{36})$/;
 const MAX_BYTES = 20 * 1024 * 1024;
 
 function requestOptions(config, session, signal) {
@@ -28,12 +29,36 @@ export function privatePhotoSource(url) {
   } catch { return null; }
 }
 
-export async function listPrivatePhotos(config, session, id, { signal, request = fetch, offset = 0 } = {}) {
+export async function listPrivatePhotoCollections(config, session, {signal, request=fetch} = {}) {
+  const options=requestOptions(config,session,signal);
+  if (!options) return [];
+  const url=new URL('/rest/v1/lazy_acres_ancestry_private_photo_collections',config.supabaseUrl);
+  url.searchParams.set('select','id,name');
+  url.searchParams.set('order','name.asc,id.asc');
+  url.searchParams.set('limit','200');
+  const collections=[];
+  for(let offset=0;;offset+=200){
+    url.searchParams.set('offset',String(offset));
+    const response=await request(url,options);
+    if(!response.ok)throw Error('Could not load private photo collections.');
+    const rows=await response.json();
+    if(!session.valid()||signal?.aborted)return [];
+    if(!Array.isArray(rows))throw Error('Invalid collection list.');
+    collections.push(...rows.filter(r=>r && typeof r.name==='string' && COLLECTION_ID.test(r.id)));
+    if(rows.length<200) return collections;
+  }
+}
+
+export async function listPrivatePhotos(config, session, id, { signal, request = fetch, offset = 0, collection = '' } = {}) {
   const opts = requestOptions(config, session, signal);
   if (!opts || id !== null && (typeof id !== 'string' || !VALID_ID.test(id))) return [];
   const url = new URL('/rest/v1/lazy_acres_ancestry_private_photos', config.supabaseUrl);
-  url.searchParams.set('select', 'photo_key,sha256,title,credit,source_url,identification,provenance,rights_basis,rights_evidence,original_path,thumbnail_path,capture_date_text,location_text,description,original_filename');
+  url.searchParams.set('select', 'photo_key,sha256,title,credit,source_url,identification,provenance,rights_basis,rights_evidence,original_path,thumbnail_path,capture_date_text,location_text,description,original_filename,collection_id');
   if(id!==null) url.searchParams.set('person_ids', 'cs.{'+id+'}');
+  if(collection){
+    if(!COLLECTION_ID.test(collection))return [];
+    url.searchParams.set('collection_id','eq.'+collection);
+  }
   if(offset) url.searchParams.set('offset', String(offset));
   url.searchParams.set('order', 'created_at.desc,photo_key.asc');
   url.searchParams.set('limit', '200');
@@ -99,7 +124,7 @@ export function createPrivatePhotoViewer(config, session, host = window) {
     urls.add(url);
     return url;
   }
-  async function open(person = null, offset = 0) {
+  async function open(person = null, offset = 0, collection = '') {
     clear();
     if (!session.valid() || !session.activate()) return;
     const ctl = new AbortController();
@@ -119,13 +144,31 @@ export function createPrivatePhotoViewer(config, session, host = window) {
     doc.body.append(scope);
     scope.showModal();
     try {
-      const images = await listPrivatePhotos(config, session, person?.id ?? null, {signal,offset});
+      const [images,collections] = await Promise.all([
+        listPrivatePhotos(config, session, person?.id ?? null, {signal,offset,collection}),
+        listPrivatePhotoCollections(config, session, {signal}),
+      ]);
       if (!valid()) return;
-      status.textContent = images.length ? '' : person?'No private photos are available for this person.':'No private photos are available.';
+      const names=new Map(collections.map(({id,name})=>[id,name]));
+      if (collections.length) {
+        const label=el('label','Collection '), select=el('select');
+        select.setAttribute('aria-label','Collection');
+        for(const [id,name] of [['','All collections'],...names]){
+          const option=el('option',name);option.value=id;select.append(option);
+        }
+        select.value=collection;
+        select.addEventListener('change',async()=>{
+          const chosen=select.value;
+          await open(person,0,chosen);
+        });
+        label.append(select);scope.insertBefore(label,status);
+        if(collection) select.focus({preventScroll:true});
+      }
+      status.textContent = images.length ? '' : collection?'No private photos in this collection.':person?'No private photos are available for this person.':'No private photos are available.';
       if(offset || images.length===200){
         const nav=el('nav');
-        if(offset)nav.append(button('Previous photos',()=>void open(person,offset-200)));
-        if(images.length===200)nav.append(button('More photos',()=>void open(person,offset+200)));
+        if(offset)nav.append(button('Previous photos',()=>void open(person,offset-200,collection)));
+        if(images.length===200)nav.append(button('More photos',()=>void open(person,offset+200,collection)));
         scope.insertBefore(nav,grid);
       }
       const previews = new Map();
@@ -140,7 +183,7 @@ export function createPrivatePhotoViewer(config, session, host = window) {
         const figure = el('figure');
         const caption = el('figcaption', p.title);
         const metadata = [
-          ['Date',p.capture_date_text],['Location',p.location_text],['Description',p.description],['Original file',p.original_filename],['Credit',p.credit],['Identification',p.identification],['Provenance',p.provenance],['Rights',p.rights_evidence],
+          ['Collection',names.get(p.collection_id)],['Date',p.capture_date_text],['Location',p.location_text],['Description',p.description],['Original file',p.original_filename],['Credit',p.credit],['Identification',p.identification],['Provenance',p.provenance],['Rights',p.rights_evidence],
         ];
         for (const [label,value] of metadata) if (typeof value === 'string' && value) caption.append(el('p',label + ': ' + value));
         const link = privatePhotoSource(p.source_url);

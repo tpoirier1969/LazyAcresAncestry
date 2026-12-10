@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
+import { compactDateLabel } from '../src/gedcom.js';
 
 const app = readFileSync(new URL('../src/app.js', import.meta.url), 'utf8');
 const begin = app.indexOf('function renderPeopleList() {');
@@ -12,7 +13,7 @@ const people = Array.from({ length: 9099 }, (_, i) => ({
   id: 'person-' + String(i).padStart(5, '0'),
   name: 'Person ' + String(i).padStart(5, '0'),
   branch: 'center',
-  birth: { date: '1900' },
+  birth: { date: i === 0 ? 'BEF 1905' : '1900' },
 }));
 const nodes = new Map();
 for (const id of [
@@ -32,7 +33,7 @@ const ctx = vm.createContext({
   homePerson: { id: people[0].id },
   document: { getElementById(id) { return nodes.get(id); } },
   describeRelationship() { computedLabels++; return 'Relative'; },
-  yearFrom() { return '1900'; },
+  compactDateLabel,
   centuryFrom() { return 19; },
   escapeHtml(s) { return String(s); },
 });
@@ -42,6 +43,7 @@ const renderedCount = () => (nodes.get('peopleIndex').innerHTML.match(/data-id=/
 
 render();
 assert.equal(renderedCount(), 50, 'only one bounded page is created from 9,099 people');
+assert.match(nodes.get('peopleIndex').innerHTML, /Before 1905 · Relative/);
 assert.equal(computedLabels, 50, 'kinship is calculated only for the visible page');
 assert.equal(nodes.get('peopleIndexPrev').disabled, true);
 assert.equal(nodes.get('peopleIndexNext').disabled, false);

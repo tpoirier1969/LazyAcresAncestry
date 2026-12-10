@@ -16,7 +16,7 @@ import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
 import { GlobeWebGLRenderer } from './globe-webgl.js';
 import { solveFocusedZoomAnchor, surfaceUnderPointer } from './zoom-anchor.js';
-import { extractSavedRecords } from './gedcom.js';
+import { compactDateLabel, extractSavedRecords } from './gedcom.js';
 import { describeRelationship } from './relationships.js';
 
 const POPULATION = 9099;
@@ -1432,8 +1432,8 @@ export class GlobeScene {
     const connections = connectionCounts(person.id, this.relationships);
     const birth = eventLine(person.birth);
     const death = eventLine(person.death);
-    const birthYear = yearFrom(person.birth?.date) || '?';
-    const deathYear = person.death?.date ? (yearFrom(person.death.date) || '?') : 'Living';
+    const birthYear = compactDateLabel(person.birth?.date) || '?';
+    const deathYear = compactDateLabel(person.death?.date) || '?';
     const profile = person.photo
       ? `<div class="hover-profile"><img src="${escapeHtml(person.photo)}" alt=""></div>`
       : `<div class="hover-profile hover-profile-initial" aria-hidden="true">${escapeHtml((person.name || '?').trim().charAt(0).toUpperCase() || '?')}</div>`;
@@ -1879,10 +1879,6 @@ function connectionCounts(personId, relationships) {
 
 function eventLine(event = {}) {
   return [event.date, event.place].filter(Boolean).join(' · ');
-}
-
-function yearFrom(value = '') {
-  return String(value).match(/\b(1[0-9]{3}|20[0-9]{2}|21[0-9]{2})\b/)?.[1] || '';
 }
 
 function escapeHtml(value = '') {

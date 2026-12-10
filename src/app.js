@@ -4,7 +4,7 @@ import { loadFamily } from './data.js';
 import { historicalPortraitCrop, withIndigenousDescent } from './historical-distinction.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
-import { extractAlternateNames, extractSavedRecords } from './gedcom.js';
+import { compactDateLabel, extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
 import { findSurnameLine } from './surname-line.js';
@@ -166,7 +166,7 @@ function renderSearchResults(value) {
   const list = document.getElementById('searchResults');
   if (!query) { list.hidden = true; list.innerHTML = ''; return; }
   const matches = family.people.filter(person => person.name.toLowerCase().includes(query)).slice(0, 10);
-  list.innerHTML = matches.map(person => `<button type="button" data-id="${escapeHtml(person.id)}"><strong>${escapeHtml(person.name)}</strong><span>${escapeHtml(yearFrom(person.birth?.date) || '')}</span></button>`).join('');
+  list.innerHTML = matches.map(person => `<button type="button" data-id="${escapeHtml(person.id)}"><strong>${escapeHtml(person.name)}</strong><span>${escapeHtml(compactDateLabel(person.birth?.date))}</span></button>`).join('');
   list.hidden = !matches.length;
   list.querySelectorAll('button').forEach(button => button.addEventListener('click', () => {
     list.hidden = true;
@@ -692,7 +692,7 @@ function renderPeopleList() {
       peopleIndexRelationshipCache.set(person.id,
         describeRelationship(homePerson?.id, person.id, family.people, family.relationships));
     }
-    return `<button type="button" data-id="${escapeHtml(person.id)}"><strong>${escapeHtml(person.name)}</strong><span>${escapeHtml(yearFrom(person.birth?.date) || 'date unknown')} · ${escapeHtml(peopleIndexRelationshipCache.get(person.id))}</span></button>`;
+    return `<button type="button" data-id="${escapeHtml(person.id)}"><strong>${escapeHtml(person.name)}</strong><span>${escapeHtml(compactDateLabel(person.birth?.date) || 'date unknown')} · ${escapeHtml(peopleIndexRelationshipCache.get(person.id))}</span></button>`;
   }).join('') || '<p class="empty-copy">No people match these filters.</p>';
 
 }

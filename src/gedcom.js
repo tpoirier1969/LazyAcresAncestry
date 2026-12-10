@@ -13,6 +13,33 @@ export function extractAlternateNames(rawGedcom = {}) {
   return [...new Set(value.map(item => String(item || '').trim()).filter(Boolean))];
 }
 
+const DATE_MONTH = '(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)';
+const GEDCOM_YEAR = new RegExp('^(?:(?:[0-9]{1,2} )?' + DATE_MONTH + ' )?([0-9]{1,4})$', 'i');
+const YEAR_LABEL_PREFIX = { BEF: 'Before', AFT: 'After', ABT: 'About', CAL: 'Calculated', EST: 'Estimated' };
+
+function compactDateEndpoint(date) {
+  const gedcomYear = date.match(GEDCOM_YEAR)?.[1];
+  if (gedcomYear) return gedcomYear;
+  const numericYear = date.match(/^\d{1,2}[/-]\d{1,2}[/-](\d{4}|\d{2})$/)?.[1];
+  if (!numericYear || numericYear.length === 4) return numericYear || date;
+  const year = Number(numericYear);
+  return String(year <= 30 ? 2000 + year : 1900 + year);
+}
+
+// For labels only. Keep chronological filtering separate, and never strip unknown qualifiers.
+export function compactDateLabel(value) {
+  const date = String(value ?? '').trim().replace(/\s+/g, ' ');
+  const estimate = date.match(/^(BEF|AFT|ABT|CAL|EST) (.+)$/i);
+  if (estimate) return YEAR_LABEL_PREFIX[estimate[1].toUpperCase()] + ' ' + compactDateEndpoint(estimate[2]);
+  const range = date.match(/^BET (.+) AND (.+)$/i);
+  if (range) return 'Between ' + compactDateEndpoint(range[1]) + ' and ' + compactDateEndpoint(range[2]);
+  const period = date.match(/^FROM (.+) TO (.+)$/i);
+  if (period) return 'From ' + compactDateEndpoint(period[1]) + ' to ' + compactDateEndpoint(period[2]);
+  const openPeriod = date.match(/^(FROM|TO) (.+)$/i);
+  if (openPeriod) return (openPeriod[1].toUpperCase() === 'FROM' ? 'From ' : 'To ') + compactDateEndpoint(openPeriod[2]);
+  return compactDateEndpoint(date);
+}
+
 function collectRecords(value, out, sourceKey) {
   if (!value) return;
   if (Array.isArray(value)) {

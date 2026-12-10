@@ -57,9 +57,9 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  let dismissalEditor = false, dismissalsRequest = null;
  let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
  const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
- async function request(path,body,token){
+ async function request(path,body,token,signal){
   if(!base||!key)throw Error('Archive is not configured.');
-  const r=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{apikey:key,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:body===undefined?undefined:JSON.stringify(body)});
+  const r=await fetch(base+path,{method:body===undefined?'GET':'POST',headers:{apikey:key,'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},body:body===undefined?undefined:JSON.stringify(body),signal});
   const t=await r.text();let data;try{data=JSON.parse(t);}catch{data=t;}
   if(!r.ok)throw Error(data?.message||data?.msg||data?.error_description||'Archive request failed ('+r.status+')');
   return data;
@@ -72,7 +72,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(!sessionRefresh)sessionRefresh=(async()=>{
    const run=async()=>{const latest=readSession();if(latest?.access_token&&latest.expires_at>Date.now()/1000+60)return latest;
     if(!latest?.refresh_token)return null;
-    try{const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:latest.refresh_token});
+    try{const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:latest.refresh_token},undefined,AbortSignal.timeout(8000));
      if(readSession()?.refresh_token!==latest.refresh_token)return readSession();
      localStorage.setItem(sessionKey,JSON.stringify(next));sessionStorage.removeItem(sessionKey);return next;
     }catch{return null;}
@@ -81,7 +81,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   })().finally(()=>{sessionRefresh=null;});
   return sessionRefresh;
  }
- async function editorSession(){const s=await session();if(!s)return null;try{const me=await request('/rest/v1/'+prefix+'archive_editors?select=user_id',undefined,s.access_token);return Array.isArray(me)&&me.length?s:null;}catch{return null;}}
+ async function editorSession(){const s=await session();if(!s)return null;try{const me=await request('/rest/v1/'+prefix+'archive_editors?select=user_id',undefined,s.access_token,AbortSignal.timeout(8000));return Array.isArray(me)&&me.length?s:null;}catch{return null;}}
  async function refreshDismissals(){
   if(dismissalsRequest)return dismissalsRequest;
   dismissalsRequest=(async()=>{
@@ -339,6 +339,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  }
  window.lazyAcresHasUnsavedChanges=()=>dirty&&!!dialog?.open;
  return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,
+  restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,
   isDismissed:person=>dismissed.has(normalizedGedcomId(person.id)),
   photoCount:person=>counts.get(normalizedGedcomId(person.id))??null};

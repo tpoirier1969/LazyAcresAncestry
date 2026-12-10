@@ -37,7 +37,7 @@ export function hasTreeBadge(person, kind) {
 // An in-memory presentation decoration, never a documented distinction or
 // genealogy event. Scene and People index retain the same person references.
 export function applyManualBadges(family, records) {
-  if (!family.privateFamilyAccess) return false;
+  if (!family.manualBadgeAccess) return false;
   const ids = new Map(family.people.map(person => [person.id, person]));
   for (const person of ids.values()) {
     delete person.manualBadgeKinds;
@@ -75,6 +75,7 @@ export function createManualBadgeStore(config, session, request = fetch) {
   const {supabaseUrl, supabasePublishableKey, tablePrefix = 'lazy_acres_ancestry_'} = config;
   const table = tablePrefix + 'tree_badge_assignments';
   const rows = new Map();
+  let loaded = false;
   const canUse = () => Boolean(supabaseUrl && supabasePublishableKey && session?.token && session.valid());
   const call = async (query, options = {}) => {
     if (!canUse()) throw Error('Sign in to the archive to edit badges.');
@@ -91,6 +92,7 @@ export function createManualBadgeStore(config, session, request = fetch) {
   };
   return {
     rows,
+    get loaded() { return loaded; },
     async load() {
       const collected = new Map();
       for (let offset = 0; ; offset += 500) {
@@ -105,9 +107,11 @@ export function createManualBadgeStore(config, session, request = fetch) {
       }
       rows.clear();
       for (const [id, record] of collected) rows.set(id, record);
+      loaded = true;
     },
     async save(id, input) {
       const query = readId(id);
+      if (!loaded) throw Error('Load saved badges before making changes.');
       const record = normalizeManualBadges(input);
       if (!record.badges.length) {
         const deleted = await call(query, {method:'DELETE', headers:{Prefer:'return=representation'}});

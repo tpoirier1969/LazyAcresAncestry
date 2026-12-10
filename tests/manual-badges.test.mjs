@@ -8,7 +8,7 @@ assert.equal(normalizeManualBadges({badges:['royalty'],inherit_indigenous:true})
 assert.equal(normalizeManualBadges({badges:['military'],note:'a'.repeat(950)}).note.length,600);
 const chain = Array.from({length:8},(_,i)=>({id:'I'+i,name:'Person '+i}));
 const family = {
-  privateFamilyAccess:true,
+  manualBadgeAccess:true,
   people:[...chain,{id:'IAdopted'},{id:'ISpeculative',ancestryResearch:true},{id:'IDocumented',militaryRole:'Soldier'}],
   relationships:[
     ...chain.slice(1).map((p,i)=>({from:chain[i].id,to:p.id,type:'parent',pedigree:'birth'})),
@@ -17,7 +17,7 @@ const family = {
   ],
 };
 const rows = new Map([['I0',payload]]);
-assert.equal(applyManualBadges({...family,privateFamilyAccess:false},rows),false);
+assert.equal(applyManualBadges({...family,manualBadgeAccess:false},rows),false);
 assert.equal(hasTreeBadge(chain[0],'military'),false);
 applyManualBadges(family,rows);
 assert.equal(hasTreeBadge(chain[0],'military'),true);
@@ -60,6 +60,7 @@ assert.match(last.url,/person_id=eq.I0$/);
 const stale = createManualBadgeStore(cfg,{token:null,valid:()=>false},async()=>assert.fail('no auth must not send'));
 await assert.rejects(()=>stale.load(),/Sign in/);
 const unauthorized=createManualBadgeStore(cfg,valid,async()=>new Response(null,{status:403}));
-await assert.rejects(()=>unauthorized.save('I0',payload),/couldn’t be confirmed/);
+await assert.rejects(()=>unauthorized.load(),/couldn’t be confirmed/);
+await assert.rejects(()=>unauthorized.save('I0',payload),/Load saved badges/);
 assert.equal(unauthorized.rows.size,0);
 console.log('manual badges remain separate, bounded to approved access, editable with verified server responses and six valid generations');

@@ -86,22 +86,26 @@ boot().catch(error => {
 });
 
 async function boot() {
+  // Renew the archive session before capturing its token for protected views.
+  [publicFamily] = await Promise.all([loadFamily(), profilePhotos.restoreArchiveSession()]);
   const privateSession = watchPrivateFamilySession(window);
-  publicFamily = await loadFamily();
-  family = await addAuthorizedPrivateFamily(publicFamily, config, privateSession);
+  const [combinedFamily, editorSession] = await Promise.all([
+    addAuthorizedPrivateFamily(publicFamily, config, privateSession),
+    privateSession.token ? profilePhotos.archiveEditorSession() : null,
+  ]);
+  family = combinedFamily;
   privateFamilyAccess = family.privateFamilyAccess === true;
   if (privateFamilyAccess) privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
   if (privateFamilyAccess) family = withIndigenousDescent(family);
-  if (privateFamilyAccess) {
-    const store = createManualBadgeStore(config, privateSession);
+  // Badge permissions come from the archive editor allowlist, not the
+  // availability or validity of the separate protected-relative dataset.
+  if (editorSession?.access_token === privateSession.token && privateSession.activate()) {
+    manualBadgeStore = createManualBadgeStore(config, privateSession);
+    family = { ...family, manualBadgeAccess: true, people: family.people.map(person => ({ ...person })) };
     try {
-      await store.load();
-      if (privateSession.valid()) {
-        family = { ...family, people: family.people.map(person => ({ ...person })) };
-        applyManualBadges(family, store.rows);
-        manualBadgeStore = store;
-      }
-    } catch (error) { console.warn('Manual badges unavailable', error); }
+      await manualBadgeStore.load();
+      applyManualBadges(family, manualBadgeStore.rows);
+    } catch (error) { console.warn('Manual badges could not be loaded', error); }
   }
   byId = new Map(family.people.map(person => [person.id, person]));
   placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
@@ -401,18 +405,39 @@ function showPerson(person) {
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
   document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
   const badgeButton = document.getElementById('personBadgesBtn');
-  badgeButton?.addEventListener('click', () => openManualBadgeEditor(person, {
-    store:manualBadgeStore, opener:badgeButton,
-    onSave() {
-      applyManualBadges(family,manualBadgeStore.rows);
-      scene.requestDraw();
-      if (document.getElementById('filterDistinction')) renderPeopleList();
-      if (selectedPerson?.id === person.id) {
-        showPerson(person);
-        document.getElementById('personBadgesBtn')?.focus();
+  badgeButton?.addEventListener('click', async () => {
+    if (!manualBadgeStore.loaded) {
+      details.querySelector('#personBadgeLoadError')?.remove();
+      badgeButton.disabled = true;
+      badgeButton.textContent = 'Loading badges…';
+      try {
+        await manualBadgeStore.load();
+        applyManualBadges(family,manualBadgeStore.rows);
+        scene.requestDraw();
+      } catch {
+        badgeButton.after(Object.assign(document.createElement('span'),{
+          id:'personBadgeLoadError',role:'alert',textContent:'Couldn’t load saved badges. Try Edit badges again.',
+        }));
+        return;
+      } finally {
+        badgeButton.textContent = 'Edit badges';
+        badgeButton.disabled = false;
       }
-    },
-  }));
+      if (!badgeButton.isConnected || selectedPerson?.id !== person.id) return;
+    }
+    openManualBadgeEditor(person, {
+      store:manualBadgeStore, opener:badgeButton,
+      onSave() {
+        applyManualBadges(family,manualBadgeStore.rows);
+        scene.requestDraw();
+        if (document.getElementById('filterDistinction')) renderPeopleList();
+        if (selectedPerson?.id === person.id) {
+          showPerson(person);
+          document.getElementById('personBadgesBtn')?.focus();
+        }
+      },
+    });
+  });
   document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
   const recordsButton = details.querySelector('#personRecordsBtn');
   recordsButton?.addEventListener('click', () => showPersonRecords(person, recordsButton));

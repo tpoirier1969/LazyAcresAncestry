@@ -12,21 +12,31 @@ async function run() {
       ? {proxy:{server:new URL(process.env.HTTPS_PROXY).origin}} : {}),
   });
   try {
-    for (const [role, width] of [['editor',1100],['editor',390],['unapproved',390],['anonymous',1100]]) {
+    for (const [role, width] of [['editor',1100],['editor-expired',390],['unapproved',390],['anonymous',1100]]) {
+      const editor = role.startsWith('editor');
       const context = await browser.newContext({viewport:{width,height:760},isMobile:width===390,hasTouch:width===390,ignoreHTTPSErrors:true,reducedMotion:'reduce'});
       if(role!=='anonymous')await context.addInitScript(role=>{
-        localStorage.setItem('lazy-acres-ancestry-archive-session',JSON.stringify({access_token:'fixture-'+role,expires_at:Date.now()/1000+3600}));
+        if(localStorage.getItem('lazy-acres-ancestry-archive-session')) return;
+        localStorage.setItem('lazy-acres-ancestry-archive-session',JSON.stringify({access_token:'fixture-'+role,refresh_token:'mock-refresh',expires_at:Date.now()/1000+(role==='editor-expired'?-3600:3600)}));
       },role);
-      const page=await context.newPage(); let record=null,reads=0,writes=0,denied=false;
+      const page=await context.newPage(); let record=null,reads=0,writes=0,denied=false,refreshes=0,readFailure=role==='editor-expired';
       await context.route('**/*',async route=>{
         const req=route.request(),u=new URL(req.url()), headers={'access-control-allow-origin':'*',
           'access-control-allow-headers':'*','access-control-allow-methods':'GET,POST,DELETE,OPTIONS'};
         if(u.origin===origin)return route.continue();
         if(req.method()==='OPTIONS')return route.fulfill({status:204,headers});
-        if(u.pathname.endsWith('_private_family_graph'))return route.fulfill({headers,json:role==='editor'?[{payload:{people:[],families:[]}}]:[]});
+        if(u.pathname==='/auth/v1/token'){
+          assert.equal(role,'editor-expired');
+          refreshes++;
+          return route.fulfill({headers,json:{access_token:'fixture-editor',refresh_token:'rotated',expires_at:Date.now()/1000+3600}});
+        }
+        if(u.pathname.endsWith('_archive_editors')){
+          return route.fulfill({headers,json:req.headers().authorization==='Bearer fixture-editor'?[{user_id:'fixture'}]:[]});
+        }
+        if(u.pathname.endsWith('_private_family_graph'))return route.fulfill({headers,status:503,json:{message:'Protected graph unavailable'}});
         if(u.pathname.endsWith('_tree_badge_assignments')){
           assert.equal(req.headers()['authorization'],'Bearer fixture-editor');
-          if(req.method()==='GET'){reads++;return route.fulfill({headers,json:record?[record]:[]});}
+          if(req.method()==='GET'){reads++;if(readFailure)return route.fulfill({headers,status:503,json:{message:'Transient badge read failure'}});return route.fulfill({headers,json:record?[record]:[]});}
           writes++;
           if(denied)return route.fulfill({headers,status:403,json:{message:'Denied'}});
           if(req.method()==='POST'){record=req.postDataJSON();return route.fulfill({headers,json:[record]});}
@@ -36,9 +46,9 @@ async function run() {
       });
       await page.goto(app+'?person='+id+'&verify='+Date.now());
       const panel=page.locator('#personPanel'); await panel.getByRole('heading',{name:/Francois Dessureau/i}).waitFor({timeout:25000});
-      assert.equal(await page.locator('#appVersion').textContent(),'v0.4.403');
-      assert.equal(await panel.getByRole('button',{name:'Edit badges'}).count(),role==='editor'?1:0);
-      if(role==='editor'){
+      assert.equal(await page.locator('#appVersion').textContent(),'v'+(await import('../src/version.js')).APP_VERSION);
+      assert.equal(await panel.getByRole('button',{name:'Edit badges'}).count(),editor?1:0);
+      if(editor){
         const geometry = await panel.evaluate(el=>{
           const root=el.getBoundingClientRect();
           return {
@@ -60,6 +70,13 @@ async function run() {
           assert.equal(await recordButton.evaluate(el=>document.activeElement===el),true);
         }
         const edit=()=>panel.getByRole('button',{name:'Edit badges'}).click();
+        if (role==='editor-expired') {
+          assert.equal(refreshes,1);
+          await edit();
+          await panel.getByRole('alert').filter({hasText:'Couldn’t load saved badges'}).waitFor();
+          assert.equal(writes,0);
+          readFailure=false;
+        }
         await edit();
         const dialog=page.getByRole('dialog',{name:/edit badges/i});
         const military=dialog.getByRole('checkbox',{name:'Military War Standard',exact:true});

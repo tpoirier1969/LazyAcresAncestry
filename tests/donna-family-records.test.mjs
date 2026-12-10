@@ -940,3 +940,17 @@ assert(!ruthHousehold.marriage?.date);
 assert.match(ruthSebastian.rawLines.join('\n'), /S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER/);
 assert(effective.sources.has('S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER'));
 assert(effective.sources.has('S_LAA_GENTNER_COLLATERAL_GLADYS_LABEAU'));
+
+const stephenRuth = effective.individuals.get('I_LAA_STEPHEN_GENTNER_1879');
+const mathildaRuth = effective.individuals.get('I_LAA_MATHILDA_GENTNER_WIFE_OF_STEPHEN');
+const stephenMathilda = effective.families.get('F_LAA_STEPHEN_GENTNER_MATHILDA');
+assert.deepEqual([stephenMathilda.husb, stephenMathilda.wife], [stephenRuth.id, mathildaRuth.id]);
+assert.deepEqual(stephenMathilda.children, []);
+assert(!stephenMathilda.marriage?.date);
+assert.equal(primaryFamilyOfOrigin(stephenRuth), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
+assert.deepEqual(stephenRuth.fams, [stephenMathilda.id]);
+assert.deepEqual(mathildaRuth.fams, [stephenMathilda.id]);
+assert.equal(mathildaRuth.birth.date, 'ABT 1879');
+assert(!mathildaRuth.death?.date);
+assert.ok(stephenRuth.rawLines.join('\n').includes('1 OCCU Salesman, implement shop\n2 DATE APR 1910'));
+assert.ok(effective.sources.has('S_LAA_NARA_1910_RUTH_STEPHEN_GENTNER'));

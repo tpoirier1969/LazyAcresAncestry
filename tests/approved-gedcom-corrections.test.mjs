@@ -1853,6 +1853,8 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  for(const id of additional1904GentnerChildren){
    const b=effective.split(/(?=^0 @)/m).find(entry=>entry.startsWith("0 @"+id+"@"));
    assert.match(b,/S_LAA_HURON_PLATBOOK_1904_EPPENBROCK/);
+   const source=after.sources.get('S_LAA_HURON_PLATBOOK_1904_EPPENBROCK');
+   assert.match(source.url,/^https:\/\/upload\.wikimedia\.org\/.*2933913.*\.pdf#page=94$/);
    assert.doesNotMatch(b,/^1 (FAMS|DEAT|OBJE)\b/m);
    assert.ok(b.includes(id.includes('ALBERT') ? '2 DATE MAR 1875' : '2 DATE BEF 1905'));
  }

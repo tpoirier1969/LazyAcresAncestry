@@ -156,9 +156,10 @@ function drawMilitaryStandard(ctx, w, {barTop}) {
   gold.addColorStop(.49,'#fff1a0'); gold.addColorStop(.67,'#f5bf27');
   gold.addColorStop(1,'#8f490c');
   const red=ctx.createLinearGradient(.10,.10,.21,.231);
-  red.addColorStop(0,'#ff524b'); red.addColorStop(.36,'#df202b');
-  red.addColorStop(.68,'#a7101b'); red.addColorStop(1,'#780f1b');
-  ctx.save();ctx.translate(0,-.069);
+  red.addColorStop(0,'#ff6659'); red.addColorStop(.36,'#ef3036');
+  red.addColorStop(.68,'#cf1827'); red.addColorStop(1,'#ae1423');
+  // Grow only the cloth. The staff, corner mount and ancestor control stay put.
+  ctx.save();ctx.translate(0,-.069);ctx.scale(1.10,1.09);
   ctx.shadowColor='#4c2022'; ctx.shadowBlur=w*.009; ctx.shadowOffsetY=w*.006;
   ctx.beginPath(); ctx.moveTo(.007,.154);
   ctx.bezierCurveTo(.123,.101,.205,.130,.269,.133);
@@ -181,6 +182,15 @@ function drawMilitaryStandard(ctx, w, {barTop}) {
   ctx.beginPath();ctx.ellipse(0,.140,.023,.018,0,0,Math.PI*2);ctx.fill();ctx.stroke();
   ctx.beginPath();ctx.roundRect(-.024,barTop/w-.010,.048,.016,.008);ctx.fill();ctx.stroke();
 
+  // Render the sculpted aquila at the same pole cap. The bundled image is
+  // lazy-loaded through the ordinary plaque cache and redraw path.
+  const eagle = loadImage(new URL('../assets/military-eagle-finial.png', import.meta.url).href);
+  if (eagle.complete && eagle.naturalWidth && eagle.naturalHeight) {
+    const width=.187, height=width*eagle.naturalHeight/eagle.naturalWidth;
+    ctx.drawImage(eagle,-.084,.132-height,width,height);
+    ctx.restore();
+    return;
+  }
   // A broad-chested raptor with raised, fingered wings and a hooked bill.
   // Keep the eagle compact and both talons on the tip of the staff.
   const feathers=ctx.createLinearGradient(-.073,.038,.105,.107);

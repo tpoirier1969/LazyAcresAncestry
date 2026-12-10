@@ -15,6 +15,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     await page.route(origin + '/**', async route => {
       const pathname = new URL(route.request().url()).pathname;
       if (pathname === '/') return route.fulfill({ contentType: 'text/html', body: '<!doctype html><title>Portrait opacity regression</title>' });
+      if (pathname === '/assets/military-eagle-finial.png') return route.fulfill({ contentType: 'image/png', path: path.join(project, pathname) });
       if (!pathname.startsWith('/src/') || !pathname.endsWith('.js')) return route.abort();
       const body = fs.readFileSync(path.join(project, pathname));
       return route.fulfill({ contentType: 'text/javascript', body });
@@ -87,7 +88,15 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
         .getImageData(0, 0, size, sampleHeight).data;
       const baseline = read({});
+      const eagleReady = new Promise((resolve, reject) => {
+        const timer = setTimeout(() => reject(new Error('Bundled eagle did not decode')), 5000);
+        window.addEventListener('ancestry-photo-loaded', () => {clearTimeout(timer);resolve();}, { once:true });
+      });
+      const uncachedService = read(standard);
+      await eagleReady;
       const serviceImage = read(standard);
+      const sculptedEagle = serviceImage.some((value, i) => i < size*size*.13*4 && value !== uncachedService[i]);
+
       const shipImage = read(ship);
       const hullAt = (Math.round(geometry.barTop-size*.029)*size+Math.round(size*.195))*4;
       const [r,g,b,alpha] = shipImage.slice(hullAt,hullAt+4);
@@ -117,11 +126,12 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, scarlet, brass, warmWood };
+      return { bounds, scarlet, brass, warmWood, sculptedEagle };
     });
     const { noble, crown, mitre, standard, ship, feather } = badges.bounds;
+    assert(badges.sculptedEagle, 'The bundled sculpted finial appears after decode');
     assert(badges.scarlet && badges.brass, 'The scarlet cloth and yellow brass shaft render visibly in front of the frame');
-    assert(standard.x0>0 && standard.x1>standard.size*.36 && standard.x1<standard.size*.52 && standard.y0<standard.size*.05,
+    assert(standard.x0>0 && standard.x1>standard.size*.36 && standard.x1<standard.size*.56 && standard.y0<standard.size*.05,
       'The eagle fits in the existing plaque and the banner stays beside the arrow lane');
     assert(standard.y1>=standard.plate-6 && standard.y1<standard.plate+standard.size*.035,
       'The pole reaches the nameplate corner without running into lettering');

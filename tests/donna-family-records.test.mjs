@@ -729,6 +729,21 @@ for(const [id,expected] of [
 for(const fid of ['F1751','F2021','F2022','F2024'])
   for(const k of ['husb','wife','children','marriage'])
     assert.deepEqual(effective.families.get(fid)[k],raw.families.get(fid)[k]);
+for (const [id, date, job, scan] of [
+  ['I_LAA_SEBASTIAN_GENTNER_1876', '17 APR 1910', 'Farmer', 100],
+  ['I_LAA_DAVID_GENTNER_CHILD_OF_ANTHONY', '21 APR 1910', 'Laborer, odd jobs', 103],
+]) {
+  const person = effective.individuals.get(id);
+  const lines = person.rawLines.join('\n');
+  assert.ok(lines.includes('1 RESI\n2 DATE ' + date + '\n2 PLAC Ruth, Sherman Township, Huron, Michigan, USA'));
+  assert.ok(lines.includes('1 OCCU ' + job + '\n2 DATE ' + date));
+  assert.deepEqual(person.famc.map(link => link.familyId), ['F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH']);
+  assert.deepEqual(person.fams, []);
+  assert.match(lines, scan === 100 ? /Line 53: household head/ : /Line 44: David is the single son/);
+}
+assert.equal(effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876').birth.date, 'MAR 1876');
+assert.equal(effective.individuals.get('I_LAA_DAVID_GENTNER_CHILD_OF_ANTHONY').birth.date, 'BEF 1905');
+
 assert.deepEqual(validateGedcomFamilyGraph(effective), []);
 console.log('Donna’s verified family details, citation dates, stable links and archive checked');
 

@@ -135,7 +135,9 @@ async function boot() {
   await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
   scene.setFamily(family.people, family.relationships, target?.id || savedView?.viewTargetId, savedView);
   source.textContent = family.source;
-  void profilePhotos.initialize(publicFamily.people).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
+  // Use the public-profile objects shared by the canvas and details panel.
+  // The signed-in badge/ancestry views may have cloned the source graph.
+  void profilePhotos.initialize(portraitPeople).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();

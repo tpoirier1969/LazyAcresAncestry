@@ -2099,3 +2099,21 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.match(personBlock,/1 BAPM\n2 DATE 30 OCT 1845/);
  for(const family of ['F106','F2787','F2463']) assert.deepEqual(after.families.get(family),before.families.get(family));
 }
+
+
+// Two pre-existing siblings: provenance and the registered farm only.
+for (const [id, born, bap, src, image] of [
+ ['I350064542941', '2 Apr 1858', '11 Apr 1858', 'S_LAA_MERIJARVI_JOHAN_TAKAEILOLA_1858', '54'],
+ ['I40538616848', '30 DEC 1859', '06 Jan 1860', 'S_LAA_MERIJARVI_HENRIK_TAKAEILOLA_1859', '60'],
+]) {
+ const p=after.individuals.get(id), original=before.individuals.get(id);
+ assert.equal(primaryFamilyOfOrigin(p), 'F809');
+ assert.deepEqual(p.famc, original.famc);
+ assert.deepEqual(p.fams, original.fams);
+ assert.deepEqual(p.death, original.death);
+ const render=p.rawLines.join('\n');
+ assert.ok(render.includes('1 BIRT\n2 DATE '+born+'\n2 PLAC Eilola farm No. 14, Merijärvi, Finland\n2 SOUR @'+src+'@'));
+ assert.ok(render.includes('1 BAPM\n2 DATE '+bap+'\n2 PLAC Merijarvi,Oulu,Finland\n2 SOUR @'+src+'@'));
+ assert.ok(after.sources.get(src).url.endsWith('/'+image+'.htm'));
+ if(id==='I40538616848') assert.ok(render.includes('1 CHR\n2 DATE 6 JAN 1860\n2 PLAC Merijarvi, Oulu, Finland'));
+}

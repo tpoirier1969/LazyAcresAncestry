@@ -199,6 +199,15 @@ assert.equal(omaraHousehold.husb, lawrence.id);
 assert.equal(omaraHousehold.wife, rita.id);
 assert.ok(!omaraHousehold.marriage?.date);
 assert.equal(gerald.birth.date, '4 JAN 1941');
+const censusSource = 'S_LAA_NARA_1950_PORT_HURON_OMARA';
+for (const person of [gerald, rita]) {
+  assert.match(person.rawLines.join('\n'), /^1 RESI\n2 DATE 1950\n2 PLAC Port Huron Township, St. Clair, Michigan, USA/m);
+  assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.includes('148819-0038.jpg')));
+}
+assert.ok(rita.rawLines.includes('2 SOUR @' + censusSource + '@'));
+assert.ok(lawrence.rawLines.includes('1 OCCU Electrician'));
+assert.ok(lawrence.rawLines.includes("1 NAME Lawrence A. /O'Mara/"));
+
 assert.equal(gerald.death.date, '17 OCT 2020');
 assert.equal(tree.people.find(person => person.id === gerald.id)?.militaryRole, 'U.S. Navy, Petty Officer Second Class');
 assert.ok(savedRecordsForIndividual(gerald, effective.sources).some(record => record.url.includes('serenitycovington.com')));

@@ -2033,4 +2033,13 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.match(block(effective,helen),/1 BIRT\n2 DATE 8 FEB 1891/);
  assert.match(block(effective,teofil),/1 BIRT\n2 DATE 3 SEP 1888/);
  assert.match(block(effective,teofil),/S_LAA_PGSNYS_TEOFIL_DYSARZ_MARRIAGE_1914/);
+ const joe=block(effective,'I_LAA_JOSEPH_DYSARZ_1864');
+ assert.match(joe,/1 NAME Joe \/Dysarz\//);
+ assert.match(joe,/1 BIRT\n2 DATE ABT 1864\n2 PLAC Poland/);
+ assert.match(joe,/1 RESI\n2 DATE 1 APR 1935\n2 PLAC Craig, Moffat, Colorado, USA/);
+ assert.match(joe,/1 RESI\n2 DATE 1 APR 1940\n2 PLAC Craig, Moffat, Colorado, USA/);
+ assert.match(joe,/1 DEAT\n2 DATE 1951\n2 SOUR/);
+ assert.doesNotMatch(block(effective,home),/1 DIV/);
+ assert.match(block(effective,'S_LAA_NARA_1940_CRAIG_JOE_DYSARZ'),/41-1.*sheet 9A, line 31.*00022/);
+
 }

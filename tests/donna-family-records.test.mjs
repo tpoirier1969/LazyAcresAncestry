@@ -882,6 +882,18 @@ const maryRose = effective.individuals.get(orrinFamily.wife);
 assert.deepEqual(maryRose.birth, {date: '25 MAR 1896', place: 'Harbor Beach, Huron, Michigan, USA'});
 assert.equal(maryRose.death.date, '3 FEB 1999');
 assert.deepEqual(maryRose.fams, [orrinFamilyId]);
+const orrinBurialRecord = effective.individuals.get(orrinId).rawLines.join('\n');
+assert.match(orrinBurialRecord, /1 BURI\n2 PLAC Mt\. Olivet Cemetery, Detroit/);
+assert.match(orrinBurialRecord, /3 PAGE Section 15, lot 879, space 4/);
+assert.match(maryRose.rawLines.join('\n'), /3 PAGE Section 15, lot 879, space 3/);
+assert.equal(effective.individuals.get(orrinId).death.date, undefined);
+for (const [id, expected] of [
+  ['S_LAA_MOUNT_OLIVET_ORRIN_GENTNER', 'Orrin-A-Gentner-21098369'],
+  ['S_LAA_MOUNT_OLIVET_MARY_ROSE_GENTNER', 'Mary-Rose-Gentner-21098368'],
+]) {
+  assert.match(effective.sources.get(id).rawLines.join('\n'), new RegExp(expected));
+}
+
 const maryRoseText = maryRose.rawLines.join('\n');
 assert.match(maryRoseText, /1 RESI\n2 DATE ABT 1906\n2 PLAC Detroit, Wayne, Michigan, USA/);
 assert.match(maryRoseText, /1 RESI\n2 DATE 1976\n2 PLAC Center Line, Macomb, Michigan, USA/);

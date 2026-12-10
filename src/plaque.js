@@ -22,12 +22,6 @@ export function plaqueArtworkGeometry(w) {
     portrait:{cx:w/2,cy:originalCenterY+topPadding,rx,ry}};
 }
 
-// Keep the shield within the standard plaque footprint. Its contents sit
-// inside the field, not over its rim, so neighboring plaques do not move.
-export function shieldInsetGeometry(w) {
-  return { scale: .728, x: w * .136, y: w * .188 };
-}
-
 export function plaqueTexture(person, size = 520) {
   const metal = plaqueMetalForSex(person.sex);
   const key = [
@@ -60,12 +54,7 @@ export function plaqueTexture(person, size = 520) {
   const ctx = canvas.getContext('2d');
   const noble = Boolean(person.nobleTitle && !person.royalTitle);
   ctx.save();
-  if (person.militaryRole) {
-    drawMilitaryShield(ctx, size, artwork);
-    const inset = shieldInsetGeometry(size);
-    ctx.translate(inset.x, inset.y);
-    ctx.scale(inset.scale, inset.scale);
-  }
+  if (person.militaryRole) drawMilitaryStandard(ctx, size, artwork);
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
   // This also keeps the heraldic badges in color.
@@ -154,96 +143,82 @@ function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
   ctx.restore();
 }
 
-export function traceMilitaryShield(ctx, w, height, inset = 0) {
-  const left = w * .018 + inset, right = w * .982 - inset;
-  const shoulder = w * .235 + inset, peak = w * .128 + inset;
-  const mid = height - w * .68 - inset, base = height - w * .020 - inset;
-  ctx.beginPath();
-  // Raised center point, sweeping shoulders and a single long taper.
-  ctx.moveTo(left, shoulder);
-  ctx.bezierCurveTo(w*.177,shoulder+w*.021,w*.373,peak+w*.088,w*.5,peak);
-  ctx.bezierCurveTo(w*.627,peak+w*.088,w*.823,shoulder+w*.021,right,shoulder);
-  ctx.bezierCurveTo(right-w*.011,shoulder+w*.19,right-w*.029,mid-w*.11,right-w*.054,mid);
-  ctx.bezierCurveTo(right-w*.075,base-w*.306,w*.860,base-w*.117,w*.5,base);
-  ctx.bezierCurveTo(w*.140,base-w*.117,left+w*.075,base-w*.306,left+w*.054,mid);
-  ctx.bezierCurveTo(left+w*.029,mid-w*.11,left+w*.011,shoulder+w*.19,left,shoulder);
-  ctx.closePath();
-}
-
-function drawEagleCrest(ctx, w) {
-  // Sculpted wings with long primaries and a large hooked beak read as
-  // a bird of prey even at the smallest normal portrait size.
+// The finial, cloth and pole are below the portrait artwork in the paint
+// order. Keep the centerline (the ancestor-control lane) free at the top.
+function drawMilitaryStandard(ctx, w, {barTop}) {
   ctx.save();
   ctx.scale(w,w);
-  ctx.lineCap='round';ctx.lineJoin='round';
-  const bronze=ctx.createLinearGradient(0,.022,0,.202);
-  bronze.addColorStop(0,'#dec38b');bronze.addColorStop(.38,'#a88955');
-  bronze.addColorStop(.72,'#695036');bronze.addColorStop(1,'#334550');
-  for(const flip of [-1,1]){
-    ctx.save();ctx.translate(.5,0);ctx.scale(flip,1);
-    ctx.fillStyle=bronze;ctx.strokeStyle='#29221b';ctx.lineWidth=.008;
-    ctx.beginPath();ctx.moveTo(.029,.116);
-    ctx.bezierCurveTo(.101,.117,.144,.098,.219,.066);
-    ctx.bezierCurveTo(.303,.030,.386,.087,.464,.033);
-    ctx.quadraticCurveTo(.452,.073,.401,.103);
-    ctx.quadraticCurveTo(.43,.098,.449,.085);
-    ctx.quadraticCurveTo(.428,.121,.364,.145);
-    ctx.quadraticCurveTo(.391,.140,.413,.131);
-    ctx.quadraticCurveTo(.382,.164,.306,.180);
-    ctx.quadraticCurveTo(.323,.177,.346,.171);
-    ctx.quadraticCurveTo(.311,.211,.242,.211);
-    ctx.quadraticCurveTo(.177,.215,.117,.169);
-    ctx.quadraticCurveTo(.080,.163,.040,.175);
-    ctx.closePath();ctx.fill();ctx.stroke();
-    ctx.strokeStyle='#f2d398';ctx.lineWidth=.006;ctx.beginPath();
-    ctx.moveTo(.051,.125);ctx.bezierCurveTo(.125,.129,.156,.105,.228,.078);
-    ctx.bezierCurveTo(.306,.049,.387,.093,.446,.053);ctx.stroke();
-    ctx.strokeStyle='#342c24';ctx.lineWidth=.005;
-    for(const [x,y,u,v] of [[.121,.126,.244,.200],[.153,.112,.296,.188],[.190,.097,.349,.153],[.234,.083,.397,.116]]){
-      ctx.beginPath();ctx.moveTo(x,y);ctx.quadraticCurveTo(u-.070,v+.005,u,v);ctx.stroke();
-    }
-    ctx.restore();
-  }
-  const body=ctx.createLinearGradient(.434,.042,.562,.184);
-  body.addColorStop(0,'#839497');body.addColorStop(.42,'#476571');body.addColorStop(1,'#162a37');
-  ctx.strokeStyle='#25251e';ctx.lineWidth=.008;ctx.fillStyle=body;ctx.beginPath();
-  ctx.moveTo(.462,.066);ctx.quadraticCurveTo(.457,.038,.484,.027);
-  ctx.bezierCurveTo(.520,.012,.542,.036,.538,.065);
-  ctx.quadraticCurveTo(.540,.086,.563,.115);
-  ctx.bezierCurveTo(.566,.151,.538,.178,.514,.193);
-  ctx.quadraticCurveTo(.483,.183,.458,.159);
-  ctx.quadraticCurveTo(.439,.128,.462,.066);
-  ctx.closePath();ctx.fill();ctx.stroke();
-  const gold=ctx.createLinearGradient(.417,.052,.482,.10);
-  gold.addColorStop(0,'#fff1b4');gold.addColorStop(1,'#af7738');
-  ctx.fillStyle=gold;ctx.beginPath();ctx.moveTo(.482,.052);
-  ctx.bezierCurveTo(.444,.047,.404,.061,.421,.089);
-  ctx.quadraticCurveTo(.431,.102,.443,.101);
-  ctx.quadraticCurveTo(.433,.089,.441,.080);
-  ctx.quadraticCurveTo(.462,.083,.477,.071);ctx.closePath();ctx.fill();ctx.stroke();
-  ctx.strokeStyle='#c5ba8c';ctx.lineWidth=.005;ctx.beginPath();
-  ctx.moveTo(.469,.047);ctx.lineTo(.484,.046);ctx.lineTo(.493,.051);ctx.stroke();
-  ctx.fillStyle='#1c1b16';ctx.beginPath();ctx.ellipse(.481,.054,.006,.004,0,0,2*Math.PI);ctx.fill();
-  ctx.strokeStyle='#d9b476';ctx.lineWidth=.006;
-  for(const x of [.477,.530]){
-    ctx.beginPath();ctx.moveTo(x,.164);ctx.quadraticCurveTo(x-.018,.190,x-.012,.201);
-    ctx.quadraticCurveTo(x+.001,.213,x+.009,.202);ctx.stroke();
-  }
+  ctx.translate(.09,0);
+  ctx.lineJoin='round'; ctx.lineCap='round';
+  const gold=ctx.createLinearGradient(-.028,0,.031,0);
+  gold.addColorStop(0,'#6a3507'); gold.addColorStop(.24,'#c9820d');
+  gold.addColorStop(.49,'#fff1a0'); gold.addColorStop(.67,'#f5bf27');
+  gold.addColorStop(1,'#8f490c');
+  const red=ctx.createLinearGradient(.10,.10,.21,.231);
+  red.addColorStop(0,'#ff524b'); red.addColorStop(.36,'#df202b');
+  red.addColorStop(.68,'#a7101b'); red.addColorStop(1,'#780f1b');
+  ctx.save();ctx.translate(0,-.069);
+  ctx.shadowColor='#4c2022'; ctx.shadowBlur=w*.009; ctx.shadowOffsetY=w*.006;
+  ctx.beginPath(); ctx.moveTo(.007,.154);
+  ctx.bezierCurveTo(.123,.101,.205,.130,.269,.133);
+  ctx.bezierCurveTo(.345,.137,.372,.118,.406,.105);
+  ctx.quadraticCurveTo(.391,.132,.343,.158);
+  ctx.quadraticCurveTo(.375,.170,.410,.177);
+  ctx.bezierCurveTo(.315,.216,.243,.189,.190,.185);
+  ctx.bezierCurveTo(.105,.177,.060,.208,.007,.213);
+  ctx.closePath(); ctx.fillStyle=red; ctx.strokeStyle='#5c2118'; ctx.lineWidth=.007; ctx.fill();ctx.stroke();
+  ctx.shadowBlur=0; ctx.shadowOffsetY=0;
+  ctx.strokeStyle='#ffc35e'; ctx.lineWidth=.004;
+  ctx.beginPath();ctx.moveTo(.020,.155);
+  ctx.bezierCurveTo(.145,.107,.201,.133,.276,.138);
+  ctx.bezierCurveTo(.333,.141,.369,.124,.391,.118);
+  ctx.moveTo(.019,.202);ctx.bezierCurveTo(.096,.187,.130,.170,.194,.177);
+  ctx.bezierCurveTo(.268,.192,.325,.202,.393,.177);ctx.stroke();
   ctx.restore();
-}
+  ctx.fillStyle=gold;ctx.strokeStyle='#5c3716';ctx.lineWidth=.005;
+  ctx.beginPath();ctx.roundRect(-.017,.139,.033,barTop/w-.134,.008);ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.ellipse(0,.140,.023,.018,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.roundRect(-.024,barTop/w-.010,.048,.016,.008);ctx.fill();ctx.stroke();
 
-function drawMilitaryShield(ctx, w, {height}) {
-  ctx.save();
-  const field=ctx.createLinearGradient(0,0,w,height);
-  field.addColorStop(0,'#567889'); field.addColorStop(.40,'#304e63');
-  field.addColorStop(.78,'#203a50'); field.addColorStop(1,'#152737');
-  traceMilitaryShield(ctx, w, height); ctx.fillStyle=field; ctx.fill();
-  ctx.strokeStyle='#2f271c'; ctx.lineWidth=w*.016; ctx.stroke();
-  const trim=ctx.createLinearGradient(0,0,w,height);
-  trim.addColorStop(0,'#eddaa1');trim.addColorStop(.44,'#a27c47');trim.addColorStop(.7,'#dfc184');trim.addColorStop(1,'#8e6437');
-  traceMilitaryShield(ctx, w, height, w*.022); ctx.strokeStyle=trim; ctx.lineWidth=w*.016; ctx.stroke();
-  traceMilitaryShield(ctx, w, height, w*.039); ctx.strokeStyle='#9f865d'; ctx.lineWidth=w*.004; ctx.stroke();
-  drawEagleCrest(ctx,w);
+  // An aquila-inspired raptor. Both talons grasp the real rounded pole
+  // top; there is no branch, hover gap or separate crossbar.
+  const feathers=ctx.createLinearGradient(-.081,.034,.13,.108);
+  feathers.addColorStop(0,'#ffe285');feathers.addColorStop(.37,'#da9b25');
+  feathers.addColorStop(1,'#8f4d10');
+  ctx.fillStyle=feathers;ctx.strokeStyle='#5d3519';ctx.lineWidth=.005;
+  ctx.beginPath();ctx.moveTo(-.007,.059);
+  ctx.bezierCurveTo(-.018,.047,-.031,.056,-.040,.066);
+  ctx.quadraticCurveTo(-.061,.086,-.081,.089);
+  ctx.quadraticCurveTo(-.077,.099,-.063,.097);ctx.lineTo(-.067,.103);
+  ctx.quadraticCurveTo(-.052,.108,-.043,.099);ctx.lineTo(-.045,.106);
+  ctx.quadraticCurveTo(-.032,.108,-.024,.096);ctx.lineTo(-.024,.101);
+  ctx.quadraticCurveTo(-.010,.096,.004,.078);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.beginPath();ctx.moveTo(.014,.055);
+  ctx.bezierCurveTo(.027,.046,.036,.054,.053,.067);
+  ctx.quadraticCurveTo(.078,.086,.126,.095);
+  ctx.quadraticCurveTo(.119,.104,.098,.102);ctx.lineTo(.102,.109);
+  ctx.quadraticCurveTo(.087,.112,.074,.104);ctx.lineTo(.077,.112);
+  ctx.quadraticCurveTo(.060,.113,.051,.103);ctx.lineTo(.051,.109);
+  ctx.quadraticCurveTo(.028,.102,.009,.083);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.strokeStyle='#754210';ctx.lineWidth=.003;
+  ctx.beginPath();
+  for(const [x,y,cx,cy,ex,ey] of [[-.037,.069,-.049,.087,-.067,.092],[-.028,.071,-.042,.090,-.052,.095],[-.019,.073,-.030,.089,-.039,.095],[.040,.071,.067,.090,.101,.098],[.033,.075,.055,.094,.081,.103],[.025,.079,.042,.096,.065,.104]]){ctx.moveTo(x,y);ctx.quadraticCurveTo(cx,cy,ex,ey);}
+  ctx.stroke();
+  ctx.fillStyle=gold;ctx.strokeStyle='#603718';ctx.lineWidth=.004;
+  ctx.beginPath();ctx.moveTo(-.015,.097);
+  ctx.quadraticCurveTo(-.019,.078,-.011,.066);
+  ctx.quadraticCurveTo(.006,.052,.008,.045);
+  ctx.quadraticCurveTo(.006,.029,.017,.021);
+  ctx.quadraticCurveTo(.031,.010,.050,.020);
+  ctx.quadraticCurveTo(.057,.024,.055,.029);
+  ctx.quadraticCurveTo(.067,.033,.062,.042);ctx.lineTo(.054,.034);
+  ctx.lineTo(.041,.035);ctx.quadraticCurveTo(.025,.036,.026,.050);
+  ctx.quadraticCurveTo(.035,.058,.027,.077);ctx.quadraticCurveTo(.019,.095,.007,.108);
+  ctx.lineTo(-.007,.119);ctx.lineTo(-.021,.115);ctx.closePath();ctx.fill();ctx.stroke();
+  ctx.fillStyle='#332011';ctx.beginPath();ctx.arc(.044,.025,.0032,0,Math.PI*2);ctx.fill();
+  ctx.strokeStyle='#82460f';ctx.lineWidth=.006;
+  ctx.beginPath();ctx.moveTo(-.008,.104);ctx.lineTo(-.009,.120);ctx.quadraticCurveTo(-.027,.126,-.018,.137);
+  ctx.moveTo(.010,.099);ctx.lineTo(.011,.120);ctx.quadraticCurveTo(.024,.125,.020,.135);ctx.stroke();
   ctx.restore();
 }
 

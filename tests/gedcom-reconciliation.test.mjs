@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import { parseGedcomFamilies } from '../src/gedcom-family-parser.js';
+import { parseGedcomFamilies, savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { approvedMerges, approvedFamilyMerges, reconcileGedcom } from '../src/gedcom-reconciliation.js';
 import { loadFamily } from '../src/data.js';
 import { resolveTreePersonLink } from '../src/browser-tree-view.js';
@@ -81,6 +81,15 @@ assertSameSet(people, new Set(effective.individuals.keys()), 'app people differ 
 // the app. A historical record still marked potentially living is excluded.
 const publicIds = new Set(tree.people.filter(p => !p.privateRelative).map(p => p.id));
 const personById = new Map(tree.people.map(p => [p.id, p]));
+const pierreSoldier = personById.get('I40538615493');
+assert.equal(pierreSoldier.militaryRole, 'Soldier');
+assert.ok(publicIds.has(pierreSoldier.id) && !pierreSoldier.living);
+assert.deepEqual(effective.individuals.get(pierreSoldier.id).fams, parsed.individuals.get(pierreSoldier.id).fams);
+assert.ok(effective.individuals.get(pierreSoldier.id).rawLines.includes('1 TITL (Soldat de Desgrais)'));
+const pierreServiceRecord = savedRecordsForIndividual(effective.individuals.get(pierreSoldier.id), effective.sources)
+  .find(record => record.title.includes('Pierre Généreux and Françoise Dessureau'));
+assert.match(pierreServiceRecord.url, /#page=14$/);
+assert.match(pierreServiceRecord.detail, /figure 4/);
 for (const {remove} of approvedMerges) {
   const keep = canonicalId(remove);
   assert(!people.has(remove), 'retired bookmark ID must not come back as a second tree record');

@@ -207,3 +207,41 @@
 @media(max-width: 860px) {
   .line-focus-status { bottom: 84px; }
 }
+
+
+/* Keep the badge key below the navigation even when the viewport is short. */
+#atlasRail {
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #9a7548 transparent;
+}
+#atlasRail > button, .tree-badge-legend { flex: 0 0 auto; }
+.tree-badge-legend {
+  color: #ecd8b1;
+  border-top: 1px solid #9b7a4e80;
+  padding: 7px 0 0;
+  text-align: center;
+}
+.tree-badge-legend h2 {
+  margin: 0 0 5px;
+  color: #e4c590;
+  font: 600 10px/1.2 Georgia, serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.tree-badge-legend ul {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.tree-badge-legend li {
+  display: grid;
+  justify-items: center;
+  gap: 0;
+  min-width: 0;
+  font: 10px/1.1 Georgia, serif;
+}
+.tree-badge-legend svg { display: block; width: 23px; height: 19px; }

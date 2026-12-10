@@ -95,8 +95,9 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const pixel = (x,y) => Array.from(serviceImage.slice((Math.round(y)*size+Math.round(x))*4,(Math.round(y)*size+Math.round(x))*4+4));
       const [fr,fg,fb,fa] = pixel(size*.24,size*.096);
       const scarlet = fa>230 && fr>120 && fr>1.75*fg && fr>1.65*fb;
-      const [pr,pg,pb,pa] = pixel(size*.09,size*.30);
-      const brass = pa>230 && pr>170 && pg>105 && pb<pg;
+      const [pr,pg,pb,pa] = pixel(size*.09,size*.54);
+      const baselineRimBlue = baseline[(Math.round(size*.54)*size+Math.round(size*.09))*4+2];
+      const brass = pa>230 && pr>170 && pg>105 && pb<pg && pb>baselineRimBlue+15;
       const bounds = Object.fromEntries(Object.entries({
         noble, crown, mitre, standard, ship, feather, fille,
         nobleCombination:{...noble, ...mitre, ...standard, ...ship, ...feather, ...fille},
@@ -119,7 +120,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       return { bounds, scarlet, brass, warmWood };
     });
     const { noble, crown, mitre, standard, ship, feather } = badges.bounds;
-    assert(badges.scarlet && badges.brass, 'The bright scarlet cloth and yellow brass shaft render');
+    assert(badges.scarlet && badges.brass, 'The scarlet cloth and yellow brass shaft render visibly in front of the frame');
     assert(standard.x0>0 && standard.x1>standard.size*.36 && standard.x1<standard.size*.52 && standard.y0<standard.size*.05,
       'The eagle fits in the existing plaque and the banner stays beside the arrow lane');
     assert(standard.y1>=standard.plate-6 && standard.y1<standard.plate+standard.size*.035,

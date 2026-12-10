@@ -54,13 +54,14 @@ export function plaqueTexture(person, size = 520) {
   const ctx = canvas.getContext('2d');
   const noble = Boolean(person.nobleTitle && !person.royalTitle);
   ctx.save();
-  if (person.militaryRole) drawMilitaryStandard(ctx, size, artwork);
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
   // This also keeps the heraldic badges in color.
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   drawPortrait(ctx, canvas.width, artwork.portrait, person, metal);
   ctx.restore();
+  // Keep the corner standard visible over the outer rim, before the nameplate.
+  if (person.militaryRole) drawMilitaryStandard(ctx, size, artwork);
   // Mount the fleur along the lower-left rim and tuck its stem under the plate.
   if (noble) drawNobleFleur(ctx, size, artwork);
   if (person.atlanticSettlement) drawSettlementShip(ctx, size, artwork, noble);
@@ -143,8 +144,8 @@ function drawClergyMitre(ctx,w,{cx,cy,ry},crowned) {
   ctx.restore();
 }
 
-// The finial, cloth and pole are below the portrait artwork in the paint
-// order. Keep the centerline (the ancestor-control lane) free at the top.
+// The finial, cloth and pole sit in front of the rim; the nameplate paints
+// last. Keep the centerline (the ancestor-control lane) free at the top.
 function drawMilitaryStandard(ctx, w, {barTop}) {
   ctx.save();
   ctx.scale(w,w);

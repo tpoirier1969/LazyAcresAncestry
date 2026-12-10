@@ -28,12 +28,13 @@ export function privatePhotoSource(url) {
   } catch { return null; }
 }
 
-export async function listPrivatePhotos(config, session, id, { signal, request = fetch } = {}) {
+export async function listPrivatePhotos(config, session, id, { signal, request = fetch, offset = 0 } = {}) {
   const opts = requestOptions(config, session, signal);
-  if (!opts || typeof id !== 'string' || !VALID_ID.test(id)) return [];
+  if (!opts || id !== null && (typeof id !== 'string' || !VALID_ID.test(id))) return [];
   const url = new URL('/rest/v1/lazy_acres_ancestry_private_photos', config.supabaseUrl);
-  url.searchParams.set('select', 'photo_key,sha256,title,credit,source_url,identification,provenance,rights_basis,rights_evidence,original_path,thumbnail_path');
-  url.searchParams.set('person_ids', 'cs.{'+id+'}');
+  url.searchParams.set('select', 'photo_key,sha256,title,credit,source_url,identification,provenance,rights_basis,rights_evidence,original_path,thumbnail_path,capture_date_text,location_text,description,original_filename');
+  if(id!==null) url.searchParams.set('person_ids', 'cs.{'+id+'}');
+  if(offset) url.searchParams.set('offset', String(offset));
   url.searchParams.set('order', 'created_at.desc,photo_key.asc');
   url.searchParams.set('limit', '200');
   const response = await request(url, opts);
@@ -81,6 +82,7 @@ export function createPrivatePhotoViewer(config, session, host = window) {
   }
   host.addEventListener('pagehide', clear);
   host.addEventListener('focus', () => { if (!session.valid()) clear(); });
+  host.addEventListener('storage', () => { if (!session.valid()) clear(); });
   const el = (tag, value) => {
     const node = doc.createElement(tag);
     if (value !== undefined) node.textContent = value;
@@ -97,7 +99,7 @@ export function createPrivatePhotoViewer(config, session, host = window) {
     urls.add(url);
     return url;
   }
-  async function open(person) {
+  async function open(person = null, offset = 0) {
     clear();
     if (!session.valid() || !session.activate()) return;
     const ctl = new AbortController();
@@ -117,9 +119,15 @@ export function createPrivatePhotoViewer(config, session, host = window) {
     doc.body.append(scope);
     scope.showModal();
     try {
-      const images = await listPrivatePhotos(config, session, person.id, {signal});
+      const images = await listPrivatePhotos(config, session, person?.id ?? null, {signal,offset});
       if (!valid()) return;
-      status.textContent = images.length ? '' : 'No private photos are available for this person.';
+      status.textContent = images.length ? '' : person?'No private photos are available for this person.':'No private photos are available.';
+      if(offset || images.length===200){
+        const nav=el('nav');
+        if(offset)nav.append(button('Previous photos',()=>void open(person,offset-200)));
+        if(images.length===200)nav.append(button('More photos',()=>void open(person,offset+200)));
+        scope.insertBefore(nav,grid);
+      }
       const previews = new Map();
       if (typeof host.IntersectionObserver === 'function') observer = new host.IntersectionObserver(entries => {
         for (const entry of entries) if (entry.isIntersecting) {
@@ -132,7 +140,7 @@ export function createPrivatePhotoViewer(config, session, host = window) {
         const figure = el('figure');
         const caption = el('figcaption', p.title);
         const metadata = [
-          ['Credit',p.credit],['Identification',p.identification],['Provenance',p.provenance],['Rights',p.rights_evidence],
+          ['Date',p.capture_date_text],['Location',p.location_text],['Description',p.description],['Original file',p.original_filename],['Credit',p.credit],['Identification',p.identification],['Provenance',p.provenance],['Rights',p.rights_evidence],
         ];
         for (const [label,value] of metadata) if (typeof value === 'string' && value) caption.append(el('p',label + ': ' + value));
         const link = privatePhotoSource(p.source_url);
@@ -180,6 +188,6 @@ export function createPrivatePhotoViewer(config, session, host = window) {
       if (valid()) status.textContent = 'Private photos could not be loaded. Please try again.';
     }
   }
-  return {open};
+  return {open,close:clear};
 }
 

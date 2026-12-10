@@ -51,7 +51,7 @@ assert.deepEqual(await listPrivatePhotos(C,approved,person,{request:never}),[]);
 assert.equal(PRIVATE_FAMILY_NOTICE,'Information about living family members is private. Sign in with an authorized account to view their details.');
 assert.equal(PRIVATE_FAMILY_SIGN_IN,'photos.html#login');
 const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
-assert.match(app,/if \(privateFamilyAccess\) privatePhotoViewer = createPrivatePhotoViewer/);
+assert.match(app,/if \(privateFamilyAccess\) \{\s*privatePhotoViewer = createPrivatePhotoViewer/);
 assert.match(app,/requestedPerson && !privateFamilyAccess/);
 assert.match(app,/signIn\.href = PRIVATE_FAMILY_SIGN_IN/);
 const archive=readFileSync(new URL('../src/photo-archive.js',import.meta.url),'utf8');

@@ -5,6 +5,7 @@ import { historicalPortraitCrop, withIndigenousDescent } from './historical-dist
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
 import { TREE_BADGES, applyManualBadges, createManualBadgeStore, hasTreeBadge } from './manual-badges.js';
 import { openManualBadgeEditor } from './manual-badge-editor.js';
+import { canUploadPrivatePhoto, showPrivatePhotoUpload } from './private-photo-upload.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
 import { compactDateLabel, extractAlternateNames, extractSavedRecords } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
@@ -67,7 +68,7 @@ const PEOPLE_INDEX_BATCH = 50;
 let alphabeticalPeople = [];
 let portraitPeople = [];
 let privateFamilyAccess = false;
-let privatePhotoViewer;
+let privatePhotoViewer, privatePhotoUploader;
 let manualBadgeStore;
 let peopleIndexPage = 0;
 const peopleIndexRelationshipCache = new Map();
@@ -95,7 +96,15 @@ async function boot() {
   ]);
   family = combinedFamily;
   privateFamilyAccess = family.privateFamilyAccess === true;
-  if (privateFamilyAccess) privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
+  if (privateFamilyAccess) {
+    privatePhotoViewer = createPrivatePhotoViewer(config, privateSession);
+    if (await canUploadPrivatePhoto(config, privateSession)) {
+      privatePhotoUploader = person => showPrivatePhotoUpload({
+        config,session:privateSession,people:family.people,person,
+        onSaved:()=>void privatePhotoViewer?.open(person)
+      });
+    }
+  }
   if (privateFamilyAccess) family = withIndigenousDescent(family);
   // Badge permissions come from the archive editor allowlist, not the
   // availability or validity of the separate protected-relative dataset.
@@ -130,6 +139,7 @@ async function boot() {
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
+  window.lazyAcresHasUnsavedChanges=()=>Boolean(document.querySelector('dialog.private-photo-upload[open]'));
   startVersionChecker(APP_VERSION);
   if (target) selectPerson(target.id, { zoomToPerson: true });
   else if (savedView) {
@@ -381,6 +391,7 @@ function showPerson(person) {
     </div>
     <div class="panel-actions">
       ${privateFamilyAccess ? '<button type="button" id="privateGalleryBtn">Private photos</button>' : ''}
+      ${privatePhotoUploader ? '<button type="button" id="privateUploadBtn">Add private photo</button>' : ''}
       ${manualBadgeStore ? '<button type="button" id="personBadgesBtn">Edit badges</button>' : ''}
       ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
@@ -404,6 +415,7 @@ function showPerson(person) {
   openPanel();
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
   document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
+  document.getElementById('privateUploadBtn')?.addEventListener('click', () => privatePhotoUploader?.(person));
   const badgeButton = document.getElementById('personBadgesBtn');
   badgeButton?.addEventListener('click', async () => {
     if (!manualBadgeStore.loaded) {

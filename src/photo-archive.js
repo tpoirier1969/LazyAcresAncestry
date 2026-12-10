@@ -1,3 +1,6 @@
+import { canUploadPrivatePhoto, showPrivatePhotoUpload } from './private-photo-upload.js';
+import { createPrivatePhotoViewer } from './private-photos.js';
+import { fetchPrivateFamily, readArchiveSession } from './private-family.js';
 import { archivePreviewDigest } from './preview-region.js';
 const APP_VERSION = new URL(import.meta.url).searchParams.get('appv') || (await import('./version.js?releaseCheck='+Date.now())).APP_VERSION;
 import { locationPresentation, archivePath, historicalClues, ageDateSuggestion, lifespanLabel, lifespanDateIntersection, gedcomYear } from './photo-metadata.js';
@@ -8,15 +11,44 @@ const base=config.supabaseUrl,key=config.supabasePublishableKey,prefix=config.ta
 $('version').textContent='v'+APP_VERSION;
 let session=null,editor=false,records=[],shown=[],page=0,current=null;
 let draftRegion=null,draftRegionDigest=null,markMode=false,activeStage=null,treePromise=null,treePeople=[],treePersonIndex=new Map(),noteRows=[],annotationIndex=new Map(),personQuery=new URLSearchParams(location.search).get('person');
+let privateCollectionViewer=null;
+function currentPrivatePhotoSession(){
+  const token=session?.access_token;
+  const valid=()=>Boolean(token&&session?.access_token===token&&session.expires_at>Date.now()/1000&&readArchiveSession()?.access_token===token);
+  return {token,valid,activate:valid};
+}
+async function syncPrivatePhotoActions(){
+  const resolver=currentPrivatePhotoSession();
+  $('privateCollection').hidden=!editor||!resolver.valid();
+  $('addPrivateCollection').hidden=true;
+  if(editor&&resolver.valid()&&await canUploadPrivatePhoto(config,resolver)&&resolver.valid()) $('addPrivateCollection').hidden=false;
+}
+function openPrivatePhotoCollection(){
+  const resolver=currentPrivatePhotoSession();
+  if(!editor||!resolver.valid())return;
+  privateCollectionViewer?.close();
+  privateCollectionViewer=createPrivatePhotoViewer(config,resolver);
+  void privateCollectionViewer.open();
+}
+$('privateCollection').onclick=openPrivatePhotoCollection;
+$('addPrivateCollection').onclick=async()=>{
+  const resolver=currentPrivatePhotoSession();
+  if(!editor||!resolver.valid())return;
+  const [known,restricted]=await Promise.all([loadTreePeople(),fetchPrivateFamily(config,resolver)]);
+  if(!resolver.valid())return;
+  const merged=new Map(known.map(p=>[p.id,p]));
+  for(const person of restricted?.people||[]) if(!merged.has(person.id))merged.set(person.id,person);
+  showPrivatePhotoUpload({config,session:resolver,people:[...merged.values()],onSaved:openPrivatePhotoCollection});
+};
 const pageSize=48,storageKey='lazy-acres-ancestry-archive-session';
 function element(tag,text){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;return e;}
 async function api(path,{method='GET',body,auth=true,retry=true}={}){if(auth&&session?.refresh_token&&session.expires_at&&session.expires_at<Date.now()/1000+60)await refreshSession();const headers={apikey:key,'Content-Type':'application/json'};if(auth&&session?.access_token)headers.Authorization='Bearer '+session.access_token;const r=await fetch(base+path,{method,headers,body:body===undefined?undefined:JSON.stringify(body)});const t=await r.text();let data;try{data=JSON.parse(t)}catch{data=t}if(r.status===401&&auth&&retry&&session?.refresh_token&&await refreshSession())return api(path,{method,body,auth,retry:false});if(!r.ok){const e=Error(data?.msg||data?.message||data?.error_description||data?.error||'Request failed: '+r.status);e.status=r.status;throw e;}return data;}
 function saveSession(s){session=s;localStorage.setItem(storageKey,JSON.stringify(s));sessionStorage.removeItem(storageKey);}
-function clearSession(){resetPreviewCache();session=null;localStorage.removeItem(storageKey);sessionStorage.removeItem(storageKey);}
+function clearSession(){resetPreviewCache();privateCollectionViewer?.close();document.querySelector('dialog.private-photo-upload')?.close();$('privateCollection').hidden=true;$('addPrivateCollection').hidden=true;session=null;localStorage.removeItem(storageKey);sessionStorage.removeItem(storageKey);}
 let refreshPromise=null;
 async function refreshSession(){if(!session?.refresh_token)return false;if(!refreshPromise){refreshPromise=(async()=>{try{const s=await api('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:{refresh_token:session.refresh_token},auth:false});saveSession(s);return true;}catch(e){if(e.status===400||e.status===401||e.status===403)clearSession();return false;}})().finally(()=>{refreshPromise=null;});}return refreshPromise;}
 async function restore(){const hash=new URLSearchParams(location.hash.slice(1));if(hash.has('access_token')){saveSession({access_token:hash.get('access_token'),refresh_token:hash.get('refresh_token'),expires_at:Math.floor(Date.now()/1000)+Number(hash.get('expires_in')||3600)});history.replaceState(null,'',location.pathname+location.search);}else{try{const saved=localStorage.getItem(storageKey)||sessionStorage.getItem(storageKey);session=JSON.parse(saved||'null');if(session)saveSession(session);}catch{clearSession();}}if(session?.refresh_token&&(!session.expires_at||session.expires_at<Date.now()/1000+120))await refreshSession();}
-async function load(){resetPreviewCache();editor=false;records=[];annotationIndex.clear();page=0;$('status').textContent='Loading photographs…';try{const n=await api('/rest/v1/rpc/'+prefix+'archive_count',{method:'POST',body:{},auth:false});$('count').textContent=Number(n).toLocaleString()+' catalogued photographs';if(session){const me=await api('/rest/v1/'+prefix+'archive_editors?select=user_id');editor=me.length>0;$('authStatus').textContent=editor?'Researcher access enabled.':'Signed in without research privileges.';}const fetchPage=offset=>editor?api('/rest/v1/'+prefix+'photos?select=id,title,year_from,year_to,date_status,source_catalog_id,thumbnail_path,audit_source,inscription&order=source_catalog_id&limit=200&offset='+offset):api('/rest/v1/rpc/'+prefix+'public_gallery',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});
+async function load(){resetPreviewCache();editor=false;records=[];annotationIndex.clear();page=0;$('status').textContent='Loading photographs…';try{const n=await api('/rest/v1/rpc/'+prefix+'archive_count',{method:'POST',body:{},auth:false});$('count').textContent=Number(n).toLocaleString()+' catalogued photographs';if(session){const me=await api('/rest/v1/'+prefix+'archive_editors?select=user_id');editor=me.length>0;$('authStatus').textContent=editor?'Researcher access enabled.':'Signed in without research privileges.';}void syncPrivatePhotoActions();const fetchPage=offset=>editor?api('/rest/v1/'+prefix+'photos?select=id,title,year_from,year_to,date_status,source_catalog_id,thumbnail_path,audit_source,inscription&order=source_catalog_id&limit=200&offset='+offset):api('/rest/v1/rpc/'+prefix+'public_gallery',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});
 const appendPage=batch=>{for(const r of batch){if(!editor)annotationIndex.set(r.id,r.note_index||[]);records.push(r);}};
 for(let offset=0;;offset+=600){const offsets=[offset,offset+200,offset+400].filter(o=>o<Number(n)||o===offset);const batches=await Promise.all(offsets.map(fetchPage));let done=false;for(const batch of batches){appendPage(batch);if(batch.length<200){done=true;break;}}if(done||offset+offsets.length*200>=Number(n))break;} $('signout').hidden=!session;$('login').hidden=Boolean(session);$('status').textContent=editor?'Research records loaded. Available thumbnails are displayed first.':records.length?'Public collection':'No photographs are available.';if(editor)await loadAnnotationIndex();await Promise.all([loadLightroomRegions(),loadLightroomLinks()]);effectiveFieldCache.clear();buildPeopleIndex();buildKeywordIndex();populateFilters();filter();scheduleTreePrefetch();await loadAccessPanel();}catch(e){$('status').textContent='Unable to load archive: '+e.message;}}
 function name(r){return r.title||r.caption||'Historical photograph';}
@@ -421,7 +453,7 @@ function openProposal(r){const f={...fields(r),Collection:photoCollection(fields
 for(const [label,k,suggest] of editableFields){const l=element('label',label),before=k?String(f[k]||''):label==='Inscription'?String(inscriptionFor(r)):'';const t=label==='Collection'?element('select'):element('textarea');if(label==='Collection'){for(const [id,name] of photoCollections)if(id!=='all')t.add(new Option(name,id));}else{t.rows=2;t.maxLength=3000;}t.value=before;if(!editor&&k&&!Object.hasOwn(f,k))t.placeholder='Current value not available to viewers';l.append(t);if(suggest&&present(f[suggest])){const tip=element('span','Research suggestion: '+f[suggest]);tip.className='proposalSuggestion';l.append(tip);const use=element('button','Use suggestion');use.type='button';use.onclick=()=>{t.value=label==='Keywords'?[before,String(f[suggest])].filter(Boolean).join('; '):String(f[suggest]);};l.append(use);}inputs.push({label,k,before,t});form.append(l);}
 const note=element('textarea');note.rows=3;note.maxLength=3000;const nl=element('label','Reason / evidence');nl.append(note);form.append(nl);mountAgeDating(r,inputs,note,form);const submit=element('button','Submit for review');submit.type='submit';const status=element('p');status.setAttribute('role','status');form.append(submit,status);form.onsubmit=async e=>{e.preventDefault();if(!session)return;const groups=proposalGroups(inputs.map(x=>({...x,after:x.t.value})));if(!groups.length){status.textContent='No changed fields.';return;}submit.disabled=true;try{const u=await api('/auth/v1/user');await api('/rest/v1/'+prefix+'photo_annotations',{method:'POST',body:groups.map(changes=>({photo_id:r.id,author_id:u.id,annotation_type:'general',note:note.value.trim()||'Proposed metadata changes',proposed_changes:{fields:changes},status:editor?'proposed':'needs_review'}))});proposalDialog.close();if(current===r)await loadNotes(r);}catch(e){status.textContent=e.message;}finally{submit.disabled=false;}};proposalDialog.showModal();}
 
-window.lazyAcresHasUnsavedChanges=()=>hasUnsavedContribution()||Boolean($('proposalDialog')?.open);
+window.lazyAcresHasUnsavedChanges=()=>hasUnsavedContribution()||Boolean($('proposalDialog')?.open)||Boolean(document.querySelector('dialog.private-photo-upload[open]'));
 function openLoginFromLink() {
   if (location.hash === '#login' && !session) $('login').open = true;
 }

@@ -42,4 +42,5 @@ jobs:
           export PGLITE_MODULE="$RUNNER_TEMP/protected-family-rls/node_modules/@electric-sql/pglite"
           node tests/private-family-rls.pg.cjs
           node tests/private-photos-rls.pg.cjs
+          node tests/private-photo-upload-rls.pg.cjs
           node tests/manual-badges-rls.pg.mjs

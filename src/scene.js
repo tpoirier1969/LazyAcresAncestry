@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactCrossedParentHouseholds } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -366,6 +366,18 @@ export class GlobeScene extends CoreGlobeScene {
         }
         ordered = compactSingleChildConnections(ordered, familyGroups, relationships, assess, this.viewTargetId,
           [this.focusedId, ancestorAnchorId, siblingAnchorId], 24);
+      }
+      if (reflow && people.length > 80 && people.length <= 140) {
+        const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
+        const routePlan = points => {
+          const routes = planFamilyRoutes(familyGroups, id => {
+            const point = points.get(id);
+            return point ? this.surfaceXY(tangentPoint(point.x,point.y,this.radius)) : null;
+          }, ancestorArrowIds, [...this.visibleIds]);
+          return {routes,routing:renderedRouteLayoutScore(routes)};
+        };
+        ordered = compactCrossedParentHouseholds(ordered, relationships, this.fullRelationships,
+          routePlan, this.viewTargetId, [this.focusedId, ancestorAnchorId, siblingAnchorId, ...explicit]);
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);

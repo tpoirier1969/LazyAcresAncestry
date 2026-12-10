@@ -1299,6 +1299,177 @@ export function compactSingleChildConnections(input, groups, relationships, asse
   return best;
 }
 
+// Correct an inverted pair of unrelated parent households before drawing
+// their rails. Both couples stay intact, and a local slide can use adjacent
+// empty space without dragging the younger generation across a spouse.
+export function compactCrossedParentHouseholds(input, relationships, reference, routePlan, targetId, anchors) {
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  const epsilon = 1e-6;
+  const pinned = new Set([targetId, ...anchors]);
+  const spouses = buildSpouseAdjacency(relationships);
+  const rows = new Map(), unitById = new Map();
+  for (const [id, p] of input) {
+    const key = rowKey(p.y);
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(id);
+  }
+  const unitsByRow = new Map();
+  for (const [row, ids] of rows) {
+    const units = [];
+    const known = new Set(ids);
+    for (const id of ids) {
+      if (unitById.has(id)) continue;
+      const unit = [id];
+      unitById.set(id, unit);
+      for (const member of unit) for (const spouse of spouses.get(member) || []) {
+        if (!known.has(spouse) || unitById.has(spouse)) continue;
+        unit.push(spouse);
+        unitById.set(spouse, unit);
+      }
+      units.push(unit);
+    }
+    unitsByRow.set(row, units);
+  }
+
+  // Preserve every established same-row sibling order, including when
+  // the shared parent itself is folded away. Internal spouse offsets never move.
+  const children = new Map();
+  for (const {type, from, to} of reference) {
+    if (type !== 'parent' || !input.has(to)) continue;
+    if (!children.has(from)) children.set(from, new Set());
+    children.get(from).add(to);
+  }
+  const siblingOrder = [...children.values()].flatMap(set => {
+    const siblings = [...set];
+    return siblings.flatMap((a, i) => siblings.slice(i + 1).filter(b =>
+      rowKey(input.get(a).y) === rowKey(input.get(b).y)).map(b => [a, b]));
+  });
+  const bounds = (points, unit) => {
+    const xs = unit.map(id => points.get(id).x);
+    return {left:Math.min(...xs), right:Math.max(...xs)};
+  };
+  const left = (points, unit) => bounds(points, unit).left;
+  const shift = (points, unit, dx) => {
+    for (const id of unit) points.set(id, {...points.get(id), x:points.get(id).x + dx});
+  };
+  const x = (points, id) => points.get(id).x;
+  const baseline = routePlan(input);
+  const routeById = new Map(baseline.routes.map(r => [r.familyId, r]));
+  const crossings = r => Object.values(r.crossings).flat().length;
+  const width = r => r.maxX - r.minX;
+  const summary = routes => ({
+    crossings: routes.reduce((sum, r) => sum + crossings(r), 0),
+    width: routes.reduce((sum, r) => sum + width(r), 0),
+    longest: Math.max(0, ...routes.map(width)),
+  });
+  const old = summary(baseline.routes), corridor = ancestryCorridorPenalties(input, relationships, targetId);
+  const getSingles = (points, routes) => routes.flatMap(r => {
+    const unit = unitById.get(r.parents[0]);
+    if (r.children.length !== 1 || !unit || unit.length > 4
+      || !r.parents.every(id => unit.includes(id)) || unit.some(id => pinned.has(id))) return [];
+    const topRow = rowKey(points.get(unit[0]).y), child = r.children[0].id;
+    if (points.get(child).y >= points.get(unit[0]).y - epsilon) return [];
+    return [{r, unit, child, topRow, childRow:rowKey(points.get(child).y)}];
+  });
+  const inversionsFor = (points, routes, isRelevant) => {
+    const singles = getSingles(points, routes), inversions = [];
+    for (const a of singles) for (const b of singles) {
+      if (a.topRow !== b.topRow || a.childRow !== b.childRow || a.unit === b.unit
+        || left(points,a.unit) >= left(points,b.unit) || x(points,a.child) <= x(points,b.child)
+        || !isRelevant(a.r,b.r)) continue;
+      const units = unitsByRow.get(a.topRow).slice().sort((u,v) => left(points,u) - left(points,v));
+      if (units.indexOf(b.unit) - units.indexOf(a.unit) !== 1
+        || left(points,b.unit) - bounds(points,a.unit).right < gap - epsilon) continue;
+      inversions.push({a,b});
+    }
+    return inversions.sort((a,b) => width(b.a.r) + width(b.b.r) - width(a.a.r) - width(a.b.r));
+  };
+  const exchange = (points, a, b) => {
+    const trial = new Map(points);
+    shift(trial,b.unit,left(points,a.unit) - left(points,b.unit));
+    shift(trial,a.unit,bounds(points,b.unit).right - bounds(points,a.unit).right);
+    return trial;
+  };
+  const slide = (points, {unit, topRow}, ideal) => {
+    if (Math.abs(ideal) < .1) return points;
+    const ordered = unitsByRow.get(topRow).slice().sort((u,v) => left(points,u) - left(points,v));
+    const i = ordered.indexOf(unit), dir = Math.sign(ideal);
+    const neighbor = ordered[i + dir], next = ordered[i + 2 * dir];
+    const outward = u => dir > 0 ? bounds(points,u).right : -bounds(points,u).left;
+    const inward = u => dir > 0 ? bounds(points,u).left : -bounds(points,u).right;
+    // At most one unpinned adjacent block may slide into spare room.
+    const moveNeighbor = neighbor && !neighbor.some(id => pinned.has(id));
+    const free = neighbor ? Math.max(0,inward(neighbor) - gap - outward(unit)) : Math.abs(ideal);
+    const extra = moveNeighbor ? Math.max(0, Math.min(2 * gap,
+      next ? inward(next) - gap - outward(neighbor) : 2 * gap)) : 0;
+    const distance = Math.min(Math.abs(ideal), free + extra);
+    if (distance < .1) return points;
+    const trial = new Map(points);
+    shift(trial,unit,dir * distance);
+    if (distance > free + epsilon) shift(trial,neighbor,dir * (distance - free));
+    return trial;
+  };
+  const drift = (points, {r,child}) =>
+    x(points,child) - average(r.parents.map(id => x(points,id)));
+  const respectsOrder = trial => !siblingOrder.some(([u,v]) =>
+    (x(input,u) - x(input,v)) * (x(trial,u) - x(trial,v)) < -epsilon)
+    && !ancestryCorridorPenalties(trial, relationships, targetId)
+      .some((penalty,i) => penalty > corridor[i] + epsilon);
+  const inversions = inversionsFor(input,baseline.routes,(a,b) => crossings(a) + crossings(b) > 0);
+  let result = input, best = old, bestRouting = baseline.routing, spent = 0;
+  const maxGrowth = 1.5 * gap;
+  const measure = trial => {
+    if (spent >= 24 || !respectsOrder(trial)) return null;
+    spent++;
+    return routePlan(trial);
+  };
+  const crossesMore = r => crossings(r) > crossings(routeById.get(r.familyId));
+  const grows = r => width(r) - width(routeById.get(r.familyId));
+  const accept = (trial, plan) => {
+    const {routes,routing} = plan, score = summary(routes);
+    if (score.crossings >= old.crossings || score.width >= old.width - .1
+      || score.longest > old.longest + epsilon || routing > baseline.routing + epsilon
+      || routes.some(r => crossesMore(r) || r.clearanceCost > routeById.get(r.familyId).clearanceCost + epsilon
+        || grows(r) > maxGrowth + epsilon)) return false;
+    if (score.crossings < best.crossings || (score.crossings === best.crossings
+      && score.width < best.width - epsilon && routing <= bestRouting + epsilon)) {
+      result = trial; best = score; bestRouting = routing;
+    }
+    return true;
+  };
+  for (const {a,b} of inversions.slice(0,6)) {
+    const swapped = exchange(input,a,b);
+    for (const trial of [
+      slide(swapped,b,drift(swapped,b)*1.05), slide(swapped,a,drift(swapped,a)*.75), swapped,
+      slide(swapped,a,drift(swapped,a)), slide(swapped,b,drift(swapped,b)),
+    ]) {
+      const plan = measure(trial);
+      if (!plan || accept(trial,plan)) continue;
+      if (!plan.routes.some(crossesMore) || summary(plan.routes).crossings > old.crossings) continue;
+      // If the exchange transfers a crossing to the row above, resolve
+      // that adjacent inversion as part of the same candidate, not as
+      // a second visible move. A final bounded slide can balance the length
+      // across the next two rails instead of extending just one of them.
+      const [upper] = inversionsFor(trial,plan.routes,(u,v) =>
+        (crossesMore(u) || crossesMore(v))
+        && [u,v].some(r => r.children.some(c => a.unit.includes(c.id) || b.unit.includes(c.id))));
+      if (!upper) continue;
+      const paired = exchange(trial,upper.a,upper.b), pairedPlan = measure(paired);
+      if (!pairedPlan || accept(paired,pairedPlan) || pairedPlan.routes.some(crossesMore)) continue;
+      const expanded = getSingles(paired,pairedPlan.routes)
+        .filter(r => grows(r.r) > maxGrowth + epsilon).sort((u,v) => grows(v.r) - grows(u.r))[0];
+      if (!expanded) continue;
+      const original = routeById.get(expanded.r.familyId);
+      const before = original.children.find(c => c.id === expanded.child)?.point.x;
+      if (before === undefined) continue;
+      const balanced = slide(paired,expanded,(x(paired,expanded.child) - before) / 2);
+      const balancedPlan = measure(balanced);
+      if (balancedPlan) accept(balanced,balancedPlan);
+    }
+  }
+  return result;
+}
+
 // Try adjacent whole-household exchanges and spouse orientation reversals
 // against the actual routed lines. Shared-parent half-sibling families
 // cannot be evaluated accurately by a simple parent-child inversion count.

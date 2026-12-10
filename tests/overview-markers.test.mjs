@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { GlobeScene } from '../src/scene-core.js';
+import { GlobeScene, plaqueDisplay } from '../src/scene-core.js';
 
 const arcs = [];
 const ctx = {
@@ -69,3 +69,11 @@ scene.hitAreas = [];
 scene.drawPlaque({ person:{id:'compact',name:'Ray Lincoln'}, unit, projected }, {...camera,focal:16000});
 assert.match(paintedNames[0], /^Ray(?: L\.)?$/);
 assert.equal(scene.personAt(195,400)?.compactLabel,paintedNames[0]);
+
+const frameOf = (width,height=12) => ({xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}});
+assert.equal(plaqueDisplay(frameOf(62,42),16).mode,'portrait','keep the portrait transition');
+assert.equal(plaqueDisplay(frameOf(61,42),16).mode,'name');
+assert.equal(plaqueDisplay(frameOf(20),16).mode,'name','keep compact name at the old dot scale');
+assert.equal(plaqueDisplay(frameOf(18),16).mode,'name');
+assert.equal(plaqueDisplay(frameOf(17.99),16).mode,'dot','keep a dot at true overview scale');
+assert.equal(plaqueDisplay(frameOf(25,7.99),16).mode,'dot','flattened edge plaques remain dots');

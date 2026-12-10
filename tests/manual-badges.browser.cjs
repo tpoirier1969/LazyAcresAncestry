@@ -36,9 +36,29 @@ async function run() {
       });
       await page.goto(app+'?person='+id+'&verify='+Date.now());
       const panel=page.locator('#personPanel'); await panel.getByRole('heading',{name:/Francois Dessureau/i}).waitFor({timeout:25000});
-      assert.equal(await page.locator('#appVersion').textContent(),'v0.4.402');
+      assert.equal(await page.locator('#appVersion').textContent(),'v0.4.403');
       assert.equal(await panel.getByRole('button',{name:'Edit badges'}).count(),role==='editor'?1:0);
       if(role==='editor'){
+        const geometry = await panel.evaluate(el=>{
+          const root=el.getBoundingClientRect();
+          return {
+            overflow:el.scrollWidth-el.clientWidth,
+            everyActionFits:[...el.querySelectorAll('.panel-actions button')].every(btn=>{
+              const r=btn.getBoundingClientRect();
+              return r.left>=root.left && r.right<=root.right;
+            }),
+          };
+        });
+        assert.ok(geometry.overflow<=1 && geometry.everyActionFits,'profile actions fit without sideways travel');
+        const recordButton = panel.getByRole('button',{name:/Saved records/});
+        if (await recordButton.isVisible()) {
+          await recordButton.click();
+          const records = page.getByRole('dialog',{name:/Saved records for/});
+          await records.getByRole('link',{name:'Open record'}).first().waitFor();
+          await records.getByRole('button',{name:'Close records'}).click();
+          await records.waitFor({state:'hidden'});
+          assert.equal(await recordButton.evaluate(el=>document.activeElement===el),true);
+        }
         const edit=()=>panel.getByRole('button',{name:'Edit badges'}).click();
         await edit();
         const dialog=page.getByRole('dialog',{name:/edit badges/i});

@@ -391,13 +391,12 @@ function showPerson(person) {
       ${person.manualBadgeKinds?.length ? `<div><dt>Added by an editor</dt><dd>${person.manualBadgeKinds.map(kind=>escapeHtml(TREE_BADGES[kind])).join(', ')}${person.manualBadgeNote ? `<br>${escapeHtml(person.manualBadgeNote)}` : ''}</dd></div>` : ''}
       ${person.manualFeatherFrom && !person.indigenousIdentity && !person.manualBadgeKinds?.includes('indigenous') ? `<div><dt>Manually marked Indigenous descent</dt><dd>Through ${escapeHtml(person.manualFeatherFrom.name)}. Not a claim of self-identification or a verified ancestry percentage.</dd></div>` : ''}
       ${person.filleDuRoi ? `<div><dt>Fille du roi</dt><dd>Arrived in New France in ${person.filleDuRoi.arrivalYear}<br><a href="${escapeHtml(person.filleDuRoi.source)}" target="_blank" rel="noopener noreferrer">Société d’histoire des Filles du Roy, entry ${person.filleDuRoi.rosterEntry}</a></dd></div>` : ''}
-      <div><dt>Relationship</dt><dd>${escapeHtml(relationship)}</dd></div>
       <div><dt>GEDCOM ID</dt><dd>${escapeHtml(person.id)}</dd></div>
     </dl>
-    ${renderGedcomDetails(person)}
+    <button type="button" class="compact-records-button text-action" id="personRecordsBtn">Saved records (${extractSavedRecords(person.rawGedcom).length})</button>
+    <div class="inline-person-records">${renderGedcomDetails(person)}</div>
     ${person.note ? `<p class="data-note"><strong>Data-quality note:</strong> ${escapeHtml(person.note)}</p>` : ''}
-    <section class="relationship-finder"><h3>Find relationship</h3><input type="search" id="relationSearch" placeholder="Search another person…" autocomplete="off"><div id="relationMatches"></div><div id="relationResult" role="status"></div></section>
-    <p class="panel-note">Click another person to bring them to the center of the visible map. <strong>Return to ${escapeHtml(homePerson?.name || 'home')}</strong> restores the home view.</p>`;
+    <section class="relationship-finder"><h3>Find relationship</h3><input type="search" id="relationSearch" placeholder="Search another person…" autocomplete="off"><div id="relationMatches"></div><div id="relationResult" role="status"></div></section>`;
   openPanel();
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
   document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
@@ -415,6 +414,8 @@ function showPerson(person) {
     },
   }));
   document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
+  const recordsButton = details.querySelector('#personRecordsBtn');
+  recordsButton?.addEventListener('click', () => showPersonRecords(person, recordsButton));
   document.getElementById('personPlacesBtn')?.addEventListener('click', () => void showPlaces({ personId: person.id }));
   document.getElementById('profilePhotoBtn')?.addEventListener('click', () => showGallery(person));
   wireRelationshipFinder(person);
@@ -510,6 +511,20 @@ function renderGedcomDetails(person) {
     ${recordMarkup}
     ${aliases}
   </section>`;
+}
+
+function showPersonRecords(person, opener) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'person-records-dialog';
+  dialog.setAttribute('aria-label', `Saved records for ${person.name}`);
+  dialog.innerHTML = `<button type="button" class="text-action">Close records</button>${renderGedcomDetails(person)}`;
+  dialog.querySelector('button').onclick = () => dialog.close();
+  dialog.addEventListener('close', () => {
+    dialog.remove();
+    if (opener.isConnected) opener.focus();
+  }, {once:true});
+  document.body.append(dialog);
+  dialog.showModal();
 }
 
 function showGallery(person) {

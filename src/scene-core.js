@@ -36,11 +36,12 @@ const RELATIONSHIP_PLAN_DEFER_THRESHOLD = 700;
 
 // The middle distance needs readable names more than miniature portraits.
 // Use the same classification in the renderer and the full-line camera fit.
-function plaqueDisplay(frame, gap) {
+export function plaqueDisplay(frame, gap) {
   const width = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
   const height = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
   const middleDistance = gap > DEFAULT_GAP * 1.25;
-  const mode = width < (middleDistance ? 24 : 20) || height < 8 ? 'dot'
+  // Keep the portrait threshold, but retain names at 25% smaller scale.
+  const mode = width < (middleDistance ? 18 : 20) || height < 8 ? 'dot'
     : middleDistance && width < 62 ? 'name' : 'portrait';
   return {mode,width,height};
 }

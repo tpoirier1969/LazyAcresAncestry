@@ -70,7 +70,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     assert.ok(result.red.gold > 10 && result.blue.gold > 10,
       'the gilded crown must retain its gold coloring on a speculative plaque');
     const badges = await page.evaluate(async () => {
-      const { plaqueArtworkGeometry, plaqueTexture } = await import('/src/plaque.js');
+      const { plaqueArtworkGeometry, plaqueTexture, plaqueTexturePadding } = await import('/src/plaque.js');
       const size = 520;
       const geometry = plaqueArtworkGeometry(size);
       const sampleHeight = geometry.height + Math.ceil(size*.45);
@@ -85,8 +85,12 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       const ship = { atlanticSettlement:true };
       const fille = { filleDuRoi:{arrivalYear:1670,rosterEntry:472} };
       const feather = { indigenousIdentity:{kind:'self-identified'} };
-      const read = flags => plaqueTexture({...person, ...flags}, size).getContext('2d')
-        .getImageData(0, 0, size, sampleHeight).data;
+      const read = flags => {
+        const subject = {...person, ...flags};
+        const padding = plaqueTexturePadding(subject, size);
+        return plaqueTexture(subject, size).getContext('2d')
+          .getImageData(padding.left, padding.top, size, sampleHeight).data;
+      };
       const baseline = read({});
       const eagleReady = new Promise((resolve, reject) => {
         const timer = setTimeout(() => reject(new Error('Bundled eagle did not decode')), 5000);
@@ -96,6 +100,15 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
       await eagleReady;
       const serviceImage = read(standard);
       const sculptedEagle = serviceImage.some((value, i) => i < size*size*.13*4 && value !== uncachedService[i]);
+      const serviceSubject = {...person, ...standard};
+      const padding = plaqueTexturePadding(serviceSubject, size);
+      const serviceCanvas = plaqueTexture(serviceSubject, size);
+      const fullCtx = serviceCanvas.getContext('2d');
+      const hasInk = data => data.some((value,i)=>i%4===3 && value>10);
+      const fullEagleFits = hasInk(fullCtx.getImageData(0,1,serviceCanvas.width,padding.top-1).data)
+        && !hasInk(fullCtx.getImageData(0,0,serviceCanvas.width,1).data)
+        && !hasInk(fullCtx.getImageData(0,0,1,serviceCanvas.height).data);
+
 
       const shipImage = read(ship);
       const hullAt = (Math.round(geometry.barTop-size*.029)*size+Math.round(size*.195))*4;
@@ -126,12 +139,18 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
         }
         return [key,{x0,x1,y0,y1,face,text,size,plate:geometry.barTop,plateBottom:geometry.barTop+geometry.baseHeight*.31,height:flags.indigenousIdentity?sampleHeight:geometry.height}];
       }));
-      return { bounds, scarlet, brass, warmWood, sculptedEagle };
+      let scarletRight = 0;
+      for (let y=0;y<size*.25;y++) for(let x=0;x<size;x++) {
+        const i=(y*size+x)*4;
+        if(serviceImage[i] > 125 && serviceImage[i] > 2*serviceImage[i+1] && serviceImage[i] > 1.8*serviceImage[i+2] && serviceImage[i+3]>235) scarletRight=Math.max(scarletRight,x);
+      }
+      return { bounds, scarlet, scarletRight, brass, warmWood, sculptedEagle, fullEagleFits };
     });
     const { noble, crown, mitre, standard, ship, feather } = badges.bounds;
     assert(badges.sculptedEagle, 'The bundled sculpted finial appears after decode');
+    assert(badges.fullEagleFits, 'The enlarged eagle uses the transparent bleed without clipping');
     assert(badges.scarlet && badges.brass, 'The scarlet cloth and yellow brass shaft render visibly in front of the frame');
-    assert(standard.x0>0 && standard.x1>standard.size*.36 && standard.x1<standard.size*.56 && standard.y0<standard.size*.05,
+    assert(badges.scarletRight>standard.size*.53 && badges.scarletRight<standard.size*.66 && standard.y0===0,
       'The eagle fits in the existing plaque and the banner stays beside the arrow lane');
     assert(standard.y1>=standard.plate-6 && standard.y1<standard.plate+standard.size*.035,
       'The pole reaches the nameplate corner without running into lettering');
@@ -148,7 +167,7 @@ const { chromium } = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
     const fille = badges.bounds.fille;
     assert(fille.x1-fille.x0 > fille.size*.22 && fille.y1-fille.y0 > fille.size*.17, 'the chest badge is readable');
     for (const [badge, part] of Object.entries(badges.bounds)) {
-      assert(part.x0>0 && part.y0>0 && part.x1<part.size-1 && part.y1<part.height-1,
+      assert((badge==='standard' || part.x0>0 && part.y0>0) && part.x1<part.size-1 && part.y1<part.height-1,
         badge+' artwork must not be clipped');
       assert.equal(part.face, 0, badge+' does not cover the center of the face');
       assert.equal(part.text, 0, badge+' does not cover names or dates');

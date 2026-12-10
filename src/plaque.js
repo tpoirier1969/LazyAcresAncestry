@@ -22,6 +22,12 @@ export function plaqueArtworkGeometry(w) {
     portrait:{cx:w/2,cy:originalCenterY+topPadding,rx,ry}};
 }
 
+// Give the larger finial transparent bleed around the fixed plaque anchor.
+export function plaqueTexturePadding(person, size) {
+  const bleed = person.militaryRole ? Math.ceil(size * .045) : 0;
+  return { left: bleed, top: bleed };
+}
+
 export function plaqueTexture(person, size = 520) {
   const metal = plaqueMetalForSex(person.sex);
   const key = [
@@ -46,19 +52,21 @@ export function plaqueTexture(person, size = 520) {
   if (CACHE.has(key)) return CACHE.get(key);
 
   const canvas = document.createElement('canvas');
-  canvas.width = size;
+  const padding = plaqueTexturePadding(person, size);
+  canvas.width = size + padding.left;
   const artwork = plaqueArtworkGeometry(size);
   // A pendant needs transparent texture below the normal plaque. The
   // projection still uses the standard artwork geometry and anchor.
-  canvas.height = artwork.height + (person.indigenousIdentity ? Math.ceil(size * .45) : 0);
+  canvas.height = padding.top + artwork.height + (person.indigenousIdentity ? Math.ceil(size * .45) : 0);
   const ctx = canvas.getContext('2d');
+  ctx.translate(padding.left, padding.top);
   const noble = Boolean(person.nobleTitle && !person.royalTitle);
   ctx.save();
   ctx.save();
   // Dim the portrait and nameplate themselves, never their compositing alpha.
   // This also keeps the heraldic badges in color.
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
-  drawPortrait(ctx, canvas.width, artwork.portrait, person, metal);
+  drawPortrait(ctx, size, artwork.portrait, person, metal);
   ctx.restore();
   // Keep the corner standard visible over the outer rim, before the nameplate.
   if (person.militaryRole) drawMilitaryStandard(ctx, size, artwork);
@@ -68,8 +76,8 @@ export function plaqueTexture(person, size = 520) {
   ctx.save();
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   ctx.translate(0, artwork.topPadding);
-  drawWoodPlaque(ctx, canvas.width, artwork.baseHeight, metal);
-  drawText(ctx, canvas.width, artwork.baseHeight, person, metal);
+  drawWoodPlaque(ctx, size, artwork.baseHeight, metal);
+  drawText(ctx, size, artwork.baseHeight, person, metal);
   ctx.restore();
   if (person.royalTitle) drawRoyalCrown(ctx, size, artwork.portrait);
   if (person.clergyRole) drawClergyMitre(ctx, size, artwork.portrait, Boolean(person.royalTitle));
@@ -160,6 +168,7 @@ function drawMilitaryStandard(ctx, w, {barTop}) {
   red.addColorStop(.68,'#cf1827'); red.addColorStop(1,'#ae1423');
   // Grow only the cloth. The staff, corner mount and ancestor control stay put.
   ctx.save();ctx.translate(0,-.069);ctx.scale(1.10,1.09);
+  ctx.translate(.007,.154);ctx.scale(1.25,1.25);ctx.translate(-.007,-.154);
   ctx.shadowColor='#4c2022'; ctx.shadowBlur=w*.009; ctx.shadowOffsetY=w*.006;
   ctx.beginPath(); ctx.moveTo(.007,.154);
   ctx.bezierCurveTo(.123,.101,.205,.130,.269,.133);
@@ -177,10 +186,14 @@ function drawMilitaryStandard(ctx, w, {barTop}) {
   ctx.moveTo(.019,.202);ctx.bezierCurveTo(.096,.187,.130,.170,.194,.177);
   ctx.bezierCurveTo(.268,.192,.325,.202,.393,.177);ctx.stroke();
   ctx.restore();
+  ctx.save();ctx.transform(1.50,0,0,1,.00025,0);
   ctx.fillStyle=gold;ctx.strokeStyle='#5c3716';ctx.lineWidth=.005;
   ctx.beginPath();ctx.roundRect(-.017,.139,.033,barTop/w-.134,.008);ctx.fill();ctx.stroke();
   ctx.beginPath();ctx.ellipse(0,.140,.023,.018,0,0,Math.PI*2);ctx.fill();ctx.stroke();
   ctx.beginPath();ctx.roundRect(-.024,barTop/w-.010,.048,.016,.008);ctx.fill();ctx.stroke();
+  ctx.restore();
+  // Scale around the talons, preserving contact with the pole cap.
+  ctx.translate(0,.132);ctx.scale(1.25,1.25);ctx.translate(0,-.132);
 
   // Render the sculpted aquila at the same pole cap. The bundled image is
   // lazy-loaded through the ordinary plaque cache and redraw path.

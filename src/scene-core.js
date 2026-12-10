@@ -10,7 +10,7 @@ import {
   yawPitchToFront,
 } from './geometry.js';
 import { cameraBehavior, TREE_CAMERA_GAP } from './camera-behavior.js';
-import { plaqueTexture, plaqueArtworkGeometry } from './plaque.js';
+import { plaqueTexture, plaqueArtworkGeometry, plaqueTexturePadding } from './plaque.js';
 import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaque-projection.js';
 import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
@@ -1242,9 +1242,10 @@ export class GlobeScene {
     }
     const textureSize = apparentWidth < 30 ? 260 : 520;
     const tex = plaqueTexture(person, textureSize);
-    const artwork = plaqueArtworkGeometry(tex.width);
+    const artwork = plaqueArtworkGeometry(textureSize);
+    const padding = plaqueTexturePadding(person, textureSize);
     const expandedFrame = extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding);
-    const placement = rigidPlaquePlacement(expandedFrame, tex.width, artwork.height);
+    const placement = rigidPlaquePlacement(expandedFrame, textureSize, artwork.height);
     if (!placement) return;
     const ctx = this.ctx;
     ctx.save();
@@ -1263,7 +1264,7 @@ export class GlobeScene {
     );
     if (highlighted) {
       // Follow the enlarged oval and unchanged nameplate, in artwork pixels.
-      const w = tex.width;
+      const w = textureSize;
       const h = artwork.height;
       const {cx,cy,rx,ry} = artwork.portrait;
       const py = cy - h/2;
@@ -1296,14 +1297,14 @@ export class GlobeScene {
       ctx.stroke();
     }
     // Optional pendant pixels extend down from the same plaque anchor.
-    ctx.drawImage(tex, -tex.width / 2, -artwork.height / 2);
+    ctx.drawImage(tex, -textureSize / 2 - padding.left, -artwork.height / 2 - padding.top);
     ctx.restore();
     this.hitAreas.push({
       id: person.id,
       x: placement.center.x,
       y: placement.center.y,
       r: Math.max(13, Math.max(placement.width, placement.height) * 0.56),
-      placement, width:tex.width, height:artwork.height, artHeight:tex.height, small:apparentWidth<26,
+      placement, width:textureSize, height:artwork.height, artHeight:tex.height-padding.top, small:apparentWidth<26,
       z: projected.z,
     });
   }

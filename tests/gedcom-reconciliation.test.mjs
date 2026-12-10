@@ -185,6 +185,24 @@ assert.equal(lorraine.death.date, '28 MAR 2011');
 assert.equal(george.death.date, '22 OCT 2007');
 assert.equal(lorraineMarriage.marriage.date, '19 JUL 1952');
 assert.deepEqual(lorraineMarriage.children, []);
+// Donna's Gentner collateral household: two deceased profiles and documented Navy service.
+const gerald = effective.individuals.get('I_LAA_GERALD_JEROME_OMARA_1941');
+const lawrence = effective.individuals.get('I_LAA_LAWRENCE_OMARA_RITA');
+const rita = effective.individuals.get('I_LAA_RITA_OMARA_GENTNER');
+const omaraHousehold = families.get('F_LAA_LAWRENCE_OMARA_RITA_GENTNER');
+assert.deepEqual(gerald.famc.map(link => link.familyId), [omaraHousehold.id]);
+assert.deepEqual(lawrence.fams, [omaraHousehold.id]);
+assert.ok(rita.fams.includes(omaraHousehold.id));
+assert.ok(rita.famc.some(link => link.familyId === 'F_LAA_AUGUST_GENTNER_CAROLINE_HUNSINGER'));
+assert.deepEqual(omaraHousehold.children, [gerald.id]);
+assert.equal(omaraHousehold.husb, lawrence.id);
+assert.equal(omaraHousehold.wife, rita.id);
+assert.ok(!omaraHousehold.marriage?.date);
+assert.equal(gerald.birth.date, '4 JAN 1941');
+assert.equal(gerald.death.date, '17 OCT 2020');
+assert.equal(tree.people.find(person => person.id === gerald.id)?.militaryRole, 'U.S. Navy, Petty Officer Second Class');
+assert.ok(savedRecordsForIndividual(gerald, effective.sources).some(record => record.url.includes('serenitycovington.com')));
+assert.ok(savedRecordsForIndividual(gerald, effective.sources).some(record => record.url.includes('page=614')));
 console.log('GEDCOM_RECONCILIATION ' + JSON.stringify({
   rawPeople: rawPeople.size,
   treePeople: people.size,

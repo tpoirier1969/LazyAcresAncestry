@@ -81,6 +81,17 @@ assertSameSet(people, new Set(effective.individuals.keys()), 'app people differ 
 // the app. A historical record still marked potentially living is excluded.
 const publicIds = new Set(tree.people.filter(p => !p.privateRelative).map(p => p.id));
 const personById = new Map(tree.people.map(p => [p.id, p]));
+const georgeCostello = effective.individuals.get('I_LAA_GEORGE_COSTELLO_SPOUSE_LORRAINE');
+const lorraineCostello = effective.individuals.get('I_LAA_LORRAINE_THERESA_GENTNER_1931');
+assert.ok(georgeCostello.rawLines.includes('2 DATE 7 FEB 1929'));
+assert.ok(georgeCostello.rawLines.includes('2 DATE 22 OCT 2007'));
+assert.ok(!georgeCostello.rawLines.includes('2 DATE 21 OCT 2001'), 'exclude the other George');
+for (const [person, id] of [[georgeCostello, '21016740'], [lorraineCostello, '21016741']]) {
+  assert.deepEqual(person.fams, ['F_LAA_GEORGE_COSTELLO_LORRAINE_GENTNER']);
+  assert.ok(person.rawLines.includes('1 BURI'));
+  assert.ok(person.rawLines.includes('2 PLAC Resurrection Cemetery, Clinton Township, Macomb, Michigan, USA'));
+  assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.includes(id)));
+}
 const cussonHousehold = effective.families.get('F774');
 const originalCussonHousehold = parsed.families.get('F774');
 assert.deepEqual([cussonHousehold.husb, cussonHousehold.wife, cussonHousehold.children, cussonHousehold.marriage], [originalCussonHousehold.husb, originalCussonHousehold.wife, originalCussonHousehold.children, originalCussonHousehold.marriage]);
@@ -171,7 +182,7 @@ assert.deepEqual(lorraine.fams, [lorraineMarriage.id]);
 assert.deepEqual(george.fams, [lorraineMarriage.id]);
 assert.equal(lorraine.birth.date, '30 JUL 1931');
 assert.equal(lorraine.death.date, '28 MAR 2011');
-assert.equal(george.death.date, '2007');
+assert.equal(george.death.date, '22 OCT 2007');
 assert.equal(lorraineMarriage.marriage.date, '19 JUL 1952');
 assert.deepEqual(lorraineMarriage.children, []);
 console.log('GEDCOM_RECONCILIATION ' + JSON.stringify({

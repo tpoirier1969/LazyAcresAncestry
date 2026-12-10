@@ -20,7 +20,9 @@
 
 ## Rolling checkpoint — 2026-12-10 UTC
 
-**Current verified release:** v0.4.387, app commit `980ad68ab9c44d81cf768766ee6d9fa4a5a9da27`. Quick search, People index and hover keep wording such as “Before 1905”; ranges preserve both years, and hover says no death is recorded rather than assuming “Living.” Rosa’s live search result, People row, full profile and hover were checked. The full profile keeps its original GEDCOM wording; century filtering, family data and the archive are unchanged. All 71 local deterministic suites passed, Pages 48513112649 succeeded, the four changed runtime assets matched exactly, and hosted Validate 48513114782 was still running at verification. Reverse the app commit to restore the former labels. Continue with sourced relatives and portraits rather than adjusting other labels without a reproduced problem.
+**Current verified release:** v0.4.388, app commit `6249e02f8314e464fc166eff7c5d81d2ecee2117`. Original 1910 Ruth census added dated residences and occupations for two existing Gentner brothers: Sebastian, farmer, and David, odd-jobs laborer. Their exact links (ED 25, sheets 1B and 3A) were checked on both live profiles. No birth, death, family, photo or archival change. Workbook row 977 logs the evidence and reversal. All 71 local suites passed; both hosted runtime files matched exactly; Pages 48518915205 passed; hosted Validate 48518917201 was still running at verification. Next: check the cited Sebastian birth register locator and resolve conflicting David age/birthplace before changing either birth. The other 1910 Ruth households are research only.
+
+**Previous verified release:** v0.4.387 kept qualifiers in search, People and hover (including “Before 1905”) and no longer labeled missing death dates “Living.” All 71 local suites and hosted Validate 48513114782 passed.
 
 **Previous verified release:** v0.4.386 added the original 1904 Foote plat book link on five new Gentner profiles (PDF p. 94). All 71 local suites, Pages 48508315978 and Validate 48508318186 passed; no family links changed.
 

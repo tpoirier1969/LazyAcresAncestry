@@ -5,7 +5,7 @@ const image=Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR
 const hash=createHash('sha256').update(image).digest('hex'),path=hash+'/original.png';
 const payload={people:[{id,name,sex:'U'}],families:[{id:'F2166',children:[{id,pedigree:'birth'}]}]};
 (async()=>{
-const browser=await chromium.launch({executablePath:'/tmp/chromium',args:['--no-sandbox','--disable-webgl']});let row,pending,writes=0;
+const browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE,args:['--no-sandbox','--disable-webgl']});let row,pending,writes=0;
 try{
  for(const [role,width] of [['admin',390],['editor',1280],['anonymous',390]]){
   const ctx=await browser.newContext({viewport:{width,height:800},hasTouch:width===390});

@@ -9,7 +9,7 @@ const admin='00000000-0000-0000-0000-000000000011', editor='00000000-0000-0000-0
    create schema auth; create schema storage; grant usage on schema auth,storage to anon,authenticated;
    create function auth.jwt() returns jsonb language sql stable as 'select nullif(current_setting(''request.jwt.claims'',true),'''')::jsonb';
    create function auth.uid() returns uuid language sql stable as 'select (auth.jwt()->>''sub'')::uuid';
-   create table public.${pre}archive_editors(user_id uuid primary key); 
+   create table public.${pre}archive_editors(user_id uuid primary key);
    create table public.${pre}archive_admins(user_id uuid primary key);
    create table public.${pre}photo_files(sha256 text);
    grant select on public.${pre}archive_editors to authenticated;

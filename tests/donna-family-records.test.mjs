@@ -738,7 +738,7 @@ for (const [id, date, job, scan] of [
   assert.ok(lines.includes('1 RESI\n2 DATE ' + date + '\n2 PLAC Ruth, Sherman Township, Huron, Michigan, USA'));
   assert.ok(lines.includes('1 OCCU ' + job + '\n2 DATE ' + date));
   assert.deepEqual(person.famc.map(link => link.familyId), ['F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH']);
-  assert.deepEqual(person.fams, []);
+  assert.deepEqual(person.fams, scan === 100 ? ['F_LAA_SEBASTIAN_GENTNER_LOUISE'] : []);
   assert.match(lines, scan === 100 ? /Line 53: household head/ : /Line 44: David is the single son/);
 }
 assert.equal(effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876').birth.date, 'MAR 1876');
@@ -907,3 +907,24 @@ assert.ok(effective.sources.has(macombResolutionId));
 assert.match(orrinFamily.rawLines.join('\n'), /S_LAA_MARY_ROSE_GENTNER_NOTICE_1999/);
 assert.doesNotMatch(orrinFamily.rawLines.join('\n'), /^1 MARR/m);
 assert(effective.sources.has('S_LAA_MARY_ROSE_GENTNER_NOTICE_1999'));
+
+// Original Ruth household and distinct namesakes; don't infer the wedding or death day.
+const ruthSebastian = effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876');
+const ruthLouise = effective.individuals.get('I_LAA_LOUISE_GENTNER_WIFE_OF_SEBASTIAN');
+const ruthGladys = effective.individuals.get('I_LAA_GLADYS_GENTNER_DAUGHTER_OF_SEBASTIAN');
+const ruthGuy = effective.individuals.get('I_LAA_GUY_GENTNER_1910');
+const ruthHousehold = effective.families.get('F_LAA_SEBASTIAN_GENTNER_LOUISE');
+assert.equal(ruthSebastian.birth.date, 'MAR 1876');
+assert.equal(primaryFamilyOfOrigin(ruthSebastian), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
+assert.deepEqual([ruthHousehold.husb, ruthHousehold.wife, ...ruthHousehold.children],
+  [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id]);
+for (const p of [ruthSebastian, ruthLouise]) assert(p.fams.includes(ruthHousehold.id));
+for (const p of [ruthGladys, ruthGuy]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
+assert.equal(ruthLouise.death.date, 'BEF 17 APR 1940');
+assert.equal(ruthGladys.death.date, 'MAY 1985');
+assert.equal(ruthGuy.death.date, '1910');
+assert.match(ruthGuy.rawLines.join('\n'), /1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery/);
+assert(!ruthHousehold.marriage?.date);
+assert.match(ruthSebastian.rawLines.join('\n'), /S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER/);
+assert(effective.sources.has('S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER'));
+assert(effective.sources.has('S_LAA_GENTNER_COLLATERAL_GLADYS_LABEAU'));

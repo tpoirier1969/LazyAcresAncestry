@@ -1235,6 +1235,70 @@ export function layoutExpandedBranches(positions, people, relationships, radius,
   return result;
 }
 
+// Once routing and branch order are settled, use empty space to shorten
+// unnecessary detours. Only translate an intact parent household in its
+// own row: the focal card, sibling order, spacing and row pitch stay put.
+export function compactSingleChildConnections(input, groups, relationships, assess, targetId, anchors = [], budget = 24) {
+  const pinned = new Set([targetId, ...anchors]);
+  const spouses = buildSpouseAdjacency(relationships);
+  const rows = new Map();
+  for (const [id, point] of input) {
+    const key = rowKey(point.y);
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(id);
+  }
+  const attempts = groups.flatMap(group => {
+    const parents = new Set(group.parents);
+    if (!parents.size || group.children.length !== 1 || [...parents].some(id => pinned.has(id)
+      || !input.has(id) || [...(spouses.get(id) || [])].some(mate => !parents.has(mate) && input.has(mate)))) return [];
+    const child = input.get(group.children[0]);
+    const start = input.get(group.parents[0]);
+    const row = rowKey(start.y);
+    if (!child || child.y >= start.y - .02
+      || group.parents.some(id => rowKey(input.get(id).y) !== row)) return [];
+    const startSpan = Math.abs(child.x - average(group.parents.map(id => input.get(id).x)));
+    return [{ group, parents, row, startSpan }];
+  }).sort((a, b) => b.startSpan - a.startSpan);
+
+  const eps = 1e-6;
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  let best = input;
+  let score, corridor, spent = 0;
+  for (const { group, parents, row } of attempts) {
+    if (spent >= budget) break;
+    const xs = group.parents.map(id => best.get(id).x);
+    const left = Math.min(...xs), right = Math.max(...xs);
+    const prev = rows.get(row).filter(id => !parents.has(id)).map(id => best.get(id).x);
+    if (prev.some(x => x >= left - eps && x <= right + eps)) continue;
+    const lower = Math.min(0, Math.max(-Infinity, ...prev.filter(x => x < left)) + gap - left);
+    const upper = Math.max(0, Math.min(Infinity, ...prev.filter(x => x > right)) - gap - right);
+    const shift = clamp(best.get(group.children[0]).x - average(xs), lower, upper);
+    // Avoid moving a whole card for a sub-pixel-looking adjustment.
+    if (Math.abs(shift) < .10) continue;
+    score ||= assess(best);
+    corridor ||= ancestryCorridorPenalties(best, relationships, targetId);
+    for (const ratio of [1, .5, .25]) {
+      if (spent >= budget || Math.abs(shift * ratio) < .10) break;
+      const trial = new Map(best);
+      for (const id of parents) {
+        const point = trial.get(id);
+        trial.set(id, { ...point, x: point.x + shift * ratio });
+      }
+      const nextCorridor = ancestryCorridorPenalties(trial, relationships, targetId);
+      if (nextCorridor.some((value, i) => value > corridor[i] + eps)) continue;
+      spent++;
+      const option = assess(trial);
+      if (option.crossings > score.crossings || option.routing > score.routing + eps
+        || option.longest > score.longest + eps || option.horizontal >= score.horizontal - eps) continue;
+      best = trial;
+      score = option;
+      corridor = nextCorridor;
+      break;
+    }
+  }
+  return best;
+}
+
 // Try adjacent whole-household exchanges and spouse orientation reversals
 // against the actual routed lines. Shared-parent half-sibling families
 // cannot be evaluated accurately by a simple parent-child inversion count.

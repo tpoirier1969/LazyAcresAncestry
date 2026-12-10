@@ -1,7 +1,7 @@
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -332,7 +332,9 @@ export class GlobeScene extends CoreGlobeScene {
           const crossings = routes.reduce((sum, route) => (
             sum + Object.values(route.crossings).reduce((count, intersections) => count + intersections.length, 0)
           ), 0);
-          return {crossings, routing: renderedRouteLayoutScore(routes)};
+          const spans = routes.map(route => route.maxX - route.minX);
+          return {crossings, routing: renderedRouteLayoutScore(routes),
+            horizontal: spans.reduce((sum, span) => sum + span, 0), longest: Math.max(0, ...spans)};
         };
         const score = points => {
           const {crossings, routing} = assess(points);
@@ -362,6 +364,8 @@ export class GlobeScene extends CoreGlobeScene {
             }
           }
         }
+        ordered = compactSingleChildConnections(ordered, familyGroups, relationships, assess, this.viewTargetId,
+          [this.focusedId, ancestorAnchorId, siblingAnchorId], 24);
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);

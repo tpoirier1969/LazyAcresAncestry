@@ -2044,7 +2044,14 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
   assert.ok(rawPerson.includes('1 BAPM\n2 DATE '+year+'\n2 PLAC Wysin'));
   assert.ok(rawPerson.includes('ADP/W1726, image '+image+', entry '+entry+';'));
   assert.match(rawPerson,/2 SOUR @S_LAA_PTG_WYSIN_DYSARZ_SIBLINGS_ADP_W1726@/);
-  assert.doesNotMatch(rawPerson,/^1 (BIRT|DEAT|FAMS)\b/m);
+  assert.doesNotMatch(rawPerson,/^1 (BIRT|FAMS)\b/m);
+  if (id === 'I_LAA_MATHILDE_DYSARZ_WYSIN_1875') {
+   assert.match(rawPerson,/1 NAME Matilda \/Wyzlic\//);
+   assert.match(rawPerson,/1 DEAT\n2 DATE 27 APR 1938\n2 PLAC Dearborn, Wayne, Michigan, USA/);
+   assert.match(rawPerson,/1 BURI\n2 PLAC Mount Olivet Cemetery/);
+   assert.match(rawPerson,/Frances Azak/);
+   assert.match(block(effective,'S_LAA_MICHIGAN_MATILDA_WYZLIC_DEATH_1938'),/982 1711; local register 107/);
+  } else assert.doesNotMatch(rawPerson,/^1 (DEAT|BURI)\b/m);
  }
  assert.match(block(effective,origin),/1 MARR\n2 DATE 1852\n2 PLAC Wysin/);
  assert.match(block(effective,carl),/1 DEAT\n2 DATE BEF 31 MAY 1919/);

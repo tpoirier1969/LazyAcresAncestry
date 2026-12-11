@@ -2086,6 +2086,12 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
    assert.doesNotMatch(block(effective,emelia),/^1 (BIRT|FAMC)\b/m);
    assert.match(rawPerson,/1 RESI\n2 DATE 6 MAY 1943\n2 PLAC 4124 Clippert Street, Detroit/);
    assert.match(rawPerson,/1 OCCU Self-employed real estate operator/);
+   assert.match(rawPerson,/1 OCCU Insurance sales/);
+   assert.match(rawPerson,/1 OCCU Blacksmith\n2 SOUR @S_LAA_PGSNYS_DYSARZ_CLIPPERT_MEMOIR@/);
+   assert.match(rawPerson,/2 TYPE Funeral service\n2 DATE 1943\n2 PLAC St\. Francis Church/);
+   assert.match(block(effective,emelia),/1 RESI\n2 PLAC 4124 Clippert Street/);
+   assert.match(block(effective,emelia),/2 TYPE Funeral service\n2 DATE 1948\n2 PLAC St\. Francis Church/);
+   assert.match(block(effective,'S_LAA_PGSNYS_DYSARZ_CLIPPERT_MEMOIR'),/Searchers, issue 59.*labeled portrait.*SearchersIssue59_Spring2012\.pdf/s);
    assert.match(rawPerson,/1 DEAT\n2 DATE 6 MAY 1943\n2 PLAC Detroit, Wayne, Michigan, USA/);
    assert.match(rawPerson,/1 BURI\n2 DATE 11 MAY 1943\n2 PLAC Mount Elliott Cemetery/);
    assert.match(block(effective,'S_LAA_MI_CERT_JOHANN_DYSARZ_1943'),/State file 307017.*bcd745ed/s);

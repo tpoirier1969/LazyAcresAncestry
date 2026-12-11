@@ -2328,3 +2328,17 @@ for(const [id, role] of [
  }
  assert(after.sources.get(source).url.endsWith('/s01_031a.jpg'));
 }
+
+// Contemporary records extend Teofil’s biography without guessing his face or an election result.
+{
+ const teofil=after.individuals.get('I_LAA_TEOFIL_DYSARZ_18880903');
+ const raw=teofil.rawLines.join('\n');
+ assert.equal(primaryFamilyOfOrigin(teofil),'F_LAA_JOSEPH_DYSARZ_ANTONINA_MALEWSKA');
+ assert.equal(teofil.birth.date,'3 SEP 1888');
+ assert.equal(teofil.death.date,'1973');
+ assert.match(raw,/1 OCCU Physician and municipal health officer\n2 DATE BET 1924 AND 1926/);
+ assert.match(raw,/2 TYPE Candidate for mayor\n2 DATE FEB 1930/);
+ assert.doesNotMatch(raw,/^1 (OBJE|MILI|FAMS)\b/m);
+ const sources=savedRecordsForIndividual(teofil,after.sources);
+ assert(sources.some(record=>record.url?.includes('michmemories.org/records/michigan-cities-hamtramck')));
+}

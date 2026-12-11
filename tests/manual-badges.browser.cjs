@@ -12,7 +12,7 @@ async function run() {
       ? {proxy:{server:new URL(process.env.HTTPS_PROXY).origin}} : {}),
   });
   try {
-    for (const [role, width] of [['editor',1100],['editor-expired',390],['unapproved',390],['anonymous',1100]]) {
+    for (const [role, width] of [['editor',1100],['editor-expired',390],['unapproved',390],['anonymous',900]]) {
       const editor = role.startsWith('editor');
       const context = await browser.newContext({viewport:{width,height:760},isMobile:width===390,hasTouch:width===390,ignoreHTTPSErrors:true,reducedMotion:'reduce'});
       if(role!=='anonymous')await context.addInitScript(role=>{
@@ -26,6 +26,11 @@ async function run() {
         if(u.origin===origin)return route.continue();
         if(req.method()==='OPTIONS')return route.fulfill({status:204,headers});
         if(u.pathname==='/auth/v1/token'){
+          if (u.searchParams.get('grant_type') === 'password') {
+            assert.equal(role,'anonymous');
+            assert.deepEqual(req.postDataJSON(),{email:'editor@example.invalid',password:'fixture-password'});
+            return route.fulfill({headers,json:{access_token:'fixture-editor',expires_at:Date.now()/1000+3600}});
+          }
           assert.equal(role,'editor-expired');
           refreshes++;
           return route.fulfill({headers,json:{access_token:'fixture-editor',refresh_token:'rotated',expires_at:Date.now()/1000+3600}});
@@ -48,6 +53,12 @@ async function run() {
       const panel=page.locator('#personPanel'); await panel.getByRole('heading',{name:/Francois Dessureau/i}).waitFor({timeout:25000});
       assert.equal(await page.locator('#appVersion').textContent(),'v'+(await import('../src/version.js')).APP_VERSION);
       assert.equal(await panel.getByRole('button',{name:'Edit badges'}).count(),editor?1:0);
+      const account = page.locator('#treeAccountLink');
+      assert.equal(await account.innerText(), role === 'anonymous' ? 'Sign in' : 'Account');
+      assert.equal(await account.getAttribute('href'),'photos.html#login');
+      const accountBox = await account.boundingBox();
+      assert.ok(accountBox && accountBox.x >= 0 && accountBox.x + accountBox.width <= width);
+
       if(editor){
         const geometry = await panel.evaluate(el=>{
           const root=el.getBoundingClientRect();
@@ -112,6 +123,20 @@ async function run() {
         assert.equal(reads,0);
         assert.equal(writes,0);
         assert.equal(await panel.getByText('Added by an editor',{exact:true}).count(),0);
+        if (role === 'anonymous') {
+          const [login] = await Promise.all([page.waitForEvent('popup'), account.click()]);
+          await login.locator('#login[open] #email').fill('editor@example.invalid');
+          assert.equal(new URL(login.url()).hash,'#login');
+          await login.locator('#password').fill('fixture-password');
+          await Promise.all([
+            page.waitForNavigation(),
+            login.locator('#loginForm').getByRole('button',{name:'Sign in',exact:true}).click(),
+          ]);
+          await panel.getByRole('button',{name:'Edit badges'}).waitFor({timeout:25000});
+          assert.equal(await account.innerText(),'Account');
+          assert.equal(writes,0);
+          await login.close();
+        }
       }
       await context.close();
       console.log(role,width,'passed');

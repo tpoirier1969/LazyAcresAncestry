@@ -90,6 +90,8 @@ async function boot() {
   // Renew the archive session before capturing its token for protected views.
   [publicFamily] = await Promise.all([loadFamily(), profilePhotos.restoreArchiveSession()]);
   const privateSession = watchPrivateFamilySession(window);
+  const accountLink = document.getElementById('treeAccountLink');
+  if (accountLink && privateSession.token) accountLink.textContent = 'Account';
   const [combinedFamily, editorSession] = await Promise.all([
     addAuthorizedPrivateFamily(publicFamily, config, privateSession),
     privateSession.token ? profilePhotos.archiveEditorSession() : null,

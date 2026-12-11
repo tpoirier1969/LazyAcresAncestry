@@ -75,6 +75,11 @@ const overlap = (a, b) => a.x < b.x + b.width && b.x < a.x + a.width
     const counter = page.locator('.tree-window-count');
     const source = page.locator('#sourcePill');
     const search = page.locator('#searchInput');
+    const account = page.locator('#treeAccountLink');
+    assert.equal(await account.isVisible(), true);
+    const [accountBox, menuBox] = await Promise.all([account.boundingBox(),menu.boundingBox()]);
+    assert.ok(accountBox.x >= 0 && accountBox.x + accountBox.width <= 320);
+    assert.ok(accountBox.height >= 44 && !overlap(accountBox,menuBox));
     assert.equal(await rail.isVisible(), false);
     assert.equal(await menu.getAttribute('aria-controls'), 'atlasRail');
     assert.equal(await menu.getAttribute('aria-expanded'), 'false');

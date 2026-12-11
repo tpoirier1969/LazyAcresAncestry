@@ -2187,3 +2187,25 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.equal(p.rawLines.filter(line=>line==='1 DEAT').length,1);
  assert.ok(savedRecordsForIndividual(p,after.sources).some(r=>r.url.endsWith('/181.htm')));
 }
+
+// The Hancock business evidence adds an occupation without replacing farming or relatives.
+{
+ const id='I40538616845';
+ const person=after.individuals.get(id), archived=before.individuals.get(id);
+ for(const key of ['famc','fams','birth','death']) assert.deepEqual(person[key],archived[key]);
+ const rawHousehold=before.families.get('F798');
+ assert.deepEqual(after.families.get('F798'),{
+  ...rawHousehold,
+  children:rawHousehold.children.filter(i=>i!=='I40538616851'),
+  rawLines:rawHousehold.rawLines.filter(l=>l!=='1 CHIL @I40538616851@'),
+ });
+ for(const key of ['husb','wife','children']) assert.deepEqual(after.families.get('F809')[key],before.families.get('F809')[key]);
+ assert.deepEqual(person.rawLines.filter(l=>l.startsWith('1 OBJE')),archived.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ const text=person.rawLines.join('\n');
+ assert.ok(text.includes('1 OCCU Farmer\n2 PLAC Owns'));
+ assert.ok(text.includes('1 OCCU Grocer and provisions merchant, Frank Eilola & Co.\n2 DATE 1915\n2 PLAC Hancock, Houghton, Michigan, USA'));
+ const saved=savedRecordsForIndividual(person,after.sources);
+ assert.ok(saved.some(r=>r.url.includes('185030')&&r.url.endsWith('#page=67')));
+ assert.ok(saved.some(r=>r.url.includes('ms-671')&&r.url.endsWith('#page=7')));
+ assert.ok(saved.some(r=>r.url.endsWith('14.-Jack-Ruohonen-document1.pdf#page=11')));
+}

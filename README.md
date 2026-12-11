@@ -212,6 +212,9 @@ The prototype publishes from canonical `main` through GitHub Pages during testin
 
 The root is the shared landing page; `family-tree.html` retains the existing atlas and `photos.html` reads Supabase. Public gallery exposes only explicitly published records with thumbnails. Allowlisted researchers can sign in and save notes; spreadsheet sync and thumbnail processing are pending.
 
+From the family tree, choose **Sign in**. Successful sign-in returns you to the tree. If you request an email link, open it in the same browser and browser profile where you requested it. **Account** appears in the tree after sign-in; **Edit badges** still requires approved researcher access.
+
+
 ## Protected family photos
 
 Approved family accounts can open **Private photos** on a person’s tree profile. The app reuses the existing archive sign-in and the approved-family allowlist. It requests the metadata and bytes separately using the current session. Protected assets never enter the existing public archive catalog or its preview cache. An anonymous or unapproved account cannot read the metadata or open the image, even with its exact object path.
@@ -221,5 +224,3 @@ Before any ingest, verify the person and source, document attribution, provenanc
 The family-index notice and private deep-link notice refer to protected records. This change does **not** make the pre-existing archival GEDCOM or its historic Git commits private. Those assets were already public; any change to their access or hosting is a separate decision.
 
 Local verification: run the deterministic tests plus `tests/private-photos-rls.pg.cjs` against PGlite and `tests/private-family.browser.cjs` against a locally served checkout with synthetic fixtures. Do not add real restricted bytes or names to test fixtures.
-
-From the family tree, choose **Sign in**. The archive form returns you to your tree view on successful password sign-in. If you request an email link, open it in the same browser and browser profile where you requested it. **Account** appears in the tree after sign-in; **Edit badges** still requires approved researcher access.

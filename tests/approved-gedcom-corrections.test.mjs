@@ -2258,7 +2258,7 @@ for(const [id, role] of [
  assert.ok(records.some(r=>r.url.endsWith('/ww2enlistments.html')));
 }
 
-// Detroit St. Albertus transcription establishes a child and his two parents, not a wedding date.
+// Separate Detroit St. Albertus records document the couple’s marriage and Wilhelm’s baptism.
 {
  const mid='I_LAA_THERESIA_DYSARZ_WYSIN_1869', fid='I_LAA_JAN_WYGOCKI_DETROIT';
  const cid='I_LAA_WILHELM_WYGOCKI_18891113', hid='F_LAA_JAN_WYGOCKI_THERESIA_DYSARSZ';
@@ -2273,7 +2273,9 @@ for(const [id, role] of [
  assert.equal(household.husb,fid);
  assert.equal(household.wife,mid);
  assert.deepEqual(household.children,[cid,'I_LAA_CLARA_WYGOCKI_18990127','I_LAA_JOHN_WYGOCKI_D19140613','I_LAA_RICHARD_WYGOCKI_19111019']);
- assert(!household.rawLines.some(l=>/^1 MARR/.test(l)));
+ assert.equal(household.rawLines.filter(l=>l==='1 MARR').length,1);
+ assert.equal(household.marriage.date,'22 OCT 1888');
+ assert(household.rawLines.includes('2 SOUR @S_LAA_ST_ALBERTUS_WYGOCKI_DYSARZ_MARRIAGE_1888@'));
  assert(child.rawLines.includes('2 DATE 13 NOV 1889'));
  assert(child.rawLines.includes('2 DATE 17 NOV 1889'));
  assert(!child.rawLines.some(l=>/^1 (DEAT|OBJE)/.test(l)));

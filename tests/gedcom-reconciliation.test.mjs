@@ -92,6 +92,20 @@ for (const [person, id] of [[georgeCostello, '21016740'], [lorraineCostello, '21
   assert.ok(person.rawLines.includes('2 PLAC Resurrection Cemetery, Clinton Township, Macomb, Michigan, USA'));
   assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.includes(id)));
 }
+const wygockiHousehold = effective.families.get('F_LAA_JAN_WYGOCKI_THERESIA_DYSARSZ');
+assert.deepEqual(wygockiHousehold.marriage, {
+  date: '22 OCT 1888', place: 'St. Albertus Catholic Church, Detroit, Wayne County, Michigan, USA',
+});
+assert.deepEqual([wygockiHousehold.husb, wygockiHousehold.wife, ...wygockiHousehold.children], [
+  'I_LAA_JAN_WYGOCKI_DETROIT', 'I_LAA_THERESIA_DYSARZ_WYSIN_1869', 'I_LAA_WILHELM_WYGOCKI_18891113',
+  'I_LAA_CLARA_WYGOCKI_18990127', 'I_LAA_JOHN_WYGOCKI_D19140613', 'I_LAA_RICHARD_WYGOCKI_19111019',
+]);
+for (const id of [wygockiHousehold.husb, wygockiHousehold.wife]) {
+  const person = effective.individuals.get(id);
+  assert.ok(person.fams.includes(wygockiHousehold.id));
+  assert.ok(savedRecordsForIndividual(person, effective.sources)
+    .some(record => record.url.endsWith('Marriage_Extractions_1872-1912.pdf#page=34')));
+}
 const cussonHousehold = effective.families.get('F774');
 const originalCussonHousehold = parsed.families.get('F774');
 assert.deepEqual([cussonHousehold.husb, cussonHousehold.wife, cussonHousehold.children, cussonHousehold.marriage], [originalCussonHousehold.husb, originalCussonHousehold.wife, originalCussonHousehold.children, originalCussonHousehold.marriage]);

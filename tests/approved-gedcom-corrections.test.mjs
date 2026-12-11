@@ -1118,6 +1118,20 @@ for(const [event,date] of [['departure recorded','7 MAR 1875'],['arrival registe
  assert.ok(beataHellman.rawLines.join('\n').includes('1 EVEN\n2 TYPE Parish '+event+'\n2 DATE '+date));
 for(const scan of [51,37])assert.ok(beataHellman.citations.some(c=>c.sourceId==='S_LAA_BEATA_HELLMAN_PAAVOLA_LIMINKA_1875'&&c.page.endsWith('/'+scan+'.htm')));
 assert.ok(after.individuals.get('I40538615536').rawLines.some(x=>x.includes('uncited December 1859')));
+{
+ const source='S_LAA_1920_ISHPEMING_SIMON_ALBERT_HILLMAN';
+ const father=after.individuals.get('I40538615585'),son=after.individuals.get('I40538615602');
+ for(const p of [father,son]){
+   const record=p.rawLines.join('\n');
+   assert.match(record,/1 RESI\n2 DATE 1920\n2 PLAC Ishpeming Ward 8, Marquette, Michigan, USA/);
+   assert.ok(savedRecordsForIndividual(p,after.sources).some(v=>v.url?.endsWith('/page/n550/mode/1up')));
+   assert.ok(p.rawLines.includes('2 SOUR @'+source+'@'));
+ }
+ assert.match(father.rawLines.join('\n'),/1 OCCU Lumberyard delivery worker\n2 DATE 1920/);
+ assert.equal(father.birth.date,'6 MAY 1861');
+ assert.equal(son.birth.date,'10 FEB 1909');
+ assert.deepEqual(shape(after.families.get('F2529')),shape(before.families.get('F2529')));
+}
 assert.ok(after.individuals.get('I40538615585').rawLines.some(x=>x.includes('1866 from a marriage record')));
 
 const haronen=after.individuals.get('I_LAA_JOHAN_JOHANSSON_HARONEN_1851');

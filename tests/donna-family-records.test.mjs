@@ -957,3 +957,18 @@ assert.equal(mathildaRuth.birth.date, 'ABT 1879');
 assert(!mathildaRuth.death?.date);
 assert.ok(stephenRuth.rawLines.join('\n').includes('1 OCCU Salesman, implement shop\n2 DATE APR 1910'));
 assert.ok(effective.sources.has('S_LAA_NARA_1910_RUTH_STEPHEN_GENTNER'));
+
+// New dated facts, not a new household or a resolution of Wilfred's age.
+for (const [id, job] of [
+  ['I_LAA_WILFRED_GENTNER_1918', 'Farmer'],
+  ['I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY', 'Farm helper'],
+  ['I_LAA_CAROLINE_HUNSINGER_GENTNER', null],
+  ['I_LAA_JOSEPH_A_GENTNER_1926', 'Farmer']
+]) {
+  const person = effective.individuals.get(id);
+  const lines = person.rawLines.join('\n');
+  assert.match(lines, /1 RESI\n2 DATE 3 APR 1950\n2 PLAC Sherman Township, Huron, Michigan, USA\n2 SOUR @S_LAA_NARA_1950_SHERMAN_AUGUST_GENTNER@/);
+  if (job) assert(lines.includes(`1 OCCU ${job}\n2 DATE 3 APR 1950`));
+}
+assert.equal(effective.individuals.get('I_LAA_WILFRED_GENTNER_1918').birth.date, '1918');
+assert.equal(effective.individuals.get('I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY').birth.date, undefined);

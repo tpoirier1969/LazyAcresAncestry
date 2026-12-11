@@ -2342,3 +2342,13 @@ for(const [id, role] of [
  const sources=savedRecordsForIndividual(teofil,after.sources);
  assert(sources.some(record=>record.url?.includes('michmemories.org/records/michigan-cities-hamtramck')));
 }
+
+{
+ const teofil=after.individuals.get('I_LAA_TEOFIL_DYSARZ_18880903');
+ const person=teofil.rawLines.join('\n');
+ const building=person.match(/^1 EVEN\n2 TYPE Original builder of the T\. T\. Dysarz Building[\s\S]*?(?=\n1 |(?![\s\S]))/m)?.[0];
+ assert(building?.includes('10316–10340 Joseph Campau Avenue at Caniff'));
+ assert.doesNotMatch(building,/^2 DATE /m);
+ assert.doesNotMatch(person,/^1 (RESI|OBJE)\b/m);
+ assert(savedRecordsForIndividual(teofil,after.sources).some(r=>r.url?.includes('f0589e69-0751-4ee1-b893-9e38e2ff68b5#page=21')));
+}

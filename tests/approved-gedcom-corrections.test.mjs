@@ -2142,3 +2142,15 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.deepEqual(after.families.get('F736'),before.families.get('F736'));
  assert(after.sources.get(src).url.endsWith('/page/n34/mode/1up'));
 }
+
+ // The cemetery operator confirms a shared lot, but does not report burial or life event dates.
+ for (const [id, source, locator, died] of [
+  ['I_LAA_HELEN_DYSARZ_18910208', 'S_LAA_MT_OLIVET_HELEN_TREADON', 'Helen-E-Treadon-21073455', '1971'],
+  ['I_LAA_ANTONINA_MALEWSKA_1869', 'S_LAA_MT_OLIVET_ANTOINETTE_DYSARZ', 'Antoinette-Dysarz-21073456', '1967'],
+ ]) {
+  const person = after.individuals.get(id);
+  const raw = person.rawLines.join('\n');
+  assert(raw.includes(`1 DEAT\n2 DATE ${died}\n`));
+  assert(raw.includes(`1 BURI\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA\n2 SOUR @${source}@`));
+  assert.equal(after.sources.get(source).url, `https://mtelliott.cemsites.com/grave/${locator}/`);
+ }

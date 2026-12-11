@@ -2167,6 +2167,12 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  }
  assert.deepEqual(after.families.get('F736'),before.families.get('F736'));
  assert(after.sources.get(src).url.endsWith('/page/n34/mode/1up'));
+ const paul = after.individuals.get('I40538616739').rawLines.join('\n');
+ const record = id => effective.split(/(?=^0 @)/m).find(part=>part.startsWith(`0 @${id}@ SOUR`));
+ assert.match(paul,/TYPE Trustee, Michigan State Elks Association\n2 DATE BET 1933 AND 1935/);
+ assert.match(paul,/TYPE Ordered summer cottage kit\n2 DATE 5 JUL 1939/);
+ assert.match(record('S_LAA_HABS_RUPPE_ALADDIN_ORDER_1939'),/HABS MI-121.*figure 10/);
+ assert.match(record('S_LAA_ELKS_PAUL_RUPPE_TRUSTEE_1933_1935'),/September 1933.*September 1934.*September 1935/);
 }
 
  // The cemetery operator confirms a shared lot, but does not report burial or life event dates.

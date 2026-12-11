@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { parseGedcomFamilies, primaryFamilyOfOrigin, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
+import { parseGedcomFamilies, primaryFamilyOfOrigin, validateGedcomFamilyGraph, savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { reconcileGedcom } from '../src/gedcom-reconciliation.js';
 import { recordedServiceRoles } from '../src/historical-distinction.js';
 
@@ -925,16 +925,23 @@ const ruthSebastian = effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876');
 const ruthLouise = effective.individuals.get('I_LAA_LOUISE_GENTNER_WIFE_OF_SEBASTIAN');
 const ruthGladys = effective.individuals.get('I_LAA_GLADYS_GENTNER_DAUGHTER_OF_SEBASTIAN');
 const ruthGuy = effective.individuals.get('I_LAA_GUY_GENTNER_1910');
+const ruthIrene = effective.individuals.get('I_LAA_IRENE_CECELIA_GENTNER_1911');
 const ruthHousehold = effective.families.get('F_LAA_SEBASTIAN_GENTNER_LOUISE');
 assert.equal(ruthSebastian.birth.date, 'MAR 1876');
 assert.equal(primaryFamilyOfOrigin(ruthSebastian), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
 assert.deepEqual([ruthHousehold.husb, ruthHousehold.wife, ...ruthHousehold.children],
-  [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id]);
+  [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id, ruthIrene.id]);
 for (const p of [ruthSebastian, ruthLouise]) assert(p.fams.includes(ruthHousehold.id));
-for (const p of [ruthGladys, ruthGuy]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
+for (const p of [ruthGladys, ruthGuy, ruthIrene]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
 assert.equal(ruthLouise.death.date, 'BEF 17 APR 1940');
 assert.equal(ruthGladys.death.date, 'MAY 1985');
 assert.equal(ruthGuy.death.date, '1910');
+assert.equal(ruthIrene.birth.date, '1911');
+assert.equal(ruthIrene.death.date, '1988');
+assert.deepEqual(ruthIrene.fams, []);
+const ruthIreneRecords = savedRecordsForIndividual(ruthIrene, effective.sources);
+assert.ok(ruthIreneRecords.some(record => record.url?.includes('michigancensus00reel990/page/n102')));
+assert.ok(ruthIreneRecords.some(record => record.url?.endsWith('/gentner/1038.html')));
 assert.match(ruthGuy.rawLines.join('\n'), /1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery/);
 assert(!ruthHousehold.marriage?.date);
 assert.match(ruthSebastian.rawLines.join('\n'), /S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER/);

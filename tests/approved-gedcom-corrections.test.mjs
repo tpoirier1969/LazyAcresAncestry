@@ -2209,6 +2209,8 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.ok(saved.some(r=>r.url.includes('185030')&&r.url.endsWith('#page=67')));
  assert.ok(saved.some(r=>r.url.includes('ms-671')&&r.url.endsWith('#page=7')));
  assert.ok(saved.some(r=>r.url.endsWith('14.-Jack-Ruohonen-document1.pdf#page=11')));
+ assert.ok(text.includes('1 OCCU Fish merchant, Frank Eilola & Co.\n2 DATE 1919\n2 PLAC Corner of Quincy and Lake streets, Hancock, Houghton, Michigan, USA'));
+ assert.ok(saved.some(r=>r.url.includes('184466')&&r.url.endsWith('#page=31')));
 }
 
 // Cemetery and individual enlistment citations support service, not combat.

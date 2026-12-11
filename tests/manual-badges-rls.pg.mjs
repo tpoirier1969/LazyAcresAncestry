@@ -46,7 +46,7 @@ await pg.exec(`insert into ${t}(person_id,badges,note,inherit_indigenous) values
  ('I_LAA_PRIVATE_FIXTURE',array['military'],'private profile',false),
  ('I_FEATHER_FIXTURE',array['indigenous'],'editor-only feather',true)`);
 await pg.exec('reset role');
-await pg.exec(fs.readFileSync('supabase/migrations/20261211204107_public_tree_badges.sql','utf8'));
+await pg.exec(fs.readFileSync('supabase/migrations/20261211204311_public_tree_badges.sql','utf8'));
 const pub='public.lazy_acres_ancestry_public_tree_badges';
 const publicRows=async ()=>(await pg.query(`select * from ${pub} order by person_id`)).rows;
 await pg.exec('set role anon');

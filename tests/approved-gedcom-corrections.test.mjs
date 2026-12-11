@@ -2128,3 +2128,17 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert(p.rawLines.join('\n').includes(`1 SOUR @${source}@`));
  assert(after.sources.get(source).url.endsWith('/181.htm'));
 }
+
+// The exact 1930 Hancock schedule names the existing couple without resolving the wedding date.
+{
+ const src='S_LAA_NARA_1930_HANCOCK_RUPPE_HOUSEHOLD';
+ for (const [id, line] of [['I40538616739',28],['I40538616852',29]]) {
+  const p=after.individuals.get(id), archived=before.individuals.get(id);
+  for(const k of ['famc','fams','birth','death']) assert.deepEqual(p[k],archived[k]);
+  const raw=p.rawLines.join('\n');
+  assert(raw.includes(`1 RESI\n2 DATE 5 APR 1930\n2 PLAC Hancock, Houghton, Michigan, USA\n2 SOUR @${src}@\n3 PAGE Sheet 6A, household 114, family 126, line ${line}.`));
+  assert(raw.includes(`1 SOUR @${src}@`));
+ }
+ assert.deepEqual(after.families.get('F736'),before.families.get('F736'));
+ assert(after.sources.get(src).url.endsWith('/page/n34/mode/1up'));
+}

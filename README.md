@@ -221,3 +221,5 @@ Before any ingest, verify the person and source, document attribution, provenanc
 The family-index notice and private deep-link notice refer to protected records. This change does **not** make the pre-existing archival GEDCOM or its historic Git commits private. Those assets were already public; any change to their access or hosting is a separate decision.
 
 Local verification: run the deterministic tests plus `tests/private-photos-rls.pg.cjs` against PGlite and `tests/private-family.browser.cjs` against a locally served checkout with synthetic fixtures. Do not add real restricted bytes or names to test fixtures.
+
+From the family tree, choose **Sign in**. The archive form returns you to your tree view on successful password sign-in. If you request an email link, open it in the same browser and browser profile where you requested it. **Account** appears in the tree after sign-in; **Edit badges** still requires approved researcher access.

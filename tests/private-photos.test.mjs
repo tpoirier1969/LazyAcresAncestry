@@ -49,7 +49,7 @@ assert.equal(await fetchPrivatePhoto(C,approved,p,{request:async()=>image('image
 assert.equal(await fetchPrivatePhoto(C,approved,p,{request:async()=>{valid=false;return image('image/jpeg');}}),null);
 assert.deepEqual(await listPrivatePhotos(C,approved,person,{request:never}),[]);
 assert.equal(PRIVATE_FAMILY_NOTICE,'Information about living family members is private. Sign in with an authorized account to view their details.');
-assert.equal(PRIVATE_FAMILY_SIGN_IN,'photos.html#login');
+assert.equal(PRIVATE_FAMILY_SIGN_IN,'photos.html?return=tree#login');
 const app=readFileSync(new URL('../src/app.js',import.meta.url),'utf8');
 assert.match(app,/if \(privateFamilyAccess\) \{\s*privatePhotoViewer = createPrivatePhotoViewer/);
 assert.match(app,/requestedPerson && !privateFamilyAccess/);

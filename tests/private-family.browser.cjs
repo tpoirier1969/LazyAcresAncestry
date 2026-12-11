@@ -73,10 +73,10 @@ const payload = {
     const notice = page.getByText('Information about living family members is private. Sign in with an authorized account to view their details.');
     await notice.waitFor();
     const loginLink = page.getByRole('link', {name:'Sign In',exact:true});
-    assert.equal(await loginLink.getAttribute('href'),'photos.html#login');
+    assert.equal(await loginLink.getAttribute('href'),'photos.html?return=tree#login');
     assert.equal(photoCalls.length,0);
     const login = await context.newPage();
-    await login.goto(new URL('photos.html#login',entry).href);
+    await login.goto(new URL('photos.html?return=tree#login',entry).href);
     await login.locator('#login[open]').waitFor();
     await login.close();
     await page.getByRole('button', {name:'Close people list'}).click();

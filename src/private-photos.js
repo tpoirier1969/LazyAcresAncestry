@@ -1,6 +1,6 @@
 // Protected assets use authenticated Storage requests, never public or signed URLs.
 export const PRIVATE_FAMILY_NOTICE = 'Information about living family members is private. Sign in with an authorized account to view their details.';
-export const PRIVATE_FAMILY_SIGN_IN = 'photos.html#login';
+export const PRIVATE_FAMILY_SIGN_IN = 'photos.html?return=tree#login';
 export const PRIVATE_BUCKET = 'lazy_acres_ancestry_private_photos';
 const VALID_ID = /^I[A-Z0-9_]{1,95}$/i;
 const JPEG_PNG_WEBP = new Set(['image/jpeg', 'image/png', 'image/webp']);

@@ -91,7 +91,10 @@ async function boot() {
   [publicFamily] = await Promise.all([loadFamily(), profilePhotos.restoreArchiveSession()]);
   const privateSession = watchPrivateFamilySession(window);
   const accountLink = document.getElementById('treeAccountLink');
-  if (accountLink && privateSession.token) accountLink.textContent = 'Account';
+  if (accountLink && privateSession.token) {
+    accountLink.textContent = 'Account';
+    accountLink.href = 'photos.html';
+  }
   const [combinedFamily, editorSession] = await Promise.all([
     addAuthorizedPrivateFamily(publicFamily, config, privateSession),
     privateSession.token ? profilePhotos.archiveEditorSession() : null,
@@ -155,8 +158,6 @@ async function boot() {
       const signIn = document.createElement('a');
       signIn.href = PRIVATE_FAMILY_SIGN_IN;
       signIn.textContent = 'Sign In';
-      signIn.target = '_blank';
-      signIn.rel = 'noopener noreferrer';
       source.replaceChildren(PRIVATE_FAMILY_NOTICE + ' ', signIn);
     } else if (requestedPerson) source.textContent = 'Requested person not found · showing home person';
   }
@@ -697,7 +698,7 @@ function showPeopleIndex() {
     <h2>Family index</h2>
     <p class="panel-note">${privateFamilyAccess
       ? 'Private relatives: signed in'
-      : `${PRIVATE_FAMILY_NOTICE} <a href="${PRIVATE_FAMILY_SIGN_IN}" target="_blank" rel="noopener noreferrer">Sign In</a>`}</p>
+      : `${PRIVATE_FAMILY_NOTICE} <a href="${PRIVATE_FAMILY_SIGN_IN}">Sign In</a>`}</p>
     <div class="people-filters">
       <label>Family side<select id="filterSide"><option value="all">All sides</option><option value="paternal">Paternal</option><option value="maternal">Maternal</option><option value="center">Immediate / spouse</option></select></label>
       <label>Century<select id="filterCentury"><option value="all">All centuries</option>${centuries.map(c => `<option value="${c}">${ordinal(c)} century</option>`).join('')}</select></label>

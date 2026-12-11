@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {
-  addAuthorizedPrivateFamily, ARCHIVE_SESSION_KEY, mergePrivateFamily, watchPrivateFamilySession,
+  addAuthorizedPrivateFamily, ARCHIVE_SESSION_KEY, mergePrivateFamily, normalizeArchiveSession, watchPrivateFamilySession,
 } from '../src/private-family.js';
 
 const fixtureId = 'I_LAA_PRIVATE_FIXTURE';
@@ -30,6 +30,7 @@ function host(session) {
     location: { reload: () => { state.reloads++; } },
     addEventListener: (k, f) => handlers.set(k, f),
     change: s => { serialized = s ? JSON.stringify(s) : null; handlers.get('storage')({ key: ARCHIVE_SESSION_KEY }); },
+    saveWithoutStorageEvent: s => { serialized = JSON.stringify(s); },
     event: (k, x = {}) => handlers.get(k)(x),
     setTimeout: f => { state.timer = f; return 1; },
   });
@@ -38,6 +39,17 @@ function host(session) {
 const auth = { access_token: 'fixture-allowed', expires_at: 100 };
 const signedOut = host();
 const observeSignedOut = watchPrivateFamilySession(signedOut, () => 5);
+assert.deepEqual(normalizeArchiveSession({access_token:'fixture',expires_in:'3600'},()=>5000),
+  {access_token:'fixture',expires_in:'3600',expires_at:3605});
+assert.equal(normalizeArchiveSession({access_token:'fixture',expires_in:null}),null);
+assert.equal(normalizeArchiveSession({access_token:'fixture',expires_at:100,expires_in:50},()=>5000).expires_at,100);
+for (const event of ['focus','pageshow']) {
+  const tab = host();
+  watchPrivateFamilySession(tab, () => 5);
+  tab.saveWithoutStorageEvent(auth);
+  tab.event(event,{persisted:true});
+  assert.equal(tab.reloads,1,'missed storage event detected on '+event);
+}
 let requests = 0;
 const response = async (url, options) => {
   requests++;

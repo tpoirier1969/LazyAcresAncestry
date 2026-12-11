@@ -1,3 +1,4 @@
+import { ARCHIVE_SESSION_KEY, normalizeArchiveSession } from './private-family.js';
 import { archivePreviewDigest } from './preview-region.js';
 // Archive-backed profile portraits. A user explicitly chooses the person/crop.
 // Original files stay untouched; only a photo reference and normalized crop
@@ -40,7 +41,7 @@ export function cropControlsForRegion(w,h,region,maxZoom=12){
   py:1-view.height>1e-8?clamp((centerY-view.height/2)/(1-view.height),1):.5};
 }
 const fromRow=r=>({x:Number(r.crop_x),y:Number(r.crop_y),width:Number(r.crop_width),height:Number(r.crop_height)});
-const sessionKey='lazy-acres-ancestry-archive-session';
+const sessionKey=ARCHIVE_SESSION_KEY;
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 const button=(label,fn)=>{const b=el('button',label);b.type='button';b.addEventListener('click',fn);return b;};
 function loadImage(src){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error('Unable to display preview'));img.src=src;});}
@@ -72,7 +73,8 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(!sessionRefresh)sessionRefresh=(async()=>{
    const run=async()=>{const latest=readSession();if(latest?.access_token&&latest.expires_at>Date.now()/1000+60)return latest;
     if(!latest?.refresh_token)return null;
-    try{const next=await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:latest.refresh_token},undefined,AbortSignal.timeout(8000));
+    try{const next=normalizeArchiveSession(await request('/auth/v1/token?grant_type=refresh_token',{refresh_token:latest.refresh_token},undefined,AbortSignal.timeout(8000)));
+     if(!next)return null;
      if(readSession()?.refresh_token!==latest.refresh_token)return readSession();
      localStorage.setItem(sessionKey,JSON.stringify(next));sessionStorage.removeItem(sessionKey);return next;
     }catch{return null;}

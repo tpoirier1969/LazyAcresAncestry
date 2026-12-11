@@ -2,6 +2,15 @@
 // Do not add personal data here or cache the protected response.
 export const ARCHIVE_SESSION_KEY = 'lazy-acres-ancestry-archive-session';
 
+export function normalizeArchiveSession(s, now = Date.now) {
+  if (typeof s?.access_token !== 'string' || !s.access_token) return null;
+  const expiresAt = Number(s.expires_at);
+  const ttl = Number(s.expires_in);
+  const expires_at = Number.isFinite(expiresAt) && expiresAt > 0 ? expiresAt
+    : Number.isFinite(ttl) && ttl > 0 ? Math.floor(now()/1000) + ttl : null;
+  return expires_at === null ? null : { ...s, expires_at };
+}
+
 const personId = /^I_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
 const familyId = /^F_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
 const pedigrees = new Set([null, 'birth', 'adopted', 'step', 'foster', 'guardian']);
@@ -12,8 +21,7 @@ export function readArchiveSession(host = globalThis) {
   try {
     const s = JSON.parse(host.localStorage.getItem(ARCHIVE_SESSION_KEY) ||
       host.sessionStorage.getItem(ARCHIVE_SESSION_KEY) || 'null');
-    return typeof s?.access_token === 'string' && s.access_token &&
-      Number.isFinite(s.expires_at) ? s : null;
+    return Number(s?.expires_at) > 0 ? normalizeArchiveSession(s) : null;
   } catch { return null; }
 }
 
@@ -35,6 +43,12 @@ export function watchPrivateFamilySession(host = globalThis, now = Date.now) {
     host.location.reload();
   }
   function verify() {
+    if (changed && host.document.documentElement.hidden) return;
+    // Restored or background tabs can miss the storage event.
+    if ((readArchiveSession(host)?.access_token || null) !== (token || null)) {
+      concealAndReload();
+      return;
+    }
     if (!valid()) {
       changed = true;
       if (shown) concealAndReload();
@@ -56,6 +70,7 @@ export function watchPrivateFamilySession(host = globalThis, now = Date.now) {
   });
   host.addEventListener('pageshow', (event) => {
     if (event.persisted && shown) concealAndReload();
+    else verify();
   });
   function checkExpiry() {
     verify();

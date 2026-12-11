@@ -3,7 +3,7 @@ import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
 import { historicalPortraitCrop, withIndigenousDescent } from './historical-distinction.js';
 import { addAuthorizedPrivateFamily, watchPrivateFamilySession } from './private-family.js';
-import { TREE_BADGES, applyManualBadges, createManualBadgeStore, hasTreeBadge } from './manual-badges.js';
+import { TREE_BADGES, applyManualBadges, applyPublicBadges, createManualBadgeStore, hasTreeBadge, loadPublicBadges } from './manual-badges.js';
 import { openManualBadgeEditor } from './manual-badge-editor.js';
 import { canUploadPrivatePhoto, showPrivatePhotoUpload } from './private-photo-upload.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
@@ -87,6 +87,10 @@ boot().catch(error => {
 });
 
 async function boot() {
+  const publicBadges = loadPublicBadges(config).catch(error => {
+    console.warn('Public badges could not be loaded', error);
+    return new Map();
+  });
   // Renew the archive session before capturing its token for protected views.
   [publicFamily] = await Promise.all([loadFamily(), profilePhotos.restoreArchiveSession()]);
   const privateSession = watchPrivateFamilySession(window);
@@ -121,6 +125,7 @@ async function boot() {
       applyManualBadges(family, manualBadgeStore.rows);
     } catch (error) { console.warn('Manual badges could not be loaded', error); }
   }
+  if (!manualBadgeStore?.loaded) applyPublicBadges(family, await publicBadges);
   byId = new Map(family.people.map(person => [person.id, person]));
   placeCounts = countPlacesByPerson(buildPlaceIndex(publicFamily.people, publicFamily.families || []));
   alphabeticalPeople = [...family.people].sort((a, b) => a.name.localeCompare(b.name));

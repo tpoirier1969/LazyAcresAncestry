@@ -39,4 +39,31 @@ await pg.exec('set role anon');
 await assert.rejects(pg.query(`select * from ${t}`),x=>x.code==='42501');
 await claims(editor);await pg.exec('set role authenticated');
 assert.equal((await pg.query(`delete from ${t} where person_id='I_TEST' returning *`)).rows.length,1);
+// Backfill old rows without publishing private-person IDs, notes or feathers.
+await claims(editor);
+await pg.exec(`insert into ${t}(person_id,badges,note,inherit_indigenous) values
+ ('I_PUBLIC_FIXTURE',array['military','indigenous'],'editor-only note',true),
+ ('I_LAA_PRIVATE_FIXTURE',array['military'],'private profile',false),
+ ('I_FEATHER_FIXTURE',array['indigenous'],'editor-only feather',true)`);
+await pg.exec('reset role');
+await pg.exec(fs.readFileSync('supabase/migrations/20261211204107_public_tree_badges.sql','utf8'));
+const pub='public.lazy_acres_ancestry_public_tree_badges';
+const publicRows=async ()=>(await pg.query(`select * from ${pub} order by person_id`)).rows;
+await pg.exec('set role anon');
+assert.deepEqual(await publicRows(),[{person_id:'I_PUBLIC_FIXTURE',badges:['military']}]);
+await assert.rejects(pg.query(`select note from ${pub}`),x=>x.code==='42703');
+await assert.rejects(pg.exec(`insert into ${pub} values ('I_SYNTH',array['military'])`),x=>x.code==='42501');
+await pg.exec('set role authenticated'); await claims(stranger);
+assert.deepEqual(await publicRows(),[{person_id:'I_PUBLIC_FIXTURE',badges:['military']}]);
+assert.deepEqual((await pg.query(`select * from ${t}`)).rows,[]);
+await claims(editor);
+await assert.rejects(pg.exec(`update ${pub} set badges=array['royalty']`),x=>x.code==='42501');
+await pg.exec(`update ${t} set badges=array['royalty','indigenous'] where person_id='I_PUBLIC_FIXTURE'`);
+await pg.exec(`insert into ${t} (person_id,badges) values ('I_NEXT',array['clergy']),('I_LAA_PRIVATE_NEXT',array['clergy'])`);
+await pg.exec('set role anon');
+assert.deepEqual(await publicRows(),[{person_id:'I_NEXT',badges:['clergy']},{person_id:'I_PUBLIC_FIXTURE',badges:['royalty']}]);
+await pg.exec('set role authenticated'); await claims(editor);
+await pg.exec(`update ${t} set badges=array['indigenous'] where person_id='I_PUBLIC_FIXTURE'; delete from ${t} where person_id='I_NEXT';`);
+await pg.exec('set role anon');
+assert.deepEqual(await publicRows(),[]);
 await pg.close();console.log('SQL approved editor CRUD works; anonymous, anonymous JWT and unapproved authenticated roles can neither read nor change records');

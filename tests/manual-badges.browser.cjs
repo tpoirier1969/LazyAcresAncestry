@@ -44,6 +44,12 @@ async function run() {
           return route.fulfill({headers,json:req.headers().authorization==='Bearer fixture-editor'?[{user_id:'fixture'}]:[]});
         }
         if(u.pathname.endsWith('_private_family_graph'))return route.fulfill({headers,status:503,json:{message:'Protected graph unavailable'}});
+        if(u.pathname.endsWith('_public_tree_badges')){
+          assert.equal(req.method(),'GET');
+          assert.equal(req.headers().authorization,undefined);
+          assert.equal(u.searchParams.get('select'),'person_id,badges');
+          return route.fulfill({headers,json:editor?(record?[{person_id:id,badges:record.badges}]:[]):[{person_id:id,badges:['military']}]});
+        }
         if(u.pathname.endsWith('_tree_badge_assignments')){
           assert.equal(req.headers()['authorization'],'Bearer fixture-editor');
           if(req.method()==='GET'){reads++;if(readFailure)return route.fulfill({headers,status:503,json:{message:'Transient badge read failure'}});return route.fulfill({headers,json:record?[record]:[]});}
@@ -128,7 +134,9 @@ async function run() {
       } else {
         assert.equal(reads,0);
         assert.equal(writes,0);
-        assert.equal(await panel.getByText('Added by an editor',{exact:true}).count(),0);
+        await panel.getByText('Added by an editor',{exact:true}).waitFor();
+        assert.equal(await panel.getByText('Military War Standard',{exact:true}).count(),1);
+        assert.equal(await panel.getByText(/Cited by family/).count(),0);
         if (signedOut) {
           await account.click();
           await page.locator('#login[open] #email').fill('editor@example.invalid');

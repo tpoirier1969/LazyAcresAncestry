@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {applyManualBadges, createManualBadgeStore, hasRecordedBadge, hasTreeBadge, normalizeManualBadges} from '../src/manual-badges.js';
+import {applyManualBadges, applyPublicBadges, loadPublicBadges, createManualBadgeStore, hasRecordedBadge, hasTreeBadge, normalizeManualBadges} from '../src/manual-badges.js';
 
 const input = {badges:['military','fake','indigenous','military'],note:' evidence ',inherit_indigenous:true};
 const payload = {badges:['military','indigenous'],note:'evidence',inherit_indigenous:true};
@@ -64,3 +64,22 @@ await assert.rejects(()=>unauthorized.load(),/couldn’t be confirmed/);
 await assert.rejects(()=>unauthorized.save('I0',payload),/Load saved badges/);
 assert.equal(unauthorized.rows.size,0);
 console.log('manual badges remain separate, bounded to approved access, editable with verified server responses and six valid generations');
+
+const display = await loadPublicBadges(cfg, async (url, options) => {
+  assert.match(url.pathname, /_public_tree_badges$/);
+  assert.equal(url.searchParams.get('select'), 'person_id,badges');
+  assert.deepEqual(options.headers, {apikey:'public'});
+  assert.equal(options.credentials, 'omit');
+  return Response.json([
+    {person_id:'I0',badges:['military','indigenous'],note:'private',inherit_indigenous:true},
+    {person_id:'I_LAA_PRIVATE_FIXTURE',badges:['military']},
+    {person_id:'I_HIDDEN',badges:['military']},
+  ]);
+});
+const displayFamily = {people:[chain[0], {id:'I_LAA_PRIVATE_FIXTURE'}, {id:'I_HIDDEN',privateRelative:true}]};
+applyPublicBadges(displayFamily, display);
+assert.equal(hasTreeBadge(chain[0], 'military'), true);
+assert.equal(hasTreeBadge(chain[0], 'indigenous'), false);
+assert.equal(chain[0].manualBadgeNote, undefined);
+assert.equal(chain[0].manualFeatherFrom, undefined);
+assert.equal(displayFamily.people.slice(1).some(p=>hasTreeBadge(p, 'military')), false);

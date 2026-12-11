@@ -34,6 +34,42 @@ export function hasTreeBadge(person, kind) {
   return hasRecordedBadge(person, kind) || (kind === 'indigenous' && Boolean(person.manualFeatherFrom));
 }
 
+const isPublicBadgeProfile = person => !person.privateRelative && !/^I_LAA_PRIVATE_/i.test(person.id);
+const publicKinds = value => normalizeManualBadges(value).badges.filter(kind => kind !== 'indigenous');
+
+// No account token, editor notes, or private inheritance flags are needed for
+// display. Intersect with the public graph even if a retired ID remains stored.
+export async function loadPublicBadges(config, request = fetch) {
+  const {supabaseUrl, supabasePublishableKey, tablePrefix = 'lazy_acres_ancestry_'} = config;
+  const rows = new Map();
+  if (!supabaseUrl || !supabasePublishableKey) return rows;
+  for (let offset = 0; ; offset += 500) {
+    const url = new URL('/rest/v1/' + tablePrefix + 'public_tree_badges', supabaseUrl);
+    url.search = '?select=person_id,badges&order=person_id.asc&limit=500&offset=' + offset;
+    const response = await request(url, {
+      cache: 'no-store', credentials: 'omit', signal: AbortSignal.timeout(5000),
+      headers: { apikey: supabasePublishableKey },
+    });
+    if (!response.ok) throw Error('Public badges unavailable');
+    const page = await response.json();
+    if (!Array.isArray(page)) throw Error('Invalid public badge response');
+    for (const item of page) {
+      if (!idPattern.test(item?.person_id) || rows.has(item.person_id)) continue;
+      const kinds = publicKinds(item);
+      if (kinds.length) rows.set(item.person_id, kinds);
+    }
+    if (page.length < 500) return rows;
+  }
+}
+
+export function applyPublicBadges(family, rows) {
+  for (const person of family.people) {
+    if (!isPublicBadgeProfile(person)) continue;
+    const kinds = rows.get(person.id);
+    if (kinds?.length) person.manualBadgeKinds = kinds;
+  }
+}
+
 // An in-memory presentation decoration, never a documented distinction or
 // genealogy event. Scene and People index retain the same person references.
 export function applyManualBadges(family, records) {

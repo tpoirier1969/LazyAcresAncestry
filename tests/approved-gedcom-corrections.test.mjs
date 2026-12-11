@@ -2352,3 +2352,18 @@ for(const [id, role] of [
  assert.doesNotMatch(person,/^1 (RESI|OBJE)\b/m);
  assert(savedRecordsForIndividual(teofil,after.sources).some(r=>r.url?.includes('f0589e69-0751-4ee1-b893-9e38e2ff68b5#page=21')));
 }
+
+{
+ const id='S_LAA_HUMBOLDT_TIMES_JOHNSON_EILOLA_1898', family='F1540';
+ const a=after.families.get(family), b=before.families.get(family);
+ assert.deepEqual(a.children,b.children);
+ assert.equal(a.husb,b.husb);
+ assert.equal(a.wife,b.wife);
+ assert.equal(a.marriage.date,b.marriage.date);
+ assert.equal(a.marriage.place,b.marriage.place);
+ assert(a.rawLines.includes('2 SOUR @'+id+'@'));
+ for(const p of [a.husb,a.wife]) {
+  const citation=savedRecordsForIndividual(after.individuals.get(p),after.sources).find(r=>r.url?.includes('HTS18981230.2.16'));
+  assert(citation?.detail.includes('Rev. Peter E. Peterson'));
+ }
+}

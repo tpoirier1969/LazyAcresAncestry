@@ -981,3 +981,16 @@ for (const [id, job] of [
 }
 assert.equal(effective.individuals.get('I_LAA_WILFRED_GENTNER_1918').birth.date, '1918');
 assert.equal(effective.individuals.get('I_LAA_AUGUST_GENTNER_SON_OF_ANTHONY').birth.date, undefined);
+
+// Separate the 1888 groom from the unrelated later same-name marriage.
+const augustina = effective.individuals.get('I_LAA_AUGUSTINA_DYSARZ_WYSIN_1866');
+const antoni = effective.individuals.get('I_LAA_ANTONI_MYSZKER_DETROIT');
+const myszker = effective.families.get('F_LAA_ANTONI_MYSZKER_AUGUSTINA_DYSARZ');
+assert.equal(myszker.husb, 'I_LAA_ANTONI_MYSZKER_DETROIT');
+assert.equal(myszker.wife, 'I_LAA_AUGUSTINA_DYSARZ_WYSIN_1866');
+assert.deepEqual(myszker.children, []);
+assert.deepEqual(myszker.marriage, {date:'23 APR 1888',place:'St. Albertus Catholic Church, Detroit, Wayne, Michigan, USA'});
+assert.match(augustina.rawLines.join('\n'), /1 FAMC @F_LAA_CARL_DYSARZ_FRANCISCA_ASZYK@/);
+assert.match(augustina.rawLines.join('\n'), /1 DEAT\n2 DATE 1953/);
+assert.match(antoni.rawLines.join('\n'), /1 FAMS @F_LAA_ANTONI_MYSZKER_AUGUSTINA_DYSARZ@/);
+assert.match(myszker.rawLines.join('\n'), /2 SOUR @S_LAA_ST_ALBERTUS_DYSARZ_MYSZKER_1888@/);

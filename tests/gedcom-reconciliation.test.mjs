@@ -157,6 +157,10 @@ for (const [id, family] of rawFamilies) {
     for (const child of family.children) if (aliases.has(parent) || aliases.has(child)) {
       const k=relationshipKey('parent',familyAliases.get(id)??id,canonicalId(parent),canonicalId(child));
       // The original baptism places this duplicate in F1967, not in the father's first union.
+      if(id==='F798'&&child==='I40538616851'){
+        assert.ok(!edges.has(k),'contradicted parent link survived the Merijärvi correction');
+        continue;
+      }
       if(id==='F1253'&&child==='I352058970749'){
         assert.ok(!edges.has(k),'contradicted parent link survived the Karstula correction');
         continue;

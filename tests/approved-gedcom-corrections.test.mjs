@@ -272,6 +272,7 @@ for(const [id,f] of before.families){
   case 'F715': expected.children=replaceChild(replaceChild(expected.children,johnBucco,null),'I352094788860',null); break;
   case 'F2269': expected.children.push('I_LAA_KATARZYNA_OWCZARCZAK_18920123','I_LAA_EDMUND_OWCZARZAK_19030613'); break;
   case 'F537': expected.children.push('I_LAA_ALBINA_AURORE_CHAMPAGNE_18860221'); break;
+  case 'F798': expected.children=replaceChild(expected.children,'I350041064177',null); break;
   case 'F1253': expected.children=replaceChild(expected.children,'I352058969978',null).concat(before.families.get('F1081').children.map(map)); break;
   case 'F1967': expected.children.push(...before.families.get('F1080').children.map(map)); break;
   case 'F395': expected.children=replaceChild(expected.children,'I79003190525',null); break;
@@ -298,6 +299,7 @@ for(const r of before.relationships){
  if(r.familyId==='F276'&&r.type!=='spouse'&&ohrMoved.includes(r.to)) continue;
  if(r.familyId==='F2034'&&r.type!=='spouse'&&r.to==='I40538616806') continue;
  if(r.familyId==='F370'&&r.type!=='spouse'&&r.to===elsaPajari) continue;
+ if(r.familyId==='F798'&&r.type!=='spouse'&&r.to==='I40538616851') continue;
  if(r.familyId==='F1253'&&r.type!=='spouse'&&r.to==='I352058970749') continue;
  if(r.familyId==='F395'&&r.type!=='spouse'&&r.to==='I79003190525') continue;
  if(r.familyId==='F39'&&r.type!=='spouse'&&niemiReassigned.includes(r.to)) continue;
@@ -2166,4 +2168,22 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert(text.includes('1 MILI U.S. Army, World War I'));
  assert.doesNotMatch(text,/combat|1 OBJE|1 FAMS/i);
  assert.equal(after.sources.get('S_LAA_VA_NCA_EDWARD_FRANCIS_DYSARZ').url,'https://www.data.va.gov/resource/3u66-fxug.json?decedent_id=3262216');
+}
+
+// The original Takalo household puts the 1873 infant beside, not under, Frank.
+{
+ const kept='I350041064177', duplicate='I40538616851', adult='I40538616852';
+ const p=after.individuals.get(kept);
+ assert.equal(primaryFamilyOfOrigin(p),'F809');
+ assert.ok(before.families.get('F798').children.includes(duplicate));
+ assert.deepEqual(after.families.get('F798').children,before.families.get('F798').children.filter(id=>id!==duplicate));
+ assert.deepEqual(after.families.get('F809').children,before.families.get('F809').children);
+ assert.ok(!after.individuals.has(duplicate));
+ assert.equal(primaryFamilyOfOrigin(after.individuals.get(adult)),'F798');
+ assert.deepEqual(after.individuals.get(adult).fams,before.individuals.get(adult).fams);
+ assert.ok(p.rawLines.includes('1 NAME Ida /TakaEilola/'));
+ assert.ok(p.rawLines.includes('1 UID 5644FD2AB716248444AC88B9D0000220'));
+ assert.equal(p.rawLines.filter(line=>line==='1 BIRT').length,1);
+ assert.equal(p.rawLines.filter(line=>line==='1 DEAT').length,1);
+ assert.ok(savedRecordsForIndividual(p,after.sources).some(r=>r.url.endsWith('/181.htm')));
 }

@@ -1,5 +1,6 @@
 // Approved identity corrections, preserving the archival source file.
 export const approvedMerges = [
+ {keep:'I350041064177',remove:'I40538616851',reason:'Ida Johanintytär Eilola, born 25 December 1873: original Merijärvi household register p. 36 places her with parents Johan and Greta Lisa alongside her brother Frans Eliel. Identical birth and death dates; remove the contradicted F798 child link, preserving the F809 identity.'},
  {keep:'I40538616866',remove:'I352249822068',reason:'Johan Johansson Taka-Eilola: exact birth date in original childhood and adult communion books, same parish burial, and shared archival citation; retain adult ID, children and photos while carrying F816 birth family.'},
  {keep:'I352058969970',remove:'I350034390538',reason:'Carl Henric: exact 2 January 1815 birth and original baptism names both parents in the consolidated Pölkki family.'},
  {keep:'I352058969969',remove:'I350034390537',reason:'Maja Stina: original September 1819 baptism and identical 5 May 1820 death in the same Pölkki family.'},
@@ -86,6 +87,8 @@ export function reconcileGedcom(text, merges=approvedMerges, familyMerges=merges
 // Simon Hellman: City of Sturgis cemetery register p. 46 and Lawrence County official history.
 // https://www.lawrence.sd.us/257/History
 export const approvedRecordCorrections = [
+  {"id":"I350041064177","changes":[["\n1 FAMC @F798@",""],["\n1 BIRT\n2 DATE 25 DEC 1873\n2 PLAC Merijarvi, Oulu, Finland",""],["\n1 DEAT\n2 DATE 8 JUN 1874\n2 PLAC Merijarvi, Oulu, Finland",""]]},
+  {"id":"F798","changes":[["\n1 CHIL @I350041064177@",""]]},
   {"id":"F774","changes":[["1 CHIL @I40538615345@","1 CHIL @I40538615345@\n1 MARC\n2 DATE 3 MAR 1672\n2 PLAC Batiscan, Québec\n2 SOUR @S_LAA_CUSSON_DESSUREAU_BOUARD_CONTRACT_1672@\n3 PAGE Jean Cusson notarial marriage contract, original frames 476–477. This is not a record of the marriage ceremony."]]},
   {"id":"I352484824510","changes":[["1 FAMS @F774@","1 FAMS @F774@\n1 RESI\n2 DATE 3 MAR 1672\n2 PLAC Batiscan, Québec\n2 SOUR @S_LAA_CUSSON_DESSUREAU_BOUARD_CONTRACT_1672@\n3 PAGE The original identifies François Dessuraux as a resident of Batiscan, native of Saint-Pantaléon in Bourgogne, and son of Jean Dessuraux and Anne Poraux. It does not attest military service or prove that he did not serve."]]},
   {"id":"I352484824527","changes":[["1 FAMS @F774@","1 FAMS @F774@\n1 RESI\n2 DATE 3 MAR 1672\n2 PLAC Batiscan, Québec\n2 SOUR @S_LAA_CUSSON_DESSUREAU_BOUARD_CONTRACT_1672@\n3 PAGE The original identifies Marie Bouard as a resident of Batiscan and the widow of Jacques Antrade. No additional spouse profile or links are inferred from this citation."]]},

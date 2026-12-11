@@ -2412,6 +2412,19 @@ for(const [id, role] of [
 }
 
 {
+ const teofil=after.individuals.get('I_LAA_TEOFIL_DYSARZ_18880903');
+ const raw=teofil.rawLines.join('\n');
+ assert.match(raw,/Deed to Dysarz recorded: Plan 736, Lot 378\n2 DATE 22 OCT 1928/);
+ assert.match(raw,/Deed from Dysarz indexed: Plan 736, Lot 378\n2 DATE 12 OCT 1940/);
+ assert.doesNotMatch(raw,/^1 (RESI|OBJE)\b/m);
+ const urls=savedRecordsForIndividual(teofil,after.sources).map(r=>r.url);
+ for(const suffix of ['large-255.html','Malden-Land-Instruments-1900-31.pdf#page=153','Malden-Land-Instruments-1931-55.pdf#page=114']){
+   assert(urls.some(url=>url?.endsWith(suffix)),suffix);
+ }
+ assert(!urls.some(url=>url?.includes('large-64.html')),'unidentified theater image must not be linked');
+}
+
+{
  const id='S_LAA_HUMBOLDT_TIMES_JOHNSON_EILOLA_1898', family='F1540';
  const a=after.families.get(family), b=before.families.get(family);
  assert.deepEqual(a.children,b.children);

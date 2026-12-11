@@ -2121,7 +2121,15 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
    assert.match(block(effective,'S_LAA_PTG_NOWA_CERKIEW_GRUCZA_BAPTISMS'),/Index entries viewed; original images not viewed/);
    assert.match(rawPerson,/1 RESI\n2 DATE 6 MAY 1943\n2 PLAC 4124 Clippert Street, Detroit/);
    assert.match(rawPerson,/1 OCCU Self-employed real estate operator/);
-   assert.match(rawPerson,/1 OCCU Insurance sales/);
+   assert.match(rawPerson,/1 OCCU Insurance sales\n2 DATE 1940[\s\S]*?Sheet 5A, line 38 records an insurance agent working from home/);
+   for (const [person, line] of [[id,38],[emelia,39]]) {
+    const personRecord=block(effective,person);
+    for (const year of [1935,1940]) {
+     assert.ok(personRecord.includes(`1 RESI\n2 DATE 1 APR ${year}\n2 PLAC 4124 Clippert Street, Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_NARA_1940_DYSARZ_CLIPPERT_HOUSEHOLD@\n3 PAGE Sheet 5A, line ${line}`));
+    }
+    assert.doesNotMatch(personRecord,/^1 NATU\b/m);
+   }
+   assert.match(block(effective,'S_LAA_NARA_1940_DYSARZ_CLIPPERT_HOUSEHOLD'),/84-1153.*00732.*Original schedule inspected/s);
    assert.match(rawPerson,/1 OCCU Blacksmith\n2 SOUR @S_LAA_PGSNYS_DYSARZ_CLIPPERT_MEMOIR@/);
    assert.match(rawPerson,/2 TYPE Funeral service\n2 DATE 1943\n2 PLAC St\. Francis Church/);
    assert.match(block(effective,emelia),/1 RESI\n2 PLAC 4124 Clippert Street/);

@@ -2072,6 +2072,13 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
    assert.match(rawPerson,/1 BURI\n2 PLAC Mount Olivet Cemetery/);
    assert.match(rawPerson,/Frances Azak/);
    assert.match(block(effective,'S_LAA_MICHIGAN_MATILDA_WYZLIC_DEATH_1938'),/982 1711; local register 107/);
+  } else if (id==='I_LAA_JOHANN_DYSARZ_WYSIN_1861') {
+   assert.match(rawPerson,/1 NAME John \/Dysarz\//);
+   assert.match(rawPerson,/1 RESI\n2 DATE 6 MAY 1943\n2 PLAC 4124 Clippert Street, Detroit/);
+   assert.match(rawPerson,/1 OCCU Self-employed real estate operator/);
+   assert.match(rawPerson,/1 DEAT\n2 DATE 6 MAY 1943\n2 PLAC Detroit, Wayne, Michigan, USA/);
+   assert.match(rawPerson,/1 BURI\n2 DATE 11 MAY 1943\n2 PLAC Mount Elliott Cemetery/);
+   assert.match(block(effective,'S_LAA_MI_CERT_JOHANN_DYSARZ_1943'),/State file 307017.*bcd745ed/s);
   } else if (id!=='I_LAA_THERESIA_DYSARZ_WYSIN_1869') assert.doesNotMatch(rawPerson,/^1 (DEAT|BURI)\b/m);
  }
  assert.match(block(effective,origin),/1 MARR\n2 DATE 1852\n2 PLAC Wysin/);

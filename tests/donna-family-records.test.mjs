@@ -941,6 +941,15 @@ assert.match(ruthSebastian.rawLines.join('\n'), /S_LAA_NARA_1940_SHERMAN_SEBASTI
 assert(effective.sources.has('S_LAA_NARA_1940_SHERMAN_SEBASTIAN_GENTNER'));
 assert(effective.sources.has('S_LAA_GENTNER_COLLATERAL_GLADYS_LABEAU'));
 
+const gentner1930 = 'S_LAA_NARA_1930_SHERMAN_SEBASTIAN_GENTNER';
+assert(effective.sources.has(gentner1930));
+for (const p of [ruthSebastian, ruthLouise]) {
+  const lines = p.rawLines.join('\n');
+  assert(lines.includes(`1 RESI\n2 DATE APR 1930\n2 PLAC Sherman Township, Huron, Michigan, USA\n2 SOUR @${gentner1930}@`));
+  assert(lines.includes(`1 SOUR @${gentner1930}@\n2 PAGE Sheet 3A`));
+}
+assert(ruthSebastian.rawLines.join('\n').includes(`1 OCCU Farmer\n2 DATE APR 1930\n2 PLAC Sherman Township, Huron, Michigan, USA\n2 SOUR @${gentner1930}@`));
+
 const stephenRuth = effective.individuals.get('I_LAA_STEPHEN_GENTNER_1879');
 const mathildaRuth = effective.individuals.get('I_LAA_MATHILDA_GENTNER_WIFE_OF_STEPHEN');
 const stephenMathilda = effective.families.get('F_LAA_STEPHEN_GENTNER_MATHILDA');

@@ -2117,3 +2117,14 @@ for (const [id, born, bap, src, image] of [
  assert.ok(after.sources.get(src).url.endsWith('/'+image+'.htm'));
  if(id==='I40538616848') assert.ok(render.includes('1 CHR\n2 DATE 6 JAN 1860\n2 PLAC Merijarvi, Oulu, Finland'));
 }
+
+// The parish household register confirms the farm residence, not the place of delivery or death.
+for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
+ const p=after.individuals.get(id), original=before.individuals.get(id);
+ const source='S_LAA_MERIJARVI_TAKALO_EILOLA_HOUSEHOLD_1865_1874';
+ assert.equal(primaryFamilyOfOrigin(p), 'F809');
+ for (const key of ['famc','fams','birth','death']) assert.deepEqual(p[key],original[key]);
+ assert(p.rawLines.join('\n').includes(`1 RESI\n2 DATE BET ${year} AND 1874\n2 PLAC Takalo Eilola farm No. 14, Merijärvi, Finland\n2 SOUR @${source}@`));
+ assert(p.rawLines.join('\n').includes(`1 SOUR @${source}@`));
+ assert(after.sources.get(source).url.endsWith('/181.htm'));
+}

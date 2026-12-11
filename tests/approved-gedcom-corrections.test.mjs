@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {reconcileGedcom,approvedMerges,approvedFamilyMerges} from '../src/gedcom-reconciliation.js';
 import {parseGedcomFamilies,validateGedcomFamilyGraph,primaryFamilyOfOrigin,savedRecordsForIndividual} from '../src/gedcom-family-parser.js';
+import {recordedServiceRoles} from '../src/historical-distinction.js';
 
 const file=fs.readdirSync(new URL('../',import.meta.url)).find(x=>x.endsWith('.ged'));
 const raw=fs.readFileSync(new URL('../'+file,import.meta.url),'utf8');
@@ -2208,4 +2209,20 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.ok(saved.some(r=>r.url.includes('185030')&&r.url.endsWith('#page=67')));
  assert.ok(saved.some(r=>r.url.includes('ms-671')&&r.url.endsWith('#page=7')));
  assert.ok(saved.some(r=>r.url.endsWith('14.-Jack-Ruohonen-document1.pdf#page=11')));
+}
+
+// Cemetery and individual enlistment citations support service, not combat.
+for(const [id, role] of [
+ ['I40538615399','Corporal, U.S. Army, World War II'],
+ ['I40538615387','Corporal, U.S. Army'],
+]) {
+ const p=after.individuals.get(id), a=before.individuals.get(id);
+ for(const key of ['birth','death','famc','fams']) assert.deepEqual(p[key],a[key]);
+ assert.deepEqual(p.rawLines.filter(l=>l.startsWith('1 OBJE')),a.rawLines.filter(l=>l.startsWith('1 OBJE')));
+ assert.equal(recordedServiceRoles(p).militaryRole,role);
+ assert.equal(p.rawLines.filter(l=>l.startsWith('1 MILI ')).length,1);
+ assert.ok(!p.rawLines.some(l=>/^1 MILI .*combat/i.test(l)));
+ const records=savedRecordsForIndividual(p,after.sources);
+ assert.ok(records.some(r=>r.url.endsWith('Oskar-Cemetery-Listings.pdf#page=2')));
+ assert.ok(records.some(r=>r.url.endsWith('/ww2enlistments.html')));
 }

@@ -123,6 +123,21 @@ const linkedLeroy = effective.individuals.get('I_LAA_LEROY_BOOMS_1910');
 assert.deepEqual(linkedLeroy.famc.map(({ familyId }) => familyId), ['F_LAA_JOHN_BOOMS_ELIZABETH_BISCHER']);
 assert.ok(linkedLeroy.rawLines.includes('1 FAMS @F_LAA_LEROY_BOOMS_HELEN_EPPENBROCK@'));
 
+const messingFamily = effective.families.get('F_LAA_BERNARD_MESSING_ROSALINE_BOOMS');
+assert.equal(messingFamily.husb, 'I_LAA_BERNARD_MESSING_19100130');
+assert.equal(messingFamily.wife, 'I_LAA_ROSALINE_BOOMS_CHILD_OF_JOHN');
+assert.deepEqual(messingFamily.children, ['I_LAA_RICHARD_ARTHUR_MESSING_19380411', 'I_LAA_FREDERICK_MESSING_SON_OF_BERNARD']);
+assert.equal(messingFamily.marriage.date, '23 MAY 1936');
+assert.match(messingFamily.marriage.place, /^St[.] Anthony Catholic Church, Helena,/);
+assert.deepEqual(effective.individuals.get('I_LAA_ROSALINE_BOOMS_CHILD_OF_JOHN').famc.map(x=>x.familyId), ['F_LAA_JOHN_BOOMS_ELIZABETH_BISCHER']);
+for (const id of ['I_LAA_BERNARD_MESSING_19100130', 'I_LAA_ROSALINE_BOOMS_CHILD_OF_JOHN', 'I_LAA_RICHARD_ARTHUR_MESSING_19380411']) {
+  const row = effective.individuals.get(id);
+  assert.ok(savedRecordsForIndividual(row,effective.sources).some(r=>r.url.endsWith('00815.jpg')));
+}
+assert.ok(savedRecordsForIndividual(effective.individuals.get('I_LAA_RICHARD_ARTHUR_MESSING_19380411'),effective.sources).some(r=>r.url.endsWith('Messing_Richard_2025-06-08.jpg')));
+assert.equal(effective.individuals.get('I_LAA_FREDERICK_MESSING_SON_OF_BERNARD').death.date, 'BEF 3 FEB 2006');
+assert.match(effective.individuals.get('I_LAA_HELEN_EPPENBROCK_BOOMS').rawLines.join('\n'), /1 DEAT\n2 DATE 9 JAN 2000\n2 PLAC Harbor Beach/);
+
 const takaloWedding = effective.families.get('F816');
 assert.equal(takaloWedding.marriage.date, '18 DEC 1794');
 assert.ok(takaloWedding.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_KAUPPILA_EILOLA_MARR_1794@'));

@@ -2318,6 +2318,21 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.ok(saved.some(r=>r.url.includes('rmbd_192001_15_directorsofnational')&&r.url.endsWith('#page=59')));
 }
 
+// The 1920 Hancock original records Ida and Eva as sisters in one home.
+{
+ const id='S_LAA_HANCOCK_EILOLA_SISTERS_1920';
+ const pairs=[['I40538616852',7,'Visiting nurse'],['I40538615386',8,'Public school teacher']];
+ for (const [pid,line,occupation] of pairs) {
+  const p=after.individuals.get(pid), archived=before.individuals.get(pid);
+  for (const k of ['famc','fams','birth','death']) assert.deepEqual(p[k],archived[k]);
+  assert.ok(p.rawLines.join('\n').includes(`1 OCCU ${occupation}\n2 DATE 1920`));
+  assert.ok(savedRecordsForIndividual(p,after.sources).some(r=>r.url.endsWith('/14thcensusofpopu768unit/page/n993/mode/1up')&&r.detail.includes(`line ${line},`)));
+ }
+ const eva=after.individuals.get('I40538615386').rawLines.join('\n');
+ assert.ok(eva.includes('1 RESI\n2 DATE 2 JAN 1920\n2 PLAC 718 Quincy Street, Hancock, Houghton, Michigan, USA'));
+ assert.ok(!after.individuals.get('I350041064177').rawLines.some(x=>x.includes(id)));
+}
+
 // The viewed Stanton schedule corroborates ten existing deceased household members.
 {
  const source='S_LAA_STANTON_EILOLA_CENSUS_1920';

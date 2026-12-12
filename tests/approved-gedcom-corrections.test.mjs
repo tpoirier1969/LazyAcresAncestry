@@ -2163,7 +2163,7 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
    assert.match(rawPerson,/1 BURI\n2 DATE 11 MAY 1943\n2 PLAC Mount Elliott Cemetery/);
    assert.match(block(effective,'S_LAA_MI_CERT_JOHANN_DYSARZ_1943'),/State file 307017.*bcd745ed/s);
   } else if(id==='I_LAA_AUGUSTINA_DYSARZ_WYSIN_1866') {
-   assert.match(rawPerson,/1 DEAT\n2 DATE 1953\n2 SOUR @S_LAA_ELOISE_MISHKIE_1953_COMPILED@/);
+   assert.match(rawPerson,/1 DEAT\n2 DATE 6 FEB 1953\n2 PLAC Eloise, Wayne, Michigan, USA\n2 SOUR @S_LAA_BURTON_ELOISE_AUGUSTA_MISHKE_1953@/);
    assert.match(rawPerson,/1 FAMS @F_LAA_ANTONI_MYSZKER_AUGUSTINA_DYSARZ@/);
    assert.doesNotMatch(rawPerson,/^1 BURI\b/m);
   } else if (id!=='I_LAA_THERESIA_DYSARZ_WYSIN_1869') assert.doesNotMatch(rawPerson,/^1 (DEAT|BURI)\b/m);

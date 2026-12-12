@@ -2318,6 +2318,22 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.ok(saved.some(r=>r.url.includes('rmbd_192001_15_directorsofnational')&&r.url.endsWith('#page=59')));
 }
 
+// The viewed Stanton schedule corroborates ten existing deceased household members.
+{
+ const source='S_LAA_STANTON_EILOLA_CENSUS_1920';
+ const ids=["I40538616845", "I40538616861", "I40538615415", "I40538615393", "I40538615436", "I40538616857", "I40538615399", "I40538615374", "I40538615425", "I40538615372"];
+ for (const [i,id] of ids.entries()) {
+  const p=after.individuals.get(id), archive=before.individuals.get(id);
+  for (const key of ['famc','fams','birth','death']) assert.deepEqual(p[key],archive[key]);
+  const row=i+5;
+  assert.ok(p.rawLines.join('\n').includes(`2 DATE 1920\n2 PLAC Stanton, Houghton, Michigan, USA\n2 SOUR @${source}@\n3 PAGE Sheet 14A, line ${row}, dwelling 217, family 227.`));
+  assert.ok(savedRecordsForIndividual(p,after.sources).some(r=>r.url==='https://archive.org/details/14thcensusofpopu769unit/page/n962/mode/1up'&&r.detail.includes(`line ${row},`)));
+ }
+ const son=after.individuals.get('I40538615393');
+ assert.ok(son.rawLines.join('\n').includes('1 OCCU Laborer on a general farm\n2 DATE 1920'));
+ assert.ok(!after.individuals.get('I40538615387').rawLines.some(x=>x.includes(source)));
+}
+
 // Cemetery and individual enlistment citations support service, not combat.
 for(const [id, role] of [
  ['I40538615399','Corporal, U.S. Army, World War II'],

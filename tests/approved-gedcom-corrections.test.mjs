@@ -2383,7 +2383,7 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  const alvarText=alvar.rawLines.join('\n');
  assert.match(alvarText,/1 OCCU Teacher, Redridge School\n2 PLAC Redridge, Stanton Township, Houghton, Michigan, USA/);
  assert.doesNotMatch(alvarText,/1 OCCU Teacher, Redridge School\n2 DATE/);
- assert.ok(savedRecordsForIndividual(alvar,after.sources).some(r=>r.url.endsWith('/Rauhala-School.pdf#page=2')&&r.title.includes('Redridge')));
+ assert.ok(savedRecordsForIndividual(alvar,after.sources).some(r=>r.url.endsWith('/history-assets/docs/Rauhala-School.pdf#page=2')&&r.title.includes('Redridge')));
  assert.deepEqual(alvar.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(alvar.id).rawLines.filter(l=>l.startsWith('1 OBJE')));
  const son=after.individuals.get('I40538615393');
  assert.ok(son.rawLines.join('\n').includes('1 OCCU Laborer on a general farm\n2 DATE 1920'));

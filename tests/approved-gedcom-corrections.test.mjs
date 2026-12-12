@@ -2343,7 +2343,12 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  const saved=savedRecordsForIndividual(person,after.sources);
  assert.ok(saved.some(r=>r.url.includes('185030')&&r.url.endsWith('#page=67')));
  assert.ok(saved.some(r=>r.url.includes('ms-671')&&r.url.endsWith('#page=7')));
- assert.ok(saved.some(r=>r.url.endsWith('14.-Jack-Ruohonen-document1.pdf#page=11')));
+ assert.ok(saved.some(r=>r.url.endsWith('/history-assets/docs/14.-Jack-Ruohonen-document1.pdf#page=11')));
+ const portraitUrl='https://www.stantontownship.com/history-assets/images/Frank-Klara-Eilola-1-Medium.jpg';
+ assert.equal(saved.filter(r=>r.url===portraitUrl).length,1);
+ const clara=after.individuals.get('I40538616861');
+ assert.equal(savedRecordsForIndividual(clara,after.sources).filter(r=>r.url===portraitUrl).length,1);
+ assert.deepEqual(clara.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get('I40538616861').rawLines.filter(l=>l.startsWith('1 OBJE')));
  assert.ok(text.includes('1 OCCU Fish merchant, Frank Eilola & Co.\n2 DATE 1919\n2 PLAC Corner of Quincy and Lake streets, Hancock, Houghton, Michigan, USA'));
  assert.ok(saved.some(r=>r.url.includes('184466')&&r.url.endsWith('#page=31')));
  assert.ok(text.includes('1 OCCU Co-founder, Frank Eilola & Co.\n2 DATE 1906'));

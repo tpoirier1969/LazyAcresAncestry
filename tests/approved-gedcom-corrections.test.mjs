@@ -2618,3 +2618,19 @@ for(const [id, role] of [
  assert.ok(!genevieve.birth?.date && !genevieve.fams.length);
  assert.ok(savedRecordsForIndividual(viola,after.sources).some(s=>s.url?.includes('51154784')));
 }
+
+{
+ const spouseFamily='F_LAA_JACOB_GENTNER_MAGDALENA_ESSENMACHER';
+ const portraits=[
+  ['I_LAA_JACOB_GENTNER_1867','S_LAA_DON_GENTNER_JACOB_PORTRAIT','1027','10275'],
+  ['I_LAA_MAGDALENA_ESSENMACHER_1870','S_LAA_DON_GENTNER_MAGDALENA_PORTRAIT','1028','10287']
+ ];
+ for(const [id,source,page,entry] of portraits) {
+  const person=after.individuals.get(id);
+  assert.ok(person.fams.includes(spouseFamily));
+  assert.ok(person.rawLines.includes('1 SOUR @'+source+'@'));
+  const record=savedRecordsForIndividual(person,after.sources).find(r=>r.url?.endsWith('/'+page+'.html') && r.detail?.includes('entry '+entry));
+  assert.ok(record);
+  assert.doesNotMatch(person.rawLines.join('\n'),/\n1 OBJE\b/);
+ }
+}

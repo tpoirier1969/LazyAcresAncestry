@@ -85,6 +85,17 @@ const takaloHelena = effective.individuals.get('I40538616875');
 assert.equal(takaloHelena.death.date, '9 FEB 1838');
 assert.equal(takaloHelena.rawLines.filter(line => line === '1 DEAT').length, 1);
 assert.ok(savedRecordsForIndividual(takaloHelena, effective.sources).some(record => record.url.endsWith('/183.htm')));
+assert.equal(takaloHelena.birth.date, '17 JUN 1768');
+assert.ok(takaloHelena.rawLines.join('\n').includes('1 BAPM\n2 DATE 19 JUN 1768'));
+assert.ok(savedRecordsForIndividual(takaloHelena, effective.sources).some(record => record.url.endsWith('/5882166659/50')));
+assert.deepEqual(takaloHelena.famc.map(({ familyId }) => familyId), ['F158']);
+assert.ok(takaloHelena.rawLines.includes('2 SOUR @S_LAA_PYHAJOKI_TAKALO_EILOLA_1763_1768@'));
+assert.ok(savedRecordsForIndividual(takaloHelena, effective.sources).some(record => record.url.endsWith('/134.htm')));
+const helenaParents = effective.families.get('F158');
+assert.equal(helenaParents.husb, 'I40538616876');
+assert.equal(helenaParents.wife, 'I40538616024');
+assert.equal(helenaParents.marriage.date, '11 DEC 1765');
+assert.ok(helenaParents.rawLines.includes('2 SOUR @S_LAA_PYHAJOKI_TAKALO_LANGILA_MARR_1765@'));
 const boomsCemetery = 'St. Anthony Catholic Cemetery, Helena, Huron, Michigan, USA';
 for (const [id, date, page] of [
   ['I_LAA_HELEN_EPPENBROCK_BOOMS', '9 JAN 2000', 11],

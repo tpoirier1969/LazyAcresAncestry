@@ -2249,6 +2249,13 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.doesNotMatch(mary, /1 RESI\n2 DATE [^\n]*1950\n2 PLAC Astoria,/);
  assert.match(mary, /1 RESI\n2 DATE BET 1953 AND 1954\n2 PLAC Astoria,[^\n]*\n2 SOUR @S_LAA_ASTORIA_POLK_1953_54_PALO@/);
  assert.match(mary, /1 OCCU Teacher, Lewis and Clark School\n2 DATE BET 1953 AND 1954/);
+ assert.match(mary, /1 OCCU Teacher, Lewis and Clark Elementary School\n2 DATE 1965/);
+ assert.match(mary, /771 Nehalem Avenue as widow of Sigfrid B Palo/);
+ assert.match(palo, /1 OCCU Carpenter for Ernest W\. Hendrickson\n2 DATE 1946/);
+ assert.match(palo, /retired at 771 Nehalem Avenue with Mary E Palo/);
+ for (const [edition, page] of [[1946, 226], [1963, 186], [1965, 189]]) {
+   assert.ok(after.sources.get(`S_LAA_ASTORIA_POLK_${edition}_PALO`).url.endsWith(`/page/${page}/mode/1up`));
+ }
  assert.match(mary, /2 TYPE Youth dance instructor\n2 DATE NOV 1948/);
  assert.match(palo, /1 OCCU Carpenter\n2 DATE BET 1949 AND 1950/);
  assert.match(palo, /1 OCCU Carpenter\n2 DATE BET 1953 AND 1954/);

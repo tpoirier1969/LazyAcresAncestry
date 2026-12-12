@@ -2226,6 +2226,25 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert(after.sources.get(source).url.endsWith('/181.htm'));
 }
 
+// The 1950 wedding announcement adds an event, not a new family or a proved move for the bride.
+{
+ const citation = 'S_LAA_CLINTON_REPUBLICAN_NEWS_PALO_EILOLA_1950';
+ const household = after.families.get('F371');
+ assert.equal(household.marriage.date, '27 JAN 1950');
+ assert.match(household.rawLines.join('\n'), /1 MARR\n2 DATE 27 JAN 1950\n2 PLAC Wyoming Park Evangelical United Brethren Church, Grand Rapids, Kent, Michigan, USA\n2 SOUR @S_LAA_CLINTON_REPUBLICAN_NEWS_PALO_EILOLA_1950@/);
+ const edges = f => f.rawLines.filter(line => /^1 (HUSB|WIFE|CHIL) @/.test(line));
+ assert.deepEqual(edges(household), edges(before.families.get('F371')));
+ for (const id of ['I40538616857','I40538616283']) {
+  const p = after.individuals.get(id), archived = before.individuals.get(id);
+  for (const key of ['famc','fams','birth','death']) assert.deepEqual(p[key], archived[key]);
+  assert.ok(p.rawLines.includes(`1 SOUR @${citation}@`));
+ }
+ assert.match(after.individuals.get('I40538616857').rawLines.join('\n'), /1 OCCU Public-school physical education teacher\n2 DATE BEF 27 JAN 1950/);
+ assert.doesNotMatch(after.individuals.get('I40538616857').rawLines.join('\n'), /^2 PLAC Astoria,/m);
+ assert.match(after.individuals.get('I40538616283').rawLines.join('\n'), /1 RESI\n2 DATE 27 JAN 1950\n2 PLAC Astoria,/);
+ assert.match(after.sources.get(citation).url, /\/3437#page=5$/);
+}
+
 // The exact 1930 Hancock schedule names the existing couple without resolving the wedding date.
 {
  const src='S_LAA_NARA_1930_HANCOCK_RUPPE_HOUSEHOLD';

@@ -2240,7 +2240,17 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
   assert.ok(p.rawLines.includes(`1 SOUR @${citation}@`));
  }
  assert.match(after.individuals.get('I40538616857').rawLines.join('\n'), /1 OCCU Public-school physical education teacher\n2 DATE BEF 27 JAN 1950/);
- assert.doesNotMatch(after.individuals.get('I40538616857').rawLines.join('\n'), /^2 PLAC Astoria,/m);
+ const mary = after.individuals.get('I40538616857').rawLines.join('\n');
+ const palo = after.individuals.get('I40538616283').rawLines.join('\n');
+ assert.doesNotMatch(mary, /1 RESI\n2 DATE [^\n]*1950\n2 PLAC Astoria,/);
+ assert.match(mary, /1 RESI\n2 DATE BET 1953 AND 1954\n2 PLAC Astoria,[^\n]*\n2 SOUR @S_LAA_ASTORIA_POLK_1953_54_PALO@/);
+ assert.match(mary, /1 OCCU Teacher, Lewis and Clark School\n2 DATE BET 1953 AND 1954/);
+ assert.match(mary, /2 TYPE Youth dance instructor\n2 DATE NOV 1948/);
+ assert.match(palo, /1 OCCU Carpenter\n2 DATE BET 1949 AND 1950/);
+ assert.match(palo, /1 OCCU Carpenter\n2 DATE BET 1953 AND 1954/);
+ assert.match(palo, /Page 225 lists Sigfred B Palo at 264 Alameda Avenue/);
+ assert.match(palo, /Page 160 lists Ben Palo at 265 Alameda Avenue/);
+ assert.match(after.sources.get('S_LAA_ASTORIA_POLK_1953_54_PALO').url, /\/page\/n159$/);
  assert.match(after.individuals.get('I40538616283').rawLines.join('\n'), /1 RESI\n2 DATE 27 JAN 1950\n2 PLAC Astoria,/);
  assert.match(after.sources.get(citation).url, /\/3437#page=5$/);
 }

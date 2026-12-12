@@ -957,6 +957,16 @@ assert.ok(!ruthHerbert.death.place);
 assert.deepEqual(ruthHerbert.fams, []);
 assert.match(ruthHerbert.rawLines.join('\n'), /1 OCCU Farm laborer\n2 DATE 17 APR 1940/);
 assert.ok(savedRecordsForIndividual(ruthHerbert, effective.sources).some(record => record.url?.includes('m-t0627-01758-00811')));
+// The two original newspaper issues corroborate vital details and document school.
+const louisaObituary = 'S_LAA_HARBOR_BEACH_TIMES_LOUISA_GENTNER_19400202';
+const herbertGraduation = 'S_LAA_HARBOR_BEACH_TIMES_HERBERT_GENTNER_19350607';
+assert(effective.sources.has(louisaObituary));
+assert(effective.sources.has(herbertGraduation));
+assert(louiseLines.includes('1 NAME Louisa H. /Gentner/'));
+assert(louiseLines.includes('certificate’s burial destination of Ubly'));
+assert(savedRecordsForIndividual(ruthLouise, effective.sources).some(record => record.url?.includes('49f943d5-9714-460e-9743-4a20dc9ed13c')));
+assert(savedRecordsForIndividual(ruthHerbert, effective.sources).some(record => record.url?.includes('ad355f0b-eff9-4bfd-938c-6db18b4b85ec')));
+assert(ruthHerbert.rawLines.join('\n').includes('1 EDUC Saints Peter and Paul parish school graduation\n2 DATE JUN 1935'));
 const ruthIreneRecords = savedRecordsForIndividual(ruthIrene, effective.sources);
 assert.ok(ruthIreneRecords.some(record => record.url?.includes('michigancensus00reel990/page/n102')));
 assert.ok(ruthIreneRecords.some(record => record.url?.endsWith('/gentner/1038.html')));

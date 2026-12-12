@@ -921,6 +921,18 @@ assert.doesNotMatch(orrinFamily.rawLines.join('\n'), /^1 MARR/m);
 assert(effective.sources.has('S_LAA_MARY_ROSE_GENTNER_NOTICE_1999'));
 
 // Original Ruth household and distinct namesakes; no inferred wedding.
+
+const maryJosephine = effective.individuals.get('I_LAA_MARIA_JOSEPHA_HORMUTH');
+const maryJosephineObituary = 'S_LAA_HARBOR_BEACH_TIMES_MARY_JOSEPHINE_GENTNER_19230615';
+assert.equal(maryJosephine.birth.date, 'NOV 1839');
+assert.deepEqual(maryJosephine.death, {date:'10 JUN 1923'});
+assert(maryJosephine.alternateNames.includes('Mary Josephine Gentner'));
+assert.doesNotMatch(maryJosephine.rawLines.join('\n'), /^1 (BURI|OBJE)\b/m);
+assert(savedRecordsForIndividual(maryJosephine, effective.sources).some(record => record.url?.includes('e5262943-419b-4677-8ff8-78dde42dab7c')));
+const maryJosephineFamily = effective.families.get('F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
+assert.equal(maryJosephineFamily.wife, maryJosephine.id);
+assert.equal(maryJosephineFamily.children.length, 11);
+assert(maryJosephineFamily.citations.some(citation => citation.sourceId === maryJosephineObituary));
 const ruthSebastian = effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876');
 const ruthLouise = effective.individuals.get('I_LAA_LOUISE_GENTNER_WIFE_OF_SEBASTIAN');
 const ruthGladys = effective.individuals.get('I_LAA_GLADYS_GENTNER_DAUGHTER_OF_SEBASTIAN');

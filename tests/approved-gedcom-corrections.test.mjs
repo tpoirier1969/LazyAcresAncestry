@@ -2243,6 +2243,8 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.match(paul,/TYPE Trustee, Michigan State Elks Association\n2 DATE BET 1933 AND 1935/);
  assert.match(paul,/TYPE Ordered summer cottage kit\n2 DATE 5 JUL 1939/);
  assert.match(record('S_LAA_HABS_RUPPE_ALADDIN_ORDER_1939'),/HABS MI-121.*figure 10/);
+ assert.match(paul,/1 EVEN\n2 TYPE President, Hancock Chamber of Commerce\n2 DATE 1922\n2 PLAC Hancock, Houghton, Michigan, USA\n2 SOUR @S_LAA_HABS_HANCOCK_CHAMBER_RUPPE_1922@/);
+ assert.match(record('S_LAA_HABS_HANCOCK_CHAMBER_RUPPE_1922'),/Serial 5-C, pp\. 279–280\. HABS inspected; cited hearing pages not inspected/);
  assert.match(record('S_LAA_ELKS_PAUL_RUPPE_TRUSTEE_1933_1935'),/September 1933.*September 1934.*September 1935/);
 }
 

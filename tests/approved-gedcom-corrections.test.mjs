@@ -2311,6 +2311,11 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.ok(saved.some(r=>r.url.endsWith('14.-Jack-Ruohonen-document1.pdf#page=11')));
  assert.ok(text.includes('1 OCCU Fish merchant, Frank Eilola & Co.\n2 DATE 1919\n2 PLAC Corner of Quincy and Lake streets, Hancock, Houghton, Michigan, USA'));
  assert.ok(saved.some(r=>r.url.includes('184466')&&r.url.endsWith('#page=31')));
+ assert.ok(text.includes('1 OCCU Co-founder, Frank Eilola & Co.\n2 DATE 1906'));
+ assert.ok(text.includes('1 OCCU Director, Citizens National Bank\n2 DATE 1920'));
+ assert.ok(text.includes('1 OCCU Township road inspector and school board member\n2 DATE 1920'));
+ assert.ok(saved.some(r=>r.url.includes('184774')&&r.url.endsWith('#page=73')));
+ assert.ok(saved.some(r=>r.url.includes('rmbd_192001_15_directorsofnational')&&r.url.endsWith('#page=59')));
 }
 
 // Cemetery and individual enlistment citations support service, not combat.

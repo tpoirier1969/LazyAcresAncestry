@@ -72,6 +72,19 @@ globalThis.fetch = async () => ({ ok: true, text: async () => source });
 const tree = await loadFamily();
 // The separate approved-corrections test independently verifies every archival-to-effective change.
 const effective = parseGedcomFamilies(reconcileGedcom(source));
+const takaloMathias = effective.individuals.get('I40538616879');
+assert.ok(takaloMathias);
+assert.deepEqual(takaloMathias.famc.map(({ familyId }) => familyId), ['F816']);
+assert.ok(takaloMathias.rawLines.join('\n').includes('1 BIRT\n2 DATE 2 MAR 1810'));
+assert.ok(takaloMathias.rawLines.join('\n').includes('1 BAPM\n2 DATE 5 MAR 1810'));
+assert.ok(savedRecordsForIndividual(takaloMathias, effective.sources).some(record =>
+  record.url.includes('syntyneet-vihityt-kuolleet_1782-1840_ik337/66.htm')));
+assert.ok(takaloMathias.rawLines.join('\n').includes('1 BURI\n2 DATE 30 NOV 1823'));
+assert.ok(savedRecordsForIndividual(takaloMathias, effective.sources).some(record => record.url.endsWith('/176.htm')));
+const takaloHelena = effective.individuals.get('I40538616875');
+assert.equal(takaloHelena.death.date, '9 FEB 1838');
+assert.equal(takaloHelena.rawLines.filter(line => line === '1 DEAT').length, 1);
+assert.ok(savedRecordsForIndividual(takaloHelena, effective.sources).some(record => record.url.endsWith('/183.htm')));
 const people = new Set(tree.people.map(person => person.id));
 const families = new Map(tree.families.map(family => [family.id, family]));
 assert.equal(people.size, tree.people.length, 'duplicate person ID in app');

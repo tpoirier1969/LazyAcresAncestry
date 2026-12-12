@@ -238,7 +238,13 @@ const gentnerLaterChildren = ["I_LAA_EDNA_IRENE_GENTNER_1900","I_LAA_GENEVIEVE_M
 assert.deepEqual(gentnerHousehold.children, ["I_LAA_AUGUST_GENTNER_1891","I_LAA_ORRIN_GENTNER_1893","I_LAA_ARTHUR_GENTNER_1896","I352464438784",...gentnerLaterChildren]);
 for (const id of gentnerHousehold.children) assert.equal(primaryFamilyOfOrigin(effective.individuals.get(id)), gentnerOrigin);
 assert.match(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').rawLines.join('\n'), /1 OCCU Farmer[\s\S]+1 IMMI\n2 DATE 1872/);
-assert.equal(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').death.place, undefined);
+const jacobGentner = effective.individuals.get('I_LAA_JACOB_GENTNER_1867');
+assert.equal(jacobGentner.birth.date, 'FEB 1867');
+assert.deepEqual(jacobGentner.death, {date:'29 OCT 1940',place:'Home for the Aged, Detroit, Wayne, Michigan, USA'});
+assert.deepEqual(jacobGentner.burials, [{date:'2 NOV 1940',place:'Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA'}]);
+assert(savedRecordsForIndividual(jacobGentner, effective.sources).some(record => record.url?.includes('Jacob-Gentner-21218052')));
+assert(savedRecordsForIndividual(jacobGentner, effective.sources).some(record => record.url?.includes('a49bbdbf-4c33-4337-b91b-bf1ea0ed449c')));
+
 assert.match(effective.individuals.get('I_LAA_JACOB_GENTNER_1867').rawLines.join(' '), /1 OCCU Carpenter 2 DATE 1925/);
 const magdalenaObituary = effective.individuals.get('I_LAA_MAGDALENA_ESSENMACHER_1870');
 assert.equal(magdalenaObituary.birth.date, 'MAR 1870');

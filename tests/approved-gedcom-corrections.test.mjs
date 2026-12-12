@@ -2379,6 +2379,12 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
   assert.ok(p.rawLines.join('\n').includes(`2 DATE 1920\n2 PLAC Stanton, Houghton, Michigan, USA\n2 SOUR @${source}@\n3 PAGE Sheet 14A, line ${row}, dwelling 217, family 227.`));
   assert.ok(savedRecordsForIndividual(p,after.sources).some(r=>r.url==='https://archive.org/details/14thcensusofpopu769unit/page/n962/mode/1up'&&r.detail.includes(`line ${row},`)));
  }
+ const alvar=after.individuals.get('I40538615372');
+ const alvarText=alvar.rawLines.join('\n');
+ assert.match(alvarText,/1 OCCU Teacher, Redridge School\n2 PLAC Redridge, Stanton Township, Houghton, Michigan, USA/);
+ assert.doesNotMatch(alvarText,/1 OCCU Teacher, Redridge School\n2 DATE/);
+ assert.ok(savedRecordsForIndividual(alvar,after.sources).some(r=>r.url.endsWith('/Rauhala-School.pdf#page=2')&&r.title.includes('Redridge')));
+ assert.deepEqual(alvar.rawLines.filter(l=>l.startsWith('1 OBJE')),before.individuals.get(alvar.id).rawLines.filter(l=>l.startsWith('1 OBJE')));
  const son=after.individuals.get('I40538615393');
  assert.ok(son.rawLines.join('\n').includes('1 OCCU Laborer on a general farm\n2 DATE 1920'));
  assert.ok(!after.individuals.get('I40538615387').rawLines.some(x=>x.includes(source)));

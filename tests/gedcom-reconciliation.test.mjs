@@ -96,6 +96,19 @@ assert.equal(helenaParents.husb, 'I40538616876');
 assert.equal(helenaParents.wife, 'I40538616024');
 assert.equal(helenaParents.marriage.date, '11 DEC 1765');
 assert.ok(helenaParents.rawLines.includes('2 SOUR @S_LAA_PYHAJOKI_TAKALO_LANGILA_MARR_1765@'));
+const eiloProbate = effective.families.get('F824');
+assert.equal(eiloProbate.husb, 'I40538616880');
+assert.equal(eiloProbate.wife, 'I40538615720');
+const eiloHeirs = ['I40538615383','I40538616876','I40538615432','I40538615414','I40538615424'];
+assert.deepEqual(eiloProbate.children, eiloHeirs);
+for (const id of [eiloProbate.husb, eiloProbate.wife, ...eiloHeirs]) {
+  const p = effective.individuals.get(id);
+  assert.ok(savedRecordsForIndividual(p, effective.sources).some(record => record.url.endsWith('/5457951587/329')), id);
+}
+assert.ok(effective.individuals.get(eiloProbate.husb).rawLines.includes('1 OCCU Taxpaying farmer'));
+assert.equal(effective.individuals.get(eiloProbate.husb).death.date, '19 MAY 1765');
+assert.equal(effective.individuals.get(eiloProbate.wife).death.date, '8 OCT 1759');
+assert.ok(effective.individuals.get('I40538615383').rawLines.some(line => line.includes('second entry under 4 April 1764')));
 const boomsCemetery = 'St. Anthony Catholic Cemetery, Helena, Huron, Michigan, USA';
 for (const [id, date, page] of [
   ['I_LAA_HELEN_EPPENBROCK_BOOMS', '9 JAN 2000', 11],

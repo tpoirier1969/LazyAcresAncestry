@@ -920,7 +920,7 @@ assert.match(orrinFamily.rawLines.join('\n'), /S_LAA_MARY_ROSE_GENTNER_NOTICE_19
 assert.doesNotMatch(orrinFamily.rawLines.join('\n'), /^1 MARR/m);
 assert(effective.sources.has('S_LAA_MARY_ROSE_GENTNER_NOTICE_1999'));
 
-// Original Ruth household and distinct namesakes; don't infer the wedding or death day.
+// Original Ruth household and distinct namesakes; no inferred wedding.
 const ruthSebastian = effective.individuals.get('I_LAA_SEBASTIAN_GENTNER_1876');
 const ruthLouise = effective.individuals.get('I_LAA_LOUISE_GENTNER_WIFE_OF_SEBASTIAN');
 const ruthGladys = effective.individuals.get('I_LAA_GLADYS_GENTNER_DAUGHTER_OF_SEBASTIAN');
@@ -933,7 +933,17 @@ assert.deepEqual([ruthHousehold.husb, ruthHousehold.wife, ...ruthHousehold.child
   [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id, ruthIrene.id]);
 for (const p of [ruthSebastian, ruthLouise]) assert(p.fams.includes(ruthHousehold.id));
 for (const p of [ruthGladys, ruthGuy, ruthIrene]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
-assert.equal(ruthLouise.death.date, 'BEF 17 APR 1940');
+assert.equal(ruthLouise.birth.date, '25 DEC 1882');
+assert.equal(ruthLouise.birth.place, 'Ruth, Huron, Michigan, USA');
+assert.equal(ruthLouise.death.date, '30 JAN 1940');
+assert.equal(ruthLouise.death.place, 'Detroit, Wayne, Michigan, USA');
+const louiseLines = ruthLouise.rawLines.join('\n');
+assert.match(louiseLines, /1 NAME Louise \/Kosal\//);
+assert.match(louiseLines, /1 NAME Louise \/Gentner\//);
+assert.match(louiseLines, /1 OCCU Housewife\n2 DATE 1940/);
+assert.match(louiseLines, /2 PAGE State file 260924\..*Valentine Kosal and Minnie Brauck/);
+assert.doesNotMatch(louiseLines, /^1 (FAMC|BURI)/m);
+assert(savedRecordsForIndividual(ruthLouise, effective.sources).some(record => record.url?.includes('IO_91fdf151-cdb3-43ba-86ee-33caaa1a645c')));
 assert.equal(ruthGladys.death.date, 'MAY 1985');
 assert.equal(ruthGuy.death.date, '1910');
 assert.equal(ruthIrene.birth.date, '1911');

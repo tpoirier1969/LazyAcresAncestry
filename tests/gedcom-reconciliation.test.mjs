@@ -100,6 +100,15 @@ const boomsFamily = effective.families.get('F_LAA_LEROY_BOOMS_HELEN_EPPENBROCK')
 assert.deepEqual(boomsFamily.children, ['I_LAA_MARVIN_BOOMS_1936']);
 assert.equal(boomsFamily.wife, 'I_LAA_HELEN_EPPENBROCK_BOOMS');
 assert.equal(boomsFamily.husb, 'I_LAA_LEROY_BOOMS_1910');
+assert.equal(boomsFamily.marriage.date, 'ABT 29 MAY 1935');
+assert.match(boomsFamily.marriage.place, /^Saints Peter and Paul Catholic Church, Ruth,/);
+assert.ok(boomsFamily.rawLines.includes('2 SOUR @S_LAA_HARBOR_BEACH_TIMES_BOOMS_WEDDING_1935@'));
+assert.ok(boomsFamily.rawLines.includes('2 SOUR @S_LAA_GENTNER_BOOMS_MARRIAGE_12834@'));
+for (const id of [boomsFamily.wife, boomsFamily.husb, 'I_LAA_ROMANUS_EPPENBROCK_1907']) {
+  const person = effective.individuals.get(id);
+  assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.includes('ad355f0b-eff9-4bfd-938c-6db18b4b85ec')));
+}
+
 const takaloWedding = effective.families.get('F816');
 assert.equal(takaloWedding.marriage.date, '18 DEC 1794');
 assert.ok(takaloWedding.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_KAUPPILA_EILOLA_MARR_1794@'));

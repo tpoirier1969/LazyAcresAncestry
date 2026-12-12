@@ -244,6 +244,13 @@ const magdalenaObituary = effective.individuals.get('I_LAA_MAGDALENA_ESSENMACHER
 assert.equal(magdalenaObituary.birth.date, 'MAR 1870');
 assert.equal(magdalenaObituary.death.date, '2 AUG 1925');
 assert.match(magdalenaObituary.death.place, /^Harbor Beach Hospital, Harbor Beach/);
+assert.deepEqual(magdalenaObituary.burials, [{place:'Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA'}]);
+assert(magdalenaObituary.alternateNames.includes('Magdalene Gentner'));
+assert.doesNotMatch(magdalenaObituary.rawLines.join('\n'), /^1 (FAMC|OBJE)\b/m);
+const magdalenaRecords = savedRecordsForIndividual(magdalenaObituary, effective.sources);
+for (const locator of ['IO_b1e99ba7-912e-4d0d-8866-10d57bc1db02','Magdalene-Gentner-21218053']) {
+  assert(magdalenaRecords.some(record => record.url?.includes(locator)));
+}
 assert.match(magdalenaObituary.rawLines.join(' '), /2 DATE ABT 1921 2 PLAC Detroit/);
 assert(effective.sources.has('S_LAA_HARBOR_BEACH_TIMES_MAGDALENA_GENTNER_19250807'));
 assert.match(laurettaCensus.rawLines.join('\n'), /S_LAA_NARA_1900_SAND_BEACH_GENTNER[\s\S]+household 125, line 36/);

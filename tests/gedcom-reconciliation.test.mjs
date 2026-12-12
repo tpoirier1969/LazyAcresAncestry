@@ -109,6 +109,20 @@ for (const id of [boomsFamily.wife, boomsFamily.husb, 'I_LAA_ROMANUS_EPPENBROCK_
   assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.includes('ad355f0b-eff9-4bfd-938c-6db18b4b85ec')));
 }
 
+const boomsBirthFamily = effective.families.get('F_LAA_JOHN_BOOMS_ELIZABETH_BISCHER');
+assert.equal(boomsBirthFamily.husb, 'I_LAA_JOHN_BOOMS_HUSBAND_OF_ELIZABETH');
+assert.equal(boomsBirthFamily.wife, 'I_LAA_ELIZABETH_BISCHER_BOOMS');
+assert.deepEqual(boomsBirthFamily.children, ["I_LAA_ROMAN_BOOMS_CHILD_OF_JOHN", "I_LAA_CLARA_BOOMS_CHILD_OF_JOHN", "I_LAA_ARTHUR_BOOMS_CHILD_OF_JOHN", "I_LAA_LORETTA_BOOMS_CHILD_OF_JOHN", "I_LAA_WILFRED_BOOMS_CHILD_OF_JOHN", "I_LAA_ALMA_BOOMS_CHILD_OF_JOHN", "I_LAA_BERNETTA_BOOMS_CHILD_OF_JOHN", "I_LAA_LEROY_BOOMS_1910", "I_LAA_ROSALINE_BOOMS_CHILD_OF_JOHN", "I_LAA_EMMA_BOOMS_CHILD_OF_JOHN", "I_LAA_MARGARET_BOOMS_CHILD_OF_JOHN", "I_LAA_BERNARD_BOOMS_CHILD_OF_JOHN", "I_LAA_LEONARD_BOOMS_CHILD_OF_JOHN"]);
+for (const id of [boomsBirthFamily.husb, boomsBirthFamily.wife, ...boomsBirthFamily.children]) {
+  const person = effective.individuals.get(id);
+  assert.ok(person.death, id + ' is documented deceased');
+  assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.endsWith('/n607/mode/1up')), id);
+  assert.ok(person.rawLines.includes('2 PLAC Sherman Township, Huron, Michigan, USA'), id);
+}
+const linkedLeroy = effective.individuals.get('I_LAA_LEROY_BOOMS_1910');
+assert.deepEqual(linkedLeroy.famc.map(({ familyId }) => familyId), ['F_LAA_JOHN_BOOMS_ELIZABETH_BISCHER']);
+assert.ok(linkedLeroy.rawLines.includes('1 FAMS @F_LAA_LEROY_BOOMS_HELEN_EPPENBROCK@'));
+
 const takaloWedding = effective.families.get('F816');
 assert.equal(takaloWedding.marriage.date, '18 DEC 1794');
 assert.ok(takaloWedding.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_KAUPPILA_EILOLA_MARR_1794@'));

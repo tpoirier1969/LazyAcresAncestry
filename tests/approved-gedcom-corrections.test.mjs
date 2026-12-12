@@ -1866,7 +1866,11 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
    assert.ok(b.includes('2 DATE '+date+'\n2 PLAC Michigan, USA'));
    assert.ok(b.includes('Sheet 2B, line '+line));
    assert.match(b,/1 OCCU Farmer/);
-   assert.doesNotMatch(b,/^1 (DEAT|OBJE)\b/m);
+   assert.doesNotMatch(b,/^1 OBJE\b/m);
+   if(line===98){
+     assert.deepEqual(after.individuals.get(id).death,{date:'19 JUN 1942',place:'Bad Axe, Huron, Michigan, USA'});
+     assert.deepEqual(after.individuals.get(id).burials,[{place:'Saints Peter and Paul Catholic Cemetery, Ruth, Huron, Michigan, USA'}]);
+   } else assert.doesNotMatch(b,/^1 (DEAT|BURI)\b/m);
    assert.deepEqual(after.individuals.get(id).fams,line===98?['F_LAA_SEBASTIAN_GENTNER_LOUISE']:['F_LAA_STEPHEN_GENTNER_MATHILDA']);
  }
  for(const id of additional1904GentnerChildren){

@@ -929,6 +929,13 @@ const ruthIrene = effective.individuals.get('I_LAA_IRENE_CECELIA_GENTNER_1911');
 const ruthHerbert = effective.individuals.get('I_LAA_HERBERT_GENTNER_ABT1921');
 const ruthHousehold = effective.families.get('F_LAA_SEBASTIAN_GENTNER_LOUISE');
 assert.equal(ruthSebastian.birth.date, 'MAR 1876');
+const sebastianObituary = 'S_LAA_HARBOR_BEACH_TIMES_SEBASTIAN_GENTNER_19420626';
+const sebastianLines = ruthSebastian.rawLines.join('\n');
+assert.equal(ruthSebastian.death.date, '19 JUN 1942');
+assert.equal(ruthSebastian.death.place, 'Bad Axe, Huron, Michigan, USA');
+assert(sebastianLines.includes(`1 BURI\n2 PLAC Saints Peter and Paul Catholic Cemetery, Ruth, Huron, Michigan, USA\n2 SOUR @${sebastianObituary}@`));
+assert.match(sebastianLines, /birth March 22, 1877, in Ruth; the 1900 census reports March 1876/);
+assert(savedRecordsForIndividual(ruthSebastian, effective.sources).some(record => record.url?.includes('6ebc7132-3a09-4a39-aa1f-287f2340f2c5')));
 assert.equal(primaryFamilyOfOrigin(ruthSebastian), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
 assert.deepEqual([ruthHousehold.husb, ruthHousehold.wife, ...ruthHousehold.children],
   [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id, ruthIrene.id, ruthHerbert.id]);

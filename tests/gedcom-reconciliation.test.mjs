@@ -85,6 +85,26 @@ const takaloHelena = effective.individuals.get('I40538616875');
 assert.equal(takaloHelena.death.date, '9 FEB 1838');
 assert.equal(takaloHelena.rawLines.filter(line => line === '1 DEAT').length, 1);
 assert.ok(savedRecordsForIndividual(takaloHelena, effective.sources).some(record => record.url.endsWith('/183.htm')));
+const boomsCemetery = 'St. Anthony Catholic Cemetery, Helena, Huron, Michigan, USA';
+for (const [id, date, page] of [
+  ['I_LAA_HELEN_EPPENBROCK_BOOMS', '9 JAN 2000', 11],
+  ['I_LAA_LEROY_BOOMS_1910', '31 MAY 1993', 12],
+  ['I_LAA_VIRGINIA_WRUBEL_BOOMS', '3 SEP 2005', 12],
+]) {
+  const person = effective.individuals.get(id);
+  assert.equal(person.death.date, date);
+  assert.ok(person.rawLines.join('\n').includes('1 BURI\n2 PLAC ' + boomsCemetery));
+  assert.ok(savedRecordsForIndividual(person, effective.sources).some(record => record.url.endsWith('b-obituaries.pdf#page=' + page)));
+}
+const boomsFamily = effective.families.get('F_LAA_LEROY_BOOMS_HELEN_EPPENBROCK');
+assert.deepEqual(boomsFamily.children, ['I_LAA_MARVIN_BOOMS_1936']);
+assert.equal(boomsFamily.wife, 'I_LAA_HELEN_EPPENBROCK_BOOMS');
+assert.equal(boomsFamily.husb, 'I_LAA_LEROY_BOOMS_1910');
+const takaloWedding = effective.families.get('F816');
+assert.equal(takaloWedding.marriage.date, '18 DEC 1794');
+assert.ok(takaloWedding.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_KAUPPILA_EILOLA_MARR_1794@'));
+assert.equal(takaloWedding.husb, 'I40538615716');
+assert.equal(takaloWedding.wife, 'I40538616875');
 const people = new Set(tree.people.map(person => person.id));
 const families = new Map(tree.families.map(family => [family.id, family]));
 assert.equal(people.size, tree.people.length, 'duplicate person ID in app');

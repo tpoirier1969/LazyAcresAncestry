@@ -951,6 +951,7 @@ const ruthLouise = effective.individuals.get('I_LAA_LOUISE_GENTNER_WIFE_OF_SEBAS
 const ruthGladys = effective.individuals.get('I_LAA_GLADYS_GENTNER_DAUGHTER_OF_SEBASTIAN');
 const ruthGuy = effective.individuals.get('I_LAA_GUY_GENTNER_1910');
 const ruthIrene = effective.individuals.get('I_LAA_IRENE_CECELIA_GENTNER_1911');
+const ruthCecilia = effective.individuals.get('I_LAA_CECILIA_GENTNER_DROST_ABT1915');
 const ruthHerbert = effective.individuals.get('I_LAA_HERBERT_GENTNER_ABT1921');
 const ruthHousehold = effective.families.get('F_LAA_SEBASTIAN_GENTNER_LOUISE');
 assert.equal(ruthSebastian.birth.date, 'MAR 1876');
@@ -966,9 +967,9 @@ assert.equal(sebastianLines.match(new RegExp(`^2 SOUR @${sebastianCertificate}@$
 assert(savedRecordsForIndividual(ruthSebastian, effective.sources).some(record => record.url?.includes('20454635-dfb1-4404-acee-47fb374e93c6')));
 assert.equal(primaryFamilyOfOrigin(ruthSebastian), 'F_LAA_ANTHONY_GENTNER_MARIA_HORMUTH');
 assert.deepEqual([ruthHousehold.husb, ruthHousehold.wife, ...ruthHousehold.children],
-  [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id, ruthIrene.id, ruthHerbert.id]);
+  [ruthSebastian.id, ruthLouise.id, ruthGladys.id, ruthGuy.id, ruthIrene.id, ruthCecilia.id, ruthHerbert.id]);
 for (const p of [ruthSebastian, ruthLouise]) assert(p.fams.includes(ruthHousehold.id));
-for (const p of [ruthGladys, ruthGuy, ruthIrene, ruthHerbert]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
+for (const p of [ruthGladys, ruthGuy, ruthIrene, ruthCecilia, ruthHerbert]) assert.equal(primaryFamilyOfOrigin(p), ruthHousehold.id);
 assert.equal(ruthLouise.birth.date, '25 DEC 1882');
 assert.equal(ruthLouise.birth.place, 'Ruth, Huron, Michigan, USA');
 assert.equal(ruthLouise.death.date, '30 JAN 1940');

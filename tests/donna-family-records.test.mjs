@@ -1078,3 +1078,14 @@ assert.ok(augustaRecord?.url?.endsWith('#page=286'));
 assert.match(augustaRecord.detail, /box 146, file 3/);
 assert.match(antoni.rawLines.join('\n'), /1 FAMS @F_LAA_ANTONI_MYSZKER_AUGUSTINA_DYSARZ@/);
 assert.match(myszker.rawLines.join('\n'), /2 SOUR @S_LAA_ST_ALBERTUS_DYSARZ_MYSZKER_1888@/);
+
+// Neighboring cemetery plots corroborate the senior Dysarz couple, not exact vital dates.
+const dysarzSeniorCemetery = effective.individuals.get('I_LAA_CARL_DYSARZ_WYSIN');
+const dysarzAszykCemetery = effective.individuals.get('I_LAA_FRANCISCA_ASZYK_WYSIN');
+assert.deepEqual(dysarzSeniorCemetery.burials, [{place: 'Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA'}]);
+assert.match(dysarzSeniorCemetery.rawLines.join('\n'), /1 DEAT\n2 DATE BEF 31 MAY 1919/);
+assert.match(dysarzSeniorCemetery.rawLines.join('\n'), /1 NAME Charles \/Dysarz\/\n2 SOUR @S_LAA_MT_OLIVET_CHARLES_DYSARZ@/);
+assert.match(dysarzSeniorCemetery.rawLines.join('\n'), /lot 33, space 3/);
+assert.deepEqual(dysarzAszykCemetery.burials, [{date: '4 JUN 1919', place: 'Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA'}]);
+assert.match(dysarzAszykCemetery.rawLines.join('\n'), /lot 33, space 4/);
+assert(!effective.individuals.get('I_LAA_CARL_DYSARZ_WYSIN_1871').rawLines.join('\n').includes('S_LAA_MT_OLIVET_CHARLES_DYSARZ'));

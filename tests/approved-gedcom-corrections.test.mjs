@@ -1778,7 +1778,13 @@ assert.ok(savedRecordsForIndividual(after.individuals.get('I352071133657'),after
 assert.equal(after.individuals.get('I352071133655').death.date,'9 JUL 1766');
 assert.ok(savedRecordsForIndividual(after.individuals.get('I352071133655'),after.sources).some(x=>x.url?.endsWith('ik548/83.htm')));
 assert.match(after.individuals.get('I352071133659').rawLines.join('\n'),/1 BAPM\n2 DATE 13 MAR 1764/);
-assert.deepEqual(juusolaLisa.death,before.individuals.get('I352071133650').death);
+for(const [id,death,scan] of [['I352071133650','5 JAN 1809',108],['I352144202161','12 FEB 1809',109],['I350197971021','23 JAN 1807',104],['I_LAA_BRITA_PEHRSDOTTER_JUUSOLA_17801216','6 NOV 1808',107]]) {
+ const person=after.individuals.get(id);
+ assert.equal(person.death.date,death);
+ assert.ok(savedRecordsForIndividual(person,after.sources).some(record=>record.url?.endsWith('ik548/'+scan+'.htm')));
+}
+assert.equal(after.individuals.get('I350190893186').death?.date,undefined);
+assert.match(after.individuals.get('I350190893186').rawLines.join('\n'),/archival 23 January 1807 death belongs to Brita Samuelsdotter/);
 assert.match(juusolaLisa.rawLines.join('\n'),/1 BAPM\n2 DATE 27 DEC 1758/);
 assert.match(juusolaLisa.rawLines.join('\n'),/1 NAME Elisabeth Mattsdotter \/Hannuksela\//);
 for(const scan of [23,43]) assert.ok(savedRecordsForIndividual(juusolaLisa,after.sources).some(x=>x.url?.endsWith('ik548/'+scan+'.htm')));

@@ -10,7 +10,7 @@ import {
   yawPitchToFront,
 } from './geometry.js';
 import { cameraBehavior, TREE_CAMERA_GAP } from './camera-behavior.js';
-import { plaqueTexture, plaqueArtworkGeometry, plaqueTexturePadding } from './plaque.js';
+import { plaqueTexture, plaqueArtworkGeometry, plaqueTexturePadding, phoneNameplateBounds, PHONE_NAMEPLATE_SCALE } from './plaque.js';
 import { rigidPlaquePlacement, extendPlaqueFrame, withinPlaqueHit } from './plaque-projection.js';
 import { layoutSample } from './layout.js';
 import { ATLAS_TEXTURE_URL } from './atlas-map.js';
@@ -33,6 +33,7 @@ const MIN_GAP = TREE_CAMERA_GAP.min;
 const OVERVIEW_GAP = 155;
 const ABSOLUTE_MAX_GAP = TREE_CAMERA_GAP.max;
 const RELATIONSHIP_PLAN_DEFER_THRESHOLD = 700;
+const PHONE_NAMEPLATE_QUERY = '(max-width: 600px), (max-width: 860px) and (pointer: coarse)';
 
 // The middle distance needs readable names more than miniature portraits.
 // Use the same classification in the renderer and the full-line camera fit.
@@ -465,6 +466,8 @@ export class GlobeScene {
     this.motionFrame = null;
     this.focusFrame = null;
     this.reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.phoneNameplate = matchMedia(PHONE_NAMEPLATE_QUERY);
+    this.phoneNameplate.addEventListener?.('change', () => this.requestDraw());
     this.resizeObserver = new ResizeObserver(() => this.resize());
     this.resizeObserver.observe(canvas);
     window.addEventListener('ancestry-photo-loaded', () => this.requestDraw());
@@ -863,6 +866,7 @@ export class GlobeScene {
     const front = yawPitchToFront(center);
     const desired = {x:(left+right)/2,y:(top+bottom)/2};
     const artwork = plaqueArtworkGeometry(520);
+    const phonePlate = this.phoneNameplate?.matches ? phoneNameplateBounds(artwork,520) : null;
     const projectionAt = (gap,target) => {
       const camera = this.cameraAt(gap);
       const centered = solveFocusedZoomAnchor({local:center,...front,camera,radius:RADIUS,target,iterations:12});
@@ -881,6 +885,13 @@ export class GlobeScene {
         const rx = expanded ? Math.abs(expanded.xAxis.x)+Math.abs(expanded.yAxis.x)+4 : mode === 'name' ? width/2+4 : 8;
         const ry = expanded ? Math.abs(expanded.xAxis.y)+Math.abs(expanded.yAxis.y)*1.12+4 : mode === 'name' ? 13 : 8;
         x0=Math.min(x0,x-rx);x1=Math.max(x1,x+rx);y0=Math.min(y0,y-ry);y1=Math.max(y1,y+ry);
+        if (expanded && phonePlate) {
+          const p = rigidPlaquePlacement(expanded,520,artwork.height);
+          if (p) for (const u of [phonePlate.left,phonePlate.right]) for (const v of [phonePlate.top,phonePlate.bottom]) {
+            const px=p.e+p.a*u+p.c*v, py=p.f+p.b*u+p.d*v;
+            x0=Math.min(x0,px-4);x1=Math.max(x1,px+4);y0=Math.min(y0,py-4);y1=Math.max(y1,py+4);
+          }
+        }
       }
       return {pose,x0,x1,y0,y1};
     };
@@ -1242,9 +1253,11 @@ export class GlobeScene {
       return;
     }
     const textureSize = apparentWidth < 30 ? 260 : 520;
-    const tex = plaqueTexture(person, textureSize);
+    const phone = Boolean(this.phoneNameplate?.matches);
+    const tex = plaqueTexture(person, textureSize, phone);
     const artwork = plaqueArtworkGeometry(textureSize);
-    const padding = plaqueTexturePadding(person, textureSize);
+    const padding = plaqueTexturePadding(person, textureSize, phone);
+    const nameplate = phone ? phoneNameplateBounds(artwork,textureSize) : null;
     const expandedFrame = extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding);
     const placement = rigidPlaquePlacement(expandedFrame, textureSize, artwork.height);
     if (!placement) return;
@@ -1270,22 +1283,24 @@ export class GlobeScene {
       const {cx,cy,rx,ry} = artwork.portrait;
       const py = cy - h/2;
       const barY = artwork.barTop - h/2;
-      const barBottom = artwork.topPadding + artwork.baseHeight * .965 - h/2;
+      const grow = phone ? PHONE_NAMEPLATE_SCALE : 1;
+      const barBottom = phone ? barY+artwork.baseHeight*.34*grow : artwork.topPadding+artwork.baseHeight*.965-h/2;
+      const barHalf = w * .505 * grow, barShoulder = w * .465 * grow;
       const gold = ctx.createLinearGradient(0, py, 0, barBottom);
       gold.addColorStop(0, onRelationshipPath ? '#fff9b4' : selected ? '#f5d17a' : '#dfb960');
       gold.addColorStop(.55, onRelationshipPath ? '#ffe94d' : selected ? '#d8a646' : '#c49b4e');
       gold.addColorStop(1, onRelationshipPath ? '#d5a928' : selected ? '#aa792d' : '#9b773a');
       ctx.beginPath();
       ctx.ellipse(cx-w/2, py, rx*1.16, ry*1.13, 0, 0, Math.PI*2);
-      ctx.moveTo(-w*.465, barY);
-      ctx.lineTo(w*.465, barY);
-      ctx.quadraticCurveTo(w*.505, barY, w*.505, barY+w*.04);
-      ctx.lineTo(w*.505, barBottom-w*.04);
-      ctx.quadraticCurveTo(w*.505, barBottom, w*.465, barBottom);
-      ctx.lineTo(-w*.465, barBottom);
-      ctx.quadraticCurveTo(-w*.505, barBottom, -w*.505, barBottom-w*.04);
-      ctx.lineTo(-w*.505, barY+w*.04);
-      ctx.quadraticCurveTo(-w*.505, barY, -w*.465, barY);
+      ctx.moveTo(-barShoulder, barY);
+      ctx.lineTo(barShoulder, barY);
+      ctx.quadraticCurveTo(barHalf, barY, barHalf, barY+w*.04);
+      ctx.lineTo(barHalf, barBottom-w*.04);
+      ctx.quadraticCurveTo(barHalf, barBottom, barShoulder, barBottom);
+      ctx.lineTo(-barShoulder, barBottom);
+      ctx.quadraticCurveTo(-barHalf, barBottom, -barHalf, barBottom-w*.04);
+      ctx.lineTo(-barHalf, barY+w*.04);
+      ctx.quadraticCurveTo(-barHalf, barY, -barShoulder, barY);
       ctx.closePath();
       ctx.fillStyle = gold;
       ctx.shadowColor = onRelationshipPath ? 'rgba(255,230,39,.95)'
@@ -1305,7 +1320,9 @@ export class GlobeScene {
       x: placement.center.x,
       y: placement.center.y,
       r: Math.max(13, Math.max(placement.width, placement.height) * 0.56),
-      placement, width:textureSize, height:artwork.height, artHeight:tex.height-padding.top, small:apparentWidth<26,
+      placement, width:textureSize, height:artwork.height, nameplate,
+      artHeight:tex.height-padding.top-(padding.bottom && tex.height===padding.top+artwork.height+padding.bottom ? padding.bottom : 0),
+      small:apparentWidth<26,
       z: projected.z,
     });
   }

@@ -1,6 +1,7 @@
 import { hasTreeBadge } from './manual-badges.js';
 import { plaqueMetalForSex } from './plaque-metal.js';
 import { historicalPortraitCrop } from './historical-distinction.js';
+import { displayPhotoCount } from './gedcom.js';
 
 const CACHE = new Map();
 const IMAGES = new Map();
@@ -24,18 +25,28 @@ export function plaqueArtworkGeometry(w) {
 }
 
 // Give the larger finial transparent bleed around the fixed plaque anchor.
-export function plaqueTexturePadding(person, size) {
-  const bleed = hasTreeBadge(person,'military') ? Math.ceil(size * .045) : 0;
-  return { left: bleed, top: bleed };
+export const PHONE_NAMEPLATE_SCALE = 1.30;
+
+export function phoneNameplateBounds(artwork, size) {
+  const top = artwork.barTop - artwork.height / 2;
+  const edge = PHONE_NAMEPLATE_SCALE * size * .472;
+  return {left:-edge,right:edge,top:top-size*.012,bottom:top+PHONE_NAMEPLATE_SCALE*artwork.baseHeight*.319};
 }
 
-export function plaqueTexture(person, size = 520) {
+export function plaqueTexturePadding(person, size, phone = false) {
+  const bleed = hasTreeBadge(person,'military') ? Math.ceil(size * .045) : 0;
+  const side = phone ? Math.ceil(size * .15) : 0;
+  return { left: Math.max(bleed,side), right:side, top:bleed, bottom:phone ? Math.ceil(size*.075) : 0 };
+}
+
+export function plaqueTexture(person, size = 520, phone = false) {
   const metal = plaqueMetalForSex(person.sex);
+  const photoCount = displayPhotoCount(person);
   const key = [
     person.id,
     person.photo || '',
     historicalPortraitCrop(person)?.join(',') || '',
-    person.photoCount || 0,
+    photoCount,
     person.name || '',
     person.sex || 'U',
     person.birth?.date || '',
@@ -49,16 +60,17 @@ export function plaqueTexture(person, size = 520) {
     hasTreeBadge(person,'military'),
     hasTreeBadge(person,'indigenous'),
     size,
+    phone,
   ].join('|');
   if (CACHE.has(key)) return CACHE.get(key);
 
   const canvas = document.createElement('canvas');
-  const padding = plaqueTexturePadding(person, size);
-  canvas.width = size + padding.left;
+  const padding = plaqueTexturePadding(person, size, phone);
+  canvas.width = size + padding.left + padding.right;
   const artwork = plaqueArtworkGeometry(size);
   // A pendant needs transparent texture below the normal plaque. The
   // projection still uses the standard artwork geometry and anchor.
-  canvas.height = padding.top + artwork.height + (hasTreeBadge(person,'indigenous') ? Math.ceil(size * .45) : 0);
+  canvas.height = padding.top + artwork.height + Math.max(padding.bottom,hasTreeBadge(person,'indigenous') ? Math.ceil(size * .45) : 0);
   const ctx = canvas.getContext('2d');
   ctx.translate(padding.left, padding.top);
   const noble = hasTreeBadge(person,'nobility');
@@ -77,15 +89,21 @@ export function plaqueTexture(person, size = 520) {
   ctx.save();
   if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
   ctx.translate(0, artwork.topPadding);
+  if (phone) {
+    // Grow away from the portrait: the nameplate keeps its original top/center.
+    const grow = PHONE_NAMEPLATE_SCALE - 1;
+    ctx.translate(-size * grow / 2, -artwork.baseHeight * .625 * grow);
+    ctx.scale(PHONE_NAMEPLATE_SCALE, PHONE_NAMEPLATE_SCALE);
+  }
   drawWoodPlaque(ctx, size, artwork.baseHeight, metal);
-  drawText(ctx, size, artwork.baseHeight, person, metal);
+  drawText(ctx, size, artwork.baseHeight, person, metal, phone);
   ctx.restore();
   if (hasTreeBadge(person,'royalty')) drawRoyalCrown(ctx, size, artwork.portrait);
   if (hasTreeBadge(person,'clergy')) drawClergyMitre(ctx, size, artwork.portrait, hasTreeBadge(person,'royalty'));
 
   if (hasTreeBadge(person,'filles-du-roi')) drawTrousseauChest(ctx, size, artwork.portrait);
   if (hasTreeBadge(person,'indigenous')) drawEagleFeather(ctx, size, artwork);
-  if (person.photoCount > 0) {
+  if (photoCount > 0) {
     // When nobility moves the ship to the right, keep the photo count above it.
     const sharingSide = noble && hasTreeBadge(person,'settlement');
     const x = size * (sharingSide ? .89 : .79);
@@ -94,8 +112,8 @@ export function plaqueTexture(person, size = 520) {
     ctx.font = 'bold ' + Math.round(size * .105) + 'px Georgia, serif';
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.lineWidth = size * .016; ctx.strokeStyle = '#17100a';
-    ctx.strokeText(String(person.photoCount), x, y);
-    ctx.fillStyle = '#ffd45c'; ctx.fillText(String(person.photoCount), x, y);
+    ctx.strokeText(String(photoCount), x, y);
+    ctx.fillStyle = '#ffd45c'; ctx.fillText(String(photoCount), x, y);
     ctx.restore();
   }
   ctx.restore();
@@ -607,25 +625,28 @@ function roundedRectPath(ctx, x, y, width, height, radius) {
   ctx.closePath();
 }
 
-function drawText(ctx, w, h, person, metal) {
-  const maxWidth = w * 0.74;
+function drawText(ctx, w, h, person, metal, phone) {
+  const maxWidth = w * (phone ? .796 : .74);
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
   ctx.shadowColor = 'rgba(25,14,7,.72)';
   ctx.shadowBlur = w * 0.006;
   ctx.shadowOffsetY = w * 0.003;
 
-  const name = fitWrappedText(ctx, person.name || 'Unknown', {
+  let name = fitWrappedText(ctx, person.name || 'Unknown', {
     maxWidth,
     maxLines: 2,
-    startSize: w * PLAQUE_NAME_START_RATIO,
+    startSize: w * (phone ? .095 : PLAQUE_NAME_START_RATIO),
     minSize: w * 0.035,
     weight: 700,
   });
-  ctx.fillStyle = '#f3dfac';
+  if (phone && name.lines.length > 1 && name.fontSize > w * .073) {
+    name = fitWrappedText(ctx, person.name || 'Unknown', {maxWidth,maxLines:2,startSize:w*.073,minSize:w*.035,weight:700});
+  }
+  ctx.fillStyle = phone ? '#fff4d8' : '#f3dfac';
   ctx.font = `700 ${name.fontSize}px Arial, Helvetica, sans-serif`;
   const nameLineHeight = name.fontSize * 1.02;
-  const nameCenterY = h * 0.735;
+  const nameCenterY = h * (phone ? .724 : .735);
   const firstNameY = nameCenterY - ((name.lines.length - 1) * nameLineHeight) / 2;
   name.lines.forEach((line, index) => {
     ctx.fillText(line, w * 0.5, firstNameY + index * nameLineHeight);
@@ -642,14 +663,17 @@ function drawText(ctx, w, h, person, metal) {
   ctx.restore();
 
   const dates = `${person.birth?.date || '?'}${person.death?.date ? ` – ${person.death.date}` : ' –'}`;
-  const date = fitWrappedText(ctx, dates, {
+  let date = fitWrappedText(ctx, dates, {
     maxWidth,
     maxLines: 2,
-    startSize: w * PLAQUE_DATE_START_RATIO,
+    startSize: w * (phone ? .071 : PLAQUE_DATE_START_RATIO),
     minSize: w * PLAQUE_DATE_MIN_RATIO,
     weight: 600,
   });
-  ctx.fillStyle = '#f0dca8';
+  if (phone && date.lines.length > 1 && date.fontSize > w * .054) {
+    date = fitWrappedText(ctx, dates, {maxWidth,maxLines:2,startSize:w*.054,minSize:w*PLAQUE_DATE_MIN_RATIO,weight:600});
+  }
+  ctx.fillStyle = phone ? '#fff0ca' : '#f0dca8';
   ctx.font = `600 ${date.fontSize}px Arial, Helvetica, sans-serif`;
   const dateLineHeight = date.fontSize * 1.02;
   const dateCenterY = h * 0.864;

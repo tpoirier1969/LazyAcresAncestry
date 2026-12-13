@@ -220,6 +220,8 @@ export function parseGedcomFamilies(text) {
       else if (line.tag === 'AUTH') record.author = line.value;
       else if (line.tag === 'PUBL') record.publisher = line.value;
       else if (line.tag === 'WWW') record.url = line.value;
+      // An explicit subject list distinguishes portraits from incidental citations.
+      else if (line.tag === '_PHOTO') (record.photoSubjects ??= new Set()).add(cleanRef(line.value));
       else if (line.tag === 'REPO') record.repositoryId = cleanRef(line.value);
     }
   });
@@ -326,6 +328,7 @@ export function savedRecordsForIndividual(individual, sources) {
       author: source?.author || '',
       publisher: source?.publisher || '',
       sourceUrl: archivedSourceUrl(source?.url),
+      linkedPhoto: source?.photoSubjects?.has(individual.id) === true,
     };
     if (citation.context) existing.contexts.add(citation.context);
     if (citation.page) existing.pages.add(citation.page);
@@ -340,12 +343,13 @@ export function savedRecordsForIndividual(individual, sources) {
     if (record.apids.size) details.push(`${record.apids.size} Ancestry record reference${record.apids.size === 1 ? '' : 's'}`);
     if (record.author) details.push(`Author: ${record.author}`);
     if (record.publisher) details.push(`Publisher: ${record.publisher}`);
-    const url = [...record.apids]
+    const photoUrl = record.linkedPhoto && record.sourceUrl;
+    const url = photoUrl || [...record.apids]
       .map(ancestryRecordUrlFromApid)
       .find(Boolean) || record.sourceUrl;
     return {
       title: record.title,
-      kind: record.kind,
+      kind: photoUrl ? 'linked-photo' : record.kind,
       detail: details.join(' · '),
       url,
     };

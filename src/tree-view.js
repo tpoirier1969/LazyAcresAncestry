@@ -145,6 +145,8 @@ export function branchControlClearance(hits, width, height, overlays = []) {
     if(!hit.placement) {dots.push({x:hit.x,y:hit.y,r:hit.markerRadius??hit.r});continue;}
     const u=hit.width/2,v=hit.height/2;
     addPolygon(hit.placement,-u,u,-v,v);
+    const plate=hit.nameplate;
+    if(plate) addPolygon(hit.placement,plate.left,plate.right,plate.top,plate.bottom);
     if(hit.artHeight>hit.height) addPolygon(hit.placement,u*.45,u,v,hit.artHeight-v);
   }
   const overlaps=(x,y,rr,{corners,x0,x1,y0,y1})=>{

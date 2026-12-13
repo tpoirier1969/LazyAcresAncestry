@@ -469,7 +469,7 @@ function showPerson(person) {
   const photoButton = document.getElementById('galleryBtn');
   if (!person.privateRelative) void profilePhotos.refreshPhotoCount(person).catch(error=>{
     if(selectedPerson?.id===person.id && details.querySelector('#galleryBtn')===photoButton){
-      photoButton.textContent='Photos (?)';
+      photoButton.textContent=person.linkedPhotoCount ? `Photos (${person.linkedPhotoCount}+)` : 'Photos (?)';
       photoButton.title='Photo count unavailable; click to retry the gallery.';
     }
     console.warn('Unable to load associated photo count',error);
@@ -548,7 +548,7 @@ function renderGedcomDetails(person) {
   const records = extractSavedRecords(person.rawGedcom);
   const alternateNames = extractAlternateNames(person.rawGedcom);
   const recordMarkup = records.length
-    ? `<div class="saved-record-list">${records.map(record => `<article class="saved-record"><strong>${escapeHtml(record.title)}</strong>${record.detail ? `<span>${escapeHtml(record.detail)}</span>` : ''}${record.url ? `<a href="${escapeHtml(record.url)}" target="_blank" rel="noopener noreferrer">Open record</a>` : ''}</article>`).join('')}</div>`
+    ? `<div class="saved-record-list">${records.map(record => `<article class="saved-record"><strong>${escapeHtml(record.title)}</strong>${record.detail ? `<span>${escapeHtml(record.detail)}</span>` : ''}${record.url ? `<a href="${escapeHtml(record.url)}" target="_blank" rel="noopener noreferrer">${record.kind === 'linked-photo' ? 'Open photo source' : 'Open record'}</a>` : ''}</article>`).join('')}</div>`
     : '<p class="record-empty">No saved source records were preserved in the current prototype import.</p>';
   const aliases = alternateNames.length
     ? `<div class="gedcom-aliases"><span>Also recorded as</span>${alternateNames.map(name => `<strong>${escapeHtml(name)}</strong>`).join('')}</div>`

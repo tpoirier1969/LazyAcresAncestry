@@ -58,6 +58,8 @@ export function withinPlaqueHit(x,y,hit) {
   const u=((x-e)*d-(y-f)*c)/determinant;
   const v=((y-f)*a-(x-e)*b)/determinant;
   // Keep generous minimum targets when the map is zoomed very far out.
+  const plate=hit.nameplate;
   return (Math.abs(u)<=hit.width/2 && Math.abs(v)<=hit.height/2)
+    || (plate && u>=plate.left && u<=plate.right && v>=plate.top && v<=plate.bottom)
     || (hit.small && Math.hypot(x-hit.x,y-hit.y)<=13);
 }

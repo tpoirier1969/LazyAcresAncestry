@@ -7,6 +7,21 @@ export function extractSavedRecords(rawGedcom = {}) {
   return dedupe(found.map((record, index) => normalizeRecord(record, index)).filter(Boolean));
 }
 
+// Only confirmed, explicitly tagged links for public profiles appear as photos.
+export function linkedPhotosForPerson(person) {
+  if (!person || person.privateRelative || person.living) return [];
+  const seen = new Set();
+  return extractSavedRecords(person.rawGedcom).filter(record => {
+    if (record.kind !== 'linked-photo' || !record.url || seen.has(record.url)) return false;
+    seen.add(record.url);
+    return true;
+  });
+}
+
+export function displayPhotoCount(person, archiveCount = person.photoCount ?? 0) {
+  return person.privateRelative ? 0 : archiveCount + (person.linkedPhotoCount ?? 0);
+}
+
 export function extractAlternateNames(rawGedcom = {}) {
   const value = rawGedcom?.alternate_names ?? rawGedcom?.alternateNames ?? [];
   if (!Array.isArray(value)) return [];
@@ -125,7 +140,7 @@ function safeHttpUrl(value) {
 function dedupe(records) {
   const seen = new Set();
   return records.filter(record => {
-    const key = `${record.title}|${record.detail}|${record.url}`.toLowerCase();
+    const key = `${record.title}|${record.detail}|${record.url}|${record.kind}`.toLowerCase();
     if (seen.has(key)) return false;
     seen.add(key);
     return true;

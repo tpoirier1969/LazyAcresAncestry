@@ -1,5 +1,6 @@
 import { ARCHIVE_SESSION_KEY, normalizeArchiveSession } from './private-family.js';
 import { archivePreviewDigest } from './preview-region.js';
+import { displayPhotoCount, linkedPhotosForPerson } from './gedcom.js';
 // Archive-backed profile portraits. A user explicitly chooses the person/crop.
 // Original files stay untouched; only a photo reference and normalized crop
 // coordinates are persisted. Canvas crops exist in browser memory.
@@ -118,14 +119,14 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
     if(!Array.isArray(rows))throw Error('Invalid photo gallery response');
     counts.set(id,rows.length);
     person.photoCount=rows.length;
-    onCountChange(person,rows.length);
+    onCountChange(person,displayPhotoCount(person,rows.length));
     return rows;
    }).finally(()=>pending.delete(id));
    pending.set(id,promise);
   }
   return pending.get(id);
  }
- async function refreshPhotoCount(person){return (await photoRows(person)).length;}
+ async function refreshPhotoCount(person){return displayPhotoCount(person,(await photoRows(person)).length);}
  async function preview(id){
   if(previewCache.has(id))return previewCache.get(id);
   const p=rpc('get_thumbnail',{p_photo_id:id}).then(b64=>{if(typeof b64!=='string'||!b64.length)throw Error('No photograph preview available');return 'data:image/jpeg;base64,'+b64;}).catch(e=>{previewCache.delete(id);throw e;});
@@ -139,7 +140,11 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   person.photo=canvas.toDataURL('image/jpeg',.92);onChange(person);
  }
  async function initialize(list){
-  for(const p of list){const id=normalizedGedcomId(p.id);people.set(id,p);fallbacks.set(id,p.photo);}
+  for(const p of list){
+   const id=normalizedGedcomId(p.id);
+   people.set(id,p);fallbacks.set(id,p.photo);
+   p.linkedPhotoCount=linkedPhotosForPerson(p).length;
+  }
   if(!initPromise)initPromise=(async()=>{
    try {
     const totals=await rpc('person_photo_counts');
@@ -201,17 +206,30 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    }
   }catch(e){if(token===activeToken)dialog.replaceChildren(heading,bar,el('p',e.message),button('Retry',openDismissed));}
  }
+ function linkedPhotoSection(person){
+  const photos=linkedPhotosForPerson(person);
+  if(!photos.length)return null;
+  const section=el('section',null,'picker-linked-photos'),list=el('ul');
+  section.append(el('h3','Linked photos'),list);
+  for(const photo of photos){
+   const item=el('li'),link=el('a',photo.title);
+   link.href=photo.url;link.target='_blank';link.rel='noopener noreferrer';
+   item.append(link);list.append(item);
+  }
+  return section;
+ }
  async function open(person){
   picker().setAttribute('aria-label','Person photo gallery');
   dirty=false;const token=++activeToken,id=normalizedGedcomId(person.id);
-  dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Loading associated photographs…'));
+  const heading=title(person,'Photos'),bar=toolbar(person),linked=linkedPhotoSection(person);
+  dialog.replaceChildren(heading,bar,...(linked?[linked]:[]),el('p','Loading archive photographs…'));
   if(!dialog.open)dialog.showModal();
   try{
    const [rows,editor]=await Promise.all([photoRows(person),editorSession()]);
    if(editor)await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
    if(token!==activeToken||!dialog.open)return;
    renderGrid(person,rows,!!editor,token);
-  }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photos'),toolbar(person),el('p','Unable to load photos: '+e.message),button('Retry',()=>open(person)));}
+  }catch(e){if(token===activeToken)dialog.replaceChildren(heading,bar,...(linked?[linked]:[]),el('p','Unable to load archive photos: '+e.message),button('Retry',()=>open(person)));}
  }
  function renderGrid(person,rows,editor,token){
   const id=normalizedGedcomId(person.id),current=profiles.get(id);
@@ -230,10 +248,11 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    });
    bar.append(dismiss,status);
   }
-  const count=el('p',rows.length+' associated photographs · '+rows.filter(r=>r.has_preview).length+' available previews');
+  const linked=linkedPhotoSection(person);
+  const count=el('p',rows.length+' archive photographs · '+rows.filter(r=>r.has_preview).length+' available previews');
   const grid=el('div',null,'picker-grid');
-  dialog.replaceChildren(header,bar,count,grid);
-  if(!rows.length){grid.append(el('p','No photographs are linked to this GEDCOM record yet.'));return;}
+  dialog.replaceChildren(header,bar,...(linked?[linked]:[]),count,grid);
+  if(!rows.length){if(!linked)grid.append(el('p','No photographs are linked to this GEDCOM record yet.'));return;}
   const sorted=[...rows].sort((a,b)=>Number(b.photo_id===current?.photo_id)-Number(a.photo_id===current?.photo_id));
   const cards=[];
   for(const row of sorted){
@@ -344,5 +363,8 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,
   isDismissed:person=>dismissed.has(normalizedGedcomId(person.id)),
-  photoCount:person=>counts.get(normalizedGedcomId(person.id))??null};
+  photoCount(person){
+   const archiveCount=counts.get(normalizedGedcomId(person.id));
+   return archiveCount==null ? null : displayPhotoCount(person,archiveCount);
+  }};
 }

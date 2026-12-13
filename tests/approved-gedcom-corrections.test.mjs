@@ -1704,6 +1704,14 @@ assert.deepEqual([...parkFamily.matchAll(/^1 CHIL @(\w+)@/gm)].map(x=>x[1]).sort
 for(const id of parkChildren) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F375');
 assert.equal(after.families.get('F375').marriage.date,'22 JAN 1807');
 assert.equal(primaryFamilyOfOrigin(after.individuals.get('I40538616291')),'F1882');
+assert.equal(after.families.get('F1882').marriage.date,'20 DEC 1774');
+const saloinenAnders=after.individuals.get('I40538616291'), saloinenCarin=after.individuals.get('I352459908362');
+assert.equal(saloinenAnders.birth.place,'Saloinen parish, Finland');
+assert.ok(saloinenAnders.rawLines.join('\n').includes('1 BAPM\n2 DATE 18 AUG 1776'));
+assert.ok(saloinenCarin.rawLines.join('\n').includes('1 BAPM\n2 DATE 8 AUG 1751'));
+assert.ok(!primaryFamilyOfOrigin(saloinenCarin));
+for(const [individual, scan] of [[saloinenAnders,75],[saloinenCarin,35]]) assert.ok(savedRecordsForIndividual(individual,after.sources).some(x=>x.url?.endsWith('ik548/'+scan+'.htm')));
+
 assert.ok(savedRecordsForIndividual(after.individuals.get('I352459908362'),after.sources).some(x=>x.url?.endsWith('/222.htm')));
 assert.ok(savedRecordsForIndividual(after.individuals.get('I40538616296'),after.sources).some(x=>x.url?.endsWith('/152.htm')));
 

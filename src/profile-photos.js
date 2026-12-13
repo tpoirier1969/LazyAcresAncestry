@@ -56,7 +56,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  const prefix=config.tablePrefix||'lazy_acres_ancestry_',base=config.supabaseUrl,key=config.supabasePublishableKey;
  const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
  const dismissed = new Map();
- let dismissalEditor = false, dismissalsRequest = null;
+ let dismissalEditor = false, dismissalStateReady = false, dismissalsRequest = null;
  let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
  const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
  async function request(path,body,token,signal){
@@ -89,12 +89,19 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(dismissalsRequest)return dismissalsRequest;
   dismissalsRequest=(async()=>{
    const token=(await editorSession())?.access_token;
-   if(!token){
-    dismissalEditor=false;dismissed.clear();onDismissalsChange();return;
+   let rows, editor = false;
+   if(token){
+    try{
+     rows=await rpc('review_portrait_dismissals',{},token);
+     if(!Array.isArray(rows))throw Error('Invalid dismissed portraits response');
+     editor=true;
+    }catch(e){console.warn('Editor portrait review unavailable; using the public queue',e);}
    }
-   const rows=await rpc('review_portrait_dismissals',{},token);
-   if(!Array.isArray(rows))throw Error('Invalid dismissed portraits response');
-   dismissalEditor=true;dismissed.clear();
+   if(!editor)rows=await rpc('shared_portrait_dismissals');
+   if(!Array.isArray(rows))throw Error('Invalid shared portrait dismissals response');
+   dismissalEditor=editor;
+   dismissalStateReady=true;
+   dismissed.clear();
    for(const row of rows)if(people.has(row.gedcom_id))dismissed.set(row.gedcom_id,row);
    onDismissalsChange();
   })().finally(()=>{dismissalsRequest=null;});
@@ -188,7 +195,8 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    if(token!==activeToken||!dialog.open)return;
    const list=el('ul'),status=el('p');status.setAttribute('role','status');
    dialog.replaceChildren(heading,bar,list,status);
-   if(!dismissed.size){list.replaceWith(el('p',dismissalEditor?'No dismissed portraits.':'Sign in through the archive to review dismissed portraits.'));return;}
+   if(!dismissalEditor){list.replaceWith(el('p','Sign in through the archive to review dismissed portraits.'));return;}
+   if(!dismissed.size){list.replaceWith(el('p','No dismissed portraits.'));return;}
    const sorted=[...dismissed.keys()].map(id=>people.get(id)).filter(Boolean).sort((a,b)=>a.name.localeCompare(b.name));
    for(const person of sorted){
     const li=el('li'),restore=button('Return to queue',async()=>{
@@ -362,6 +370,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,
   restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,
+  hasDismissalState:()=>dismissalStateReady,
   isDismissed:person=>dismissed.has(normalizedGedcomId(person.id)),
   photoCount(person){
    const archiveCount=counts.get(normalizedGedcomId(person.id));

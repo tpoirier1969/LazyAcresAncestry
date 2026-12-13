@@ -219,8 +219,10 @@ function missingPortraitPeople() {
 function updateMissingPortraitButton() {
   if (!missingPortraitButton) return;
   const count=missingPortraitPeople().length;
-  missingPortraitButton.textContent=portraitQueueReady ? 'Missing portraits ('+count+')' : 'Missing portraits (…)';
-  missingPortraitButton.disabled=!portraitQueueReady || !count;
+  const hasDismissals=profilePhotos.hasDismissalState();
+  missingPortraitButton.textContent=!portraitQueueReady ? 'Missing portraits (…)'
+    : !hasDismissals ? 'Retry missing portraits' : 'Missing portraits ('+count+')';
+  missingPortraitButton.disabled=!portraitQueueReady || (hasDismissals && !count);
   if(dismissedPortraitButton)dismissedPortraitButton.hidden=!profilePhotos.hasDismissalAccess();
 }
 function advanceMissingPortrait(afterId=lastMissingPortraitId){
@@ -272,8 +274,12 @@ function wireNavigation() {
     finally{updateMissingPortraitButton();}
   });
   dismissedPortraitButton.addEventListener('click',()=>void profilePhotos.openDismissed());
-  window.addEventListener('focus',()=>{
+  const refreshPortraitQueue=()=>{
     if(portraitQueueReady)void profilePhotos.refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
+  };
+  window.addEventListener('focus',refreshPortraitQueue);
+  document.addEventListener('visibilitychange',()=>{
+    if(document.visibilityState==='visible')refreshPortraitQueue();
   });
   updateMissingPortraitButton();
   homePersonBtn.addEventListener('click', goHome);

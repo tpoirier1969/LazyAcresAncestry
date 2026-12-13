@@ -1702,6 +1702,11 @@ assert.ok(!after.families.has('F2666'));
 assert.match(parkFamily,/1 HUSB @I40538616291@\n1 WIFE @I40538616296@/);
 assert.deepEqual([...parkFamily.matchAll(/^1 CHIL @(\w+)@/gm)].map(x=>x[1]).sort(),[...parkChildren,...newParkkalaSiblings].sort());
 for(const id of parkChildren) assert.equal(primaryFamilyOfOrigin(after.individuals.get(id)),'F375');
+assert.equal(after.families.get('F375').marriage.date,'22 JAN 1807');
+assert.equal(primaryFamilyOfOrigin(after.individuals.get('I40538616291')),'F1882');
+assert.ok(savedRecordsForIndividual(after.individuals.get('I352459908362'),after.sources).some(x=>x.url?.endsWith('/222.htm')));
+assert.ok(savedRecordsForIndividual(after.individuals.get('I40538616296'),after.sources).some(x=>x.url?.endsWith('/152.htm')));
+
 for(const id of parkChildren.slice(1)){
  const rec=effective.split(/(?=^0 @)/m).find(x=>x.startsWith('0 @'+id+'@ INDI'));
  assert.match(rec,/2 SOUR @S_LAA_MERIJARVI_PARKKALA_BAPTISMS_1819_1825@/);

@@ -2702,3 +2702,17 @@ for(const [id, role] of [
  assert.equal(Boolean(late.death?.date),false);
  assert.match(late.rawLines.join('\n'),/1 BAPM\n2 DATE 26 OCT 1787/);
 }
+
+// The dated Beaubassin act completes the baptismal ceremonies; it does not date the earlier baptism or settle the disputed death.
+{
+ const id='I40538616453', source='S_LAA_BEAUBASSIN_JEAN_POIRIER_1741';
+ const jean=after.individuals.get(id), archived=before.individuals.get(id);
+ assert.equal(jean.birth.date,'26 JUL 1741');
+ assert.deepEqual(jean.death,archived.death);
+ assert.deepEqual(jean.famc,archived.famc);
+ assert.deepEqual(jean.fams,archived.fams);
+ for(const f of ['F199','F589']) assert.deepEqual(shape(after.families.get(f)),shape(before.families.get(f)));
+ assert.match(jean.rawLines.join('\n'),/1 BAPM\n2 DATE 24 AUG 1741\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_BEAUBASSIN_JEAN_POIRIER_1741@/);
+ const citation=savedRecordsForIndividual(jean,after.sources).find(r=>r.url?.includes('066a25bd7668839952c3a20dbbef6b4a'));
+ assert.ok(citation?.detail?.includes('baptismal ceremonies completed 24 August 1741'));
+}

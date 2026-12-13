@@ -1743,6 +1743,17 @@ assert.match(juusolaPehr.rawLines.join('\n'),/1 BAPM\n2 DATE 23 OCT 1756/);
 assert.match(after.individuals.get('I_LAA_ANDERS_ANDERSSON_ETELA_JUUSOLA_1722').rawLines.join('\n'),/1 BIRT\n2 DATE 1722\n/);
 assert.doesNotMatch(effective.split(/(?=^0 @)/m).find(record=>record.startsWith('0 @F_LAA_ANDERS_ANDERSSON_ETELA_JUUSOLA_CHILDREN@ FAM')),/^1 (WIFE|MARR)/m);
 assert.ok(savedRecordsForIndividual(juusolaPehr,after.sources).some(x=>x.url?.endsWith('ik548/40.htm')));
+const juusolaLisa=after.individuals.get('I352071133650');
+const juusolaMarriage=effective.split(/(?=^0 @)/m).find(record=>record.startsWith('0 @F831@ FAM'));
+assert.match(juusolaMarriage,/1 MARR\n2 DATE 28 MAR 1780\n2 PLAC Saloinen parish, Finland/);
+assert.deepEqual(shape(after.families.get('F831')),shape(before.families.get('F831')));
+assert.equal(primaryFamilyOfOrigin(juusolaLisa),primaryFamilyOfOrigin(before.individuals.get('I352071133650')));
+assert.deepEqual(juusolaLisa.death,before.individuals.get('I352071133650').death);
+assert.match(juusolaLisa.rawLines.join('\n'),/1 BAPM\n2 DATE 27 DEC 1758/);
+assert.match(juusolaLisa.rawLines.join('\n'),/1 NAME Elisabeth Mattsdotter \/Hannuksela\//);
+for(const scan of [23,43]) assert.ok(savedRecordsForIndividual(juusolaLisa,after.sources).some(x=>x.url?.endsWith('ik548/'+scan+'.htm')));
+assert.ok(savedRecordsForIndividual(juusolaPehr,after.sources).some(x=>x.url?.endsWith('ik548/23.htm')));
+
 assert.ok(savedRecordsForIndividual(saloinenCarin,after.sources).some(x=>x.url?.endsWith('va3-7/61.htm')));
 for(const [individual, scan] of [[saloinenAnders,75],[saloinenCarin,35]]) assert.ok(savedRecordsForIndividual(individual,after.sources).some(x=>x.url?.endsWith('ik548/'+scan+'.htm')));
 

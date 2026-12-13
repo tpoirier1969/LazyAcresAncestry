@@ -1478,6 +1478,11 @@ assert.ok(after.sources.has('S_LAA_MERIJARVI_JOHAN_ESKILSSON_DEATH_1825'));
 
 assert.deepEqual(takaJohan.famc,[{familyId:'F816',pedigree:'birth'}]);
 assert.equal(takaJohan.birth.date,'23 NOV 1797');
+assert.ok(takaJohan.rawLines.join('\n').includes('1 BAPM\n2 DATE 26 NOV 1797\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_MERIJARVI_JOHANNES_JOHANSSON_BAPTISM_1797@'));
+assert.ok(takaJohan.rawLines.join('\n').includes('1 RESI\n2 DATE BET 1832 AND 1838\n2 PLAC Takalo-Eilola No. 14, Merijärvi, Finland'));
+assert.ok(savedRecordsForIndividual(takaJohan,after.sources).some(r=>r.url?.endsWith('1782-1840_ik337/41.htm')));
+assert.ok(savedRecordsForIndividual(takaJohan,after.sources).some(r=>r.url?.endsWith('1832-1854_ik336/27.htm')));
+
 assert.ok(takaJohan.rawLines.includes('2 SOUR @S_LAA_MERIJARVI_TAKA_EILOLA_TRANSITION@'));
 assert.ok(after.sources.has('S_LAA_MERIJARVI_TAKA_EILOLA_TRANSITION'));
 assert.equal(takaJohan.death.date,'1 OCT 1856');

@@ -1089,3 +1089,16 @@ assert.match(dysarzSeniorCemetery.rawLines.join('\n'), /lot 33, space 3/);
 assert.deepEqual(dysarzAszykCemetery.burials, [{date: '4 JUN 1919', place: 'Mount Olivet Cemetery, Detroit, Wayne, Michigan, USA'}]);
 assert.match(dysarzAszykCemetery.rawLines.join('\n'), /lot 33, space 4/);
 assert(!effective.individuals.get('I_LAA_CARL_DYSARZ_WYSIN_1871').rawLines.join('\n').includes('S_LAA_MT_OLIVET_CHARLES_DYSARZ'));
+
+
+// One labeled historical photograph is cited on both senior profiles, not attributed to their son.
+const seniorPortraitKey = 'S_LAA_PGSNYS_CARL_FRANCISCA_DYSARZ_PORTRAIT';
+for (const person of [dysarzSeniorCemetery,dysarzAszykCemetery]) {
+ const portrait = savedRecordsForIndividual(person,effective.sources).find(r => r.url?.includes('SearchersIssue65_Spring2014.pdf'));
+ assert.ok(portrait?.url?.endsWith('#page=12'));
+ assert.match(portrait.title,/Portrait of Carl Dysarz and Francisca Aszyk/);
+ assert.match(portrait.detail,/Francisca is seated on the left and Carl on the right/);
+ assert.ok(person.rawLines.includes('1 SOUR @' + seniorPortraitKey + '@'));
+}
+const youngerCarl = effective.individuals.get('I_LAA_CARL_DYSARZ_WYSIN_1871');
+assert.ok(!savedRecordsForIndividual(youngerCarl,effective.sources).some(r => r.url?.includes('SearchersIssue65_Spring2014.pdf')));

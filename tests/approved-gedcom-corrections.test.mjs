@@ -2189,6 +2189,14 @@ assert.equal(after.families.get('F_LAA_MIVILLE_SAVONNET').marriage.date,'7 NOV 1
  assert.match(block(effective,teofil),/S_LAA_PGSNYS_TEOFIL_DYSARZ_MARRIAGE_1914/);
  const joseph='I_LAA_JOSEPH_DYSARZ_1864', carl='I_LAA_CARL_DYSARZ_WYSIN', francisca='I_LAA_FRANCISCA_ASZYK_WYSIN', origin='F_LAA_CARL_DYSARZ_FRANCISCA_ASZYK';
  assert.equal(primaryFamilyOfOrigin(after.individuals.get(joseph)),origin);
+ const craig1950='S_LAA_NARA_1950_CRAIG_JOSEPH_DYSARZ';
+ const josephRaw=block(effective,joseph);
+ assert.ok(josephRaw.includes('1 RESI\n2 DATE 1 APR 1950\n2 PLAC Craig, Moffat, Colorado, USA\n2 SOUR @'+craig1950+'@'));
+ assert.match(josephRaw,/naturalized status reported, not the date citizenship was acquired/);
+ assert.deepEqual(josephRaw.match(/^1 FAMS .*$/gm),['1 FAMS @F_LAA_JOSEPH_DYSARZ_ANTONINA_MALEWSKA@']);
+ assert.doesNotMatch(josephRaw,/^1 (?:NATU|DIV|MARR)\b/m);
+ assert.match(block(effective,craig1950),/printed sheet 16, line 30, dwelling 176/);
+ assert.ok(savedRecordsForIndividual(after.individuals.get(joseph),after.sources).some(record=>record.url==='https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Colorado/43290879-Colorado-009958/43290879-Colorado-009958-0017.jpg'));
  assert.deepEqual(shape(after.families.get(origin)),shape({husb:carl,wife:francisca,children:[joseph,...wysinSiblings.map(([id])=>id)]}));
  for (const [id, year, image, entry] of wysinSiblings) {
   const person=after.individuals.get(id);

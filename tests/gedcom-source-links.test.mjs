@@ -183,3 +183,32 @@ for (const [id, individual] of effective.individuals) {
     .some(record => record.url === hillman1910));
 }
 assert.deepEqual(matchedHillmans.sort(), hillmanIds);
+
+// Same roll, district and page identify an exact 1900 original. The
+// neighboring Hillman household is not added to anyone's genealogy.
+const hillman1900 = 'https://archive.org/download/12thcensusofpopu728unit/page/n507.jpg';
+const matched1900 = [];
+for (const [id, person] of effective.individuals) {
+  const links = savedRecordsForIndividual(person, effective.sources);
+  if (!links.some(record => record.url === hillman1900 && /Ancestry record reference/.test(record.detail))) continue;
+  matched1900.push(id);
+  assert.ok(person.death.date);
+  const undated = savedRecordsForIndividual({ ...person, death: {} }, effective.sources);
+  assert.ok(!undated.some(record => record.url === hillman1900));
+  assert.ok(undated.some(record => /Ancestry record reference/.test(record.detail) && /:7602$/.test(record.url)));
+}
+assert.deepEqual(matched1900.sort(), [
+  'I40538615582', 'I40538615585', 'I40538615608', 'I40538615631', 'I40538615635',
+]);
+for (const patch of [
+  { page: 'Year: 1900; Roll: 728; Page: 16A; Enumeration District: 0109;' },
+  { page: 'Year: 1900; Roll: 731; Page: 16B; Enumeration District: 0109;' },
+  { page: 'Year: 1900; Roll: 728; Page: 16B; Enumeration District: 0110;' },
+  { apids: ['1,2442::25122453'] },
+]) {
+  const person = effective.individuals.get('I40538615585');
+  const original = person.citations.find(c => c.apids.includes('1,7602::25122453'));
+  assert.ok(original);
+  const links = savedRecordsForIndividual({ ...person, citations: [{ ...original, ...patch }] }, effective.sources);
+  assert.ok(!links.some(record => record.url === hillman1900));
+}

@@ -2539,7 +2539,10 @@ for (const [id, year] of [['I40538616845','1868'], ['I350041064177','1873']]) {
  assert.equal(gertrude.birth.date,'27 APR 1926');
  assert.equal(gertrude.death.date,'13 FEB 2019');
  assert.deepEqual(gertrude.fams,before.individuals.get(child).fams);
- assert.deepEqual(after.families.get('F113').rawLines,before.families.get('F113').rawLines);
+ const priorKinnunen = before.families.get('F113'), currentKinnunen = after.families.get('F113');
+ const originalEdges = line => /^0 |^1 (HUSB|WIFE|CHIL) /.test(line);
+ assert.deepEqual(currentKinnunen.rawLines.filter(originalEdges), priorKinnunen.rawLines.filter(originalEdges));
+ assert.deepEqual(currentKinnunen.marriage, { date: '16 NOV 1947', place: 'Clatsop County, Oregon, USA' });
  assert.match(after.sources.get('S_LAA_NARA_1940_ARIEL_PALO_HOUSEHOLD').url,/04337-00079\.jpg$/);
 
 }

@@ -1127,3 +1127,20 @@ assert.match(stadiumRecords[0].url, /^https:\/\/michmemories\.org\/.*-mayor-1$/)
 assert.deepEqual([...effective.sources.get(stadiumSource).photoSubjects], [doctor.id]);
 assert.match(stadiumRecords[0].detail, /position is not established/);
 assert.ok(!savedRecordsForIndividual(dysarzSeniorCemetery, effective.sources).some(r => r.title.includes('stadium groundbreaking')));
+
+// Astoria records attach a named portrait and a documented service role, not combat.
+const gertrudePalo = effective.individuals.get('I40538616282');
+const royKinnunen = effective.individuals.get('I40538615862');
+const gertrudePortrait = savedRecordsForIndividual(gertrudePalo, effective.sources).filter(r => r.title.includes('Kinnunen portrait'));
+assert.equal(gertrudePortrait.length, 1);
+assert.equal(gertrudePortrait[0].kind, 'linked-photo');
+assert.match(gertrudePortrait[0].url, /2019-02-20\/ed-1\/seq-2\/$/);
+assert.equal(recordedServiceRoles(royKinnunen).militaryRole, 'U.S. Navy, World War II');
+assert.match(royKinnunen.rawLines.join('\n'), /The family obituary reports two years aboard USS Hulbert/);
+assert.equal(recordedServiceRoles(raw.individuals.get(royKinnunen.id)).militaryRole, undefined);
+assert.deepEqual(royKinnunen.birth, raw.individuals.get(royKinnunen.id).birth);
+assert.deepEqual(royKinnunen.death, raw.individuals.get(royKinnunen.id).death);
+const marriageKinnunen = effective.families.get('F113');
+assert.deepEqual(marriageKinnunen.marriage, {date:'16 NOV 1947',place:'Clatsop County, Oregon, USA'});
+for (const field of ['husb','wife','children']) assert.deepEqual(marriageKinnunen[field],raw.families.get('F113')[field]);
+assert.match(marriageKinnunen.rawLines.join('\n'), /Original return not inspected/);

@@ -80,7 +80,7 @@ assert.equal(scene.personAt(compactHit.compactPortrait.x,compactHit.compactPortr
 assert.equal(scene.personAt(compactHit.compactName.x,compactHit.compactName.y)?.id,photo.id);
 scene.hitAreas = [];
 scene.drawPlaque({person:photo,unit,projected},{...camera,focal:16000},null);
-assert.ok(scene.hitAreas[0].compactPortrait && !scene.hitAreas[0].compactLabel);
+assert.equal(scene.hitAreas[0].compactLabel,photo.name,"a fallback render never drops the person’s caption");
 ctx.clip = () => {};
 scene.hitAreas = [];
 scene.drawPlaque({person:photo,unit,projected},camera);
@@ -103,3 +103,20 @@ assert.match(layout.font,/12px/);
 assert.equal(treePlaqueTier(18,16),'name');
 assert.equal(treePlaqueTier(17.99,16),'dot','keep dots at true overview scale');
 assert.equal(plaqueDisplay(frameOf(25,4.99),'portrait').mode,'dot','degenerate peripheral renders remain selectable');
+
+// Three people in a compact row. Light wrapping/width budgeting is
+// preferable to deleting the neighbors' names or sending them down rows.
+Object.assign(scene,{canvas:{width:390,height:844},yaw:0,pitch:0,cameraGap:16,
+  phoneNameplate:{matches:true},focusedId:'middle',
+  people:[{id:'left',name:'Joseph Didace Poirier'},{id:'middle',name:'Marie Perrault'},
+    {id:'right',name:'Alice Elma-Aliisa Kauppila'}]});
+scene.positions=new Map(scene.people.map(({id},i)=>[id,{x:(i-1)*.008,z:-Math.sqrt(1-((i-1)*.008)**2),y:0}]));
+Object.assign(ctx,{moveTo(){},lineTo(){}});
+scene.drawPeople({cx:195,cy:400,focal:430,centerZ:scene.radius+16,near:.1,dpr:1});
+assert.equal(scene.hitAreas.length,3);
+for (const person of scene.people) {
+  const hit=scene.hitAreas.find(item=>item.id===person.id);
+  assert.equal(hit.compactLabel,person.name);
+  assert(Math.abs(hit.compactName.y-hit.compactName.height/2-hit.compactPortrait.y)<40);
+  assert.equal(scene.personAt(hit.compactName.x,hit.compactName.y).id,person.id);
+}

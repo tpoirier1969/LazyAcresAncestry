@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { buildRelationshipGroups, familyRouteParts, GlobeScene, planFamilyRoutes, relationshipLineMetrics } from '../src/scene-core.js';
+import { buildRelationshipGroups, familyRouteParts, GlobeScene, planFamilyRoutes, planDisplayedFamilyRoutes, relationshipLineMetrics } from '../src/scene-core.js';
 
 const couple = (familyId, from, to) => ({ familyId, from, to, type: 'spouse' });
 const parent = (familyId, from, to) => ({ familyId, from, to, type: 'parent' });
@@ -59,3 +59,25 @@ assert.deepEqual(mixed.familyGroups.map(x=>[x.parents,x.children]),[
   [['left-child'],['descendant']], [['right-child'],['separate-child']],
 ],'the renderer must not promote a spouse or a parent of someone else to a parent of this child');
 console.log('nested couples use separate bars and child stems, only unrelated crossings break, and only recorded parents feed each route');
+
+// A renderable connector may use the nearest clear junction on the
+// existing couple bar, not an arbitrary midpoint farther from its child.
+const offsetPoints = new Map([
+  ['a',{x:-1.8,y:4}],['b',{x:1.8,y:4}],['c',{x:3.6,y:0}],
+  ['d',{x:-.3,y:8}],['e',{x:-.3,y:-1}],
+]);
+const tightGroups = [{familyId:'offset',parents:['a','b'],children:['c']}];
+const surface=id=>offsetPoints.get(id);
+const proposed=planFamilyRoutes(tightGroups,surface);
+const display=planDisplayedFamilyRoutes(tightGroups,surface,[],[...'abc'],proposed);
+assert(display[0].maxX-display[0].minX < proposed[0].maxX-proposed[0].minX);
+assert.deepEqual(familyRouteParts(display[0]).find(part=>part.key==='partners').points,[[-1.8,4],[1.8,4]]);
+assert.deepEqual(familyRouteParts(display[0]).find(part=>part.key==='child:0').points.at(-1),[3.6,0]);
+const crossingGroups = [...tightGroups,{familyId:'passes',parents:['d'],children:['e']}];
+const placement = planFamilyRoutes(crossingGroups,surface);
+const [crosses] = planDisplayedFamilyRoutes(crossingGroups,surface,[],[...'abcde'],placement)
+  .filter(route=>route.familyId==='offset');
+assert.equal(placement.find(route=>route.familyId==='offset').crossings.partners,undefined,
+  'the visible interruption is not used to choose or move the person cards');
+assert.deepEqual(crosses.crossings.partners,[-.3],
+  'even a regular couple bar must be visibly interrupted at a foreign stem crossing');

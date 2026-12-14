@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { GlobeScene, plaqueDisplay } from '../src/scene-core.js';
+import { GlobeScene, plaqueDisplay, compactPlaqueLayout } from '../src/scene-core.js';
 
 const arcs = [];
 const ctx = {
@@ -67,11 +67,19 @@ Object.assign(ctx, {
 scene.cameraGap = 16;
 scene.hitAreas = [];
 scene.drawPlaque({ person:{id:'compact',name:'Ray Lincoln'}, unit, projected }, {...camera,focal:16000});
-assert.match(paintedNames[0], /^Ray(?: L\.)?$/);
+assert.equal(paintedNames[0], 'Ray Lincoln');
 assert.equal(scene.personAt(195,400)?.compactLabel,paintedNames[0]);
 
 const frameOf = (width,height=12) => ({xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}});
-assert.equal(plaqueDisplay(frameOf(62,42),16).mode,'portrait','keep the portrait transition');
+assert.equal(plaqueDisplay(frameOf(116,70),16).mode,'portrait');
+assert.equal(plaqueDisplay(frameOf(115,70),16).mode,'name','retain desktop labels deeper into zoom-in');
+assert.equal(plaqueDisplay(frameOf(96,60),16,true).mode,'portrait');
+assert.equal(plaqueDisplay(frameOf(95,60),16,true).mode,'name','retain phone labels deeper into zoom-in');
+const longName = 'Henry Frank Alexander Eilola';
+const layout = compactPlaqueLayout(ctx,longName,88,true);
+assert.equal(layout.lines.join(' '),longName,'wrap the full name without abbreviation');
+assert.ok(layout.lines.length > 1 && layout.width >= 60 && layout.height > 18);
+assert.match(layout.font,/12px/);
 assert.equal(plaqueDisplay(frameOf(61,42),16).mode,'name');
 assert.equal(plaqueDisplay(frameOf(20),16).mode,'name','keep compact name at the old dot scale');
 assert.equal(plaqueDisplay(frameOf(18),16).mode,'name');

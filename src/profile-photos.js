@@ -6,6 +6,16 @@ import { displayPhotoCount, linkedPhotosForPerson } from './gedcom.js';
 // coordinates are persisted. Canvas crops exist in browser memory.
 export const normalizedGedcomId = id => String(id||'').trim().replace(/^@|@$/g,'').toUpperCase();
 export const validPortraitPhotoId = id => typeof id==='string' && /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(id);
+// A source URL is provenance, not a media ID. Only resolve an exact, unique
+// imported source among the published, previewable rows already tagged to this person.
+export function linkedCropCandidate(sourceUrl,rows,metadata){
+ const canonical=value=>{try{const url=new URL(value);return /^https?:$/.test(url.protocol)&&!url.username&&!url.password?url.href:null;}catch{return null;}};
+ const source=canonical(sourceUrl);
+ if(!source||!Array.isArray(metadata))return null;
+ const matches=new Set(metadata.filter(item=>item?.published===true&&canonical(item.original_metadata?.source_url)===source).map(item=>item.id));
+ const eligible=rows.filter(row=>row.has_preview&&validPortraitPhotoId(row.photo_id)&&matches.has(row.photo_id));
+ return eligible.length===1?eligible[0]:null;
+}
 export function groupPortraitTarget(record,subjectId,personById){
  const id=normalizedGedcomId(record?.gedcom_id);
  if(!id||id===normalizedGedcomId(subjectId)||!['confirmed','tentative'].includes(record?.certainty))return null;
@@ -322,7 +332,34 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    card.append(thumb,el('strong',row.title||'Photograph'),el('small',date),el('small',row.photo_id===current?.photo_id?'Current profile photo':row.association||'Catalog name link'));
    card.onclick=()=>editCrop(person,row,rows,editor);grid.append(card);if(row.has_preview)cards.push({row,thumb,card});
   }
-  for(const photo of linked)grid.append(linkedPhotoCard(photo));
+  const sourceCards=linked.map(photo=>{
+   const link=linkedPhotoCard(photo);
+   if(!editor){grid.append(link);return null;}
+   const wrapper=el('div'),notice=el('small','Checking for a matching archive copy…');
+   notice.setAttribute('role','status');wrapper.append(link,notice);grid.append(wrapper);
+   return {photo,wrapper,notice};
+  }).filter(Boolean);
+  if(sourceCards.length)void (async()=>{
+   try{
+    const s=await editorSession();
+    if(!s)throw Error('Archive editor session required');
+    const ids=[...new Set(rows.filter(row=>row.has_preview&&validPortraitPhotoId(row.photo_id)).map(row=>row.photo_id))];
+    const batches=[];
+    for(let i=0;i<ids.length;i+=40){
+     const query=new URLSearchParams({select:'id,published,source_url:original_metadata->>source_url',id:'in.('+ids.slice(i,i+40).join(',')+')',published:'eq.true'});
+     batches.push(request('/rest/v1/'+prefix+'photos?'+query,undefined,s.access_token,AbortSignal.timeout(8000)));
+    }
+    const metadata=(await Promise.all(batches)).flat().map(item=>({...item,original_metadata:{source_url:item.source_url}}));
+    if(token!==activeToken||!dialog.open)return;
+    for(const {photo,wrapper,notice} of sourceCards){
+     const candidate=linkedCropCandidate(photo.url,rows,metadata);
+     if(candidate)notice.replaceWith(button('Crop linked photo',()=>editCrop(person,candidate,rows,true)));
+     else notice.textContent='To crop this photo, first add a permitted copy to the archive and tag this person.';
+    }
+   }catch{
+    if(token===activeToken&&dialog.open)for(const {notice} of sourceCards)notice.textContent='Could not check for an archive copy. Open Photos again to retry.';
+   }
+  })();
   if(!total)grid.append(el('p','No photographs are linked to this GEDCOM record yet.'));
   let index=0;
   void Promise.all(Array.from({length:Math.min(4,cards.length)},async()=>{while(index<cards.length&&token===activeToken){const {row,thumb,card}=cards[index++];try{const src=await preview(row.photo_id);if(token!==activeToken)break;const img=el('img');img.alt=row.title||'Archive photograph';img.decoding='async';img.src=src;thumb.replaceWith(img);}catch{thumb.textContent='Preview unavailable';card.disabled=true;}}}));

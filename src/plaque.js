@@ -460,7 +460,7 @@ function drawMetalFrame(ctx, cx, cy, rx, ry, w, metal) {
   ctx.fill();
   ctx.globalCompositeOperation = 'source-over';
 
-  ctx.strokeStyle = metal.bright;
+  ctx.strokeStyle = metal.finial && metal.id === 'oil-rubbed-bronze' ? metal.finial[0] : metal.bright;
   ctx.globalAlpha = 0.78;
   ctx.lineWidth = Math.max(1.8, w * 0.0045);
   ctx.beginPath();
@@ -468,7 +468,7 @@ function drawMetalFrame(ctx, cx, cy, rx, ry, w, metal) {
   ctx.stroke();
   ctx.globalAlpha = 1;
 
-  ctx.strokeStyle = metal.edge;
+  ctx.strokeStyle = metal.line;
   ctx.lineWidth = Math.max(1.2, w * 0.003);
   ctx.beginPath();
   ctx.ellipse(cx, cy, rx * 0.90, ry * 0.90, 0, 0, Math.PI * 2);
@@ -485,8 +485,17 @@ function drawOrnament(ctx, x, y, rotation, w, metal) {
   ctx.save();
   ctx.translate(x, y);
   ctx.rotate(rotation);
-  ctx.strokeStyle = metal.edge;
+  ctx.strokeStyle = metal.line;
   ctx.fillStyle = metal.mid;
+  if (metal.finial) {
+    const polish = ctx.createLinearGradient(-w * .034, -w * .030, w * .029, w * .057);
+    polish.addColorStop(0, metal.finial[0]);
+    polish.addColorStop(.36, metal.finial[1]);
+    polish.addColorStop(.50, metal.finial[0]);
+    polish.addColorStop(.72, metal.finial[1]);
+    polish.addColorStop(1, metal.finial[2]);
+    ctx.fillStyle = polish;
+  }
   ctx.lineWidth = Math.max(2, w * 0.005);
   ctx.beginPath();
   ctx.moveTo(0, -w * 0.028);

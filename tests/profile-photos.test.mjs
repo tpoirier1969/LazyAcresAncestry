@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {normalizedGedcomId,cropFromControls,validCrop,controlsFromCrop,missingPortraitQueue,nextMissingPortrait} from '../src/profile-photos.js';
+import {linkedCropCandidate,normalizedGedcomId,cropFromControls,validCrop,controlsFromCrop,missingPortraitQueue,nextMissingPortrait} from '../src/profile-photos.js';
 assert.equal(normalizedGedcomId('@i123@'),'I123');
 for(const [w,h] of [[480,334],[334,480],[400,400]])for(const z of [1,2,6,12])for(const p of [0,.5,1]){
  const c=cropFromControls(w,h,z,p,1-p);assert.ok(validCrop(c));assert.ok(Math.abs(c.width*w/(c.height*h)-.8)<1e-8);
@@ -57,3 +57,15 @@ assert.equal(target('I2','tentative'),linked.get('I2'));
 for(const [id,certainty] of [['I1','confirmed'],['I2','tag'],['','tag'],['I3','confirmed'],['I4','confirmed']])assert.equal(target(id,certainty),null);
 assert.equal(validPortraitPhotoId('10000000-1000-4000-8000-000000000000'),true);
 for(const input of [null,123,'<script>','../photos.html','10000000-1000-4000-8000-000000000000#'])assert.equal(validPortraitPhotoId(input),false);
+
+const cropId='10000000-1000-4000-8000-000000000001';
+const alternateId='10000000-1000-4000-8000-000000000002';
+const cropRow={photo_id:cropId,has_preview:true};
+const linkedSource='https://example.org/a.jpg';
+const archiveSource={id:cropId,published:true,original_metadata:{source_url:linkedSource}};
+assert.equal(linkedCropCandidate(linkedSource,[cropRow],[archiveSource]),cropRow);
+assert.equal(linkedCropCandidate(linkedSource,[],[archiveSource]),null);
+assert.equal(linkedCropCandidate(linkedSource,[{...cropRow,has_preview:false}],[archiveSource]),null);
+assert.equal(linkedCropCandidate(linkedSource,[cropRow],[{...archiveSource,published:false}]),null);
+assert.equal(linkedCropCandidate(linkedSource+'?other=1',[cropRow],[archiveSource]),null);
+assert.equal(linkedCropCandidate(linkedSource,[cropRow,{...cropRow,photo_id:alternateId}],[archiveSource,{...archiveSource,id:alternateId}]),null);

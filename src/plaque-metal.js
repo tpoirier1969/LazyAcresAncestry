@@ -6,7 +6,8 @@ export const PLAQUE_METALS = Object.freeze({
     light: '#95704a',
     bright: '#c2a075',
     edge: '#1f160e',
-    line: '#1f160e',
+    line: '#c8983c',
+    finial: Object.freeze(['#fff0a3', '#e6b752', '#a36c22']),
     rule: 'rgba(168,125,72,.84)',
   }),
   F: Object.freeze({
@@ -17,6 +18,7 @@ export const PLAQUE_METALS = Object.freeze({
     bright: '#efaaa7',
     edge: '#d8d4cf',
     line: '#d8d4cf',
+    finial: Object.freeze(['#fbfcff', '#bbc5cc', '#77838c']),
     rule: 'rgba(218,214,207,.90)',
   }),
   U: Object.freeze({

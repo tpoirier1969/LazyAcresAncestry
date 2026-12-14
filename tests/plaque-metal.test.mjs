@@ -28,6 +28,17 @@ assert.ok(
   'female rose metal should remain slightly more saturated and lighter at overview scale',
 );
 
+assert.notEqual(PLAQUE_METALS.M.line, PLAQUE_METALS.M.edge);
+const rgb = hex => [1,3,5].map(i => parseInt(hex.slice(i,i+2),16));
+for (const shade of PLAQUE_METALS.F.finial) {
+  const [r,g,b] = rgb(shade);
+  assert.ok(r <= g && g <= b && b-r < 24, 'silver ornament has no rose tint');
+}
+for (const shade of [...PLAQUE_METALS.M.finial,PLAQUE_METALS.M.line]) {
+  const [r,g,b] = rgb(shade);
+  assert.ok(r > g && g > b, 'ornament, edge, and highlights read as gold');
+}
+
 for (const metal of Object.values(PLAQUE_METALS)) {
   for (const key of ['dark', 'mid', 'light', 'bright', 'edge', 'line', 'rule']) {
     assert.ok(metal[key], `${metal.id} must define ${key}`);

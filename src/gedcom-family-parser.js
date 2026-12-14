@@ -355,20 +355,28 @@ function knownPublicCensusSchedules(sources) {
     const sheets = new Set([...provenance.matchAll(/\bsheet\s+(\d+[AB])\b/gi)].map(match => match[1].toUpperCase()));
     if (!image || sheets.size !== 1) continue;
     const key = censusScheduleKey(image[2], image[1], sheets.values().next().value);
-    if (!mapping.has(key)) mapping.set(key, url);
-    else if (mapping.get(key) !== url) mapping.set(key, '');
+    const deceasedOnly = (source.rawLines || []).some(line => /^1 _PUBLIC_DECEDENT_ONLY Y$/i.test(line));
+    if (!mapping.has(key)) mapping.set(key, { url, deceasedOnly });
+    else {
+      const prior = mapping.get(key);
+      mapping.set(key, prior?.url === url
+        ? { url, deceasedOnly: prior.deceasedOnly || deceasedOnly }
+        : null);
+    }
   }
   federalCensusAlternates.set(sources, mapping);
   return mapping;
 }
 
-function publicCensusCitationUrl(citation, sources) {
+function publicCensusCitationUrl(citation, sources, hasRecordedDeath) {
   const page = citation.page || '';
   if (!/^Year:\s*1940\b/i.test(page) || !(citation.apids || []).some(apid => /(?:^|,)2442::\d+$/.test(apid))) return '';
   const roll = page.match(/\bRoll:\s*(?:T627[_ -]|m-t0627-)(\d+)\b/i)?.[1];
   const district = page.match(/\bEnumeration District:\s*(\d+-\d+)\b/i)?.[1];
   const sheet = page.match(/\bPage:\s*(\d+[AB])\b/i)?.[1];
-  return roll && district && sheet ? knownPublicCensusSchedules(sources).get(censusScheduleKey(roll, district, sheet)) || '' : '';
+  if (!roll || !district || !sheet) return '';
+  const record = knownPublicCensusSchedules(sources).get(censusScheduleKey(roll, district, sheet));
+  return record && (!record.deceasedOnly || hasRecordedDeath) ? record.url : '';
 }
 
 export function savedRecordsForIndividual(individual, sources) {
@@ -391,7 +399,7 @@ export function savedRecordsForIndividual(individual, sources) {
     if (citation.context) existing.contexts.add(citation.context);
     if (citation.page) existing.pages.add(citation.page);
     for (const apid of citation.apids || []) if (apid) existing.apids.add(apid);
-    const publicCensusUrl = publicCensusCitationUrl(citation, sources);
+    const publicCensusUrl = publicCensusCitationUrl(citation, sources, Boolean(individual.death?.date));
     if (publicCensusUrl) existing.alternateUrls.add(publicCensusUrl);
     for (const value of citation.urls || []) {
       const url = exactFreeRecordUrl(value);

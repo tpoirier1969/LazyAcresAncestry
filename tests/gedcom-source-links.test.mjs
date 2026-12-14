@@ -146,3 +146,24 @@ for (const [id, county, district, frame] of [
   assert.ok(savedRecordsForIndividual(effective.individuals.get(id), effective.sources)
     .some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
 }
+
+// Five additional originals substitute only on profiles with a recorded death date.
+// Existing paywall provenance remains in the citation, and no public source is assigned to an undated profile.
+for (const [id, path] of [
+  ['I40538616223', 'mi/washtenaw-county/ed/81-7/m-t0627-01823-00260.jpg'],
+  ['I40538616166', 'wi/brown-county/ed/5-45/m-t0627-04461-00071.jpg'],
+  ['I352018494382', 'wi/milwaukee-county/ed/72-258/m-t0627-04551-00319.jpg'],
+  ['I40538615610', 'mn/itasca-county/ed/31-44/m-t0627-01928-00777.jpg'],
+  ['I350198011006', 'mn/hennepin-county/ed/89-52/m-t0627-01977-00483.jpg'],
+]) {
+  const individual = effective.individuals.get(id);
+  const url = 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/' + path;
+  assert.ok(individual.death.date);
+  assert.ok(savedRecordsForIndividual(individual, effective.sources)
+    .some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
+  const noConfirmedDeath = { ...individual, death: {} };
+  const records = savedRecordsForIndividual(noConfirmedDeath, effective.sources);
+  assert.ok(!records.some(record => record.url === url));
+  assert.ok(records.some(record => /Ancestry record reference/.test(record.detail)
+    && record.url.startsWith('https://www.ancestry.com/')));
+}

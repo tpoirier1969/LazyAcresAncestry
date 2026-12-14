@@ -130,3 +130,16 @@ for (const [id, county, district, image] of [
   const url = `https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/${county}/ed/${district}/${image}`;
   assert.ok(records.some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
 }
+
+for (const [id, county, district, frame] of [
+  ['I40538615385','houghton','31-22','01756-00636'],
+  ['I40538615417','houghton','31-22','01756-00637'],
+  ['I352058536389','houghton','31-22','01756-00650'],
+  ['I350101092821','baraga','7-3','01725-00065'],
+  ['I350132668440','marquette','52-46','01787-00523'],
+  ['I40538615782','marquette','52-46','01787-00527'],
+]) {
+  const url = `https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/${county}-county/ed/${district}/m-t0627-${frame}.jpg`;
+  assert.ok(savedRecordsForIndividual(effective.individuals.get(id), effective.sources)
+    .some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
+}

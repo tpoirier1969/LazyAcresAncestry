@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { GlobeScene, plaqueDisplay, compactPlaqueLayout } from '../src/scene-core.js';
+import { GlobeScene, plaqueDisplay, treePlaqueTier, compactPlaqueLayout } from '../src/scene-core.js';
 
 const arcs = [];
 const ctx = {
@@ -47,6 +47,7 @@ Object.assign(ctx, {
   transform() {},
   drawImage(texture) { sceneDraws.push({width: texture.width, alpha: this.globalAlpha}); },
 });
+scene.cameraGap = 7.2;
 for (const [focal, textureWidth] of [[10500, 260], [17000, 520]]) {
   for (const photo of [null, 'synthetic-transparent-portrait.png']) {
     const before = textureDraws.length;
@@ -71,17 +72,17 @@ assert.equal(paintedNames[0], 'Ray Lincoln');
 assert.equal(scene.personAt(195,400)?.compactLabel,paintedNames[0]);
 
 const frameOf = (width,height=12) => ({xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}});
-assert.equal(plaqueDisplay(frameOf(116,70),16).mode,'portrait');
-assert.equal(plaqueDisplay(frameOf(115,70),16).mode,'name','retain desktop labels deeper into zoom-in');
-assert.equal(plaqueDisplay(frameOf(96,60),16,true).mode,'portrait');
-assert.equal(plaqueDisplay(frameOf(95,60),16,true).mode,'name','retain phone labels deeper into zoom-in');
+assert.equal(treePlaqueTier(116,16),'portrait');
+assert.equal(treePlaqueTier(115,16),'name','retain desktop labels deeper into zoom-in');
+assert.equal(treePlaqueTier(96,16,true),'portrait');
+assert.equal(treePlaqueTier(95,16,true),'name','retain phone labels deeper into zoom-in');
+assert.equal(plaqueDisplay(frameOf(115,70),'portrait').mode,'portrait','off-center couple keeps matching frames');
+assert.equal(plaqueDisplay(frameOf(116,70),'name').mode,'name','center never switches to a portrait earlier than its neighbors');
 const longName = 'Henry Frank Alexander Eilola';
 const layout = compactPlaqueLayout(ctx,longName,88,true);
 assert.equal(layout.lines.join(' '),longName,'wrap the full name without abbreviation');
 assert.ok(layout.lines.length > 1 && layout.width >= 60 && layout.height > 18);
 assert.match(layout.font,/12px/);
-assert.equal(plaqueDisplay(frameOf(61,42),16).mode,'name');
-assert.equal(plaqueDisplay(frameOf(20),16).mode,'name','keep compact name at the old dot scale');
-assert.equal(plaqueDisplay(frameOf(18),16).mode,'name');
-assert.equal(plaqueDisplay(frameOf(17.99),16).mode,'dot','keep a dot at true overview scale');
-assert.equal(plaqueDisplay(frameOf(25,7.99),16).mode,'dot','flattened edge plaques remain dots');
+assert.equal(treePlaqueTier(18,16),'name');
+assert.equal(treePlaqueTier(17.99,16),'dot','keep dots at true overview scale');
+assert.equal(plaqueDisplay(frameOf(25,4.99),'portrait').mode,'dot','degenerate peripheral renders remain selectable');

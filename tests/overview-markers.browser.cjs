@@ -65,10 +65,16 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       await page.evaluate(gap => testScene.focus(testScene.homeId,{fitGap:gap}),gap);
       await page.waitForFunction(gap=>!testScene.focusFrame&&Math.abs(testScene.cameraGap-gap)<.1,gap);
     };
+    for (const gap of (width >= 640 ? [8.6,10,12,15,18,21] : [8.6,10,12,15,17])) {
+      await setGap(gap);
+      const frame = await snapshot();
+      assert(!frame.cards || !frame.names, 'display modes must not mix at one zoom: '+JSON.stringify(frame));
+    }
     await setGap(width >= 640 ? 24 : 13);
     const compact = await page.evaluate(() => {
       const s = testScene, canvas = s.canvas.getBoundingClientRect();
       const labels = s.hitAreas.filter(hit => hit.compactLabel);
+      const cards = s.hitAreas.filter(hit => hit.placement && !hit.compactLabel).length;
       const fullNames = labels.every(hit=>hit.compactLabel===s.people.find(p=>p.id===hit.id)?.name.trim().replace(/\s+/g,' '));
       const intersect = labels.some((a,i) => labels.slice(i+1).some(b =>
         Math.abs(a.x-b.x)<(a.width+b.width)/2 && Math.abs(a.y-b.y)<(a.height+b.height)/2));
@@ -78,11 +84,11 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
         const x = r.x+r.width/2, y = r.y+r.height/2;
         return x>search.left && x<search.right && y>search.top && y<search.bottom;
       });
-      const target = labels.find(h => s.personAt(h.x,h.y)?.id===h.id &&
+      const target = [...labels].sort((a,b) => Math.abs(a.y-canvas.height/2)-Math.abs(b.y-canvas.height/2)).find(h => s.personAt(h.x,h.y)?.id===h.id &&
         document.elementFromPoint(h.x+canvas.left,h.y+canvas.top)===s.canvas);
-      return {count:labels.length,fullNames,intersect,searchCoversArrow,target:target&&{id:target.id,x:target.x+canvas.left,y:target.y+canvas.top}};
+      return {count:labels.length,cards,fullNames,intersect,searchCoversArrow,target:target&&{id:target.id,x:target.x+canvas.left,y:target.y+canvas.top}};
     });
-    assert(compact.count > 2 && compact.fullNames && !compact.intersect && !compact.searchCoversArrow && compact.target, JSON.stringify(compact));
+    assert(compact.count > 2 && compact.cards === 0 && compact.fullNames && !compact.intersect && !compact.searchCoversArrow && compact.target, JSON.stringify(compact));
     if (process.env.COMPACT_SCREENSHOT) await page.screenshot({path:process.env.COMPACT_SCREENSHOT});
     await page.touchscreen.tap(compact.target.x,compact.target.y);
     await close.waitFor();
@@ -110,7 +116,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     await gesture('touchMove', 192);
     await gesture('touchEnd');
     const near = await snapshot();
-    assert(near.cards > 0 && near.gap < far.gap, 'zooming back in restores portraits and names: ' + JSON.stringify({initial, far, near}));
+    assert(near.cards > 0 && near.names === 0 && near.gap < far.gap, 'zooming back in restores portraits and names: ' + JSON.stringify({initial, far, near}));
     assert.equal(near.people, initial.people, 'zoom does not change the active branch');
     assert.equal(await close.isVisible(), false, 'recovery does not open a profile');
     if (process.env.NEAR_SCREENSHOT) await page.screenshot({path:process.env.NEAR_SCREENSHOT});

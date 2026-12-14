@@ -35,16 +35,23 @@ const ABSOLUTE_MAX_GAP = TREE_CAMERA_GAP.max;
 const RELATIONSHIP_PLAN_DEFER_THRESHOLD = 700;
 const PHONE_NAMEPLATE_QUERY = '(max-width: 600px), (max-width: 860px) and (pointer: coarse)';
 
-// The middle distance needs readable names more than miniature portraits.
-// Use the same classification in the renderer and the full-line camera fit.
-export function plaqueDisplay(frame, gap, phone = false) {
+// Choose a single display band for the camera. Projected width varies with
+// globe position, so choosing independently could split a couple between
+// an ornate frame and a compact name at exactly the same zoom.
+export function treePlaqueTier(frontWidth, gap, phone = false) {
+  if (frontWidth < 18) return 'dot';
+  return gap > DEFAULT_GAP * 1.13 && frontWidth < (phone ? 96 : 116) ? 'name' : 'portrait';
+}
+
+function tierForCamera(camera, gap, phone) {
+  const width = camera.focal * PLAQUE.width / Math.max(camera.near, camera.centerZ - RADIUS);
+  return treePlaqueTier(width,gap,phone);
+}
+
+export function plaqueDisplay(frame, tier) {
   const width = Math.hypot(frame.xAxis.x, frame.xAxis.y) * 2;
   const height = Math.hypot(frame.yAxis.x, frame.yAxis.y) * 2;
-  const middleDistance = gap > DEFAULT_GAP * 1.13;
-  // Preserve the close-up default, but wait for a larger projected portrait
-  // before switching out of the legible intermediate name-only view.
-  const mode = width < (middleDistance ? 18 : 20) || height < 8 ? 'dot'
-    : middleDistance && width < (phone ? 96 : 116) ? 'name' : 'portrait';
+  const mode = width < 8 || height < 5 ? 'dot' : tier;
   return {mode,width,height};
 }
 
@@ -637,6 +644,8 @@ export class GlobeScene {
       const y=pointer?event.clientY-rect.top:(focused?.y??rect.height/2);
       const local=focused?this.positions.get(this.focusedId):surfaceUnderPointer(x,y,camera,RADIUS,this.yaw,this.pitch);
       const center=local?null:surfaceUnderPointer(rect.width/2,rect.height/2,camera,RADIUS,this.yaw,this.pitch);
+      const previous = {gap:this.cameraGap,yaw:this.yaw,pitch:this.pitch};
+      this.wheelZoomGuard = direction < 0 ? {previous,frame:{x,y}} : null;
       this.zoomAnchor=local?{local,x,y}:center?{local:center,x:rect.width/2,y:rect.height/2}:null;
       this.targetYaw=this.yaw;this.targetPitch=this.pitch;
       this.targetCameraGap = clamp(
@@ -647,6 +656,7 @@ export class GlobeScene {
       if (this.reduceMotion) {
         this.cameraGap = this.targetCameraGap;
         this.applyZoomAnchor();
+        this.finishWheelZoom();
         this.zoomAnchor = null;
         this.requestDraw();
       } else {
@@ -702,11 +712,17 @@ export class GlobeScene {
       this.applyZoomAnchor();
       this.zoomAnchor = null;
     }
-    if (previous) this.keepTreeInPinchView(previous, frame);
+    if (previous) this.keepTreeInZoomView(previous, frame);
     this.requestDraw();
   }
 
-  keepTreeInPinchView(previous, frame) {
+  finishWheelZoom() {
+    const guard = this.wheelZoomGuard;
+    this.wheelZoomGuard = null;
+    if (guard) this.keepTreeInZoomView(guard.previous, guard.frame);
+  }
+
+  keepTreeInZoomView(previous, frame) {
     const camera = this.camera();
     const onScreen = (local, view, yaw, pitch) => {
       if (!local) return null;
@@ -719,7 +735,7 @@ export class GlobeScene {
       onScreen(this.positions.get(person.id), camera, this.yaw, this.pitch)
     )) return;
 
-    // An empty-map pinch can magnify the background until the whole branch
+    // An empty-map zoom can magnify the background until the whole branch
     // slides out. Only rescue a branch that was on-screen before this step.
     const previousCamera = this.cameraAt(previous.gap);
     let nearest = null;
@@ -736,7 +752,14 @@ export class GlobeScene {
     }
     if (!nearest) return;
     this.zoomAnchor = { local: nearest, x: frame.x, y: frame.y };
-    if (this.applyZoomAnchor(camera)) this.pinch.local = nearest;
+    if (!this.applyZoomAnchor(camera) || !onScreen(nearest,camera,this.yaw,this.pitch)) {
+      // An off-center gesture can request a point outside the visible globe.
+      // Keep the nearest previously visible person in view at the new scale.
+      const front = yawPitchToFront(nearest);
+      this.yaw = this.targetYaw = front.yaw;
+      this.pitch = this.targetPitch = front.pitch;
+    }
+    if (this.pinch) this.pinch.local = nearest;
     this.zoomAnchor = null;
   }
 
@@ -801,6 +824,7 @@ export class GlobeScene {
         this.pitch = this.targetPitch;
         this.cameraGap = this.targetCameraGap;
         if (this.zoomAnchor) this.applyZoomAnchor(this.cameraAt(this.cameraGap));
+        this.finishWheelZoom();
         this.zoomAnchor = null;
         this.motionFrame = null;
         this.requestDraw();
@@ -815,6 +839,7 @@ export class GlobeScene {
   stopMotion() {
     if (this.motionFrame) cancelAnimationFrame(this.motionFrame);
     this.motionFrame = null;
+    this.wheelZoomGuard = null;
     this.zoomAnchor = null;
     this.targetYaw = this.yaw;
     this.targetPitch = this.pitch;
@@ -873,6 +898,7 @@ export class GlobeScene {
     const phonePlate = this.phoneNameplate?.matches ? phoneNameplateBounds(artwork,520) : null;
     const projectionAt = (gap,target) => {
       const camera = this.cameraAt(gap);
+      const tier = tierForCamera(camera,gap,Boolean(phonePlate));
       const centered = solveFocusedZoomAnchor({local:center,...front,camera,radius:RADIUS,target,iterations:12});
       const pose = centered.solved ? centered : front;
       let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
@@ -883,7 +909,7 @@ export class GlobeScene {
         if (!frame) return null;
         // Match the renderer: tiny cards become overview markers; larger
         // cards must fit as full projected artwork, not just as center points.
-        const {mode} = plaqueDisplay(frame,gap,Boolean(phonePlate));
+        const {mode} = plaqueDisplay(frame,tier);
         const label = mode === 'name' ? this.compactLayout(person?.name,112,Boolean(phonePlate)) : null;
         const expanded = mode === 'portrait' ? extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding) : null;
         const x = expanded?.center.x ?? projected.x, y = expanded?.center.y ?? projected.y;
@@ -1231,6 +1257,7 @@ export class GlobeScene {
     ordered.sort((a, b) => b.projected.z - a.projected.z);
     this.hitAreas = [];
     const phone = Boolean(this.phoneNameplate?.matches);
+    const tier = tierForCamera(camera,this.cameraGap,phone);
     const occupied = [];
     const candidates = [];
     for (const entry of ordered) {
@@ -1238,7 +1265,8 @@ export class GlobeScene {
       const frame = projectedTangentFrame(unit,camera,RADIUS,PLAQUE.width,PLAQUE.height);
       if (!frame) continue;
       entry.frame = frame;
-      const {mode,width,height} = plaqueDisplay(frame,this.cameraGap,phone);
+      entry.presentation = plaqueDisplay(frame,tier);
+      const {mode,width,height} = entry.presentation;
       const bounds = {id:person.id,x,y,width:mode === 'portrait' ? width * (phone ? PHONE_NAMEPLATE_SCALE : 1) : 10,
         height:mode === 'portrait' ? height * 1.24 : 10};
       occupied.push(bounds);
@@ -1264,10 +1292,10 @@ export class GlobeScene {
     ordered.forEach(entry => this.drawPlaque(entry, camera, labels.get(entry.person.id)));
   }
 
-  drawPlaque({ person, unit, projected, frame: measured }, camera, compact) {
+  drawPlaque({ person, unit, projected, frame: measured, presentation }, camera, compact) {
     const frame = measured ?? projectedTangentFrame(unit, camera, RADIUS, PLAQUE.width, PLAQUE.height);
     if (!frame) return;
-    const {mode,width:apparentWidth,height:apparentHeight} = plaqueDisplay(frame,this.cameraGap,Boolean(this.phoneNameplate?.matches));
+    const {mode,width:apparentWidth,height:apparentHeight} = presentation ?? plaqueDisplay(frame,tierForCamera(camera,this.cameraGap,Boolean(this.phoneNameplate?.matches)));
     const lineage = this.lineageHighlight;
     const inSurnameLine = this.relationshipPath?.kind === 'surname-line';
     const onRelationshipPath = !inSurnameLine && Boolean(this.relationshipPath?.visibleIds?.has(person.id));

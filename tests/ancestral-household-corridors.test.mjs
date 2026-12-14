@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { loadFamily } from '../src/data.js';
-import { buildRelationshipGroups, GlobeScene, planFamilyRoutes } from '../src/scene.js';
+import { buildRelationshipGroups, GlobeScene, planDisplayedFamilyRoutes } from '../src/scene.js';
 import {layoutSample} from '../src/layout.js';
 import { FAMILY_VIEW_SPACING, spreadFamilyLayout } from '../src/layout-spacing.js';
 
@@ -99,11 +99,11 @@ for (const scene of [homeScene, donnaScene]) {
   const baselinePositions = spreadFamilyLayout(base, scene.people, scene.relationships, scene.radius, scene.fullRelationships);
   const { familyGroups } = buildRelationshipGroups(scene.relationships, scene.visibleIds, scene.people);
   const arrowIds = scene.parentBranchFamilies.map(({personId}) => personId);
-  const renderedRoutes = planFamilyRoutes(familyGroups, id => scene.surfaceXY(scene.positions.get(id)), arrowIds);
+  const renderedRoutes = planDisplayedFamilyRoutes(familyGroups, id => scene.surfaceXY(scene.positions.get(id)), arrowIds, [...scene.visibleIds]);
   assert.equal(crossingCount(scene.relationshipPlan.familyRoutes), crossingCount(renderedRoutes),
     'the scored route uses the same points as a route rebuilt from the rendered layout');
-  const baselineRoutes = planFamilyRoutes(familyGroups,
-    id => scene.surfaceXY(baselinePositions.get(id)), scene.parentBranchFamilies.map(({personId}) => personId));
+  const baselineRoutes = planDisplayedFamilyRoutes(familyGroups,
+    id => scene.surfaceXY(baselinePositions.get(id)), arrowIds, [...scene.visibleIds]);
   assert.ok(crossingCount(scene.relationshipPlan.familyRoutes) <= crossingCount(baselineRoutes),
     'fixing the highlighted families must not increase the complete view’s crossing count');
 }

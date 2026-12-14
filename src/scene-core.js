@@ -121,13 +121,16 @@ const FAMILY_CROSSING_MARGIN = PLAQUE.width * 0.14;
 const FAMILY_OVERPASS_CLEARANCE = PLAQUE.height * 0.74;
 const FAMILY_OVERPASS_STEP = PLAQUE.height * 0.35;
 const FAMILY_ROUTE_EPSILON = 1e-5;
-// Physical plaque top plus fixed-size overlay/line clearance at the least
-// magnified scale where the existing ancestor button is still rendered.
+// Reserve the actual centered ancestor button at the least readable scale.
+// A much larger fixed reservation consumed the entire lane in tight rows.
+// The screen-space control placer verifies moved buttons against the rendered rail.
 const ANCESTOR_ARROW_SAFE_SCALE = 26 / PLAQUE.width;
 const ARROW_PLAQUE_ARTWORK = plaqueArtworkGeometry(520);
 const ANCESTOR_ARROW_TOP = PLAQUE.height * (0.5 + ARROW_PLAQUE_ARTWORK.topPadding / ARROW_PLAQUE_ARTWORK.baseHeight);
-const ANCESTOR_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 39 / ANCESTOR_ARROW_SAFE_SCALE;
-const ANCESTOR_ARROW_X_MARGIN = 23 / ANCESTOR_ARROW_SAFE_SCALE;
+const ANCESTOR_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 19 / ANCESTOR_ARROW_SAFE_SCALE;
+const PLACEMENT_ARROW_RAIL_CLEARANCE = ANCESTOR_ARROW_TOP + 39 / ANCESTOR_ARROW_SAFE_SCALE;
+const ANCESTOR_ARROW_X_MARGIN = 7 / ANCESTOR_ARROW_SAFE_SCALE;
+const PLACEMENT_ARROW_X_MARGIN = 23 / ANCESTOR_ARROW_SAFE_SCALE;
 const FAMILY_CONFLICT_BOUNDS_PADDING = Math.max(
   FAMILY_PARALLEL_GAP,
   FAMILY_VERTICAL_CLEARANCE,
@@ -202,7 +205,7 @@ export function shouldSnapSingleChildRoute(route) {
     && child.x <= route.parentMaxX - NAMEPLATE_HALF_CLEARANCE;
 }
 
-export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
+export function familyRouteConflictScore(route, railY, plannedRoutes = [], reserveDistinctTracks = route.reserveDistinctTracks) {
   const candidateRoute = { ...route, railY };
   const candidate = routeSegmentsForConflict(candidateRoute);
   const candidateBounds = routeBoundsFromSegments(candidate);
@@ -221,6 +224,8 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
             // than a nearby but visibly separate one.
             const similarity = 1 - gap / FAMILY_PARALLEL_GAP;
             score += (300 + overlap * 12) * similarity;
+            // Even a short painted overlap can look like a new branch.
+            if (reserveDistinctTracks && gap < FAMILY_PARALLEL_GAP * .40) score += 700 + overlap * 55;
           }
           continue;
         }
@@ -238,22 +243,18 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
         if (
           between(vertical.x1, horizontal.x1 - FAMILY_CROSSING_MARGIN, horizontal.x2 + FAMILY_CROSSING_MARGIN)
           && between(horizontal.y1, vertical.y1 - FAMILY_CROSSING_MARGIN, vertical.y2 + FAMILY_CROSSING_MARGIN)
-        ) score += 52;
+        ) score += reserveDistinctTracks ? 130 : 52;
       }
     }
   }
   return score;
 }
 
-// A shared-looking horizontal stroke is a false parent/child junction.
-const coincidentRailLength = (route, neighbors) => {
-  if (route.directSingleChild) return 0;
-  return neighbors.reduce((sum, other) => sum + (!other.directSingleChild
-    && Math.abs(route.railY - other.railY) < FAMILY_PARALLEL_GAP/3
-    ? intervalOverlapLength(route.minX,route.maxX,other.minX,other.maxX) : 0), 0);
-};
-
-export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = [], visiblePersonIds = []) {
+export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = [], visiblePersonIds = [], {paint = false} = {}) {
+  // Keep the established layout evaluation independent of screen-control
+  // placement. These rails are replanned only after the cards are positioned.
+  const arrowHeight = paint ? ANCESTOR_ARROW_RAIL_CLEARANCE : PLACEMENT_ARROW_RAIL_CLEARANCE;
+  const arrowMargin = paint ? ANCESTOR_ARROW_X_MARGIN : PLACEMENT_ARROW_X_MARGIN;
   const candidates = [];
   const arrowIds = new Set(ancestorArrowIds);
   const obstacleIds = new Set([...visiblePersonIds, ...ancestorArrowIds,
@@ -294,6 +295,7 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
       maxX,
       generationSpan,
       stemRange,
+      reserveDistinctTracks: paint,
     });
   });
 
@@ -314,7 +316,7 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     route.parentObstacles = arrowPoints.filter(({id, point, hasArrow}) =>
       !parentIds.has(id) && point.x > route.parentMinX && point.x < route.parentMaxX &&
       route.source.y >= point.y - PLAQUE.height * .60 &&
-      route.source.y < point.y + (hasArrow ? ANCESTOR_ARROW_RAIL_CLEARANCE : ANCESTOR_ARROW_TOP + .10));
+      route.source.y < point.y + (hasArrow ? arrowHeight : ANCESTOR_ARROW_TOP + .10));
     let lane = route.parentObstacles.length ? 1 : 0;
     while (occupied.has(lane)) lane += 1;
     route.parentBarLane = lane;
@@ -343,32 +345,27 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     const sourceXs = familySourceCandidates(route);
     if (shouldSnapSingleChildRoute(route)) {
       const direct = {...route,directSingleChild:true,stemLength:route.generationSpan,routeSlot:0,sourceSlot:0,railY:route.children[0].point.y};
-      const clearanceCost = foreignArrowClearanceCost(direct, arrowPoints);
+      const clearanceCost = foreignArrowClearanceCost(direct, arrowPoints, arrowHeight, arrowMargin);
       const cost = familyRouteConflictScore(direct,direct.railY,neighbors);
       if(cost===0 && clearanceCost===0)return cacheRouteConflictGeometry({...direct,cost,clearanceCost});
-      options.push({...direct,cost,clearanceCost,coincidentLength:0});
+      options.push({...direct,cost,clearanceCost});
     }
     const ownChildren = new Set(route.children.map(entry => entry.id));
     const foreignArrows = arrowPoints.filter(({id, point}) => (
       !ownChildren.has(id)
-      && point.x >= route.minX - FAMILY_TRUNK_SHIFT_MAX - ANCESTOR_ARROW_X_MARGIN
-      && point.x <= route.maxX + FAMILY_TRUNK_SHIFT_MAX + ANCESTOR_ARROW_X_MARGIN
+      && point.x >= route.minX - FAMILY_TRUNK_SHIFT_MAX - arrowMargin
+      && point.x <= route.maxX + FAMILY_TRUNK_SHIFT_MAX + arrowMargin
     ));
     const direction = route.direction;
     const extraSlots = foreignArrows.map(({point}) => (
-      (point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - route.childAnchorY) * direction
+      (point.y + arrowHeight - route.childAnchorY) * direction
     )).filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
-    const nearbyRails = neighbors.filter(other => !other.directSingleChild &&
-      other.maxX > route.minX && other.minX < route.maxX &&
-      Math.abs(other.childAnchorY - route.childAnchorY) < PLAQUE.height);
-    // Keep normal full-width lane separation in simple views. In a dense
-    // row, half lanes provide a readable fallback when full lanes are taken.
-    const spacingChoices = nearbyRails.length >= 2 ? [1,.5] : [1];
-    const nearbyRailSlots = nearbyRails.flatMap(other => [-1,1].flatMap(side => spacingChoices.map(spacing =>
-      other.railY + side*spacing*FAMILY_PARALLEL_GAP)))
+    const nearbyRailSlots = neighbors.filter(other => (
+      other.maxX > route.minX && other.minX < route.maxX
+    )).flatMap(other => [other.railY - FAMILY_PARALLEL_GAP, other.railY + FAMILY_PARALLEL_GAP])
       .map(y => (y - route.childAnchorY) * direction)
       .filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
-    const stems = [...new Set([...familyStemCandidates(route.stemRange), ...extraSlots, ...nearbyRailSlots])];
+    const stems = [...new Set([...familyStemCandidates(route.stemRange, paint), ...extraSlots, ...nearbyRailSlots])];
     stems.forEach((stemLength, stemIndex) => {
       const railY = railYForStem(route, stemLength);
       sourceXs.forEach((sourceX, sourceIndex) => {
@@ -382,12 +379,11 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const collision = familyRouteConflictScore(candidateRoute, railY, neighbors);
         const stemDeviation = Math.abs(stemLength - route.stemRange.preferred);
         const trunkShift = Math.abs(sourceX - route.source.x);
-        const arrowPenalty = foreignArrowClearanceCost(candidateRoute, arrowPoints);
-        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8,
-          clearanceCost:arrowPenalty,coincidentLength:coincidentRailLength(candidateRoute,neighbors)});
+        const arrowPenalty = foreignArrowClearanceCost(candidateRoute, arrowPoints, arrowHeight, arrowMargin);
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8,clearanceCost:arrowPenalty});
       });
     });
-    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.coincidentLength-b.coincidentLength||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
+    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
     return cacheRouteConflictGeometry(options[0]);
   };
   const planned=[];
@@ -400,16 +396,14 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const nearby=planned.filter((r,k)=>k!==i&&routeBoundsOverlap(old.conflictBounds,r.conflictBounds,
           Math.max(original.generationSpan,FAMILY_TRUNK_SHIFT_MAX)+FAMILY_CONFLICT_BOUNDS_PADDING));
         if(!nearby.length)continue;
-        const oldClearance = foreignArrowClearanceCost(old,arrowPoints);
+        const oldClearance = foreignArrowClearanceCost(old,arrowPoints,arrowHeight,arrowMargin);
         const previous = familyRouteConflictScore(old,old.railY,nearby);
         if(previous<=0 && oldClearance<=0)continue;
         const next=chooseRoute(original,nearby);
-        const newClearance = foreignArrowClearanceCost(next,arrowPoints);
+        const newClearance = foreignArrowClearanceCost(next,arrowPoints,arrowHeight,arrowMargin);
         const nextScore=familyRouteConflictScore(next,next.railY,nearby);
-        const oldCoincidence=coincidentRailLength(old,nearby), newCoincidence=coincidentRailLength(next,nearby);
         if(newClearance < oldClearance - 1e-7 ||
-          (Math.abs(newClearance-oldClearance)<1e-7 && (newCoincidence+1e-7<oldCoincidence
-            || (Math.abs(newCoincidence-oldCoincidence)<1e-7 && nextScore+1e-7<previous)))){
+          (Math.abs(newClearance-oldClearance)<1e-7 && nextScore+1e-7<previous)){
           planned[i]=next;changed=true;
         }
       }
@@ -422,9 +416,21 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
 }
 
 
+// Do not disturb an already legible set of tracks. Only replan the
+// rendered strokes when the established planner made a false junction.
+export function planDisplayedFamilyRoutes(families, point, arrows, people, established) {
+  const routes = established || planFamilyRoutes(families,point,arrows,people);
+  const rails = routes.filter(route => !route.directSingleChild && route.maxX - route.minX > .02);
+  const overlap = rails.some((route,i) => rails.slice(i+1).some(other =>
+    Math.abs(route.railY - other.railY) < FAMILY_PARALLEL_GAP * .40 &&
+    intervalOverlapLength(route.minX,route.maxX,other.minX,other.maxX) > .02
+  ));
+  return overlap ? planFamilyRoutes(families,point,arrows,people,{paint:true}) : routes;
+}
+
 // Unrelated controls and artwork must be clear of every segment, not
 // just the main rail. A route may enter its own child's ancestor control.
-function foreignArrowClearanceCost(route, arrowPoints) {
+function foreignArrowClearanceCost(route, arrowPoints, arrowHeight, arrowMargin) {
   const ownParents = new Set(route.parents);
   const ownChildren = new Set(route.children.map(entry => entry.id));
   let cost = 0;
@@ -439,8 +445,8 @@ function foreignArrowClearanceCost(route, arrowPoints) {
           route.children[Number(key.split(':')[1])]?.id === id) continue;
       const ownEndpoint = ownParents.has(id) || ownChildren.has(id);
       const margin = ownEndpoint ? NAMEPLATE_HALF_CLEARANCE
-        : Math.max(NAMEPLATE_HALF_CLEARANCE, hasArrow ? ANCESTOR_ARROW_X_MARGIN : 0);
-      const ceiling = point.y + (hasArrow && !ownEndpoint ? ANCESTOR_ARROW_RAIL_CLEARANCE : ANCESTOR_ARROW_TOP + .10);
+        : Math.max(NAMEPLATE_HALF_CLEARANCE, hasArrow ? arrowMargin : 0);
+      const ceiling = point.y + (hasArrow && !ownEndpoint ? arrowHeight : ANCESTOR_ARROW_TOP + .10);
       const left = Math.min(x1,x2), right = Math.max(x1,x2);
       const bottom = Math.min(y1,y2), top = Math.max(y1,y2);
       const floor = point.y - PLAQUE.height * .60;
@@ -547,9 +553,9 @@ export class GlobeScene {
 
     const finishPlan = () => {
       if (token !== this.relationshipPlanToken) return;
-      const familyRoutes = planFamilyRoutes(
+      const familyRoutes = planDisplayedFamilyRoutes(
         familyGroups,
-        id => this.surfaceXY(this.positions.get(id)),
+        id => this.surfaceXY(this.positions.get(id)), [], [...knownIds],
       );
       if (token !== this.relationshipPlanToken) return;
       this.relationshipPlan = { ...basePlan, familyRoutes, ready: true };
@@ -1052,6 +1058,7 @@ export class GlobeScene {
   }
 
   drawRelationships(camera) {
+    this.projectedFamilyRails = [];
     const {
       spousePairs,
       ancestryStubs,
@@ -1096,11 +1103,20 @@ export class GlobeScene {
         .map(({points,dotted}) => ({
           sampled: this.sampleSurfacePolyline(points, camera, moving),
           color: RELATIONSHIP_COLORS[part.color],
+          horizontal: part.key === 'rail' || part.key === 'partners',
           dotted,
           width,
         }))
         .filter(part => part.sampled.length);
     });
+    const soleChildId = route.children.length === 1 ? route.children[0].id : null;
+    for (const part of sampledParts) {
+      if (!route.reserveDistinctTracks || !part.horizontal) continue;
+      for (let i = 1; i < part.sampled.length; i++) {
+        const a = part.sampled[i-1], b = part.sampled[i];
+        if (a && b) this.projectedFamilyRails?.push({a,b,soleChildId,halfWidth:(part.width+metrics.haloExtra)/2});
+      }
+    }
     const emphasized = this.relationshipPath && this.relationshipPath.kind !== 'surname-line' && route.children.some(child =>
       route.parents.some(parentId =>
         this.relationshipPath.highlightedParentChild.has(parentId + '>' + child.id)));
@@ -1769,7 +1785,7 @@ export function buildRelationshipGroups(relationships, knownIds = null, people =
   };
 }
 
-function familyStemCandidates(range) {
+function familyStemCandidates(range, paint) {
   const values = [range.preferred];
   for (
     let length = range.preferred + FAMILY_PARALLEL_GAP;
@@ -1781,6 +1797,9 @@ function familyStemCandidates(range) {
     length >= range.minimum - 1e-9;
     length -= FAMILY_PARALLEL_GAP
   ) values.push(Math.max(length, range.minimum));
+  // Fit additional legal tracks between the usual full-width lanes.
+  if (paint) for (let length = range.minimum + FAMILY_PARALLEL_GAP / 2;
+    length < range.maximum; length += FAMILY_PARALLEL_GAP / 2) values.push(length);
   if (!values.some(value => Math.abs(value - range.maximum) < 1e-9)) values.push(range.maximum);
   if (!values.some(value => Math.abs(value - range.minimum) < 1e-9)) values.push(range.minimum);
   return [...new Set(values.map(value => Math.round(value * 1000000) / 1000000))];

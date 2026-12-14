@@ -1,10 +1,10 @@
-import { planFamilyRoutes } from './scene-core.js';
+import { planDisplayedFamilyRoutes } from './scene-core.js';
 
 self.onmessage = event => {
   const { token, familyGroups = [], positions = [], ancestorArrowIds = [], visiblePersonIds = [], radius } = event.data || {};
   try {
     const byId = new Map(positions);
-    const routes = planFamilyRoutes(
+    const routes = planDisplayedFamilyRoutes(
       familyGroups,
       id => surfaceXY(byId.get(id), radius),
       ancestorArrowIds,

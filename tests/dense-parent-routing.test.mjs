@@ -55,7 +55,7 @@ const reconstructed = screenshotRows.map(([ps,cs],i) => {
   });
   return {familyId:String(i),parents:place(ps,'p',4.32),children:place(cs,'c',0),lane:0};
 });
-const routes = planFamilyRoutes(reconstructed,id=>screenshotPoints.get(id),[...screenshotPoints.keys()]);
+const routes = planFamilyRoutes(reconstructed,id=>screenshotPoints.get(id),[...screenshotPoints.keys()],[...screenshotPoints.keys()],{paint:true});
 assert.equal(routes.length,reconstructed.length);
 for (const [i,r] of routes.entries()) {
   const original = reconstructed.find(g=>g.familyId===r.familyId);
@@ -68,3 +68,14 @@ for (const [i,r] of routes.entries()) {
       'Unrelated rails must not look joined in the dense row: '+r.familyId+'/'+q.familyId);
   }
 }
+
+// The paint pass must keep ancestor arrows out of actual projected strokes,
+// including on a tilted globe. A line to this person alone may meet their arrow.
+const {clearsFamilyRails} = await import('../src/scene.js');
+const railInk = [{a:{x:15,y:20},b:{x:100,y:35},halfWidth:2}];
+assert.equal(clearsFamilyRails({x:50,y:27},8,railInk),false);
+assert.equal(clearsFamilyRails({x:50,y:43},8,railInk),true);
+assert.equal(clearsFamilyRails({x:140,y:28},8,railInk),true);
+const singleChildRail = [{...railInk[0],soleChildId:'child'}];
+assert.equal(clearsFamilyRails({x:50,y:27},8,singleChildRail,'child'),true);
+assert.equal(clearsFamilyRails({x:50,y:27},8,singleChildRail,'other-child'),false);

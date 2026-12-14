@@ -26,6 +26,7 @@ import {
   GlobeScene as CoreGlobeScene,
   buildRelationshipGroups,
   planFamilyRoutes,
+  planDisplayedFamilyRoutes,
   renderedRouteLayoutScore,
   RELATIONSHIP_COLORS,
   relationshipLineMetrics,
@@ -34,6 +35,20 @@ import {
 const ROUTE_WORKER_THRESHOLD = 450;
 const DENSITY_WARNING_COUNT = 110;
 const DENSITY_SEVERE_COUNT = 180;
+
+// Test actual rendered strokes, not an enlarged rectangle around another
+// person. A line that serves only this person may still meet their own arrow.
+export function clearsFamilyRails(point, radius, rails = [], personId) {
+  return !rails.some(({a,b,halfWidth,soleChildId}) => {
+    if (personId && soleChildId === personId) return false;
+    const clearance = radius + halfWidth + 1;
+    if (point.x < Math.min(a.x,b.x)-clearance || point.x > Math.max(a.x,b.x)+clearance ||
+        point.y < Math.min(a.y,b.y)-clearance || point.y > Math.max(a.y,b.y)+clearance) return false;
+    const dx=b.x-a.x, dy=b.y-a.y;
+    const t=Math.max(0, Math.min(1, ((point.x-a.x)*dx+(point.y-a.y)*dy)/(dx*dx+dy*dy || 1)));
+    return (point.x-a.x-t*dx)**2+(point.y-a.y-t*dy)**2 < clearance**2;
+  });
+}
 
 // Small folds keep existing slots; a full layout is worth the movement when
 // a substantial number of plaques have changed since the last compact layout.
@@ -82,6 +97,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.siblingChoices = new Map();
     this.activeFamilySide = null;
     this.visitedFamilySides = new Set();
+    this.lastAncestorToggleId = null;
     this.siblingButtons = new Map();
     this.siblingBranchFamilies = [];
     this.lateralLayoutLinks = [];
@@ -448,11 +464,12 @@ export class GlobeScene extends CoreGlobeScene {
       return;
     }
 
-    const familyRoutes = selectedRoutes || planFamilyRoutes(
+    const familyRoutes = planDisplayedFamilyRoutes(
       familyGroups,
       id => this.surfaceXY(this.positions.get(id)),
       ancestorArrowIds,
       [...this.visibleIds],
+      selectedRoutes,
     );
     if (token !== this.relationshipPlanToken) return;
     this.relationshipPlan = { ...basePlan, familyRoutes, ready: true };
@@ -815,15 +832,20 @@ export class GlobeScene extends CoreGlobeScene {
       const edge = Math.hypot(c, d);
       if (!edge) continue;
       const radius = branchControlRadius(hit);
-      const point = [[0,0],[0,4],[0,8],[-8,3],[8,3],[-14,6],[14,6]].map(([side,extra]) => {
+      let button = this.ancestorButtons.get(control.personId);
+      const offsets = [[0,0],[0,4],[0,8],[-8,3],[8,3],[-14,6],[14,6]];
+      // Keep the just-used control where the finger was when it still fits.
+      const pinned = this.lastAncestorToggleId === control.personId && button?.treeSlot;
+      if (pinned) offsets.unshift(pinned);
+      const point = offsets.map(slot => {
+        const [side,extra] = slot;
         const shift = hit.height/2+(radius+3+extra)/edge;
-        return {x:hit.x-c*shift+d/edge*side,y:hit.y-d*shift-c/edge*side};
-      }).find(p=>clearance.fits(p.x,p.y,radius));
+        return {slot,x:hit.x-c*shift+d/edge*side,y:hit.y-d*shift-c/edge*side};
+      }).find(p=>clearance.fits(p.x,p.y,radius) && clearsFamilyRails(p,radius,this.projectedFamilyRails,control.personId));
       if (!point) continue;
       const {x,y}=point;
       clearance.reserve(x,y,radius);
       drawable.add(control.personId);
-      let button = this.ancestorButtons.get(control.personId);
       if (!button) {
         button = document.createElement('button');
         button.type = 'button';
@@ -833,6 +855,7 @@ export class GlobeScene extends CoreGlobeScene {
         this.ancestorButtons.set(control.personId, button);
         layer.appendChild(button);
       }
+      button.treeSlot = point.slot;
       const expanded = String(control.expanded);
       if (button.getAttribute('aria-expanded') !== expanded) {
         const label = `${control.expanded ? 'Collapse' : 'Expand'} ancestors of ${control.name}`;
@@ -925,6 +948,7 @@ export class GlobeScene extends CoreGlobeScene {
   }
 
   resetFamilySide() {
+    this.lastAncestorToggleId = null;
     this.activeFamilySide = this.viewTargetId;
     this.visitedFamilySides = new Set(this.viewTargetId ? [this.viewTargetId] : []);
   }
@@ -980,6 +1004,7 @@ export class GlobeScene extends CoreGlobeScene {
   toggleAncestorBranch(personId) {
     const control = this.parentBranchFamilies.find(branch => branch.personId === personId);
     if (!control) return;
+    this.lastAncestorToggleId = personId;
     if (this.activateFamilySide(personId, control.parentIds)) {
       this.applyWindowView({ preserveViewport: true, anchorId: personId });
       return;

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { tangentPoint } from '../src/geometry.js';
-import { familyRouteParts, planFamilyRoutes } from '../src/scene-core.js';
+import { familyRouteParts, planFamilyRoutes, planDisplayedFamilyRoutes } from '../src/scene-core.js';
 
 const points = new Map([
   ['parent',{x:0,y:3.6}], ['child',{x:8,y:0}],
@@ -41,7 +41,18 @@ self.onmessage({data:{
   radius:225,
 }});
 assert.equal(workerResult.token,4);
-assert(workerResult.routes.find(r=>r.familyId==='long-corridor').railY>2.5);
-assert(workerResult.routes.find(r=>r.familyId==='older').railY>6.1);
+const paint = planDisplayedFamilyRoutes(opened,id=>points.get(id),
+  ['child','other1','other2','parent','new-parent'],[...points.keys()]);
+for (const familyId of ['long-corridor','older']) {
+  const workerRoute=workerResult.routes.find(route=>route.familyId===familyId);
+  const mainRoute=paint.find(route=>route.familyId===familyId);
+  assert.equal(workerRoute.reserveDistinctTracks,mainRoute.reserveDistinctTracks);
+  assert(Math.abs(workerRoute.railY-mainRoute.railY)<1e-6,
+    'small-window and worker painting must use the same actual arrow clearance');
+  assert(Math.abs(workerRoute.clearanceCost-mainRoute.clearanceCost)<1e-6);
+  const childY=workerRoute.children[0].point.y;
+  assert(workerRoute.railY > childY+1.8 && workerRoute.railY < workerRoute.source.y,
+    'reserve the centered button footprint without using up the whole generation gap');
+}
 
 console.log('foreign arrow clearance lifts only conflicting rails across multiple generations, preserving true parent and child stems');

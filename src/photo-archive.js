@@ -2,6 +2,7 @@ import { canUploadPrivatePhoto, showPrivatePhotoUpload } from './private-photo-u
 import { createPrivatePhotoViewer } from './private-photos.js';
 import { ARCHIVE_SESSION_KEY as storageKey, fetchPrivateFamily, normalizeArchiveSession, readArchiveSession } from './private-family.js';
 import { archivePreviewDigest } from './preview-region.js';
+import { normalizedGedcomId, validCrop } from './profile-photos.js';
 const APP_VERSION = new URL(import.meta.url).searchParams.get('appv') || (await import('./version.js?releaseCheck='+Date.now())).APP_VERSION;
 import { locationPresentation, archivePath, historicalClues, ageDateSuggestion, lifespanLabel, lifespanDateIntersection, gedcomYear } from './photo-metadata.js';
 import { peopleReviewState, identityLabels, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE, approvedPhotoFields, proposalFieldStatus, approvedPhotoPeople, mergeCatalogPersonEntries, photoCollections, photoCollection, MISSING_FACET, missingFacetLabels, facetKeys, matchesFacet, personInFamily } from './photo-research.js';
@@ -89,7 +90,7 @@ async function restore(){
  if(!session?.expires_at||session.expires_at<=Date.now()/1000)session=null;
  return callback&&Boolean(session);
 }
-async function load(){resetPreviewCache();editor=false;records=[];annotationIndex.clear();page=0;$('status').textContent='Loading photographs…';try{const n=await api('/rest/v1/rpc/'+prefix+'archive_count',{method:'POST',body:{},auth:false});$('count').textContent=Number(n).toLocaleString()+' catalogued photographs';if(session){const me=await api('/rest/v1/'+prefix+'archive_editors?select=user_id');editor=me.length>0;$('authStatus').textContent=editor?'Researcher access enabled.':'Signed in without research privileges.';}void syncPrivatePhotoActions();const fetchPage=offset=>editor?api('/rest/v1/'+prefix+'photos?select=id,title,year_from,year_to,date_status,source_catalog_id,thumbnail_path,audit_source,inscription&order=source_catalog_id&limit=200&offset='+offset):api('/rest/v1/rpc/'+prefix+'public_gallery',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});
+async function load(){resetPreviewCache();editor=false;records=[];annotationIndex.clear();page=0;$('status').textContent='Loading photographs…';try{const n=await api('/rest/v1/rpc/'+prefix+'archive_count',{method:'POST',body:{},auth:false});$('count').textContent=Number(n).toLocaleString()+' catalogued photographs';if(session){const me=await api('/rest/v1/'+prefix+'archive_editors?select=user_id');editor=me.length>0;$('authStatus').textContent=editor?'Researcher access enabled.':'Signed in without research privileges.';}void syncPrivatePhotoActions();const fetchPage=offset=>editor?api('/rest/v1/'+prefix+'photos?select=id,title,year_from,year_to,date_status,source_catalog_id,thumbnail_path,audit_source,inscription,published&order=source_catalog_id&limit=200&offset='+offset):api('/rest/v1/rpc/'+prefix+'public_gallery',{method:'POST',body:{p_offset:offset,p_limit:200},auth:false});
 const appendPage=batch=>{for(const r of batch){if(!editor)annotationIndex.set(r.id,r.note_index||[]);records.push(r);}};
 for(let offset=0;;offset+=600){const offsets=[offset,offset+200,offset+400].filter(o=>o<Number(n)||o===offset);const batches=await Promise.all(offsets.map(fetchPage));let done=false;for(const batch of batches){appendPage(batch);if(batch.length<200){done=true;break;}}if(done||offset+offsets.length*200>=Number(n))break;} $('signout').hidden=!session;$('login').hidden=Boolean(session);$('status').textContent=editor?'Research records loaded. Available thumbnails are displayed first.':records.length?'Public collection':'No photographs are available.';if(editor)await loadAnnotationIndex();await Promise.all([loadLightroomRegions(),loadLightroomLinks()]);effectiveFieldCache.clear();buildPeopleIndex();buildKeywordIndex();populateFilters();filter();scheduleTreePrefetch();await loadAccessPanel();}catch(e){$('status').textContent='Unable to load archive: '+e.message;}}
 function name(r){return r.title||r.caption||'Historical photograph';}
@@ -251,6 +252,9 @@ const detailStyle=element('style');detailStyle.textContent=`
 .photoPeople li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem}
 .photoBrowseLink{display:inline;padding:.15rem 0;min-height:0;background:transparent;border:0;border-radius:0;color:var(--accent);text-decoration:underline;text-underline-offset:.16em;text-align:left;font:inherit;cursor:pointer}
 .photoBrowseLink:hover{color:var(--ink)}
+.photoPortraitPreview{margin:.5rem 0}
+.photoPortraitPreview canvas{width:min(120px,100%);height:auto;display:block;border-radius:.35rem}
+.photoPersonName{padding:0;border:0;background:none;color:var(--accent);text-decoration:underline;font:inherit;text-align:left;cursor:pointer}
 .photoPeople .photoBrowseLink{font-size:.82rem;margin-left:.35rem}
 .photoActions{margin:1.25rem 0 .5rem}
 .photoActions button{background:var(--accent);color:white;border-color:var(--accent)}
@@ -322,15 +326,76 @@ function showContribution(show=true){
  for(const el of $('detailBody').querySelectorAll('.regionControl'))el.hidden=!show;
  if(show)$('annotation').scrollIntoView({block:'nearest',behavior:'smooth'});
 }
+// Use the tree's public, privacy-filtered saved portrait index. An exact
+// photo ID match is required: a portrait from another photo is not a face tag.
+let publicPortraitIndex;
+window.addEventListener('focus',()=>{publicPortraitIndex=null;});
+function getPublicPortraitIndex(){
+ if(!publicPortraitIndex)publicPortraitIndex=api('/rest/v1/rpc/'+prefix+'profile_photo_index',{method:'POST',body:{},auth:false})
+  .then(rows=>{if(!Array.isArray(rows))throw Error('Unexpected portrait index');return new Map(rows.map(row=>[normalizedGedcomId(row.gedcom_id),row]));})
+  .catch(error=>{publicPortraitIndex=null;throw error;});
+ return publicPortraitIndex;
+}
+function mountPhotoPersonPreview(r,section,buttons,panel){
+ let selection=0;
+ return async (name,id,button)=>{
+  const request=++selection;
+  const stillSelected=()=>request===selection&&current===r&&section.isConnected&&$('detail').open;
+  const opening=button.getAttribute('aria-expanded')!=='true';
+  for(const item of buttons)item.setAttribute('aria-expanded',String(item===button&&opening));
+  panel.hidden=!opening;panel.replaceChildren();
+  if(!opening)return;
+  const status=element('p','Looking up saved portrait…');
+  status.setAttribute('role','status');panel.append(status);
+  try{
+   const row=(await getPublicPortraitIndex()).get(normalizedGedcomId(id));
+   if(!stillSelected())return;
+   const crop=row?.photo_id===r.id?Object.fromEntries(['x','y','width','height'].map(k=>{
+    const v=row['crop_'+k];return [k,v==null||v===''?NaN:Number(v)];
+   })):null;
+   if(!validCrop(crop)){status.textContent='No saved profile crop from this photo.';return;}
+   const img=section.closest('dialog')?.querySelector('.imageViewport img');
+   if(!img)throw Error('Preview not found');
+   if(r.thumbnail_path?.startsWith('db/')&&!img.getAttribute('src')){
+    const src=await requestPreview(r);if(!stillSelected())return;
+    if(!src)throw Error('Preview unavailable');img.src=src;
+   }
+   await img.decode();
+   if(!stillSelected())return;
+   const canvas=element('canvas');
+   canvas.width=240;canvas.height=300;canvas.setAttribute('role','img');
+   canvas.setAttribute('aria-label',name+' — saved profile crop');
+   const w=img.naturalWidth,h=img.naturalHeight;
+   canvas.getContext('2d').drawImage(img,crop.x*w,crop.y*h,crop.width*w,crop.height*h,0,0,240,300);
+   status.textContent=name+' — saved profile crop';
+   panel.append(canvas);
+  }catch{if(stillSelected())status.textContent='Saved portrait preview unavailable.';}
+ };
+}
 function metadata(r,body){
  const f=fields(r),groups=[];
  function group(title){const sec=element('section'),dl=element('dl');sec.className='photoGroup';sec.append(element('h3',title),dl);groups.push({sec,dl});return dl;}
  function row(dl,label,v){if(!present(v))return;dl.append(element('dt',label),element('dd',String(v)));}
  function nodes(dl,label,items){if(!items.length)return;const dd=element('dd');items.forEach((v,i)=>{if(i)dd.append(document.createTextNode(' · '));dd.append(v);});dl.append(element('dt',label),dd);}
  const ppl=group('People'),list=catalogPeople.get(r)||[],lifeLinks=[];
- if(list.length){const dd=element('dd'),ul=element('ul');ul.className='photoPeople';for(const x of list){const li=element('li');if(/^I\d+$/i.test(x.key)){const link=personTreeLink(x.label,x.key);li.append(link);lifeLinks.push({key:x.key,link,label:x.label});}else li.append(document.createTextNode(x.label+(x.birthYear?' (b. '+x.birthYear+')':'')));
+ if(list.length){const dd=element('dd'),ul=element('ul'),panel=element('div'),buttons=[];ul.className='photoPeople';panel.className='photoPortraitPreview';panel.id='photoPersonPortrait';panel.hidden=true;const previewPerson=mountPhotoPersonPreview(r,ppl,buttons,panel);for(const x of list){const li=element('li');if(/^I\d+$/i.test(x.key)){const link=element('button',x.label,'photoPersonName');link.type='button';link.setAttribute('aria-controls',panel.id);link.setAttribute('aria-expanded','false');link.onclick=()=>previewPerson(x.label,x.key,link);buttons.push(link);li.append(link);
+ const profile=personTreeLink('Tree profile',x.key);profile.setAttribute('aria-label','Open tree profile for '+x.label);li.append(profile);
+ if(editor&&currentPrivatePhotoSession().valid()&&r.published===true&&r.thumbnail_path){const crop=element('a','Crop profile photo');crop.href='family-tree.html?'+new URLSearchParams({person:x.key,portraitPhoto:r.id});crop.target='_blank';crop.rel='noopener';crop.setAttribute('aria-label','Crop profile photo for '+x.label);li.append(crop);}
+ lifeLinks.push({key:x.key,link,label:x.label});}else li.append(document.createTextNode(x.label+(x.birthYear?' (b. '+x.birthYear+')':'')));
  if(!familyReferenceTags.has(norm(x.label))&&x.label.includes(' ')&&(frequency.get(x.key)||0)>1)li.append(browseLink('More photos','personFilter',x.key));ul.append(li);}
- dd.append(ul);ppl.append(element('dt','Recorded names'),dd);}
+ dd.append(ul,panel);ppl.append(element('dt','Recorded names'),dd);}
+ if(editor&&currentPrivatePhotoSession().valid()){
+  const tag=element('button','Tag a person');tag.type='button';
+  tag.onclick=()=>{
+   if(current!==r||!currentPrivatePhotoSession().valid())return;
+   if(!$('note').value.trim()&&!$('proposedValue').value.trim()&&!chosenPerson){
+    $('kind').value='person';$('identityAction').value='identify';updateAnnotationFields();
+   }
+   showContribution(true);
+   ($('personFields').hidden||$('personSearchFields').hidden?$('kind'):$('personChoice')).focus();
+  };
+  nodes(ppl,'Add identification',[tag]);
+ }
  const lr=lightroomRegions.get(r.id);if(lr){row(ppl,'Lightroom face regions',lr.region_count);row(ppl,'Recorded face labels',lr.selected_labels?.join('; '));if(Number(lr.unselected_count)>0)row(ppl,'Regions without selected labels',lr.unselected_count);}
  const pstate=peopleReviewState(f,list.length,annotationIndex.get(r.id)||[]);
  const estimated=Number(f['People count (prior estimate)']);if(Number.isFinite(estimated)&&estimated>list.length&&estimated>0)row(ppl,'People not yet named','Possibly '+(estimated-list.length));

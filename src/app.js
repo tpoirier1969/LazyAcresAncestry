@@ -15,7 +15,7 @@ import { GlobeScene } from './scene.js';
 import { browserTreeViewStore, normalizeTreePersonId, resolveTreePersonLink } from './browser-tree-view.js';
 import { approvedMerges } from './gedcom-reconciliation.js';
 import { familyExpansionGroups } from './tree-view.js';
-import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait } from './profile-photos.js';
+import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait, validPortraitPhotoId } from './profile-photos.js';
 import { buildPlaceIndex, countPlacesByPerson } from './places.js';
 
 const config = window.LAZY_ACRES_ANCESTRY_CONFIG || {};
@@ -151,9 +151,18 @@ async function boot() {
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
   wireNavigation();
-  window.lazyAcresHasUnsavedChanges=()=>Boolean(document.querySelector('dialog.private-photo-upload[open]'));
+  window.lazyAcresHasUnsavedChanges=()=>profilePhotos.hasUnsavedChanges()||Boolean(document.querySelector('dialog.private-photo-upload[open]'));
   startVersionChecker(APP_VERSION);
-  if (target) selectPerson(target.id, { zoomToPerson: true });
+  if (target) {
+    selectPerson(target.id, { zoomToPerson: true });
+    const requestedPhoto = params.get('portraitPhoto');
+    if (!target.privateRelative && validPortraitPhotoId(requestedPhoto)) {
+      // One-shot editor hint; don't retain a photo selection in browser view state.
+      params.delete('portraitPhoto');
+      history.replaceState(history.state,'',location.pathname+'?'+params+location.hash);
+      void profilePhotos.open(target,requestedPhoto);
+    }
+  }
   else if (savedView) {
     selectedPerson = byId.get(savedView.selectedId || scene.focusedId) || homePerson;
     if (savedView.panelOpen && selectedPerson) showPerson(selectedPerson);

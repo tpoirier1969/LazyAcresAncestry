@@ -48,3 +48,12 @@ for(const [w,h] of [[480,320],[320,480],[480,480]]){
 const edge=cropControlsForRegion(480,320,{x:.95,y:.95,width:.05,height:.05},3);
 assert.equal(edge.zoom,3);assert.equal(edge.px,1);assert.equal(edge.py,1);
 console.log('Face crop centers within bounds; only rectangles bound to the exact JPEG are shown');
+
+const { groupPortraitTarget, validPortraitPhotoId } = await import('../src/profile-photos.js');
+const linked=new Map([['I1',{id:'I1'}],['I2',{id:'I2'}],['I3',{id:'I3',privateRelative:true}]]);
+const target=(id,certainty)=>groupPortraitTarget({gedcom_id:id,certainty},'I1',id=>linked.get(id));
+assert.equal(target('@i2@','confirmed'),linked.get('I2'));
+assert.equal(target('I2','tentative'),linked.get('I2'));
+for(const [id,certainty] of [['I1','confirmed'],['I2','tag'],['','tag'],['I3','confirmed'],['I4','confirmed']])assert.equal(target(id,certainty),null);
+assert.equal(validPortraitPhotoId('10000000-1000-4000-8000-000000000000'),true);
+for(const input of [null,123,'<script>','../photos.html','10000000-1000-4000-8000-000000000000#'])assert.equal(validPortraitPhotoId(input),false);

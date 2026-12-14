@@ -5,6 +5,13 @@ import { displayPhotoCount, linkedPhotosForPerson } from './gedcom.js';
 // Original files stay untouched; only a photo reference and normalized crop
 // coordinates are persisted. Canvas crops exist in browser memory.
 export const normalizedGedcomId = id => String(id||'').trim().replace(/^@|@$/g,'').toUpperCase();
+export const validPortraitPhotoId = id => typeof id==='string' && /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(id);
+export function groupPortraitTarget(record,subjectId,personById){
+ const id=normalizedGedcomId(record?.gedcom_id);
+ if(!id||id===normalizedGedcomId(subjectId)||!['confirmed','tentative'].includes(record?.certainty))return null;
+ const person=personById(id);
+ return person&&!person.privateRelative?person:null;
+}
 export function missingPortraitQueue(people,isDismissed){
  return people.filter(p=>p.photoCount>0&&!p.photo&&!isDismissed(p));
 }
@@ -57,7 +64,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
  const dismissed = new Map();
  let dismissalEditor = false, dismissalStateReady = false, dismissalsRequest = null;
- let initPromise=null,dialog=null,dirty=false,activeToken=0,sessionRefresh=null;
+ let initPromise=null,indexPromise=null,dialog=null,dirty=false,saving=false,activeToken=0,sessionRefresh=null;
  const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
  async function request(path,body,token,signal){
   if(!base||!key)throw Error('Archive is not configured.');
@@ -146,6 +153,12 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(profiles.get(normalizedGedcomId(person.id))!==row)return;
   person.photo=canvas.toDataURL('image/jpeg',.92);onChange(person);
  }
+ function loadProfileIndex(){
+  if(!indexPromise)indexPromise=rpc('profile_photo_index').then(rows=>{
+   for(const row of rows||[])profiles.set(row.gedcom_id,row);
+  }).catch(e=>{indexPromise=null;throw e;});
+  return indexPromise;
+ }
  async function initialize(list){
   for(const p of list){
    const id=normalizedGedcomId(p.id);
@@ -159,7 +172,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
     onChange({});
    }catch(e){console.warn('Archive photo counts unavailable',e);}
    await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
-   const rows=await rpc('profile_photo_index');for(const row of rows||[])profiles.set(row.gedcom_id,row);
+   await loadProfileIndex();
    const selected=[...profiles.values()].filter(row=>people.has(row.gedcom_id));let cursor=0;
    await Promise.all(Array.from({length:Math.min(4,selected.length)},async()=>{while(cursor<selected.length){const row=selected[cursor++];try{await apply(people.get(row.gedcom_id),row);}catch(e){console.warn('Portrait unavailable',row.gedcom_id,e);}}}));
   })();
@@ -171,7 +184,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   '.profile-picker{width:min(1050px,94vw);max-width:94vw;max-height:92vh;overflow:auto;color:#2b2118;background:#fbf6eb;border:1px solid #927c5f;border-radius:10px;padding:clamp(12px,2vw,25px);box-sizing:border-box;z-index:1000}.profile-picker::backdrop{background:rgba(25,18,10,.64)}.profile-picker h2{margin:0 0 .65rem;font-size:1.4rem}.profile-picker button{cursor:pointer;border:1px solid #a99373;background:#fffaf0;border-radius:6px;padding:.55rem .8rem;color:#3a2a1a;font:inherit}.profile-picker button:disabled{opacity:.55;cursor:default}.profile-picker .picker-toolbar{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;margin:.6rem 0 1rem}.profile-picker .picker-toolbar button{white-space:nowrap}.profile-picker .picker-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:.8rem}.profile-picker .picker-card{display:flex;flex-direction:column;text-align:left;gap:.3rem;padding:.45rem;min-width:0;overflow-wrap:anywhere}.profile-picker .picker-card img,.profile-picker .picker-thumb-empty{width:100%;height:130px;object-fit:contain;background:#e7dece;border-radius:3px;display:grid;place-items:center}.profile-picker .picker-card[aria-current=true]{outline:3px solid #6b5431}.profile-picker small{font-size:.78rem;line-height:1.35;color:#655543}.profile-picker .picker-crop-layout{display:flex;gap:1.2rem;flex-wrap:wrap;align-items:start}.profile-picker .picker-crop-image{position:relative;display:inline-block;line-height:0;max-width:100%;touch-action:none;cursor:crosshair}.profile-picker .picker-crop-image img{display:block;max-width:min(620px,100%);max-height:52vh;width:auto;height:auto;user-select:none;-webkit-user-drag:none}.profile-picker .picker-crop-box{position:absolute;border:2px solid white;box-sizing:border-box;box-shadow:0 0 0 1px #5b3e25,0 0 0 2000px rgba(0,0,0,.24);pointer-events:none}.profile-picker .picker-crop-image{overflow:hidden}.profile-picker .picker-controls{display:grid;gap:.6rem;min-width:180px;max-width:100%}.profile-picker .picker-controls label{display:grid;gap:.15rem}.profile-picker .picker-controls canvas{width:144px;height:180px;object-fit:contain;border:1px solid #a99373}.profile-picker .picker-save{background:#705235;color:white;font-weight:bold}.profile-picker p{margin:.55rem 0}.profile-picker a{color:#705235;text-decoration:underline}';
   document.head.append(style);
  }
- function closePicker(){if(dirty&&!confirm('Discard the unsaved profile photo crop?'))return;dirty=false;activeToken++;dialog?.close();}
+ function closePicker(){if(saving)return;if(dirty&&!confirm('Discard the unsaved profile photo crop?'))return;dirty=false;activeToken++;dialog?.close();}
  function toolbar(person,back){const bar=el('div',null,'picker-toolbar');if(back)bar.append(button('Back to photo grid',back));bar.append(button('Close',closePicker));const link=el('a','Open photo archive');link.href='photos.html?person='+encodeURIComponent(normalizedGedcomId(person.id));link.target='_blank';link.rel='noopener';bar.append(link);return bar;}
  function title(person,label){const heading=el('h2',label+' — '+person.name);return heading;}
  function picker(){
@@ -226,7 +239,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   }
   return section;
  }
- async function open(person){
+ async function open(person,requestedPhotoId){
   picker().setAttribute('aria-label','Person photo gallery');
   dirty=false;const token=++activeToken,id=normalizedGedcomId(person.id);
   const heading=title(person,'Photos'),bar=toolbar(person),linked=linkedPhotoSection(person);
@@ -236,6 +249,13 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    const [rows,editor]=await Promise.all([photoRows(person),editorSession()]);
    if(editor)await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
    if(token!==activeToken||!dialog.open)return;
+   if(editor&&validPortraitPhotoId(requestedPhotoId)){
+    const candidate=rows.find(row=>row.has_preview&&row.photo_id===requestedPhotoId.toLowerCase());
+    if(candidate){void editCrop(person,candidate,rows,true);return;}
+    renderGrid(person,rows,true,token);
+    const notice=el('p','That photo is not available for this profile.');notice.setAttribute('role','status');dialog.prepend(notice);
+    return;
+   }
    renderGrid(person,rows,!!editor,token);
   }catch(e){if(token===activeToken)dialog.replaceChildren(heading,bar,...(linked?[linked]:[]),el('p','Unable to load archive photos: '+e.message),button('Retry',()=>open(person)));}
  }
@@ -280,15 +300,16 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(!Array.isArray(rows))throw Error('Invalid person labels response');
   return rows;
  }
- function peoplePanel(person,records,digest,stage,focusFace){
+ function peoplePanel(person,records,digest,stage,focusFace,switchPerson){
   const section=el('aside',null,'picker-people');section.setAttribute('aria-label','People in this photo');
   section.append(el('h3','People in this photo'),el('p','Profile subject: '+person.name));
   if(!records.length){section.append(el('p','No person labels recorded.'));return section;}
-  const list=el('ul'),markers=[],subjectId=normalizedGedcomId(person.id);
+  const list=el('ul'),markers=[],targetIds=new Set(),subjectId=normalizedGedcomId(person.id);
   const certainty={confirmed:'Confirmed',tentative:'Tentative',tag:'Name tag only'};
-  const sorted=[...records].sort((a,b)=>Number(normalizedGedcomId(b.gedcom_id)===subjectId)-Number(normalizedGedcomId(a.gedcom_id)===subjectId));
-  const markerFor=(region,label,num,isSubject)=>{
-   const mark=button(String(num),()=>focusFace(region));
+  const priority=record=>8*Number(normalizedGedcomId(record.gedcom_id)===subjectId)+4*Number(record.certainty==='confirmed')+2*Number(Boolean(verifiedPreviewRegion(record,digest)));
+  const sorted=[...records].sort((a,b)=>priority(b)-priority(a));
+  const markerFor=(region,label,num,isSubject,action)=>{
+   const mark=button(String(num),action);
    mark.className='picker-face-marker'+(isSubject?' is-subject':'');
    mark.setAttribute('aria-label','Center crop on '+label);
    Object.assign(mark.style,{left:(region.x+region.width/2)*100+'%',top:(region.y+region.height/2)*100+'%'});
@@ -300,15 +321,22 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    const label=record.label||people.get(gid)?.name;
    if(!label)continue;
    const item=el('li');if(isSubject)item.className='is-subject';
-   const region=verifiedPreviewRegion(record,digest);
+   const region=verifiedPreviewRegion(record,digest),target=groupPortraitTarget(record,subjectId,id=>people.get(id));
    if(region){
-    const num=markers.length+1;markerFor(region,label,num,isSubject);
-    item.append(button(num+'. '+label,()=>focusFace(region)));
+    const action=target?()=>void switchPerson(target,region):()=>focusFace(region);
+    const num=markers.length+1;markerFor(region,label,num,isSubject,action);
+    item.append(button(num+'. '+label,action));
    }else item.append(el('strong',label));
    const details=[certainty[record.certainty]||'Unverified',record.source];
    if(isSubject)details.push('Profile subject');
    if(!region)details.push('No reliable face position');
-   item.append(el('small',details.filter(Boolean).join(' · ')));list.append(item);
+   item.append(el('small',details.filter(Boolean).join(' · ')));
+   if(target&&!targetIds.has(gid)){
+    targetIds.add(gid);
+    const choose=button('Crop portrait for '+target.name,()=>void switchPerson(target,region));
+    choose.className='picker-crop-other';item.append(choose);
+   }
+   list.append(item);
   }
   if(markers.length){
    const toggle=button('Hide labels',()=>{
@@ -322,19 +350,21 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   section.append(list);
   return section;
  }
- async function editCrop(person,row,rows,editor){
+ async function editCrop(person,row,rows,editor,seedRegion=null){
   const token=++activeToken;dirty=false;
-  const back=()=>{if(dirty&&!confirm('Discard the unsaved crop?'))return;dirty=false;renderGrid(person,rows,editor,++activeToken);};
+  const back=()=>{if(saving)return;if(dirty&&!confirm('Discard the unsaved crop?'))return;dirty=false;renderGrid(person,rows,editor,++activeToken);};
   dialog.replaceChildren(title(person,row.title||'Photograph'),toolbar(person,back),el('p','Loading photograph…'));
   try{
    const labels=editor?portraitPeople(person,row.photo_id).then(records=>({records}),()=>({error:true})):null;
-   const src=await preview(row.photo_id);
+   const [src]=await Promise.all([preview(row.photo_id),editor?loadProfileIndex():null]);
    const img=await loadImage(src);if(token!==activeToken)return;
    const head=title(person,row.title||'Photograph'),bar=toolbar(person,back);
    if(!editor){img.style.maxWidth='100%';img.style.maxHeight='70vh';dialog.replaceChildren(head,bar,img,el('p',row.association));return;}
    const layout=el('div',null,'picker-crop-layout'),stage=el('div',null,'picker-crop-image'),box=el('div',null,'picker-crop-box');stage.append(img,box);
    const controls=el('div',null,'picker-controls'),canvas=el('canvas'),status=el('p');status.setAttribute('role','status');
-   const current=profiles.get(normalizedGedcomId(person.id)),initial=controlsFromCrop(img.naturalWidth,img.naturalHeight,current?.photo_id===row.photo_id?fromRow(current):null);
+   const current=profiles.get(normalizedGedcomId(person.id));
+   const initial=current?.photo_id===row.photo_id?controlsFromCrop(img.naturalWidth,img.naturalHeight,fromRow(current)):
+    (cropControlsForRegion(img.naturalWidth,img.naturalHeight,seedRegion)||controlsFromCrop(img.naturalWidth,img.naturalHeight,null));
    const slider=(label,min,max,step,value)=>{const l=el('label',label),input=el('input');input.type='range';input.min=min;input.max=max;input.step=step;input.value=value;l.append(input);controls.append(l);return input;};
    controls.append(el('strong','Portrait preview'),canvas);
    const zoom=slider('Zoom',1,Math.max(12,initial.zoom),.05,initial.zoom),x=slider('Horizontal position',0,100,.1,initial.px*100),y=slider('Vertical position',0,100,.1,initial.py*100);
@@ -343,9 +373,35 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    for(const input of [zoom,x,y])input.oninput=()=>update();
    const place=e=>{const rect=stage.getBoundingClientRect();const cx=(e.clientX-rect.left)/rect.width,cy=(e.clientY-rect.top)/rect.height;x.value=String(Math.max(0,Math.min(100,(cx-crop.width/2)/Math.max(1e-8,1-crop.width)*100)));y.value=String(Math.max(0,Math.min(100,(cy-crop.height/2)/Math.max(1e-8,1-crop.height)*100)));update();};
    stage.onpointerdown=e=>{if(e.button!==0)return;stage.setPointerCapture(e.pointerId);place(e);};stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))place(e);};
-   const use=button('Use as Profile Photo',async()=>{use.disabled=true;status.textContent='Saving…';try{await save(person,row.photo_id,crop);dirty=false;if(token===activeToken)await open(person);}catch(e){status.textContent=e.message;}finally{use.disabled=false;}});use.className='picker-save';
-   controls.append(button('Reset crop',()=>{zoom.value=1;x.value=50;y.value=50;update();}),use,status);layout.append(stage,controls);
-   dialog.replaceChildren(head,bar,el('p','Position the frame over '+person.name+'. Drag on the photograph or adjust the sliders.'),layout,el('small',row.association||'Catalog association; verify the pictured individual before saving.'));update(false);dirty=true;
+   const use=button('Use as Profile Photo',async()=>{
+    if(saving)return;
+    const existing=profiles.get(normalizedGedcomId(person.id));
+    if(existing&&existing.photo_id!==row.photo_id&&!confirm('Replace '+person.name+'’s current profile photo?'))return;
+    saving=true;use.disabled=true;stage.inert=true;for(const input of [zoom,x,y,reset])input.disabled=true;status.textContent='Saving…';
+    try{
+     await save(person,row.photo_id,crop);
+     if(token===activeToken){dirty=false;status.textContent='Profile photo saved for '+person.name+'. Choose another person to crop from this photo.';}
+    }catch(e){if(token===activeToken)status.textContent=e.message;}
+    finally{saving=false;use.disabled=false;stage.inert=false;for(const input of [zoom,x,y,reset])input.disabled=false;}
+   });use.className='picker-save';
+   const reset=button('Reset crop',()=>{zoom.value=1;x.value=50;y.value=50;update();});
+   let switching=false;
+   const switchPerson=async(target,region)=>{
+    if(saving||switching||token!==activeToken)return;
+    if(dirty&&!confirm('Discard the unsaved crop for '+person.name+'?'))return;
+    switching=true;
+    try{
+     const targetRows=await photoRows(target);
+     if(token!==activeToken||!dialog.open||saving)return;
+     const candidate=targetRows.find(item=>item.photo_id===row.photo_id&&item.has_preview);
+     if(!candidate){status.textContent='This photo is not linked to '+target.name+'’s profile yet. Confirm the tag in the photo collection first.';return;}
+     // A region suggests where to start, not who the person is. Save remains an explicit action.
+     await editCrop(target,candidate,targetRows,true,region);
+    }catch(e){if(token===activeToken)status.textContent=e.message;}
+    finally{switching=false;}
+   };
+   controls.append(reset,use,status);layout.append(stage,controls);
+   dialog.replaceChildren(head,bar,el('p','Position the frame over '+person.name+'. Drag on the photograph or adjust the sliders.'),layout,el('small',row.association||'Catalog association; verify the pictured individual before saving.'));update(false);
    layout.classList.add('with-people');
    const placeholder=el('aside','Loading person labels…','picker-people');layout.append(placeholder);
    void Promise.all([labels,archivePreviewDigest(src)]).then(([result,digest])=>{
@@ -355,7 +411,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
      const next=cropControlsForRegion(img.naturalWidth,img.naturalHeight,region,Number(zoom.max));
      if(!next)return;
      zoom.value=String(next.zoom);x.value=String(next.px*100);y.value=String(next.py*100);update();
-    }));
+    },switchPerson));
    });
   }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photograph unavailable'),toolbar(person,back),el('p',e.message));}
  }
@@ -366,8 +422,8 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(await rpc('set_profile_photo',body,s.access_token)!==true)throw Error('Profile photo was not saved');
   if(photoId){const row={gedcom_id:id,photo_id:photoId,crop_x:crop.x,crop_y:crop.y,crop_width:crop.width,crop_height:crop.height};profiles.set(id,row);await apply(person,row);}else{profiles.delete(id);await apply(person,null);}
  }
- window.lazyAcresHasUnsavedChanges=()=>dirty&&!!dialog?.open;
- return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,
+ const hasUnsavedChanges=()=>Boolean(dialog?.open&&(dirty||saving));
+ return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,hasUnsavedChanges,
   restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,
   hasDismissalState:()=>dismissalStateReady,

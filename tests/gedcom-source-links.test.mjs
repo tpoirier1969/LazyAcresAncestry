@@ -212,3 +212,21 @@ for (const patch of [
   const links = savedRecordsForIndividual({ ...person, citations: [{ ...original, ...patch }] }, effective.sources);
   assert.ok(!links.some(record => record.url === hillman1900));
 }
+
+// One Poirier household spans the bottom of sheet 8A and the top of 8B.
+for (const [frame, expected] of [
+  [722, ['I40538616472','I40538616347','I40538616468']],
+  [723, ['I40538616393','I40538616395','I40538616428','I40538616435','I40538616440','I40538616543']],
+]) {
+  const url = `https://archive.org/download/12thcensusofpopu728unit/page/n${frame}.jpg`;
+  const matched = [];
+  for (const [id, person] of effective.individuals) {
+    if (!savedRecordsForIndividual(person, effective.sources)
+      .some(record => record.url === url && /Ancestry record reference/.test(record.detail))) continue;
+    matched.push(id);
+    assert.ok(person.death.date);
+    assert.ok(!savedRecordsForIndividual({ ...person, death: {} }, effective.sources)
+      .some(record => record.url === url));
+  }
+  assert.deepEqual(matched.sort(), expected.sort());
+}

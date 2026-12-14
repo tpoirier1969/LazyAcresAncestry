@@ -73,6 +73,7 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     await dialog.getByText(/not linked to .* profile yet/).waitFor();
     await cropOther.first().click();
     await dialog.getByText(/Profile subject:/).waitFor();
+    await cropOther.first().waitFor();
     assert.equal(await cropOther.count(),2);
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();

@@ -147,6 +147,7 @@ async function boot() {
   source.textContent = family.source;
   // Use the public-profile objects shared by the canvas and details panel.
   // The signed-in badge/ancestry views may have cloned the source graph.
+  profilePhotos.prioritizePortraits(scene.visibleIds,target?.id || savedView?.selectedId);
   void profilePhotos.initialize(portraitPeople).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
@@ -197,7 +198,10 @@ function rememberBrowserTreeView(store, publicIds) {
     clearTimeout(timer);
     timer = setTimeout(flush, 200);
   };
-  scene.onTreeViewDraw = schedule;
+  scene.onTreeViewDraw = () => {
+    profilePhotos.prioritizePortraits(scene.visibleIds,selectedPerson?.id);
+    schedule();
+  };
   new MutationObserver(schedule).observe(details, { attributes: true, attributeFilter: ['class'], childList: true });
   window.addEventListener('pagehide', flush);
   document.addEventListener('visibilitychange', () => { if (document.hidden) flush(); });
@@ -384,6 +388,7 @@ function selectPerson(id, options = {}) {
   else if (!linePrevious && scene.relationshipView) scene.exitRelationshipPath();
   if (!linePrevious) setLineStatus();
   selectedPerson = person;
+  profilePhotos.prioritizePortraits(scene.visibleIds,id);
   showPerson(person);
   scene.focus(id, {
     ...options,

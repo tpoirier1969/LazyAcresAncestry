@@ -167,3 +167,19 @@ for (const [id, path] of [
   assert.ok(records.some(record => /Ancestry record reference/.test(record.detail)
     && record.url.startsWith('https://www.ancestry.com/')));
 }
+
+// One inspected original sheet serves the eight identified Hillman household profiles.
+const hillman1910 = 'https://archive.org/download/13thcensus1910po662unit/page/n213.jpg';
+const hillmanIds = ['I40538615578','I40538615582','I40538615585','I40538615600',
+  'I40538615602','I40538615615','I40538615631','I40538615635'].sort();
+const matchedHillmans = [];
+for (const [id, individual] of effective.individuals) {
+  if (!savedRecordsForIndividual(individual, effective.sources)
+    .some(record => record.url === hillman1910 && /Ancestry record reference/.test(record.detail))) continue;
+  matchedHillmans.push(id);
+  assert.ok(individual.death.date);
+  const noRecordedDeath = { ...individual, death: {} };
+  assert.ok(!savedRecordsForIndividual(noRecordedDeath, effective.sources)
+    .some(record => record.url === hillman1910));
+}
+assert.deepEqual(matchedHillmans.sort(), hillmanIds);

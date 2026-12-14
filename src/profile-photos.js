@@ -64,7 +64,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  const people=new Map(),profiles=new Map(),counts=new Map(),previewCache=new Map(),fallbacks=new Map(),pending=new Map();
  const dismissed = new Map();
  let dismissalEditor = false, dismissalStateReady = false, dismissalsRequest = null;
- let initPromise=null,indexPromise=null,dialog=null,dirty=false,saving=false,activeToken=0,sessionRefresh=null;
+ let priorityIds=[],initPromise=null,indexPromise=null,dialog=null,dirty=false,saving=false,activeToken=0,sessionRefresh=null;
  const readSession=()=>{try{return JSON.parse(localStorage.getItem(sessionKey)||sessionStorage.getItem(sessionKey)||'null');}catch{return null;}};
  async function request(path,body,token,signal){
   if(!base||!key)throw Error('Archive is not configured.');
@@ -73,7 +73,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(!r.ok)throw Error(data?.message||data?.msg||data?.error_description||'Archive request failed ('+r.status+')');
   return data;
  }
- const rpc=(name,body={},token)=>request('/rest/v1/rpc/'+prefix+name,body,token);
+ const rpc=(name,body={},token,signal)=>request('/rest/v1/rpc/'+prefix+name,body,token,signal);
  async function session(){
   let s=readSession();if(!s?.access_token)return null;
   if(s.expires_at&&s.expires_at>Date.now()/1000+60)return s;
@@ -143,7 +143,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  async function refreshPhotoCount(person){return displayPhotoCount(person,(await photoRows(person)).length);}
  async function preview(id){
   if(previewCache.has(id))return previewCache.get(id);
-  const p=rpc('get_thumbnail',{p_photo_id:id}).then(b64=>{if(typeof b64!=='string'||!b64.length)throw Error('No photograph preview available');return 'data:image/jpeg;base64,'+b64;}).catch(e=>{previewCache.delete(id);throw e;});
+  const p=rpc('get_thumbnail',{p_photo_id:id},undefined,AbortSignal.timeout(12000)).then(b64=>{if(typeof b64!=='string'||!b64.length)throw Error('No photograph preview available');return 'data:image/jpeg;base64,'+b64;}).catch(e=>{previewCache.delete(id);throw e;});
   previewCache.set(id,p);if(previewCache.size>160)previewCache.delete(previewCache.keys().next().value);return p;
  }
  async function apply(person,row){
@@ -154,7 +154,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   person.photo=canvas.toDataURL('image/jpeg',.92);onChange(person);
  }
  function loadProfileIndex(){
-  if(!indexPromise)indexPromise=rpc('profile_photo_index').then(rows=>{
+  if(!indexPromise)indexPromise=rpc('profile_photo_index',{},undefined,AbortSignal.timeout(15000)).then(rows=>{
    for(const row of rows||[])profiles.set(row.gedcom_id,row);
   }).catch(e=>{indexPromise=null;throw e;});
   return indexPromise;
@@ -166,15 +166,32 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    p.linkedPhotoCount=linkedPhotosForPerson(p).length;
   }
   if(!initPromise)initPromise=(async()=>{
-   try {
-    const totals=await rpc('person_photo_counts');
+   // Counts and dismissal state must not hold up portraits already on screen.
+   const totalsTask=(async()=>{try {
+    const totals=await rpc('person_photo_counts',{},undefined,AbortSignal.timeout(15000));
     for(const row of totals||[]){const id=normalizedGedcomId(row.gedcom_id),p=people.get(id),count=Number(row.photo_count);counts.set(id,count);if(p)p.photoCount=count;}
     onChange({});
-   }catch(e){console.warn('Archive photo counts unavailable',e);}
-   await refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
+   }catch(e){console.warn('Archive photo counts unavailable',e);}})();
+   const dismissalsTask=refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
    await loadProfileIndex();
-   const selected=[...profiles.values()].filter(row=>people.has(row.gedcom_id));let cursor=0;
-   await Promise.all(Array.from({length:Math.min(4,selected.length)},async()=>{while(cursor<selected.length){const row=selected[cursor++];try{await apply(people.get(row.gedcom_id),row);}catch(e){console.warn('Portrait unavailable',row.gedcom_id,e);}}}));
+   const waiting=new Map([...profiles].filter(([id])=>people.has(id)));
+   const next=()=>{const id=priorityIds.find(id=>waiting.has(id))??waiting.keys().next().value;
+    if(!id)return null;
+    const row=waiting.get(id);waiting.delete(id);return [id,row];
+   };
+   await Promise.all(Array.from({length:Math.min(4,waiting.size)},async()=>{
+    let item;
+    while((item=next())){
+     const [id,row]=item;
+     try{await apply(people.get(id),row);}
+     catch(firstError){
+      // Retry transient thumbnail failures once without discarding the saved crop.
+      if(profiles.get(id)!==row)continue;
+      try{await apply(people.get(id),row);}catch(e){console.warn('Portrait unavailable',id,e);}
+     }
+    }
+   }));
+   await Promise.all([totalsTask,dismissalsTask]);
   })();
   return initPromise;
  }
@@ -424,6 +441,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
  }
  const hasUnsavedChanges=()=>Boolean(dialog?.open&&(dirty||saving));
  return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,hasUnsavedChanges,
+  prioritizePortraits(visibleIds=[],focusedId){priorityIds=[...new Set([focusedId,...visibleIds].filter(Boolean).map(normalizedGedcomId))];},
   restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,
   hasDismissalState:()=>dismissalStateReady,

@@ -145,6 +145,7 @@ export function parseGedcomFamilies(text) {
       if (line.tag === 'PAGE') citation.page = line.value;
       else if (line.tag === 'TEXT') citation.text = line.value;
       else if (line.tag === '_APID') citation.apids.push(line.value);
+      else if (line.tag === 'WWW' || (line.tag === 'NOTE' && /^https:\/\/[^\s]+$/.test(line.value))) (citation.urls ??= []).push(line.value);
     }
 
     if (record.type === 'INDI') {
@@ -314,6 +315,62 @@ function archivedSourceUrl(value) {
   }
 }
 
+// Only exact person/item URLs embedded in the same citation count as alternates.
+function exactFreeRecordUrl(value) {
+  const url = archivedSourceUrl(value);
+  if (!url) return '';
+  const parsed = new URL(url);
+  const host = parsed.hostname.toLowerCase().replace(/^www\./, '');
+  const path = parsed.pathname;
+  if (host === 'familysearch.org' && /^\/ark:\/61903\/(?:1:[12]|3:1):[A-Z0-9-]+\/?$/i.test(path)) {
+    return 'https://www.familysearch.org' + path.replace(/\/$/, '');
+  }
+  if (host === 'findagrave.com') {
+    const memorial = path.match(/^\/memorial\/(\d+)(?:\/[^/]+)?\/?$/i)?.[1];
+    if (memorial) return 'https://www.findagrave.com/memorial/' + memorial;
+  }
+  if (host === 'gw.geneanet.org' && (parsed.searchParams.has('i') || (parsed.searchParams.get('n') && parsed.searchParams.get('p')))) return url;
+  if (host === 'genealogieonline.nl' && /\/P[A-Z0-9_-]+\.php$/i.test(path)) return url;
+  if (host === 'archive.org' && /^\/details\/[^/]+\/page\/n\d+(?:\/mode\/1up)?\/?$/i.test(path)) return url;
+  return '';
+}
+
+const federalCensusAlternates = new WeakMap();
+
+function censusScheduleKey(roll, district, sheet) {
+  const normalized = district.split('-').map(x => String(Number(x))).join('-');
+  return [String(Number(roll)), normalized, sheet.toUpperCase()].join('/');
+}
+
+// Match the original NARA 1940 image only when roll, ED and sheet all agree.
+// Conflicting candidate images deliberately leave the original link unchanged.
+function knownPublicCensusSchedules(sources) {
+  if (federalCensusAlternates.has(sources)) return federalCensusAlternates.get(sources);
+  const mapping = new Map();
+  for (const [id, source] of sources) {
+    if (!id.startsWith('S_LAA_NARA_1940_')) continue;
+    const provenance = (source.rawLines || []).filter(line => /^1 (?:PUBL|NOTE|TITL) /.test(line)).join(' ');
+    const url = archivedSourceUrl(source.url) || archivedSourceUrl(provenance.match(/https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[^\s;]+\.jpg\b/i)?.[0]);
+    const image = url.match(/^https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[a-z]{2}\/[^/]+\/ed\/(\d+-\d+)\/m-t0627-(\d+)-\d+\.jpg$/i);
+    const sheets = new Set([...provenance.matchAll(/\bsheet\s+(\d+[AB])\b/gi)].map(match => match[1].toUpperCase()));
+    if (!image || sheets.size !== 1) continue;
+    const key = censusScheduleKey(image[2], image[1], sheets.values().next().value);
+    if (!mapping.has(key)) mapping.set(key, url);
+    else if (mapping.get(key) !== url) mapping.set(key, '');
+  }
+  federalCensusAlternates.set(sources, mapping);
+  return mapping;
+}
+
+function publicCensusCitationUrl(citation, sources) {
+  const page = citation.page || '';
+  if (!/^Year:\s*1940\b/i.test(page) || !(citation.apids || []).some(apid => /(?:^|,)2442::\d+$/.test(apid))) return '';
+  const roll = page.match(/\bRoll:\s*(?:T627[_ -]|m-t0627-)(\d+)\b/i)?.[1];
+  const district = page.match(/\bEnumeration District:\s*(\d+-\d+)\b/i)?.[1];
+  const sheet = page.match(/\bPage:\s*(\d+[AB])\b/i)?.[1];
+  return roll && district && sheet ? knownPublicCensusSchedules(sources).get(censusScheduleKey(roll, district, sheet)) || '' : '';
+}
+
 export function savedRecordsForIndividual(individual, sources) {
   if (!individual) return [];
   const grouped = new Map();
@@ -325,6 +382,7 @@ export function savedRecordsForIndividual(individual, sources) {
       contexts: new Set(),
       pages: new Set(),
       apids: new Set(),
+      alternateUrls: new Set(),
       author: source?.author || '',
       publisher: source?.publisher || '',
       sourceUrl: archivedSourceUrl(source?.url),
@@ -333,6 +391,12 @@ export function savedRecordsForIndividual(individual, sources) {
     if (citation.context) existing.contexts.add(citation.context);
     if (citation.page) existing.pages.add(citation.page);
     for (const apid of citation.apids || []) if (apid) existing.apids.add(apid);
+    const publicCensusUrl = publicCensusCitationUrl(citation, sources);
+    if (publicCensusUrl) existing.alternateUrls.add(publicCensusUrl);
+    for (const value of citation.urls || []) {
+      const url = exactFreeRecordUrl(value);
+      if (url) existing.alternateUrls.add(url);
+    }
     grouped.set(citation.sourceId, existing);
   }
 
@@ -344,7 +408,8 @@ export function savedRecordsForIndividual(individual, sources) {
     if (record.author) details.push(`Author: ${record.author}`);
     if (record.publisher) details.push(`Publisher: ${record.publisher}`);
     const photoUrl = record.linkedPhoto && record.sourceUrl;
-    const url = photoUrl || [...record.apids]
+    const exactFreeUrl = record.alternateUrls.values().next().value || exactFreeRecordUrl(record.sourceUrl);
+    const url = photoUrl || exactFreeUrl || [...record.apids]
       .map(ancestryRecordUrlFromApid)
       .find(Boolean) || record.sourceUrl;
     return {

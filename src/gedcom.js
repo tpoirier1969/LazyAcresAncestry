@@ -22,6 +22,18 @@ export function displayPhotoCount(person, archiveCount = person.photoCount ?? 0)
   return person.privateRelative ? 0 : archiveCount + (person.linkedPhotoCount ?? 0);
 }
 
+export function savedRecordLinkLabel(record) {
+  if (record.kind === 'linked-photo') return 'Open photo source';
+  const url = safeHttpUrl(record.url);
+  if (!url) return 'Open record';
+  const host = new URL(url).hostname.toLowerCase().replace(/^www\./, '');
+  if (host === 'familysearch.org' || host.endsWith('.familysearch.org')) return 'Open on FamilySearch (free account may be required)';
+  if (/(?:^|\.)(?:ancestry\.(?:com(?:\.au)?|co\.uk|ca|de|fr|it|se)|fold3\.com|newspapers\.com|findmypast\.(?:com|co\.uk)|myheritage\.com|genealogybank\.com)$/.test(host)) {
+    return 'Open record (subscription may be required)';
+  }
+  return 'Open record';
+}
+
 export function extractAlternateNames(rawGedcom = {}) {
   const value = rawGedcom?.alternate_names ?? rawGedcom?.alternateNames ?? [];
   if (!Array.isArray(value)) return [];

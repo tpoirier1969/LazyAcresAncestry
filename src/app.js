@@ -7,7 +7,7 @@ import { TREE_BADGES, applyManualBadges, applyPublicBadges, createManualBadgeSto
 import { openManualBadgeEditor } from './manual-badge-editor.js';
 import { canUploadPrivatePhoto, showPrivatePhotoUpload } from './private-photo-upload.js';
 import { createPrivatePhotoViewer, PRIVATE_FAMILY_NOTICE, PRIVATE_FAMILY_SIGN_IN } from './private-photos.js';
-import { compactDateLabel, extractAlternateNames, extractSavedRecords } from './gedcom.js';
+import { compactDateLabel, extractAlternateNames, extractSavedRecords, savedRecordLinkLabel } from './gedcom.js';
 import { describeRelationship, describePairRelationship } from './relationships.js';
 import { findRelationshipPath } from './relationship-path.js';
 import { findSurnameLine } from './surname-line.js';
@@ -554,7 +554,7 @@ function renderGedcomDetails(person) {
   const records = extractSavedRecords(person.rawGedcom);
   const alternateNames = extractAlternateNames(person.rawGedcom);
   const recordMarkup = records.length
-    ? `<div class="saved-record-list">${records.map(record => `<article class="saved-record"><strong>${escapeHtml(record.title)}</strong>${record.detail ? `<span>${escapeHtml(record.detail)}</span>` : ''}${record.url ? `<a href="${escapeHtml(record.url)}" target="_blank" rel="noopener noreferrer">${record.kind === 'linked-photo' ? 'Open photo source' : 'Open record'}</a>` : ''}</article>`).join('')}</div>`
+    ? `<div class="saved-record-list">${records.map(record => `<article class="saved-record"><strong>${escapeHtml(record.title)}</strong>${record.detail ? `<span>${escapeHtml(record.detail)}</span>` : ''}${record.url ? `<a href="${escapeHtml(record.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(savedRecordLinkLabel(record))}</a>` : ''}</article>`).join('')}</div>`
     : '<p class="record-empty">No saved source records were preserved in the current prototype import.</p>';
   const aliases = alternateNames.length
     ? `<div class="gedcom-aliases"><span>Also recorded as</span>${alternateNames.map(name => `<strong>${escapeHtml(name)}</strong>`).join('')}</div>`

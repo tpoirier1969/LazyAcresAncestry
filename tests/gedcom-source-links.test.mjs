@@ -45,3 +45,51 @@ for (const candidate of [archiveUrl,'javascript:alert(1)','https://person:pass@a
   const [entry]=savedRecordsForIndividual(archive.individuals.get('I1'),archive.sources);
   assert.equal(entry.url, candidate===archiveUrl ? archiveUrl : '');
 }
+
+const exactVa = 'https://www.familysearch.org/ark:/61903/1:2:7HNH-VD6Z';
+const recordWithAlternative = url => parseGedcomFamilies([
+  '0 @I1@ INDI','1 NAME Joe /Example/','1 SOUR @S1@',
+  '2 DATA','3 WWW '+url,'2 _APID 1,61861::4137118',
+  '0 @S1@ SOUR','1 TITL VA Master Index','0 TRLR',
+].join('\n'));
+for (const [candidate,expected] of [
+  [exactVa,exactVa],
+  ['https://familysearch.org/ark:/61903/1:2:7HNH-VD6Z',exactVa],
+  ['https://familysearch.org/search/collection/2968245','https://www.ancestry.com/discoveryui-content/view/4137118:61861'],
+  ['https://familysearch.org.example.org/ark:/61903/1:2:7HNH-VD6Z','https://www.ancestry.com/discoveryui-content/view/4137118:61861'],
+]) {
+  const result = recordWithAlternative(candidate);
+  const [record] = savedRecordsForIndividual(result.individuals.get('I1'), result.sources);
+  assert.equal(record.url, expected);
+  assert.match(record.detail, /Ancestry record reference/);
+}
+const {savedRecordLinkLabel} = await import('../src/gedcom.js');
+assert.match(savedRecordLinkLabel({url:exactVa}),/free account may be required/);
+assert.match(savedRecordLinkLabel({url:'https://www.ancestry.com/test'}),/subscription may be required/);
+assert.equal(savedRecordLinkLabel({url:archiveUrl}),'Open record');
+assert.equal(savedRecordLinkLabel({kind:'linked-photo',url:archiveUrl}),'Open photo source');
+
+const naraA = 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/example-county/ed/84-1111/m-t0627-01873-00593.jpg';
+const oldCensus = 'https://www.ancestry.com/discoveryui-content/view/42:2442';
+function censusWithSchedules({roll='1873',district='84-1111',sheet='4A',conflict=false,rollPrefix='T627_'}={}) {
+  const lines = [
+    '0 @I2@ INDI','1 NAME Person /Example/','1 RESI','2 SOUR @S2@',
+    '3 PAGE Year: 1940; Census Place: Detroit, Wayne, Michigan; Roll: '+rollPrefix+roll+'; Page: '+sheet+'; Enumeration District: '+district,
+    '3 _APID 1,2442::42','0 @S2@ SOUR','1 TITL 1940 United States Federal Census',
+    '0 @S_LAA_NARA_1940_TEST_A@ SOUR','1 TITL Detroit, ED 84-1111, sheet 4A','1 PUBL '+naraA,
+  ];
+  if (conflict) lines.push('0 @S_LAA_NARA_1940_TEST_B@ SOUR','1 TITL Detroit, ED 84-1111, sheet 4A','1 WWW '+naraA.replace('00593','00601'));
+  const parsed = parseGedcomFamilies(lines.join('\n'));
+  return savedRecordsForIndividual(parsed.individuals.get('I2'), parsed.sources)[0].url;
+}
+assert.equal(censusWithSchedules(),naraA);
+assert.equal(censusWithSchedules({rollPrefix:'m-t0627-',roll:'01873'}),naraA);
+for (const mismatch of [{roll:'1874'},{district:'84-1112'},{sheet:'4B'},{conflict:true}]) assert.equal(censusWithSchedules(mismatch),oldCensus);
+for (const [candidate,expected] of [
+  ['https://www.findagrave.com/memorial/181854623/joseph-didace-poirier','https://www.findagrave.com/memorial/181854623'],
+  ['https://gw.geneanet.org/eerosuni?n=alin&oc=&p=otto+alfred','https://gw.geneanet.org/eerosuni?n=alin&oc=&p=otto+alfred'],
+  ['https://archive.org/details/14thcensusofpopu818unit/page/n683/mode/1up','https://archive.org/details/14thcensusofpopu818unit/page/n683/mode/1up'],
+]) {
+  const parsed = recordWithAlternative(candidate);
+  assert.equal(savedRecordsForIndividual(parsed.individuals.get('I1'),parsed.sources)[0].url,expected);
+}

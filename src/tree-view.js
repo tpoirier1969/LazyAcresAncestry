@@ -130,6 +130,24 @@ export function branchControlRadius(hit) {
   return Math.max(4.5, Math.min(10, raw));
 }
 
+// Compact portraits and their captions are drawn in screen space rather
+// than as one tilted plaque. Supply the equivalent anchor for branch controls
+// without changing the actual card's hit-testing geometry.
+export function branchControlHit(hit) {
+  if (hit?.placement) return hit;
+  const portrait = hit?.compactPortrait;
+  if (!portrait) return null;
+  const boxes = [portrait, hit.compactName].filter(Boolean);
+  const left = Math.min(...boxes.map(b => b.x - b.width / 2));
+  const right = Math.max(...boxes.map(b => b.x + b.width / 2));
+  const top = Math.min(...boxes.map(b => b.y - b.height / 2));
+  const bottom = Math.max(...boxes.map(b => b.y + b.height / 2));
+  const x = (left + right) / 2, y = (top + bottom) / 2;
+  const width = right - left, height = bottom - top;
+  return { ...hit, x, y, width, height, small: false,
+    placement: { a: 1, b: 0, c: 0, d: 1, e: x, f: y, width: portrait.width, height } };
+}
+
 // Reserve a screen-space position only if it fits away from projected
 // plaques, overview dots, and earlier controls. Work on actual tilted
 // quadrilaterals rather than the deliberately generous person hit circles.
@@ -142,6 +160,12 @@ export function branchControlClearance(hits, width, height, overlays = []) {
       y0:Math.min(...corners.map(c=>c[1])),y1:Math.max(...corners.map(c=>c[1]))});
   };
   for(const hit of hits) {
+    if(hit.compactPortrait) {
+      for(const box of [hit.compactPortrait,hit.compactName].filter(Boolean)) {
+        addPolygon({a:1,b:0,c:0,d:1,e:box.x,f:box.y},-box.width/2,box.width/2,-box.height/2,box.height/2);
+      }
+      continue;
+    }
     if(!hit.placement) {dots.push({x:hit.x,y:hit.y,r:hit.markerRadius??hit.r});continue;}
     const u=hit.width/2,v=hit.height/2;
     addPolygon(hit.placement,-u,u,-v,v);

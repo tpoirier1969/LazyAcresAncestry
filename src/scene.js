@@ -8,6 +8,7 @@ import {
   DEFAULT_VISIBLE_PEOPLE,
   branchControlFamilies,
   branchControlRadius,
+  branchControlHit,
   branchControlClearance,
   descendantControlPosition,
   descendantFamilyIds,
@@ -684,7 +685,7 @@ export class GlobeScene extends CoreGlobeScene {
 
   drawBranchControls() {
     const ctx = this.ctx;
-    const hitsById = new Map(this.hitAreas.filter(hit => hit.placement).map(hit => [hit.id, hit]));
+    const hitsById = new Map(this.hitAreas.map(branchControlHit).filter(Boolean).map(hit => [hit.id, hit]));
 
     const canvasBounds = this.canvas.getBoundingClientRect();
     const overlays = [
@@ -894,13 +895,16 @@ export class GlobeScene extends CoreGlobeScene {
       if (!edge) continue;
       const radius = branchControlRadius(hit);
       const projectedSpouses = nearbySpouses.get(control.personId) || [];
-      const options = [0,5,10].flatMap(extra => [1,-1].map(side => {
+      // Try the level of the portrait first, then nearby lanes if a
+      // spouse, a wider phone label or the edge of the screen blocks it.
+      const rises = [0,-8,8,-16,16,-24,24];
+      const options = [0,5,10,16].flatMap(extra => [1,-1].flatMap(side => rises.map(rise => {
         const horizontal = hit.width/2+(radius+4+extra)/edge;
-        const x=hit.x+side*a*horizontal, y=hit.y+side*b*horizontal;
+        const x=hit.x+side*a*horizontal-b/edge*rise, y=hit.y+side*b*horizontal+a/edge*rise;
         const space=Math.min(...projectedSpouses.map(spouse=>Math.hypot(spouse.x-x,spouse.y-y)));
-        return {x,y,side,extra,space};
-      })).filter(p=>clearance.fits(p.x,p.y,radius));
-      options.sort((first,second)=>first.extra-second.extra || second.space-first.space || second.side-first.side);
+        return {x,y,side,cost:extra+Math.abs(rise),space};
+      }))).filter(p=>clearance.fits(p.x,p.y,radius));
+      options.sort((first,second)=>first.cost-second.cost || second.space-first.space || second.side-first.side);
       if (!options.length) continue;
       const {x,y,side}=options[0];
       clearance.reserve(x,y,radius);

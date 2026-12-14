@@ -199,6 +199,7 @@ function rememberBrowserTreeView(store, publicIds) {
     timer = setTimeout(flush, 200);
   };
   scene.onTreeViewDraw = () => {
+    syncPersonBranchControls();
     profilePhotos.prioritizePortraits(scene.visibleIds,selectedPerson?.id);
     schedule();
   };
@@ -407,6 +408,43 @@ function visibleMapFocusPoint() {
   };
 }
 
+// A crowded or far-zoomed chart may not have room for a tappable arrow.
+// Offer the very same branch actions from the selected person's details.
+function syncPersonBranchControls() {
+  const menu = details.querySelector('[data-person-branches]');
+  if (!menu || !details.classList.contains('open') || menu.dataset.personBranches !== selectedPerson?.id) return;
+  const id = selectedPerson.id;
+  const sibling = scene.siblingBranchFamilies.find(control => control.personId === id);
+  const children = scene.branchFamilies.filter(control => control.visibleParentIds.includes(id));
+  const key = JSON.stringify([sibling?.expanded ?? null, sibling?.actionableIds?.length ?? 0,
+    children.map(control => [control.familyId, control.action, control.childIds.length])]);
+  if (menu.dataset.state === key) return;
+  menu.dataset.state = key;
+  menu.hidden = !sibling && !children.length;
+  const list = menu.querySelector('.panel-actions');
+  const focused = list.contains(document.activeElement) ? document.activeElement.dataset.branchKey : null;
+  const buttons = [];
+  const add = (key,label,action,expanded) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.dataset.branchKey = key;
+    button.textContent = label;
+    button.setAttribute('aria-expanded', String(expanded));
+    button.addEventListener('click', action);
+    buttons.push(button);
+  };
+  if (sibling) add('siblings', sibling.expanded ? 'Hide siblings' : 'Show siblings',
+    () => scene.toggleSiblingBranch(id), sibling.expanded);
+  for (const control of children) {
+    const expanded = control.action === 'collapse';
+    const partner = control.parentIds.filter(parentId => parentId !== id).map(parentId => byId.get(parentId)?.name).filter(Boolean).join(' and ');
+    add(control.familyId, `${expanded ? 'Hide' : 'Show'} children${children.length > 1 && partner ? ' with ' + partner : ''}`,
+      () => scene.toggleFamilyBranch(control.familyId,control.action), expanded);
+  }
+  list.replaceChildren(...buttons);
+  if (focused) buttons.find(button => button.dataset.branchKey === focused)?.focus({ preventScroll: true });
+}
+
 function showPerson(person) {
   const photoCount = person.privateRelative ? null : profilePhotos.photoCount(person);
   const noteCount = person.privateRelative ? null : readNotes(person.id).length;
@@ -427,6 +465,7 @@ function showPerson(person) {
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
     </div>
+    <details data-person-branches="${escapeHtml(person.id)}" hidden><summary>Family branches</summary><div class="panel-actions"></div></details>
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>
@@ -443,6 +482,7 @@ function showPerson(person) {
     ${person.note ? `<p class="data-note"><strong>Data-quality note:</strong> ${escapeHtml(person.note)}</p>` : ''}
     <section class="relationship-finder"><h3>Find relationship</h3><input type="search" id="relationSearch" placeholder="Search another person…" autocomplete="off"><div id="relationMatches"></div><div id="relationResult" role="status"></div></section>`;
   openPanel();
+  syncPersonBranchControls();
   document.getElementById('galleryBtn')?.addEventListener('click', () => showGallery(person));
   document.getElementById('privateGalleryBtn')?.addEventListener('click', () => void privatePhotoViewer?.open(person));
   document.getElementById('privateUploadBtn')?.addEventListener('click', () => privatePhotoUploader?.(person));

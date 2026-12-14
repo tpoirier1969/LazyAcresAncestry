@@ -1144,3 +1144,16 @@ const marriageKinnunen = effective.families.get('F113');
 assert.deepEqual(marriageKinnunen.marriage, {date:'16 NOV 1947',place:'Clatsop County, Oregon, USA'});
 for (const field of ['husb','wife','children']) assert.deepEqual(marriageKinnunen[field],raw.families.get('F113')[field]);
 assert.match(marriageKinnunen.rawLines.join('\n'), /Original return not inspected/);
+
+const healthOfficer = effective.individuals.get('I_LAA_TEOFIL_DYSARZ_18880903');
+const healthOfficeLines = healthOfficer.rawLines.join('\n');
+assert.match(healthOfficeLines, /1 OCCU Physician and municipal health officer\n2 DATE 1921\n2 PLAC Hamtramck[^\n]+\n2 SOUR @S_LAA_PHS_HAMTRAMCK_DYSARZ_HEALTH_1921@/);
+assert.match(healthOfficeLines, /2 TYPE Succeeded as municipal health officer \(reported\)\n2 DATE MAR 1922/);
+assert.match(healthOfficeLines, /2 TYPE Appointed municipal health officer\n2 DATE 1922/);
+const healthRecords = savedRecordsForIndividual(healthOfficer, effective.sources);
+assert(healthRecords.some(record => record.url === 'https://stacks.cdc.gov/view/cdc/68036/cdc_68036_DS1.pdf#page=25'));
+assert(healthRecords.some(record => record.url.endsWith('journalofmichiga21unse%29.pdf#page=156')));
+const hectorSailor = effective.individuals.get('I_LAA_ROBERT_D_CEBULSKI_19500203');
+assert.match(hectorSailor.rawLines.join('\n'), /2 TYPE Assigned to Damage Control Division aboard USS Hector \(reported\)\n2 DATE 18 AUG 1971\n2 SOUR @S_LAA_CLINTON_COUNTY_ROBERT_CEBULSKI_PORTRAIT_1971@/);
+assert.equal(savedRecordsForIndividual(hectorSailor,effective.sources)
+  .filter(record => record.url === 'https://www.clinton-county.org/Archive/ViewFile/Item/902#page=40').length, 1);

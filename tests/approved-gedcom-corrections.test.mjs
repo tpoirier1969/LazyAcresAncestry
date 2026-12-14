@@ -3032,3 +3032,25 @@ for(const [id, role] of [
  assert.ok(citation?.detail?.includes('baptismal ceremonies completed 24 August 1741'));
 }
 
+
+// The Korpi sisters' records mark exact source-backed facts without changing
+// their shared parents, household or existing census citations.
+{
+ const k=after.individuals.get('I352480509805'), e=after.individuals.get('I352480509806');
+ assert.equal(k.birth.date,'27 NOV 1922');
+ assert.equal(k.death.date,'3 AUG 2013');
+ assert.equal(e.birth.date,'5 NOV 1924');
+ assert.equal(e.death.date,'5 OCT 2022');
+ assert.match(recordedServiceRoles(k).militaryRole,/Navy WAVES/);
+ const kRefs=savedRecordsForIndividual(k,after.sources);
+ const eRefs=savedRecordsForIndividual(e,after.sources);
+ assert(kRefs.some(r=>r.url?.includes('LUCAS_KAARINA.pdf')));
+ assert(kRefs.some(r=>r.url?.endsWith('/kaarina-lucas')&&r.kind==='source'));
+ assert(eRefs.some(r=>r.url?.endsWith('/ellen-tippett')&&r.kind==='linked-photo'));
+ for(const p of [k,e]){
+  const original=before.individuals.get(p.id);
+  assert.deepEqual(p.famc,original.famc);
+  assert.deepEqual(p.fams,original.fams);
+  assert(p.citations.some(c=>c.sourceId==='S_438005793'));
+ }
+}

@@ -1116,3 +1116,14 @@ for (const [person, row] of [[dysarzSeniorCemetery, 520], [dysarzAszykCemetery, 
  assert.deepEqual(person.birth, {});
 }
 assert.ok(!youngerCarl.rawLines.join('\n').includes('S_LAA_NARA_POLARIA_18820515_DYSARZ'));
+
+// Reuse a single verified archival photo link on the named doctor only.
+const stadiumSource = 'S_LAA_REUTHER_DYSARZ_STADIUM_GROUP_1936';
+const doctor = effective.individuals.get('I_LAA_TEOFIL_DYSARZ_18880903');
+const stadiumRecords = savedRecordsForIndividual(doctor, effective.sources).filter(r => r.title.includes('stadium groundbreaking'));
+assert.equal(stadiumRecords.length, 1);
+assert.equal(stadiumRecords[0].kind, 'linked-photo');
+assert.match(stadiumRecords[0].url, /^https:\/\/michmemories\.org\/.*-mayor-1$/);
+assert.deepEqual([...effective.sources.get(stadiumSource).photoSubjects], [doctor.id]);
+assert.match(stadiumRecords[0].detail, /position is not established/);
+assert.ok(!savedRecordsForIndividual(dysarzSeniorCemetery, effective.sources).some(r => r.title.includes('stadium groundbreaking')));

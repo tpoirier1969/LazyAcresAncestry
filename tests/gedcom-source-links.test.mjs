@@ -121,3 +121,12 @@ for (const [id, district, frame] of [
   const url = ish.replace('52-19', '52-' + district) + frame + '.jpg';
   assert.ok(records.some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
 }
+
+for (const [id, county, district, image] of [
+  ['I40538614999','marquette-county','52-37','m-t0627-01787-00291.jpg'],
+  ['I40538615393','houghton-county','31-41','m-t0627-01757-00594.jpg'],
+]) {
+  const records = savedRecordsForIndividual(effective.individuals.get(id), effective.sources);
+  const url = `https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/${county}/ed/${district}/${image}`;
+  assert.ok(records.some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
+}

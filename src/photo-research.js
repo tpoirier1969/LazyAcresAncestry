@@ -122,7 +122,7 @@ export function approvedPhotoPeople(original,notes){
  }
  return people;
 }
-export const photoCollections=Object.freeze([['all','All family photos'],['hillman-kauppila','Hillman / Kauppila'],['bucco-poirier','Bucco / Poirier'],['kim','Kim’s extended family'],['unassigned','Unassigned']]);
+export const photoCollections=Object.freeze([['all','All family photos'],['hillman-kauppila','Hillman / Kauppila'],['bucco-poirier','Bucco / Poirier'],['kim','Kim’s extended family'],['images-from-online','Images from online'],['unassigned','Unassigned']]);
 export function photoCollection(fields){
  const explicit=String(fields.Collection||'').trim().toLowerCase();
  if(photoCollections.some(([id])=>id!=='all'&&id===explicit))return explicit;

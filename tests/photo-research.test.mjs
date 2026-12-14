@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { peopleReviewState, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE } from '../src/photo-research.js';
+import { peopleReviewState, identityProposal, proposalGroups, actionLabel, REVIEW_COMPLETE, approvedPhotoFields, photoCollection, photoCollections } from '../src/photo-research.js';
 const f = n => ({'People count (prior estimate)':n});
 assert.equal(peopleReviewState(f(null),0).countUnreviewed,true);
 assert.equal(peopleReviewState(f(''),0).unnamed,false);
@@ -45,3 +45,14 @@ assert.deepEqual(Object.keys(groups[1]),['Keywords','Keywords to remove']);
 assert.deepEqual(Object.keys(groups[2]),['Caption']);
 assert.deepEqual(proposalGroups([{label:'Caption',before:'x',after:'x'}]),[]);
 console.log('People review classification, identification actions, and independent metadata proposals passed');
+
+// The existing public archive collection filter reads only approved collection assignments.
+const onlineCollectionChange = {
+  annotation_type: 'general',
+  proposed_changes: { fields: { Collection: { field: 'Collection', before: '', after: 'images-from-online' } } },
+};
+assert.deepEqual(photoCollections.find(([id]) => id === 'images-from-online'), ['images-from-online', 'Images from online']);
+assert.equal(photoCollection(approvedPhotoFields({}, [{ ...onlineCollectionChange, status: 'approved' }])), 'images-from-online');
+assert.equal(photoCollection(approvedPhotoFields({}, [{ ...onlineCollectionChange, status: 'proposed' }])), 'unassigned');
+assert.equal(photoCollection({ Collection: 'private-edf1856d-2e37-4564-876f-249b2ee50273' }), 'unassigned');
+assert.equal(photoCollection({ Collection: 'hillman-kauppila' }), 'hillman-kauppila');

@@ -230,3 +230,36 @@ for (const [frame, expected] of [
   }
   assert.deepEqual(matched.sort(), expected.sort());
 }
+
+// Three exact 1940 census schedules, public only for already cited people
+// with recorded deaths. The original citation, identity and events stay intact.
+const replacements1940 = new Map([
+  ['marquette-county/ed/52-11/m-t0627-01786-00244.jpg',new Map([
+    ['I40538616931','84357594'],['I79023678912','84357586'],['I79023678914','84357590'],
+    ['I79023679381','84357596'],['I79023679383','84357592'],
+  ])],
+  ['alger-county/ed/2-8/m-t0627-01720-00249.jpg',new Map([
+    ['I350084096648','75943753'],['I350084097079','75943755'],['I350084097080','75943757'],
+    ['I350084097240','75943751'],['I350084249063','75943759'],
+  ])],
+  ['wayne-county/ed/84-1016/m-t0627-01870-00494.jpg',new Map([
+    ['I350076796921','84307170'],['I350103118641','84307165'],['I350103118814','84307168'],
+  ])],
+]);
+const naraMichigan1940 = 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/';
+const found1940 = new Map([...replacements1940.keys()].map(path=>[naraMichigan1940+path,[]]));
+for (const [id,person] of effective.individuals) {
+  for (const row of savedRecordsForIndividual(person,effective.sources)) {
+    if (!found1940.has(row.url)) continue;
+    found1940.get(row.url).push(id);
+    assert.ok(person.death.date && /Ancestry record reference/.test(row.detail));
+    const apid = replacements1940.get(row.url.slice(naraMichigan1940.length)).get(id);
+    assert.ok(apid && person.citations.some(c=>c.apids.includes('1,2442::'+apid)));
+    const undated = savedRecordsForIndividual({...person,death:{}},effective.sources);
+    assert.ok(!undated.some(record=>record.url===row.url));
+    assert.ok(undated.some(record=>record.url.endsWith('/'+apid+':2442')));
+  }
+}
+for (const [path,expected] of replacements1940) {
+  assert.deepEqual(found1940.get(naraMichigan1940+path).sort(),[...expected.keys()].sort());
+}

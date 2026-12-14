@@ -339,11 +339,13 @@ const federalCensusAlternates = new WeakMap();
 const censusArchiveImage = {
   '1900': /^https:\/\/archive\.org\/download\/12thcensusofpopu(\d+)unit\/page\/n\d+\.jpg$/i,
   '1910': /^https:\/\/archive\.org\/download\/13thcensus1910po(\d+)unit\/page\/n\d+\.jpg$/i,
+  '1920': /^https:\/\/archive\.org\/download\/14thcensusofpopu(\d+)unit\/page\/n\d+\.jpg$/i,
 };
-const censusCollections = { '1900': '7602', '1910': '7884', '1940': '2442' };
+const censusCollections = { '1900': '7602', '1910': '7884', '1920': '6061', '1940': '2442' };
 const censusCitationRoll = {
   '1900': /\bRoll:\s*(?:T623[_ -])?(\d+)\b/i,
   '1910': /\bRoll:\s*T624[_ -](\d+)\b/i,
+  '1920': /\bRoll:\s*T625[_ -](\d+)\b/i,
   '1940': /\bRoll:\s*(?:T627[_ -]|m-t0627-)(\d+)\b/i,
 };
 
@@ -358,10 +360,16 @@ function knownPublicCensusSchedules(sources) {
   if (federalCensusAlternates.has(sources)) return federalCensusAlternates.get(sources);
   const mapping = new Map();
   for (const [id, source] of sources) {
-    const year = id.match(/^S_LAA_NARA_(1900|1910|1940)_/)?.[1];
+    const deceasedOnly = (source.rawLines || []).some(line => /^1 _PUBLIC_DECEDENT_ONLY Y$/i.test(line));
+    const historicalYear = id.match(/^S_LAA_NARA_(1900|1910|1940)_/)?.[1];
+    const verified1920 = deceasedOnly && /^S_LAA_(?:(?:NARA|US_CENSUS)_1920_|STANTON_EILOLA_CENSUS_1920$)/.test(id);
+    const year = historicalYear || (verified1920 ? '1920' : '');
     if (!year) continue;
     const provenance = (source.rawLines || []).filter(line => /^1 (?:PUBL|NOTE|TITL) /.test(line)).join(' ');
-    const url = archivedSourceUrl(source.url) || archivedSourceUrl(provenance.match(/https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[^\s;]+\.jpg\b/i)?.[0]);
+    const noteImage = year === '1920'
+      ? provenance.match(/https:\/\/archive\.org\/download\/14thcensusofpopu\d+unit\/page\/n\d+\.jpg\b/i)?.[0]
+      : '';
+    const url = archivedSourceUrl(noteImage) || archivedSourceUrl(source.url) || archivedSourceUrl(provenance.match(/https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[^\s;]+\.jpg\b/i)?.[0]);
     const image = url.match(/^https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[a-z]{2}\/[^/]+\/ed\/(\d+-\d+)\/m-t0627-(\d+)-\d+\.jpg$/i);
     const iaImage = censusArchiveImage[year] && url.match(censusArchiveImage[year]);
     const iaDistrict = provenance.match(/\bED\s+(\d+)\b/i)?.[1];
@@ -370,7 +378,6 @@ function knownPublicCensusSchedules(sources) {
     const sheets = new Set([...provenance.matchAll(/\bsheet\s+(\d+[AB])\b/gi)].map(match => match[1].toUpperCase()));
     if (!roll || !district || sheets.size !== 1) continue;
     const key = year + '/' + censusScheduleKey(roll, district, sheets.values().next().value);
-    const deceasedOnly = (source.rawLines || []).some(line => /^1 _PUBLIC_DECEDENT_ONLY Y$/i.test(line));
     if (!mapping.has(key)) mapping.set(key, { url, deceasedOnly });
     else {
       const prior = mapping.get(key);
@@ -385,7 +392,7 @@ function knownPublicCensusSchedules(sources) {
 
 function publicCensusCitationUrl(citation, sources, hasRecordedDeath) {
   const page = citation.page || '';
-  const year = page.match(/^Year:\s*(1900|1910|1940)\b/i)?.[1];
+  const year = page.match(/^Year:\s*(1900|1910|1920|1940)\b/i)?.[1];
   const collection = censusCollections[year];
   if (!year || !(citation.apids || []).some(apid => new RegExp('^(?:[^,]+,)?' + collection + '::[0-9]+$').test(apid))) return '';
   const roll = page.match(censusCitationRoll[year])?.[1];

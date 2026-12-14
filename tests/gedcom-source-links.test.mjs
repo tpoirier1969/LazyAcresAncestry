@@ -284,3 +284,24 @@ for (const [id,person] of effective.individuals) {
 for (const [path,expected] of replacements1940) {
   assert.deepEqual(found1940.get(nara1940+path).sort(),[...expected.keys()].sort());
 }
+
+const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu1350unit/page/n624.jpg', new Map([['I352093458973','112141282'],['I352093461326','112141283'],['I352093461327','112141292'],['I352093461328','112141285'],['I352093461329','112141286'],['I352093461331','112141287'],['I352093461332','112141289'],['I352093461334','112141288'],['I352093461339','112141290'],['I352093461341','112141293'],['I352093461342','112141284'],['I352094298862','112141291']])],
+  ['https://archive.org/download/14thcensusofpopu769unit/page/n962.jpg', new Map([['I40538615372','74957663'],['I40538615374','74957661'],['I40538615393','74957657'],['I40538615399','74957660'],['I40538615415','74957656'],['I40538615425','74957662'],['I40538615436','74957658'],['I40538616845','74957654'],['I40538616857','74957659'],['I40538616861','74957655']])],
+  ['https://archive.org/download/14thcensusofpopu784unit/page/n585.jpg', new Map([['I40538616347','40494922'],['I40538616428','40494923'],['I40538616431','40494930'],['I40538616472','40494921'],['I40538616541','40494929'],['I40538616377','40494931'],['I40538616385','40494928'],['I40538616393','40494925'],['I40538616440','40494924'],['I40538616464','40494926'],['I40538616562','40494927']])],
+]);
+const found1920 = new Map([...replacements1920.keys()].map(url => [url, []]));
+for (const [id, person] of effective.individuals) {
+  for (const row of savedRecordsForIndividual(person, effective.sources)) {
+    if (!found1920.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = replacements1920.get(row.url).get(id);
+    assert.ok(apid && person.death.date, id);
+    found1920.get(row.url).push(id);
+    const alternate = savedRecordsForIndividual({...person, death: {}}, effective.sources);
+    assert.ok(!alternate.some(record => record.url === row.url && /Ancestry record reference/.test(record.detail)));
+    assert.ok(alternate.some(record => record.url.endsWith('/' + apid + ':6061')));
+  }
+}
+for (const [url, expected] of replacements1920) {
+  assert.deepEqual(found1920.get(url).sort(), [...expected.keys()].sort(), url);
+}

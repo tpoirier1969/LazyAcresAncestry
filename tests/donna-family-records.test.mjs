@@ -1102,3 +1102,17 @@ for (const person of [dysarzSeniorCemetery,dysarzAszykCemetery]) {
 }
 const youngerCarl = effective.individuals.get('I_LAA_CARL_DYSARZ_WYSIN_1871');
 assert.ok(!savedRecordsForIndividual(youngerCarl,effective.sources).some(r => r.url?.includes('SearchersIssue65_Spring2014.pdf')));
+
+// The signed manifest dates the senior couple's arrival without moving family edges.
+for (const [person, row] of [[dysarzSeniorCemetery, 520], [dysarzAszykCemetery, 521]]) {
+ const source = 'S_LAA_NARA_POLARIA_18820515_DYSARZ';
+ const manifest = savedRecordsForIndividual(person, effective.sources).find(r => r.title.includes('Polaria passenger manifest'));
+ assert.equal(manifest?.kind, 'source');
+ assert.equal(manifest?.url, 'https://archive.org/details/passengerlistsof0451unit/page/n502/mode/1up');
+ assert.ok(manifest.detail.includes('row ' + row));
+ const arrival = person.rawLines.join('\n').match(/^1 IMMI\n2 DATE 15 MAY 1882\n2 PLAC New York, New York, USA\n2 SOUR @([^@]+)@/m);
+ assert.equal(arrival?.[1], source);
+ assert.deepEqual(person.fams, ['F_LAA_CARL_DYSARZ_FRANCISCA_ASZYK']);
+ assert.deepEqual(person.birth, {});
+}
+assert.ok(!youngerCarl.rawLines.join('\n').includes('S_LAA_NARA_POLARIA_18820515_DYSARZ'));

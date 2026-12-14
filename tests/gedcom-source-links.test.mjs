@@ -105,3 +105,19 @@ for (const [id, frame] of [['I40538615171','00440'],['I40538615359','00444'],['I
   assert.ok(cited.some(record => record.url === ish + frame + '.jpg' && /Ancestry record reference/.test(record.detail)));
 }
 assert.equal(effective.sources.has('S_LAA_NARA_1940_MI_MARQUETTE_ED52_19_61A'), false, 'Leave the uncertain overwritten sheet out');
+
+for (const [id, district, frame] of [
+  ['I40538615169', '18', '00422'],
+  ['I40538615537', '14', '00342'],
+  ['I40538615706', '18', '00423'],
+  ['I40538616272', '14', '00320'],
+  ['I40538616310', '18', '00417'],
+  ['I40538616377', '18', '00418'],
+  ['I40538616427', '18', '00416'],
+  ['I40538616431', '14', '00338'],
+  ['I350021532709', '14', '00341'],
+]) {
+  const records = savedRecordsForIndividual(effective.individuals.get(id), effective.sources);
+  const url = ish.replace('52-19', '52-' + district) + frame + '.jpg';
+  assert.ok(records.some(record => record.url === url && /Ancestry record reference/.test(record.detail)));
+}

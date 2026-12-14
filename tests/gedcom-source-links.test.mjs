@@ -93,3 +93,15 @@ for (const [candidate,expected] of [
   const parsed = recordWithAlternative(candidate);
   assert.equal(savedRecordsForIndividual(parsed.individuals.get('I1'),parsed.sources)[0].url,expected);
 }
+
+// The release's verified 1940 schedules must apply to the effective dataset.
+const fs = await import('node:fs');
+const {reconcileGedcom} = await import('../src/gedcom-reconciliation.js');
+const archiveName = fs.readdirSync(new URL('../', import.meta.url)).find(name => name.endsWith('.ged'));
+const effective = parseGedcomFamilies(reconcileGedcom(fs.readFileSync(new URL('../' + archiveName, import.meta.url), 'utf8')));
+const ish = 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/marquette-county/ed/52-19/m-t0627-01786-';
+for (const [id, frame] of [['I40538615171','00440'],['I40538615359','00444'],['I40538615480','00447']]) {
+  const cited = savedRecordsForIndividual(effective.individuals.get(id), effective.sources);
+  assert.ok(cited.some(record => record.url === ish + frame + '.jpg' && /Ancestry record reference/.test(record.detail)));
+}
+assert.equal(effective.sources.has('S_LAA_NARA_1940_MI_MARQUETTE_ED52_19_61A'), false, 'Leave the uncertain overwritten sheet out');

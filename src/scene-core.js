@@ -55,6 +55,21 @@ export function plaqueDisplay(frame, tier) {
   return {mode,width,height};
 }
 
+// In the compact band the portrait remains on the same tangent plane.
+const COMPACT_TEXTURE_SIZE = 260;
+function compactPortraitGeometry(frame) {
+  const artwork = plaqueArtworkGeometry(COMPACT_TEXTURE_SIZE);
+  const placement = rigidPlaquePlacement(extendPlaqueFrame(frame, artwork.baseHeight, artwork.topPadding),
+    COMPACT_TEXTURE_SIZE, artwork.height);
+  if (!placement) return null;
+  const {a,b,c,d,e,f} = placement;
+  const {portrait:{cy,rx,ry},height,barTop} = artwork;
+  const at = v => ({x:e+c*(v-height/2),y:f+d*(v-height/2)});
+  const center = at(cy);
+  return {placement,artwork,anchor:at(barTop),bounds:{...center,
+    width:Math.hypot(a*rx,c*ry)*2.35,height:Math.hypot(b*rx,d*ry)*2.35}};
+}
+
 export function compactPlaqueLayout(ctx, name, maxWidth = 112, phone = false) {
   const fontSize = phone ? 12 : 11;
   const font = `bold ${fontSize}px Georgia, serif`;
@@ -230,6 +245,14 @@ export function familyRouteConflictScore(route, railY, plannedRoutes = []) {
   return score;
 }
 
+// A shared-looking horizontal stroke is a false parent/child junction.
+const coincidentRailLength = (route, neighbors) => {
+  if (route.directSingleChild) return 0;
+  return neighbors.reduce((sum, other) => sum + (!other.directSingleChild
+    && Math.abs(route.railY - other.railY) < FAMILY_PARALLEL_GAP/3
+    ? intervalOverlapLength(route.minX,route.maxX,other.minX,other.maxX) : 0), 0);
+};
+
 export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = [], visiblePersonIds = []) {
   const candidates = [];
   const arrowIds = new Set(ancestorArrowIds);
@@ -323,7 +346,7 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
       const clearanceCost = foreignArrowClearanceCost(direct, arrowPoints);
       const cost = familyRouteConflictScore(direct,direct.railY,neighbors);
       if(cost===0 && clearanceCost===0)return cacheRouteConflictGeometry({...direct,cost,clearanceCost});
-      options.push({...direct,cost,clearanceCost});
+      options.push({...direct,cost,clearanceCost,coincidentLength:0});
     }
     const ownChildren = new Set(route.children.map(entry => entry.id));
     const foreignArrows = arrowPoints.filter(({id, point}) => (
@@ -335,9 +358,14 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     const extraSlots = foreignArrows.map(({point}) => (
       (point.y + ANCESTOR_ARROW_RAIL_CLEARANCE - route.childAnchorY) * direction
     )).filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
-    const nearbyRailSlots = neighbors.filter(other => (
-      other.maxX > route.minX && other.minX < route.maxX
-    )).flatMap(other => [other.railY - FAMILY_PARALLEL_GAP, other.railY + FAMILY_PARALLEL_GAP])
+    const nearbyRails = neighbors.filter(other => !other.directSingleChild &&
+      other.maxX > route.minX && other.minX < route.maxX &&
+      Math.abs(other.childAnchorY - route.childAnchorY) < PLAQUE.height);
+    // Keep normal full-width lane separation in simple views. In a dense
+    // row, half lanes provide a readable fallback when full lanes are taken.
+    const spacingChoices = nearbyRails.length >= 2 ? [1,.5] : [1];
+    const nearbyRailSlots = nearbyRails.flatMap(other => [-1,1].flatMap(side => spacingChoices.map(spacing =>
+      other.railY + side*spacing*FAMILY_PARALLEL_GAP)))
       .map(y => (y - route.childAnchorY) * direction)
       .filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
     const stems = [...new Set([...familyStemCandidates(route.stemRange), ...extraSlots, ...nearbyRailSlots])];
@@ -355,10 +383,11 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const stemDeviation = Math.abs(stemLength - route.stemRange.preferred);
         const trunkShift = Math.abs(sourceX - route.source.x);
         const arrowPenalty = foreignArrowClearanceCost(candidateRoute, arrowPoints);
-        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8,clearanceCost:arrowPenalty});
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8,
+          clearanceCost:arrowPenalty,coincidentLength:coincidentRailLength(candidateRoute,neighbors)});
       });
     });
-    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
+    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.coincidentLength-b.coincidentLength||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
     return cacheRouteConflictGeometry(options[0]);
   };
   const planned=[];
@@ -377,8 +406,10 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const next=chooseRoute(original,nearby);
         const newClearance = foreignArrowClearanceCost(next,arrowPoints);
         const nextScore=familyRouteConflictScore(next,next.railY,nearby);
+        const oldCoincidence=coincidentRailLength(old,nearby), newCoincidence=coincidentRailLength(next,nearby);
         if(newClearance < oldClearance - 1e-7 ||
-          (Math.abs(newClearance-oldClearance)<1e-7 && nextScore+1e-7<previous)){
+          (Math.abs(newClearance-oldClearance)<1e-7 && (newCoincidence+1e-7<oldCoincidence
+            || (Math.abs(newCoincidence-oldCoincidence)<1e-7 && nextScore+1e-7<previous)))){
           planned[i]=next;changed=true;
         }
       }
@@ -912,10 +943,17 @@ export class GlobeScene {
         const {mode} = plaqueDisplay(frame,tier);
         const label = mode === 'name' ? this.compactLayout(person?.name,112,Boolean(phonePlate)) : null;
         const expanded = mode === 'portrait' ? extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding) : null;
-        const x = expanded?.center.x ?? projected.x, y = expanded?.center.y ?? projected.y;
+        const compact = mode === 'name' ? compactPortraitGeometry(frame) : null;
+        const x = expanded?.center.x ?? compact?.anchor.x ?? projected.x;
+        const y = expanded?.center.y ?? (compact ? compact.anchor.y + label.height/2 : projected.y);
         const rx = expanded ? Math.abs(expanded.xAxis.x)+Math.abs(expanded.yAxis.x)+4 : label ? label.width/2+4 : 8;
         const ry = expanded ? Math.abs(expanded.xAxis.y)+Math.abs(expanded.yAxis.y)*1.12+4 : label ? label.height/2+4 : 8;
         x0=Math.min(x0,x-rx);x1=Math.max(x1,x+rx);y0=Math.min(y0,y-ry);y1=Math.max(y1,y+ry);
+        if (compact) {
+          const b = compact.bounds;
+          x0=Math.min(x0,b.x-b.width/2-4);x1=Math.max(x1,b.x+b.width/2+4);
+          y0=Math.min(y0,b.y-b.height/2-4);y1=Math.max(y1,b.y+b.height/2+4);
+        }
         if (expanded && phonePlate) {
           const p = rigidPlaquePlacement(expanded,520,artwork.height);
           if (p) for (const u of [phonePlate.left,phonePlate.right]) for (const v of [phonePlate.top,phonePlate.bottom]) {
@@ -1269,18 +1307,26 @@ export class GlobeScene {
       const {mode,width,height} = entry.presentation;
       const bounds = {id:person.id,x,y,width:mode === 'portrait' ? width * (phone ? PHONE_NAMEPLATE_SCALE : 1) : 10,
         height:mode === 'portrait' ? height * 1.24 : 10};
+      if (mode === 'name') {
+        entry.compactPortrait = compactPortraitGeometry(frame);
+        if (entry.compactPortrait) {
+          occupied.push({...entry.compactPortrait.bounds,id:person.id});
+          candidates.push(entry);
+          continue;
+        }
+      }
       occupied.push(bounds);
-      if (mode === 'name') candidates.push(entry);
     }
     // Keep full names, wrapping when needed. In an unusually dense cluster
-    // leave a selectable dot rather than hide a neighbor beneath a label.
+    // hide only the crowded label, not its portrait.
     candidates.sort((a,b) => Number(b.person.id === this.focusedId) - Number(a.person.id === this.focusedId)
       || a.projected.z - b.projected.z);
     const labels = new Map();
-    for (const {person,projected:{x,y}} of candidates) {
+    for (const {person,compactPortrait:{anchor:{x,y:top}}} of candidates) {
       let placed = null;
       for (const cap of [112,88,68]) {
         const label = this.compactLayout(person.name,cap,phone);
+        const y = top + label.height/2;
         if (occupied.some(o => o.id !== person.id &&
           Math.abs(x-o.x) < (label.width+o.width)/2+2 && Math.abs(y-o.y) < (label.height+o.height)/2+2)) continue;
         placed = label;
@@ -1292,7 +1338,7 @@ export class GlobeScene {
     ordered.forEach(entry => this.drawPlaque(entry, camera, labels.get(entry.person.id)));
   }
 
-  drawPlaque({ person, unit, projected, frame: measured, presentation }, camera, compact) {
+  drawPlaque({ person, unit, projected, frame: measured, presentation, compactPortrait }, camera, compact) {
     const frame = measured ?? projectedTangentFrame(unit, camera, RADIUS, PLAQUE.width, PLAQUE.height);
     if (!frame) return;
     const {mode,width:apparentWidth,height:apparentHeight} = presentation ?? plaqueDisplay(frame,tierForCamera(camera,this.cameraGap,Boolean(this.phoneNameplate?.matches)));
@@ -1306,14 +1352,19 @@ export class GlobeScene {
       : person.id === (inSurnameLine ? this.focusedId : lineage?.selected);
     // Keep the person at the same globe position when their plaque is too
     // small to read. Use the same representation during and after a gesture.
-    if (mode === 'dot' || (mode === 'name' && compact === null)) {
+    if (mode === 'name') {
+      const geometry = compactPortrait ?? compactPortraitGeometry(frame);
+      if (geometry) {
+        const layout = compact === undefined
+          ? this.compactLayout(person.name,112,Boolean(this.phoneNameplate?.matches)) : compact;
+        this.drawCompactPortrait(person, projected.z, geometry, layout, selected, highlighted);
+        return;
+      }
+    }
+    if (mode !== 'portrait') {
       const radius = clamp(Math.min(apparentWidth, apparentHeight) * .32, 3.5, 5.5);
       this.drawOverviewMarker(person.id, projected, radius,
-        selected || person.id === this.focusedId, highlighted, Boolean(person.ancestryResearch));
-      return;
-    }
-    if (mode === 'name') {
-      this.drawCompactPlaque(person, projected, compact ?? this.compactLayout(person.name,112,Boolean(this.phoneNameplate?.matches)), selected, highlighted);
+        selected || person.id === this.focusedId, highlighted, Boolean(person.ancestryResearch), person);
       return;
     }
     const textureSize = apparentWidth < 30 ? 260 : 520;
@@ -1401,7 +1452,35 @@ export class GlobeScene {
     return this.compactPlaqueCache.get(key);
   }
 
-  drawCompactPlaque(person, {x,y,z}, layout, selected, highlighted) {
+  drawCompactPortrait(person, z, {placement,artwork,anchor,bounds}, layout, selected, highlighted) {
+    const ctx = this.ctx;
+    const size = COMPACT_TEXTURE_SIZE;
+    const padding = plaqueTexturePadding(person,size);
+    const texture = plaqueTexture(person,size,false,true);
+    ctx.save();
+    ctx.globalAlpha = 1;
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.transform(placement.a,placement.b,placement.c,placement.d,placement.e,placement.f);
+    const {cx,cy,rx,ry} = artwork.portrait;
+    if (highlighted) {
+      ctx.beginPath();
+      ctx.ellipse(cx-size/2,cy-artwork.height/2,rx*1.16,ry*1.14,0,0,Math.PI*2);
+      ctx.fillStyle = selected ? '#ffe394' : '#dfb960';
+      ctx.fill();
+    }
+    ctx.drawImage(texture,-size/2-padding.left,-artwork.height/2-padding.top);
+    ctx.restore();
+    const portraitBounds = {...bounds};
+    const labelBounds = layout ? {x:anchor.x,y:anchor.y+layout.height/2,width:layout.width,height:layout.height} : null;
+    if (layout) this.drawCompactPlaque(person,labelBounds,layout,selected,highlighted);
+    // One hit per person: both the image and its caption select the profile.
+    const {x,y,width,height} = labelBounds || portraitBounds;
+    this.hitAreas.push({id:person.id,x,y,z,width,height,r:Math.max(10,Math.min(width,height)/2),
+      compactPortrait:portraitBounds,compactName:labelBounds,compactLabel:layout?.lines.join(' '),small:width<26});
+  }
+
+  drawCompactPlaque(person, {x,y}, layout, selected, highlighted) {
     const {width,height,font,lines,lineHeight} = layout;
     const ctx = this.ctx;
     ctx.save();
@@ -1418,12 +1497,9 @@ export class GlobeScene {
     ctx.fillStyle = '#392616';
     lines.forEach((line,i) => ctx.fillText(line,x,y+(i-(lines.length-1)/2)*lineHeight+.5));
     ctx.restore();
-    const placement = rigidPlaquePlacement({center:{x,y},xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}},width,height);
-    this.hitAreas.push({id:person.id,x,y,z,width,height,r:Math.max(13,width/2),
-      placement,small:width<26,compactLabel:lines.join(' ')});
   }
 
-  drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted, research = false) {
+  drawOverviewMarker(id, { x, y, z }, radius, selected, highlighted, research = false, person = null) {
     const ctx = this.ctx;
     const markerRadius = selected ? radius + 1.5 : radius;
     ctx.save();
@@ -1434,8 +1510,20 @@ export class GlobeScene {
     ctx.strokeStyle = '#f9e5b5';
     ctx.lineWidth = selected ? 1.75 : 1.25;
     ctx.stroke();
+    if (person?.photo) {
+      // At true overview scale, use the saved portrait as the marker fill.
+      // Keep the same position and tap radius as every other overview marker.
+      const size = 128, art = plaqueArtworkGeometry(size);
+      const {cx,cy,rx,ry} = art.portrait, pad = plaqueTexturePadding(person,size);
+      const texture = plaqueTexture(person,size,false,true);
+      ctx.save();
+      ctx.clip();
+      ctx.drawImage(texture,pad.left+cx-rx*.84,pad.top+cy-ry*.84,rx*1.68,ry*1.68,
+        x-markerRadius,y-markerRadius,markerRadius*2,markerRadius*2);
+      ctx.restore();
+    }
     ctx.restore();
-    this.hitAreas.push({ id, x, y, z, r: OVERVIEW_MARKER_HIT_RADIUS, markerRadius });
+    this.hitAreas.push({ id, x, y, z, r: OVERVIEW_MARKER_HIT_RADIUS, markerRadius, photoMarker:Boolean(person?.photo) });
   }
 
   personAt(x, y) {

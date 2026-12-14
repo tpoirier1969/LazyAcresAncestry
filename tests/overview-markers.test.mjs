@@ -58,7 +58,7 @@ for (const [focal, textureWidth] of [[10500, 260], [17000, 520]]) {
   }
 }
 
-// A middle-distance plaque uses only a readable name and is still selectable.
+// A middle-distance plaque retains the existing portrait with a simpler nameplate.
 const paintedNames = [];
 Object.assign(ctx, {
   roundRect() {},
@@ -70,6 +70,23 @@ scene.hitAreas = [];
 scene.drawPlaque({ person:{id:'compact',name:'Ray Lincoln'}, unit, projected }, {...camera,focal:16000});
 assert.equal(paintedNames[0], 'Ray Lincoln');
 assert.equal(scene.personAt(195,400)?.compactLabel,paintedNames[0]);
+const photo = {id:'compact-saved',name:'Saved portrait',photo:'test-portrait.png'};
+scene.hitAreas = [];
+const original = textureDraws.length;
+scene.drawPlaque({person:photo,unit,projected},{...camera,focal:16000});
+const compactHit = scene.hitAreas[0];
+assert.deepEqual(textureDraws.slice(original),['clip','matte','photo']);
+assert.equal(scene.personAt(compactHit.compactPortrait.x,compactHit.compactPortrait.y)?.id,photo.id);
+assert.equal(scene.personAt(compactHit.compactName.x,compactHit.compactName.y)?.id,photo.id);
+scene.hitAreas = [];
+scene.drawPlaque({person:photo,unit,projected},{...camera,focal:16000},null);
+assert.ok(scene.hitAreas[0].compactPortrait && !scene.hitAreas[0].compactLabel);
+ctx.clip = () => {};
+scene.hitAreas = [];
+scene.drawPlaque({person:photo,unit,projected},camera);
+assert.ok(scene.hitAreas[0].photoMarker);
+assert.equal(scene.personAt(projected.x,projected.y)?.id,photo.id);
+
 
 const frameOf = (width,height=12) => ({xAxis:{x:width/2,y:0},yAxis:{x:0,y:height/2}});
 assert.equal(treePlaqueTier(116,16),'portrait');

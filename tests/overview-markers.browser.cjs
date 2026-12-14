@@ -34,6 +34,18 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
     await page.goto(entry.href);
     const close = page.locator('#personPanel.open #personCloseInner');
     await close.tap();
+    await page.evaluate(async () => {
+      const scene = window.testScene;
+      const person = scene.people.find(p => p.id===scene.homeId);
+      const sample = document.createElement('canvas');
+      sample.width=40; sample.height=50;
+      const ctx = sample.getContext('2d'); ctx.fillStyle='#03a5a8'; ctx.fillRect(0,0,40,50);
+      ctx.fillStyle='#fabe32'; ctx.fillRect(10,4,20,25);
+      person.photo=sample.toDataURL();
+      const ready = new Promise(resolve=>window.addEventListener('ancestry-photo-loaded',resolve,{once:true}));
+      scene.draw();
+      await ready;
+    });
 
     const cdp = await page.context().newCDPSession(page);
     const pinchX = width >= 640 ? width * .675 : 216;
@@ -53,6 +65,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
           cards: scene.hitAreas.filter(hit => hit.placement && !hit.compactLabel).length,
           names: scene.hitAreas.filter(hit => hit.compactLabel).length,
           markers: scene.hitAreas.filter(hit => hit.markerRadius).length,
+          photos: scene.hitAreas.filter(hit => hit.photoMarker).length,
           people: scene.people.length,
           dot: dot && { id: dot.id, x: dot.x + rect.left, y: dot.y + rect.top },
         });
@@ -76,6 +89,8 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       const labels = s.hitAreas.filter(hit => hit.compactLabel);
       const cards = s.hitAreas.filter(hit => hit.placement && !hit.compactLabel).length;
       const fullNames = labels.every(hit=>hit.compactLabel===s.people.find(p=>p.id===hit.id)?.name.trim().replace(/\s+/g,' '));
+      const portrait = labels.find(h=>h.id===s.homeId)?.compactPortrait;
+      const hasPortrait = portrait && s.personAt(portrait.x,portrait.y)?.id===s.homeId;
       const intersect = labels.some((a,i) => labels.slice(i+1).some(b =>
         Math.abs(a.x-b.x)<(a.width+b.width)/2 && Math.abs(a.y-b.y)<(a.height+b.height)/2));
       const search = document.querySelector('.search-shell label').getBoundingClientRect();
@@ -86,9 +101,9 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       });
       const target = [...labels].sort((a,b) => Math.abs(a.y-canvas.height/2)-Math.abs(b.y-canvas.height/2)).find(h => s.personAt(h.x,h.y)?.id===h.id &&
         document.elementFromPoint(h.x+canvas.left,h.y+canvas.top)===s.canvas);
-      return {count:labels.length,cards,fullNames,intersect,searchCoversArrow,target:target&&{id:target.id,x:target.x+canvas.left,y:target.y+canvas.top}};
+      return {count:labels.length,cards,fullNames,hasPortrait,intersect,searchCoversArrow,target:target&&{id:target.id,x:target.x+canvas.left,y:target.y+canvas.top}};
     });
-    assert(compact.count > 2 && compact.cards === 0 && compact.fullNames && !compact.intersect && !compact.searchCoversArrow && compact.target, JSON.stringify(compact));
+    assert(compact.count > 2 && compact.cards === 0 && compact.fullNames && compact.hasPortrait && !compact.intersect && !compact.searchCoversArrow && compact.target, JSON.stringify(compact));
     if (process.env.COMPACT_SCREENSHOT) await page.screenshot({path:process.env.COMPACT_SCREENSHOT});
     await page.touchscreen.tap(compact.target.x,compact.target.y);
     await close.waitFor();

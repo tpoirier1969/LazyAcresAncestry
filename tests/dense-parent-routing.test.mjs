@@ -38,3 +38,33 @@ const row=[...next.values()].filter(p=>p.y===8.64).sort((a,b)=>a.x-b.x);
 assert.ok(row.slice(1).every((p,i)=>p.x-row[i].x>=1.65-1e-7));
 const pinned=compactCrossedParentHouseholds(points,relationships,relationships,measure,'focus',['b']);
 assert.equal(pinned,points,'a clicked parent cannot be moved as part of a household swap');
+
+// Screenshot-shaped row: the long two-child route used to lie exactly over
+// two independent one-child routes, visually attaching their children to it.
+const screenshotRows = [
+  [[-350,-230],[120,1433]], [[-655,-570],[467]], [[208,298],[565]],
+  [[495,597],[910]], [[831,927],[1012]], [[1130,1232],[1534]],
+  [[1427,1528],[1671]], [[2120,2200],[1762]],
+];
+const screenshotPoints = new Map();
+const reconstructed = screenshotRows.map(([ps,cs],i) => {
+  const place = (xs,type,y) => xs.map((x,k) => {
+    const id = i+type+k;
+    screenshotPoints.set(id,{x:x/73,y});
+    return id;
+  });
+  return {familyId:String(i),parents:place(ps,'p',4.32),children:place(cs,'c',0),lane:0};
+});
+const routes = planFamilyRoutes(reconstructed,id=>screenshotPoints.get(id),[...screenshotPoints.keys()]);
+assert.equal(routes.length,reconstructed.length);
+for (const [i,r] of routes.entries()) {
+  const original = reconstructed.find(g=>g.familyId===r.familyId);
+  assert.deepEqual(r.parents,original.parents);
+  assert.deepEqual(r.children.map(c=>c.id),original.children);
+  for (const q of routes.slice(i+1)) {
+    if (r.directSingleChild || q.directSingleChild) continue;
+    const overlap = Math.min(r.maxX,q.maxX)-Math.max(r.minX,q.minX);
+    assert.ok(overlap <= 1e-5 || Math.abs(r.railY-q.railY)>=.20,
+      'Unrelated rails must not look joined in the dense row: '+r.familyId+'/'+q.familyId);
+  }
+}

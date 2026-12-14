@@ -39,7 +39,7 @@ export function plaqueTexturePadding(person, size, phone = false) {
   return { left: Math.max(bleed,side), right:side, top:bleed, bottom:phone ? Math.ceil(size*.075) : 0 };
 }
 
-export function plaqueTexture(person, size = 520, phone = false) {
+export function plaqueTexture(person, size = 520, phone = false, portraitOnly = false) {
   const metal = plaqueMetalForSex(person.sex);
   const photoCount = displayPhotoCount(person);
   const key = [
@@ -61,6 +61,7 @@ export function plaqueTexture(person, size = 520, phone = false) {
     hasTreeBadge(person,'indigenous'),
     size,
     phone,
+    portraitOnly,
   ].join('|');
   if (CACHE.has(key)) return CACHE.get(key);
 
@@ -86,18 +87,20 @@ export function plaqueTexture(person, size = 520, phone = false) {
   // Mount the fleur along the lower-left rim and tuck its stem under the plate.
   if (noble) drawNobleFleur(ctx, size, artwork);
   if (hasTreeBadge(person,'settlement')) drawSettlementShip(ctx, size, artwork, noble);
-  ctx.save();
-  if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
-  ctx.translate(0, artwork.topPadding);
-  if (phone) {
-    // Grow away from the portrait: the nameplate keeps its original top/center.
-    const grow = PHONE_NAMEPLATE_SCALE - 1;
-    ctx.translate(-size * grow / 2, -artwork.baseHeight * .625 * grow);
-    ctx.scale(PHONE_NAMEPLATE_SCALE, PHONE_NAMEPLATE_SCALE);
+  if (!portraitOnly) {
+    ctx.save();
+    if (person.ancestryResearch) ctx.filter = 'grayscale(1) brightness(.90)';
+    ctx.translate(0, artwork.topPadding);
+    if (phone) {
+      // Grow away from the portrait: the nameplate keeps its original top/center.
+      const grow = PHONE_NAMEPLATE_SCALE - 1;
+      ctx.translate(-size * grow / 2, -artwork.baseHeight * .625 * grow);
+      ctx.scale(PHONE_NAMEPLATE_SCALE, PHONE_NAMEPLATE_SCALE);
+    }
+    drawWoodPlaque(ctx, size, artwork.baseHeight, metal);
+    drawText(ctx, size, artwork.baseHeight, person, metal, phone);
+    ctx.restore();
   }
-  drawWoodPlaque(ctx, size, artwork.baseHeight, metal);
-  drawText(ctx, size, artwork.baseHeight, person, metal, phone);
-  ctx.restore();
   if (hasTreeBadge(person,'royalty')) drawRoyalCrown(ctx, size, artwork.portrait);
   if (hasTreeBadge(person,'clergy')) drawClergyMitre(ctx, size, artwork.portrait, hasTreeBadge(person,'royalty'));
 

@@ -53,6 +53,11 @@ export function extendPlaqueFrame(frame, baseHeight, topPadding) {
     yAxis:{x:frame.yAxis.x*(1+shift),y:frame.yAxis.y*(1+shift)}};
 }
 export function withinPlaqueHit(x,y,hit) {
+  if (hit.compactPortrait) {
+    const a = hit.compactPortrait, b = hit.compactName;
+    return Math.hypot((x-a.x)/Math.max(4,a.width/2),(y-a.y)/Math.max(4,a.height/2)) <= 1
+      || Boolean(b && Math.abs(x-b.x)<=b.width/2 && Math.abs(y-b.y)<=b.height/2);
+  }
   if(!hit.placement)return Math.hypot(x-hit.x,y-hit.y)<=hit.r;
   const {a,b,c,d,e,f,determinant}=hit.placement;
   const u=((x-e)*d-(y-f)*c)/determinant;

@@ -188,6 +188,7 @@ assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
 // Exact 1910 originals replace only the verified household citations.
 const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po1477unit/page/n803.jpg', new Map([['I79005193382','26795862'], ['I79005194417','170627122'], ['I79005194419','170627123'], ['I79005299026','170627124'], ['I79005865805','170627125']])],
   ['https://archive.org/download/13thcensus1910po1483unit/page/n781.jpg', new Map([['I79005194994','26872066'], ['I79005194167','157476970'], ['I79005194999','157476971'], ['I79005194997','157476972'], ['I79005194998','157476973']])],
   ['https://archive.org/download/13thcensus1910po1483unit/page/n768.jpg', new Map([['I79007524870','26871675'], ['I79005193657','157476295'], ['I79007525425','157476297'], ['I79007525430','157476298']])],
   ['https://archive.org/download/13thcensus1910po634unit/page/n285.jpg', new Map([['I40538615865','11849067'], ['I40538615803','196601781'], ['I350084096648','196601784'], ['I350084096930','196601785']])],
@@ -523,6 +524,8 @@ for (const [url, people] of roll714Households) {
 
 // These separately verified sheets preserve every original APID.
 const verifiedAdditional1900 = new Map([
+  ['https://archive.org/download/12thcensusofpopu1551unit/page/n314.jpg', new Map([['I79005193382','59815879']])],
+  ['https://archive.org/download/12thcensusofpopu1551unit/page/n315.jpg', new Map([['I79005194417','59815880'], ['I79005194419','59815881'], ['I79005299026','59815882'], ['I79005865805','59815883']])],
   ['https://archive.org/download/12thcensusofpopu727unit/page/n695.jpg', new Map([['I40538615332','64629254'], ['I40538615330','64629257'], ['I40538615331','64629258'], ['I48582359696','64629259']])],
   ['https://archive.org/download/12thcensusofpopu715unit/page/n285.jpg', new Map([['I350163632709','53379308']])],
   ['https://archive.org/download/12thcensusofpopu715unit/page/n286.jpg', new Map([['I350164093875','53379309'], ['I350164093887','53379310'], ['I350163632754','53379311'], ['I350164499723','53379312'], ['I350164093884','53379313']])],

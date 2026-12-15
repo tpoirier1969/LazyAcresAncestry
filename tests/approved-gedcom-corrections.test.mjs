@@ -3084,3 +3084,16 @@ for(const [id, role] of [
  assert.equal(after.individuals.get('I40538615429').death.date,'16 JAN 2017');
  assert.deepEqual(after.individuals.get('I40538615385').death,before.individuals.get('I40538615385').death);
 }
+
+// Enrich the existing Navy event; never replace the original service dates or citations.
+{
+ const id='I40538615607', archived=before.individuals.get(id), hillman=after.individuals.get(id);
+ assert.equal(recordedServiceRoles(hillman).militaryRole,'U.S. Navy, World War II, FC2');
+ for(const key of ['birth','death','famc','fams']) assert.deepEqual(hillman[key],archived[key]);
+ assert.equal(hillman.rawLines.filter(line=>/^1 _MILT\b/.test(line)).length,2);
+ assert.match(hillman.rawLines.join('\n'),/1 _MILT U\.S\. Navy, World War II, FC2\n2 DATE 21 Jun 1944/);
+ assert.match(hillman.rawLines.join('\n'),/1 _MILT\n2 DATE 16 Apr 1947\n2 SOUR @S1250871120@/);
+ const records=savedRecordsForIndividual(hillman,after.sources);
+ assert(records.some(r=>r.url==='https://www.vlm.cem.va.gov/EDWARDDOUGLASHILLMAN/4A7E3'&&r.kind==='source'&&r.detail.includes('FC2')));
+ assert(hillman.citations.some(c=>c.sourceId==='S1250871120'&&c.apids.includes('1,2441::3980301')));
+}

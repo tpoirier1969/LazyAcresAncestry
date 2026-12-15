@@ -64,11 +64,14 @@ const sessionKey=ARCHIVE_SESSION_KEY;
 const el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e;};
 const button=(label,fn)=>{const b=el('button',label);b.type='button';b.addEventListener('click',fn);return b;};
 function loadImage(src){return new Promise((resolve,reject)=>{const img=new Image();img.onload=()=>resolve(img);img.onerror=()=>reject(Error('Unable to display preview'));img.src=src;});}
-function drawCrop(canvas,img,c){
+function drawCrop(canvas,img,c,contain=false){
  const w=img.naturalWidth,h=img.naturalHeight;
  canvas.width=240;canvas.height=300;
  const ctx=canvas.getContext('2d');
- ctx.drawImage(img,c.x*w,c.y*h,c.width*w,c.height*h,0,0,canvas.width,canvas.height);
+ const sw=c.width*w,sh=c.height*h;
+ const fit=Math.min(canvas.width/sw,canvas.height/sh);
+ const dw=contain?sw*fit:canvas.width,dh=contain?sh*fit:canvas.height;
+ ctx.drawImage(img,c.x*w,c.y*h,sw,sh,(canvas.width-dw)/2,(canvas.height-dh)/2,dw,dh);
 }
 export function createProfilePhotoController(config,{onChange=()=>{},onCountChange=()=>{},onDismissalsChange=()=>{},onDismiss=()=>{},
  canNavigateMissingPortraits=()=>false,findNextMissingPortrait=()=>null,onNextMissingPortrait=()=>{}}={}){
@@ -499,26 +502,38 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   section.append(list);
   return section;
  }
- function showSavedCrops(section,img,photoId){
-  // A saved profile crop is separate from a face tag, a draft, and any
-  // profile image sourced elsewhere. Render only this exact archive photo.
-  const entries=[...profiles.values()].flatMap(row=>{
-   if(row.photo_id!==photoId)return [];
-   const person=people.get(normalizedGedcomId(row.gedcom_id));
-   const crop=fromRow(row);
-   return person&&!person.privateRelative&&validCrop(crop)?[{person,crop}]:[];
-  }).sort((a,b)=>a.person.name.localeCompare(b.person.name));
-  section.hidden=!entries.length;
+ function showSavedCrops(section,img,photoId,records=[],digest=null){
+  const entries=new Map();
+  const add=(id,name,crop,status)=>{
+   const key=JSON.stringify([id||name.trim().toLowerCase(),...['x','y','width','height'].map(k=>crop[k].toFixed(6))]);
+   if(!entries.has(key))entries.set(key,{name,crop,statuses:new Set()});
+   entries.get(key).statuses.add(status);
+  };
+  for(const row of profiles.values()){
+   if(row.photo_id!==photoId)continue;
+   const id=normalizedGedcomId(row.gedcom_id),person=people.get(id),crop=fromRow(row);
+   if(person&&!person.privateRelative&&validCrop(crop))add(id,person.name,crop,'Profile portrait');
+  }
+  for(const record of records){
+   if(!['confirmed','tentative'].includes(record.certainty))continue;
+   const crop=verifiedPreviewRegion(record,digest);
+   const id=normalizedGedcomId(record.gedcom_id),person=people.get(id);
+   if(!crop||id&&(!person||person.privateRelative))continue;
+   add(id,person?.name||record.label||'Unidentified person',crop,
+    record.certainty==='confirmed'?'Confirmed identification':'Tentative identification');
+  }
+  section.hidden=!entries.size;
   const grid=el('ul',null,'picker-saved-crop-grid');
-  for(const {person,crop} of entries){
+  for(const {name,crop,statuses} of [...entries.values()].sort((a,b)=>a.name.localeCompare(b.name))){
    const item=el('li'),thumb=el('canvas');
-   drawCrop(thumb,img,crop);
+   drawCrop(thumb,img,crop,true);
+   const labels=[...statuses].filter(status=>status!=='Tentative identification'||!statuses.has('Confirmed identification')).join(' · ');
    thumb.setAttribute('role','img');
-   thumb.setAttribute('aria-label',person.name+' — saved profile crop');
-   item.append(thumb,el('small',person.name));
+   thumb.setAttribute('aria-label',name+' — '+labels);
+   item.append(thumb,el('small',name),el('small',labels,'picker-saved-crop-status'));
    grid.append(item);
   }
-  section.replaceChildren(el('h3','Saved portraits from this photo'),grid);
+  section.replaceChildren(el('h3','Saved face crops from this photo'),grid);
  }
  async function editCrop(person,row,rows,editor,seedRegion=null){
   const token=++activeToken;dirty=false;
@@ -532,9 +547,11 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    if(!editor){img.style.maxWidth='100%';img.style.maxHeight='70vh';dialog.replaceChildren(head,bar,img,el('p',row.association));return;}
    const layout=el('div',null,'picker-crop-layout'),stage=el('div',null,'picker-crop-image'),box=el('div',null,'picker-crop-box');stage.append(img,box);
    const photoColumn=el('div',null,'picker-photo-column'),savedCrops=el('section',null,'picker-saved-crops');
-   savedCrops.setAttribute('aria-label','Saved portraits from this photo');
+   savedCrops.setAttribute('aria-label','Saved face crops from this photo');
    photoColumn.append(stage,savedCrops);
-   showSavedCrops(savedCrops,img,row.photo_id);
+   let savedRegions=[],savedDigest=null;
+   const renderSavedCrops=()=>showSavedCrops(savedCrops,img,row.photo_id,savedRegions,savedDigest);
+   renderSavedCrops();
    const controls=el('div',null,'picker-controls'),canvas=el('canvas'),status=el('p');status.setAttribute('role','status');
    const current=profiles.get(normalizedGedcomId(person.id));
    const initial=current?.photo_id===row.photo_id?controlsFromCrop(img.naturalWidth,img.naturalHeight,fromRow(current)):
@@ -573,7 +590,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
     saving=true;use.disabled=saveIdentification.disabled=true;stage.inert=true;for(const input of [zoom,x,y,reset])input.disabled=true;status.textContent='Saving…';
     try{
      await save(person,row.photo_id,crop);
-     if(token===activeToken){dirty=false;showSavedCrops(savedCrops,img,row.photo_id);status.textContent='Profile photo saved for '+person.name+'. Choose another person to crop from this photo.';}
+     if(token===activeToken){dirty=false;renderSavedCrops();status.textContent='Profile photo saved for '+person.name+'. Choose another person to crop from this photo.';}
     }catch(e){if(token===activeToken)status.textContent=e.message;}
     finally{saving=false;use.disabled=false;saveIdentification.disabled=isSavedIdentification();stage.inert=false;for(const input of [zoom,x,y,reset])input.disabled=false;}
    });use.className='picker-save';
@@ -597,11 +614,13 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    dialog.replaceChildren(head,bar,el('p','Position the frame over '+person.name+'. Drag on the photograph or adjust the sliders.'),layout,el('small',row.association||'Catalog association; verify the pictured individual before saving.'));update(false);
    layout.classList.add('with-people');
    const placeholder=el('aside','Loading person labels…','picker-people');layout.append(placeholder);
-   let panel=placeholder;
+   let panel=placeholder,refreshSequence=0;
    const refreshPeople=async request=>{
+    const sequence=++refreshSequence;
     const [result,digest]=await Promise.all([request,digestPromise]);
-    if(token!==activeToken||!dialog.open)return;
-    if(result.error){placeholder.textContent='Person labels unavailable. You can still crop this photo manually.';return;}
+    if(sequence!==refreshSequence||token!==activeToken||!dialog.open)return;
+    if(result.error){if(panel===placeholder)placeholder.textContent='Person labels unavailable. You can still crop this photo manually.';return;}
+    savedRegions=result.records;savedDigest=digest;renderSavedCrops();
     for(const old of stage.querySelectorAll('.picker-face-marker'))old.remove();
     const nextPanel=peoplePanel(person,result.records,digest,stage,region=>{
      const next=cropControlsForRegion(img.naturalWidth,img.naturalHeight,region,Number(zoom.max));

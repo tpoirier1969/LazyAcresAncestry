@@ -49,7 +49,12 @@ const saved=new Map([[I1,original],[I3,{...original,gedcom_id:I3}]]);
     if(p.endsWith('_profile_photo_index'))json=[...saved.values()];
     if(p.endsWith('_portrait_people')){
      assert.equal(editor,true);assert.equal(request().p_photo_id,id);
-     json=[{label:'First',gedcom_id:I1,certainty:'confirmed'},{label:'Second',gedcom_id:I2,certainty:'confirmed',region:{x:.72,y:.30,width:.12,height:.19,preview_sha256:sha}},{label:'Third',gedcom_id:I3,certainty:'tentative'},{label:'Name only',certainty:'tag'}];
+     json=[{label:'First',gedcom_id:I1,certainty:'confirmed'},{label:'Second',gedcom_id:I2,certainty:'confirmed',region:{x:.72,y:.30,width:.12,height:.19,preview_sha256:sha}},{label:'Third',gedcom_id:I3,certainty:'tentative',region:{x:.1,y:.1,width:.2,height:.2,preview_sha256:sha}},
+      {label:'Third confirmed',gedcom_id:I3,certainty:'confirmed',region:{x:.1,y:.1,width:.2,height:.2,preview_sha256:sha}},
+      {label:'Third second position',gedcom_id:I3,certainty:'tentative',region:{x:.2,y:.5,width:.2,height:.2,preview_sha256:sha}},
+      {label:'Stale hash',certainty:'confirmed',region:{x:.1,y:.1,width:.2,height:.2,preview_sha256:'0'.repeat(64)}},
+      {label:'Name only',certainty:'tag'},
+      ...annotationWrites.map(a=>({label:'First',gedcom_id:I1,certainty:'tentative',region:a.region}))];
     }
     if(p.endsWith('_set_profile_photo')){
      assert.equal(editor,true);
@@ -83,8 +88,10 @@ const saved=new Map([[I1,original],[I3,{...original,gedcom_id:I3}]]);
     const cropOther=dialog.getByRole('button',{name:/Crop portrait for /});
     await cropOther.first().waitFor();
     assert.equal(await cropOther.count(),2); // named tags without linked tree IDs cannot be saved
-    const savedStrip=dialog.getByRole('region',{name:'Saved portraits from this photo'});
-    assert.equal(await savedStrip.count(),0,'a crop from another photo is not listed');
+    const savedStrip=dialog.getByRole('region',{name:'Saved face crops from this photo'});
+    await savedStrip.getByRole('img').first().waitFor();
+    assert.equal(await savedStrip.getByRole('img').count(),3,'only distinct verified regions, including a second region for one person');
+    assert.equal(await savedStrip.getByRole('img',{name:/Profile portrait|Stale hash/}).count(),0,'no portrait from another photo or stale face region');
     await dialog.getByRole('button',{name:'Save identification only',exact:true}).click();
     await dialog.getByText(/Identification saved for review/).waitFor();
     assert.equal(await dialog.getByRole('button',{name:'Save identification only',exact:true}).isDisabled(),true);
@@ -98,11 +105,13 @@ const saved=new Map([[I1,original],[I3,{...original,gedcom_id:I3}]]);
     assert.equal(annotation.region.preview_sha256,sha);
     assert.equal(annotation.region.coordinate_space,'normalized-preview-v1');
     assert.equal(annotation.status,'proposed');
+    await savedStrip.getByRole('img',{name:/Tentative identification/}).nth(1).waitFor();
+    assert.equal(await savedStrip.getByRole('img').count(),4);
     tree.once('dialog',prompt=>prompt.accept());
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();
     await savedStrip.getByRole('img').first().waitFor();
-    assert.equal(await savedStrip.getByRole('img').count(),1);
+    assert.equal(await savedStrip.getByRole('img').count(),4,'identical profile and identification regions share a thumbnail');
     await cropOther.last().click();
     await dialog.getByText(/not linked to .* profile yet/).waitFor();
     await cropOther.first().click();
@@ -111,9 +120,9 @@ const saved=new Map([[I1,original],[I3,{...original,gedcom_id:I3}]]);
     assert.equal(await cropOther.count(),2);
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();
-    assert.equal(await savedStrip.getByRole('img').count(),2);
+    assert.equal(await savedStrip.getByRole('img',{name:/Profile portrait/}).count(),2);
     const secondLabel=await dialog.locator('.picker-people p').textContent();
-    const second=await savedStrip.getByRole('img',{name:secondLabel.replace('Profile subject: ','')+' — saved profile crop',exact:true}).evaluate(c=>{
+    const second=await savedStrip.getByRole('img',{name:secondLabel.replace('Profile subject: ','')+' — Profile portrait',exact:true}).evaluate(c=>{
       const [r,,b]=c.getContext('2d').getImageData(Math.floor(c.width/2),Math.floor(c.height/2),1,1).data;
       return b>r;
     });

@@ -204,6 +204,8 @@ const verifiedSchedules1910 = new Map([
   ['https://archive.org/download/13thcensus1910po662unit/page/n257.jpg', new Map([['I40538616472','12356238'],['I40538616347','197963277'],['I40538616468','197963278'],['I40538616435','197963279'],['I40538616395','197963280'],['I40538616428','197963282'],['I40538616440','197963283']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n258.jpg', new Map([['I40538616393','197963284'],['I40538616464','197963285'],['I40538616562','197963286'],['I40538616385','197963287'],['I40538616541','197963288'],['I40538616424','197963289'],['I350170826905','12356262'],['I350170826908','197963319'],['I350170826926','197963320'],['I350170826917','197963322']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n27.jpg', new Map([['I40538616850','12353036'],['I40538615782','197952303'],['I40538615826','197952304'],['I40538615837','197952305'],['I40538615776','197952306']])],
+  ['https://archive.org/download/13thcensus1910po662unit/page/n35.jpg', new Map([['I350048194056', '12353137'], ['I350048194135', '197952725'], ['I350048194202', '197952726'], ['I350048188020', '197952727']])],
+  ['https://archive.org/download/13thcensus1910po647unit/page/n934.jpg', new Map([['I40538616863','197255019'],['I79002718476','12086510'],['I79003192167','12086512']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n41.jpg', new Map([['I40538616840','12353256'],['I40538615819','197952999'],['I40538614995','197953000'],['I40538615828','197953001'],['I40538615798','197953002'],['I40538615814','197953003'],['I40538615805','197953004'],['I40538615836','197953005']])],
 ]);
 const foundVerifiedSchedules1910 = new Map([...verifiedSchedules1910.keys()].map(url => [url, new Set()]));
@@ -217,6 +219,11 @@ for (const [id, person] of effective.individuals) {
     assert.ok(!undated.some(record => record.url === row.url && /Ancestry record reference/.test(record.detail)));
     assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':7884')));
   }
+}
+for (const [id, apid] of [['I350065045884','197255021'],['I350065046022','197255022']]) {
+  const portageOther = savedRecordsForIndividual(effective.individuals.get(id), effective.sources);
+  assert.ok(portageOther.some(row => row.url.endsWith('/' + apid + ':7884')), id);
+  assert.ok(!portageOther.some(row => row.url.endsWith('/n934.jpg')), id);
 }
 for (const [url, expected] of verifiedSchedules1910) {
   assert.deepEqual([...foundVerifiedSchedules1910.get(url)].sort(), [...expected.keys()].sort(), url);

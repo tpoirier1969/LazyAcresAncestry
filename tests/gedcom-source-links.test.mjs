@@ -368,6 +368,7 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu1716unit/page/n302.jpg', new Map([['I79005193382','69467331'], ['I79005194417','69467332'], ['I79005194419','69467333']])],
   ['https://archive.org/download/14thcensusofpopu1721unit/page/n380.jpg', new Map([['I79007524870','53166157'], ['I79005193657','53166158'], ['I79007525425','53166160'], ['I79007525430','53166161'], ['I79007525432','53166163']])],
   ['https://archive.org/download/14thcensusofpopu2011unit/page/n323.jpg', new Map([['I350010613930','28223086'], ['I350016018587','28223088'], ['I350016018588','28223089'], ['I350016018590','28223090'], ['I350016018591','28223091']])],
   ['https://archive.org/download/14thcensusofpopu848unit/page/n544.jpg', new Map([['I40538615615','65617771'], ['I350198010876','65617772'], ['I350198011098','65617773'], ['I350198010946','65617774'], ['I350198011006','65617775'], ['I350198011043','65617776']])],
@@ -546,6 +547,29 @@ for (const [id, person] of effective.individuals) {
 for (const [url, expected] of verifiedAdditional1900) {
   assert.deepEqual([...matchedAdditional1900.get(url)].sort(), [...expected.keys()].sort(), url);
 }
+
+
+// Civil birth entries distinguish the two Kosola households without settling the conflicting Elvera edges.
+const archivedKosolaGraph = parseGedcomFamilies(raw);
+for (const [id, urls] of [
+  ['I352123196725', ["https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F845648022262D80C1AD6C2C61B932490CA1A7C471EBAC5C6139C8F18BD0317D39E522898C2", 'https://www.legacy.com/us/obituaries/rapidcity/name/hazel-jaukkuri-obituary?id=28453148']],
+  ['I352123196728', ["https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222F20FD0FF4504B91C345A93A550C2D1AB7A66E22DAA8D76FE217E2C885DF42E40", "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222F20FD0FF4504B91C9DD7C82C7252F6D3855E713C91F226C3558D4C53AB17AD45"]],
+  ['I79007435935', ['https://archive.sturgisgov.com/docs/Public/Genealogy%20Information/Obituary_Index_SturgisPublicLibrary.pdf#page=109']],
+]) {
+  const person = effective.individuals.get(id);
+  const records = savedRecordsForIndividual(person, effective.sources);
+  for (const url of urls) assert.ok(records.some(row => row.url === url), id + ' ' + url);
+  assert.ok(!records.some(row => urls.includes(row.url) && row.kind === 'linked-photo'));
+  assert.deepEqual(person.famc, archivedKosolaGraph.individuals.get(id).famc);
+  assert.deepEqual(person.fams, archivedKosolaGraph.individuals.get(id).fams);
+}
+const noreenKosola = effective.individuals.get('I352123196726');
+const noreenPhotoSource = 'https://www.kinkadefunerals.com/obituaries/noreen-richards';
+assert.ok(savedRecordsForIndividual(noreenKosola, effective.sources).some(row => row.kind === 'linked-photo' && row.url === noreenPhotoSource));
+assert.ok(!savedRecordsForIndividual(effective.individuals.get('I352123196725'), effective.sources).some(row => row.url === noreenPhotoSource));
+assert.deepEqual(noreenKosola.famc, archivedKosolaGraph.individuals.get(noreenKosola.id).famc);
+assert.ok(effective.individuals.has('I352123196729'));
+assert.ok(effective.individuals.has('I79006781077'));
 
 // Move the older sister's 1910 citation without merging either sibling.
 const olderAladalo = effective.individuals.get('I79007525425');

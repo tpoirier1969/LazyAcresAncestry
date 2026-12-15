@@ -98,7 +98,9 @@ for (const [candidate,expected] of [
 const fs = await import('node:fs');
 const {reconcileGedcom} = await import('../src/gedcom-reconciliation.js');
 const archiveName = fs.readdirSync(new URL('../', import.meta.url)).find(name => name.endsWith('.ged'));
-const effective = parseGedcomFamilies(reconcileGedcom(fs.readFileSync(new URL('../' + archiveName, import.meta.url), 'utf8')));
+const raw = fs.readFileSync(new URL('../' + archiveName, import.meta.url), 'utf8');
+const reconciled = reconcileGedcom(raw);
+const effective = parseGedcomFamilies(reconciled);
 const ish = 'https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/marquette-county/ed/52-19/m-t0627-01786-';
 for (const [id, frame] of [['I40538615171','00440'],['I40538615359','00444'],['I40538615480','00447']]) {
   const cited = savedRecordsForIndividual(effective.individuals.get(id), effective.sources);
@@ -186,6 +188,8 @@ assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
 // Exact 1910 originals replace only the verified household citations.
 const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po1483unit/page/n781.jpg', new Map([['I79005194994','26872066'], ['I79005194167','157476970'], ['I79005194999','157476971'], ['I79005194997','157476972'], ['I79005194998','157476973']])],
+  ['https://archive.org/download/13thcensus1910po1483unit/page/n768.jpg', new Map([['I79007524870','26871675'], ['I79005193657','157476295'], ['I79007525425','157476297'], ['I79007525430','157476298']])],
   ['https://archive.org/download/13thcensus1910po634unit/page/n285.jpg', new Map([['I40538615865','11849067'], ['I40538615803','196601781'], ['I350084096648','196601784'], ['I350084096930','196601785']])],
   ['https://archive.org/download/13thcensus1910po646unit/page/n975.jpg', new Map([['I350094864127','12071670'], ['I40538615536','197206385'], ['I40538616960','197206386'], ['I40538616961','197206387'], ['I40538616967','197206388']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n262.jpg', new Map([['I40538616105','197963521'],['I40538616106','197963523'],['I350114266116','197963517'],['I350114266160','12356307'],['I352051065918','197963522'],['I352051065920','197963518'],['I352051065922','197963519'],['I352051065923','197963520']])],
@@ -363,6 +367,7 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu1721unit/page/n380.jpg', new Map([['I79007524870','53166157'], ['I79005193657','53166158'], ['I79007525425','53166160'], ['I79007525430','53166161'], ['I79007525432','53166163']])],
   ['https://archive.org/download/14thcensusofpopu2011unit/page/n323.jpg', new Map([['I350010613930','28223086'], ['I350016018587','28223088'], ['I350016018588','28223089'], ['I350016018590','28223090'], ['I350016018591','28223091']])],
   ['https://archive.org/download/14thcensusofpopu848unit/page/n544.jpg', new Map([['I40538615615','65617771'], ['I350198010876','65617772'], ['I350198011098','65617773'], ['I350198010946','65617774'], ['I350198011006','65617775'], ['I350198011043','65617776']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n85.jpg', new Map([['I350008414399','17542109'], ['I350008414401','17542110']])],
@@ -538,3 +543,24 @@ for (const [id, person] of effective.individuals) {
 for (const [url, expected] of verifiedAdditional1900) {
   assert.deepEqual([...matchedAdditional1900.get(url)].sort(), [...expected.keys()].sort(), url);
 }
+
+// Move the older sister's 1910 citation without merging either sibling.
+const olderAladalo = effective.individuals.get('I79007525425');
+const youngerAladalo = effective.individuals.get('I79008109403');
+const originalHelenBlock = raw.match(/^0 @I79008109403@ INDI\r?\n[\s\S]*?(?=^0 )/m)?.[0] || '';
+const projectedHelenBlock = reconciled.match(/^0 @I79008109403@ INDI\r?\n[\s\S]*?(?=^0 )/m)?.[0] || '';
+assert.equal((originalHelenBlock.match(/157476297/g) || []).length, 5);
+assert.ok(projectedHelenBlock && !projectedHelenBlock.includes('157476297'));
+assert.ok(!/^2 DATE 1910\r?$/m.test(projectedHelenBlock));
+assert.ok(projectedHelenBlock.includes('26 may 1910'));
+for (const id of ['O833','O151','O245','F1420']) assert.ok(projectedHelenBlock.includes('@'+id+'@'), id);
+const originalAliceBlock = raw.match(/^0 @I79007525425@ INDI\r?\n[\s\S]*?(?=^0 )/m)?.[0] || '';
+const projectedAliceBlock = reconciled.match(/^0 @I79007525425@ INDI\r?\n[\s\S]*?(?=^0 )/m)?.[0] || '';
+assert.deepEqual(projectedAliceBlock.match(/^1 OBJE .+/gm), originalAliceBlock.match(/^1 OBJE .+/gm));
+const correctHelen = savedRecordsForIndividual(youngerAladalo, effective.sources);
+assert.ok(correctHelen.some(r => r.url === 'https://archive.org/download/14thcensusofpopu1721unit/page/n380.jpg' && !/Ancestry record reference/.test(r.detail)));
+assert.ok(!correctHelen.some(r => r.url?.includes('157476297') || r.url?.includes('page/n768.jpg')));
+assert.ok(savedRecordsForIndividual(olderAladalo, effective.sources).some(r => r.url === 'https://archive.org/download/13thcensus1910po1483unit/page/n768.jpg'));
+
+assert.ok(correctHelen.some(r => r.url === 'https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222560C7555F0F55D4036AE7D624E6183E9EBD285B1E47F350D1943FBD8F907BB6B' && r.kind === 'source'));
+assert.ok(savedRecordsForIndividual(olderAladalo, effective.sources).some(r => r.url === 'https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222CC689D6F7D43DB59E50CE4615C20C56676135501E8366A4F9201B19F01FABD63' && r.kind === 'source'));

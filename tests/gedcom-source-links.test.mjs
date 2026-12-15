@@ -514,3 +514,25 @@ for (const [url, people] of roll714Households) {
   const decedent = effective.individuals.get(people[0][0]);
   assert.ok(!savedRecordsForIndividual({...decedent, death: undefined}, effective.sources).some(row => row.url === url));
 }
+
+// These separately verified sheets preserve every original APID.
+const quincyAndKnox1900 = new Map([
+  ['https://archive.org/download/12thcensusofpopu715unit/page/n285.jpg', new Map([['I350163632709','53379308']])],
+  ['https://archive.org/download/12thcensusofpopu715unit/page/n286.jpg', new Map([['I350164093875','53379309'], ['I350164093887','53379310'], ['I350163632754','53379311'], ['I350164499723','53379312'], ['I350164093884','53379313']])],
+  ['https://archive.org/download/12thcensusofpopu1812unit/page/n839.jpg', new Map([['I40538616271','63995839'], ['I40538615863','63995840'], ['I350010613930','63995841'], ['I350010614270','63995842'], ['I350015963814','63995843']])],
+]);
+const matchedQuincyAndKnox1900 = new Map([...quincyAndKnox1900.keys()].map(url => [url, new Set()]));
+for (const [id, person] of effective.individuals) {
+  for (const row of savedRecordsForIndividual(person, effective.sources)) {
+    if (!matchedQuincyAndKnox1900.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = quincyAndKnox1900.get(row.url).get(id);
+    assert.ok(apid && person.death?.date && person.citations.some(c => c.apids.includes('1,7602::' + apid)), id);
+    matchedQuincyAndKnox1900.get(row.url).add(id);
+    const undated = savedRecordsForIndividual({ ...person, death: {} }, effective.sources);
+    assert.ok(!undated.some(record => record.url === row.url));
+    assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':7602')));
+  }
+}
+for (const [url, expected] of quincyAndKnox1900) {
+  assert.deepEqual([...matchedQuincyAndKnox1900.get(url)].sort(), [...expected.keys()].sort(), url);
+}

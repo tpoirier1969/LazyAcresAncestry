@@ -48,10 +48,18 @@ const profilePhotos = createProfilePhotoController(config, {onCountChange(person
   }
 },onDismissalsChange(){
   updateMissingPortraitButton();
+},canNavigateMissingPortraits(){
+  return archiveQueueSession?.valid() === true;
+},findNextMissingPortrait(person){
+  if(!portraitQueueReady)throw Error('The missing portrait list is still loading. Try again in a moment.');
+  return nextMissingPortrait(portraitPeople,p=>p.id===person.id||profilePhotos.isDismissed(p),person.id);
+},onNextMissingPortrait(person){
+  showMissingPortraitPerson(person);
 },onDismiss(person){
   advanceMissingPortrait(person.id);
 }});
 
+let archiveQueueSession = null;
 let missingPortraitButton = null;
 let dismissedPortraitButton = null;
 let lastMissingPortraitId = null;
@@ -242,9 +250,11 @@ function updateMissingPortraitButton() {
 }
 function advanceMissingPortrait(afterId=lastMissingPortraitId){
   const next=nextMissingPortrait(portraitPeople,profilePhotos.isDismissed,afterId);
-  if(!next)return;
-  lastMissingPortraitId=next.id;
-  selectPerson(next.id,{zoomToPerson:true});
+  if(next)showMissingPortraitPerson(next);
+}
+function showMissingPortraitPerson(person){
+  lastMissingPortraitId=person.id;
+  selectPerson(person.id,{zoomToPerson:true});
 }
 function setRailOpen(open, { restoreFocus = false } = {}) {
   open = compactRail.matches && open;
@@ -302,7 +312,10 @@ function wirePortraitQueue(archiveSession) {
 }
 
 function wireNavigation(archiveSession) {
-  if (archiveSession.activate()) wirePortraitQueue(archiveSession);
+  if (archiveSession.activate()) {
+    archiveQueueSession = archiveSession;
+    wirePortraitQueue(archiveSession);
+  }
   homePersonBtn.addEventListener('click', goHome);
   rail.addEventListener('click', event => {
     const button = event.target.closest('button[data-action]');

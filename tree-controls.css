@@ -327,3 +327,11 @@
   .tree-family-picker,.tree-family-picker[data-above="yes"] { left:8px; right:8px; top:auto; bottom:max(8px,env(safe-area-inset-bottom)); width:auto; max-height:46dvh; }
   .tree-family-picker-options label { min-height:44px; }
 }
+
+.profile-picker .picker-photo-column { min-width:0; }
+.profile-picker .picker-saved-crops { margin-top:.7rem; }
+.profile-picker .picker-saved-crops[hidden] { display:none; }
+.profile-picker .picker-saved-crops h3 { margin:0 0 .4rem; font-size:1rem; }
+.profile-picker .picker-saved-crop-grid { display:flex; flex-wrap:wrap; gap:.45rem .65rem; list-style:none; margin:0; padding:0; }
+.profile-picker .picker-saved-crop-grid li { width:78px; text-align:center; overflow-wrap:anywhere; }
+.profile-picker .picker-saved-crop-grid canvas { display:block; width:56px; height:70px; margin:0 auto .2rem; border:1px solid #a99373; background:#e7dece; }

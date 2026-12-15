@@ -67,8 +67,12 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     const cropOther=dialog.getByRole('button',{name:/Crop portrait for /});
     await cropOther.first().waitFor();
     assert.equal(await cropOther.count(),2); // named tags without linked tree IDs cannot be saved
+    const savedStrip=dialog.getByRole('region',{name:'Saved portraits from this photo'});
+    assert.equal(await savedStrip.count(),0,'a crop from another photo is not listed');
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();
+    await savedStrip.getByRole('img').first().waitFor();
+    assert.equal(await savedStrip.getByRole('img').count(),1);
     await cropOther.last().click();
     await dialog.getByText(/not linked to .* profile yet/).waitFor();
     await cropOther.first().click();
@@ -77,6 +81,13 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     assert.equal(await cropOther.count(),2);
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();
+    assert.equal(await savedStrip.getByRole('img').count(),2);
+    const secondLabel=await dialog.locator('.picker-people p').textContent();
+    const second=await savedStrip.getByRole('img',{name:secondLabel.replace('Profile subject: ','')+' — saved profile crop',exact:true}).evaluate(c=>{
+      const [r,,b]=c.getContext('2d').getImageData(Math.floor(c.width/2),Math.floor(c.height/2),1,1).data;
+      return b>r;
+    });
+    assert.equal(second,true,'the strip uses that person’s saved crop from the selected photo');
     assert.deepEqual(writes.map(r=>[r.p_gedcom_id,r.p_photo_id]),[[I1,id],[I2,id]]);
     assert.ok(writes[1].p_crop_x>.55,'verified face marker should seed second person independently');
     assert.equal(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth),true);

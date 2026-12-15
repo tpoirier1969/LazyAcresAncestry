@@ -417,6 +417,38 @@ const makiBirth = effective.individuals.get('I350114266160').birth;
 assert.equal(makiBirth.date,'28 Apr 1853');
 assert.ok(effective.individuals.get('I350114266160').citations.some(c=>c.sourceId==='S_LAA_KUORTANE_WILHELM_BIRTH_1853' && c.context==='birt'));
 const susannaMaki = effective.individuals.get('I350114266116');
+assert.equal(susannaMaki.birth.date, '11 JUL 1855');
+assert.equal(susannaMaki.birth.place, 'Seppälä, Kuortane, Finland');
+assert.equal(susannaMaki.rawLines.filter(line => line === '1 BIRT').length, 1);
+assert.ok(susannaMaki.rawLines.join('\n').includes('1 CHR\n2 DATE 15 JUL 1855'));
+assert.ok(susannaMaki.rawLines.some(line => line.includes('Maria Ulrika Eriksdotter Anttila') && line.includes('no father named')));
+for (const oldDate of ['4 July 1855', 'March 1855']) {
+  assert.ok(susannaMaki.rawLines.some(line => line.includes(oldDate)));
+}
+assert.equal(effective.families.get('F2965').husb, 'I352133967182');
+assert.ok(effective.families.get('F2965').children.includes(susannaMaki.id));
+const susannaMother = effective.individuals.get('I_LAA_MARIA_ULRIKA_ERIKSDOTTER_ANTTILA');
+const susannaBirthFamily = effective.families.get('F_LAA_MARIA_ULRIKA_ANTTILA_SUSANNA');
+assert.equal(susannaMother.name, 'Maria Ulrika Eriksdotter Anttila');
+assert.equal(susannaMother.birth.date, '1 APR 1834');
+assert.ok(susannaMother.rawLines.join('\n').includes('1 CHR\n2 DATE 2 APR 1834'));
+assert.ok(susannaMother.rawLines.join('\n').includes('2 TYPE Parish departure for Kuortane\n2 DATE 1849'));
+assert.ok(savedRecordsForIndividual(susannaMother, effective.sources).some(row => row.url.endsWith('/syntyneet_1821-1839_uk83/67.htm')));
+assert.ok(savedRecordsForIndividual(susannaMother, effective.sources).some(row => row.url.endsWith('/muuttaneet_1837-1862_uk84/45.htm')));
+assert.equal(susannaMother.death.date, '17 FEB 1867');
+assert.ok(susannaMother.rawLines.join('\n').includes('1 BURI\n2 DATE 24 FEB 1867'));
+assert.equal(susannaBirthFamily.wife, susannaMother.id);
+assert.ok(!susannaBirthFamily.husb);
+assert.deepEqual(susannaMaki.famc.map(f => [f.familyId,f.pedigree]), [[susannaBirthFamily.id,'birth'],['F2965','step']]);
+assert.deepEqual(effective.relationships.filter(r => r.to === susannaMaki.id && ['parent','alternate-parent'].includes(r.type)).map(r => [r.from,r.type,r.pedigree]).sort(), [
+  ['I352133967182','alternate-parent','step'], [susannaMother.id,'parent','birth']
+].sort());
+
+const williamSavedRecords = savedRecordsForIndividual(effective.individuals.get('I350114266160'), effective.sources);
+for (const fragment of ['13thcensus1910po662unit/page/n262.jpg', '14thcensusofpopu784unit/page/n582.jpg']) {
+  assert.equal(williamSavedRecords.filter(row => row.url.endsWith(fragment)).length, 1);
+}
+assert.ok(savedRecordsForIndividual(susannaMaki, effective.sources).some(row => row.url.endsWith('/syntyneet_1809-1855_uk331/309.htm')));
 assert.equal(susannaMaki.death.date,'1927');
 assert.ok(susannaMaki.rawLines.some(line=>line.includes('5 March 1956')));
 assert.ok(susannaMaki.citations.some(c=>c.sourceId==='S_LAA_ISHPEMING_CEMETERY_MAKI_14_59' && c.context==='deat'));

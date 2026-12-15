@@ -286,6 +286,11 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu784unit/page/n904.jpg', new Map([['I40538616824','40509676'],['I40538615173','40509677'],['I40538615171','40509678'],['I40538615174','40509679'],['I40538615169','40509680'],['I40538615168','40509681']])],
+  ['https://archive.org/download/14thcensusofpopu762unit/page/n635.jpg', new Map([['I350101100547','17567649'],['I350101092821','17567650'],['I350101100548','17567652'],['I350101100550','17567653'],['I350101100549','17567654']])],
+  ['https://archive.org/download/14thcensusofpopu784unit/page/n1126.jpg', new Map([['I79013119395','40520178'],['I79013118517','40520179'],['I79013119938','40520180'],['I79013119937','40520181']])],
+  ['https://archive.org/download/14thcensusofpopu769unit/page/n161.jpg', new Map([['I350094864127','74920951'],['I40538615536','74920952'],['I40538616961','74920953']])],
+  ['https://archive.org/download/14thcensusofpopu784unit/page/n474.jpg', new Map([['I350021532906','40489599'],['I350021532816','40489600'],['I40538615537','40489602']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n281.jpg', new Map([['I40538615608','40480723'],['I40538616789','40480724'],['I40538615614','40480725'],['I40538616976','40480726']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n282.jpg', new Map([['I40538616468','40480770'],['I40538616310','40480771'],['I40538616469','40480772'],['I40538616427','40480773'],['I40538616488','40480774']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n592.jpg', new Map([['I350132668941','40495182'],['I350132668942','40495183'],['I350132668440','40495184'],['I350132668435','40495186']])],

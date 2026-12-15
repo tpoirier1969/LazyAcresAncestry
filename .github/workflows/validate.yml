@@ -41,6 +41,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/protected-family-rls" --no-save --ignore-scripts @electric-sql/pglite@0.3.14
           export PGLITE_MODULE="$RUNNER_TEMP/protected-family-rls/node_modules/@electric-sql/pglite"
           node tests/private-family-rls.pg.cjs
+          node tests/genealogy-curations-rls.pg.cjs
           node tests/private-photos-rls.pg.cjs
           node tests/private-photo-upload-rls.pg.cjs
           node tests/manual-badges-rls.pg.mjs

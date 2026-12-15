@@ -186,6 +186,7 @@ assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
 // Exact 1910 originals replace only the verified household citations.
 const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po634unit/page/n285.jpg', new Map([['I40538615865','11849067'], ['I40538615803','196601781'], ['I350084096648','196601784'], ['I350084096930','196601785']])],
   ['https://archive.org/download/13thcensus1910po646unit/page/n975.jpg', new Map([['I350094864127','12071670'], ['I40538615536','197206385'], ['I40538616960','197206386'], ['I40538616961','197206387'], ['I40538616967','197206388']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n262.jpg', new Map([['I40538616105','197963521'],['I40538616106','197963523'],['I350114266116','197963517'],['I350114266160','12356307'],['I352051065918','197963522'],['I352051065920','197963518'],['I352051065922','197963519'],['I352051065923','197963520']])],
   ['https://archive.org/download/13thcensus1910po1485unit/page/n42.jpg', new Map([['I40538615983','26887866'],['I40538615579','157484230'],['I40538616738','157484231'],['I40538616018','157484232'],['I40538615985','157484233'],['I40538615984','157484234']])],
@@ -362,6 +363,7 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu848unit/page/n544.jpg', new Map([['I40538615615','65617771'], ['I350198010876','65617772'], ['I350198011098','65617773'], ['I350198010946','65617774'], ['I350198011006','65617775'], ['I350198011043','65617776']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n85.jpg', new Map([['I350008414399','17542109'], ['I350008414401','17542110']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n86.jpg', new Map([['I350008256531','17542112'], ['I350172985873','17542113'], ['I350172986049','17542114'], ['I350172985875','17542115'], ['I350172985877','17542116'], ['I350172985872','17542118']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n582.jpg', new Map([['I40538616106','40494804'],['I350114266116','40494801'],['I350114266160','40494800'],['I352051065920','40494802'],['I352051065922','40494803']])],

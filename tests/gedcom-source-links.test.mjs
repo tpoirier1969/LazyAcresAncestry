@@ -476,3 +476,36 @@ assert.ok(susannaMaki.citations.some(c=>c.sourceId==='S_LAA_ISHPEMING_CEMETERY_M
 for (const id of ['I350114266160','I350114266116']) {
   assert.ok(savedRecordsForIndividual(effective.individuals.get(id),effective.sources).some(row=>row.url.endsWith('/vihityt_1856-1884_uk331/33.htm')));
 }
+
+// Chocolay ED 105 sheet 1A exists twice (standard and supplemental).
+// The exact archived person citation, not the sheet number alone, selects the supplemental scan.
+const mongooseSchedule = 'https://archive.org/details/12thcensusofpopu728unit/page/n439/mode/1up';
+const mongooseRecords = new Map([["I350101094191", "25119616"], ["I350101094282", "25119617"], ["I350101094757", "25119620"], ["I350101094759", "25119619"], ["I350101094762", "25119623"], ["I350101094765", "25119625"], ["I350101094767", "25119626"], ["I350101094769", "25119624"]]);
+const mongooseProjected = [];
+for (const person of effective.individuals.values()) {
+  for (const citation of person.citations) {
+    if ((citation.urls || []).includes(mongooseSchedule)) {
+      mongooseProjected.push(person.id);
+      assert.ok(person.death?.date, person.id);
+      assert.equal(citation.context, 'resi', person.id);
+      assert.ok(citation.apids.includes('1,7602::' + mongooseRecords.get(person.id)), person.id);
+      assert.ok(citation.page.endsWith('Enumeration District: 0105; FHL microfilm: 1240728'));
+      assert.equal(savedRecordsForIndividual(person, effective.sources).filter(x => x.url === mongooseSchedule).length, 1, person.id);
+    }
+  }
+}
+assert.deepEqual(mongooseProjected.sort(), [...mongooseRecords.keys()].sort());
+assert.ok(!savedRecordsForIndividual({id:'unrelated',death:{date:'1961'},citations:[{sourceId:'S_435255807',page:'Year: 1900; Census Place: Chocolay, Marquette, Michigan; Roll: 728; Page: 1A; Enumeration District: 0105; FHL microfilm: 1240728',apids:['1,7602::99999']}]},effective.sources).some(x=>x.url===mongooseSchedule));
+
+const roll714Households = [["https://archive.org/download/12thcensusofpopu714unit/page/n693.jpg", [["I40538615375", "75841359"], ["I40538615394", "75841356"], ["I40538615398", "75841358"], ["I40538615416", "75841357"], ["I40538615419", "75841354"], ["I40538615453", "75841355"]]], ["https://archive.org/download/12thcensusofpopu714unit/page/n281.jpg", [["I40538615536", "75821333"], ["I40538616960", "75821334"], ["I40538616961", "75821335"], ["I40538616967", "75821336"], ["I350094864127", "75821332"]]]];
+for (const [url, people] of roll714Households) {
+  for (const [id, apid] of people) {
+    const person = effective.individuals.get(id);
+    assert.ok(person.death?.date);
+    const record = savedRecordsForIndividual(person, effective.sources).find(row => row.url === url);
+    assert.ok(record, id);
+    assert.ok(person.citations.some(c => c.apids.includes('1,7602::' + apid)), id);
+  }
+  const decedent = effective.individuals.get(people[0][0]);
+  assert.ok(!savedRecordsForIndividual({...decedent, death: undefined}, effective.sources).some(row => row.url === url));
+}

@@ -105,3 +105,15 @@ for (const id of ['I201','I301','I401','I501','I_LAA_PRIVATE_MISSING','I9999']) 
 }
 migrate.save({...legacy,camera:fixture.camera});
 assert.equal(JSON.parse(migrationData.get(key)).viewTargetId,'I9999','save rejects retired IDs');
+
+// New family choices round-trip alongside legacy state; protected IDs must
+// never replace the existing public snapshot, even when a choice is dormant.
+const newFamilyView = {...fixture,familyChoices:[['father',['household'],true],['mother',[],false]]};
+store.save(newFamilyView);
+assert.deepEqual(store.load().familyChoices,newFamilyView.familyChoices);
+const familyBytes=data.get(key);
+store.save({...fixture,familyChoices:[['father',['PRIVATE_FAMILY'],true]]});
+store.save({...fixture,familyChoices:[['PRIVATE_PERSON',[],true]]});
+assert.equal(data.get(key),familyBytes);
+const shrunk=browserTreeViewStore(host,people,new Set()).load();
+assert.deepEqual(shrunk.familyChoices,[['mother',[],false]]);

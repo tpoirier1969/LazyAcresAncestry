@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import { loadFamily } from '../src/data.js';
+import { familyDisplayIndex } from '../src/family-display.js';
 import { GlobeScene } from '../src/scene.js';
 import { branchControlClearance, branchControlHit } from '../src/tree-view.js';
 
@@ -51,8 +52,10 @@ for (const id of parentSet) s.toggleSiblingBranch(id);
 const auntsAndUncles = new Set([...parentSet].flatMap(siblings));
 const cousins = new Set(relationships.filter(r=>r.type === 'parent' && auntsAndUncles.has(r.from) && r.to!==home).map(r=>r.to));
 assert(cousins.size > 0);
-const choices = s.branchFamilies.filter(c=>c.action==='expand' && c.visibleParentIds.some(id=>auntsAndUncles.has(id)));
-for (const c of choices) s.toggleFamilyBranch(c.familyId,'expand');
+for (const id of auntsAndUncles) {
+  const household=s.householdDisplay(id);
+  if (household && s.visibleIds.has(id)) s.setHouseholdDisplay(id,household.spouses.map(p=>p.id),true);
+}
 assert([...cousins].every(id=>s.visibleIds.has(id)), 'each recorded first cousin is reachable from the home view');
 
 const compact = (id,x,y) => ({id,x,y,r:12,z:1,small:false,
@@ -74,11 +77,13 @@ try {
     ancestorButtonLayer:{appendChild:button=>buttons.push(button)}, ancestorButtons:new Map(),siblingButtons:new Map(),
     hitAreas:[a,b],parentBranchFamilies:[],siblingBranchFamilies:[{personId:roy,name:'Roy'},{personId:clara,name:'Clara'}],
     branchFamilies:[{familyId:'pair',action:'expand',visibleParentIds:[roy,clara],parentIds:[roy,clara]}],
-    branchControlAreas:[],relationshipPlan:{spousePairs:[[roy,clara]]},fullPeople:[{id:roy,name:'Roy'},{id:clara,name:'Clara'}],
+    familyButtons:new Map(),households:familyDisplayIndex([{id:roy},{id:clara}],[{type:'spouse',from:roy,to:clara,familyId:'pair'}]),
+    familyNames:new Map([[roy,'Roy'],[clara,'Clara']]),branchControlAreas:[],relationshipPlan:{spousePairs:[[roy,clara]]},fullPeople:[{id:roy,name:'Roy'},{id:clara,name:'Clara'}],
   });
   chart.drawBranchControls();
   assert.deepEqual(new Set(buttons.map(button=>button.dataset.personId)),new Set([roy,clara]));
-  assert.equal(chart.branchControlAreas[0]?.familyId,'pair','compact household also draws its child control');
+  assert.equal(chart.familyButtons.size,2,'compact household has one Family control per partner');
+  assert.equal(chart.branchControlAreas.length,0,'no separate child or spouse arrow');
 } finally { globalThis.document = originalDocument; }
 
 console.log(`Verified compact sibling/child controls; 14 Roy siblings, 5 Clara siblings, and ${cousins.size} recorded first cousins reachable.`);

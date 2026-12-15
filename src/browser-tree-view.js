@@ -82,6 +82,24 @@ export function browserTreeViewStore(host, peopleIds, familyIds, retiredPerson =
         if (strict) return null;
       } else choices.set(pair[0], pair[1]);
     }
+    // Optional in schema 1: old saved views remain readable without a reset.
+    if (value.familyChoices !== undefined) {
+      if (!Array.isArray(value.familyChoices) || value.familyChoices.length > MAX_IDS) return null;
+      const familyChoices = new Map();
+      for (const row of value.familyChoices) {
+        if (!Array.isArray(row) || !seen(row[0],peopleIds) || typeof row[2] !== 'boolean') {
+          if (strict) return null;
+          continue;
+        }
+        const selected = list(row[1],familyIds);
+        if (!selected || (!strict && selected.length !== new Set(row[1]).size)) {
+          if (strict) return null;
+          continue;
+        }
+        familyChoices.set(row[0],[row[0],selected,row[2]]);
+      }
+      result.familyChoices = [...familyChoices.values()];
+    }
     result.siblingChoices = [...choices];
     return result;
   };

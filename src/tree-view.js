@@ -487,9 +487,10 @@ export function siblingBranchView(candidateIds, ancestryVisible, choices, closed
   const known = new Set(people.map(person => person.id));
   const names = new Map(people.map(person => [person.id, person.name]));
   const { parents, children } = parentChildMaps(known, relationships);
+  const siblingFacts = options.siblingRelationships ? parentChildMaps(known, options.siblingRelationships) : {parents, children};
   const spouses = spouseNeighbors(known, relationships);
   const visible = new Set(), direct = new Set();
-  const siblingsOf = id => [...new Set([...(parents.get(id) || [])].flatMap(parent => [...children.get(parent)]))]
+  const siblingsOf = id => [...new Set([...(siblingFacts.parents.get(id) || [])].flatMap(parent => [...siblingFacts.children.get(parent)]))]
     .filter(relative => relative !== id);
   const addHousehold = (id, allowed = null) => {
     if (!known.has(id) || (allowed && !allowed.has(id))) return;
@@ -596,7 +597,7 @@ export function collapseSiblingChoices(choices, personId, shownIds, people, rela
 // not an invented parent or spouse. Retain only the component of the target
 // that can actually be drawn, leaving expansion choices intact for reopening.
 export function connectedBranchView(visibleIds, relationships, closedIds, targetId,
-    hiddenOrigin = link => closedAncestorLink(link, closedIds)) {
+    hiddenOrigin = link => closedAncestorLink(link, closedIds), siblingRelationships = relationships) {
   const ids=new Set(visibleIds);
   if(!ids.has(targetId)) return {visible:ids,lateralLinks:[]};
   const leader=new Map([...ids].map(id=>[id,id]));
@@ -612,13 +613,15 @@ export function connectedBranchView(visibleIds, relationships, closedIds, target
     leader.set(y,x);return true;
   };
   const childrenByParent=new Map();
-  for(const link of relationships){
-    if(link.type==='parent'&&ids.has(link.to)){
+  for(const link of siblingRelationships) {
+    if(link.type==='parent'&&ids.has(link.to)) {
       if(!childrenByParent.has(link.from))childrenByParent.set(link.from,new Set());
       childrenByParent.get(link.from).add(link.to);
     }
+  }
+  for(const link of relationships) {
     if(ids.has(link.from)&&ids.has(link.to)
-      &&(link.type==='parent'||link.type==='spouse')&&!hiddenOrigin(link)){
+      &&(link.type==='parent'||link.type==='spouse')&&!hiddenOrigin(link)) {
       join(link.from,link.to);
     }
   }

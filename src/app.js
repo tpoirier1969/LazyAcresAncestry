@@ -1,3 +1,4 @@
+import { familyDisplayIndex } from './family-display.js';
 import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
 import { loadFamily } from './data.js';
@@ -14,7 +15,6 @@ import { findSurnameLine } from './surname-line.js';
 import { GlobeScene } from './scene.js';
 import { browserTreeViewStore, normalizeTreePersonId, resolveTreePersonLink } from './browser-tree-view.js';
 import { approvedMerges } from './gedcom-reconciliation.js';
-import { familyExpansionGroups } from './tree-view.js';
 import { createProfilePhotoController, missingPortraitQueue, nextMissingPortrait, validPortraitPhotoId } from './profile-photos.js';
 import { buildPlaceIndex, countPlacesByPerson } from './places.js';
 
@@ -34,6 +34,7 @@ let linePrevious = null;
 const compactRail = window.matchMedia('(max-width: 860px)');
 const placesWorkspace = document.getElementById('placesWorkspace');
 const scene = new GlobeScene(canvas, selectPerson);
+scene.onOpenFamily = openFamilyPicker;
 const NOTE_AUTHOR_KEY = 'lazy_acres_ancestry_note_author';
 const profilePhotos = createProfilePhotoController(config, {onCountChange(person,count) {
   scene.requestDraw();
@@ -134,7 +135,7 @@ async function boot() {
   const params = new URLSearchParams(location.search);
   const requestedPerson = params.get('person');
   const publicIds = new Set(publicFamily.people.filter(person => !person.privateRelative).map(person => person.id));
-  const publicFamilyIds = new Set(familyExpansionGroups(publicIds, publicFamily.relationships).keys());
+  const publicFamilyIds = new Set(familyDisplayIndex(publicFamily.people.filter(p=>publicIds.has(p.id)), publicFamily.relationships).families.keys());
   const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds,
     retiredId => resolveTreePersonLink(retiredId, publicFamily.people, publicIds, approvedMerges)?.id);
   const savedView = params.has('person') ? null : viewStore.load();
@@ -416,39 +417,110 @@ function visibleMapFocusPoint() {
 
 // A crowded or far-zoomed chart may not have room for a tappable arrow.
 // Offer the very same branch actions from the selected person's details.
+let familyPicker;
+let familyPickerTrigger;
+
+function openFamilyPicker(id, trigger) {
+  const view = scene.householdDisplay(id);
+  const person = byId.get(id);
+  if (!view || !person) return;
+  if (!familyPicker) {
+    familyPicker = document.createElement('div');
+    familyPicker.id = 'treeFamilyPicker';
+    familyPicker.className = 'tree-family-picker';
+    familyPicker.setAttribute('popover','auto');
+    familyPicker.setAttribute('role','group');
+    document.body.append(familyPicker);
+    familyPicker.addEventListener('toggle', event => {
+      if (event.newState !== 'closed') return;
+      familyPickerTrigger?.setAttribute('aria-expanded','false');
+      familyPickerTrigger = null;
+    });
+  }
+  if (familyPicker.matches(':popover-open')) {
+    if (familyPickerTrigger === trigger) { familyPicker.hidePopover(); return; }
+    familyPickerTrigger?.setAttribute('aria-expanded','false');
+  }
+  familyPickerTrigger = trigger;
+  trigger.setAttribute('aria-expanded','true');
+  const caption = document.createElement('strong');
+  caption.id = 'treeFamilyPickerTitle';
+  caption.textContent = 'Family of '+person.name;
+  familyPicker.setAttribute('aria-labelledby',caption.id);
+  const done = document.createElement('button');
+  done.type = 'button';
+  done.className = 'tree-family-picker-done';
+  done.textContent = 'Done';
+  done.addEventListener('click',()=>{
+    familyPicker.hidePopover();
+    if (trigger.isConnected) trigger.focus({preventScroll:true});
+  });
+  const title = document.createElement('div');
+  title.className = 'tree-family-picker-title';
+  title.append(caption,done);
+  const body = document.createElement('div');
+  body.className = 'tree-family-picker-options';
+  const choices = [];
+  const checkbox = (text,checked,description='') => {
+    const row = document.createElement('label');
+    const input = document.createElement('input');
+    input.type = 'checkbox';
+    input.checked = checked;
+    const content = document.createElement('span');
+    content.textContent = text;
+    if (description) {
+      const extra=document.createElement('small');
+      extra.textContent=description;
+      content.append(extra);
+    }
+    row.append(input,content);
+    body.append(row);
+    return input;
+  };
+  for (const {id:partnerId,checked} of view.spouses) {
+    const partner = byId.get(partnerId);
+    if (!partner) continue;
+    const years = [partner.birth?.date,partner.death?.date].map(dt=>String(dt || '').match(/\b\d{4}\b/)?.[0]).filter(Boolean);
+    const input = checkbox(partner.name,checked,years.join('–'));
+    choices.push({input,id:partnerId});
+  }
+  const all = view.hasChildren ? checkbox('Display All Children',view.allChildren) : null;
+  body.addEventListener('change',()=>scene.setHouseholdDisplay(id,
+    choices.filter(c=>c.input.checked).map(c=>c.id),Boolean(all?.checked)));
+  familyPicker.replaceChildren(title,body);
+  const rect=trigger.getBoundingClientRect();
+  familyPicker.style.setProperty('--family-picker-x',Math.max(8,Math.min(window.innerWidth-318,rect.left))+'px');
+  const placeAbove=rect.bottom+255>window.innerHeight && rect.top>window.innerHeight/2;
+  familyPicker.dataset.above = placeAbove ? 'yes' : 'no';
+  familyPicker.style.setProperty('--family-picker-y',(placeAbove ? window.innerHeight-rect.top+7 : rect.bottom+7)+'px');
+  if (!familyPicker.matches(':popover-open')) familyPicker.showPopover();
+  (choices[0]?.input || all || done).focus({preventScroll:true});
+}
+
 function syncPersonBranchControls() {
   const menu = details.querySelector('[data-person-branches]');
+  const familyButton = details.querySelector('[data-open-person-family]');
   if (!menu || !details.classList.contains('open') || menu.dataset.personBranches !== selectedPerson?.id) return;
   const id = selectedPerson.id;
+  if (familyButton) {
+    familyButton.hidden = !scene.households?.byParent.has(id) || Boolean(scene.relationshipPath);
+    if (!familyButton.onclick) familyButton.onclick = () => openFamilyPicker(id,familyButton);
+  }
   const sibling = scene.siblingBranchFamilies.find(control => control.personId === id);
-  const children = scene.branchFamilies.filter(control => control.visibleParentIds.includes(id));
-  const key = JSON.stringify([sibling?.expanded ?? null, sibling?.actionableIds?.length ?? 0,
-    children.map(control => [control.familyId, control.action, control.childIds.length])]);
+  const key = JSON.stringify([sibling?.expanded ?? null,sibling?.actionableIds?.length ?? 0]);
   if (menu.dataset.state === key) return;
   menu.dataset.state = key;
-  menu.hidden = !sibling && !children.length;
+  menu.hidden = !sibling;
   const list = menu.querySelector('.panel-actions');
-  const focused = list.contains(document.activeElement) ? document.activeElement.dataset.branchKey : null;
-  const buttons = [];
-  const add = (key,label,action,expanded) => {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.dataset.branchKey = key;
-    button.textContent = label;
-    button.setAttribute('aria-expanded', String(expanded));
-    button.addEventListener('click', action);
-    buttons.push(button);
-  };
-  if (sibling) add('siblings', sibling.expanded ? 'Hide siblings' : 'Show siblings',
-    () => scene.toggleSiblingBranch(id), sibling.expanded);
-  for (const control of children) {
-    const expanded = control.action === 'collapse';
-    const partner = control.parentIds.filter(parentId => parentId !== id).map(parentId => byId.get(parentId)?.name).filter(Boolean).join(' and ');
-    add(control.familyId, `${expanded ? 'Hide' : 'Show'} children${children.length > 1 && partner ? ' with ' + partner : ''}`,
-      () => scene.toggleFamilyBranch(control.familyId,control.action), expanded);
-  }
-  list.replaceChildren(...buttons);
-  if (focused) buttons.find(button => button.dataset.branchKey === focused)?.focus({ preventScroll: true });
+  const focused = list.contains(document.activeElement);
+  if (!sibling) { list.replaceChildren(); return; }
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = sibling.expanded ? 'Hide siblings' : 'Show siblings';
+  button.setAttribute('aria-expanded',String(sibling.expanded));
+  button.addEventListener('click',()=>scene.toggleSiblingBranch(id));
+  list.replaceChildren(button);
+  if (focused) button.focus({preventScroll:true});
 }
 
 function showPerson(person) {
@@ -470,8 +542,9 @@ function showPerson(person) {
       ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
+      <button type="button" data-open-person-family aria-controls="treeFamilyPicker" aria-expanded="false" hidden>Family</button>
     </div>
-    <details data-person-branches="${escapeHtml(person.id)}" hidden><summary>Family branches</summary><div class="panel-actions"></div></details>
+    <details data-person-branches="${escapeHtml(person.id)}" hidden><summary>Siblings</summary><div class="panel-actions"></div></details>
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>
       <div><dt>Died</dt><dd>${person.death?.date ? `${escapeHtml(person.death.date)}<br>${escapeHtml(person.death?.place || '')}` : 'No death recorded'}</dd></div>

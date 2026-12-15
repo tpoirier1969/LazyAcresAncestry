@@ -71,12 +71,12 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
 
       const toggle = async (id, open) => {
         const escaped = id.replaceAll('"', '\\"');
-        const button = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${escaped}"]`);
+        const button = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow):not(.tree-family-button)[data-person-id="${escaped}"]`);
         if (!await button.isVisible()) await bringIntoView(id);
         await button.waitFor({ state: 'visible' });
         const before = await read(id);
         // The phone HUD can cover cards if they were visible near the top.
-        const arrowTappable = await page.evaluate(([x,y]) => document.elementFromPoint(x,y)?.matches('.tree-ancestor-arrow:not(.tree-sibling-arrow)'), before.arrow);
+        const arrowTappable = await page.evaluate(([x,y]) => document.elementFromPoint(x,y)?.matches('.tree-ancestor-arrow:not(.tree-sibling-arrow):not(.tree-family-button)'), before.arrow);
         const previous = arrowTappable ? before : (await bringIntoView(id), await read(id));
         assert(previous.hit && previous.arrow);
         if (width < 500) await button.tap(); else await button.click();
@@ -121,7 +121,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
           scene.focusedId = scene.homeId;
         }, choices.grandparents[0]);
         await page.waitForFunction(() => !window.testScene.focusFrame);
-        const arrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${choices.grandparents[0]}"]`);
+        const arrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow):not(.tree-family-button)[data-person-id="${choices.grandparents[0]}"]`);
         await arrow.waitFor({state:'visible'});
         const nearOverlay = await arrow.evaluate(button => {
           const r = button.getBoundingClientRect();
@@ -170,7 +170,7 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
         return { rows, siblings };
       }, person);
       const clickBranch = async (id, sibling = false) => {
-        const selector = sibling ? '.tree-sibling-arrow' : '.tree-ancestor-arrow:not(.tree-sibling-arrow)';
+        const selector = sibling ? '.tree-sibling-arrow' : '.tree-ancestor-arrow:not(.tree-sibling-arrow):not(.tree-family-button)';
         const button = page.locator(`${selector}[data-person-id="${id}"]`);
         assert(await page.evaluate(id => window.testScene.visibleIds.has(id), id), 'the branch arrow belongs to a visible person');
         await bringIntoView(id);
@@ -207,18 +207,15 @@ assert(['127.0.0.1', 'localhost', '[::1]'].includes(entry.hostname), 'Use a loca
       const fixed = {mary:'I352464229895',peter:'I352503221680',agnes:'I352464367530',
         mike:'I352503221679',simon:'I352464367529'};
       await bringIntoView(fixed.agnes);
-      await page.waitForFunction(() => window.testScene.branchControlAreas.some(a =>
-        a.familyId==='F2517' && a.action==='expand'));
-      const descendant = await page.evaluate(() => {
-        const s = window.testScene;
-        const hit = s.branchControlAreas.find(a => a.familyId==='F2517' && a.action==='expand');
-        const rect = s.canvas.getBoundingClientRect();
-        return [rect.left+hit.x, rect.top+hit.y];
-      });
-      if (width < 500) await page.touchscreen.tap(...descendant); else await page.mouse.click(...descendant);
-      await page.waitForFunction(() => window.testScene.expandedFamilyIds.has('F2517'));
+      const familyButton=page.locator(`.tree-family-button[data-person-id="${fixed.agnes}"]`);
+      await familyButton.click();
+      const household=page.locator('#treeFamilyPicker');
+      const mikeName=await page.evaluate(id=>window.testScene.fullPeople.find(p=>p.id===id).name,fixed.mike);
+      await household.getByRole('checkbox',{name:new RegExp(mikeName.split(' ')[0])}).setChecked(true);
+      await household.getByRole('button',{name:'Done'}).click();
+      await page.waitForFunction(id=>window.testScene.familyChoices.get(id)?.familyIds.has('F2517'),fixed.agnes);
       await bringIntoView(fixed.peter);
-      const peterArrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow)[data-person-id="${fixed.peter}"]`);
+      const peterArrow = page.locator(`.tree-ancestor-arrow:not(.tree-sibling-arrow):not(.tree-family-button)[data-person-id="${fixed.peter}"]`);
       assert.equal(await peterArrow.getAttribute('aria-expanded'), 'true');
       if (width < 500) await peterArrow.tap(); else await peterArrow.click();
       assert.equal(await peterArrow.getAttribute('aria-expanded'), 'false');

@@ -303,3 +303,27 @@
   .manual-badge-layout { grid-template-columns: minmax(0, 1fr); gap: .65rem; }
   .manual-badge-preview canvas { max-height: 8.5rem; }
 }
+
+/* One household disclosure per person. The details panel is the fallback
+   when the canvas has no collision-free control slot. */
+.tree-family-button::before { border-color:#554223; background:#f6e5bd; }
+.tree-family-button::after { content:none; }
+.tree-family-button { font:700 calc(1.45 * var(--tree-arrow-radius)) / 1 system-ui,sans-serif; }
+.tree-family-button::before { z-index:-1; position:absolute; inset:0; margin:auto; }
+.tree-family-picker {
+  position:fixed; margin:0; left:var(--family-picker-x,8px); top:var(--family-picker-y,52px);
+  right:auto; bottom:auto; box-sizing:border-box; width:min(310px,calc(100vw - 16px));
+  max-height:min(390px,55dvh); overflow:auto; padding:12px; color:#342616;
+  background:#f7ead0; border:1px solid #81613b; border-radius:9px; box-shadow:0 8px 28px #301e2250;
+}
+.tree-family-picker[data-above="yes"] { top:auto; bottom:var(--family-picker-y); }
+.tree-family-picker-title { display:flex; justify-content:space-between; align-items:center; gap:12px; }
+.tree-family-picker-done { font:inherit; color:#492a1a; padding:6px 10px; border:1px solid #ab8959; border-radius:5px; background:#fff4dc; cursor:pointer; }
+.tree-family-picker-options { display:grid; gap:2px; margin-top:7px; }
+.tree-family-picker-options label { display:flex; align-items:center; gap:10px; min-height:38px; padding:2px 6px; cursor:pointer; }
+.tree-family-picker-options input { width:17px; height:17px; accent-color:#77482b; flex:none; }
+.tree-family-picker-options small { display:block; font-size:.8em; color:#684f2d; }
+@media(max-width:570px) {
+  .tree-family-picker,.tree-family-picker[data-above="yes"] { left:8px; right:8px; top:auto; bottom:max(8px,env(safe-area-inset-bottom)); width:auto; max-height:46dvh; }
+  .tree-family-picker-options label { min-height:44px; }
+}

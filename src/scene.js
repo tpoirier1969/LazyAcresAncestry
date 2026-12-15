@@ -1,3 +1,4 @@
+import { familyDisplayIndex, familyPartnerOptions, projectFamilyDisplay } from './family-display.js';
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
@@ -10,7 +11,6 @@ import {
   branchControlRadius,
   branchControlHit,
   branchControlClearance,
-  descendantControlPosition,
   descendantFamilyIds,
   lineageWindowIds,
   parentBranchControls,
@@ -92,6 +92,8 @@ export class GlobeScene extends CoreGlobeScene {
     this.visibleIds = new Set();
     this.baseVisibleIds = new Set();
     this.expandedFamilyIds = new Set();
+    this.familyChoices = new Map();
+    this.familyButtons = new Map();
     this.revealedParentIds = new Set();
     this.openedAncestorIds = new Set();
     this.closedAncestorIds = new Set();
@@ -119,6 +121,9 @@ export class GlobeScene extends CoreGlobeScene {
   setFamily(people, relationships = [], initialPersonId = null, savedView = null) {
     this.fullPeople = people;
     this.fullRelationships = relationships;
+    this.households = familyDisplayIndex(people, relationships);
+    this.familyNames = new Map(people.map(p=>[p.id,p.name]));
+    this.familyChoices = new Map();
     this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
     this.viewTargetId = initialPersonId && people.some(person => person.id === initialPersonId) ? initialPersonId : this.homeId;
     this.expandedFamilyIds.clear();
@@ -137,6 +142,10 @@ export class GlobeScene extends CoreGlobeScene {
     );
     if (savedView) {
       this.expandedFamilyIds = new Set(savedView.expandedFamilyIds);
+      for (const [personId, familyIds, allChildren] of savedView.familyChoices || []) {
+        const allowed = this.households.byParent.get(personId);
+        if (allowed) this.familyChoices.set(personId,{familyIds:new Set(familyIds.filter(id=>allowed.some(f=>f.id===id))),allChildren});
+      }
       this.revealedParentIds = new Set(savedView.revealedParentIds);
       this.openedAncestorIds = new Set(savedView.openedAncestorIds);
       this.closedAncestorIds = new Set(savedView.closedAncestorIds);
@@ -169,6 +178,7 @@ export class GlobeScene extends CoreGlobeScene {
       viewTargetId: this.viewTargetId,
       focusedId: this.focusedId,
       expandedFamilyIds: [...this.expandedFamilyIds],
+      familyChoices: [...this.familyChoices].map(([id,c]) => [id,[...c.familyIds],c.allChildren]),
       revealedParentIds: [...this.revealedParentIds],
       openedAncestorIds: [...this.openedAncestorIds],
       closedAncestorIds: [...this.closedAncestorIds],
@@ -675,6 +685,7 @@ export class GlobeScene extends CoreGlobeScene {
     else {
       this.syncAncestorButtons(new Map());
       this.syncSiblingButtons(new Map());
+      this.syncFamilyButtons(new Map());
     }
     if (moving) return;
     const count = this.hitAreas.length;
@@ -684,7 +695,6 @@ export class GlobeScene extends CoreGlobeScene {
   }
 
   drawBranchControls() {
-    const ctx = this.ctx;
     const hitsById = new Map(this.hitAreas.map(branchControlHit).filter(Boolean).map(hit => [hit.id, hit]));
 
     const canvasBounds = this.canvas.getBoundingClientRect();
@@ -701,124 +711,49 @@ export class GlobeScene extends CoreGlobeScene {
     const clearance = branchControlClearance(this.hitAreas, this.canvas.clientWidth, this.canvas.clientHeight, overlays);
     this.syncAncestorButtons(hitsById, clearance);
     this.syncSiblingButtons(hitsById, clearance);
-    const spouseHits = new Map();
-    for (const [a,b] of this.relationshipPlan?.spousePairs || []) {
-      if (!hitsById.has(a) || !hitsById.has(b)) continue;
-      if (!spouseHits.has(a)) spouseHits.set(a, []);
-      if (!spouseHits.has(b)) spouseHits.set(b, []);
-      spouseHits.get(a).push(hitsById.get(b));
-      spouseHits.get(b).push(hitsById.get(a));
-    }
-    const outsideSlots = new Map();
-    for (const family of this.branchFamilies) {
-      const parentHits = family.visibleParentIds.map(id => hitsById.get(id)).filter(Boolean);
-      if (!parentHits.length) continue;
-      if (parentHits.every(hit => hit.small)) continue;
+    this.syncFamilyButtons(hitsById, clearance);
+  }
 
-      const singleId = family.visibleParentIds.length === 1 ? family.visibleParentIds[0] : null;
-      const slot = singleId ? (outsideSlots.get(singleId) || 0) : 0;
-      const position = descendantControlPosition(family, parentHits, spouseHits.get(singleId) || [], slot);
-      if (!position) continue;
-      if (singleId) outsideSlots.set(singleId, slot + 1);
-      const {radius,side,partnerArrow} = position;
-      // Move the pair together and keep it on its own side of the marriage.
-      const candidates = side
-        ? [[0,0],[0,6],[0,-6],[side*8,0],[side*14,4],[side*20,0]]
-        : [[0,0],[0,6],[0,-6],[0,12],[0,18]];
-      const offset = candidates.find(([dx,dy]) =>
-        clearance.fits(position.x+dx,position.y+dy,radius) &&
-        (!partnerArrow || clearance.fits(position.x+dx,position.arrowY+dy,radius)));
-      if (!offset) continue;
-      const [dx,dy]=offset, x=position.x+dx, y=position.y+dy, arrowY=position.arrowY+dy;
-      clearance.reserve(x,y,radius);
-      if (partnerArrow) clearance.reserve(x,arrowY,radius);
-      const action = family.action;
-
-      ctx.save();
-      ctx.shadowColor = 'rgba(48,31,20,.22)';
-      ctx.shadowBlur = 3;
-      ctx.shadowOffsetY = 1;
-      ctx.beginPath();
-      ctx.arc(x, y, radius, 0, Math.PI * 2);
-      ctx.fillStyle = 'rgba(244,226,190,.97)';
-      ctx.fill();
-      ctx.shadowColor = 'transparent';
-      ctx.strokeStyle = 'rgba(112,63,50,.92)';
-      ctx.lineWidth = Math.max(.8, radius * .135);
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.lineCap = 'round';
-      ctx.lineJoin = 'round';
-      ctx.strokeStyle = 'rgba(101,49,40,.98)';
-      ctx.lineWidth = Math.max(1, radius * 0.18);
-      // Arrows point outward when opening, inward when closing.
-      const upward = action === 'collapse';
-      const direction = upward ? -1 : 1;
-      ctx.moveTo(x - radius * 0.38, y - direction * radius * 0.16);
-      ctx.lineTo(x, y + direction * radius * 0.25);
-      ctx.lineTo(x + radius * 0.38, y - direction * radius * 0.16);
-      ctx.stroke();
-      ctx.restore();
-
-      if (partnerArrow) {
-        ctx.save();
-        ctx.beginPath();
-        ctx.arc(x, arrowY, radius, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(244,226,190,.97)';
-        ctx.fill();
-        ctx.strokeStyle = 'rgba(112,63,50,.92)';
-        ctx.lineWidth = Math.max(.8, radius * .135);
-        ctx.stroke();
-        ctx.beginPath();
-        ctx.lineCap = 'round';
-        ctx.lineJoin = 'round';
-        ctx.lineWidth = Math.max(1.7, radius * 0.18);
-        const direction = action === 'collapse' ? -side : side;
-        ctx.moveTo(x - direction * radius * .16, arrowY - radius * .38);
-        ctx.lineTo(x + direction * radius * .25, arrowY);
-        ctx.lineTo(x - direction * radius * .16, arrowY + radius * .38);
-        ctx.stroke();
-        ctx.restore();
-        const other = family.parentIds.filter(id => !family.visibleParentIds.includes(id)).map(id => this.fullPeople.find(p => p.id === id)?.name).filter(Boolean);
-        this.branchControlAreas.push({familyId:family.familyId, action, label:`${action === 'collapse' ? 'Collapse' : 'Show'} other family with ${other.join(' and ')}`, x, y:arrowY, r:radius+3, z:Math.min(...parentHits.map(hit => hit.z))});
+  syncFamilyButtons(hitsById, clearance) {
+    const layer = this.ancestorButtonLayer;
+    if (!layer) return;
+    const drawn = new Set();
+    for (const [id, hit] of hitsById) {
+      if (hit.small || !hit.placement || !this.households?.byParent.has(id)) continue;
+      const radius = branchControlRadius(hit);
+      const { c, d } = hit.placement;
+      const tilt = Math.hypot(c,d);
+      if (!tilt) continue;
+      const point = [0,8,16].flatMap(extra=>[0,-13,13,-24,24].map(nudge=>{
+        const offset=hit.height/2+(radius+4+extra)/tilt;
+        return {x:hit.x+c*offset-d*nudge/tilt,y:hit.y+d*offset+c*nudge/tilt};
+      })).find(p=>clearance.fits(p.x,p.y,radius) && clearsFamilyRails(p,radius,this.projectedFamilyRails,id));
+      if (!point) continue;
+      clearance.reserve(point.x,point.y,radius);
+      drawn.add(id);
+      let button = this.familyButtons.get(id);
+      if (!button) {
+        button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'tree-ancestor-arrow tree-family-button';
+        button.dataset.personId = id;
+        button.textContent = '⋯';
+        button.title = 'Family of '+this.familyNames.get(id);
+        button.setAttribute('aria-label',button.title);
+        button.setAttribute('aria-expanded','false');
+        button.setAttribute('aria-controls','treeFamilyPicker');
+        button.addEventListener('click',()=>this.onOpenFamily?.(id,button));
+        this.familyButtons.set(id,button);
+        layer.appendChild(button);
       }
-      const parents = family.parentIds.map(id => this.fullPeople.find(p => p.id === id)?.name).filter(Boolean);
-      const label = `${action === 'collapse' ? 'Collapse' : 'Show'} children of ${parents.join(' and ') || 'this family'}`;
-      this.branchControlAreas.push({
-        familyId: family.familyId, label,
-        action,
-        x,
-        y,
-        r: radius + 4,
-        z: Math.min(...parentHits.map(hit => hit.z)),
-      });
+      button.style.setProperty('--tree-arrow-radius',radius+'px');
+      button.style.left = point.x+'px';
+      button.style.top = point.y+'px';
     }
-  }
-
-  updateHover(event) {
-    const rect = this.canvas.getBoundingClientRect();
-    const x = Number.isFinite(event.offsetX) ? event.offsetX : event.clientX - rect.left;
-    const y = Number.isFinite(event.offsetY) ? event.offsetY : event.clientY - rect.top;
-    const hit = this.branchControlAreas?.filter(area => Math.hypot(x-area.x,y-area.y)<=area.r).sort((a,b)=>a.z-b.z)[0];
-    if (hit && event.pointerType !== 'touch') {
-      this.clearHover();
-      this.canvas.title = hit.label;
-      return;
+    for (const [id, button] of this.familyButtons) if (!drawn.has(id)) {
+      button.remove();
+      this.familyButtons.delete(id);
     }
-    this.canvas.removeAttribute('title');
-    super.updateHover(event);
-  }
-
-  pick(x, y) {
-    const controls = this.branchControlAreas
-      .filter(hit => Math.hypot(x - hit.x, y - hit.y) <= hit.r)
-      .sort((a, b) => a.z - b.z);
-    if (controls.length) {
-      this.toggleFamilyBranch(controls[0].familyId, controls[0].action);
-      return;
-    }
-    super.pick(x, y);
   }
 
   syncAncestorButtons(hitsById, clearance) {
@@ -1024,6 +959,25 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView({ preserveViewport: true, anchorId: personId });
   }
 
+  householdDisplay(personId) {
+    if (this.relationshipPath || !this.households?.byParent.has(personId)) return null;
+    const options = familyPartnerOptions(this.households,personId);
+    const stored = this.familyChoices.get(personId);
+    const groups = this.households.byParent.get(personId);
+    const spouses = [...options].map(([id, ids]) => ({id, checked:stored
+      ? ids.some(fid=>stored.familyIds.has(fid)) : (this.visibleIds.has(id) &&
+        ids.every(fid=>[...this.households.families.get(fid).children].every(child=>this.visibleIds.has(child))))}));
+    return {spouses,allChildren:stored?.allChildren ?? false,hasChildren:groups.some(g=>g.children.size)};
+  }
+
+  setHouseholdDisplay(personId, partnerIds, allChildren) {
+    if (this.relationshipPath || !this.visibleIds.has(personId) || !this.households.byParent.has(personId)) return;
+    const options = familyPartnerOptions(this.households,personId);
+    const familyIds = new Set(partnerIds.flatMap(id=>options.get(id) || []));
+    this.familyChoices.set(personId,{familyIds,allChildren:allChildren === true});
+    this.applyWindowView({preserveViewport:true,anchorId:personId});
+  }
+
   toggleFamilyBranch(familyId, action) {
     if (action === 'expand') {
       this.expandedFamilyIds.add(familyId);
@@ -1060,6 +1014,7 @@ export class GlobeScene extends CoreGlobeScene {
 
     this.resetTreeButton?.addEventListener('click', () => {
       this.expandedFamilyIds.clear();
+      this.familyChoices.clear();
       this.revealedParentIds.clear();
       this.openedAncestorIds.clear();
       this.closedAncestorIds.clear();
@@ -1134,11 +1089,15 @@ export class GlobeScene extends CoreGlobeScene {
 
   applyWindowView({ preserveViewport = false, keepFocused = false, anchorId, anchorIds, restoreLayout = false, siblingAnchorId } = {}) {
     if (!this.fullPeople.length) return;
+    const projection = this.relationshipPath ? {links:this.fullRelationships,expanded:this.expandedFamilyIds}
+      : projectFamilyDisplay(this.households,this.fullRelationships,this.familyChoices,
+          [this.viewTargetId,...this.openedAncestorIds],this.expandedFamilyIds);
+    const viewLinks=projection.links, displayExpanded=projection.expanded;
     const candidateIds = visibleIdsForExpandedFamilies(
       new Set([...this.baseVisibleIds, ...this.revealedParentIds]),
-      this.expandedFamilyIds,
+      displayExpanded,
       this.fullPeople,
-      this.fullRelationships,
+      viewLinks,
     );
     // Descendant controls retain an individually selected descendant.
     if (keepFocused && this.focusedId) candidateIds.add(this.focusedId);
@@ -1146,20 +1105,21 @@ export class GlobeScene extends CoreGlobeScene {
     const effectiveFolds = this.relationshipPath ? this.closedAncestorIds : side.folded;
     const ancestryVisibleIds = this.relationshipPath
       ? new Set(this.relationshipPath.visibleIds)
-      : idsAfterAncestorFolds(candidateIds, effectiveFolds, this.fullRelationships, this.viewTargetId);
+      : idsAfterAncestorFolds(candidateIds, effectiveFolds, viewLinks, this.viewTargetId);
     const siblings = this.relationshipPath ? { visible: ancestryVisibleIds, controls: [], lateralLinks: [] }
       : siblingBranchView(candidateIds, ancestryVisibleIds, side.choices, effectiveFolds,
-          this.fullPeople, this.fullRelationships, this.viewTargetId, {
+          this.fullPeople, viewLinks, this.viewTargetId, {
             openedAncestorIds: this.openedAncestorIds,
-            expandedFamilyIds: this.expandedFamilyIds,
+            expandedFamilyIds: displayExpanded,
+            siblingRelationships: viewLinks===this.fullRelationships ? null : this.fullRelationships,
           });
     let actualIds = siblings.visible;
     const inactiveSides = new Set([...side.sides].filter(id => id !== side.active));
     const hiddenOrigin = displayedOriginFilter(actualIds, effectiveFolds,
-      this.relationshipPath ? null : this.expandedFamilyIds, this.fullRelationships, inactiveSides);
+      this.relationshipPath ? null : displayExpanded, viewLinks, inactiveSides);
     this.siblingBridgeLinks = [];
     if (!this.relationshipPath) {
-      const connected = connectedBranchView(actualIds, this.fullRelationships, effectiveFolds, this.viewTargetId, hiddenOrigin);
+      const connected = connectedBranchView(actualIds, viewLinks, effectiveFolds, this.viewTargetId, hiddenOrigin, this.fullRelationships);
       actualIds = connected.visible;
       this.siblingBridgeLinks = connected.lateralLinks;
     }
@@ -1168,7 +1128,7 @@ export class GlobeScene extends CoreGlobeScene {
       : this.viewTargetId;
     const drawableRelationships = this.relationshipPath?.kind === 'surname-line'
       ? this.relationshipPath.links
-      : this.fullRelationships.filter(link => !hiddenOrigin(link));
+      : viewLinks.filter(link => !hiddenOrigin(link));
     actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
     this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
     this.siblingBranchFamilies = this.relationshipPath ? []
@@ -1207,7 +1167,7 @@ export class GlobeScene extends CoreGlobeScene {
 
   updateTreeViewControls() {
     if (!this.resetTreeButton) return;
-    this.resetTreeButton.hidden = this.expandedFamilyIds.size === 0 && this.revealedParentIds.size === 0 && this.closedAncestorIds.size === 0 && !this.siblingChoices?.size && this.activeFamilySide === this.viewTargetId;
+    this.resetTreeButton.hidden = this.familyChoices.size === 0 && this.expandedFamilyIds.size === 0 && this.revealedParentIds.size === 0 && this.closedAncestorIds.size === 0 && !this.siblingChoices?.size && this.activeFamilySide === this.viewTargetId;
   }
 
   updateDensityWarning(count) {

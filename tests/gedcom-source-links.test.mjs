@@ -186,6 +186,7 @@ assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
 // Exact 1910 originals replace only the verified household citations.
 const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po647unit/page/n400.jpg', new Map([['I350163632709','12079030'],['I350163632754','197230054'],['I350164093875','197230053'],['I350164093884','197230056'],['I350164093886','197230059'],['I350164499723','197230057']])],
   ['https://archive.org/download/13thcensus1910po647unit/page/n375.jpg', new Map([['I40538615419','12078703'],['I40538615453','197228892'],['I40538615394','197228893'],['I40538615416','197228894'],['I40538615398','197228895'],['I40538615375','197228896'],['I40538615395','197228897'],['I40538615389','197228898']])],
   ['https://archive.org/download/13thcensus1910po647unit/page/n424.jpg', new Map([['I40538616845','12079334'],['I40538616861','197231159'],['I40538616852','197231160'],['I40538615415','197231161'],['I40538615386','197231162'],['I40538615393','197231163'],['I40538615436','197231164'],['I40538616857','197231165'],['I40538615399','197231166'],['I40538615374','197231167']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n253.jpg', new Map([['I40567197121','12356197'],['I40538616349','197963053'],['I40567197140','197963054'],['I40567197124','197963055'],['I40567197130','197963056'],['I40567197122','197963059']])],
@@ -208,6 +209,44 @@ for (const [id, person] of effective.individuals) {
 }
 for (const [url, expected] of verifiedSchedules1910) {
   assert.deepEqual([...foundVerifiedSchedules1910.get(url)].sort(), [...expected.keys()].sort(), url);
+}
+
+// Match abbreviated 1930 EDs only on the exact reel and in the right county.
+const verifiedSchedules1930 = new Map([
+  ['https://archive.org/download/michigancensus00reel1010/page/n293.jpg', new Map([['I40538616347','1105753008'],['I40538616377','1105753009'],['I40538616431','1105753010'],['I40538616440','1105753012'],['I40538616472','1105753007'],['I40538616541','1105753011']])],
+  ['https://archive.org/download/michigancensus00reel1010/page/n308.jpg', new Map([['I350048188020','11022112'],['I350048194056','90784297'],['I350048194135','11022118'],['I350048194202','11022116'],['I350048194227','11022101']])],
+  ['https://archive.org/download/michigancensus00reel1010/page/n318.jpg', new Map([['I40538615606','11022536'],['I40538615607','11022568'],['I40538615608','11022547'],['I40538615614','11022559'],['I40538615622','11022553'],['I40538615626','11022558'],['I40538616789','11022575'],['I40538616976','11022560']])],
+  ['https://archive.org/download/michigancensus00reel1010/page/n328.jpg', new Map([['I40538615779','11022002'],['I40538615798','90784317'],['I40538615812','11022003'],['I40538615819','90784328'],['I40538615828','11022027'],['I40538615834','11022006'],['I40538615835','90784319'],['I40538615836','90784326'],['I40538616077','90784337'],['I40538616080','90784318'],['I40538616084','11022016'],['I40538616102','11022032'],['I40538616106','11022019'],['I40538616840','11022018']])],
+]);
+const foundVerifiedSchedules1930 = new Map([...verifiedSchedules1930.keys()].map(url => [url, new Set()]));
+for (const [id, person] of effective.individuals) {
+  for (const row of savedRecordsForIndividual(person, effective.sources)) {
+    if (!foundVerifiedSchedules1930.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = verifiedSchedules1930.get(row.url).get(id);
+    assert.ok(apid && person.death.date && person.citations.some(c => c.apids.includes('1,6224::' + apid)), id);
+    foundVerifiedSchedules1930.get(row.url).add(id);
+    const undated = savedRecordsForIndividual({...person, death: {}}, effective.sources);
+    assert.ok(!undated.some(record => record.url === row.url && /Ancestry record reference/.test(record.detail)));
+    assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':6224')));
+  }
+}
+for (const [url, expected] of verifiedSchedules1930) {
+  assert.deepEqual([...foundVerifiedSchedules1930.get(url)].sort(), [...expected.keys()].sort(), url);
+}
+const roy1930 = effective.individuals.get('I40538616541');
+const royCitation1930 = roy1930.citations.find(c => c.apids.includes('1,6224::1105753011'));
+assert.ok(royCitation1930);
+for (const [page, expectFree] of [
+  [royCitation1930.page.replace('0016','52-16'), true],
+  [royCitation1930.page.replace('0016','53-16'), false],
+  [royCitation1930.page.replace('Marquette','Houghton'), false],
+  [royCitation1930.page.replace('1010','1011'), false],
+  [royCitation1930.page.replace('Michigan','Wisconsin'), false],
+]) {
+  const [result] = savedRecordsForIndividual({...roy1930, citations: [{...royCitation1930, page}]}, effective.sources);
+  assert.equal(result?.url, expectFree
+    ? 'https://archive.org/download/michigancensus00reel1010/page/n293.jpg'
+    : 'https://www.ancestry.com/discoveryui-content/view/1105753011:6224', page);
 }
 
 // Same roll, district and page identify an exact 1900 original. The

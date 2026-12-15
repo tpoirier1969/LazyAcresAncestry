@@ -340,18 +340,30 @@ const censusArchiveImage = {
   '1900': /^https:\/\/archive\.org\/download\/12thcensusofpopu(\d+)unit\/page\/n\d+\.jpg$/i,
   '1910': /^https:\/\/archive\.org\/download\/13thcensus1910po(\d+)unit\/page\/n\d+\.jpg$/i,
   '1920': /^https:\/\/archive\.org\/download\/14thcensusofpopu(\d+)unit\/page\/n\d+\.jpg$/i,
+  '1930': /^https:\/\/archive\.org\/download\/michigancensus00reel(\d+)\/page\/n\d+\.jpg$/i,
 };
-const censusCollections = { '1900': '7602', '1910': '7884', '1920': '6061', '1940': '2442' };
+const censusCollections = { '1900': '7602', '1910': '7884', '1920': '6061', '1930': '6224', '1940': '2442' };
 const censusCitationRoll = {
   '1900': /\bRoll:\s*(?:T623[_ -])?(\d+)\b/i,
   '1910': /\bRoll:\s*T624[_ -](\d+)\b/i,
   '1920': /\bRoll:\s*T625[_ -](\d+)\b/i,
+  '1930': /\bRoll:\s*(?:T626[_ -])?(\d+)\b/i,
   '1940': /\bRoll:\s*(?:T627[_ -]|m-t0627-)(\d+)\b/i,
 };
 
 function censusScheduleKey(roll, district, sheet) {
   const normalized = district.split('-').map(x => String(Number(x))).join('-');
   return [String(Number(roll)), normalized, sheet.toUpperCase()].join('/');
+}
+
+// The 1930 Ancestry citation can omit the county prefix from its ED.
+// Qualify the short form by county and state on that same microfilm roll.
+function michiganCensusCounty1930(text, isCitation = false) {
+  const place = isCitation
+    ? text.match(/\bCensus Place:\s*([^;]+);/i)?.[1]
+    : text.match(/\b([a-z][a-z ]+?) County,\s*Michigan\b/i)?.[0];
+  if (!place) return '';
+  return place.match(/(?:^|,\s*)([a-z][a-z ]*?)(?: County)?,\s*Michigan\s*$/i)?.[1]?.trim().toLowerCase() || '';
 }
 
 // Match verified NARA census originals only when year, roll, ED and sheet all agree.
@@ -363,7 +375,8 @@ function knownPublicCensusSchedules(sources) {
     const deceasedOnly = (source.rawLines || []).some(line => /^1 _PUBLIC_DECEDENT_ONLY Y$/i.test(line));
     const historicalYear = id.match(/^S_LAA_NARA_(1900|1910|1940)_/)?.[1];
     const verified1920 = deceasedOnly && /^S_LAA_(?:(?:NARA|US_CENSUS)_1920_|STANTON_EILOLA_CENSUS_1920$)/.test(id);
-    const year = historicalYear || (verified1920 ? '1920' : '');
+    const verified1930 = deceasedOnly && /^S_LAA_NARA_1930_MI_/.test(id);
+    const year = historicalYear || (verified1920 ? '1920' : verified1930 ? '1930' : '');
     if (!year) continue;
     const provenance = (source.rawLines || []).filter(line => /^1 (?:PUBL|NOTE|TITL) /.test(line)).join(' ');
     const noteImage = year === '1920'
@@ -372,18 +385,27 @@ function knownPublicCensusSchedules(sources) {
     const url = archivedSourceUrl(noteImage) || archivedSourceUrl(source.url) || archivedSourceUrl(provenance.match(/https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[^\s;]+\.jpg\b/i)?.[0]);
     const image = url.match(/^https:\/\/nara-1940-census\.s3\.us-east-2\.amazonaws\.com\/population-schedules\/[a-z]{2}\/[^/]+\/ed\/(\d+-\d+)\/m-t0627-(\d+)-\d+\.jpg$/i);
     const iaImage = censusArchiveImage[year] && url.match(censusArchiveImage[year]);
-    const iaDistrict = provenance.match(/\bED\s+(\d+)\b/i)?.[1];
+    const iaDistrict = provenance.match(year === '1930' ? /\bED\s+(\d+-\d+)\b/i : /\bED\s+(\d+)\b/i)?.[1];
     const [roll, district] = year === '1940' && image ? [image[2], image[1]]
       : iaImage && iaDistrict ? [iaImage[1], iaDistrict] : [];
     const sheets = new Set([...provenance.matchAll(/\bsheet\s+(\d+[AB])\b/gi)].map(match => match[1].toUpperCase()));
     if (!roll || !district || sheets.size !== 1) continue;
-    const key = year + '/' + censusScheduleKey(roll, district, sheets.values().next().value);
-    if (!mapping.has(key)) mapping.set(key, { url, deceasedOnly });
-    else {
-      const prior = mapping.get(key);
-      mapping.set(key, prior?.url === url
-        ? { url, deceasedOnly: prior.deceasedOnly || deceasedOnly }
-        : null);
+    const sheet = sheets.values().next().value;
+    const keys = [year + '/' + censusScheduleKey(roll, district, sheet)];
+    if (year === '1930') {
+      const county = michiganCensusCounty1930(source.title || '');
+      const catalogRoll = provenance.match(/\bT626 roll (\d+)\b/i)?.[1];
+      if (!county || Number(catalogRoll) !== Number(roll)) continue;
+      keys.splice(0, 1, ...[district, district.split('-')[1]].map(ed => year + '/' + county + '/' + censusScheduleKey(roll, ed, sheet)));
+    }
+    for (const key of keys) {
+      if (!mapping.has(key)) mapping.set(key, { url, deceasedOnly });
+      else {
+        const prior = mapping.get(key);
+        mapping.set(key, prior?.url === url
+          ? { url, deceasedOnly: prior.deceasedOnly || deceasedOnly }
+          : null);
+      }
     }
   }
   federalCensusAlternates.set(sources, mapping);
@@ -392,15 +414,18 @@ function knownPublicCensusSchedules(sources) {
 
 function publicCensusCitationUrl(citation, sources, hasRecordedDeath) {
   const page = citation.page || '';
-  const year = page.match(/^Year:\s*(1900|1910|1920|1940)\b/i)?.[1];
+  const year = page.match(/^Year:\s*(1900|1910|1920|1930|1940)\b/i)?.[1];
   const collection = censusCollections[year];
   if (!year || !(citation.apids || []).some(apid => new RegExp('^(?:[^,]+,)?' + collection + '::[0-9]+$').test(apid))) return '';
   const roll = page.match(censusCitationRoll[year])?.[1];
   const district = (year === '1940' ? page.match(/\bEnumeration District:\s*(\d+-\d+)\b/i)
+    : year === '1930' ? page.match(/\bEnumeration District:\s*(\d+(?:-\d+)?)(?=\s*(?:;|$))/i)
     : page.match(/\bEnumeration District:\s*(\d+)\b/i))?.[1];
   const sheet = page.match(/\bPage:\s*(\d+[AB])\b/i)?.[1];
   if (!roll || !district || !sheet) return '';
-  const record = knownPublicCensusSchedules(sources).get(year + '/' + censusScheduleKey(roll, district, sheet));
+  const county = year === '1930' ? michiganCensusCounty1930(page, true) : '';
+  if (year === '1930' && !county) return '';
+  const record = knownPublicCensusSchedules(sources).get(year + '/' + (county ? county + '/' : '') + censusScheduleKey(roll, district, sheet));
   return record && (!record.deceasedOnly || hasRecordedDeath) ? record.url : '';
 }
 

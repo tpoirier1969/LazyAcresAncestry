@@ -29,6 +29,8 @@
 
 **21:37 UTC — v0.4.526 verified live.** Runtime `9524b3c7284118459822197f8cb92bf53919a878`; 75 local tests, hosted Validate 49165440007 and Pages 49165438051 passed. Exact served files and signed-out Margaretha and Jacob profiles checked (9,426 people, 3,125 families). Prepared evidence and undo verified in GEDCOM Corrections P180. Margaretha, two sons, her 1783 marriage and her parents’ 1750 marriage are sourced to the original Paavola parish books. Original GEDCOM and photos unchanged.
 
+**v0.4.565 — linked the two Eilola sisters’ confirmed portraits.** Source cards for Eunice Carolyn Savage and Shirley Beatrice Jones point to their own captioned funeral-home portraits; no files copied. Shirley’s notice documents 16 January 2017 death; the original conflicting birthplace is left unchanged pending corroboration. The tentative “Maybe Eunice?” scrapbook photo is still unassigned. No family edges, portrait crops, or archive images changed.
+
 **v0.4.564 — Matt Korpi Jr.’s adult portrait source.** The funeral home’s captioned portrait is linked to the 1928–2011 profile only, not uploaded. Do not transfer this identification to the undated school-age archive scan with a later “Jr.” addition; that photo remains unresolved. No family, dates, portrait crop, or archive data change.
 
 **v0.4.563 — documented Korpi sisters’ vital dates and Navy service.** Kaarina’s NMU interview and the two funeral-home notices correct her birth/death and Ellen’s birth/death. Kaarina’s WWII Navy WAVES service is documented; combat is not. Ellen’s labeled portrait is linked to its source, not copied; Kaarina’s obituary image is a generic placeholder. Family edges, archive GEDCOM and visibility rules are unchanged. John Korpi’s school portrait remains unresolved.

@@ -3069,3 +3069,18 @@ for(const [id, role] of [
  }
  assert.equal(junior.birth.date,'11 NOV 1928');
 }
+
+// Each Eilola sister receives exactly her own labeled memorial portrait.
+{
+ const verified=[['I40538615385','https://www.foxfh.com/obituaries/eunice-savage'],
+  ['I40538615429','https://www.dignitymemorial.com/obituaries/lansing-mi/shirley-jones-7253892']];
+ for(const [id,url] of verified){
+  const original=before.individuals.get(id), p=after.individuals.get(id);
+  const relevant=savedRecordsForIndividual(p,after.sources).filter(r=>r.kind==='linked-photo'&&verified.some(([,u])=>r.url===u));
+  assert.equal(relevant.length,1);assert.equal(relevant[0].url,url);
+  assert.deepEqual(p.famc,original.famc);assert.deepEqual(p.fams,original.fams);
+  assert.deepEqual(p.birth,original.birth);
+ }
+ assert.equal(after.individuals.get('I40538615429').death.date,'16 JAN 2017');
+ assert.deepEqual(after.individuals.get('I40538615385').death,before.individuals.get('I40538615385').death);
+}

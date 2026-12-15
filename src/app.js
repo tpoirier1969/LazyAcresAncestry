@@ -151,7 +151,7 @@ async function boot() {
   void profilePhotos.initialize(portraitPeople).then(()=>{portraitQueueReady=true;updateMissingPortraitButton();}).catch(error => console.warn('Archive profile photos unavailable',error));
   scaleReadout.textContent = `${scene.diameter.toFixed(0)} plaque-width sphere · 9,099-person capacity model`;
   wireSearch();
-  wireNavigation();
+  wireNavigation(privateSession);
   window.lazyAcresHasUnsavedChanges=()=>profilePhotos.hasUnsavedChanges()||Boolean(document.querySelector('dialog.private-photo-upload[open]'));
   startVersionChecker(APP_VERSION);
   if (target) {
@@ -269,7 +269,7 @@ function wireRailToggle() {
   }));
 }
 
-function wireNavigation() {
+function wirePortraitQueue(archiveSession) {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
   missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
@@ -279,23 +279,29 @@ function wireNavigation() {
   dismissedPortraitButton.textContent='Review dismissed';
   dismissedPortraitButton.hidden=true;
   portraitQueue.append(missingPortraitButton,dismissedPortraitButton);
+  portraitQueue.hidden=false;
   missingPortraitButton.addEventListener('click',async()=>{
+    if(!archiveSession.valid())return;
     missingPortraitButton.disabled=true;
     try{
       await profilePhotos.refreshDismissals();
-      advanceMissingPortrait();
+      if(archiveSession.valid())advanceMissingPortrait();
     }catch(e){missingPortraitButton.title='Could not refresh dismissed portraits. Try again.';console.warn(e);}
     finally{updateMissingPortraitButton();}
   });
   dismissedPortraitButton.addEventListener('click',()=>void profilePhotos.openDismissed());
   const refreshPortraitQueue=()=>{
-    if(portraitQueueReady)void profilePhotos.refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
+    if(archiveSession.valid() && portraitQueueReady)void profilePhotos.refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));
   };
   window.addEventListener('focus',refreshPortraitQueue);
   document.addEventListener('visibilitychange',()=>{
     if(document.visibilityState==='visible')refreshPortraitQueue();
   });
   updateMissingPortraitButton();
+}
+
+function wireNavigation(archiveSession) {
+  if (archiveSession.activate()) wirePortraitQueue(archiveSession);
   homePersonBtn.addEventListener('click', goHome);
   rail.addEventListener('click', event => {
     const button = event.target.closest('button[data-action]');

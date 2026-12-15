@@ -1,6 +1,6 @@
 // Serve the project locally or set TREE_URL to the published tree.
 // Archive endpoints use synthetic images and never write production data.
-const {chromium}=require('playwright');
+const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const assert=require('node:assert/strict');
 const entry=new URL(process.env.TREE_URL||'http://127.0.0.1:8133/family-tree.html');
 const first='I40538615779',second='I40538615602'; // existing deceased profiles
@@ -73,7 +73,7 @@ const token='portrait-test';
             && scene.people.some(p=>p.id===id && p.photo===panel.src);
         },id,{timeout:6500});
         assert.equal(await page.locator('#personPanel').getByRole('button',{name:'Edit badges'}).count(),signedIn?1:0);
-        assert.ok(await page.getByRole('button',{name:'Missing portraits (0)',exact:true}).count());
+        assert.equal(await page.getByRole('button',{name:'Missing portraits (0)',exact:true}).count(),signedIn?1:0);
       }
       assert.deepEqual(errors,[]);
       console.log(role,width,'both saved portraits reached the panel and tree canvas');

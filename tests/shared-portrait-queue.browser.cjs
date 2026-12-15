@@ -1,6 +1,6 @@
 // Serves the actual tree with synthetic archive RPCs. No production writes.
 const assert = require('node:assert/strict');
-const {chromium} = require('playwright');
+const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const target = new URL(process.env.TREE_URL || 'http://127.0.0.1:8151/family-tree.html');
 assert(['127.0.0.1','localhost','[::1]'].includes(target.hostname));
 const personId = 'I40538615635'; // Public archive candidate with no built-in portrait.
@@ -13,9 +13,12 @@ target.searchParams.set('person',personId);
   const open=async(role,width)=>{
     const context=await browser.newContext({viewport:{width,height:850},isMobile:width<500,hasTouch:width<500,reducedMotion:'reduce'});
     await context.addInitScript(({role})=>{
-      if(role!=='anon')localStorage.setItem('lazy-acres-ancestry-archive-session',JSON.stringify({
-        access_token:role,expires_at:Date.now()/1000+3600,
-      }));
+      if(role!=='anon'&&!sessionStorage.getItem('test-archive-seeded')){
+        localStorage.setItem('lazy-acres-ancestry-archive-session',JSON.stringify({
+          access_token:role,expires_at:Date.now()/1000+3600,
+        }));
+        sessionStorage.setItem('test-archive-seeded','1');
+      }
     },{role});
     await context.route('**/*',async route=>{
       const req=route.request(),url=new URL(req.url()),s=url.pathname;
@@ -57,27 +60,39 @@ target.searchParams.set('person',personId);
     const phone=await open('anon',390);
     const editor=await open('editor',1280);
     const other=await open('unauthorized',1280);
-    await Promise.all([phone,editor,other].map(p=>queue(p,0).waitFor()));
+    const publicDesktop=await open('anon',1280);
+    const signedIn=[editor,other];
+    const assertHidden=async(page)=>{
+      await page.waitForFunction(()=>document.getElementById('sourcePill')?.textContent.includes('GEDCOM'),null,{timeout:60000});
+      assert.equal(await page.locator('.portrait-queue').isVisible(),false);
+      assert.equal(await page.getByRole('button',{name:/missing portraits/i}).count(),0);
+    };
+    await Promise.all([phone,publicDesktop].map(assertHidden));
+    await Promise.all(signedIn.map(p=>queue(p,0).waitFor()));
     assert.equal(await review(phone).count(),0);
     assert.equal(await review(other).count(),0);
     assert.equal(await review(editor).count(),1);
     await review(editor).click();
     await editor.getByRole('dialog',{name:'Dismissed portraits'}).getByRole('button',{name:/return .+ to the queue/i}).click();
     await editor.getByRole('dialog',{name:'Dismissed portraits'}).getByRole('button',{name:'Close',exact:true}).click();
-    await Promise.all([phone,other].map(refresh));
-    await Promise.all([phone,editor,other].map(p=>queue(p,1).waitFor()));
+    await Promise.all([other].map(refresh));
+    await Promise.all(signedIn.map(p=>queue(p,1).waitFor()));
     await queue(editor,1).click();
     await editor.getByRole("button",{name:"Photos (1)",exact:true}).click();
     const gallery=editor.getByRole('dialog',{name:'Person photo gallery'});
     await gallery.getByRole('button',{name:'No Usable Portrait',exact:true}).click();
     await gallery.waitFor({state:'hidden'});
-    await Promise.all([phone,other].map(refresh));
-    await Promise.all([phone,editor,other].map(p=>queue(p,0).waitFor()));
+    await Promise.all([other].map(refresh));
+    await Promise.all(signedIn.map(p=>queue(p,0).waitFor()));
     dismissed=false; // Fixture for server-side reactivation when new evidence arrives.
-    await Promise.all([phone,editor,other].map(refresh));
-    await Promise.all([phone,editor,other].map(p=>queue(p,1).waitFor()));
+    await Promise.all(signedIn.map(refresh));
+    await Promise.all(signedIn.map(p=>queue(p,1).waitFor()));
+    const logout=editor.waitForEvent('framenavigated',frame=>frame===editor.mainFrame());
+    await editor.evaluate(()=>{localStorage.removeItem('lazy-acres-ancestry-archive-session');window.dispatchEvent(new Event('focus'));});
+    await logout;
+    await assertHidden(editor);
     assert.ok(reviewed>=3 && publicReads>=6);
     assert.deepEqual(errors,[]);
-    console.log('Actual tree: mobile signed-out and both desktop roles share inherited dismissals, manual restore, new dismissals, and evidence reactivation.');
+    console.log('Actual tree: no signed-out queue on mobile or desktop; signed-in queue, editor-only restore and dismissal, reactivation and sign-out verified.');
   }finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});

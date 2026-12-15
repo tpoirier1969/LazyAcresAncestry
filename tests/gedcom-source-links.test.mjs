@@ -184,28 +184,30 @@ for (const [id, individual] of effective.individuals) {
 }
 assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
-// These original schedules carry separate verified Ishpeming households.
-const ishpemingSchedules1910 = new Map([
+// Exact 1910 originals replace only the verified household citations.
+const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po647unit/page/n375.jpg', new Map([['I40538615419','12078703'],['I40538615453','197228892'],['I40538615394','197228893'],['I40538615416','197228894'],['I40538615398','197228895'],['I40538615375','197228896'],['I40538615395','197228897'],['I40538615389','197228898']])],
+  ['https://archive.org/download/13thcensus1910po647unit/page/n424.jpg', new Map([['I40538616845','12079334'],['I40538616861','197231159'],['I40538616852','197231160'],['I40538615415','197231161'],['I40538615386','197231162'],['I40538615393','197231163'],['I40538615436','197231164'],['I40538616857','197231165'],['I40538615399','197231166'],['I40538615374','197231167']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n253.jpg', new Map([['I40567197121','12356197'],['I40538616349','197963053'],['I40567197140','197963054'],['I40567197124','197963055'],['I40567197130','197963056'],['I40567197122','197963059']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n257.jpg', new Map([['I40538616472','12356238'],['I40538616347','197963277'],['I40538616468','197963278'],['I40538616435','197963279'],['I40538616395','197963280'],['I40538616428','197963282'],['I40538616440','197963283']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n258.jpg', new Map([['I40538616393','197963284'],['I40538616464','197963285'],['I40538616562','197963286'],['I40538616385','197963287'],['I40538616541','197963288'],['I40538616424','197963289'],['I350170826905','12356262'],['I350170826908','197963319'],['I350170826926','197963320'],['I350170826917','197963322']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n27.jpg', new Map([['I40538616850','12353036'],['I40538615782','197952303'],['I40538615826','197952304'],['I40538615837','197952305'],['I40538615776','197952306']])],
   ['https://archive.org/download/13thcensus1910po662unit/page/n41.jpg', new Map([['I40538616840','12353256'],['I40538615819','197952999'],['I40538614995','197953000'],['I40538615828','197953001'],['I40538615798','197953002'],['I40538615814','197953003'],['I40538615805','197953004'],['I40538615836','197953005']])],
 ]);
-const foundIshpemingSchedules1910 = new Map([...ishpemingSchedules1910.keys()].map(url => [url, new Set()]));
+const foundVerifiedSchedules1910 = new Map([...verifiedSchedules1910.keys()].map(url => [url, new Set()]));
 for (const [id, person] of effective.individuals) {
   for (const row of savedRecordsForIndividual(person, effective.sources)) {
-    if (!foundIshpemingSchedules1910.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
-    const apid = ishpemingSchedules1910.get(row.url).get(id);
+    if (!foundVerifiedSchedules1910.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = verifiedSchedules1910.get(row.url).get(id);
     assert.ok(apid && person.death.date && person.citations.some(c => c.apids.includes('1,7884::' + apid)), id);
-    foundIshpemingSchedules1910.get(row.url).add(id);
+    foundVerifiedSchedules1910.get(row.url).add(id);
     const undated = savedRecordsForIndividual({...person, death: {}}, effective.sources);
     assert.ok(!undated.some(record => record.url === row.url && /Ancestry record reference/.test(record.detail)));
     assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':7884')));
   }
 }
-for (const [url, expected] of ishpemingSchedules1910) {
-  assert.deepEqual([...foundIshpemingSchedules1910.get(url)].sort(), [...expected.keys()].sort(), url);
+for (const [url, expected] of verifiedSchedules1910) {
+  assert.deepEqual([...foundVerifiedSchedules1910.get(url)].sort(), [...expected.keys()].sort(), url);
 }
 
 // Same roll, district and page identify an exact 1900 original. The

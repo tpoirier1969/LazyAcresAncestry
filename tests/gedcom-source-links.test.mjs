@@ -363,6 +363,7 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu2011unit/page/n323.jpg', new Map([['I350010613930','28223086'], ['I350016018587','28223088'], ['I350016018588','28223089'], ['I350016018590','28223090'], ['I350016018591','28223091']])],
   ['https://archive.org/download/14thcensusofpopu848unit/page/n544.jpg', new Map([['I40538615615','65617771'], ['I350198010876','65617772'], ['I350198011098','65617773'], ['I350198010946','65617774'], ['I350198011006','65617775'], ['I350198011043','65617776']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n85.jpg', new Map([['I350008414399','17542109'], ['I350008414401','17542110']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n86.jpg', new Map([['I350008256531','17542112'], ['I350172985873','17542113'], ['I350172986049','17542114'], ['I350172985875','17542115'], ['I350172985877','17542116'], ['I350172985872','17542118']])],
@@ -516,23 +517,24 @@ for (const [url, people] of roll714Households) {
 }
 
 // These separately verified sheets preserve every original APID.
-const quincyAndKnox1900 = new Map([
+const verifiedAdditional1900 = new Map([
+  ['https://archive.org/download/12thcensusofpopu727unit/page/n695.jpg', new Map([['I40538615332','64629254'], ['I40538615330','64629257'], ['I40538615331','64629258'], ['I48582359696','64629259']])],
   ['https://archive.org/download/12thcensusofpopu715unit/page/n285.jpg', new Map([['I350163632709','53379308']])],
   ['https://archive.org/download/12thcensusofpopu715unit/page/n286.jpg', new Map([['I350164093875','53379309'], ['I350164093887','53379310'], ['I350163632754','53379311'], ['I350164499723','53379312'], ['I350164093884','53379313']])],
   ['https://archive.org/download/12thcensusofpopu1812unit/page/n839.jpg', new Map([['I40538616271','63995839'], ['I40538615863','63995840'], ['I350010613930','63995841'], ['I350010614270','63995842'], ['I350015963814','63995843']])],
 ]);
-const matchedQuincyAndKnox1900 = new Map([...quincyAndKnox1900.keys()].map(url => [url, new Set()]));
+const matchedAdditional1900 = new Map([...verifiedAdditional1900.keys()].map(url => [url, new Set()]));
 for (const [id, person] of effective.individuals) {
   for (const row of savedRecordsForIndividual(person, effective.sources)) {
-    if (!matchedQuincyAndKnox1900.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
-    const apid = quincyAndKnox1900.get(row.url).get(id);
+    if (!matchedAdditional1900.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = verifiedAdditional1900.get(row.url).get(id);
     assert.ok(apid && person.death?.date && person.citations.some(c => c.apids.includes('1,7602::' + apid)), id);
-    matchedQuincyAndKnox1900.get(row.url).add(id);
+    matchedAdditional1900.get(row.url).add(id);
     const undated = savedRecordsForIndividual({ ...person, death: {} }, effective.sources);
     assert.ok(!undated.some(record => record.url === row.url));
     assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':7602')));
   }
 }
-for (const [url, expected] of quincyAndKnox1900) {
-  assert.deepEqual([...matchedQuincyAndKnox1900.get(url)].sort(), [...expected.keys()].sort(), url);
+for (const [url, expected] of verifiedAdditional1900) {
+  assert.deepEqual([...matchedAdditional1900.get(url)].sort(), [...expected.keys()].sort(), url);
 }

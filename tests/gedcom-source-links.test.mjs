@@ -186,6 +186,7 @@ assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
 // Exact 1910 originals replace only the verified household citations.
 const verifiedSchedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po662unit/page/n262.jpg', new Map([['I40538616105','197963521'],['I40538616106','197963523'],['I350114266116','197963517'],['I350114266160','12356307'],['I352051065918','197963522'],['I352051065920','197963518'],['I352051065922','197963519'],['I352051065923','197963520']])],
   ['https://archive.org/download/13thcensus1910po1485unit/page/n42.jpg', new Map([['I40538615983','26887866'],['I40538615579','157484230'],['I40538616738','157484231'],['I40538616018','157484232'],['I40538615985','157484233'],['I40538615984','157484234']])],
   ['https://archive.org/download/13thcensus1910po1156unit/page/n600.jpg', new Map([['I352093458973','21180215'],['I352093461326','135098353'],['I352093461342','135098354'],['I352093461328','135098355'],['I352093461331','135098357'],['I352093461334','135098358']])],
   ['https://archive.org/download/13thcensus1910po647unit/page/n936.jpg', new Map([['I79011541716','12086534'],['I79011541718','197255101'],['I40538615850','197255103'],['I79011541719','197255102'],['I79011541720','197255105']])],
@@ -216,6 +217,7 @@ for (const [url, expected] of verifiedSchedules1910) {
 
 // Match abbreviated 1930 EDs only on the exact reel and in the right county.
 const verifiedSchedules1930 = new Map([
+  ['https://archive.org/download/michigancensus00reel1010/page/n292.jpg', new Map([['I40538615166','11018487'],['I40538615168','11018488'],['I40538615169','11018475'],['I40538615174','11018503']])],
   ['https://archive.org/download/michigancensus00reel972/page/n293.jpg', new Map([['I40538615803','13096794'],['I40538615865','13096824'],['I350084096648','13096805'],['I350084096930','13096803'],['I350084097073','13096827'],['I350084097079','13096810'],['I350084097080','13096830']])],
   ['https://archive.org/download/michigancensus00reel993/page/n1184.jpg', new Map([['I40538615398','14261164'],['I40538615400','14261189'],['I40538615419','14261174'],['I40538615453','14261184'],['I40538615850','14261166']])],
   ['https://archive.org/download/michigancensus00reel994/page/n479.jpg', new Map([['I40538615372','14509232'],['I40538615399','90906487'],['I40538615415','14509244'],['I40538615425','14509722'],['I40538616845','90906490'],['I40538616857','14509731'],['I40538616861','14509231']])],
@@ -359,6 +361,7 @@ for (const [path,expected] of replacements1940) {
 }
 
 const replacements1920 = new Map([
+  ['https://archive.org/download/14thcensusofpopu784unit/page/n582.jpg', new Map([['I40538616106','40494804'],['I350114266116','40494801'],['I350114266160','40494800'],['I352051065920','40494802'],['I352051065922','40494803']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n904.jpg', new Map([['I40538616824','40509676'],['I40538615173','40509677'],['I40538615171','40509678'],['I40538615174','40509679'],['I40538615169','40509680'],['I40538615168','40509681']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n635.jpg', new Map([['I350101100547','17567649'],['I350101092821','17567650'],['I350101100548','17567652'],['I350101100550','17567653'],['I350101100549','17567654']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n1126.jpg', new Map([['I79013119395','40520178'],['I79013118517','40520179'],['I79013119938','40520180'],['I79013119937','40520181']])],
@@ -398,4 +401,25 @@ for (const [id, person] of effective.individuals) {
 }
 for (const [url, expected] of replacements1920) {
   assert.deepEqual([...new Set(found1920.get(url))].sort(), [...expected.keys()].sort(), url);
+}
+
+// The original Kuortane marriage and communion book agree on November.
+// Keep the existing family intact and do not turn census estimates into weddings.
+const makiFamily = effective.families.get('F2090');
+assert.equal(makiFamily.husb, 'I350114266160');
+assert.equal(makiFamily.wife, 'I350114266116');
+assert.equal(makiFamily.marriage.date, '9 NOV 1879');
+assert.ok(makiFamily.citations.some(c => c.sourceId === 'S_LAA_KUORTANE_SELKA_MARRIAGE_1879' && c.context === 'marr'));
+assert.deepEqual([...makiFamily.children].sort(),
+  ['I352289214258','I352051065920','I352051065922','I352051065923','I40538616105','I352289215326','I352051065918','I40538616106','I352289214257'].sort());
+assert.equal(effective.individuals.get('I350114266160').name,'William Maki');
+const makiBirth = effective.individuals.get('I350114266160').birth;
+assert.equal(makiBirth.date,'28 Apr 1853');
+assert.ok(effective.individuals.get('I350114266160').citations.some(c=>c.sourceId==='S_LAA_KUORTANE_WILHELM_BIRTH_1853' && c.context==='birt'));
+const susannaMaki = effective.individuals.get('I350114266116');
+assert.equal(susannaMaki.death.date,'1927');
+assert.ok(susannaMaki.rawLines.some(line=>line.includes('5 March 1956')));
+assert.ok(susannaMaki.citations.some(c=>c.sourceId==='S_LAA_ISHPEMING_CEMETERY_MAKI_14_59' && c.context==='deat'));
+for (const id of ['I350114266160','I350114266116']) {
+  assert.ok(savedRecordsForIndividual(effective.individuals.get(id),effective.sources).some(row=>row.url.endsWith('/vihityt_1856-1884_uk331/33.htm')));
 }

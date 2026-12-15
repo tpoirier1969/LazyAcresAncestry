@@ -184,6 +184,27 @@ for (const [id, individual] of effective.individuals) {
 }
 assert.deepEqual(matchedHillmans.sort(), hillmanIds);
 
+// These two original Ward 2 sheets record separate Kauppila households.
+const ward2Schedules1910 = new Map([
+  ['https://archive.org/download/13thcensus1910po662unit/page/n27.jpg', new Map([['I40538616850','12353036'],['I40538615782','197952303'],['I40538615826','197952304'],['I40538615837','197952305'],['I40538615776','197952306']])],
+  ['https://archive.org/download/13thcensus1910po662unit/page/n41.jpg', new Map([['I40538616840','12353256'],['I40538615819','197952999'],['I40538614995','197953000'],['I40538615828','197953001'],['I40538615798','197953002'],['I40538615814','197953003'],['I40538615805','197953004'],['I40538615836','197953005']])],
+]);
+const foundWard2Schedules1910 = new Map([...ward2Schedules1910.keys()].map(url => [url, new Set()]));
+for (const [id, person] of effective.individuals) {
+  for (const row of savedRecordsForIndividual(person, effective.sources)) {
+    if (!foundWard2Schedules1910.has(row.url) || !/Ancestry record reference/.test(row.detail)) continue;
+    const apid = ward2Schedules1910.get(row.url).get(id);
+    assert.ok(apid && person.death.date && person.citations.some(c => c.apids.includes('1,7884::' + apid)), id);
+    foundWard2Schedules1910.get(row.url).add(id);
+    const undated = savedRecordsForIndividual({...person, death: {}}, effective.sources);
+    assert.ok(!undated.some(record => record.url === row.url && /Ancestry record reference/.test(record.detail)));
+    assert.ok(undated.some(record => record.url.endsWith('/' + apid + ':7884')));
+  }
+}
+for (const [url, expected] of ward2Schedules1910) {
+  assert.deepEqual([...foundWard2Schedules1910.get(url)].sort(), [...expected.keys()].sort(), url);
+}
+
 // Same roll, district and page identify an exact 1900 original. The
 // neighboring Hillman household is not added to anyone's genealogy.
 const hillman1900 = 'https://archive.org/download/12thcensusofpopu728unit/page/n507.jpg';

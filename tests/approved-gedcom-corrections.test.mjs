@@ -349,8 +349,8 @@ for(const [id,f] of before.families){
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
   case 'F31': expected.children=replaceChild(expected.children,'I40539171385',null); break;
-  case 'F1172': expected.children.push('I79006781078'); break; // state birth file 236970 and 1941 Newell notice
-  case 'F2892': expected.children=replaceChild(expected.children,'I79006781078',null); break;
+  case 'F1172': expected.children.push('I79006781078','I79006781081'); break; // state birth file 236970 and 1941 Newell notice
+  case 'F2892': expected.children=expected.children.filter(id=>!['I79006781078','I79006781081','I352123196723','I352123196721'].includes(id)); break;
   case 'F1452': expected.children=replaceChild(expected.children,'I40538616866',null); break;
   case 'F276': expected.children=expected.children.filter(id=>!ohrMoved.includes(id)); break;
   case 'F277': expected.children.push(...ohrMoved); break;
@@ -405,7 +405,7 @@ const changedChildren=new Set([split,'I352049443923','I352058293354','I405386157
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
- if(r.familyId==='F2892'&&r.type!=='spouse'&&r.to==='I79006781078') continue;
+ if(r.familyId==='F2892'&&r.type!=='spouse'&&['I79006781078','I79006781081','I79006781083','I79006781079'].includes(r.to)) continue;
  if(r.familyId==='F31'&&r.type!=='spouse'&&r.to==='I40539171385') continue;
  if(r.familyId==='F1700'&&r.type==='spouse'&&[r.from,r.to].includes('I350197971021')) continue;
  if(r.familyId==='F1456'&&r.type!=='spouse'&&hannukselaChildren.includes(r.to)) continue;

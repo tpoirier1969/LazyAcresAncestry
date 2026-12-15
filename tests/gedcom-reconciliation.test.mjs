@@ -274,6 +274,10 @@ for (const [id, family] of rawFamilies) {
         assert.ok(!edges.has(k),'contradicted parent link survived the Karstula correction');
         continue;
       }
+      if(id==='F2892'&&['I79006781083','I79006781079'].includes(child)){
+        assert.ok(!edges.has(k),'contradicted Kosola duplicate parent link survived');
+        continue;
+      }
       assert.ok(edges.has(k), 'approved identity merge lost parent link '+k); affectedEdges.add(k);
     }
   }

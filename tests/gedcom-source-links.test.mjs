@@ -577,7 +577,25 @@ assert.equal(howardKosola.birth.date, '1 MAR 1923');
 assert.deepEqual(howardKosola.famc.map(f => f.familyId), ['F1172']);
 assert.ok(effective.families.get('F1172').children.includes(howardKosola.id));
 assert.ok(!effective.families.get('F2892').children.includes(howardKosola.id));
-assert.ok(effective.families.get('F2892').children.includes('I79006781081'));
+
+for (const id of ['I79006781081','I352123196723','I352123196721']) {
+ assert.deepEqual(effective.individuals.get(id).famc.map(f=>f.familyId), ['F1172']);
+ assert.ok(effective.families.get('F1172').children.includes(id));
+ assert.ok(!effective.families.get('F2892').children.includes(id));
+ assert.deepEqual(effective.relationships.filter(r=>r.to===id&&r.type==='parent').map(r=>r.from).sort(), ['I352123196717','I79005865805']);
+}
+assert.equal(effective.families.get('F2892').husb,'I79006781077');
+for (const id of ['I79006781083','I79006781079']) assert.ok(!effective.individuals.has(id));
+const victorCensus1940 = "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/sd/butte-county/ed/10-34/m-t0627-03850-00353.jpg";
+const jennieCensus1950 = "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-South_Dakota/43290879-South_Dakota-012707/43290879-South_Dakota-012707-0002.jpg";
+for (const id of ["I352123196717", "I79005865805", "I352123196723", "I79006781078", "I352123196721", "I79006781081", "I352123196726"]) {
+ assert.ok(savedRecordsForIndividual(effective.individuals.get(id),effective.sources).some(row=>row.url===victorCensus1940), id);
+}
+for (const id of ["I79005865805", "I79006781078", "I79006781081", "I352123196726"]) {
+ assert.ok(savedRecordsForIndividual(effective.individuals.get(id),effective.sources).some(row=>row.url===jennieCensus1950), id);
+}
+assert.ok(!savedRecordsForIndividual(effective.individuals.get('I352123196728'),effective.sources).some(row=>[victorCensus1940,jennieCensus1950].includes(row.url)));
+
 for (const [id, url] of [
  ['I79006781078', "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F84564802224FD45C78211CA9DADBB36F745F7ACF7B73EC80B216EEC75484939F2436821C3A"],
  ['I352123196723', "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F845648022234D7896589B1367F9188ED5B8990A4EBC9532113169133FC160478AD372B567F"],

@@ -6,10 +6,11 @@ const I1='I40538615779',I2='I40538615602',I3='I40538616653';
 const id='10000000-1000-4000-8000-000000000000',other='20000000-1000-4000-8000-000000000000';
 const title='Synthetic group photo',known=[I1,I2,I3];
 const row={photo_id:id,title,has_preview:true},personRow={id,title,published:true,thumbnail_path:'db/synthetic',source_catalog_id:'test',audit_source:{fields:{'Genealogy person ID(s)':known.map((id,i)=>'Fixture Person '+(i+1)+': '+id).join('; ')}}};
-const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_width:.4,crop_height:.6}]]);
+const original={gedcom_id:I1,photo_id:other,crop_x:0,crop_y:0,crop_width:.4,crop_height:.6};
+const saved=new Map([[I1,original],[I3,{...original,gedcom_id:I3}]]);
 (async()=>{
  const browser=await chromium.launch({executablePath:process.env.CHROMIUM_EXECUTABLE,args:['--no-sandbox','--disable-webgl']});
- const writes=[];
+ const writes=[],annotationWrites=[];
  try{
   for(const [editor,width] of [[true,390],[false,1280]]){
    const context=await browser.newContext({viewport:{width,height:850},hasTouch:width<500});
@@ -29,6 +30,17 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     if(req.method()==='OPTIONS')return route.fulfill({headers,status:204});
     const request=()=>req.postDataJSON();
     let json=[];
+    if(p.endsWith('/auth/v1/user'))json={id:'fixture-editor'};
+    if(p.endsWith('_photo_annotations')&&req.method()==='POST'){
+     assert.equal(editor,true);
+     annotationWrites.push(request());
+    }
+    if(p.endsWith('_photo_annotations')&&req.method()==='GET')json=[{
+     id:'fixture-region',photo_id:id,gedcom_id:I3,annotation_type:'person',status:'approved',note:'',
+     proposed_changes:{person_name:'Fixture Person 3',value:'identity:identify'},
+     region:{x:.7,y:.2,width:.2,height:.4,coordinate_space:'normalized-preview-v1',preview_sha256:sha},
+     created_at:'2026-12-01T00:00:00Z',
+    }];
     if(p.endsWith('_archive_count'))json=1;
     if(p.endsWith('_archive_editors'))json=editor?[{user_id:'fixture'}]:[];
     if(p.endsWith('_photos')||p.endsWith('_public_gallery'))json=[personRow];
@@ -55,6 +67,10 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     await detail.getByRole('button',{name:'Tag a person',exact:true}).click();
     assert.equal(await detail.locator('#kind').inputValue(),'person');
     assert.equal(await detail.locator('#personChoice').evaluate(el=>document.activeElement===el),true);
+    await detail.getByRole('button',{name:/Fixture Person 3/}).click();
+    const identification=detail.getByRole('img',{name:'Fixture Person 3 — identification from this photo'});
+    await identification.waitFor();
+    assert.ok(await identification.evaluate(c=>{const [r,,b]=c.getContext('2d').getImageData(120,150,1,1).data;return b>r;}));
     await firstName.click();
     await detail.getByText('No saved profile crop from this photo.').waitFor();
     const cropLink=detail.getByRole('link',{name:'Crop profile photo for Fixture Person 1'});
@@ -69,6 +85,20 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     assert.equal(await cropOther.count(),2); // named tags without linked tree IDs cannot be saved
     const savedStrip=dialog.getByRole('region',{name:'Saved portraits from this photo'});
     assert.equal(await savedStrip.count(),0,'a crop from another photo is not listed');
+    await dialog.getByRole('button',{name:'Save identification only',exact:true}).click();
+    await dialog.getByText(/Identification saved for review/).waitFor();
+    assert.equal(await dialog.getByRole('button',{name:'Save identification only',exact:true}).isDisabled(),true);
+    assert.deepEqual(saved.get(I1),original,'the existing profile picture is not replaced');
+    assert.deepEqual(writes,[],'identification does not call the profile photo RPC');
+    assert.equal(annotationWrites.length,1);
+    const annotation=annotationWrites[0];
+    assert.equal(annotation.photo_id,id);
+    assert.equal(annotation.gedcom_id,I1);
+    assert.equal(annotation.proposed_changes.value,'identity:identify');
+    assert.equal(annotation.region.preview_sha256,sha);
+    assert.equal(annotation.region.coordinate_space,'normalized-preview-v1');
+    assert.equal(annotation.status,'proposed');
+    tree.once('dialog',prompt=>prompt.accept());
     await dialog.getByRole('button',{name:'Use as Profile Photo'}).click();
     await dialog.getByText(/Profile photo saved for/).waitFor();
     await savedStrip.getByRole('img').first().waitFor();
@@ -109,6 +139,7 @@ const saved=new Map([[I3,{gedcom_id:I3,photo_id:other,crop_x:0,crop_y:0,crop_wid
     await page.goto(origin+'/family-tree.html?person='+I1+'&portraitPhoto='+id);
     await page.getByRole('dialog',{name:'Person photo gallery'}).getByText('All Photos',{exact:false}).waitFor();
     assert.equal(await page.getByRole('button',{name:'Use as Profile Photo'}).count(),0);
+    assert.equal(await page.getByRole('button',{name:'Save identification only'}).count(),0);
    }
    assert.deepEqual(errors,[]);
    console.log(width+'px '+(editor?'editor reused one photo for two people':'signed-out gallery showed only same-photo saved crops'));

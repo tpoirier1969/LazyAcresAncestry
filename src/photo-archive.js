@@ -349,15 +349,19 @@ function mountPhotoPersonPreview(r,section,buttons,panel){
   for(const item of buttons)item.setAttribute('aria-expanded',String(item===button&&opening));
   panel.hidden=!opening;panel.replaceChildren();
   if(!opening)return;
-  const status=element('p','Looking up saved portrait…');
+  const status=element('p','Looking up a crop from this photo…');
   status.setAttribute('role','status');panel.append(status);
   try{
    const row=(await getPublicPortraitIndex()).get(normalizedGedcomId(id));
    if(!stillSelected())return;
-   const crop=row?.photo_id===r.id?Object.fromEntries(['x','y','width','height'].map(k=>{
+   const portraitCrop=row?.photo_id===r.id?Object.fromEntries(['x','y','width','height'].map(k=>{
     const v=row['crop_'+k];return [k,v==null||v===''?NaN:Number(v)];
    })):null;
-   if(!validCrop(crop)){status.textContent='No saved profile crop from this photo.';return;}
+   const approvedRegions=noteRows.filter(n=>n.status==='approved'&&n.annotation_type==='person'&&
+    ['identity:identify','identity:confirm','identity:correct'].includes(n.proposed_changes?.value)&&
+    normalizedGedcomId(n.gedcom_id)===normalizedGedcomId(id)).map(n=>n.region)
+    .filter(v=>v?.coordinate_space==='normalized-preview-v1'&&validCrop(v)&&v.preview_sha256);
+   if(!approvedRegions.length&&!validCrop(portraitCrop)){status.textContent='No saved profile crop from this photo.';return;}
    const img=section.closest('dialog')?.querySelector('.imageViewport img');
    if(!img)throw Error('Preview not found');
    if(r.thumbnail_path?.startsWith('db/')&&!img.getAttribute('src')){
@@ -366,12 +370,18 @@ function mountPhotoPersonPreview(r,section,buttons,panel){
    }
    await img.decode();
    if(!stillSelected())return;
+   const digest=approvedRegions.length?await archivePreviewDigest(img.currentSrc||img.src):null;
+   if(!stillSelected())return;
+   const faceCrop=digest&&approvedRegions.find(region=>region.preview_sha256===digest);
+   const crop=faceCrop||portraitCrop;
+   if(!validCrop(crop)){status.textContent='No saved profile crop from this photo.';return;}
+   const caption=name+(faceCrop?' — identification from this photo':' — saved profile crop');
    const canvas=element('canvas');
    canvas.width=240;canvas.height=300;canvas.setAttribute('role','img');
-   canvas.setAttribute('aria-label',name+' — saved profile crop');
+   canvas.setAttribute('aria-label',caption);
    const w=img.naturalWidth,h=img.naturalHeight;
    canvas.getContext('2d').drawImage(img,crop.x*w,crop.y*h,crop.width*w,crop.height*h,0,0,240,300);
-   status.textContent=name+' — saved profile crop';
+   status.textContent=caption;
    panel.append(canvas);
   }catch{if(stillSelected())status.textContent='Saved portrait preview unavailable.';}
  };

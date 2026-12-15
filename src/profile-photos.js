@@ -1,6 +1,7 @@
 import { ARCHIVE_SESSION_KEY, normalizeArchiveSession } from './private-family.js';
 import { archivePreviewDigest } from './preview-region.js';
-import { displayPhotoCount, linkedPhotosForPerson } from './gedcom.js';
+import { identityProposal } from './photo-research.js';
+import { compactDateLabel, displayPhotoCount, linkedPhotosForPerson } from './gedcom.js';
 // Archive-backed profile portraits. A user explicitly chooses the person/crop.
 // Original files stay untouched; only a photo reference and normalized crop
 // coordinates are persisted. Canvas crops exist in browser memory.
@@ -223,6 +224,55 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    document.body.append(dialog);
   }
   return dialog;
+ }
+ async function openMissingPortraits(getPeople){
+  if(!canNavigateMissingPortraits()||dirty||saving)return;
+  picker().setAttribute('aria-label','Missing Portraits');
+  const token=++activeToken;
+  const heading=el('h2','Missing Portraits'),bar=el('div',null,'picker-toolbar');
+  bar.append(button('Close',closePicker));
+  const status=el('p','Checking the portrait queue…');
+  status.setAttribute('role','status');
+  dialog.replaceChildren(heading,bar,status);
+  if(!dialog.open)dialog.showModal();
+  const current=()=>token===activeToken&&dialog.open&&canNavigateMissingPortraits();
+  try{
+   await refreshDismissals();
+   if(!current())return;
+   if(!getPeople().length){status.textContent='No missing portraits with linked photos.';return;}
+   const label=el('label','Find a person','picker-queue-search');
+   const query=el('input');query.type='search';query.autocomplete='off';
+   label.append(query);
+   const list=el('ul',null,'picker-queue-list');
+   const render=()=>{
+    if(!current())return;
+    const term=query.value.trim().toLocaleLowerCase();
+    const results=getPeople().filter(person=>person.name.toLocaleLowerCase().includes(term));
+    list.replaceChildren(...results.map(person=>{
+     const row=el('li');
+     const choose=button('',()=>{
+      if(!current())return;
+      if(!getPeople().some(candidate=>candidate.id===person.id)){render();return;}
+      onNextMissingPortrait(person);
+      void open(person);
+     });
+     const born=compactDateLabel(person.birth?.date),died=compactDateLabel(person.death?.date);
+     const dates=[born&&'b. '+born,died&&'d. '+died].filter(Boolean);
+     const count=person.photoCount;
+     choose.append(el('strong',person.name),el('small',[...dates,count+' linked '+(count===1?'photo':'photos')].join(' · ')));
+     row.append(choose);
+     return row;
+    }));
+    status.textContent=results.length ? results.length+(results.length===1?' person':' people') : 'No matching people.';
+   };
+   dialog.append(label,list);
+   query.addEventListener('input',render);
+   render();
+  }catch(e){
+   if(!current())return;
+   status.textContent='Could not load the portrait list.';
+   bar.append(button('Retry',()=>void openMissingPortraits(getPeople)));
+  }
  }
  async function openDismissed(){
   picker().setAttribute('aria-label','Dismissed portraits');
@@ -492,21 +542,40 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
    const slider=(label,min,max,step,value)=>{const l=el('label',label),input=el('input');input.type='range';input.min=min;input.max=max;input.step=step;input.value=value;l.append(input);controls.append(l);return input;};
    controls.append(el('strong','Portrait preview'),canvas);
    const zoom=slider('Zoom',1,Math.max(12,initial.zoom),.05,initial.zoom),x=slider('Horizontal position',0,100,.1,initial.px*100),y=slider('Vertical position',0,100,.1,initial.py*100);
-   let crop;
-   const update=(changed=true)=>{crop=cropFromControls(img.naturalWidth,img.naturalHeight,+zoom.value,+x.value/100,+y.value/100);Object.assign(box.style,{left:crop.x*100+'%',top:crop.y*100+'%',width:crop.width*100+'%',height:crop.height*100+'%'});drawCrop(canvas,img,crop);if(changed)dirty=true;};
+   let crop,lastIdentification=null;
+   const isSavedIdentification=()=>lastIdentification!==null&&JSON.stringify(crop)===lastIdentification;
+   const update=(changed=true)=>{crop=cropFromControls(img.naturalWidth,img.naturalHeight,+zoom.value,+x.value/100,+y.value/100);Object.assign(box.style,{left:crop.x*100+'%',top:crop.y*100+'%',width:crop.width*100+'%',height:crop.height*100+'%'});drawCrop(canvas,img,crop);saveIdentification.disabled=saving||isSavedIdentification();if(changed)dirty=true;};
    for(const input of [zoom,x,y])input.oninput=()=>update();
    const place=e=>{const rect=stage.getBoundingClientRect();const cx=(e.clientX-rect.left)/rect.width,cy=(e.clientY-rect.top)/rect.height;x.value=String(Math.max(0,Math.min(100,(cx-crop.width/2)/Math.max(1e-8,1-crop.width)*100)));y.value=String(Math.max(0,Math.min(100,(cy-crop.height/2)/Math.max(1e-8,1-crop.height)*100)));update();};
    stage.onpointerdown=e=>{if(e.button!==0)return;stage.setPointerCapture(e.pointerId);place(e);};stage.onpointermove=e=>{if(stage.hasPointerCapture(e.pointerId))place(e);};
+   const digestPromise=archivePreviewDigest(src);
+   const saveIdentification=button('Save identification only',async()=>{
+    if(saving||isSavedIdentification())return;
+    saving=true;use.disabled=saveIdentification.disabled=true;stage.inert=true;
+    for(const input of [zoom,x,y,reset])input.disabled=true;
+    status.textContent='Saving…';
+    try{
+     const digest=await digestPromise;
+     await saveFaceIdentification(person,row.photo_id,crop,digest);
+     lastIdentification=JSON.stringify(crop);
+     if(token===activeToken){
+      dirty=false;
+      status.textContent='Identification saved for review. '+person.name+'’s profile portrait is unchanged.';
+      void refreshPeople(portraitPeople(person,row.photo_id).then(records=>({records}),()=>({error:true})));
+     }
+    }catch(e){if(token===activeToken)status.textContent=e.message;}
+    finally{saving=false;use.disabled=false;saveIdentification.disabled=isSavedIdentification();stage.inert=false;for(const input of [zoom,x,y,reset])input.disabled=false;}
+   });
    const use=button('Use as Profile Photo',async()=>{
     if(saving)return;
     const existing=profiles.get(normalizedGedcomId(person.id));
     if(existing&&existing.photo_id!==row.photo_id&&!confirm('Replace '+person.name+'’s current profile photo?'))return;
-    saving=true;use.disabled=true;stage.inert=true;for(const input of [zoom,x,y,reset])input.disabled=true;status.textContent='Saving…';
+    saving=true;use.disabled=saveIdentification.disabled=true;stage.inert=true;for(const input of [zoom,x,y,reset])input.disabled=true;status.textContent='Saving…';
     try{
      await save(person,row.photo_id,crop);
      if(token===activeToken){dirty=false;showSavedCrops(savedCrops,img,row.photo_id);status.textContent='Profile photo saved for '+person.name+'. Choose another person to crop from this photo.';}
     }catch(e){if(token===activeToken)status.textContent=e.message;}
-    finally{saving=false;use.disabled=false;stage.inert=false;for(const input of [zoom,x,y,reset])input.disabled=false;}
+    finally{saving=false;use.disabled=false;saveIdentification.disabled=isSavedIdentification();stage.inert=false;for(const input of [zoom,x,y,reset])input.disabled=false;}
    });use.className='picker-save';
    const reset=button('Reset crop',()=>{zoom.value=1;x.value=50;y.value=50;update();});
    let switching=false;
@@ -524,20 +593,39 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
     }catch(e){if(token===activeToken)status.textContent=e.message;}
     finally{switching=false;}
    };
-   controls.append(reset,use,status);layout.append(photoColumn,controls);
+   controls.append(reset,use,...(person.living!==false||person.privateRelative?[]:[saveIdentification]),status);layout.append(photoColumn,controls);
    dialog.replaceChildren(head,bar,el('p','Position the frame over '+person.name+'. Drag on the photograph or adjust the sliders.'),layout,el('small',row.association||'Catalog association; verify the pictured individual before saving.'));update(false);
    layout.classList.add('with-people');
    const placeholder=el('aside','Loading person labels…','picker-people');layout.append(placeholder);
-   void Promise.all([labels,archivePreviewDigest(src)]).then(([result,digest])=>{
+   let panel=placeholder;
+   const refreshPeople=async request=>{
+    const [result,digest]=await Promise.all([request,digestPromise]);
     if(token!==activeToken||!dialog.open)return;
     if(result.error){placeholder.textContent='Person labels unavailable. You can still crop this photo manually.';return;}
-    placeholder.replaceWith(peoplePanel(person,result.records,digest,stage,region=>{
+    for(const old of stage.querySelectorAll('.picker-face-marker'))old.remove();
+    const nextPanel=peoplePanel(person,result.records,digest,stage,region=>{
      const next=cropControlsForRegion(img.naturalWidth,img.naturalHeight,region,Number(zoom.max));
      if(!next)return;
      zoom.value=String(next.zoom);x.value=String(next.px*100);y.value=String(next.py*100);update();
-    },switchPerson));
-   });
+    },switchPerson);
+    panel.replaceWith(nextPanel);panel=nextPanel;
+   };
+   void refreshPeople(labels);
   }catch(e){if(token===activeToken)dialog.replaceChildren(title(person,'Photograph unavailable'),toolbar(person,back),el('p',e.message));}
+ }
+ async function saveFaceIdentification(person,photoId,crop,digest){
+  const s=await editorSession();
+  if(!s)throw Error('Researcher sign-in required. Sign in through the archive and retry.');
+  if(!validPortraitPhotoId(photoId)||!validCrop(crop)||!digest)throw Error('Could not verify the crop against the archived preview.');
+  const proposal=identityProposal({action:'identify',chosen:{key:normalizedGedcomId(person.id),label:person.name}});
+  if(proposal.error||!proposal.gedcomId||person.living!==false||person.privateRelative)throw Error('Could not identify this person in the public archive.');
+  const user=await request('/auth/v1/user',undefined,s.access_token);
+  if(!user?.id)throw Error('Could not verify the signed-in editor.');
+  await request('/rest/v1/'+prefix+'photo_annotations',{
+   photo_id:photoId,author_id:user.id,annotation_type:'person',gedcom_id:proposal.gedcomId,
+   note:proposal.note,proposed_changes:proposal.changes,status:'proposed',
+   region:{...crop,coordinate_space:'normalized-preview-v1',preview_sha256:digest},
+  },s.access_token);
  }
  async function save(person,photoId,crop){
   const s=await editorSession();if(!s)throw Error('Researcher sign-in required. Sign in through the archive and retry.');
@@ -547,7 +635,7 @@ export function createProfilePhotoController(config,{onChange=()=>{},onCountChan
   if(photoId){const row={gedcom_id:id,photo_id:photoId,crop_x:crop.x,crop_y:crop.y,crop_width:crop.width,crop_height:crop.height};profiles.set(id,row);await apply(person,row);}else{profiles.delete(id);await apply(person,null);}
  }
  const hasUnsavedChanges=()=>Boolean(dialog?.open&&(dirty||saving));
- return {initialize,open,openDismissed,refreshDismissals,refreshPhotoCount,hasUnsavedChanges,
+ return {initialize,open,openMissingPortraits,openDismissed,refreshDismissals,refreshPhotoCount,hasUnsavedChanges,
   prioritizePortraits(visibleIds=[],focusedId){priorityIds=[...new Set([focusedId,...visibleIds].filter(Boolean).map(normalizedGedcomId))];},
   restoreArchiveSession:session, archiveEditorSession:editorSession,
   hasDismissalAccess:()=>dismissalEditor,

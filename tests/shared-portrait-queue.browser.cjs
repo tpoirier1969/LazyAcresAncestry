@@ -78,7 +78,7 @@ target.searchParams.set('person',personId);
     await Promise.all([other].map(refresh));
     await Promise.all(signedIn.map(p=>queue(p,1).waitFor()));
     await queue(editor,1).click();
-    await editor.getByRole("button",{name:"Photos (1)",exact:true}).click();
+    await editor.getByRole('dialog',{name:'Missing Portraits',exact:true}).locator('.picker-queue-list button').click();
     const gallery=editor.getByRole('dialog',{name:'Person photo gallery'});
     await gallery.getByRole('button',{name:'No Usable Portrait',exact:true}).click();
     await gallery.waitFor({state:'hidden'});

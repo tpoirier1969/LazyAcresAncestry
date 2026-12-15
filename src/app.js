@@ -283,7 +283,8 @@ function wireRailToggle() {
 function wirePortraitQueue(archiveSession) {
   missingPortraitButton=document.createElement('button');
   missingPortraitButton.type='button';
-  missingPortraitButton.title='Go to the next person with linked photographs but no profile picture';
+  missingPortraitButton.title='Choose a person with linked photographs but no profile picture';
+  missingPortraitButton.setAttribute('aria-haspopup','dialog');
   const portraitQueue=document.querySelector('.portrait-queue');
   dismissedPortraitButton=document.createElement('button');
   dismissedPortraitButton.type='button';
@@ -291,15 +292,7 @@ function wirePortraitQueue(archiveSession) {
   dismissedPortraitButton.hidden=true;
   portraitQueue.append(missingPortraitButton,dismissedPortraitButton);
   portraitQueue.hidden=false;
-  missingPortraitButton.addEventListener('click',async()=>{
-    if(!archiveSession.valid())return;
-    missingPortraitButton.disabled=true;
-    try{
-      await profilePhotos.refreshDismissals();
-      if(archiveSession.valid())advanceMissingPortrait();
-    }catch(e){missingPortraitButton.title='Could not refresh dismissed portraits. Try again.';console.warn(e);}
-    finally{updateMissingPortraitButton();}
-  });
+  missingPortraitButton.addEventListener('click',()=>void profilePhotos.openMissingPortraits(missingPortraitPeople));
   dismissedPortraitButton.addEventListener('click',()=>void profilePhotos.openDismissed());
   const refreshPortraitQueue=()=>{
     if(archiveSession.valid() && portraitQueueReady)void profilePhotos.refreshDismissals().catch(e=>console.warn('Dismissed portraits unavailable',e));

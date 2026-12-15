@@ -393,6 +393,7 @@ const replacements1920 = new Map([
   ['https://archive.org/download/14thcensusofpopu762unit/page/n85.jpg', new Map([['I350008414399','17542109'], ['I350008414401','17542110']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n86.jpg', new Map([['I350008256531','17542112'], ['I350172985873','17542113'], ['I350172986049','17542114'], ['I350172985875','17542115'], ['I350172985877','17542116'], ['I350172985872','17542118']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n582.jpg', new Map([['I40538616106','40494804'],['I350114266116','40494801'],['I350114266160','40494800'],['I352051065920','40494802'],['I352051065922','40494803']])],
+  ['https://archive.org/download/14thcensusofpopu1975unit/page/n1020.jpg', new Map([['I350101094282','71476427'],['I350101094762','71476429'],['I350101094765','71476430'],['I350101094767','71476431']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n1107.jpg', new Map([['I40538615869','40519292'],['I40538615837','40519293']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n904.jpg', new Map([['I40538616824','40509676'],['I40538615173','40509677'],['I40538615171','40509678'],['I40538615174','40509679'],['I40538615169','40509680'],['I40538615168','40509681']])],
   ['https://archive.org/download/14thcensusofpopu762unit/page/n635.jpg', new Map([['I350101100547','17567649'],['I350101092821','17567650'],['I350101100548','17567652'],['I350101100550','17567653'],['I350101100549','17567654']])],
@@ -419,6 +420,9 @@ const replacements1920 = new Map([
   ['https://archive.org/download/14thcensusofpopu769unit/page/n962.jpg', new Map([['I40538615372','74957663'],['I40538615374','74957661'],['I40538615393','74957657'],['I40538615399','74957660'],['I40538615415','74957656'],['I40538615425','74957662'],['I40538615436','74957658'],['I40538616845','74957654'],['I40538616857','74957659'],['I40538616861','74957655']])],
   ['https://archive.org/download/14thcensusofpopu784unit/page/n585.jpg', new Map([['I40538616347','40494922'],['I40538616428','40494923'],['I40538616431','40494930'],['I40538616472','40494921'],['I40538616541','40494929'],['I40538616377','40494931'],['I40538616385','40494928'],['I40538616393','40494925'],['I40538616440','40494924'],['I40538616464','40494926'],['I40538616562','40494927']])],
 ]);
+const laPointeUndatedRows = savedRecordsForIndividual(effective.individuals.get('I350101094768'), effective.sources);
+assert.ok(laPointeUndatedRows.some(row => row.url.endsWith('/71476428:6061')), 'La Pointe profile without a recorded death retains the legacy census link');
+assert.ok(!laPointeUndatedRows.some(row => row.url.endsWith('/n1020.jpg')));
 const found1920 = new Map([...replacements1920.keys()].map(url => [url, []]));
 for (const [id, person] of effective.individuals) {
   for (const row of savedRecordsForIndividual(person, effective.sources)) {

@@ -349,6 +349,8 @@ for(const [id,f] of before.families){
  const expected={husb:map(f.husb),wife:map(f.wife),children:f.children.map(map)};
  switch(id){
   case 'F31': expected.children=replaceChild(expected.children,'I40539171385',null); break;
+  case 'F1172': expected.children.push('I79006781078'); break; // state birth file 236970 and 1941 Newell notice
+  case 'F2892': expected.children=replaceChild(expected.children,'I79006781078',null); break;
   case 'F1452': expected.children=replaceChild(expected.children,'I40538616866',null); break;
   case 'F276': expected.children=expected.children.filter(id=>!ohrMoved.includes(id)); break;
   case 'F277': expected.children.push(...ohrMoved); break;
@@ -396,12 +398,14 @@ assert.deepEqual(shape(after.families.get(origin)),shape({husb:father,wife:mothe
 for(const [person,family] of [[split,'F792'],['I352058293354','F368'],['I40538615771',origin],['I40538615796','F795'],['I40538615802','F864']]){
  assert.equal(primaryFamilyOfOrigin(after.individuals.get(person)),family,person+' biological family');
 }
+assert.deepEqual(after.relationships.filter(r=>r.type==='parent'&&r.to==='I79006781078').map(r=>r.from).sort(),['I352123196717','I79005865805']);
 assert.equal(after.individuals.get('I40538615802').famc.find(f=>f.familyId==='F2445')?.pedigree,'step');
 const changedFamilies=new Set(['F715','F725','F792','F368','F2491','F2955','F1982','F765','F795','F864','F2445']);
 const changedChildren=new Set([split,'I352049443923','I352058293354','I40538615771','I40538615796','I40538615802','I40538615865',retired]);
 const key=r=>[r.from,r.to,r.type,r.familyId].join('|');
 const afterKeys=new Set(after.relationships.map(key));
 for(const r of before.relationships){
+ if(r.familyId==='F2892'&&r.type!=='spouse'&&r.to==='I79006781078') continue;
  if(r.familyId==='F31'&&r.type!=='spouse'&&r.to==='I40539171385') continue;
  if(r.familyId==='F1700'&&r.type==='spouse'&&[r.from,r.to].includes('I350197971021')) continue;
  if(r.familyId==='F1456'&&r.type!=='spouse'&&hannukselaChildren.includes(r.to)) continue;

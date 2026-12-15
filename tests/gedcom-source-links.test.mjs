@@ -571,6 +571,28 @@ assert.deepEqual(noreenKosola.famc, archivedKosolaGraph.individuals.get(noreenKo
 assert.ok(effective.individuals.has('I352123196729'));
 assert.ok(effective.individuals.has('I79006781077'));
 
+
+const howardKosola = effective.individuals.get('I79006781078');
+assert.equal(howardKosola.birth.date, '1 MAR 1923');
+assert.deepEqual(howardKosola.famc.map(f => f.familyId), ['F1172']);
+assert.ok(effective.families.get('F1172').children.includes(howardKosola.id));
+assert.ok(!effective.families.get('F2892').children.includes(howardKosola.id));
+assert.ok(effective.families.get('F2892').children.includes('I79006781081'));
+for (const [id, url] of [
+ ['I79006781078', "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F84564802224FD45C78211CA9DADBB36F745F7ACF7B73EC80B216EEC75484939F2436821C3A"],
+ ['I352123196723', "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F845648022234D7896589B1367F9188ED5B8990A4EBC9532113169133FC160478AD372B567F"],
+ ['I352123196721', "https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F84564802224AA88BF1221D058DF60E394E8781BAA693ECBB3401761948115F18367FBE816A"],
+ ['I352123196721', "https://www.vlm.cem.va.gov/HAROLDWILLIAMKOSOLA/E5F95C1"],
+ ['I79006781081', "https://www.vlm.cem.va.gov/MARVINHENRYKOSOLA/970595E"],
+ ['I352123196728', "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/sd/butte-county/ed/10-26/m-t0627-03850-00321.jpg"],
+]) {
+ assert.ok(savedRecordsForIndividual(effective.individuals.get(id), effective.sources).some(row => row.url === url && row.kind !== 'linked-photo'), id);
+}
+assert.equal(effective.individuals.get('I79006781081').death.date, '4 APR 1998');
+assert.equal(effective.individuals.get('I352123196721').death.date, '19 March 1995');
+assert.ok(effective.individuals.get('I352123196721').rawLines.includes('1 MILI U.S. Army, corporal'));
+assert.ok(effective.individuals.get('I79006781081').rawLines.includes('1 MILI U.S. Army, sergeant'));
+
 // Move the older sister's 1910 citation without merging either sibling.
 const olderAladalo = effective.individuals.get('I79007525425');
 const youngerAladalo = effective.individuals.get('I79008109403');

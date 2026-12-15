@@ -3054,3 +3054,18 @@ for(const [id, role] of [
   assert(p.citations.some(c=>c.sourceId==='S_438005793'));
  }
 }
+
+// The funeral home's explicitly captioned adult portrait is a source link
+// for Junior only; it does not identify the undated school-age scan.
+{
+ const junior=after.individuals.get('I352480509807');
+ const origin='https://www.bjorkandzhulkie.com/obituaries/matt-jr';
+ for(const id of ['I352480509807','I352480509808','I352487898554']){
+  const p=after.individuals.get(id);
+  const links=savedRecordsForIndividual(p,after.sources).filter(r=>r.url===origin&&r.kind==='linked-photo');
+  assert.equal(links.length,id===junior.id?1:0);
+  assert.deepEqual(p.famc,before.individuals.get(id).famc);
+  assert.deepEqual(p.fams,before.individuals.get(id).fams);
+ }
+ assert.equal(junior.birth.date,'11 NOV 1928');
+}

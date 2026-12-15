@@ -575,7 +575,7 @@ export const approvedRecordCorrections = [
     "changes": [
       [
         "1 BIRT\n2 DATE abt 1929\n2 PLAC Michigan\n2 SOUR @S_438005793@\n3 _APID 1,6224::11022014",
-        "1 BIRT\n2 DATE 11 NOV 1928\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR Bjork and Zhulkie Funeral Home, Matt Korpi Jr. obituary\n3 PAGE https://www.bjorkandzhulkie.com/obituaries/matt-jr\n2 SOUR @S_438005793@\n3 _APID 1,6224::11022014\n2 NOTE 1930 census formerly used for approximate birth year. Obituary confirms exact date and parents."
+        "1 BIRT\n2 DATE 11 NOV 1928\n2 PLAC Ishpeming, Marquette, Michigan, USA\n2 SOUR @S_LAA_MATT_KORPI_JR_OBITUARY_PORTRAIT_2011@\n3 PAGE Obituary masthead and notice give 11 November 1928 in Ishpeming.\n2 SOUR @S_438005793@\n3 _APID 1,6224::11022014\n2 NOTE 1930 census formerly used for approximate birth year. Obituary confirms exact date and parents."
       ]
     ]
   },
@@ -875,6 +875,7 @@ export const approvedRecordCorrections = [
 const approvedNewRecords = [
   "0 @S_LAA_NMU_KAARINA_KORPI_LUCAS_INTERVIEW_1994@ SOUR\n1 TITL Kaarina Korpi Lucas, oral history interview, 18 July 1994\n1 AUTH Northern Michigan University, Center for Upper Peninsula Studies\n1 PUBL Mary Tippett Andes interview, Ishpeming, pages 1–2.\n1 WWW https://nmu.edu/upperpeninsulastudies/sites/upperpeninsulastudies/files/2021-11/LUCAS_KAARINA.pdf#page=1",
   "0 @S_LAA_KAARINA_KORPI_LUCAS_OBITUARY_2013@ SOUR\n1 TITL Kaarina Korpi Lucas obituary\n1 AUTH Bjork & Zhulkie Funeral Home\n1 PUBL Kaarina Lucas, 27 November 1922–3 August 2013.\n1 WWW https://www.bjorkandzhulkie.com/obituaries/kaarina-lucas",
+  "0 @S_LAA_MATT_KORPI_JR_OBITUARY_PORTRAIT_2011@ SOUR\n1 _PHOTO @I352480509807@\n1 TITL Matt Korpi Jr. obituary and captioned profile portrait\n1 AUTH Bjork & Zhulkie Funeral Home\n1 PUBL Matt Korpi Jr., 11 November 1928–30 June 2011.\n1 WWW https://www.bjorkandzhulkie.com/obituaries/matt-jr",
   "0 @S_LAA_ELLEN_KORPI_TIPPETT_OBITUARY_2022@ SOUR\n1 _PHOTO @I352480509806@\n1 TITL Ellen Korpi Tippett obituary and captioned profile portrait\n1 AUTH Bjork & Zhulkie Funeral Home\n1 PUBL Ellen Tippett, 5 November 1924–5 October 2022.\n1 WWW https://www.bjorkandzhulkie.com/obituaries/ellen-tippett",
   "0 @I_LAA_JOHAN_JOHANSSON_SYRJAPALO_17601207@ INDI\n1 NAME Johan Johansson /Syrjäpalo/\n1 NAME Johannes Johansson /Kangas/\n2 TYPE aka\n1 SEX M\n1 BIRT\n2 DATE 7 DEC 1760\n2 PLAC Paavola parish, Finland\n2 SOUR @S_LAA_PAAVOLA_JOHAN_SYRJAPALO_BAPTISM_1760@\n1 BAPM\n2 DATE 10 DEC 1760\n2 PLAC Paavola parish, Finland\n2 SOUR @S_LAA_PAAVOLA_JOHAN_SYRJAPALO_BAPTISM_1760@\n1 FAMS @F_LAA_JOHAN_SYRJAPALO_ANNA_ANSAMAA@",
   "0 @S_LAA_PAAVOLA_JOHAN_SYRJAPALO_BAPTISM_1760@ SOUR\n1 TITL Paavola baptism register, Johan Johansson Syrjäpalo\n1 PUBL IC2 scan 24, p44, left second entry. Johannes, son of Johan Johansson Kangas and Brita Johansdotter. Jacob Larsson Asproth and Carin Andersdotter are baptism witnesses.\n1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1755-1786_mko3-7/24.htm",

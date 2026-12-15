@@ -430,6 +430,27 @@ assert.ok(effective.families.get('F2965').children.includes(susannaMaki.id));
 const susannaMother = effective.individuals.get('I_LAA_MARIA_ULRIKA_ERIKSDOTTER_ANTTILA');
 const susannaBirthFamily = effective.families.get('F_LAA_MARIA_ULRIKA_ANTTILA_SUSANNA');
 assert.equal(susannaMother.name, 'Maria Ulrika Eriksdotter Anttila');
+const anttila = effective.families.get('F_LAA_ERIK_SIHTALA_MAJA_THOMASDOTTER');
+assert.deepEqual([anttila.husb, anttila.wife], ['I_LAA_ERIK_CHRISTOFFERSSON_SIHTALA_ANTTILA', 'I_LAA_MAJA_THOMASDOTTER_ANTTILA']);
+assert.equal(anttila.marriage.date, '26 OCT 1817');
+const anttilaBirths = [["I_LAA_JOHANNES_SIHTALA_18181224", "24 DEC 1818", "26 DEC 1818"], ["I_LAA_JOHAN_SIHTALA_18270904", "4 SEP 1827", "4 SEP 1827"], ["I_LAA_SUSANNA_ANTTILA_18320112", "12 JAN 1832", "16 JAN 1832"], ["I_LAA_UNNAMED_ANTTILA_TWIN_18320112", "12 JAN 1832", ""]];
+assert.deepEqual(anttila.children, [...anttilaBirths.map(([id]) => id), susannaMother.id]);
+for (const [id, born, baptized] of anttilaBirths) {
+  const sibling = effective.individuals.get(id);
+  assert.equal(sibling.birth.date, born);
+  assert.equal(sibling.famc[0].familyId, anttila.id);
+  if (baptized) assert.ok(sibling.rawLines.join('\n').includes(`1 CHR\n2 DATE ${baptized}`));
+  else assert.ok(!sibling.rawLines.includes('1 CHR'));
+}
+assert.equal(effective.individuals.get(anttilaBirths[0][0]).death.date,'1820');
+
+assert.deepEqual(susannaMother.famc.map(f => [f.familyId, f.pedigree]), [[anttila.id, 'birth']]);
+assert.equal(effective.individuals.get(anttila.husb).birth.date, '1799');
+assert.equal(effective.individuals.get(anttila.wife).death.date, '27 JAN 1844');
+assert.equal(effective.individuals.get(anttila.husb).famc.length, 0);
+assert.equal(effective.individuals.get(anttila.wife).famc.length, 0);
+assert.ok(savedRecordsForIndividual(susannaMother, effective.sources).some(row => row.url.endsWith('/vihityt_1754-1850_uk83/23.htm')));
+
 assert.equal(susannaMother.birth.date, '1 APR 1834');
 assert.ok(susannaMother.rawLines.join('\n').includes('1 CHR\n2 DATE 2 APR 1834'));
 assert.ok(susannaMother.rawLines.join('\n').includes('2 TYPE Parish departure for Kuortane\n2 DATE 1849'));

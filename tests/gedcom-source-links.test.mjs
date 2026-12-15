@@ -631,3 +631,19 @@ assert.ok(savedRecordsForIndividual(olderAladalo, effective.sources).some(r => r
 
 assert.ok(correctHelen.some(r => r.url === 'https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222560C7555F0F55D4036AE7D624E6183E9EBD285B1E47F350D1943FBD8F907BB6B' && r.kind === 'source'));
 assert.ok(savedRecordsForIndividual(olderAladalo, effective.sources).some(r => r.url === 'https://apps.sd.gov/ph14over100birthrec/resultDetail.aspx?args=B7173D5000910C4994EA3F8456480222CC689D6F7D43DB59E50CE4615C20C56676135501E8366A4F9201B19F01FABD63' && r.kind === 'source'));
+
+// Two separate sisters in Terraville; Blaine still shows both under the same parents.
+const fannieDrew = effective.individuals.get('I79005299026');
+const jennieHentila = effective.individuals.get('I79005865805');
+assert.equal(fannieDrew.birth.date, '14 October 1893');
+assert.equal(fannieDrew.death.date, '8 June 1962');
+assert.ok(fannieDrew.rawLines.includes('2 DATE 11 JUN 1962'));
+assert.ok(fannieDrew.rawLines.includes('2 DATE Oct 1894'));
+assert.ok(!fannieDrew.rawLines.some(line => /_APID .*59815883/.test(line)));
+assert.ok(jennieHentila.rawLines.some(line => /_APID .*59815883/.test(line)));
+assert.deepEqual(fannieDrew.fams, ['F1321','F1322']);
+for (const url of ["https://archive.org/download/12thcensusofpopu1551unit/page/n315.jpg", "https://archive.org/download/13thcensus1910po1477unit/page/n803.jpg", "https://www.interment.net/data/us/sd/butte/pineslope/surnames-c-f.htm"]) {
+ assert.ok(savedRecordsForIndividual(fannieDrew,effective.sources).some(row=>row.url===url),url);
+}
+assert.ok(savedRecordsForIndividual(jennieHentila,effective.sources).some(row=>row.url==="https://archive.org/download/12thcensusofpopu1551unit/page/n315.jpg"));
+assert.ok(!savedRecordsForIndividual(jennieHentila,effective.sources).some(row=>row.url==="https://www.interment.net/data/us/sd/butte/pineslope/surnames-c-f.htm"));

@@ -1,8 +1,8 @@
-import { familyDisplayIndex, familyPartnerOptions, projectFamilyDisplay } from './family-display.js';
+import { familyDisplayIndex, familyPartnerOptions, projectFamilyDisplay, visibleHouseholdParentLinks } from './family-display.js';
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactCrossedParentHouseholds } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactDetachedBranches, compactCrossedParentHouseholds } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -394,7 +394,7 @@ export class GlobeScene extends CoreGlobeScene {
         ordered = compactSingleChildConnections(ordered, familyGroups, relationships, assess, this.viewTargetId,
           [this.focusedId, ancestorAnchorId, siblingAnchorId], 24);
       }
-      if (reflow && people.length > 80 && people.length <= 140) {
+      if (reflow && people.length <= 140) {
         const { familyGroups } = buildRelationshipGroups(relationships, this.visibleIds, people);
         const routePlan = points => {
           const routes = planFamilyRoutes(familyGroups, id => {
@@ -403,8 +403,10 @@ export class GlobeScene extends CoreGlobeScene {
           }, ancestorArrowIds, [...this.visibleIds]);
           return {routes,routing:renderedRouteLayoutScore(routes)};
         };
-        ordered = compactCrossedParentHouseholds(ordered, relationships, this.fullRelationships,
+        if (people.length > 80) ordered = compactCrossedParentHouseholds(ordered, relationships, this.fullRelationships,
           routePlan, this.viewTargetId, [this.focusedId, ancestorAnchorId, siblingAnchorId, ...explicit]);
+        ordered = compactDetachedBranches(ordered, familyGroups, relationships, this.siblingBridgeLinks,
+          this.viewTargetId, routePlan, this.radius * Math.PI * .9);
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);
@@ -1126,9 +1128,14 @@ export class GlobeScene extends CoreGlobeScene {
     const drawAnchor = this.relationshipPath
       ? this.relationshipPath.path[Math.floor(this.relationshipPath.path.length / 2)]
       : this.viewTargetId;
+    // Restore only real co-parent links between cards the view already kept.
+    // Recompute the fold exception against the complete recorded household.
+    const renderLinks = visibleHouseholdParentLinks(this.households, this.fullRelationships, projection, actualIds);
+    const hideRenderOrigin = renderLinks === viewLinks ? hiddenOrigin
+      : displayedOriginFilter(actualIds, effectiveFolds, displayExpanded, renderLinks, inactiveSides);
     const drawableRelationships = this.relationshipPath?.kind === 'surname-line'
       ? this.relationshipPath.links
-      : viewLinks.filter(link => !hiddenOrigin(link));
+      : renderLinks.filter(link => !hideRenderOrigin(link));
     actualIds = drawableComponentIds(actualIds, drawableRelationships, this.siblingBridgeLinks, drawAnchor);
     this.siblingBridgeLinks = this.siblingBridgeLinks.filter(link => actualIds.has(link.from) && actualIds.has(link.to));
     this.siblingBranchFamilies = this.relationshipPath ? []

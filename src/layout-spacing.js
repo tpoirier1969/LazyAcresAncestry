@@ -1299,6 +1299,78 @@ export function compactSingleChildConnections(input, groups, relationships, asse
   return best;
 }
 
+// A whole branch can have room to move even when its parent row is packed.
+// Cut only the displayed links of a single-child household; if another
+// relationship still connects the two sides, leave that branch alone.
+export function compactDetachedBranches(input, groups, relationships, bridges, targetId, routePlan, maxRadius) {
+  const gap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP, eps = 1e-6;
+  const rows = new Map(), neighbor = new Map([...input.keys()].map(id => [id, []]));
+  for (const [id, p] of input) {
+    const key = rowKey(p.y);
+    if (!rows.has(key)) rows.set(key, []);
+    rows.get(key).push(id);
+  }
+  for (const ids of rows.values()) ids.sort((a,b) => input.get(a).x - input.get(b).x);
+  for (const edge of [...relationships.filter(link => link.type === 'parent' || link.type === 'spouse'), ...bridges]) {
+    if (!neighbor.has(edge.from) || !neighbor.has(edge.to)) continue;
+    neighbor.get(edge.from).push([edge.to, edge]);
+    neighbor.get(edge.to).push([edge.from, edge]);
+  }
+  const width = r => r.maxX - r.minX;
+  const crossings = r => Object.values(r.crossings).flat().length;
+  const priority = groups.flatMap(g => {
+    if (g.children.length !== 1 || !g.parents.length || g.parents.some(id => !input.has(id))) return [];
+    const child = input.get(g.children[0]);
+    if (!child || g.parents.some(id => input.get(id).y <= child.y + eps)) return [];
+    const span = Math.abs(child.x - average(g.parents.map(id => input.get(id).x)));
+    return span > 8 * gap ? [{g, span}] : [];
+  }).sort((a,b) => b.span - a.span).slice(0,4);
+  if (!priority.length) return input;
+  let best = input, before = routePlan(best);
+  for (const {g} of priority) {
+    const child = g.children[0], parents = new Set(g.parents);
+    const moved = new Set([child]), queue = [child];
+    for (let i=0; i<queue.length; i++) for (const [other, edge] of neighbor.get(queue[i])) {
+      if (moved.has(other) || (edge.type === 'parent' && edge.to === child
+        && edge.familyId === g.familyId && parents.has(edge.from))) continue;
+      moved.add(other); queue.push(other);
+    }
+    if (g.parents.some(id => moved.has(id))) continue;
+    let min = -Infinity, max = Infinity;
+    for (const ids of rows.values()) for (let i=1; i<ids.length; i++) {
+      const a=ids[i-1], b=ids[i], aMoves=moved.has(a), bMoves=moved.has(b);
+      if (aMoves === bMoves) continue;
+      const spare = Math.max(0,best.get(b).x - best.get(a).x - gap);
+      if (aMoves) max = Math.min(max,spare);
+      else min = Math.max(min,-spare);
+    }
+    const oldById = new Map(before.routes.map(r => [r.familyId,r]));
+    const candidateRoute = oldById.get(g.familyId);
+    if (!candidateRoute) continue;
+    const dx = clamp(average(g.parents.map(id => best.get(id).x))-best.get(child).x,min,max);
+    for (const ratio of [1,.5]) {
+      if (Math.abs(dx * ratio) < .25) break;
+      // Keep the focal card fixed in world coordinates; camera restoration
+      // separately keeps the clicked branch control steady on screen.
+      const zero = moved.has(targetId) ? dx * ratio : 0;
+      const trial = new Map([...best].map(([id,p]) =>
+        [id,{...p,x:p.x+(moved.has(id)?dx*ratio:0)-zero}]));
+      if ([...trial.values()].some(p => Math.hypot(p.x,p.y) >= maxRadius)) continue;
+      const corridor = ancestryCorridorPenalties(best,relationships,targetId);
+      if (ancestryCorridorPenalties(trial,relationships,targetId).some((n,i)=>n>corridor[i]+eps)) continue;
+      const next = routePlan(trial), match=next.routes.find(r => r.familyId === g.familyId);
+      if (!match || width(match)>=width(candidateRoute)-.25 || next.routing>before.routing+eps
+        || next.routes.some(r => {
+          const prior=oldById.get(r.familyId);
+          return !prior || crossings(r)>crossings(prior) || r.clearanceCost>prior.clearanceCost+eps
+            || width(r)>width(prior)+eps;
+        })) continue;
+      best=trial; before=next; break;
+    }
+  }
+  return best;
+}
+
 // Correct an inverted pair of unrelated parent households before drawing
 // their rails. Both couples stay intact, and a local slide can use adjacent
 // empty space without dragging the younger generation across a spouse.

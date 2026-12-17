@@ -53,11 +53,32 @@ export function projectFamilyDisplay(index, links, choices, originIds, legacyExp
     if (choice.selected || choice.all.size) expanded.add(id);
     else expanded.delete(id);
   }
-  return {expanded, links:links.filter(link => {
+  const allChildrenFamilies = new Map([...filters].filter(([, f]) => !f.selected && f.all.size)
+    .map(([id, f]) => [id, f.all]));
+  return {expanded, allChildrenFamilies, links:links.filter(link => {
     if (link.type !== 'parent' && link.type !== 'spouse') return true;
     const f = filters.get(index.key(link));
     if (!f || f.selected) return true;
     if (link.type === 'spouse') return false;
     return f.all.has(link.from) || origins.has(link.to);
   })};
+}
+
+// This runs only after deciding which people are visible. An unchecked
+// spouse stays hidden unless another open branch already shows them.
+export function visibleHouseholdParentLinks(index, recorded, projection, visible) {
+  if (!projection.allChildrenFamilies?.size) return projection.links;
+  const present = new Set(projection.links);
+  const shown = new Map();
+  for (const link of projection.links) {
+    if (link.type !== 'parent' || !visible.has(link.from) || !visible.has(link.to)) continue;
+    const key = index.key(link);
+    if (!projection.allChildrenFamilies.get(key)?.has(link.from)) continue;
+    if (!shown.has(key)) shown.set(key, new Set());
+    shown.get(key).add(link.to);
+  }
+  if (!shown.size) return projection.links;
+  const result = recorded.filter(link => present.has(link) || (link.type === 'parent'
+    && visible.has(link.from) && shown.get(index.key(link))?.has(link.to)));
+  return result.length === projection.links.length ? projection.links : result;
 }

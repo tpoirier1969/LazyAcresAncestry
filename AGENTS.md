@@ -32,6 +32,11 @@
 
 - In focused views after collision handling, compact a lone parent or intact parent couple toward its only visible child when the row has room. Preserve the focused and clicked cards, couple/sibling and lineage order, minimum spacing, route clearance, and existing crossing/longest-route scores. Leave crowded and ambiguous branches in their safe layout.
 
+## December 17 — Poirier–Perrault household display and long rail
+
+- Display All Children no longer drops a recorded co-parent's child links when both the child and co-parent already remain visible on other branches. It neither reveals an unchecked spouse nor creates spouse links. Joseph and Marie's 15 recorded children share one rail in the reported view; no GEDCOM or Supabase changes.
+- After layout order settles, align separable branches across particularly long single-child joins only if spacing, order, ancestor corridors, crossing and clearance scores, and existing rail lengths are preserved. Keep the focal card anchored. The reported long single-child rail became a direct connection in the regression. Canonical version source: 0.4.599. Roll back application files together; no data rollback needed.
+
 ## Rolling checkpoint — 2026-12-13 UTC
 
 **20:50 UTC — v0.4.524 verified live.** Runtime `b3e6d6e4e1cfdf70bc77241cebd793ee9ee9b7ef`; 75 local tests and hosted Validate 49159005651 passed. Pages run 49159476136 succeeded on retry (deploy job 151231475706). Fresh runtime assets matched and both corrected profiles loaded signed out (9,419 people). Saloinen death and communion scans favor April 1720 for elder Matts Henriksson and confirm his 1803 death. Two Paavola Hölpänkangas communion pages and the 1756 marriage separate the younger Brita (11 February 1731) from elder Matts’s wife (1721) and restore the correct spouse in F1700. P180 has evidence and undo; archived GEDCOM and photos unchanged.

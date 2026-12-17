@@ -18,6 +18,7 @@ import { GlobeWebGLRenderer } from './globe-webgl.js';
 import { solveFocusedZoomAnchor, surfaceUnderPointer } from './zoom-anchor.js';
 import { compactDateLabel, extractSavedRecords } from './gedcom.js';
 import { describeRelationship } from './relationships.js';
+import { birthEdgeKey } from './tree-view.js';
 
 const POPULATION = 9099;
 const PLAQUE = { width: 1.20, height: 1.08 };
@@ -188,6 +189,7 @@ const FAMILY_CONFLICT_BOUNDS_PADDING = Math.max(
 export const RELATIONSHIP_COLORS = Object.freeze({
   couple: 'rgba(108,48,42,.98)',
   descent: 'rgba(137,58,48,.98)',
+  direct: '#127480',
   rail: 'rgba(154,70,55,.97)',
   continuation: 'rgba(158,96,80,.86)',
   halo: 'rgba(247,225,190,.56)',
@@ -1152,19 +1154,22 @@ export class GlobeScene {
     const metrics = relationshipLineMetrics(camera.centerZ - RADIUS);
     const moving = Boolean(this.drag || this.motionFrame || this.focusFrame);
     const solidRail = route.children.length > 1 ? closestChildRailSpan(route) : null;
+    const direct = (!this.relationshipPath || this.relationshipPath.kind === 'surname-line')
+      ? directFamilyRouteStyle(route, this.shownDirectEdges) : null;
     const sampledParts = familyRouteParts(route).flatMap(part => {
       const crossings = route.crossings?.[part.key] || [];
       const width = metrics.primary;
       return this.splitUnjoinedCrossings(part.points, crossings, camera, width)
         .flatMap(points => part.key === 'rail' && solidRail
           ? styledFamilyRail(points, solidRail) : [{points, dotted: false}])
-        .map(({points,dotted}) => ({
-          sampled: this.sampleSurfacePolyline(points, camera, moving),
-          color: RELATIONSHIP_COLORS[part.color],
-          horizontal: part.key === 'rail' || part.key === 'partners',
-          dotted,
-          width,
-        }))
+        .flatMap(({points,dotted}) => styleDirectFamilyPart(part.key, points, direct)
+          .map(piece => ({
+            sampled: this.sampleSurfacePolyline(piece.points, camera, moving),
+            color: RELATIONSHIP_COLORS[piece.direct ? 'direct' : part.color],
+            horizontal: part.key === 'rail' || part.key === 'partners',
+            dotted,
+            width: piece.direct ? width + .5 : width,
+          })))
         .filter(part => part.sampled.length);
     });
     const soleChildId = route.children.length === 1 ? route.children[0].id : null;
@@ -1762,11 +1767,11 @@ export function buildRelationshipGroups(relationships, knownIds = null, people =
   });
 
   const familyMap = new Map();
-  const ensureFamily = familyId => {
+  const ensureFamily = (familyId, recordedFamilyId) => {
     const key = familyId || null;
     if (!key) return null;
     if (!familyMap.has(key)) {
-      familyMap.set(key, { familyId: key, parents: new Set(), children: new Set(), lane: 0 });
+      familyMap.set(key, { familyId: key, recordedFamilyId, parents: new Set(), children: new Set(), lane: 0 });
     }
     return familyMap.get(key);
   };
@@ -1789,7 +1794,7 @@ export function buildRelationshipGroups(relationships, knownIds = null, people =
       byParents.get(key).children.push(id);
     }
     for (const [key, group] of byParents) {
-      const family = ensureFamily(byParents.size === 1 ? familyId : `${familyId}:${key}`);
+      const family = ensureFamily(byParents.size === 1 ? familyId : `${familyId}:${key}`, familyId);
       family.parents = group.parents;
       family.children = new Set(group.children);
     }
@@ -1798,6 +1803,7 @@ export function buildRelationshipGroups(relationships, knownIds = null, people =
   const familyGroups = [...familyMap.values()]
     .map(group => ({
       familyId: group.familyId,
+      recordedFamilyId: group.recordedFamilyId,
       parents: [...group.parents].sort(),
       children: [...group.children].sort(),
       lane: 0,
@@ -1938,6 +1944,38 @@ function styledFamilyRail([[left,y],[right]], [solidLeft, solidRight]) {
     [Math.max(left, solidRight), right, true],
   ].filter(([a,b]) => b - a > FAMILY_ROUTE_EPSILON)
     .map(([a,b,dotted]) => ({points: [[a,y],[b,y]], dotted}));
+}
+
+// Use existing lanes and crossing breaks. Color only the trunk and reach
+// used by actual direct children, never a collateral sibling's outer rail.
+export function directFamilyRouteStyle(route, shownEdges) {
+  if (!shownEdges?.size) return null;
+  const childIndexes = new Set();
+  let left = route.source.x, right = route.source.x, allParents = false;
+  for (const [index, child] of route.children.entries()) {
+    const count = route.parents.filter(from => shownEdges.has(birthEdgeKey({
+      from, to:child.id, familyId:route.recordedFamilyId,
+    }))).length;
+    if (!count) continue;
+    childIndexes.add(index);
+    left = Math.min(left, child.point.x);
+    right = Math.max(right, child.point.x);
+    allParents ||= count === route.parents.length;
+  }
+  return childIndexes.size ? {childIndexes,left,right,allParents} : null;
+}
+
+export function styleDirectFamilyPart(key, points, style) {
+  if (!style) return [{points,direct:false}];
+  if (key !== 'rail') return [{points,direct:key === 'trunk' ||
+    (key.startsWith('child:') && style.childIndexes.has(Number(key.slice(6)))) ||
+    (style.allParents && (key === 'partners' || key.startsWith('partner:')))}];
+  const [[left,y],[right]] = points;
+  return [[left,Math.min(right,style.left),false],
+    [Math.max(left,style.left),Math.min(right,style.right),true],
+    [Math.max(left,style.right),right,false]]
+    .filter(([a,b]) => b - a > FAMILY_ROUTE_EPSILON)
+    .map(([a,b,direct]) => ({points:[[a,y],[b,y]],direct}));
 }
 
 export function familyRouteParts(route) {

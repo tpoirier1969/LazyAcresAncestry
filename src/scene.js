@@ -7,6 +7,7 @@ import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from '
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
   DEFAULT_VISIBLE_PEOPLE,
+  birthEdgeKey, directAncestryTrace,
   branchControlFamilies,
   branchControlRadius,
   branchControlHit,
@@ -36,6 +37,16 @@ import {
 const ROUTE_WORKER_THRESHOLD = 450;
 const DENSITY_WARNING_COUNT = 110;
 const DENSITY_SEVERE_COUNT = 180;
+
+function setDirectAncestryCue(button, label, leads) {
+  if (leads) button.dataset.directAncestry = 'true';
+  else delete button.dataset.directAncestry;
+  const title = leads ? label + ' (leads to direct ancestry)' : label;
+  if (button.title !== title) {
+    button.title = title;
+    button.setAttribute('aria-label', title);
+  }
+}
 
 // Test actual rendered strokes, not an enlarged rectangle around another
 // person. A line that serves only this person may still meet their own arrow.
@@ -125,6 +136,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.familyNames = new Map(people.map(p=>[p.id,p.name]));
     this.familyChoices = new Map();
     this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
+    this.directTrace = directAncestryTrace(people.find(person => person.role === 'root')?.id, people, relationships);
     this.viewTargetId = initialPersonId && people.some(person => person.id === initialPersonId) ? initialPersonId : this.homeId;
     this.expandedFamilyIds.clear();
     this.revealedParentIds.clear();
@@ -223,6 +235,13 @@ export class GlobeScene extends CoreGlobeScene {
     });
     this.people = people;
     this.relationships = relationships;
+    this.shownParentEdges = new Set();
+    this.shownDirectEdges = new Set();
+    for (const link of relationships) if (link.type === 'parent') {
+      const key = birthEdgeKey(link);
+      this.shownParentEdges.add(key);
+      if (this.directTrace?.isDirectEdge(link)) this.shownDirectEdges.add(key);
+    }
     this.visibleIds = new Set(people.map(person => person.id));
     if (!this.homeId) this.homeId = people.find(person => person.role === 'root')?.id || people[0]?.id || null;
     const missing = people.filter(({id}) => !this.branchLayout.has(id)).map(({id}) => id);
@@ -673,7 +692,9 @@ export class GlobeScene extends CoreGlobeScene {
       drawn.add(key);
       const y = (a.y + b.y) / 2;
       this.drawSurfacePolyline([[a.x,a.y],[a.x,y],[b.x,y],[b.x,b.y]],
-        camera, RELATIONSHIP_COLORS.descent, metrics.primary, metrics.haloExtra);
+        camera, (!this.relationshipPath || this.relationshipPath.kind === 'surname-line') &&
+          this.directTrace?.isDirectEdge(link) ? RELATIONSHIP_COLORS.direct : RELATIONSHIP_COLORS.descent,
+        metrics.primary, metrics.haloExtra);
     }
   }
 
@@ -748,6 +769,10 @@ export class GlobeScene extends CoreGlobeScene {
         this.familyButtons.set(id,button);
         layer.appendChild(button);
       }
+      const leads = (this.households.byParent.get(id) || []).some(group =>
+        [...group.children].some(child => !this.visibleIds.has(child) &&
+          this.directTrace?.isDirectEdge({type:'parent',from:id,to:child,familyId:group.id.startsWith('parent:') ? '' : group.id})));
+      setDirectAncestryCue(button, 'Family of '+this.familyNames.get(id), leads);
       button.style.setProperty('--tree-arrow-radius',radius+'px');
       button.style.left = point.x+'px';
       button.style.top = point.y+'px';
@@ -796,11 +821,10 @@ export class GlobeScene extends CoreGlobeScene {
       button.treeSlot = point.slot;
       const expanded = String(control.expanded);
       if (button.getAttribute('aria-expanded') !== expanded) {
-        const label = `${control.expanded ? 'Collapse' : 'Expand'} ancestors of ${control.name}`;
         button.setAttribute('aria-expanded', expanded);
-        button.setAttribute('aria-label', label);
-        button.title = label;
       }
+      setDirectAncestryCue(button, `${control.expanded ? 'Collapse' : 'Expand'} ancestors of ${control.name}`,
+        !control.expanded && this.directTrace?.ancestorHint(control.personId, this.shownParentEdges));
       button.style.setProperty('--tree-arrow-radius',`${radius}px`);
       button.style.left = `${x}px`;
       button.style.top = `${y}px`;
@@ -860,8 +884,8 @@ export class GlobeScene extends CoreGlobeScene {
       const label = control.activateSide ? `Show sibling branch for ${control.name}`
         : `${control.expanded ? 'Hide expanded siblings' : control.shownCount ? 'Show remaining siblings' : 'Show siblings'} and their spouses for ${control.name}`;
       button.setAttribute('aria-expanded', expanded);
-      button.setAttribute('aria-label', label);
-      button.title = label;
+      setDirectAncestryCue(button, label, !control.expanded && control.actionableIds?.some(id =>
+        !this.visibleIds.has(id) && this.directTrace?.people.has(id)));
       button.dataset.side = side < 0 ? 'left' : 'right';
       button.style.setProperty('--tree-arrow-radius',`${radius}px`);
       button.style.left = `${x}px`;

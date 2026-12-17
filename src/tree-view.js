@@ -669,3 +669,47 @@ export function drawableComponentIds(ids, relationships, bridges, anchorId) {
   }
   return visible;
 }
+
+// Track the recorded birth line from Home, not from the card currently
+// selected or centered. Neither this index nor its cues change visibility.
+function isBirthParent({type, pedigree}) {
+  return type === 'parent' &&
+    ['', 'birth', 'biological', 'natural'].includes(String(pedigree || '').trim().toLowerCase());
+}
+
+export const birthEdgeKey = ({from, to, familyId}) => JSON.stringify([from, to, familyId || '']);
+
+export function directAncestryTrace(homeId, people, links) {
+  const eligible = new Set(people.filter(p => !p.ancestryResearch).map(p => p.id));
+  const parents = new Map(), children = new Map(), peopleOnLine = new Set(), edges = new Set();
+  for (const link of links) {
+    const {from, to} = link;
+    if (!isBirthParent(link) || from === to || !eligible.has(from) || !eligible.has(to)) continue;
+    if (!parents.has(to)) parents.set(to, []);
+    if (!children.has(from)) children.set(from, new Set());
+    parents.get(to).push(link);
+    children.get(from).add(to);
+  }
+  const queue = eligible.has(homeId) ? [homeId] : [];
+  if (queue.length) peopleOnLine.add(homeId);
+  for (let i = 0; i < queue.length; i++) for (const link of parents.get(queue[i]) || []) {
+    if (link.from === homeId) continue;
+    edges.add(birthEdgeKey(link));
+    if (!peopleOnLine.has(link.from)) { peopleOnLine.add(link.from); queue.push(link.from); }
+  }
+  // A collateral branch can lead back to this line through its parents.
+  // Only mark the shortest upward routes to a shared direct ancestor.
+  const distance = new Map(queue.map(id => [id, 0]));
+  for (let i = 0; i < queue.length; i++) for (const child of children.get(queue[i]) || []) {
+    if (!distance.has(child)) { distance.set(child, distance.get(queue[i]) + 1); queue.push(child); }
+  }
+  const isDirectEdge = link => isBirthParent(link) && edges.has(birthEdgeKey(link));
+  return {
+    people: peopleOnLine, isDirectEdge,
+    ancestorHint(personId, shownEdges) {
+      return (parents.get(personId) || []).some(link => !shownEdges.has(birthEdgeKey(link)) &&
+        (peopleOnLine.has(personId) ? isDirectEdge(link) :
+          distance.has(personId) && distance.get(link.from) === distance.get(personId) - 1));
+    },
+  };
+}

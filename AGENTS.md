@@ -32,6 +32,11 @@
 
 - In focused views after collision handling, compact a lone parent or intact parent couple toward its only visible child when the row has room. Preserve the focused and clicked cards, couple/sibling and lineage order, minimum spacing, route clearance, and existing crossing/longest-route scores. Leave crowded and ambiguous branches in their safe layout.
 
+## December 17 — Direct ancestry navigation cues
+
+- v0.4.600 is a display-only revision. The Home profile remains the reference after recentering. Teal highlights run along real recorded birth-parent routes, stopping at collateral branches; matching expansion controls identify hidden approaches without auto-opening them. Alternate, adoptive and research-hypothesis links are not highlighted as direct descent. Existing routing, relationship search emphasis, saved views, permissions and data remain unchanged.
+- Checks: direct-ancestry route/fold regression, ordinary deterministic suites, and the real family-tree entry at desktop and narrow touch sizes. Confirm Pages and Validate for the commit and check the live fold/reopen before reporting rollout. To reverse, revert the release's application changes as one batch; the database and archival GEDCOM do not need a rollback.
+
 ## December 17 — Poirier–Perrault household display and long rail
 
 - Display All Children no longer drops a recorded co-parent's child links when both the child and co-parent already remain visible on other branches. It neither reveals an unchecked spouse nor creates spouse links. Joseph and Marie's 15 recorded children share one rail in the reported view; no GEDCOM or Supabase changes.

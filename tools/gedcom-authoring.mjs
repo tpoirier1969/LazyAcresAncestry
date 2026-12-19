@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
 import { mergePrivateFamily } from '../src/private-family.js';
+import { buildHistoricalFamily } from '../src/historical-family.js';
 
 const protectedPerson = /^I_LAA_PRIVATE_[A-Z0-9_]+$/;
 const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
@@ -201,4 +202,19 @@ export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKey
   }
   if (remaining.size) fail('reviewed citation changed or its subject is withheld');
   return entries;
+}
+
+
+// Prepare both views together for release review. The two outputs are separate
+// transport values: ONLY publicFeed is suitable for a public asset. The caller
+// must use authenticated storage for approvedFamily and never serialize both
+// together into any published artifact.
+export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [] }) {
+  if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
+  const ids = [...reviewedIds];
+  const graph = projectReviewedHistoricalGraph(views, ids);
+  const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys);
+  buildHistoricalFamily(graph, focusId, citations);
+  const approvedFamily = projectApprovedFamilyPayload(views, ids);
+  return { publicFeed: { graph, focusId, citations }, approvedFamily };
 }

@@ -5,6 +5,7 @@ import { SAMPLE_PORTRAITS } from './sample-portraits.js';
 import { attachHistoricalDistinctions, withIndigenousDescent } from './historical-distinction.js';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from './gedcom-family-parser.js';
 import { buildProofFamily } from './proof-family.js';
+import { buildHistoricalFamily } from './historical-family.js';
 
 const GEDCOM_PATH = 'Poirier - Hillman - Kauppila - Eilola - Bucco - Sortonen - Perreault - Stella families..ged';
 
@@ -56,8 +57,38 @@ function familySource(lowPriority = false) {
   return sourcePromise;
 }
 
+const REVIEWED_HISTORICAL_FEED = 'data/reviewed-historical-tree.json';
+let historicalPromise = null;
+
+async function readReviewedHistoricalFamily() {
+  // Deliberately a fixed same-site path. This endpoint is a public projection,
+  // not the authoring master or the separately protected overlay.
+  const url = new URL(REVIEWED_HISTORICAL_FEED, document.baseURI);
+  if (url.origin !== document.location.origin) throw new Error('Historical tree feed must be same-site');
+  const response = await fetch(url, { cache:'no-cache', credentials:'omit', redirect:'error' });
+  if (!response.ok) throw new Error(`Historical tree failed to load (${response.status})`);
+  const payload = await response.json();
+  if (!payload || typeof payload !== 'object' || Array.isArray(payload) ||
+      Object.keys(payload).some(key => !['graph','focusId','citations'].includes(key))) {
+    throw new Error('Invalid historical tree feed');
+  }
+  const result = buildHistoricalFamily(payload.graph,payload.focusId,payload.citations);
+  attachPortraits(result);
+  for (const person of result.people) attachHistoricalDistinctions(person);
+  return withIndigenousDescent(result);
+}
+
+function reviewedHistoricalFamily() {
+  if (!historicalPromise) historicalPromise = readReviewedHistoricalFamily().finally(() => { historicalPromise = null; });
+  return historicalPromise;
+}
+
+function useReviewedHistoricalTree() {
+  return globalThis.window?.LAZY_ACRES_ANCESTRY_CONFIG?.useReviewedHistoricalTree === true;
+}
+
 export async function prefetchFamilyData() {
-  await familySource(true);
+  await (useReviewedHistoricalTree() ? reviewedHistoricalFamily() : familySource(true));
 }
 
 const historicalFields = 'person_id,old_birth,old_death,death_date,death_place,burial_date,burial_place,source_url';
@@ -115,6 +146,8 @@ export function applyReleasedHistoricalEvents(parsed, rows) {
 }
 
 export async function loadFamily() {
+  // An opted-in failure must not substitute the older public GEDCOM.
+  if (useReviewedHistoricalTree()) return reviewedHistoricalFamily();
   const [text, historicalRows] = await Promise.all([
     familySource(),
     readReleasedHistoricalEvents(globalThis.window?.LAZY_ACRES_ANCESTRY_CONFIG).catch(error => {

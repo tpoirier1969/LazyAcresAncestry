@@ -19,7 +19,7 @@ export function resolveTreePersonLink(requestedId, people, publicIds, approvedMe
     if (seen.has(current)) return null;
     seen.add(current);
     current = aliases.get(current);
-    if (!/^I\d+$/.test(current)) return null;
+    if (!/^I(?:\d+|_LAA_(?!PRIVATE_)[A-Z0-9_]+)$/.test(current)) return null;
   }
   if (current === requested || !publicIds.has(current)) return null;
   return people.find(person => person.id === current && !person.privateRelative && !person.living) || null;

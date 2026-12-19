@@ -145,10 +145,11 @@ async function boot() {
   const requestedPerson = params.get('person');
   const publicIds = new Set(publicFamily.people.filter(person => !person.privateRelative).map(person => person.id));
   const publicFamilyIds = new Set(familyDisplayIndex(publicFamily.people.filter(p=>publicIds.has(p.id)), publicFamily.relationships).families.keys());
+  const releasedAliases = publicFamily.aliases?.map(([remove,keep])=>({remove,keep})) ?? approvedMerges;
   const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds,
-    retiredId => resolveTreePersonLink(retiredId, publicFamily.people, publicIds, approvedMerges)?.id);
+    retiredId => resolveTreePersonLink(retiredId, publicFamily.people, publicIds, releasedAliases)?.id);
   const savedView = params.has('person') ? null : viewStore.load();
-  const target = resolveTreePersonLink(requestedPerson, family.people, publicIds, approvedMerges);
+  const target = resolveTreePersonLink(requestedPerson, family.people, publicIds, releasedAliases);
   distances = computeDistances(homePerson?.id);
   source.textContent = 'Preparing family tree…';
   // Paint the requested branch directly rather than building the home branch first.

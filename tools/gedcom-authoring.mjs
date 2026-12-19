@@ -4,7 +4,9 @@ import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
 import { mergePrivateFamily } from '../src/private-family.js';
-import { buildHistoricalFamily } from '../src/historical-family.js';
+import { buildHistoricalFamily, markHistoricalResearchAncestry } from '../src/historical-family.js';
+import { attachHistoricalDistinctions } from '../src/historical-distinction.js';
+import { settleAcrossAtlantic } from '../src/europe-americas.js';
 
 const protectedPerson = /^I_LAA_PRIVATE_[A-Z0-9_]+$/;
 const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
@@ -251,16 +253,57 @@ export function projectReviewedHistoricalNames(views, reviewedIds, approvedNameK
   return entries;
 }
 
+const reviewedBadgeFields = ['royalTitle','nobleTitle','militaryRole','clergyRole','atlanticSettlement'];
+export function historicalBadgeCandidates(individual) {
+  const result = {id:individual.id};
+  attachHistoricalDistinctions(result, individual);
+  const settlement = settleAcrossAtlantic(individual);
+  if (settlement) result.atlanticSettlement = settlement;
+  return Object.fromEntries(reviewedBadgeFields.filter(key => result[key]).map(key => [key,result[key]]));
+}
+
+export function historicalBadgeReviewKey(id, kind, value) {
+  const fields = kind === 'atlanticSettlement' ? [value.birthPlace,value.settlementPlace,value.evidence] : value;
+  return createHash('sha256').update(JSON.stringify([id,kind,fields])).digest('hex');
+}
+
+export function projectReviewedHistoricalBadges(views, graph, approvedBadgeKeys = []) {
+  if (!Array.isArray(approvedBadgeKeys) || new Set(approvedBadgeKeys).size !== approvedBadgeKeys.length ||
+      approvedBadgeKeys.some(key => typeof key !== 'string' || !/^[a-f0-9]{64}$/.test(key))) fail('invalid badge review keys');
+  if (!approvedBadgeKeys.length) return [];
+  const remaining = new Set(approvedBadgeKeys);
+  const badges = [];
+  for (const {id} of graph.people) {
+    const fields = historicalBadgeCandidates(views.unmarked.individuals.get(id));
+    const approved = Object.entries(fields).filter(([kind,value]) => remaining.delete(historicalBadgeReviewKey(id,kind,value)));
+    if (approved.length) badges.push({id,...Object.fromEntries(approved)});
+  }
+  if (remaining.size) fail('reviewed badge changed or its subject is withheld');
+  return badges;
+}
+
 // Prepare both views together for release review. The two outputs are separate
 // transport values: ONLY publicFeed is suitable for a public asset. The caller
 // must use authenticated storage for approvedFamily and never serialize both
 // together into any published artifact.
-export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedNameKeys = [], approvedAnchorIds = [] }) {
+export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedNameKeys = [], approvedBadgeKeys = [], approvedAnchorIds = [] }) {
   if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
   const ids = [...reviewedIds];
   const graph = projectReviewedHistoricalGraph(views, ids);
   const names = projectReviewedHistoricalNames(views, ids, approvedNameKeys);
   if (names.length) graph.names = names;
+  const badges = projectReviewedHistoricalBadges(views, graph, approvedBadgeKeys);
+  if (badges.length) graph.badges = badges;
+  // Research status is a conservative suppression flag, not a badge approval.
+  // Determine it before filtering, with the archival root and bridge intact.
+  const researchInput = {
+    people: [...views.unmarked.individuals.keys()].map(id => ({id})),
+    relationships: views.unmarked.relationships,
+  };
+  markHistoricalResearchAncestry(researchInput);
+  const uncertain = new Set(researchInput.people.filter(p=>p.ancestryResearch).map(p=>p.id));
+  const researchIds = graph.people.filter(p=>uncertain.has(p.id)).map(p=>p.id);
+  if (researchIds.length) graph.researchIds = researchIds;
   const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys);
   buildHistoricalFamily(graph, focusId, citations);
   const approvedFamily = projectApprovedFamilyPayload(views, ids, approvedAnchorIds);

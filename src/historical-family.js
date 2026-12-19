@@ -9,6 +9,30 @@ const string = v => typeof v === 'string' ? v : '';
 const event = v => ({ ...(string(v?.date) ? {date:v.date} : {}), ...(string(v?.place) ? {place:v.place} : {}) });
 const pair = (a,b) => [a,b].sort().join('|');
 
+const badgeTextFields = ['royalTitle', 'nobleTitle', 'clergyRole', 'militaryRole'];
+const badgeSettlementFields = ['birthPlace', 'settlementPlace', 'evidence'];
+const safeBadgeText = value => typeof value === 'string' && value === value.trim() &&
+  value.length > 0 && value.length <= 300 && !/[\x00-\x1f\x7f]/.test(value);
+
+function buildBadgeFields(value) {
+  const badges = {};
+  for (const key of badgeTextFields) {
+    if (!(key in value)) continue;
+    if (!safeBadgeText(value[key])) invalid();
+    badges[key] = value[key];
+  }
+  if (badges.royalTitle && badges.nobleTitle) invalid();
+  if ('atlanticSettlement' in value) {
+    const entry = value.atlanticSettlement;
+    if (!entry || typeof entry !== 'object' || Array.isArray(entry) ||
+        Object.keys(entry).length !== badgeSettlementFields.length ||
+        !badgeSettlementFields.every(key => safeBadgeText(entry[key]))) invalid();
+    badges.atlanticSettlement = Object.fromEntries(badgeSettlementFields.map(key => [key,entry[key]]));
+  }
+  if (!Object.keys(badges).length) invalid();
+  return badges;
+}
+
 export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
   if (!Array.isArray(graph?.people) || !Array.isArray(graph.families) ||
       !Array.isArray(graph.relationships) || !Array.isArray(graph.aliases) ||
@@ -38,6 +62,16 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
     if (!copy.alternateNames && !copy.surnames) invalid();
     names.set(entry.id, copy);
   }
+  const badgeMap = new Map();
+  if (graph.badges !== undefined && !Array.isArray(graph.badges)) invalid();
+  for (const entry of graph.badges ?? []) {
+    if (!people.has(entry?.id) || badgeMap.has(entry.id) ||
+        Object.keys(entry).some(key => !['id','atlanticSettlement',...badgeTextFields].includes(key))) invalid();
+    badgeMap.set(entry.id, buildBadgeFields(entry));
+  }
+  if (graph.researchIds !== undefined && !Array.isArray(graph.researchIds)) invalid();
+  const researchIds = new Set(graph.researchIds ?? []);
+  if (researchIds.size !== (graph.researchIds?.length ?? 0) || [...researchIds].some(id => !people.has(id))) invalid();
   for (const f of graph.families) {
     if (!isId(f?.id, familyId) || families.has(f.id) || !Array.isArray(f.children) ||
         new Set(f.children).size !== f.children.length) invalid();
@@ -102,6 +136,8 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
       living:false,role:p.id===focusId ? 'root' : 'relative',branch:'center',
       generationHint:depth.get(p.id) ?? 0,directAncestorDepth:depth.get(p.id) ?? null,
       photo:null,
+      ...badgeMap.get(p.id),
+      ...(researchIds.has(p.id) ? {ancestryResearch:{...HISTORICAL_RESEARCH_LABEL}} : {}),
       ...(names.get(p.id)?.surnames ? {recordedSurnames:names.get(p.id).surnames} : {}),
       rawGedcom:{saved_records:citations.get(p.id) || [],
         ...(names.get(p.id)?.alternateNames ? {alternate_names:names.get(p.id).alternateNames} : {})},
@@ -110,4 +146,36 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
     metadata:{expectedPeople:people.size,historicalFocusId:focusId},
     source:`Historical family tree · ${people.size} people`,
   };
+}
+
+const HISTORICAL_RESEARCH_LABEL = Object.freeze({
+      status:'historical-hypothesis',
+      label:'Research ancestry — unverified',
+      note:'Preserved Coutu–de Roucy/Lombard ancestral tradition. Descent is not established; some recorded links have conflicting chronology and require review. This label concerns the claimed connection to the family, not necessarily the existence of the historical person.',
+});
+
+export function markHistoricalResearchAncestry(family) {
+  const branchRoot='I350156877220'; // Jeanne de Roucy
+  const bridgeChild='I350156877103'; // Jean Baptiste Coutu de la Valtrie
+  const focus='I40538616551'; // archival root
+  const parents=new Map();
+  for(const link of family.relationships){
+    if(link.type!=='parent')continue;
+    if(!parents.has(link.to))parents.set(link.to,[]);
+    parents.get(link.to).push(link.from);
+  }
+  if(!(parents.get(bridgeChild)||[]).includes(branchRoot))return;
+  function ancestry(start,skipBridge=false){
+    const seen=new Set([start]),queue=[start];
+    for(let i=0;i<queue.length;i++)for(const p of parents.get(queue[i])||[]){
+      if(skipBridge&&queue[i]===bridgeChild&&p===branchRoot)continue;
+      if(!seen.has(p)){seen.add(p);queue.push(p);}
+    }
+    return seen;
+  }
+  const branch=ancestry(branchRoot),alternative=ancestry(focus,true);
+  for(const person of family.people){
+    if(!branch.has(person.id)||alternative.has(person.id))continue;
+    person.ancestryResearch={...HISTORICAL_RESEARCH_LABEL};
+  }
 }

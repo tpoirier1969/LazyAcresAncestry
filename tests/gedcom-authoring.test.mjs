@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildHistoricalFamily } from "../src/historical-family.js";
-import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload, historicalNameReviewKey, projectReviewedHistoricalNames, buildReviewedFamilyRelease } from '../tools/gedcom-authoring.mjs';
+import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload, historicalNameReviewKey, projectReviewedHistoricalNames, buildReviewedFamilyRelease, historicalBadgeReviewKey, historicalBadgeCandidates } from '../tools/gedcom-authoring.mjs';
 import { savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { mergePrivateFamily } from '../src/private-family.js';
 
@@ -166,3 +166,37 @@ assert.throws(()=>projectReviewedHistoricalNames(nameViews,['I2'],nameKeys), /wi
 assert.throws(()=>projectReviewedHistoricalNames(nameViews,['I1'],[nameKeys[0],nameKeys[0]]), /invalid/);
 assert.throws(()=>buildHistoricalFamily({...named.publicFeed.graph,names:[{id:'I999',surnames:['Another']}]},'I1'), /Invalid/);
 assert.throws(()=>buildHistoricalFamily({...named.publicFeed.graph,names:[{id:'I1',surnames:['Another'],note:'Raw'}]},'I1'), /Invalid/);
+
+const badgeFixture = extractGedcomAuthoringViews(fixture
+  .replace('1 NAME Ada /Historical/', '1 NAME Ada /Historical/\n1 TITL Countess of Example\n1 OCCU Priest\n1 _MILT Army veteran\n1 RESI\n2 PLAC Boston, Massachusetts')
+  .replace('2 DATE 1815', '2 DATE 1815\n2 PLAC Rouen, France')
+  .replace('1 NAME Errol /Historical/', '1 NAME Errol /Historical/\n1 TITL King of Withheld'));
+const candidates = historicalBadgeCandidates(badgeFixture.unmarked.individuals.get('I1'));
+assert.deepEqual(Object.keys(candidates).sort(), ['atlanticSettlement','clergyRole','militaryRole','nobleTitle']);
+const badgeKeys = Object.entries(candidates).map(([k,v])=>historicalBadgeReviewKey('I1',k,v));
+const marked = buildReviewedFamilyRelease(badgeFixture,{reviewedIds:['I1','I2'],focusId:'I1',approvedBadgeKeys:badgeKeys});
+const decorated = buildHistoricalFamily(marked.publicFeed.graph,'I1');
+for(const [key,v] of Object.entries(candidates)) assert.deepEqual(decorated.people.find(p=>p.id==='I1')[key],v);
+assert.doesNotMatch(JSON.stringify(marked.publicFeed), /King of Withheld|rawLines/);
+assert.throws(()=>buildReviewedFamilyRelease(badgeFixture,{reviewedIds:['I1','I2'],focusId:'I1',
+  approvedBadgeKeys:[historicalBadgeReviewKey('I1','militaryRole','Army officer')]}),/changed/);
+assert.throws(()=>buildHistoricalFamily({...marked.publicFeed.graph,badges:[
+  {id:'I1',militaryRole:'',atlanticSettlement:{birthPlace:'Rouen, France'}}]},'I1'),/Invalid/);
+
+const hypothesisFixture = extractGedcomAuthoringViews(`0 HEAD
+0 @I350156877220@ INDI
+1 NAME Branch /Root/
+1 FAMS @F1@
+0 @I350156877103@ INDI
+1 NAME Bridge /Child/
+1 FAMC @F1@
+0 @F1@ FAM
+1 WIFE @I350156877220@
+1 CHIL @I350156877103@
+0 TRLR
+`);
+const hypothesis = buildReviewedFamilyRelease(hypothesisFixture,
+  {reviewedIds:['I350156877220'],focusId:'I350156877220'});
+assert.deepEqual(hypothesis.publicFeed.graph.researchIds,['I350156877220']);
+assert.equal(buildHistoricalFamily(hypothesis.publicFeed.graph,'I350156877220').people[0].ancestryResearch.status,'historical-hypothesis');
+assert.throws(()=>buildHistoricalFamily({...hypothesis.publicFeed.graph,researchIds:['I350156877103']},'I350156877220'),/Invalid/);

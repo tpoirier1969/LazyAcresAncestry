@@ -60,9 +60,69 @@ export async function prefetchFamilyData() {
   await familySource(true);
 }
 
+const historicalFields = 'person_id,old_birth,old_death,death_date,death_place,burial_date,burial_place,source_url';
+const historicalDate = /^(?:[1-9]|[12][0-9]|3[01]) (?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) 1[0-8]\d{2}$/;
+const historicalPlace = /^\p{L}[\p{L} .,'-]{1,130}$/u;
+const archiveCitation = /^https:\/\/recherche\.archives\.haute-marne\.fr\/viewer\/series\/E\/[A-Za-z0-9_/-]+\/\?img=[A-Za-z0-9_-]+\.jpg$/;
+
+async function readReleasedHistoricalEvents(config) {
+  const {supabaseUrl, supabasePublishableKey, tablePrefix = 'lazy_acres_ancestry_'} = config || {};
+  if (!supabaseUrl || !supabasePublishableKey) return [];
+  const rows = [];
+  const signal = AbortSignal.timeout(2500);
+  const url = new URL('/rest/v1/' + tablePrefix + 'public_historical_events', supabaseUrl);
+  for (let offset = 0; offset < 10000; offset += 250) {
+    url.search = new URLSearchParams({select: historicalFields, order:'person_id.asc', limit:'250', offset:String(offset)});
+    const response = await fetch(url, {cache:'no-store', credentials:'omit', signal, headers:{apikey:supabasePublishableKey}});
+    if (!response.ok) throw Error('Historical genealogy data unavailable');
+    const page = await response.json();
+    if (!Array.isArray(page) || page.length > 250) throw Error('Invalid historical genealogy page');
+    rows.push(...page);
+    if (page.length < 250) return rows;
+  }
+  throw Error('Historical genealogy data exceeded batch limit');
+}
+
+export function applyReleasedHistoricalEvents(parsed, rows) {
+  const unique = new Set();
+  const duplicate = new Set();
+  for (const row of rows) {
+    if (unique.has(row?.person_id)) duplicate.add(row?.person_id);
+    unique.add(row?.person_id);
+  }
+  const same = (a,b) => typeof a === 'string' && typeof b === 'string' && a.trim().toUpperCase() === b.trim().toUpperCase();
+  for (const r of rows) {
+    if (!r || !/^I[0-9]{1,20}$/.test(r.person_id) || duplicate.has(r.person_id) ||
+        !/^1[0-8]\d{2}$/.test(r.old_birth) || !/^[A-Za-z0-9 .-]{0,40}1[0-8]\d{2}$/.test(r.old_death) ||
+        !historicalDate.test(r.death_date) || r.burial_date !== r.death_date ||
+        !historicalPlace.test(r.death_place) || !historicalPlace.test(r.burial_place) ||
+        !archiveCitation.test(r.source_url)) continue;
+    const person = parsed.individuals.get(r.person_id);
+    // No unknown or protected identities, and do not overwrite a changed baseline.
+    if (!person || !same(person.birth?.date, r.old_birth) || !same(person.death?.date, r.old_death)) continue;
+    const sourceId = 'S_LAA_DB_VITAL_' + r.person_id;
+    if (parsed.sources.has(sourceId)) continue;
+    person.birth = {...person.birth};
+    delete person.birth.date;
+    person.death = {...person.death, date:r.death_date, place:r.death_place};
+    if (!person.burials.some(event => same(event.date,r.burial_date) && same(event.place,r.burial_place))) {
+      person.burials.push({date:r.burial_date, place:r.burial_place});
+    }
+    parsed.sources.set(sourceId, {id:sourceId, title:'Haute-Marne parish burial register', url:r.source_url});
+    person.citations.push({sourceId, context:'DEAT / BURI', urls:[r.source_url]});
+  }
+  return parsed;
+}
+
 export async function loadFamily() {
-  const text = await familySource();
-  const parsed = parseGedcomFamilies(reconcileGedcom(text));
+  const [text, historicalRows] = await Promise.all([
+    familySource(),
+    readReleasedHistoricalEvents(globalThis.window?.LAZY_ACRES_ANCESTRY_CONFIG).catch(error => {
+      console.warn('Historical event updates could not be loaded', error);
+      return [];
+    }),
+  ]);
+  const parsed = applyReleasedHistoricalEvents(parseGedcomFamilies(reconcileGedcom(text)), historicalRows);
   const graphErrors = validateGedcomFamilyGraph(parsed);
   if (graphErrors.length) throw new Error(`Source GEDCOM family graph has ${graphErrors.length} structural errors`);
 

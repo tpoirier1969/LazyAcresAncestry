@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph } from '../tools/gedcom-authoring.mjs';
+import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords } from '../tools/gedcom-authoring.mjs';
+import { savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { mergePrivateFamily } from '../src/private-family.js';
 
 const fixture = `0 HEAD
@@ -87,3 +88,37 @@ const fragment = projectReviewedHistoricalGraph(extractGedcomAuthoringViews(thre
 assert.deepEqual(fragment.families, [{ id:'F1', husb:'I2', wife:null, children:['I5'], marriage:{} }]);
 assert.deepEqual(fragment.relationships.map(e=>[e.from,e.to]), [['I2','I5']]);
 assert(!JSON.stringify(fragment).includes('Private other spouse location'));
+
+const withRecords = fixture.replace('1 _LAA_ALIAS @I99@', [
+  '1 SOUR @S1@',
+  '2 PAGE p. 3; unpublished household details',
+  '1 SOUR @S2@',
+  '1 _LAA_ALIAS @I99@',
+].join('\n')).replace('0 TRLR', [
+  '0 @S1@ SOUR',
+  '1 TITL Registered parish burial',
+  '1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1419',
+  '0 @S2@ SOUR',
+  '1 TITL Citation not released',
+  '1 WWW https://example.org/withheld',
+  '0 TRLR',
+].join('\n'));
+const cited = extractGedcomAuthoringViews(withRecords);
+const [record] = savedRecordsForIndividual(cited.unmarked.individuals.get('I1'), cited.unmarked.sources);
+const key = historicalRecordReviewKey('I1', record);
+assert.deepEqual(projectReviewedHistoricalRecords(cited, ['I1']), []);
+const publishedRecords = projectReviewedHistoricalRecords(cited, ['I1'], [key]);
+assert.deepEqual(publishedRecords, [{id:'I1',records:[{
+  kind:'source',title:'Registered parish burial',url:'https://archives.novascotia.ca/acadian/archives/?ID=1419',
+}]}]);
+assert(!JSON.stringify(publishedRecords).includes('unpublished'));
+assert(!JSON.stringify(publishedRecords).includes('withheld'));
+assert.throws(()=>projectReviewedHistoricalRecords(cited,['I2'],[key]), /subject is withheld/);
+assert.throws(()=>projectReviewedHistoricalRecords(cited,['I1'],[key,key]), /duplicate/);
+const modifiedCitation = extractGedcomAuthoringViews(withRecords.replace('p. 3;', 'p. 4;'));
+assert.throws(()=>projectReviewedHistoricalRecords(modifiedCitation,['I1'],[key]), /citation changed/);
+// If the saved-record renderer resolves an HTTP archive, require HTTPS review instead.
+const insecure = extractGedcomAuthoringViews(withRecords.replace('https://archives.novascotia.ca','http://example.org'));
+const [plainHttp] = savedRecordsForIndividual(insecure.unmarked.individuals.get('I1'), insecure.unmarked.sources);
+assert.equal(plainHttp.url, '');
+assert.throws(()=>projectReviewedHistoricalRecords(insecure,['I1'],[key]), /citation changed/);

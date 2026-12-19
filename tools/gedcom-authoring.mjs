@@ -1,6 +1,7 @@
 // Offline publisher input only. Never put a master GEDCOM or an authorized payload
 // under the web root. The unmarked graph is a working input, not a public release.
-import { parseGedcomFamilies, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
+import { createHash } from 'node:crypto';
+import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
 const protectedPerson = /^I_LAA_PRIVATE_[A-Z0-9_]+$/;
 const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
@@ -137,4 +138,45 @@ export function projectReviewedHistoricalGraph({ unmarked, aliases }, reviewedId
     marriage: visible.has(f.husb) && visible.has(f.wife) ? event(f.marriage) : {},
   }));
   return { people, families, relationships, aliases: [...aliases].filter(([, to]) => visible.has(to)) };
+}
+
+// Calculate review keys offline. A change to any rendered field invalidates
+// previous approval, including a change to a record's resolved URL or detail.
+export function historicalRecordReviewKey(personId, record) {
+  const fields = [personId, record.kind, record.title, record.url, record.detail];
+  return createHash('sha256').update(JSON.stringify(fields)).digest('hex');
+}
+
+// No citation is released solely because its subject is historical. A private
+// review manifest records which exact displayed citations were inspected. Do
+// not send citation text, raw GEDCOM fields or the review manifest to clients.
+export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKeys = []) {
+  const visible = projectReviewedHistoricalGraph(views, reviewedIds).people.map(p => p.id);
+  if (!approvedKeys || typeof approvedKeys === 'string' || !approvedKeys[Symbol.iterator]) {
+    fail('citation review keys must be an iterable');
+  }
+  const remaining = new Set();
+  for (const key of approvedKeys) {
+    if (typeof key !== 'string' || !/^[a-f0-9]{64}$/.test(key) || remaining.has(key)) {
+      fail('invalid or duplicate citation review key');
+    }
+    remaining.add(key);
+  }
+  const entries = [];
+  const { individuals, sources } = views.unmarked;
+  for (const id of visible) {
+    const records = [];
+    for (const record of savedRecordsForIndividual(individuals.get(id), sources)) {
+      if (!remaining.delete(historicalRecordReviewKey(id, record))) continue;
+      if (record.url) {
+        let url;
+        try { url = new URL(record.url); } catch { fail('invalid reviewed citation URL'); }
+        if (url.protocol !== 'https:' || url.username || url.password) fail('unsafe reviewed citation URL');
+      }
+      records.push({ kind: record.kind, title: record.title, url: record.url });
+    }
+    if (records.length) entries.push({ id, records });
+  }
+  if (remaining.size) fail('reviewed citation changed or its subject is withheld');
+  return entries;
 }

@@ -226,14 +226,41 @@ export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKey
 }
 
 
+// Approvals apply to exact display strings, not all NAME tags on a profile.
+export function historicalNameReviewKey(personId, field, value) {
+  return createHash('sha256').update(JSON.stringify([personId, field, value])).digest('hex');
+}
+
+export function projectReviewedHistoricalNames(views, reviewedIds, approvedNameKeys = []) {
+  if (!Array.isArray(approvedNameKeys) || new Set(approvedNameKeys).size !== approvedNameKeys.length ||
+      approvedNameKeys.some(key => typeof key !== 'string' || !/^[a-f0-9]{64}$/.test(key))) fail('invalid name review keys');
+  if (!approvedNameKeys.length) return [];
+  const remaining = new Set(approvedNameKeys);
+  const entries = [];
+  for (const {id, name} of projectReviewedHistoricalGraph(views, reviewedIds).people) {
+    const p = views.unmarked.individuals.get(id);
+    const entry = { id };
+    for (const field of ['alternateNames', 'surnames']) {
+      const values = [...new Set(p[field])].filter(value => (field !== 'alternateNames' || value !== name) &&
+        remaining.delete(historicalNameReviewKey(id, field, value)));
+      if (values.length) entry[field] = values;
+    }
+    if (entry.alternateNames || entry.surnames) entries.push(entry);
+  }
+  if (remaining.size) fail('reviewed name changed or its subject is withheld');
+  return entries;
+}
+
 // Prepare both views together for release review. The two outputs are separate
 // transport values: ONLY publicFeed is suitable for a public asset. The caller
 // must use authenticated storage for approvedFamily and never serialize both
 // together into any published artifact.
-export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedAnchorIds = [] }) {
+export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedNameKeys = [], approvedAnchorIds = [] }) {
   if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
   const ids = [...reviewedIds];
   const graph = projectReviewedHistoricalGraph(views, ids);
+  const names = projectReviewedHistoricalNames(views, ids, approvedNameKeys);
+  if (names.length) graph.names = names;
   const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys);
   buildHistoricalFamily(graph, focusId, citations);
   const approvedFamily = projectApprovedFamilyPayload(views, ids, approvedAnchorIds);

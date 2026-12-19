@@ -21,6 +21,23 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
     people.set(p.id, p);
   }
   if (!people.has(focusId)) invalid();
+  const names = new Map();
+  if (graph.names !== undefined && !Array.isArray(graph.names)) invalid();
+  for (const entry of graph.names ?? []) {
+    if (!people.has(entry?.id) || names.has(entry.id) ||
+        Object.keys(entry).some(key => !['id', 'alternateNames', 'surnames'].includes(key))) invalid();
+    const copy = {};
+    for (const field of ['alternateNames', 'surnames']) {
+      const values = entry[field];
+      if (values === undefined) continue;
+      if (!Array.isArray(values) || !values.length || new Set(values).size !== values.length ||
+          values.some(value => typeof value !== 'string' || value !== value.trim() ||
+            !value || value.length > 300 || /[\x00-\x1f\x7f]/.test(value))) invalid();
+      copy[field] = [...values];
+    }
+    if (!copy.alternateNames && !copy.surnames) invalid();
+    names.set(entry.id, copy);
+  }
   for (const f of graph.families) {
     if (!isId(f?.id, familyId) || families.has(f.id) || !Array.isArray(f.children) ||
         new Set(f.children).size !== f.children.length) invalid();
@@ -84,7 +101,10 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
       burials:Array.isArray(p.burials) ? p.burials.map(event) : [],
       living:false,role:p.id===focusId ? 'root' : 'relative',branch:'center',
       generationHint:depth.get(p.id) ?? 0,directAncestorDepth:depth.get(p.id) ?? null,
-      photo:null,rawGedcom:{saved_records:citations.get(p.id) || []},
+      photo:null,
+      ...(names.get(p.id)?.surnames ? {recordedSurnames:names.get(p.id).surnames} : {}),
+      rawGedcom:{saved_records:citations.get(p.id) || [],
+        ...(names.get(p.id)?.alternateNames ? {alternate_names:names.get(p.id).alternateNames} : {})},
     })),
     families:[...families.values()],relationships,aliases,
     metadata:{expectedPeople:people.size,historicalFocusId:focusId},

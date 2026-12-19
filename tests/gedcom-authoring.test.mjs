@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload } from '../tools/gedcom-authoring.mjs';
+import { buildHistoricalFamily } from "../src/historical-family.js";
+import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload, historicalNameReviewKey, projectReviewedHistoricalNames, buildReviewedFamilyRelease } from '../tools/gedcom-authoring.mjs';
 import { savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { mergePrivateFamily } from '../src/private-family.js';
 
@@ -148,3 +149,20 @@ assert.equal(anonymous.people.length,1);
 assert.throws(()=>projectApprovedFamilyPayload(restricted,['I1'],['I4']), /not used/);
 assert.throws(()=>projectApprovedFamilyPayload(restricted,['I1','I2'],['I2']), /invalid/);
 assert.throws(()=>mergePrivateFamily({...anonymous,aliases:[['I2','I1']]},signedInOnly,{allowReviewedAnchors:true}), /not applied/);
+
+const nameViews = extractGedcomAuthoringViews(fixture.replace('1 NAME Ada /Historical/',
+  '1 NAME Ada /Historical/\n1 NAME Ada /Another/\n1 NAME Unreviewed /Withheld/'));
+const nameKeys = [
+  historicalNameReviewKey('I1', 'alternateNames', 'Ada Another'),
+  historicalNameReviewKey('I1', 'surnames', 'Another'),
+];
+const named = buildReviewedFamilyRelease(nameViews, {reviewedIds:['I1','I2'],focusId:'I1',approvedNameKeys:nameKeys});
+const shownAda = buildHistoricalFamily(named.publicFeed.graph, 'I1').people.find(p=>p.id==='I1');
+assert.deepEqual(shownAda.rawGedcom.alternate_names, ['Ada Another']);
+assert.deepEqual(shownAda.recordedSurnames, ['Another']);
+assert.doesNotMatch(JSON.stringify(named.publicFeed), /Unreviewed|Withheld/);
+assert(!buildReviewedFamilyRelease(nameViews,{reviewedIds:['I1','I2'],focusId:'I1'}).publicFeed.graph.names);
+assert.throws(()=>projectReviewedHistoricalNames(nameViews,['I2'],nameKeys), /withheld/);
+assert.throws(()=>projectReviewedHistoricalNames(nameViews,['I1'],[nameKeys[0],nameKeys[0]]), /invalid/);
+assert.throws(()=>buildHistoricalFamily({...named.publicFeed.graph,names:[{id:'I999',surnames:['Another']}]},'I1'), /Invalid/);
+assert.throws(()=>buildHistoricalFamily({...named.publicFeed.graph,names:[{id:'I1',surnames:['Another'],note:'Raw'}]},'I1'), /Invalid/);

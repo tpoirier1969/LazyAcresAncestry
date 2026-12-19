@@ -3,6 +3,8 @@
 import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
+import { mergePrivateFamily } from '../src/private-family.js';
+
 const protectedPerson = /^I_LAA_PRIVATE_[A-Z0-9_]+$/;
 const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
 const fail = message => { throw new Error('GEDCOM authoring input: ' + message); };
@@ -138,6 +140,26 @@ export function projectReviewedHistoricalGraph({ unmarked, aliases }, reviewedId
     marriage: visible.has(f.husb) && visible.has(f.wife) ? event(f.marriage) : {},
   }));
   return { people, families, relationships, aliases: [...aliases].filter(([, to]) => visible.has(to)) };
+}
+
+// Generate the protected runtime payload against exactly the reviewed public
+// graph it will augment. Research notes and provenance stay in the master.
+export function projectApprovedFamilyPayload(views, reviewedIds) {
+  const base = projectReviewedHistoricalGraph(views, reviewedIds);
+  const people = views.approved.people.map(({ id, name, sex }) => ({ id, name, sex }));
+  const families = views.approved.families.map(({ id, children, husb, wife }) => ({
+    id,
+    children: children.map(({ id, pedigree }) => ({ id, pedigree })),
+    ...(husb ? { husb } : {}),
+    ...(wife ? { wife } : {}),
+  }));
+  if (!people.length && !families.length) return { people, families };
+  try {
+    mergePrivateFamily(base, { people, families });
+  } catch {
+    fail('approved family payload is incompatible with the reviewed public graph');
+  }
+  return { people, families };
 }
 
 // Calculate review keys offline. A change to any rendered field invalidates

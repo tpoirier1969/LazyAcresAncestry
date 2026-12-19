@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords } from '../tools/gedcom-authoring.mjs';
+import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload } from '../tools/gedcom-authoring.mjs';
 import { savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
 import { mergePrivateFamily } from '../src/private-family.js';
 
@@ -122,3 +122,13 @@ const insecure = extractGedcomAuthoringViews(withRecords.replace('https://archiv
 const [plainHttp] = savedRecordsForIndividual(insecure.unmarked.individuals.get('I1'), insecure.unmarked.sources);
 assert.equal(plainHttp.url, '');
 assert.throws(()=>projectReviewedHistoricalRecords(insecure,['I1'],[key]), /citation changed/);
+
+const authorized = projectApprovedFamilyPayload(extractGedcomAuthoringViews(fixture), ['I1', 'I2']);
+assert.deepEqual(authorized.people.map(p => Object.keys(p).sort()), [
+  ['id','name','sex'], ['id','name','sex'],
+]);
+assert.deepEqual(authorized.families.map(f => f.children[0].pedigree), [null, 'birth']);
+assert.doesNotMatch(JSON.stringify(authorized), /provenance|archival citation|family source|behind sign-in|research/i);
+assert.throws(() => projectApprovedFamilyPayload(extractGedcomAuthoringViews(fixture), ['I1']), /incompatible with the reviewed public graph/);
+const publicOnly = extractGedcomAuthoringViews('0 HEAD\n0 @I1@ INDI\n1 NAME Historical /Example/\n0 TRLR\n');
+assert.deepEqual(projectApprovedFamilyPayload(publicOnly, ['I1']), { people: [], families: [] });

@@ -1,3 +1,4 @@
+import { remarkableLifeFor } from './remarkable-lives.js';
 import { familyDisplayIndex } from './family-display.js';
 import { APP_VERSION } from './version.js';
 import { startVersionChecker } from './version-checker.js';
@@ -530,6 +531,7 @@ function syncPersonBranchControls() {
 }
 
 function showPerson(person) {
+  const story = remarkableLifeFor(person);
   const photoCount = person.privateRelative ? null : profilePhotos.photoCount(person);
   const noteCount = person.privateRelative ? null : readNotes(person.id).length;
   const placeCount = placeCounts.get(person.id) || 0;
@@ -550,6 +552,7 @@ function showPerson(person) {
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
       <button type="button" data-open-person-family aria-controls="treeFamilyPicker" aria-expanded="false" hidden>Family</button>
     </div>
+    ${story ? `<div class="note-card remarkable-life"><div class="note-meta"><strong>Remarkable life</strong><span>${escapeHtml(story.source)}</span></div><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(story.title)}</a></div>` : ''}
     <details data-person-branches="${escapeHtml(person.id)}" hidden><summary>Siblings</summary><div class="panel-actions"></div></details>
     <dl>
       <div><dt>Born</dt><dd>${escapeHtml(person.birth?.date || 'Unknown')}<br>${escapeHtml(person.birth?.place || '')}</dd></div>

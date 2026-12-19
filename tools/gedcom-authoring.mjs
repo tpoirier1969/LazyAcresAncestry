@@ -1,0 +1,140 @@
+// Offline publisher input only. Never put a master GEDCOM or an authorized payload
+// under the web root. The unmarked graph is a working input, not a public release.
+import { parseGedcomFamilies, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
+
+const protectedPerson = /^I_LAA_PRIVATE_[A-Z0-9_]+$/;
+const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
+const fail = message => { throw new Error('GEDCOM authoring input: ' + message); };
+const marker = '1 _LAA_PRIVATE Y';
+const provenance = '1 _LAA_PROVENANCE ';
+const familyProvenance = '1 _LAA_PRIVATE_PROVENANCE ';
+const researchSource = '1 _LAA_RESEARCH_SOURCE ';
+const familyChildMark = '2 _LAA_PRIVATE Y';
+const pedigreeTag = '2 _LAA_PEDIGREE ';
+const aliasTag = '1 _LAA_ALIAS ';
+
+function once(lines, prefix) {
+  const matches = lines.filter(line => line.startsWith(prefix));
+  if (matches.length > 1) fail('a unique value was repeated');
+  return matches[0]?.slice(prefix.length);
+}
+
+function pedigree(value) {
+  if (value === 'unspecified') return null;
+  if (!['birth', 'adopted', 'step', 'foster', 'guardian'].includes(value)) fail('invalid protected pedigree');
+  return value;
+}
+
+export function extractGedcomAuthoringViews(text) {
+  const master = String(text ?? '').replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trimEnd() + '\n';
+  if (!master.startsWith('0 HEAD\n') || !master.endsWith('\n0 TRLR\n')) fail('missing header or trailer');
+  const parsed = parseGedcomFamilies(master);
+  if (!parsed.individuals.size || parsed.warnings.length || validateGedcomFamilyGraph(parsed).length) fail('invalid complete graph');
+  const blocks = master.trimEnd().split(/\n(?=0 )/);
+  const unmarkedBlocks = [];
+  const approved = { people: [], families: [], research: [] };
+  const aliases = new Map();
+  for (const block of blocks) {
+    const [head, ...lines] = block.split('\n');
+    const matched = head.match(/^0 @([^@]+)@ (INDI|FAM|NOTE)(?: (.+))?$/);
+    if (!matched) {
+      if (lines.some(line => /_LAA_PRIVATE|_LAA_PROVENANCE|_LAA_RESEARCH_SOURCE/.test(line))) fail('marker on unsupported record type');
+      unmarkedBlocks.push(block);
+      continue;
+    }
+    const [, id, kind, note] = matched;
+    const isProtected = lines.includes(marker);
+    if (kind === 'INDI') {
+      if (protectedPerson.test(id) !== isProtected) fail('protected person and namespace disagree');
+      if (isProtected) {
+        const p = parsed.individuals.get(id);
+        if (!p?.name) fail('protected person has no name');
+        const source = once(lines, provenance);
+        approved.people.push({ id, name: p.name, sex: p.sex, ...(source ? { source } : {}) });
+        continue;
+      }
+      for (const l of lines.filter(l => l.startsWith(aliasTag))) {
+        const old = l.slice(aliasTag.length).match(/^@(I[0-9]+)@$/)?.[1];
+        if (!old || aliases.has(old) || parsed.individuals.has(old)) fail('invalid retired-person alias');
+        aliases.set(old, id);
+      }
+      // Remove protected family pointer and its subordinate fields as a unit.
+      const visible = lines.join('\n').split(/\n(?=1 )/).filter(group =>
+        !/^1 FAM[CS] @F_LAA_PRIVATE_[A-Z0-9_]+@(?:\n|$)/.test(group) && !group.startsWith(aliasTag));
+      unmarkedBlocks.push([head, ...visible].join('\n'));
+      continue;
+    }
+    if (kind === 'NOTE' && isProtected) {
+      const source = once(lines, researchSource);
+      if (!note || !source) fail('incomplete protected research note');
+      approved.research.push({ basis: note, source });
+      continue;
+    }
+    if (kind === 'FAM') {
+      if (protectedFamily.test(id) !== isProtected) fail('protected family and namespace disagree');
+      const complete = parsed.families.get(id);
+      if (!complete) fail('missing family block');
+      const groups = lines.join('\n').split(/\n(?=1 )/);
+      const children = [];
+      const retained = [];
+      const source = once(lines, familyProvenance);
+      for (const group of groups) {
+        const [tag, ...details] = group.split('\n');
+        const child = tag.match(/^1 CHIL @([^@]+)@$/)?.[1];
+        if (child && (protectedPerson.test(child) || details.includes(familyChildMark))) {
+          if (!details.includes(familyChildMark) || !protectedPerson.test(child)) fail('unclassified protected family child');
+          const value = pedigree(once(details, pedigreeTag));
+          if (!parsed.individuals.get(child)?.famc.some(f => f.familyId === id && f.pedigree === value)) fail('protected child has mismatched reciprocal link');
+          children.push({ id: child, pedigree: value });
+        } else if (!tag.startsWith(familyProvenance)) retained.push(group);
+      }
+      if (isProtected || children.length || source) {
+        approved.families.push({ id, children, ...(isProtected && complete.husb ? { husb: complete.husb } : {}),
+          ...(isProtected && complete.wife ? { wife: complete.wife } : {}), ...(source ? { source } : {}) });
+      }
+      if (!isProtected) unmarkedBlocks.push([head, ...retained].join('\n'));
+      continue;
+    }
+    unmarkedBlocks.push(block);
+  }
+  const historicalInput = unmarkedBlocks.join('\n') + '\n';
+  if (/I_LAA_PRIVATE_|F_LAA_PRIVATE_|N_LAA_PRIVATE_|_LAA_PRIVATE|_LAA_PROVENANCE|_LAA_RESEARCH_SOURCE/.test(historicalInput)) fail('protected marker escaped partition');
+  const unmarked = parseGedcomFamilies(historicalInput);
+  if (unmarked.warnings.length || validateGedcomFamilyGraph(unmarked).length) fail('invalid remaining graph');
+  return { unmarked, approved, aliases };
+}
+
+// Geometry/identity part of a public feed. Review is explicit: an omitted
+// or uncertain identity produces no card, relationship endpoint, alias or
+// family event that could identify that person. Citations and UI ornaments
+// are deliberately not projected here and need their own release checks.
+export function projectReviewedHistoricalGraph({ unmarked, aliases }, reviewedIds) {
+  if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
+  const visible = new Set(reviewedIds);
+  if (!visible.size) fail('nothing reviewed for release');
+  for (const id of visible) {
+    const p = unmarked.individuals.get(id);
+    if (!p || protectedPerson.test(id) || p.rawLines.some(line => /^1 RESN\b/i.test(line))) {
+      fail('review includes an absent or protected person');
+    }
+  }
+  function event(data) {
+    const result = {};
+    for (const k of ['date', 'place']) if (typeof data?.[k] === 'string' && data[k]) result[k] = data[k];
+    return result;
+  }
+  const people = [...unmarked.individuals].filter(([id]) => visible.has(id)).map(([id, p]) => ({
+    id, name: p.name || id, sex: p.sex || 'U', birth: event(p.birth), death: event(p.death),
+    burials: p.burials.map(event).filter(b => b.date || b.place),
+  }));
+  const relationships = unmarked.relationships.filter(e => visible.has(e.from) && visible.has(e.to))
+    .map(({ from, to, type, familyId, pedigree }) =>
+      ({ from, to, type, familyId, ...(pedigree === undefined ? {} : { pedigree }) }));
+  const familyIds = new Set(relationships.map(e => e.familyId));
+  const families = [...unmarked.families].filter(([id]) => familyIds.has(id)).map(([id, f]) => ({
+    id, husb: visible.has(f.husb) ? f.husb : null, wife: visible.has(f.wife) ? f.wife : null,
+    children: f.children.filter(id => visible.has(id)),
+    marriage: visible.has(f.husb) && visible.has(f.wife) ? event(f.marriage) : {},
+  }));
+  return { people, families, relationships, aliases: [...aliases].filter(([, to]) => visible.has(to)) };
+}

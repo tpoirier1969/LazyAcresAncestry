@@ -1,0 +1,89 @@
+import assert from 'node:assert/strict';
+import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph } from '../tools/gedcom-authoring.mjs';
+import { mergePrivateFamily } from '../src/private-family.js';
+
+const fixture = `0 HEAD
+0 @I1@ INDI
+1 NAME Ada /Historical/
+1 SEX F
+1 BIRT
+2 DATE 1815
+1 _LAA_ALIAS @I99@
+1 FAMS @F1@
+1 FAMS @F_LAA_PRIVATE_2@
+0 @I2@ INDI
+1 NAME Errol /Historical/
+1 SEX M
+1 DEAT
+2 DATE 1888
+1 FAMS @F1@
+0 @I_LAA_PRIVATE_3@ INDI
+1 NAME Private child example
+1 SEX U
+1 _LAA_PRIVATE Y
+1 FAMC @F1@
+1 _LAA_PROVENANCE source only behind sign-in
+0 @I_LAA_PRIVATE_4@ INDI
+1 NAME Another private child
+1 SEX U
+1 _LAA_PRIVATE Y
+1 FAMC @F_LAA_PRIVATE_2@
+2 PEDI birth
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I1@
+1 CHIL @I_LAA_PRIVATE_3@
+2 _LAA_PRIVATE Y
+2 _LAA_PEDIGREE unspecified
+0 @F_LAA_PRIVATE_2@ FAM
+1 _LAA_PRIVATE Y
+1 WIFE @I1@
+1 CHIL @I_LAA_PRIVATE_4@
+2 _LAA_PRIVATE Y
+2 _LAA_PEDIGREE birth
+1 _LAA_PRIVATE_PROVENANCE family source
+0 @N_LAA_PRIVATE_RESEARCH_001@ NOTE tentative research only
+1 _LAA_PRIVATE Y
+1 _LAA_RESEARCH_SOURCE archival citation
+0 TRLR
+`;
+const { unmarked, approved, aliases } = extractGedcomAuthoringViews(fixture);
+assert.deepEqual([...unmarked.individuals.keys()], ['I1', 'I2']);
+assert.deepEqual([...unmarked.families.keys()], ['F1']);
+assert.deepEqual(unmarked.individuals.get('I1').fams, ['F1']);
+assert.deepEqual(unmarked.families.get('F1').children, []);
+assert.equal(unmarked.individuals.get('I1').birth.date, '1815');
+assert.equal(unmarked.individuals.get('I1').death.date, undefined);
+assert.equal(aliases.get('I99'), 'I1');
+assert.deepEqual(approved.research, [{ basis: 'tentative research only', source: 'archival citation' }]);
+assert.deepEqual(approved.families.map(f => f.children[0].pedigree), [null,'birth']);
+const base = { people:[...unmarked.individuals.values()], families:[...unmarked.families.values()], relationships:unmarked.relationships };
+const restored = mergePrivateFamily(base, approved);
+assert.equal(restored.people.length,4);
+assert(restored.relationships.some(r=>r.type==='parent'&&r.to==='I_LAA_PRIVATE_3'&&r.pedigree===null));
+assert.throws(()=>extractGedcomAuthoringViews(fixture.replace('\n1 _LAA_PRIVATE Y\n1 FAMC @F1@','\n1 FAMC @F1@')), /namespace disagree/);
+assert.throws(()=>extractGedcomAuthoringViews(fixture.replace('2 _LAA_PEDIGREE unspecified','2 _LAA_PEDIGREE invented')), /invalid protected pedigree/);
+assert.throws(()=>extractGedcomAuthoringViews(fixture.replace('1 DEAT\n2 DATE 1888','1 NOTE references I_LAA_PRIVATE_3')), /escaped partition/);
+assert.throws(()=>extractGedcomAuthoringViews(fixture.replace('1 HUSB @I2@','1 HUSB @I100@')), /invalid complete graph/);
+console.log('GEDCOM authoring partition verified against synthetic mixed-visibility families.');
+
+const withMarriage = fixture.replace('1 WIFE @I1@\n1 CHIL @I_LAA_PRIVATE_3@','1 WIFE @I1@\n1 MARR\n2 DATE 1836\n2 PLAC Private other spouse location\n1 CHIL @I_LAA_PRIVATE_3@');
+const views = extractGedcomAuthoringViews(withMarriage);
+const one = projectReviewedHistoricalGraph(views, ['I2']);
+assert.deepEqual(one.people.map(p=>p.id), ['I2']);
+assert.deepEqual(one.families, []);
+assert.deepEqual(one.aliases, []);
+assert(!JSON.stringify(one).includes('Private other spouse location'));
+const both = projectReviewedHistoricalGraph(views, ['I2','I1']);
+assert.deepEqual(both.families[0].children, []);
+assert.deepEqual(both.aliases, [['I99','I1']]);
+assert(!JSON.stringify(both).includes('I_LAA_PRIVATE'));
+assert.throws(()=>projectReviewedHistoricalGraph(views,['I_LAA_PRIVATE_3']), /absent or protected/);
+assert.throws(()=>projectReviewedHistoricalGraph(views,[]), /nothing reviewed/);
+const three = withMarriage
+  .replace('0 @I_LAA_PRIVATE_3@ INDI','0 @I5@ INDI\n1 NAME Historic child\n1 FAMC @F1@\n0 @I_LAA_PRIVATE_3@ INDI')
+  .replace('1 CHIL @I_LAA_PRIVATE_3@','1 CHIL @I5@\n1 CHIL @I_LAA_PRIVATE_3@');
+const fragment = projectReviewedHistoricalGraph(extractGedcomAuthoringViews(three),['I2','I5']);
+assert.deepEqual(fragment.families, [{ id:'F1', husb:'I2', wife:null, children:['I5'], marriage:{} }]);
+assert.deepEqual(fragment.relationships.map(e=>[e.from,e.to]), [['I2','I5']]);
+assert(!JSON.stringify(fragment).includes('Private other spouse location'));

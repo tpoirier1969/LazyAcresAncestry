@@ -109,15 +109,20 @@ export async function fetchPrivateFamily(config, session, request = fetch) {
   } catch { return null; }
 }
 
-export function mergePrivateFamily(base, payload) {
+export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false } = {}) {
   if (!isObject(payload) || !Array.isArray(payload.people) || !Array.isArray(payload.families) ||
       !payload.people.length || !payload.families.length || payload.people.length > 1000 ||
       payload.families.length > 2000) fail();
   const publicIds = new Set(base.people.map(p => p.id));
   const people = new Map(base.people.map(p => [p.id, p]));
   const added = [];
+  const reviewedAnchors = new Set();
+  const usedAnchors = new Set();
+  const retiredIds = new Set((Array.isArray(base.aliases) ? base.aliases : []).map(([id]) => id));
   for (const person of payload.people) {
-    if (!isObject(person) || typeof person.id !== 'string' || !personId.test(person.id) ||
+    const legacyAnchor = allowReviewedAnchors && person?.reviewedAnchor === true && /^I[0-9]{1,64}$/.test(person.id);
+    if (!isObject(person) || typeof person.id !== 'string' || (!legacyAnchor && !personId.test(person.id)) ||
+        ('reviewedAnchor' in person && !legacyAnchor) || retiredIds.has(person.id) ||
         people.has(person.id) || typeof person.name !== 'string' ||
         !person.name.trim() || person.name.length > 150) fail();
     const p = {
@@ -125,6 +130,7 @@ export function mergePrivateFamily(base, payload) {
       living: true, privateRelative: true, role: 'relative', branch: 'center', generationHint: 0,
       birth: {}, death: {}, photo: null,
     };
+    if (legacyAnchor) reviewedAnchors.add(p.id);
     people.set(p.id, p);
     added.push(p);
   }
@@ -145,7 +151,8 @@ export function mergePrivateFamily(base, payload) {
         !Array.isArray(f.children) || f.children.length > 100) fail();
     combinedFamilyIds.add(f.id);
     const original = originalFamilies.get(f.id);
-    if (!original && !familyId.test(f.id)) fail();
+    const restoredAnchorFamily = allowReviewedAnchors && !original && f.reviewedAnchor === true && /^F[0-9]{1,64}$/.test(f.id);
+    if ((!original && !familyId.test(f.id) && !restoredAnchorFamily) || ('reviewedAnchor' in f && !restoredAnchorFamily)) fail();
     // A public family's partners can never be replaced. The overlay may add
     // only private children there; new families have independent stable IDs.
     if (original && ('husb' in f || 'wife' in f || !f.children.length)) fail();
@@ -154,6 +161,11 @@ export function mergePrivateFamily(base, payload) {
     const parents = [husb, wife].filter(Boolean);
     if (!parents.length || parents.some(id => !people.has(id)) ||
         (husb && husb === wife) || (parents.length === 1 && !f.children.length)) fail();
+    if (restoredAnchorFamily) {
+      if (parents.length !== 2 || !f.children.length || parents.filter(id => publicIds.has(id)).length !== 1 ||
+          parents.filter(id => reviewedAnchors.has(id)).length !== 1) fail();
+      usedAnchors.add(parents.find(id => reviewedAnchors.has(id)));
+    } else if (parents.some(id => reviewedAnchors.has(id))) fail();
     if (!original && husb && wife) {
       if (publicIds.has(husb) && publicIds.has(wife) && !f.children.length) fail();
       relationships.push({ type: 'spouse', from: husb, to: wife, familyId: f.id });
@@ -161,7 +173,7 @@ export function mergePrivateFamily(base, payload) {
     }
     const children = [...(original?.children || [])];
     for (const c of f.children) {
-      if (!isObject(c) || !people.has(c.id) || publicIds.has(c.id) ||
+      if (!isObject(c) || !people.has(c.id) || publicIds.has(c.id) || reviewedAnchors.has(c.id) ||
           parents.includes(c.id) || children.includes(c.id) || !pedigrees.has(c.pedigree)) fail();
       // Explicit null means documented parentage with the kind of link unknown.
       const primary = c.pedigree === null || c.pedigree === 'birth';
@@ -181,6 +193,7 @@ export function mergePrivateFamily(base, payload) {
     families.set(f.id, { ...original, id: f.id, husb, wife, children,
       marriage: original?.marriage || {}, sourceChildCount: children.length });
   }
+  if (usedAnchors.size !== reviewedAnchors.size) fail();
   const queue = [...privateEdges.keys()].filter(id => publicIds.has(id));
   const reached = new Set(queue);
   for (let i = 0; i < queue.length; i++) {
@@ -221,7 +234,9 @@ export async function addAuthorizedPrivateFamily(base, config, session, request)
     return session.activate() ? { ...base, privateFamilyAccess: true } : base;
   }
   try {
-    const family = mergePrivateFamily(base, data);
+    const family = mergePrivateFamily(base, data, {
+      allowReviewedAnchors: config.useReviewedHistoricalTree === true && Boolean(base.metadata?.historicalFocusId),
+    });
     return session.activate() ? { ...family, privateFamilyAccess: true } : base;
   } catch { return base; }
 }

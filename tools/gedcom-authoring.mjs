@@ -145,18 +145,39 @@ export function projectReviewedHistoricalGraph({ unmarked, aliases }, reviewedId
 
 // Generate the protected runtime payload against exactly the reviewed public
 // graph it will augment. Research notes and provenance stay in the master.
-export function projectApprovedFamilyPayload(views, reviewedIds) {
+export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorIds = []) {
   const base = projectReviewedHistoricalGraph(views, reviewedIds);
+  const publicIds = new Set(base.people.map(p => p.id));
+  const publicFamilies = new Set(base.families.map(f => f.id));
+  if (!Array.isArray(approvedAnchorIds) || new Set(approvedAnchorIds).size !== approvedAnchorIds.length ||
+      approvedAnchorIds.some(id => typeof id !== 'string' || !/^I[0-9]{1,64}$/.test(id) || publicIds.has(id))) {
+    fail('invalid authenticated-only anchor review');
+  }
+  const permitted = new Set(approvedAnchorIds);
+  const anchors = new Set();
   const people = views.approved.people.map(({ id, name, sex }) => ({ id, name, sex }));
-  const families = views.approved.families.map(({ id, children, husb, wife }) => ({
-    id,
-    children: children.map(({ id, pedigree }) => ({ id, pedigree })),
-    ...(husb ? { husb } : {}),
-    ...(wife ? { wife } : {}),
-  }));
+  const families = views.approved.families.map(({ id, children, husb, wife }) => {
+    const entry = { id, children: children.map(({ id, pedigree }) => ({ id, pedigree })),
+      ...(husb ? { husb } : {}), ...(wife ? { wife } : {}) };
+    const original = views.unmarked.families.get(id);
+    if (!original || publicFamilies.has(id) || !children.length) return entry;
+    const parents = [original.husb, original.wife].filter(Boolean);
+    const missing = parents.filter(id => !publicIds.has(id));
+    // Only a mixed couple with documented authenticated children may be
+    // restored here. Do not replace any public family or copy supplemental facts.
+    if (parents.length === 2 && missing.length === 1 && permitted.has(missing[0])) {
+      const anchor = views.unmarked.individuals.get(missing[0]);
+      if (!anchor?.name) fail('reviewed anchor is missing');
+      if (!anchors.has(missing[0])) people.push({ id:missing[0], name:anchor.name, sex:anchor.sex, reviewedAnchor:true });
+      anchors.add(missing[0]);
+      return { ...entry, husb:original.husb, wife:original.wife, reviewedAnchor:true };
+    }
+    return entry;
+  });
+  if (anchors.size !== permitted.size) fail('authenticated-only anchor is not used by a reviewed family');
   if (!people.length && !families.length) return { people, families };
   try {
-    mergePrivateFamily(base, { people, families });
+    mergePrivateFamily(base, { people, families }, { allowReviewedAnchors:true });
   } catch {
     fail('approved family payload is incompatible with the reviewed public graph');
   }
@@ -209,12 +230,12 @@ export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKey
 // transport values: ONLY publicFeed is suitable for a public asset. The caller
 // must use authenticated storage for approvedFamily and never serialize both
 // together into any published artifact.
-export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [] }) {
+export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedAnchorIds = [] }) {
   if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
   const ids = [...reviewedIds];
   const graph = projectReviewedHistoricalGraph(views, ids);
   const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys);
   buildHistoricalFamily(graph, focusId, citations);
-  const approvedFamily = projectApprovedFamilyPayload(views, ids);
+  const approvedFamily = projectApprovedFamilyPayload(views, ids, approvedAnchorIds);
   return { publicFeed: { graph, focusId, citations }, approvedFamily };
 }

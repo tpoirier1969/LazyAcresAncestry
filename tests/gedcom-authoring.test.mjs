@@ -132,3 +132,19 @@ assert.doesNotMatch(JSON.stringify(authorized), /provenance|archival citation|fa
 assert.throws(() => projectApprovedFamilyPayload(extractGedcomAuthoringViews(fixture), ['I1']), /incompatible with the reviewed public graph/);
 const publicOnly = extractGedcomAuthoringViews('0 HEAD\n0 @I1@ INDI\n1 NAME Historical /Example/\n0 TRLR\n');
 assert.deepEqual(projectApprovedFamilyPayload(publicOnly, ['I1']), { people: [], families: [] });
+
+const restricted = extractGedcomAuthoringViews(withMarriage);
+const anonymous = projectReviewedHistoricalGraph(restricted, ['I1']);
+const signedInOnly = projectApprovedFamilyPayload(restricted, ['I1'], ['I2']);
+assert.deepEqual(signedInOnly.people.find(p=>p.id==='I2'),
+  {id:'I2', name:'Errol Historical', sex:'M', reviewedAnchor:true});
+assert(!JSON.stringify(anonymous).includes('Errol'));
+assert(!JSON.stringify(signedInOnly).includes('Private other spouse location'));
+assert.throws(()=>mergePrivateFamily(anonymous,signedInOnly), /not applied/);
+const joined = mergePrivateFamily(anonymous,signedInOnly,{allowReviewedAnchors:true});
+assert.equal(joined.people.find(p=>p.id==='I2').privateRelative,true);
+assert(joined.relationships.some(r=>r.from==='I2' && r.to==='I_LAA_PRIVATE_3' && r.familyId==='F1'));
+assert.equal(anonymous.people.length,1);
+assert.throws(()=>projectApprovedFamilyPayload(restricted,['I1'],['I4']), /not used/);
+assert.throws(()=>projectApprovedFamilyPayload(restricted,['I1','I2'],['I2']), /invalid/);
+assert.throws(()=>mergePrivateFamily({...anonymous,aliases:[['I2','I1']]},signedInOnly,{allowReviewedAnchors:true}), /not applied/);

@@ -137,3 +137,19 @@ assert.match(sql,/for select to authenticated/i);
 assert.match(sql,/e\.user_id = \(select auth\.uid\(\)\)/i);
 assert.doesNotMatch(sql,/grant (?:select|insert|update|all)[^;]*\bto anon\b/i);
 console.log('PRIVATE_FAMILY_OVERLAY_OK');
+const historicalBase = {people:[{id:'I1'}], families:[], relationships:[], metadata:{historicalFocusId:'I1'}};
+const anchorFixture = {
+  people:[{id:'I2',name:'Authenticated anchor',reviewedAnchor:true},{id:fixtureId,name:'Child'}],
+  families:[{id:'F1',husb:'I1',wife:'I2',reviewedAnchor:true,children:[{id:fixtureId,pedigree:'birth'}]}],
+};
+const anchorConfig={...cfg,useReviewedHistoricalTree:true};
+let anchorFetches=0;
+const anchorResponse=async()=>{anchorFetches++; return {ok:true,json:async()=>[{payload:anchorFixture}]};};
+assert.equal(await addAuthorizedPrivateFamily(historicalBase,anchorConfig,watchPrivateFamilySession(host(),()=>5),anchorResponse), historicalBase);
+assert.equal(anchorFetches,0);
+assert.equal(await addAuthorizedPrivateFamily(historicalBase,cfg,watchPrivateFamilySession(host(auth),()=>5),anchorResponse),historicalBase);
+assert.equal(await addAuthorizedPrivateFamily(historicalBase,anchorConfig,watchPrivateFamilySession(host(auth),()=>5),async()=>({ok:false})),historicalBase);
+const anchorResult=await addAuthorizedPrivateFamily(historicalBase,anchorConfig,watchPrivateFamilySession(host(auth),()=>5),anchorResponse);
+assert.equal(anchorResult.privateFamilyAccess,true);
+assert.equal(anchorResult.people.find(p=>p.id==='I2').privateRelative,true);
+assert.deepEqual(historicalBase.families,[]);

@@ -14,6 +14,12 @@ const badgeSettlementFields = ['birthPlace', 'settlementPlace', 'evidence'];
 const safeBadgeText = value => typeof value === 'string' && value === value.trim() &&
   value.length > 0 && value.length <= 300 && !/[\x00-\x1f\x7f]/.test(value);
 
+// Projected citation context is separately reviewed. This is a shape check,
+// not a detector of private information.
+export const isHistoricalCitationDetail = value => typeof value === 'string' &&
+  value === value.trim() && value.length > 0 && value.length <= 240 &&
+  !/[\x00-\x1f\x7f<>]|(?:https?:|mailto:|www\.)/i.test(value);
+
 function buildBadgeFields(value) {
   const badges = {};
   for (const key of badgeTextFields) {
@@ -110,7 +116,8 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
         try { u = new URL(url); } catch { invalid(); }
         if (u.protocol !== 'https:' || u.username || u.password) invalid();
       }
-      return {kind:r.kind,title:r.title,url};
+      if ('reviewedDetail' in r && !isHistoricalCitationDetail(r.reviewedDetail)) invalid();
+      return {kind:r.kind,title:r.title,url,...(r.reviewedDetail ? {detail:r.reviewedDetail} : {})};
     }));
   }
   const aliasFrom = new Set();

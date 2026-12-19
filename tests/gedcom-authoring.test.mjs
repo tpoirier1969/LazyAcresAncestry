@@ -124,6 +124,22 @@ const [plainHttp] = savedRecordsForIndividual(insecure.unmarked.individuals.get(
 assert.equal(plainHttp.url, '');
 assert.throws(()=>projectReviewedHistoricalRecords(insecure,['I1'],[key]), /citation changed/);
 
+const shortLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', 'Burials, p. 3'));
+const [shortRecord] = savedRecordsForIndividual(shortLocator.unmarked.individuals.get('I1'), shortLocator.unmarked.sources);
+const shortKey = historicalRecordReviewKey('I1', shortRecord);
+const releaseWithDetail = buildReviewedFamilyRelease(shortLocator, {
+  reviewedIds: ['I1', 'I2'], focusId: 'I1', approvedKeys: [shortKey], approvedDetailKeys: [shortKey],
+});
+assert.equal(releaseWithDetail.publicFeed.citations[0].records[0].reviewedDetail, shortRecord.detail);
+assert(!JSON.stringify(releaseWithDetail).includes(shortKey));
+assert.throws(() => projectReviewedHistoricalRecords(shortLocator, ['I1'], [], [shortKey]), /detail approvals/);
+assert.throws(() => projectReviewedHistoricalRecords(shortLocator, ['I1'], [shortKey], [shortKey, shortKey]), /detail approvals/);
+assert.throws(() => projectReviewedHistoricalRecords(modifiedCitation, ['I1'], [shortKey], [shortKey]), /citation changed/);
+const longLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', 'X'.repeat(250)));
+const [longRecord] = savedRecordsForIndividual(longLocator.unmarked.individuals.get('I1'), longLocator.unmarked.sources);
+const longKey = historicalRecordReviewKey('I1', longRecord);
+assert.throws(() => projectReviewedHistoricalRecords(longLocator, ['I1'], [longKey], [longKey]), /invalid reviewed citation detail/);
+
 const authorized = projectApprovedFamilyPayload(extractGedcomAuthoringViews(fixture), ['I1', 'I2']);
 assert.deepEqual(authorized.people.map(p => Object.keys(p).sort()), [
   ['id','name','sex'], ['id','name','sex'],

@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
 import { mergePrivateFamily } from '../src/private-family.js';
-import { buildHistoricalFamily, markHistoricalResearchAncestry } from '../src/historical-family.js';
+import { buildHistoricalFamily, isHistoricalCitationDetail, markHistoricalResearchAncestry } from '../src/historical-family.js';
 import { attachHistoricalDistinctions } from '../src/historical-distinction.js';
 import { settleAcrossAtlantic } from '../src/europe-americas.js';
 
@@ -195,8 +195,8 @@ export function historicalRecordReviewKey(personId, record) {
 
 // No citation is released solely because its subject is historical. A private
 // review manifest records which exact displayed citations were inspected. Do
-// not send citation text, raw GEDCOM fields or the review manifest to clients.
-export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKeys = []) {
+// not send unreviewed citation detail, raw GEDCOM fields, or the manifest.
+export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKeys = [], approvedDetailKeys = []) {
   const visible = projectReviewedHistoricalGraph(views, reviewedIds).people.map(p => p.id);
   if (!approvedKeys || typeof approvedKeys === 'string' || !approvedKeys[Symbol.iterator]) {
     fail('citation review keys must be an iterable');
@@ -208,18 +208,26 @@ export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKey
     }
     remaining.add(key);
   }
+  if (!Array.isArray(approvedDetailKeys) ||
+      new Set(approvedDetailKeys).size !== approvedDetailKeys.length ||
+      approvedDetailKeys.some(key => !remaining.has(key))) fail('invalid citation detail approvals');
+  const detailKeys = new Set(approvedDetailKeys);
   const entries = [];
   const { individuals, sources } = views.unmarked;
   for (const id of visible) {
     const records = [];
     for (const record of savedRecordsForIndividual(individuals.get(id), sources)) {
-      if (!remaining.delete(historicalRecordReviewKey(id, record))) continue;
+      const key = historicalRecordReviewKey(id, record);
+      if (!remaining.delete(key)) continue;
       if (record.url) {
         let url;
         try { url = new URL(record.url); } catch { fail('invalid reviewed citation URL'); }
         if (url.protocol !== 'https:' || url.username || url.password) fail('unsafe reviewed citation URL');
       }
-      records.push({ kind: record.kind, title: record.title, url: record.url });
+      const includeDetail = detailKeys.has(key);
+      if (includeDetail && !isHistoricalCitationDetail(record.detail)) fail('invalid reviewed citation detail');
+      records.push({ kind: record.kind, title: record.title, url: record.url,
+        ...(includeDetail ? { reviewedDetail: record.detail } : {}) });
     }
     if (records.length) entries.push({ id, records });
   }
@@ -286,7 +294,7 @@ export function projectReviewedHistoricalBadges(views, graph, approvedBadgeKeys 
 // transport values: ONLY publicFeed is suitable for a public asset. The caller
 // must use authenticated storage for approvedFamily and never serialize both
 // together into any published artifact.
-export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedNameKeys = [], approvedBadgeKeys = [], approvedAnchorIds = [] }) {
+export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approvedKeys = [], approvedDetailKeys = [], approvedNameKeys = [], approvedBadgeKeys = [], approvedAnchorIds = [] }) {
   if (!reviewedIds || typeof reviewedIds === 'string' || !reviewedIds[Symbol.iterator]) fail('reviewed IDs are required');
   const ids = [...reviewedIds];
   const graph = projectReviewedHistoricalGraph(views, ids);
@@ -304,7 +312,7 @@ export function buildReviewedFamilyRelease(views, { reviewedIds, focusId, approv
   const uncertain = new Set(researchInput.people.filter(p=>p.ancestryResearch).map(p=>p.id));
   const researchIds = graph.people.filter(p=>uncertain.has(p.id)).map(p=>p.id);
   if (researchIds.length) graph.researchIds = researchIds;
-  const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys);
+  const citations = projectReviewedHistoricalRecords(views, ids, approvedKeys, approvedDetailKeys);
   buildHistoricalFamily(graph, focusId, citations);
   const approvedFamily = projectApprovedFamilyPayload(views, ids, approvedAnchorIds);
   return { publicFeed: { graph, focusId, citations }, approvedFamily };

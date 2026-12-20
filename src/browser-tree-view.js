@@ -21,6 +21,9 @@ export function resolveTreePersonLink(requestedId, people, publicIds, approvedMe
   const aliases = new Map(approvedMerges.map(({ remove, keep }) =>
     [normalizeTreePersonId(remove), normalizeTreePersonId(keep)]));
   const historicalReleaseAlias=approvedMerges.some(a=>normalizeTreePersonId(a.remove)===requested && a.historicalBirth===true);
+  const independentlyHistorical = approvedMerges.some(a=>normalizeTreePersonId(a.remove)===requested &&
+    a.historicalBirth===true && Number.isInteger(a.historicalYear) && a.historicalYear>=1000 && a.historicalYear<=new Date().getUTCFullYear()-140 &&
+    !aliases.has(normalizeTreePersonId(a.keep)));
   const seen = new Set();
   let current = requested;
   while (aliases.has(current)) {
@@ -30,7 +33,7 @@ export function resolveTreePersonLink(requestedId, people, publicIds, approvedMe
     if (!/^I(?:\d+|_LAA_(?!PRIVATE_)[A-Z0-9_]+)$/.test(current)) return null;
   }
   if (current === requested || !publicIds.has(current)) return null;
-  return people.find(person => person.id === current && !person.privateRelative && (!person.living || historicalReleaseAlias && historicBirthForPublicAlias(person))) || null;
+  return people.find(person => person.id === current && !person.privateRelative && (!person.living || independentlyHistorical || historicalReleaseAlias && historicBirthForPublicAlias(person))) || null;
 }
 
 // Browser-local preference, not a data store. Only stable IDs already in the

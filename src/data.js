@@ -1,4 +1,4 @@
-import { applyPublicGenealogyRelease, publicGenealogyReleasePath } from './public-genealogy-release.js';
+import { applyPublicGenealogyRelease, publicGenealogyReleasePath, reviewedAliasYears } from './public-genealogy-release.js';
 import { approvedMerges, reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { settleAcrossAtlantic } from './europe-americas.js';
@@ -191,6 +191,7 @@ export async function loadFamily() {
     for (const [from,to] of publicRelease.aliases) aliases.set(from,to);
     family.aliases=[...aliases];
     family.reviewedPublicAliasIds=publicRelease.aliases.map(([from])=>from);
+    family.publicAliasHistoricalYears=[...reviewedAliasYears(publicRelease)];
   }
   if (!family.people.length || family.metadata?.expectedPeople !== family.people.length) {
     throw new Error(`GEDCOM produced an invalid population (${family.people.length} people)`);

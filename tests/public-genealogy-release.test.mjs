@@ -101,8 +101,16 @@ assert(after.individuals.get('I40538616525').rawLines.includes('2 DATE 7 Jul 174
 assert(after.individuals.get('I40538616458').rawLines.includes('2 DATE BEF 1749'));
 for(const group of before.individuals.get('I40538616525').fams) assert.deepEqual(after.families.get(group),before.families.get(group));
 assert.equal(after.families.get('F1029').husb,'I_LAA_ADOLF_WILHELM_VON_BECKER_1650');
-assert.deepEqual(after.families.get('F1030').children,['I350036586640','I350036588906']);
+assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
+assert(!after.individuals.has('I350036588906'));
+assert(!after.individuals.get('I350037372732').death.date);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697]]);
+for(const point of [['I350036588906','I350036586640',1697],['I350036588906','I350037372732',2000]]){
+  const invalid=structuredClone(patch);
+  invalid.aliasHistoricalYears=[point];
+  await assert.rejects(applyPublicGenealogyRelease(raw,invalid),/Invalid or stale/);
+}
 assert(after.families.get('F1813').children.includes('I350036588901'));
 assert(!after.families.get('F777').children.includes('I350036588901'));
 assert(!after.individuals.get('I350037378914').famc.some(p=>p.familyId==='F1028'));

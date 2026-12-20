@@ -1053,6 +1053,17 @@
       ]
     },
     {
+      "id": "I350037372732",
+      "kind": "INDI",
+      "before": "3f1ba30385ed235406af96f60cfb0a16d7cebd6b67413bba5539593a704bf794",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_ANREP_MORATH_1862_P164@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1452,7 +1463,8 @@
         "1 CHIL @I350036588902@",
         "1 CHIL @I350036588903@",
         "1 CHIL @I350036588904@",
-        "1 CHIL @I350036588905@"
+        "1 CHIL @I350036588905@",
+        "1 CHIL @I350036588906@"
       ],
       "add": []
     },
@@ -2090,6 +2102,16 @@
       ]
     },
     {
+      "id": "S_LAA_ANREP_MORATH_1862_P164",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gabriel Anrep, Svenska adelns ättar-taflor, part 3, page 164",
+        "1 WWW https://runeberg.org/anrep/3/0168.html"
+      ]
+    },
+    {
       "id": "I40539090801",
       "kind": "INDI",
       "before": "c4cfa807d66803e348b632a3df429b52692c3b6076f77e1c9ccacb3d4152aed7",
@@ -2282,6 +2304,14 @@
       "retire": true
     },
     {
+      "id": "I350036588906",
+      "kind": "INDI",
+      "before": "88a02e41c8ea90420c87e53774b91b6059e080af06c5f736f57fac8eac68faa4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -2354,6 +2384,17 @@
     [
       "I352330950277",
       "I350037378757"
+    ],
+    [
+      "I350036588906",
+      "I350037372732"
+    ]
+  ],
+  "aliasHistoricalYears": [
+    [
+      "I350036588906",
+      "I350037372732",
+      1697
     ]
   ]
 }

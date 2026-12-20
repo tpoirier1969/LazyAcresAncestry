@@ -28,6 +28,21 @@ function validGroup(group) {
   return rest.every(line=>!/[<>\x00-\x1f\x7f]/.test(line) &&
     (/^2 (GIVN|SURN|DATE|PLAC) .+$/.test(line)||/^2 SOUR @S[A-Za-z0-9_]{0,90}@$/.test(line)));
 }
+// A review may prove an undated person's historical period from a dated
+// archival relationship without manufacturing a birth or death date.
+export function reviewedAliasYears(release) {
+  const points = release.aliasHistoricalYears ?? [];
+  if (!Array.isArray(points) || points.length > (release.aliases?.length ?? 0)) fail();
+  const pairs = new Map(release.aliases ?? []), result = new Map();
+  for (const point of points) {
+    if (!Array.isArray(point) || point.length !== 3) fail();
+    const [from, to, year] = point;
+    if (!pairs.has(from) || pairs.get(from) !== to || result.has(from) ||
+        !Number.isInteger(year) || year < 1000 || year > new Date().getUTCFullYear() - 140) fail();
+    result.set(from, year);
+  }
+  return result;
+}
 export async function applyPublicGenealogyRelease(text, release) {
   if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>400) fail();
   const blocks=gedcomBlocks(text);
@@ -71,6 +86,7 @@ export async function applyPublicGenealogyRelease(text, release) {
         !(index.has(newId)||targets.has(newId))) fail();
     from.add(oldId);
   }
+  reviewedAliasYears(release);
   if (blocks.at(-1)!=='0 TRLR') fail();
   blocks.splice(blocks.length-1,0,...appended);
   return blocks.filter(Boolean).join('\n')+'\n';

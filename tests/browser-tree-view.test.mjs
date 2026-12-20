@@ -130,3 +130,17 @@ assert.equal(resolveTreePersonLink('I8000',dating,eligibleBoth,datingAliases)?.i
 for(const i of [1,2,3])assert.equal(resolveTreePersonLink('I800'+i,dating,eligibleBoth,datingAliases),null);
 assert.equal(resolveTreePersonLink('I8000',dating,new Set(),datingAliases),null);
 assert.equal(resolveTreePersonLink('I8000',dating,eligibleBoth,[{remove:'I8000',keep:'I90'}]),null);
+
+// A reviewed archival date can preserve a historical bookmark without filling
+// in the person's unknown birth/death date or granting access to any profile.
+{
+ const people=[{id:'I18',birth:{},death:{},living:true}];
+ const alias={remove:'I17',keep:'I18',historicalBirth:true,historicalYear:1697};
+ const visible=new Set(['I18']);
+ assert.equal(resolveTreePersonLink('I17',people,visible,[alias]),people[0]);
+ assert.equal(resolveTreePersonLink('I17',people,new Set(),[alias]),null);
+ assert.equal(resolveTreePersonLink('I17',[{...people[0],privateRelative:true}],visible,[alias]),null);
+ assert.equal(resolveTreePersonLink('I17',people,visible,[{...alias,historicalYear:2000}]),null);
+ assert.equal(resolveTreePersonLink('I17',people,visible,[{...alias,historicalBirth:false}]),null);
+ assert.equal(resolveTreePersonLink('I17',[{...people[0],id:'I19'}],new Set(['I19']),[alias,{remove:'I18',keep:'I19'}]),null);
+}

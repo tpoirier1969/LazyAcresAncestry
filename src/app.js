@@ -146,7 +146,10 @@ async function boot() {
   const publicIds = new Set(publicFamily.people.filter(person => !person.privateRelative).map(person => person.id));
   const publicFamilyIds = new Set(familyDisplayIndex(publicFamily.people.filter(p=>publicIds.has(p.id)), publicFamily.relationships).families.keys());
   const reviewedPublicAliasIds = new Set(publicFamily.reviewedPublicAliasIds || []);
-  const releasedAliases = publicFamily.aliases?.map(([remove,keep])=>({remove,keep,historicalBirth:reviewedPublicAliasIds.has(remove)})) ?? approvedMerges;
+  const historicalAliasYears = new Map(publicFamily.publicAliasHistoricalYears || []);
+  const releasedAliases = publicFamily.aliases?.map(([remove,keep])=>({
+    remove, keep, historicalBirth:reviewedPublicAliasIds.has(remove), historicalYear:historicalAliasYears.get(remove),
+  })) ?? approvedMerges;
   const viewStore = browserTreeViewStore(window, publicIds, publicFamilyIds,
     retiredId => resolveTreePersonLink(retiredId, publicFamily.people, publicIds, releasedAliases)?.id);
   const savedView = params.has('person') ? null : viewStore.load();

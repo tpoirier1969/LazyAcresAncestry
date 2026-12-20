@@ -51,7 +51,7 @@ for(const {id,sourceId,url} of manifest.publicSourceLinks??[]){
   if(!/^S_LAA_[A-Z0-9_]+$/.test(sourceId)||!authored.unmarked.individuals.has(id)||
     !person?.split('\n').some(line=>line.trim().match(/^\d+ SOUR /)&&line.endsWith(' SOUR @'+sourceId+'@'))||
     !source||gedcomHeader(source)?.[2]!=='SOUR'||
-    !gedcomGroups(source).some(g=>tag(g)==='1 WWW '+url)) throw Error('Unverified public source reference');
+    !gedcomGroups(source).some(g=>['1 WWW '+url,'1 PUBL '+url].includes(tag(g)))) throw Error('Unverified public source reference');
   const parsedUrl=new URL(url);
   if(parsedUrl.protocol!=='https:'||parsedUrl.username||parsedUrl.password) throw Error('Invalid public source URL');
   let entry=entries.find(e=>e.id===id&&e.kind==='INDI');
@@ -81,7 +81,13 @@ for(const id of sources) {
   }
   const b=master.get(id);
   if(!b||gedcomHeader(b)[2]!=='SOUR')throw Error('Missing selected sources');
-  entries.push({id,kind:'SOUR',before:null,drop:[],add:gedcomGroups(b).slice(1).filter(x=>/^1 (TITL|WWW) /.test(x)).map(tag)});
+  const add=gedcomGroups(b).slice(1).filter(x=>/^1 (TITL|WWW) /.test(x)).map(tag);
+  const reviewedUrl=publicSourceUpdates.get(id);
+  if(reviewedUrl&&!add.includes('1 WWW '+reviewedUrl)){
+    if(add.some(x=>x.startsWith('1 WWW ')))throw Error('Conflicting canonical source URL');
+    add.push('1 WWW '+reviewedUrl);
+  }
+  entries.push({id,kind:'SOUR',before:null,drop:[],add});
 }
 const aliases=[];
 const retirements=manifest.retire??[];
@@ -122,7 +128,12 @@ if(aliasRecords.length){
     target.add.push('1 SOUR @'+sourceId+'@');
   }
 }
-const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{})};
+const aliasHistoricalYears=(manifest.historicalAliasEvidence??[]).map(({from,to,year,sourceId})=>{
+  if(!aliases.some(([a,b])=>a===from&&b===to)||
+      !manifest.publicSourceLinks?.some(r=>r.id===to&&r.sourceId===sourceId))throw Error('Historical alias requires a reviewed public citation');
+  return [from,to,year];
+});
+const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{}),...(aliasHistoricalYears.length?{aliasHistoricalYears}:{})};
 const parsed=parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,release));
 if(parsed.warnings.length||validateGedcomFamilyGraph(parsed).length)throw Error('Derived release breaks the graph');
 writeFileSync(output,JSON.stringify(release,null,2)+'\n');

@@ -688,10 +688,15 @@
     {
       "id": "I350057071751",
       "drop": [
-        "FAMC @F894@"
+        "FAMC @F894@",
+        "BIRT",
+        "DEAT"
       ],
       "take": [
-        "SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+        "SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@",
+        "BIRT",
+        "FAMS @F_LAA_MARTIGNON_LA_TOUR_1686@",
+        "SOUR @S_LAA_C2572_MARTIGNON_1686@"
       ]
     },
     {
@@ -702,6 +707,12 @@
       "take": [
         "SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
       ]
+    },
+    {
+      "id": "I_LAA_MARTIN_APRENDESTIGUY_1686"
+    },
+    {
+      "id": "I_LAA_MARIANNE_MARTIGNON_1686"
     }
   ],
   "families": [
@@ -1005,6 +1016,9 @@
         "CHIL @I350057071751@",
         "CHIL @I350057071750@"
       ]
+    },
+    {
+      "id": "F_LAA_MARTIGNON_LA_TOUR_1686"
     }
   ],
   "retire": [
@@ -1184,6 +1198,21 @@
       "id": "I350057071750",
       "sourceId": "S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY",
       "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf#page=24"
+    },
+    {
+      "id": "I350057071751",
+      "sourceId": "S_LAA_C2572_MARTIGNON_1686",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
+    },
+    {
+      "id": "I_LAA_MARTIN_APRENDESTIGUY_1686",
+      "sourceId": "S_LAA_C2572_MARTIGNON_1686",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
+    },
+    {
+      "id": "I_LAA_MARIANNE_MARTIGNON_1686",
+      "sourceId": "S_LAA_C2572_MARTIGNON_1686",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
     }
   ],
   "historicalAliasEvidence": [

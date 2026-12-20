@@ -1136,10 +1136,15 @@
       "kind": "INDI",
       "before": "ee8c28a53da0da935f232912c3c37565f26b7a9640c9363f418dc7325a4322dd",
       "drop": [
-        "1 FAMC @F894@"
+        "1 FAMC @F894@",
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
-        "1 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+        "1 BIRT\n2 DATE ABT 1626\n2 PLAC Cap de Sable, Acadie\n2 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@\n2 SOUR @S_LAA_C2572_MARTIGNON_1686@",
+        "1 FAMS @F_LAA_MARTIGNON_LA_TOUR_1686@",
+        "1 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@",
+        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
       ]
     },
     {
@@ -1151,6 +1156,32 @@
       ],
       "add": [
         "1 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARTIN_APRENDESTIGUY_1686",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martin /d’Aprendestiguy dit Martignon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1616\n2 SOUR @S_LAA_C2572_MARTIGNON_1686@",
+        "1 FAMS @F_LAA_MARTIGNON_LA_TOUR_1686@",
+        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIANNE_MARTIGNON_1686",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianne /de Martignon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1662\n2 SOUR @S_LAA_C2572_MARTIGNON_1686@",
+        "1 FAMC @F_LAA_MARTIGNON_LA_TOUR_1686@",
+        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
       ]
     },
     {
@@ -1655,6 +1686,18 @@
         "1 CHIL @I350057071750@"
       ],
       "add": []
+    },
+    {
+      "id": "F_LAA_MARTIGNON_LA_TOUR_1686",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MARTIN_APRENDESTIGUY_1686@",
+        "1 WIFE @I350057071751@",
+        "1 CHIL @I_LAA_MARIANNE_MARTIGNON_1686@",
+        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
+      ]
     },
     {
       "id": "I40538615917",
@@ -2274,6 +2317,16 @@
       "add": [
         "1 TITL Joan Bourque Campbell, The Seigneurs of Acadie: History and Genealogy, Les Cahiers de la Societe historique acadienne 26 (1995), page 155",
         "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf#page=24"
+      ]
+    },
+    {
+      "id": "S_LAA_C2572_MARTIGNON_1686",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Acadian census, Riviere Saint-Jean district: Martin, Jeanne and their daughter Marianne",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
       ]
     },
     {

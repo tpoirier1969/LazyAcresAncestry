@@ -1121,6 +1121,17 @@
       ]
     },
     {
+      "id": "I350039315998",
+      "kind": "INDI",
+      "before": "b3c6b1c9efdbeca6f37f4c2786445f65e6af2f521c36bfcfe3e9985b8afedfde",
+      "drop": [
+        "1 FAMC @F890@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_MARIE@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1603,6 +1614,15 @@
         "1 CHIL @I40538615223@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
+    },
+    {
+      "id": "F890",
+      "kind": "FAM",
+      "before": "2d139107f1b3877974901fd361e4912af9d0ad91c0b83ddcdf02454123b6ccff",
+      "drop": [
+        "1 CHIL @I350039315998@"
+      ],
+      "add": []
     },
     {
       "id": "I40538615917",
@@ -2202,6 +2222,16 @@
       "add": [
         "1 TITL Stephen A. White, corrections to the Acadian families dictionary, p. 338 (August 2007)",
         "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=41"
+      ]
+    },
+    {
+      "id": "S_LAA_DCB_MOTIN_LA_TOUR_MARIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL George MacBeath, Jeanne Motin, Dictionary of Canadian Biography",
+        "1 WWW https://www.biographi.ca/en/bio/motin_jeanne_1E.html?revision_id=301"
       ]
     },
     {

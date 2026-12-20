@@ -75,3 +75,18 @@ const missing = auditGedcomReleaseDependencies(oldDependencies,changedDependenci
 assert.deepEqual(missing.missingPortraits,[['I1','portraits/one.png'],['I90','portraits/one.png']]);
 assert.equal(missing.missingRecordLinks.length,1);
 assert.ok(Object.values(auditGedcomReleaseDependencies(oldDependencies,oldDependencies)).every(rows=>!rows.length));
+
+const distinctionsBefore = {people:[
+  {id:'I7',rawGedcom:{alternate_names:['Anne Roche','Anne Roche']},recordedSurnames:['Roche'],militaryRole:'Soldier',
+   atlanticSettlement:{birthPlace:'France',settlementPlace:'Québec',evidence:'register'}},
+  {id:'I8',clergyRole:'Priest'},
+]};
+const aliasTarget = {id:'I70',militaryRole:'Officer',
+  atlanticSettlement:{settlementPlace:'Québec',evidence:'register',birthPlace:'France'}};
+const distinctionsAfter = {people:[aliasTarget],aliases:[['I7','I70']]};
+const changes = auditGedcomReleaseDependencies(distinctionsBefore,distinctionsAfter);
+assert.deepEqual(changes.absentPeopleWithDependencies,['I8']);
+assert.deepEqual(changes.missingAlternateNames,[['I7','Anne Roche']]);
+assert.deepEqual(changes.missingRecordedSurnames,[['I7','Roche']]);
+assert.deepEqual(changes.changedHistoricalBadges,[['I7','militaryRole']]);
+assert.ok(Object.values(auditGedcomReleaseDependencies(distinctionsBefore,distinctionsBefore)).every(rows=>!rows.length));

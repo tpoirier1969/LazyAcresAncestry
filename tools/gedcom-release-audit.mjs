@@ -81,6 +81,9 @@ export function auditGedcomReleaseDependencies(previous, candidate) {
     missingPortraitCrops: [],
     missingRecordLinks: [],
     missingRecordDetails: [],
+    missingAlternateNames: [],
+    missingRecordedSurnames: [],
+    changedHistoricalBadges: [],
   };
   const byId = new Map(candidate.people.map(person => [person.id, person]));
   const aliases = new Map(candidate.aliases || []);
@@ -92,13 +95,28 @@ export function auditGedcomReleaseDependencies(previous, candidate) {
   );
   const key = record => JSON.stringify([record.kind || '', record.title || '', record.url]);
   const detail = record => typeof record.detail === 'string' && record.detail.trim() ? record.detail : '';
+  const badgeFields = ['royalTitle','nobleTitle','militaryRole','clergyRole','atlanticSettlement'];
+  const badgeValue = (p, field) => field === 'atlanticSettlement' && p?.[field]
+    ? [p[field].birthPlace,p[field].settlementPlace,p[field].evidence] : p?.[field];
+  const strings = values => new Set((Array.isArray(values) ? values : [])
+    .filter(value => typeof value === 'string' && value.trim()));
   for (const old of previous.people) {
     const now = byId.get(old.id) || byId.get(aliases.get(old.id));
     const oldPortraits = portraits(old), oldRecords = records(old);
-    if (!oldPortraits.size && !oldRecords.length) continue;
+    const oldNames = strings(old.rawGedcom?.alternate_names), oldSurnames = strings(old.recordedSurnames);
+    const oldBadges = badgeFields.filter(field => badgeValue(old,field));
+    if (!oldPortraits.size && !oldRecords.length && !oldNames.size && !oldSurnames.size && !oldBadges.length) continue;
     if (!now) {
       result.absentPeopleWithDependencies.push(old.id);
       continue;
+    }
+    const newNames = strings(now.rawGedcom?.alternate_names), newSurnames = strings(now.recordedSurnames);
+    for (const name of oldNames) if (!newNames.has(name)) result.missingAlternateNames.push([old.id,name]);
+    for (const surname of oldSurnames) if (!newSurnames.has(surname)) result.missingRecordedSurnames.push([old.id,surname]);
+    for (const field of oldBadges) {
+      if (JSON.stringify(badgeValue(old,field)) !== JSON.stringify(badgeValue(now,field))) {
+        result.changedHistoricalBadges.push([old.id,field]);
+      }
     }
     const newPortraits = portraits(now);
     for (const url of oldPortraits) if (!newPortraits.has(url)) {

@@ -1,22 +1,176 @@
-{"people":[
- {"id":"I40538615978","drop":["NAME","BIRT","DEAT","FAMS @F226@","FAMS @F227@","FAMS @F228@"],"take":["NAME","BIRT","SOUR @S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN@","SOUR @S_LAA_GRANDPRE_PIERRE_LEBLANC_BURIAL_1745@"]},
- {"id":"I350134545284","drop":["BIRT","DEAT"],"take":["BIRT","FAMC @F_LAA_DANIEL_LEBLANC_FRANCOISE_GAUDET@","SOUR @S_LAA_LAC_1693_LESMINES_002014402@","SOUR @S_LAA_LAC_1714_HABITANTS_002014494@","SOUR @S_LAA_LAC_1671_DANIEL_LEBLANC@"]},
- {"id":"I350134545289","drop":["NAME"],"take":["NAME","SOUR @S_LAA_RGP_1711_LEBLANC_LANDRY@"]},
- {"id":"I350134545292","drop":["DEAT"],"take":["DEAT","SOUR @S_LAA_RGP_1709_LEBLANC_MELANSON@","SOUR @S_LAA_NSA_1720_LEBLANC_THEBAUT@"]},
- {"id":"I350134545294","drop":["BIRT","BAPM","CHR"],"take":["BIRT","BAPM","CHR","SOUR @S_LAA_NSA_1704_TIBAU@","SOUR @S_LAA_NSA_1720_LEBLANC_THEBAUT@"]},
- {"id":"I_LAA_PIERRE_LEBLANC_LANDRY_1711"},
- {"id":"I_LAA_ANTOINE_LEBLANC_BOURGEOIS"},
- {"id":"I_LAA_MARIE_BOURGEOIS_LEBLANC"},
- {"id":"I_LAA_DANIEL_LEBLANC_1671"},
- {"id":"I_LAA_FRANCOISE_GAUDET_LEBLANC_1671"},
- {"id":"I_LAA_RENE_LEBLANC_MELANSON_THEBAUT"},
- {"id":"I_LAA_RENE_LEBLANC_BOURGEOIS"},
- {"id":"I_LAA_ANNE_BOURGEOIS_LEBLANC"}
-],"families":[
- {"id":"F226","drop":["HUSB","MARR"],"take":["HUSB","MARR","SOUR"]},
- {"id":"F227","drop":["HUSB","MARR"],"take":["HUSB","MARR","SOUR"]},
- {"id":"F228","drop":["HUSB","MARR"],"take":["HUSB","MARR","SOUR"]},
- {"id":"F_LAA_DANIEL_LEBLANC_FRANCOISE_GAUDET"},
- {"id":"F_LAA_ANTOINE_LEBLANC_MARIE_BOURGEOIS"},
- {"id":"F_LAA_RENE_LEBLANC_ANNE_BOURGEOIS"}
-]}
+{
+  "people": [
+    {
+      "id": "I40538615978",
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMS @F226@",
+        "FAMS @F227@",
+        "FAMS @F228@"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "SOUR @S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN@",
+        "SOUR @S_LAA_GRANDPRE_PIERRE_LEBLANC_BURIAL_1745@"
+      ]
+    },
+    {
+      "id": "I350134545284",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_DANIEL_LEBLANC_FRANCOISE_GAUDET@",
+        "SOUR @S_LAA_LAC_1693_LESMINES_002014402@",
+        "SOUR @S_LAA_LAC_1714_HABITANTS_002014494@",
+        "SOUR @S_LAA_LAC_1671_DANIEL_LEBLANC@"
+      ]
+    },
+    {
+      "id": "I350134545289",
+      "drop": [
+        "NAME"
+      ],
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_RGP_1711_LEBLANC_LANDRY@"
+      ]
+    },
+    {
+      "id": "I350134545292",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RGP_1709_LEBLANC_MELANSON@",
+        "SOUR @S_LAA_NSA_1720_LEBLANC_THEBAUT@"
+      ]
+    },
+    {
+      "id": "I350134545294",
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "CHR"
+      ],
+      "take": [
+        "BIRT",
+        "BAPM",
+        "CHR",
+        "SOUR @S_LAA_NSA_1704_TIBAU@",
+        "SOUR @S_LAA_NSA_1720_LEBLANC_THEBAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_LEBLANC_LANDRY_1711"
+    },
+    {
+      "id": "I_LAA_ANTOINE_LEBLANC_BOURGEOIS"
+    },
+    {
+      "id": "I_LAA_MARIE_BOURGEOIS_LEBLANC"
+    },
+    {
+      "id": "I_LAA_DANIEL_LEBLANC_1671"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_GAUDET_LEBLANC_1671"
+    },
+    {
+      "id": "I_LAA_RENE_LEBLANC_MELANSON_THEBAUT"
+    },
+    {
+      "id": "I_LAA_RENE_LEBLANC_BOURGEOIS"
+    },
+    {
+      "id": "I_LAA_ANNE_BOURGEOIS_LEBLANC"
+    },
+    {
+      "id": "I350117387046",
+      "drop": [
+        "FAMC @F2487@"
+      ],
+      "take": [
+        "FAMC @F_LAA_LONGE_KROOK_KITEE_1725@",
+        "SOUR @S_LAA_RISTIINA_BAPTISM_LONGE_1736@"
+      ]
+    },
+    {
+      "id": "I_LAA_NILS_LONGE_RISTIINA"
+    },
+    {
+      "id": "I_LAA_MARIA_KROOK_RISTIINA"
+    },
+    {
+      "id": "I_LAA_GABRIEL_JOHAN_LONGE_1739"
+    },
+    {
+      "id": "I_LAA_NILS_LONGE_INNALA_SON"
+    },
+    {
+      "id": "I_LAA_CHRISTINA_ULRICA_LONGE_INNALA"
+    }
+  ],
+  "families": [
+    {
+      "id": "F226",
+      "drop": [
+        "HUSB",
+        "MARR"
+      ],
+      "take": [
+        "HUSB",
+        "MARR",
+        "SOUR"
+      ]
+    },
+    {
+      "id": "F227",
+      "drop": [
+        "HUSB",
+        "MARR"
+      ],
+      "take": [
+        "HUSB",
+        "MARR",
+        "SOUR"
+      ]
+    },
+    {
+      "id": "F228",
+      "drop": [
+        "HUSB",
+        "MARR"
+      ],
+      "take": [
+        "HUSB",
+        "MARR",
+        "SOUR"
+      ]
+    },
+    {
+      "id": "F_LAA_DANIEL_LEBLANC_FRANCOISE_GAUDET"
+    },
+    {
+      "id": "F_LAA_ANTOINE_LEBLANC_MARIE_BOURGEOIS"
+    },
+    {
+      "id": "F_LAA_RENE_LEBLANC_ANNE_BOURGEOIS"
+    },
+    {
+      "id": "F2487",
+      "drop": [
+        "CHIL @I350117387046@"
+      ]
+    },
+    {
+      "id": "F_LAA_LONGE_KROOK_KITEE_1725"
+    }
+  ]
+}

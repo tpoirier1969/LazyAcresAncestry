@@ -1097,6 +1097,30 @@
       ]
     },
     {
+      "id": "I40538615224",
+      "kind": "INDI",
+      "before": "446f495d1ef544f4b0f9684921f76aacbe3e01d5223f9eba9e2a3c674ee7369a",
+      "drop": [
+        "1 FAMC @F2414@"
+      ],
+      "add": [
+        "1 FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
+      "id": "I40538615223",
+      "kind": "INDI",
+      "before": "2c448ef73db7532fe1316a37475257c4a5e8863199012df22c785853801cd946",
+      "drop": [
+        "1 FAMC @F2414@"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1550,6 +1574,8 @@
       "kind": "FAM",
       "before": "77e27a32233e82f3a1cf62b12b71a1121ca82e31879d3bb3780f6899f6e0b3f8",
       "drop": [
+        "1 CHIL @I40538615223@",
+        "1 CHIL @I40538615224@",
         "1 MARR"
       ],
       "add": [
@@ -1565,6 +1591,17 @@
         "1 HUSB @I_LAA_VINCENT_CHAUMORET@",
         "1 CHIL @I40538615240@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANCOIS_CHEBRAT_ETIENNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615224@",
+        "1 CHIL @I40538615223@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
     },
     {

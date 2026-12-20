@@ -657,6 +657,24 @@
     },
     {
       "id": "I_LAA_VINCENT_CHAUMORET"
+    },
+    {
+      "id": "I40538615224",
+      "drop": [
+        "FAMC @F2414@"
+      ],
+      "take": [
+        "FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@"
+      ]
+    },
+    {
+      "id": "I40538615223",
+      "drop": [
+        "FAMC @F2414@"
+      ],
+      "take": [
+        "FAMC @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@"
+      ]
     }
   ],
   "families": [
@@ -934,7 +952,9 @@
     {
       "id": "F2414",
       "drop": [
-        "MARR"
+        "MARR",
+        "CHIL @I40538615224@",
+        "CHIL @I40538615223@"
       ],
       "take": [
         "MARR"
@@ -942,6 +962,9 @@
     },
     {
       "id": "F_LAA_VINCENT_CHAUMORET"
+    },
+    {
+      "id": "F_LAA_FRANCOIS_CHEBRAT_ETIENNE"
     }
   ],
   "retire": [
@@ -1096,6 +1119,16 @@
       "id": "I_LAA_VINCENT_CHAUMORET",
       "sourceId": "S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007",
       "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=41"
+    },
+    {
+      "id": "I40538615224",
+      "sourceId": "S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=40"
+    },
+    {
+      "id": "I40538615223",
+      "sourceId": "S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=40"
     }
   ],
   "historicalAliasEvidence": [

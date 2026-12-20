@@ -13,6 +13,8 @@
 
 ## Genealogy source-of-truth cutover
 
+- **v0.4.604 Laporte/Duchesne release:** A versioned, checksum-checked retirement feed reconciles three reviewed Laporte profiles without altering the archived file or the other eleven children. The verified duplicate links to Jacques’s established ID; two unsupported profiles are removed without inventing another relationship. François Duchesne is no longer a child in the family that married in 1791. Catherine’s incorrect 1700 death is removed and her 1701 source retained. To reverse, revert this release, not the private master. The previous loader rejects the new feed schema rather than displaying a partly applied batch.
+
 - **Dec. 20 parish dates release:** Projects the recorded baptism of René Meunier II and sourced marriage of his parents, Katrina Pajari’s sourced birth alongside her baptism, and the named daughter Marie Poirier with her original birth and baptism source. No death was inferred for Marie and no existing descendants were moved. Preserve the exact historical evidence and verify the derived feed after deployment.
 
 - **Dec. 20 François Michel and Marie Bourg release:** The reviewed public projection separates the two François Michel identities: the established François keeps the Marguerite Meunier families and their children. Removed the impossible F1726 parent link from the older François. The other François connects to Jacques Michel and Catherine Comeau, Anne Léger (1715), Marie Bourg (deceased by November 1751), and Élisabeth/Isabelle Le Juge (1751). No app version or approved-family data changes. The original parish sources are retained on the reviewed public record. Revert only this data batch to roll back.

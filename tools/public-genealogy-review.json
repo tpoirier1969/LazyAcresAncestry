@@ -150,6 +150,30 @@
     },
     {
       "id": "I_LAA_MARIE_POIRIER_BERNARD_1748"
+    },
+    {
+      "id": "I40538615919",
+      "take": [
+        "SOUR @S_LAA_NOCE_LAPORTE_BAPTISM_1627@"
+      ]
+    },
+    {
+      "id": "I40539090806",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_LAPORTE_AUBUCHON_1701@"
+      ]
+    },
+    {
+      "id": "I40538615349",
+      "drop": [
+        "FAMC @F2478@"
+      ],
+      "take": [
+        "SOUR @S_LAA_MONTREAL_LAPORTE_DUCHESNE_MARRIAGE_1657@"
+      ]
     }
   ],
   "families": [
@@ -258,6 +282,31 @@
       "take": [
         "CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@"
       ]
+    },
+    {
+      "id": "F44",
+      "drop": [
+        "CHIL @I40539090801@",
+        "CHIL @I40539090802@",
+        "CHIL @I40539090803@"
+      ],
+      "take": [
+        "SOUR @S_LAA_MONTREAL_CENSUS_LAPORTE_1666@"
+      ]
+    },
+    {
+      "id": "F2478",
+      "drop": [
+        "CHIL @I40538615349@"
+      ]
     }
+  ],
+  "retire": [
+    "I40539090801",
+    "I40539090802",
+    "I40539090803"
+  ],
+  "retainAliasNames": [
+    "I40539090803"
   ]
 }

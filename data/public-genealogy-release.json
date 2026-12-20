@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "entries": [
     {
       "id": "I40538615978",
@@ -351,6 +351,38 @@
       ]
     },
     {
+      "id": "I40538615919",
+      "kind": "INDI",
+      "before": "e41f97b482f7c4bc2f56f41cb1e2cf83106d02e3cc435c4673ae332ca4a192be",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NOCE_LAPORTE_BAPTISM_1627@",
+        "1 NAME Jacques Laporte /Saint Georges/\n2 GIVN Jacques Laporte\n2 SURN Saint Georges"
+      ]
+    },
+    {
+      "id": "I40539090806",
+      "kind": "INDI",
+      "before": "b1f7620a8c75ef4e4faa5373b4594c787c51f030c1d9f402bbff833d685742db",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_LAPORTE_AUBUCHON_1701@"
+      ]
+    },
+    {
+      "id": "I40538615349",
+      "kind": "INDI",
+      "before": "f108c7d03ed83cf29166aa9e711b35dfc4bcbe029afbc1529794c9012fd7c9b4",
+      "drop": [
+        "1 FAMC @F2478@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MONTREAL_LAPORTE_DUCHESNE_MARRIAGE_1657@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -527,6 +559,28 @@
       "add": [
         "1 CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@"
       ]
+    },
+    {
+      "id": "F44",
+      "kind": "FAM",
+      "before": "167fe182a99a9f8a16e2a61e47dfbaa06c9e4b52996915d2b665ca453632f0bb",
+      "drop": [
+        "1 CHIL @I40539090801@",
+        "1 CHIL @I40539090803@",
+        "1 CHIL @I40539090802@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MONTREAL_CENSUS_LAPORTE_1666@"
+      ]
+    },
+    {
+      "id": "F2478",
+      "kind": "FAM",
+      "before": "71bfb011d7ea950ac444d9ae5d1846e4d07a56f57f119898f4dcf51cca0d4082",
+      "drop": [
+        "1 CHIL @I40538615349@"
+      ],
+      "add": []
     },
     {
       "id": "S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN",
@@ -778,6 +832,36 @@
       ]
     },
     {
+      "id": "S_LAA_NOCE_LAPORTE_BAPTISM_1627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Martin de Nocé parish register: Jacques de La Porte, 5 March 1627",
+        "1 WWW https://www.perche-quebec.com/perche/images/laporte-jacques-bapteme.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_LAPORTE_AUBUCHON_1701",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aubuchon proceeding naming Catherine de Laporte, 8 March 1701",
+        "1 WWW https://begonia-grouper-6pax.squarespace.com/blog/philibert-couillaud-roquebrune"
+      ]
+    },
+    {
+      "id": "S_LAA_MONTREAL_LAPORTE_DUCHESNE_MARRIAGE_1657",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Montréal parish, marriage of Jacques de La Porte and Nicole Duchesne, 3 September 1657",
+        "1 WWW https://www.laporte-st-georges.org/wp-content/uploads/2017/06/mariage.jpg"
+      ]
+    },
+    {
       "id": "S_LAA_KITEE_LONG_KROOK_MARRIAGE_1725",
       "kind": "SOUR",
       "before": null,
@@ -786,6 +870,46 @@
         "1 TITL Kitee parish marriage register 1699–1759, I Eb:2",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kitee/vihityt_1699-1759_tk2147/9.htm"
       ]
+    },
+    {
+      "id": "S_LAA_MONTREAL_CENSUS_LAPORTE_1666",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
+        "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
+      ]
+    },
+    {
+      "id": "I40539090801",
+      "kind": "INDI",
+      "before": "c4cfa807d66803e348b632a3df429b52692c3b6076f77e1c9ccacb3d4152aed7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090802",
+      "kind": "INDI",
+      "before": "ab1568a2ca77beb974f100fb53c07f9e2be8d1645a0df29e409cff1f0043a830",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090803",
+      "kind": "INDI",
+      "before": "d26ac6fa2459c0233ae864e2cd4261c7be29016512efff03d9b6443ae58c2d86",
+      "drop": [],
+      "add": [],
+      "retire": true
     }
+  ],
+  "aliases": [
+    [
+      "I40539090803",
+      "I40538615919"
+    ]
   ]
 }

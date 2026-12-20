@@ -9,8 +9,8 @@ const source=readFileSync(readdirSync(new URL('..',import.meta.url)).find(p=>p.e
 const patch=JSON.parse(readFileSync(new URL('../data/public-genealogy-release.json',import.meta.url),'utf8'));
 const raw=reconcileGedcom(source), afterText=await applyPublicGenealogyRelease(raw,patch);
 const after=parseGedcomFamilies(afterText), before=parseGedcomFamilies(raw);
-assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter(e=>e.kind==='INDI'&&e.before===null).length);
-assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length);
+assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter(e=>e.kind==='INDI'&&e.before===null).length-patch.entries.filter(e=>e.kind==='INDI'&&e.retire).length);
+assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length-patch.entries.filter(e=>e.kind==='FAM'&&e.retire).length);
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 assert.deepEqual(after.warnings,[]);
 const changedIds=new Set(patch.entries.map(r=>r.id));
@@ -52,6 +52,17 @@ for(const family of ['F2194','F199']){
   assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children);
 }
 assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD_1748'));
+assert.deepEqual(patch.aliases,[['I40539090803','I40538615919']]);
+const retiredIds=['I40539090801','I40539090802','I40539090803'];
+for(const id of retiredIds) assert(!after.individuals.has(id));
+assert.deepEqual(after.families.get('F44').children,before.families.get('F44').children.filter(id=>!retiredIds.includes(id)));
+assert.deepEqual(after.families.get('F2478').children,before.families.get('F2478').children.filter(id=>id!=='I40538615349'));
+assert(!after.individuals.get('I40538615349').famc.some(x=>x.familyId==='F2478'));
+for (const aliases of [
+  [['I40539090803','I40539090802']],
+  [['I40539090801','I_LAA_PRIVATE_INVALID']],
+  [['I40538615919','I40539090806']]
+]) await assert.rejects(applyPublicGenealogyRelease(raw,{...patch,aliases}),/Invalid or stale/);
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
@@ -88,6 +99,8 @@ try {
   assert(!after.individuals.get('I350136856989').rawLines.includes('2 DATE 1589'));
   assert(after.families.get('F2194').rawLines.includes('2 DATE 29 JUN 1605'));
   assert(!after.individuals.get('I_LAA_MARIE_POIRIER_BERNARD_1748').rawLines.some(line=>line.startsWith('1 DEAT')));
+  assert(live.aliases.some(([a,b])=>a==='I40539090803'&&b==='I40538615919'));
+  assert(!live.people.some(p=>retiredIds.includes(p.id)));
   serve=broken;
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}

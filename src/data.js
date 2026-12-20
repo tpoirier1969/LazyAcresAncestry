@@ -1,5 +1,5 @@
 import { applyPublicGenealogyRelease, publicGenealogyReleasePath } from './public-genealogy-release.js';
-import { reconcileGedcom } from './gedcom-reconciliation.js';
+import { approvedMerges, reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { settleAcrossAtlantic } from './europe-americas.js';
 import { SAMPLE_PORTRAITS } from './sample-portraits.js';
@@ -171,12 +171,12 @@ export async function loadFamily() {
     }),
   ]);
   const baseline = reconcileGedcom(text);
-  let parsed = null;
+  let parsed = null, stagedRelease = null;
   if (publicRelease) {
     try {
       const staged = parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,publicRelease));
       if (staged.warnings.length || validateGedcomFamilyGraph(staged).length) throw Error('Invalid released graph');
-      parsed = staged;
+      parsed = stagedRelease = staged;
     } catch(error) { console.warn('Public genealogy release not applied; using last working tree',error); }
   }
   parsed = applyReleasedHistoricalEvents(parsed || parseGedcomFamilies(baseline), historicalRows);
@@ -186,6 +186,11 @@ export async function loadFamily() {
   // Reviewed corrections can legitimately change the archived proof counts. The
   // effective graph must still pass structural validation before it is loaded.
   const family = includeCompleteGedcom(buildProofFamily(parsed, { enforceReferenceCounts: false }), parsed);
+  if (publicRelease?.aliases?.length && parsed===stagedRelease) {
+    const aliases = new Map(approvedMerges.map(({remove,keep})=>[remove,keep]));
+    for (const [from,to] of publicRelease.aliases) aliases.set(from,to);
+    family.aliases=[...aliases];
+  }
   if (!family.people.length || family.metadata?.expectedPeople !== family.people.length) {
     throw new Error(`GEDCOM produced an invalid population (${family.people.length} people)`);
   }

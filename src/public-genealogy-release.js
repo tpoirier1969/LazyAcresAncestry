@@ -29,18 +29,24 @@ function validGroup(group) {
     (/^2 (GIVN|SURN|DATE|PLAC) .+$/.test(line)||/^2 SOUR @S[A-Za-z0-9_]{0,90}@$/.test(line)));
 }
 export async function applyPublicGenealogyRelease(text, release) {
-  if (release?.schema!==1 || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>400) fail();
+  if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>400) fail();
   const blocks=gedcomBlocks(text);
   const index=new Map(blocks.map((block,i)=>[gedcomHeader(block)?.[1],i]));
-  const ids=new Set(), appended=[];
+  const ids=new Set(), appended=[], retired=new Set();
   for (const e of release.entries) {
-    if (!e || typeof e.id!=='string' || !idPattern.test(e.id) || ids.has(e.id) ||
+    if (!e || typeof e.id!=='string' || !idPattern.test(e.id) || privateMarker.test(e.id) || ids.has(e.id) ||
+        (e.retire!==undefined && (release.schema!==2 || e.retire!==true)) ||
         !Array.isArray(e.add) || !e.add.every(validGroup) || new Set(e.add).size!==e.add.length ||
         !Array.isArray(e.drop) || new Set(e.drop).size!==e.drop.length ||
         !e.drop.every(x=>typeof x==='string' && /^1 (?:[A-Z_]+)(?: [^\r\n]+)?$/.test(x))) fail();
     ids.add(e.id);
     const i=index.get(e.id);
-    if (i===undefined) {
+    if (e.retire===true) {
+      if (i===undefined || e.add.length || e.drop.length || !['INDI','FAM'].includes(e.kind) ||
+          gedcomHeader(blocks[i])[2]!==e.kind || e.before!==await gedcomBlockDigest(blocks[i])) fail();
+      retired.add(e.id);
+      blocks[i]='';
+    } else if (i===undefined) {
       if (e.before!==null || e.drop.length || !['INDI','FAM','SOUR'].includes(e.kind) ||
           e.kind!==({I:'INDI',F:'FAM',S:'SOUR'}[e.id[0]]) || !e.add.length) fail();
       appended.push([`0 @${e.id}@ ${e.kind}`,...e.add].join('\n'));
@@ -52,7 +58,20 @@ export async function applyPublicGenealogyRelease(text, release) {
       blocks[i]=[header,...groups.filter(g=>!drop.has(g.split('\n')[0])),...e.add].join('\n');
     }
   }
+  const targets=new Set(appended.map(b=>gedcomHeader(b)[1]));
+  const aliases=release.aliases ?? [];
+  if (!Array.isArray(aliases) || aliases.length>retired.size || release.schema===1 && release.aliases!==undefined) fail();
+  const from=new Set();
+  for (const entry of aliases) {
+    if (!Array.isArray(entry)||entry.length!==2) fail();
+    const [oldId, newId]=entry;
+    if (typeof oldId!=='string'||typeof newId!=='string'||oldId[0]!=='I'||newId[0]!=='I'||
+        !idPattern.test(oldId)||!idPattern.test(newId)||privateMarker.test(newId)||
+        !retired.has(oldId)||from.has(oldId)||retired.has(newId)||
+        !(index.has(newId)||targets.has(newId))) fail();
+    from.add(oldId);
+  }
   if (blocks.at(-1)!=='0 TRLR') fail();
   blocks.splice(blocks.length-1,0,...appended);
-  return blocks.join('\n')+'\n';
+  return blocks.filter(Boolean).join('\n')+'\n';
 }

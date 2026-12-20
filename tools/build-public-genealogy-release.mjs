@@ -11,7 +11,7 @@ const [masterPath,manifestPath,output] = process.argv.slice(2);
 if (!masterPath||!manifestPath||!output) throw Error('Usage: node tools/build-public-genealogy-release.mjs MASTER REVIEW OUTPUT');
 const manifest=JSON.parse(readFileSync(manifestPath,'utf8'));
 const raw=readFileSync(masterPath,'utf8');
-extractGedcomAuthoringViews(raw);
+const authored=extractGedcomAuthoringViews(raw);
 const archived=readdirSync('.').filter(x=>x.endsWith('.ged'));
 if (archived.length!==1) throw Error('Expected one archived public baseline');
 const baseline=reconcileGedcom(readFileSync(archived[0],'utf8'));
@@ -49,7 +49,25 @@ for(const id of sources) {
   if(!b||gedcomHeader(b)[2]!=='SOUR')throw Error('Missing selected sources');
   entries.push({id,kind:'SOUR',before:null,drop:[],add:gedcomGroups(b).slice(1).filter(x=>/^1 (TITL|WWW) /.test(x)).map(tag)});
 }
-const release={schema:1,entries};
+const aliases=[];
+const retirements=manifest.retire??[];
+if(!Array.isArray(retirements))throw Error('Invalid retirement manifest');
+for(const id of retirements){
+  const block=legacy.get(id), kind=block&&gedcomHeader(block)[2];
+  if(master.has(id)||!['INDI','FAM'].includes(kind)) throw Error('Cannot retire record still in master or absent from baseline');
+  if(authored.aliases.has(id)) aliases.push([id,authored.aliases.get(id)]);
+  entries.push({id,kind,before:await gedcomBlockDigest(block),drop:[],add:[],retire:true});
+}
+// When explicitly reviewed, retain public variants from a confirmed alias.
+for(const id of manifest.retainAliasNames??[]){
+  const keep=aliases.find(([from])=>from===id)?.[1];
+  const target=entries.find(e=>e.kind==='INDI'&&!e.retire&&e.id===keep);
+  if(!target)throw Error('Alias name requires an explicitly projected keeper');
+  const names=gedcomGroups(legacy.get(id)).slice(1).filter(g=>/^1 NAME /.test(g));
+  const kept=new Set(gedcomGroups(legacy.get(keep)??master.get(keep)).slice(1).filter(g=>/^1 NAME /.test(g)).map(tag));
+  target.add=[...new Set([...target.add,...names.filter(g=>!kept.has(tag(g))).map(g=>g.split('\n').filter((line,i)=>!i||/^2 (GIVN|SURN) .+$/.test(line)).join('\n'))])];
+}
+const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{})};
 const parsed=parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,release));
 if(parsed.warnings.length||validateGedcomFamilyGraph(parsed).length)throw Error('Derived release breaks the graph');
 writeFileSync(output,JSON.stringify(release,null,2)+'\n');

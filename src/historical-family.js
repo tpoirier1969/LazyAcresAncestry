@@ -16,9 +16,14 @@ const safeBadgeText = value => typeof value === 'string' && value === value.trim
 
 // Projected citation context is separately reviewed. This is a shape check,
 // not a detector of private information.
-export const isHistoricalCitationDetail = value => typeof value === 'string' &&
-  value === value.trim() && value.length > 0 && value.length <= 800 &&
-  !/[\x00-\x1f\x7f<>]|(?:https?:|mailto:|www\.)/i.test(value);
+export const isHistoricalCitationDetail = (value, pairedUrl = '') => {
+  if (typeof value !== 'string' || value !== value.trim() || !value.length ||
+      value.length > 800 || /[\x00-\x1f\x7f<>]/.test(value)) return false;
+  const urlLike = /(?:https?:|mailto:|www\.)[^\s<>"'·]*/gi;
+  return [...value.matchAll(urlLike)].every(([token]) =>
+    /^https:\/\//.test(pairedUrl) &&
+    (token === pairedUrl || token.replace(/[.,;:)\]]+$/, '') === pairedUrl));
+};
 
 function buildBadgeFields(value) {
   const badges = {};
@@ -116,7 +121,7 @@ export function buildHistoricalFamily(graph, focusId, citationEntries = []) {
         try { u = new URL(url); } catch { invalid(); }
         if (u.protocol !== 'https:' || u.username || u.password) invalid();
       }
-      if ('reviewedDetail' in r && !isHistoricalCitationDetail(r.reviewedDetail)) invalid();
+      if ('reviewedDetail' in r && !isHistoricalCitationDetail(r.reviewedDetail,url)) invalid();
       return {kind:r.kind,title:r.title,url,...(r.reviewedDetail ? {detail:r.reviewedDetail} : {})};
     }));
   }

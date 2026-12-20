@@ -57,3 +57,13 @@ const rendered = buildHistoricalFamily(payload.graph,payload.focusId,payload.cit
 assert.doesNotMatch(JSON.stringify(payload), /Private child|I_LAA_PRIVATE_/);
 assert.equal(mergePrivateFamily(rendered,release.approvedFamily).people.length,4);
 assert.throws(()=>buildReviewedFamilyRelease(views,{reviewedIds:ids,focusId:'I_LAA_PRIVATE_4'}),/Invalid/);
+
+const pairedUrl = 'https://example.com/act';
+const withLocator = detail => [{id:'I3',records:[{kind:'Marriage',title:'Parish act',url:pairedUrl,reviewedDetail:detail}]}];
+const locator = 'Parish p. 27 (' + pairedUrl + ').';
+assert.equal(buildHistoricalFamily(graph,'I3',withLocator(locator)).people.find(p=>p.id==='I3').rawGedcom.saved_records[0].detail,locator);
+for(const fail of ['Another https://example.com/private', pairedUrl + '?token=abc',
+  pairedUrl + ' and https://example.com/private', pairedUrl + '/more', 'http://example.com/act',
+  'www.example.com/act', 'mailto:someone@example.com', '<b>' + pairedUrl + '</b>']) {
+  assert.throws(()=>buildHistoricalFamily(graph,'I3',withLocator(fail)),/Invalid/);
+}

@@ -236,7 +236,7 @@ export function projectReviewedHistoricalRecords(views, reviewedIds, approvedKey
         if (url.protocol !== 'https:' || url.username || url.password) fail('unsafe reviewed citation URL');
       }
       const includeDetail = detailKeys.has(key);
-      if (includeDetail && !isHistoricalCitationDetail(record.detail)) fail('invalid reviewed citation detail');
+      if (includeDetail && !isHistoricalCitationDetail(record.detail, record.url)) fail('invalid reviewed citation detail');
       records.push({ kind: record.kind, title: record.title, url: record.url,
         ...(includeDetail ? { reviewedDetail: record.detail } : {}) });
     }

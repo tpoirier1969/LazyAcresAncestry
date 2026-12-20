@@ -146,6 +146,15 @@ const fullRelease = buildReviewedFamilyRelease(fullLocator, {
 });
 assert.equal(fullRelease.publicFeed.citations[0].records[0].reviewedDetail, fullRecord.detail);
 assert(!('reviewedDetail' in projectReviewedHistoricalRecords(fullLocator, ['I1'], [fullKey])[0].records[0]));
+// The exact independently reviewed destination may already be written
+// into a public source note. Preserve it as text, not a second link.
+const pairedDetail = 'Burials, p. 3; https://archives.novascotia.ca/acadian/archives/?ID=1419';
+const withPairedLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', pairedDetail));
+const [pairedRecord] = savedRecordsForIndividual(withPairedLocator.unmarked.individuals.get('I1'), withPairedLocator.unmarked.sources);
+const pairedKey = historicalRecordReviewKey('I1', pairedRecord);
+const pairedEntry = projectReviewedHistoricalRecords(withPairedLocator, ['I1'], [pairedKey], [pairedKey]);
+assert.equal(pairedEntry[0].records[0].reviewedDetail, pairedRecord.detail);
+assert(pairedEntry[0].records[0].reviewedDetail.includes(pairedRecord.url));
 for (const unsafe of ['Locator <img>', 'Note https://example.org/private', 'Note mailto:owner@example.org']) {
   const badLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', unsafe));
   const [badRecord] = savedRecordsForIndividual(badLocator.unmarked.individuals.get('I1'), badLocator.unmarked.sources);

@@ -318,6 +318,39 @@
       ]
     },
     {
+      "id": "I350136856989",
+      "kind": "INDI",
+      "before": "d78bfda6a0724e0a0c2e07e4b21a3ee314b7d4bd1452394b90022353044f99d1",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 17 FEB 1609\n2 PLAC Saint-Lambert, Clermont-Créans, Sarthe, France\n2 SOUR @S_LAA_MEUNIER_242904@"
+      ]
+    },
+    {
+      "id": "I40538616278",
+      "kind": "INDI",
+      "before": "7588928bb98c9299ce7ef23bde764186b8ac54ac0dcd2fbb4ba2864871351f5b",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 29 APR 1861\n2 PLAC Tyrjä No. 26, Parikkala, Finland\n2 SOUR @S_LAA_PARIKKALA_BAPTISMS_1861_54@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_POIRIER_BERNARD_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/\n2 GIVN Marie\n2 SURN Poirier",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1748\n2 PLAC Beaubassin, Acadie\n2 SOUR @S_LAA_BEAUBASSIN_MARIE_POIRIER_1748_BAPTISM@",
+        "1 BAPM\n2 DATE 24 JUN 1748\n2 PLAC Beaubassin, Acadie\n2 SOUR @S_LAA_BEAUBASSIN_MARIE_POIRIER_1748_BAPTISM@",
+        "1 FAMC @F199@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -474,6 +507,26 @@
         "1 CHIL @I40538616189@"
       ],
       "add": []
+    },
+    {
+      "id": "F2194",
+      "kind": "FAM",
+      "before": "e289be672075750323838369751b592fc6ec973931ef8c1a1c097aaf4dbb4134",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 29 JUN 1605\n2 PLAC Saint-Christophe, Mareil-sur-Loir, Sarthe, France\n2 SOUR @S_LAA_MEUNIER_242904@"
+      ]
+    },
+    {
+      "id": "F199",
+      "kind": "FAM",
+      "before": "7933bb6a41b2dcea84bb54b36730c1d7942780f599b6a7d07d69b81dcc5c9fa6",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@"
+      ]
     },
     {
       "id": "S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN",
@@ -692,6 +745,36 @@
       "add": [
         "1 TITL Port-La-Joie parish register: François Michel and Isabelle Lejuge marriage, 25 November 1751",
         "1 WWW https://central.bac-lac.gc.ca/.item?id=e001360073&op=img&app=nf"
+      ]
+    },
+    {
+      "id": "S_LAA_MEUNIER_242904",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, Mathurin Meunier / Lemonnier, fiche 242904",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/meunier/-lemonnier"
+      ]
+    },
+    {
+      "id": "S_LAA_PARIKKALA_BAPTISMS_1861_54",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parikkala parish births and baptisms 1858–1872 (Mko 1–8), image 54",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/parikkala/syntyneet_1858-1872_mko1-8/54.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_MARIE_POIRIER_1748_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: baptism of Marie Poirier, 24 June 1748",
+        "1 WWW https://www.archinoe.fr/v2/ad17/visualiseur/ir_ead_visu_lien.html?ir=23107&id=528167231&vue=353"
       ]
     },
     {

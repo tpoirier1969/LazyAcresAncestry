@@ -45,6 +45,13 @@ assert.deepEqual(after.individuals.get(olderMichel).famc,[]);
 assert.deepEqual(after.families.get('F1726').children,[]);
 assert.equal(after.families.get('F1726').husb,before.families.get('F1726').husb);
 assert.equal(after.families.get('F1726').wife,before.families.get('F1726').wife);
+for(const family of ['F2194','F199']){
+  const old=before.families.get(family), now=after.families.get(family);
+  assert.equal(old.husb,now.husb);
+  assert.equal(old.wife,now.wife);
+  assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children);
+}
+assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD_1748'));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
@@ -69,6 +76,18 @@ try {
   assert(francois.rawGedcom.saved_records.some(r=>r.url.includes('archives.novascotia.ca')));
   assert(francois.rawGedcom.saved_records.some(r=>r.url.includes('central.bac-lac.gc.ca')));
   assert.equal(live.families.find(f=>f.id==='F298').husb,michel);
+  const dated = [
+    ['I350136856989','17 FEB 1609','fichierorigine.com'],
+    ['I40538616278','29 APR 1861','sukuhistoria.fi'],
+    ['I_LAA_MARIE_POIRIER_BERNARD_1748','24 MAY 1748','archinoe.fr']
+  ];
+  for(const [id,date,host] of dated){
+    assert(after.individuals.get(id).rawLines.includes('2 DATE '+date));
+    assert(live.people.find(p=>p.id===id).rawGedcom.saved_records.some(r=>r.url.includes(host)));
+  }
+  assert(!after.individuals.get('I350136856989').rawLines.includes('2 DATE 1589'));
+  assert(after.families.get('F2194').rawLines.includes('2 DATE 29 JUN 1605'));
+  assert(!after.individuals.get('I_LAA_MARIE_POIRIER_BERNARD_1748').rawLines.some(line=>line.startsWith('1 DEAT')));
   serve=broken;
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}

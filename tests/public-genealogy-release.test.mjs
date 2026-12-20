@@ -31,6 +31,20 @@ assert.equal(longe.husb,'I_LAA_NILS_LONGE_RISTIINA');
 assert.equal(longe.wife,'I_LAA_MARIA_KROOK_RISTIINA');
 assert(!after.families.get('F2487').children.includes('I350117387046'));
 assert.deepEqual(after.families.get('F2487').children,before.families.get('F2487').children.filter(x=>x!=='I350117387046'));
+const michel='I_LAA_FRANCOIS_MICHEL_COMEAU_1690', olderMichel='I40538616189';
+for (const [family,wife] of [['F297','I350126027950'],['F298','I350126027952'],['F_LAA_MICHEL_BOURG','I_LAA_MARIE_BOURG_MICHEL']]) {
+  assert.equal(after.families.get(family).husb,michel);
+  assert.equal(after.families.get(family).wife,wife);
+  assert(after.individuals.get(wife).fams.includes(family));
+  assert(after.individuals.get(michel).fams.includes(family));
+}
+assert.deepEqual(after.individuals.get(olderMichel).fams,before.individuals.get(olderMichel).fams.filter(f=>!['F297','F298'].includes(f)));
+for(const f of after.individuals.get(olderMichel).fams) assert.deepEqual(after.families.get(f),before.families.get(f));
+assert.deepEqual(after.families.get('F1569'),{...before.families.get('F1569'),children:[...before.families.get('F1569').children,michel],rawLines:[...before.families.get('F1569').rawLines,"1 CHIL @"+michel+"@"]});
+assert.deepEqual(after.individuals.get(olderMichel).famc,[]);
+assert.deepEqual(after.families.get('F1726').children,[]);
+assert.equal(after.families.get('F1726').husb,before.families.get('F1726').husb);
+assert.equal(after.families.get('F1726').wife,before.families.get('F1726').wife);
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
@@ -51,6 +65,10 @@ try {
   assert.equal(live.families.find(f=>f.id==='F226').husb,'I_LAA_PIERRE_LEBLANC_LANDRY_1711');
   const pierre=live.people.find(p=>p.id==='I_LAA_PIERRE_LEBLANC_LANDRY_1711');
   assert(pierre.rawGedcom.saved_records.some(r=>r.url.includes('amis-de-grand-pre.ca')));
+  const francois=live.people.find(p=>p.id===michel);
+  assert(francois.rawGedcom.saved_records.some(r=>r.url.includes('archives.novascotia.ca')));
+  assert(francois.rawGedcom.saved_records.some(r=>r.url.includes('central.bac-lac.gc.ca')));
+  assert.equal(live.families.find(f=>f.id==='F298').husb,michel);
   serve=broken;
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}

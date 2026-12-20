@@ -275,6 +275,49 @@
       ]
     },
     {
+      "id": "I40538616189",
+      "kind": "INDI",
+      "before": "e03685036e6dda19ed2f1dce3d512d27eca0ce785f629af3899a4cc947c26348",
+      "drop": [
+        "1 FAMC @F1726@",
+        "1 FAMS @F297@",
+        "1 FAMS @F298@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_PORT_ROYAL_PAUL_MICHEL_MARRIAGE_1726@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOIS_MICHEL_COMEAU_1690",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Michel/",
+        "1 SEX M",
+        "1 FAMC @F1569@",
+        "1 FAMS @F297@",
+        "1 FAMS @F_LAA_MICHEL_BOURG@",
+        "1 FAMS @F298@",
+        "1 BIRT\n2 DATE ABT 1690\n2 SOUR @S_LAA_PORT_ROYAL_FRANCOIS_MICHEL_CENSUS_1693@\n2 SOUR @S_LAA_ISLE_ST_JEAN_MICHEL_CENSUS_1752@",
+        "1 SOUR @S_LAA_PORT_ROYAL_MICHEL_LEGER_1715@",
+        "1 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_BOURG_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Bourg/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_MICHEL_BOURG@",
+        "1 DEAT\n2 DATE BEF 25 NOV 1751\n2 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@",
+        "1 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -377,6 +420,60 @@
         "1 MARR\n2 DATE 1 FEB 1725\n2 PLAC Kitee, Finland\n2 SOUR @S_LAA_KITEE_LONG_KROOK_MARRIAGE_1725@",
         "1 SOUR @S_LAA_RISTIINA_BAPTISM_LONGE_1736@"
       ]
+    },
+    {
+      "id": "F297",
+      "kind": "FAM",
+      "before": "4785364aea594025dc137c6dd69e3025bc74ed4bceb16a3d0dea0f4396fc28b7",
+      "drop": [
+        "1 HUSB @I40538616189@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_FRANCOIS_MICHEL_COMEAU_1690@",
+        "1 MARR\n2 DATE 5 Feb 1715\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_PORT_ROYAL_MICHEL_LEGER_1715@"
+      ]
+    },
+    {
+      "id": "F298",
+      "kind": "FAM",
+      "before": "453e972c6dbdc7df624f7e4e684b1dcc217cc96938f1ada94a7b68b0b79bfef3",
+      "drop": [
+        "1 HUSB @I40538616189@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_FRANCOIS_MICHEL_COMEAU_1690@",
+        "1 MARR\n2 DATE 25 NOV 1751\n2 PLAC Port-La-Joie, Île Saint-Jean\n2 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@"
+      ]
+    },
+    {
+      "id": "F1569",
+      "kind": "FAM",
+      "before": "30a49b0484e68e11fa64d7525b1090b3172a5aeef9fc22fbbfe971f1b977f8a6",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_FRANCOIS_MICHEL_COMEAU_1690@"
+      ]
+    },
+    {
+      "id": "F_LAA_MICHEL_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FRANCOIS_MICHEL_COMEAU_1690@",
+        "1 WIFE @I_LAA_MARIE_BOURG_MICHEL@",
+        "1 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@"
+      ]
+    },
+    {
+      "id": "F1726",
+      "kind": "FAM",
+      "before": "cb9b3c9186e4277d403ae54bc146a20f8050b3429120294d161a1eacfb0d868b",
+      "drop": [
+        "1 CHIL @I40538616189@"
+      ],
+      "add": []
     },
     {
       "id": "S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN",
@@ -545,6 +642,56 @@
       "add": [
         "1 TITL Ristiina parish register, Gabriel Johan Longe birth and baptism, 1739",
         "1 WWW https://astia.narc.fi/uusiastia/viewer/?fileId=5978206436&aineistoId=1228195710"
+      ]
+    },
+    {
+      "id": "S_LAA_PORT_ROYAL_PAUL_MICHEL_MARRIAGE_1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Jean-Baptiste parish register: Paul Michel marriage names François Michel and Marguerite Meunier, 3 June 1726",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1110"
+      ]
+    },
+    {
+      "id": "S_LAA_PORT_ROYAL_FRANCOIS_MICHEL_CENSUS_1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Port-Royal census 1693: Jacques Michel and Catherine Comeau household",
+        "1 WWW https://data2.archives.ca/e/e081/e002014396.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_ISLE_ST_JEAN_MICHEL_CENSUS_1752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Roque census of Île Saint-Jean, Anse-à-Pinet, November 1752; C-4582, pp. 458–460",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c4582/462"
+      ]
+    },
+    {
+      "id": "S_LAA_PORT_ROYAL_MICHEL_LEGER_1715",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Jean-Baptiste parish register: François Michel and Anne Léger marriage, 5 February 1715",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1312"
+      ]
+    },
+    {
+      "id": "S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Port-La-Joie parish register: François Michel and Isabelle Lejuge marriage, 25 November 1751",
+        "1 WWW https://central.bac-lac.gc.ca/.item?id=e001360073&op=img&app=nf"
       ]
     },
     {

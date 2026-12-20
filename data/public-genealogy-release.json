@@ -734,6 +734,47 @@
       ]
     },
     {
+      "id": "I350134541695",
+      "kind": "INDI",
+      "before": "fed26ec0a1f177e252b72a4ca068ad777a3a981337c8df8ce478d8be342bda66",
+      "drop": [
+        "1 NAME Marie Marguerite /Langlois I. Lachapelle/",
+        "1 FAMC @F2536@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marie /Langlois/\n2 GIVN Marie\n2 SURN Langlois",
+        "1 FAMS @F_LAA_COUTANCINEAU_LANGLOIS@",
+        "1 DEAT\n2 DATE BEF 8 JUN 1698\n2 SOUR @S_LAA_NEUVILLE_MARIE_LANGLOIS_BURIAL_1698@",
+        "1 BURI\n2 DATE 7 JUN 1698\n2 PLAC Neuville, Québec, Nouvelle-France\n2 SOUR @S_LAA_NEUVILLE_MARIE_LANGLOIS_BURIAL_1698@",
+        "1 SOUR @S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671@"
+      ]
+    },
+    {
+      "id": "I352460269940",
+      "kind": "INDI",
+      "before": "ccfc9579bceb26550925e223b4a51fb6a7e1b4cd3102ce1c26025a10b913c760",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_COUTANCINEAU_LANGLOIS@",
+        "1 SOUR @S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671@"
+      ]
+    },
+    {
+      "id": "I_LAA_JULIEN_COUTANCINEAU_1630",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julien /Coutancineau/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_COUTANCINEAU_LANGLOIS@",
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Saint-Martin-de-Ré, Aunis, France\n2 SOUR @S_LAA_FICHIER_ORIGINE_COUTANCINEAU_21005@",
+        "1 DEAT\n2 DATE BEF 11 AUG 1678\n2 SOUR @S_LAA_FICHIER_ORIGINE_COUTANCINEAU_21005@",
+        "1 SOUR @S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1060,6 +1101,27 @@
         "1 CHIL @I350119607784@",
         "1 MARR\n2 DATE 9 MAR 1595",
         "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "F2536",
+      "kind": "FAM",
+      "before": "949011c1ff8c37bc03f19181ce7c7e72ea357d7242afd0ee1896d3edb9ab1612",
+      "drop": [
+        "1 CHIL @I350134541695@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_COUTANCINEAU_LANGLOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JULIEN_COUTANCINEAU_1630@",
+        "1 WIFE @I350134541695@",
+        "1 CHIL @I352460269940@",
+        "1 SOUR @S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671@"
       ]
     },
     {
@@ -1465,6 +1527,36 @@
       "add": [
         "1 TITL Den introducerade svenska adelns attartavlor, volume 7 (Stiernfelt or Grubbe no. 171)",
         "1 WWW https://runeberg.org/elgenst/7/0662.html"
+      ]
+    },
+    {
+      "id": "S_LAA_NEUVILLE_MARIE_LANGLOIS_BURIAL_1698",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Neuville burial of Marie Langlois, 7 June 1698 (indexed transcription)",
+        "1 WWW https://www.test.familytree.website/pages/33266.html"
+      ]
+    },
+    {
+      "id": "S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Notre-Dame de Québec marriage of Michel Harbour and Marie Coutansineau, 8 October 1671 (indexed transcription)",
+        "1 WWW https://www.test.familytree.website/pages/3449.html"
+      ]
+    },
+    {
+      "id": "S_LAA_FICHIER_ORIGINE_COUTANCINEAU_21005",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, Julien Coutancineau, fiche 21005",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/coutancineau/-coustantineau/-constantineau"
       ]
     },
     {

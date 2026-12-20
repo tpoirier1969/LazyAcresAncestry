@@ -13,6 +13,8 @@
 
 ## Genealogy source-of-truth cutover
 
+- **Dec. 20 Langlois and Coutancineau:** Projects Marie Langlois and Julien as Marie-Catherine’s documented parents from the 1671 marriage citation. The unrelated inherited attachment is removed; the Arbour household and all existing children are unchanged. Independently reversible data batch without an app version bump.
+
 - **Dec. 20 Stiernfelt and Leclerc data release:** Separates Peder Stiernfelt’s two documented households, with five children in the Bjornram family and two preserved in the later marriage. Two proven duplicate IDs resolve to their keepers; no unrelated children are pruned. The unsupported Huitfeldt attachment and impossible older Leclerc entry are removed under the documented dispositions, keeping archived evidence and the younger Antoine. Revert only this batch if needed; no app version change.
 
 - **Dec. 20 Anna Sikiö data release:** The documented Pajari mother is Anna Johansdotter Sikiö, born 30 December 1839 and linked to her documented parents at Tyrjä. The separate Kapanen household keeps both children and its documented mother Anna Mariantytär Sikiö, who died in 1907. Removed the invalid mother-only pointer, not the previously named person. All existing Pajari children and citations remain, no profile photo was reassigned, and no app revision was needed. The Jaakkima citations identify the original books and pages; do not claim unverified direct image URLs. Revert this batch alone if needed.

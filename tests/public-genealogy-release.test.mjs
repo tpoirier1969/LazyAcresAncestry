@@ -89,6 +89,11 @@ assert.equal(after.families.get('F_LAA_STIERNFELT_BJORNRAM_1595').children.lengt
 assert.equal(after.families.get('F2368').children.length,2);
 assert.equal(after.families.get('F_LAA_STIERNFELT_BJORNRAM_1595').husb,after.families.get('F2368').husb);
 assert(!after.individuals.has('I350119607789'));
+assert.equal(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').husb,'I_LAA_JULIEN_COUTANCINEAU_1630');
+assert.equal(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').wife,'I350134541695');
+assert.deepEqual(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').children,['I352460269940']);
+assert.deepEqual(after.families.get('F2536').children,before.families.get('F2536').children.filter(x=>x!=='I350134541695'));
+assert.deepEqual(after.families.get('F2170'),before.families.get('F2170'));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);

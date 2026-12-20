@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { buildHistoricalFamily } from "../src/historical-family.js";
 import { extractGedcomAuthoringViews, projectReviewedHistoricalGraph, historicalRecordReviewKey, projectReviewedHistoricalRecords, projectApprovedFamilyPayload, historicalNameReviewKey, projectReviewedHistoricalNames, buildReviewedFamilyRelease, historicalBadgeReviewKey, historicalBadgeCandidates } from '../tools/gedcom-authoring.mjs';
 import { savedRecordsForIndividual } from '../src/gedcom-family-parser.js';
-import { mergePrivateFamily } from '../src/private-family.js';
+import { addAuthorizedPrivateFamily, mergePrivateFamily } from '../src/private-family.js';
 
 const fixture = `0 HEAD
 0 @I1@ INDI
@@ -88,6 +88,7 @@ const three = withMarriage
 const fragment = projectReviewedHistoricalGraph(extractGedcomAuthoringViews(three),['I2','I5']);
 assert.deepEqual(fragment.families, [{ id:'F1', husb:'I2', wife:null, children:['I5'], marriage:{} }]);
 assert.deepEqual(fragment.relationships.map(e=>[e.from,e.to]), [['I2','I5']]);
+assert.throws(()=>projectApprovedFamilyPayload(extractGedcomAuthoringViews(three),['I2','I5'],['I1']), /incomplete public family/);
 assert(!JSON.stringify(fragment).includes('Private other spouse location'));
 
 const withRecords = fixture.replace('1 _LAA_ALIAS @I99@', [
@@ -216,3 +217,62 @@ const hypothesis = buildReviewedFamilyRelease(hypothesisFixture,
 assert.deepEqual(hypothesis.publicFeed.graph.researchIds,['I350156877220']);
 assert.equal(buildHistoricalFamily(hypothesis.publicFeed.graph,'I350156877220').people[0].ancestryResearch.status,'historical-hypothesis');
 assert.throws(()=>buildHistoricalFamily({...hypothesis.publicFeed.graph,researchIds:['I350156877103']},'I350156877220'),/Invalid/);
+
+// Both parents of the legacy family are absent from the public graph.
+// A private spouse link connects its child to a reviewed public person.
+// Also restore the same reviewed parent in a namespaced family.
+const bridgeSource = fixture
+  .replace('1 FAMC @F1@\n1 _LAA_PROVENANCE', '1 FAMC @F1@\n1 FAMS @F_LAA_PRIVATE_BRIDGE@\n1 _LAA_PROVENANCE')
+  .replace('1 FAMS @F_LAA_PRIVATE_2@\n0 @I2@', '1 FAMS @F_LAA_PRIVATE_2@\n1 BIRT\n2 DATE 1819\n0 @I2@')
+  .replace('0 @N_LAA_PRIVATE_RESEARCH_001@', `0 @I5@ INDI
+1 NAME Public /Bridge/
+1 FAMS @F_LAA_PRIVATE_BRIDGE@
+0 @F_LAA_PRIVATE_BRIDGE@ FAM
+1 _LAA_PRIVATE Y
+1 HUSB @I5@
+1 WIFE @I_LAA_PRIVATE_3@
+0 @N_LAA_PRIVATE_RESEARCH_001@`);
+const bridgeViews = extractGedcomAuthoringViews(bridgeSource);
+const bridgePublic = projectReviewedHistoricalGraph(bridgeViews, ['I5']);
+const bridgePrivate = projectApprovedFamilyPayload(bridgeViews, ['I5'], ['I1','I2']);
+assert.deepEqual(bridgePrivate.families.filter(f=>f.reviewedAnchor).map(f=>[f.id,f.husb,f.wife]),
+  [['F1','I2','I1'],['F_LAA_PRIVATE_2',undefined,'I1']]);
+assert(!JSON.stringify(bridgePublic).includes('I_LAA_PRIVATE'));
+assert(!JSON.stringify(bridgePrivate).includes('1819'));
+assert.throws(()=>projectApprovedFamilyPayload(bridgeViews,['I5'],['I1']), /incompatible/);
+assert.throws(()=>mergePrivateFamily(bridgePublic,bridgePrivate), /not applied/);
+const bridgeGraph = mergePrivateFamily(bridgePublic,bridgePrivate,{allowReviewedAnchors:true});
+assert.equal(bridgeGraph.people.length,5);
+assert.deepEqual(bridgeGraph.families.find(f=>f.id==='F1').children,['I_LAA_PRIVATE_3']);
+assert.deepEqual(bridgeGraph.families.find(f=>f.id==='F_LAA_PRIVATE_2').children,['I_LAA_PRIVATE_4']);
+function checkRejectedBridge(edit) {
+  const candidate = structuredClone(bridgePrivate);
+  edit(candidate);
+  assert.throws(()=>mergePrivateFamily(bridgePublic,candidate,{allowReviewedAnchors:true}), /not applied/);
+}
+checkRejectedBridge(p=>p.families=p.families.filter(f=>f.id!=='F_LAA_PRIVATE_BRIDGE'));
+checkRejectedBridge(p=>p.families.find(f=>f.id==='F1').wife='I_LAA_PRIVATE_4');
+checkRejectedBridge(p=>p.families.find(f=>f.id==='F1').marriage={date:'1841'});
+checkRejectedBridge(p=>p.people.find(x=>x.id==='I2').death={date:'1888'});
+checkRejectedBridge(p=>p.families.find(f=>f.id==='F_LAA_PRIVATE_2').reviewedAnchor=false);
+checkRejectedBridge(p=>p.families.push({id:'F_LAA_PRIVATE_FORGED',husb:'I2',wife:'I5',children:[],reviewedAnchor:true}));
+const runtimeBridgePublic = {...bridgePublic, metadata:{historicalFocusId:'I5'}};
+const bridgeConfig = {supabaseUrl:'https://example.invalid',supabasePublishableKey:'fixture',useReviewedHistoricalTree:true};
+const bridgeSession = {token:'fixture-token',valid:()=>true,activate:()=>true};
+const fixtureResponse = async (_url,request) => {
+  assert.equal(request.cache,'no-store');
+  assert.equal(request.headers.Authorization,'Bearer fixture-token');
+  return {ok:true,json:async()=>[{payload:bridgePrivate}]};
+};
+assert.equal(await addAuthorizedPrivateFamily(runtimeBridgePublic,bridgeConfig,{...bridgeSession,token:null},
+  async()=>{assert.fail('unsigned viewer fetched private data');}), runtimeBridgePublic);
+assert.equal(await addAuthorizedPrivateFamily(runtimeBridgePublic,bridgeConfig,bridgeSession,async()=>({ok:false})),runtimeBridgePublic);
+assert.equal(await addAuthorizedPrivateFamily(runtimeBridgePublic,{...bridgeConfig,useReviewedHistoricalTree:false},bridgeSession,fixtureResponse),
+  runtimeBridgePublic);
+assert.equal(await addAuthorizedPrivateFamily(runtimeBridgePublic,bridgeConfig,{...bridgeSession,activate:()=>false},fixtureResponse),
+  runtimeBridgePublic);
+assert.equal((await addAuthorizedPrivateFamily(runtimeBridgePublic,bridgeConfig,bridgeSession,fixtureResponse)).people.length,5);
+const namespacedViews = extractGedcomAuthoringViews(bridgeSource.replaceAll('@I2@','@I_LAA_SYNTHETIC_ANCHOR@'));
+const namespacedOverlay = projectApprovedFamilyPayload(namespacedViews,['I5'],['I1','I_LAA_SYNTHETIC_ANCHOR']);
+assert.equal(mergePrivateFamily(bridgePublic,namespacedOverlay,{allowReviewedAnchors:true}).people.length,5);
+assert.throws(()=>projectApprovedFamilyPayload(namespacedViews,['I5'],['I1','I_LAA_PRIVATE_3']), /invalid/);

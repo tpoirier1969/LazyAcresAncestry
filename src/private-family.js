@@ -12,6 +12,7 @@ export function normalizeArchiveSession(s, now = Date.now) {
 }
 
 const personId = /^I_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
+export const reviewedAnchorPersonId = /^(?:I[0-9]{1,64}|I_LAA_(?!PRIVATE_)[A-Z0-9_]{1,84})$/;
 const familyId = /^F_LAA_PRIVATE_[A-Z0-9_]{1,64}$/;
 const pedigrees = new Set([null, 'birth', 'adopted', 'step', 'foster', 'guardian']);
 const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
@@ -120,9 +121,12 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
   const usedAnchors = new Set();
   const retiredIds = new Set((Array.isArray(base.aliases) ? base.aliases : []).map(([id]) => id));
   for (const person of payload.people) {
-    const legacyAnchor = allowReviewedAnchors && person?.reviewedAnchor === true && /^I[0-9]{1,64}$/.test(person.id);
+    const legacyAnchor = allowReviewedAnchors && person?.reviewedAnchor === true &&
+      typeof person.id === 'string' && reviewedAnchorPersonId.test(person.id);
     if (!isObject(person) || typeof person.id !== 'string' || (!legacyAnchor && !personId.test(person.id)) ||
-        ('reviewedAnchor' in person && !legacyAnchor) || retiredIds.has(person.id) ||
+        ('reviewedAnchor' in person && !legacyAnchor) ||
+        (legacyAnchor && Object.keys(person).some(key => !['id','name','sex','reviewedAnchor'].includes(key))) ||
+        retiredIds.has(person.id) ||
         people.has(person.id) || typeof person.name !== 'string' ||
         !person.name.trim() || person.name.length > 150) fail();
     const p = {
@@ -151,7 +155,8 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
         !Array.isArray(f.children) || f.children.length > 100) fail();
     combinedFamilyIds.add(f.id);
     const original = originalFamilies.get(f.id);
-    const restoredAnchorFamily = allowReviewedAnchors && !original && f.reviewedAnchor === true && /^F[0-9]{1,64}$/.test(f.id);
+    const restoredAnchorFamily = allowReviewedAnchors && !original && f.reviewedAnchor === true &&
+      (/^F[0-9]{1,64}$/.test(f.id) || familyId.test(f.id));
     if ((!original && !familyId.test(f.id) && !restoredAnchorFamily) || ('reviewedAnchor' in f && !restoredAnchorFamily)) fail();
     // A public family's partners can never be replaced. The overlay may add
     // only private children there; new families have independent stable IDs.
@@ -162,9 +167,14 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
     if (!parents.length || parents.some(id => !people.has(id)) ||
         (husb && husb === wife) || (parents.length === 1 && !f.children.length)) fail();
     if (restoredAnchorFamily) {
-      if (parents.length !== 2 || !f.children.length || parents.filter(id => publicIds.has(id)).length !== 1 ||
-          parents.filter(id => reviewedAnchors.has(id)).length !== 1) fail();
-      usedAnchors.add(parents.find(id => reviewedAnchors.has(id)));
+      const anchors = parents.filter(id => reviewedAnchors.has(id));
+      if (!anchors.length || Object.keys(f).some(key => !['id','husb','wife','children','reviewedAnchor'].includes(key))) fail();
+      if (familyId.test(f.id)) {
+        // New private families must actually include a namespaced member.
+        if (!f.children.length && !parents.some(id => personId.test(id))) fail();
+      } else if (parents.length !== 2 || !f.children.length ||
+          parents.some(id => !publicIds.has(id) && !reviewedAnchors.has(id))) fail();
+      for (const id of anchors) usedAnchors.add(id);
     } else if (parents.some(id => reviewedAnchors.has(id))) fail();
     if (!original && husb && wife) {
       if (publicIds.has(husb) && publicIds.has(wife) && !f.children.length) fail();

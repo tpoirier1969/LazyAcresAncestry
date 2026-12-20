@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
-import { mergePrivateFamily } from '../src/private-family.js';
+import { mergePrivateFamily, reviewedAnchorPersonId } from '../src/private-family.js';
 import { buildHistoricalFamily, isHistoricalCitationDetail, markHistoricalResearchAncestry } from '../src/historical-family.js';
 import { attachHistoricalDistinctions } from '../src/historical-distinction.js';
 import { settleAcrossAtlantic } from '../src/europe-americas.js';
@@ -152,7 +152,7 @@ export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorI
   const publicIds = new Set(base.people.map(p => p.id));
   const publicFamilies = new Set(base.families.map(f => f.id));
   if (!Array.isArray(approvedAnchorIds) || new Set(approvedAnchorIds).size !== approvedAnchorIds.length ||
-      approvedAnchorIds.some(id => typeof id !== 'string' || !/^I[0-9]{1,64}$/.test(id) || publicIds.has(id))) {
+      approvedAnchorIds.some(id => typeof id !== 'string' || !reviewedAnchorPersonId.test(id) || publicIds.has(id))) {
     fail('invalid authenticated-only anchor review');
   }
   const permitted = new Set(approvedAnchorIds);
@@ -162,17 +162,28 @@ export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorI
     const entry = { id, children: children.map(({ id, pedigree }) => ({ id, pedigree })),
       ...(husb ? { husb } : {}), ...(wife ? { wife } : {}) };
     const original = views.unmarked.families.get(id);
-    if (!original || publicFamilies.has(id) || !children.length) return entry;
-    const parents = [original.husb, original.wife].filter(Boolean);
-    const missing = parents.filter(id => !publicIds.has(id));
-    // Only a mixed couple with documented authenticated children may be
-    // restored here. Do not replace any public family or copy supplemental facts.
-    if (parents.length === 2 && missing.length === 1 && permitted.has(missing[0])) {
-      const anchor = views.unmarked.individuals.get(missing[0]);
-      if (!anchor?.name) fail('reviewed anchor is missing');
-      if (!anchors.has(missing[0])) people.push({ id:missing[0], name:anchor.name, sex:anchor.sex, reviewedAnchor:true });
-      anchors.add(missing[0]);
-      return { ...entry, husb:original.husb, wife:original.wife, reviewedAnchor:true };
+    if (publicFamilies.has(id)) {
+      if (children.length && [original?.husb, original?.wife].some(parent => parent && !publicIds.has(parent))) {
+        fail('cannot restore protected children onto an incomplete public family');
+      }
+      return entry;
+    }
+    const partners = original || entry;
+    const parents = [partners.husb, partners.wife].filter(Boolean);
+    const missing = parents.filter(id => !publicIds.has(id) && !protectedPerson.test(id));
+    // Legacy mixed families need protected children. A namespaced family
+    // already carries explicit private intent. In both cases every absent
+    // historical parent must be reviewed before any endpoint is supplied.
+    if (missing.length && missing.every(id => permitted.has(id)) &&
+        (protectedFamily.test(id) || (original && parents.length === 2 && children.length))) {
+      for (const id of missing) {
+        const anchor = views.unmarked.individuals.get(id);
+        if (!anchor?.name) fail('reviewed anchor is missing');
+        if (!anchors.has(id)) people.push({ id, name:anchor.name, sex:anchor.sex, reviewedAnchor:true });
+        anchors.add(id);
+      }
+      return { ...entry, ...(partners.husb ? {husb:partners.husb} : {}),
+        ...(partners.wife ? {wife:partners.wife} : {}), reviewedAnchor:true };
     }
     return entry;
   });

@@ -1,3 +1,4 @@
+import { applyPublicGenealogyRelease, publicGenealogyReleasePath } from './public-genealogy-release.js';
 import { reconcileGedcom } from './gedcom-reconciliation.js';
 import { APP_VERSION } from './version.js';
 import { settleAcrossAtlantic } from './europe-americas.js';
@@ -145,17 +146,40 @@ export function applyReleasedHistoricalEvents(parsed, rows) {
   return parsed;
 }
 
+async function readPublicGenealogyRelease(config) {
+  if (config?.usePublicGenealogyRelease !== true) return null;
+  const url = new URL(publicGenealogyReleasePath,document.baseURI);
+  if (url.origin!==document.location.origin) throw Error('Public genealogy release must be same-site');
+  const response = await fetch(url,{cache:'no-cache',credentials:'omit',redirect:'error'});
+  if (!response.ok) throw Error('Public genealogy release could not be loaded');
+  return response.json();
+}
+
 export async function loadFamily() {
   // An opted-in failure must not substitute the older public GEDCOM.
   if (useReviewedHistoricalTree()) return reviewedHistoricalFamily();
-  const [text, historicalRows] = await Promise.all([
+  const config = globalThis.window?.LAZY_ACRES_ANCESTRY_CONFIG;
+  const [text, historicalRows, publicRelease] = await Promise.all([
     familySource(),
     readReleasedHistoricalEvents(globalThis.window?.LAZY_ACRES_ANCESTRY_CONFIG).catch(error => {
       console.warn('Historical event updates could not be loaded', error);
       return [];
     }),
+    readPublicGenealogyRelease(config).catch(error => {
+      console.warn('Public genealogy release unavailable; using last working tree', error);
+      return null;
+    }),
   ]);
-  const parsed = applyReleasedHistoricalEvents(parseGedcomFamilies(reconcileGedcom(text)), historicalRows);
+  const baseline = reconcileGedcom(text);
+  let parsed = null;
+  if (publicRelease) {
+    try {
+      const staged = parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,publicRelease));
+      if (staged.warnings.length || validateGedcomFamilyGraph(staged).length) throw Error('Invalid released graph');
+      parsed = staged;
+    } catch(error) { console.warn('Public genealogy release not applied; using last working tree',error); }
+  }
+  parsed = applyReleasedHistoricalEvents(parsed || parseGedcomFamilies(baseline), historicalRows);
   const graphErrors = validateGedcomFamilyGraph(parsed);
   if (graphErrors.length) throw new Error(`Source GEDCOM family graph has ${graphErrors.length} structural errors`);
 

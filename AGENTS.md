@@ -12,6 +12,7 @@
 - v0.4.602 adds free public reading links on nine verified historical profiles, keyed by stable GEDCOM ID. No changes to people, relationships, source citations or the private story document’s permissions. Catharina Stopia remains an unlinked lead. Regression: `tests/remarkable-lives.test.mjs`.
 
 ## Genealogy source-of-truth cutover
+- **Dec. 20 Sikiö and Kapanen citations:** Five directly openable parish scans on five public profiles, including a separate baptism link for each Kapanen son. The already separated households, birth and death facts, aliases, and portrait assignments are unchanged. Anna Mariantytär’s parentage and marriage are still unproven. Data only; no app version bump.
 - **Dec. 20 Catharina:** Consolidates one confirmed Morath duplicate, preserving its old bookmark. Anrep volume 3 p. 164 dates her husband’s death, not hers; Catharina’s death remains unknown. Historic bookmark evidence is separate from vital facts and cannot grant access to a protected profile.
 - **Dec. 20 Leclerc citation:** Adds the stable scanned page for Antoine Leclerc (1783) from Tanguay volume 5, printed page 244. The older reference is preserved in the master. Data only; no new date or family change.
 - **Dec. 20 public evidence links:** Publishes reviewed archive references for six already visible profiles. The offline compiler requires an exact canonical source reference and public subject, allows only matching HTTPS locators, and refuses to replace an existing source URL. No vital fact, family link, or runtime changed.

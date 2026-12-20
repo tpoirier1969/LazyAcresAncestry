@@ -12,6 +12,7 @@
 - v0.4.602 adds free public reading links on nine verified historical profiles, keyed by stable GEDCOM ID. No changes to people, relationships, source citations or the private story document’s permissions. Catharina Stopia remains an unlinked lead. Regression: `tests/remarkable-lives.test.mjs`.
 
 ## Genealogy source-of-truth cutover
+- **Dec. 20 Stiernfelt dates:** Projects already reviewed vital facts from the master for six public profiles, including the corrected 1647 death of Anna Skute and the documented births and deaths of Catharina and Britta. No relationship change. Projected links to Riddarhuset, with source page and original evidence retained in the master. Data only; revert this isolated batch if necessary.
 
 - **Dec. 20 Ananias Niemi:** Removes only the inherited F39 parent claims, contradicted by the documented household chronology. Keeps Ananias, his spouse, and his descendants under their stable IDs. Birth parents are still unverified. Data only; revert this batch alone if needed.
 

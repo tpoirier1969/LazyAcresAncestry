@@ -342,7 +342,8 @@
       "id": "I350119607781",
       "drop": [
         "FAMC @F2368@",
-        "BIRT"
+        "BIRT",
+        "DEAT"
       ],
       "take": [
         "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
@@ -350,19 +351,24 @@
         "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
         "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
         "BIRT",
-        "BURI"
+        "BURI",
+        "DEAT"
       ]
     },
     {
       "id": "I350119607791",
       "drop": [
-        "FAMC @F2368@"
+        "FAMC @F2368@",
+        "DEAT",
+        "BURI"
       ],
       "take": [
         "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
         "NAME",
         "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
-        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "DEAT",
+        "BURI"
       ]
     },
     {
@@ -380,13 +386,19 @@
     {
       "id": "I350119607986",
       "drop": [
-        "FAMC @F2368@"
+        "FAMC @F2368@",
+        "BIRT",
+        "DEAT",
+        "BURI"
       ],
       "take": [
         "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
         "NAME",
         "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
-        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "BIRT",
+        "DEAT",
+        "BURI"
       ]
     },
     {
@@ -563,6 +575,42 @@
       "id": "I352467708203",
       "drop": [
         "FAMC @F39@"
+      ]
+    },
+    {
+      "id": "I350117771274",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350119607983",
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350036630453",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
       ]
     }
   ],

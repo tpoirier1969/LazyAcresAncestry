@@ -642,12 +642,14 @@
       "before": "469923c077c8119b96483e26815c3ede49e48b4a9b275f875482759d799f8d33",
       "drop": [
         "1 FAMC @F2368@",
-        "1 BIRT"
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 NAME Anders /Pedersson Grubbe/\n2 GIVN Anders\n2 SURN Pedersson Grubbe",
         "1 FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
         "1 BIRT\n2 DATE BET 1595 AND 1596\n2 PLAC Linköping, Ostergotland, Sweden",
+        "1 DEAT\n2 DATE 20 sept 1623",
         "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
         "1 NAME Anders /Stiernfelt/",
         "1 BURI\n2 PLAC Linkoping Cathedral, Sweden",
@@ -659,11 +661,14 @@
       "kind": "INDI",
       "before": "bca84638f448609bb0baa54419bc65b2b316ba792ab7cad503b2fd92cb58a890",
       "drop": [
-        "1 FAMC @F2368@"
+        "1 FAMC @F2368@",
+        "1 DEAT"
       ],
       "add": [
         "1 NAME Hans /Pedersson/\n2 GIVN Hans\n2 SURN Pedersson",
         "1 FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "1 DEAT\n2 DATE 1603\n2 PLAC Norrköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 BURI\n2 PLAC Norrköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
         "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
       ]
     },
@@ -687,11 +692,16 @@
       "kind": "INDI",
       "before": "f6a14be4e6a10e91a70668c674aa217ffb755492c9a9cfa8c328eaf8afc793e1",
       "drop": [
-        "1 FAMC @F2368@"
+        "1 FAMC @F2368@",
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 NAME Britta /Pedersdotter/\n2 GIVN Britta\n2 SURN Pedersdotter",
         "1 FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "1 BIRT\n2 DATE 28 JAN 1603\n2 PLAC Linköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 DEAT\n2 DATE 26 AUG 1603\n2 PLAC Linköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 BURI\n2 PLAC Linköping Cathedral, Linköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
         "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
       ]
     },
@@ -973,6 +983,45 @@
         "1 FAMC @F39@"
       ],
       "add": []
+    },
+    {
+      "id": "I350117771274",
+      "kind": "INDI",
+      "before": "471e2f8d2b7643fc09997eeb87fdf2b0268508719e8ed66c92376a29527c405b",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE Abt 1580\n2 PLAC Linköping, Östergötlands län",
+        "1 DEAT\n2 DATE 10 mars 1647\n2 PLAC Ryd, Linköpings S:t Lars, Östergötlands län, Östergötland",
+        "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350119607983",
+      "kind": "INDI",
+      "before": "86ba26b46ff17c8cf5f491b6984dfb413b5bc3ee367891b03b6e7a4ec0b1f854",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 9 SEP 1604\n2 PLAC Linköping, Östergötland, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 DEAT\n2 DATE 16 APR 1644\n2 PLAC Göteborg, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 BURI\n2 PLAC Gustavi Church, Göteborg, Sweden\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350036630453",
+      "kind": "INDI",
+      "before": "fad945daa0cdb551e5fa823ca344d33cbfc1be1406bae24f9533c189dada5855",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 1668\n2 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
     },
     {
       "id": "F226",

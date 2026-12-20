@@ -13,7 +13,7 @@
 
 ## Genealogy source-of-truth cutover
 
-- **Dec. 20 Hébert household:** The 1671 Port-Royal census names Jean (13) and Marguerite (19), supporting the two retained children of Étienne Hébert and Marie Gaudet. Removed the unsupported older entries from the owner-only editable GEDCOM after dependency checks; original evidence and rollback are in corrections rows 22 and 30. Public data unchanged. Prioritize the other conflicts in this household individually; do not bulk merge.
+- **Dec. 20 Hébert household:** The 1671 Port-Royal census names Jean (13) and Marguerite (19), supporting the two retained children of Étienne Hébert and Marie Gaudet. Removed the unsupported older entries from the owner-only editable GEDCOM after dependency checks; original evidence and rollback are in corrections rows 22 and 30. Public data unchanged. Prioritize the other conflicts in this household individually; do not bulk merge. The Françoise follow-up merged the married-name duplicate into the 1661 Hébert ID with a stable alias, corrected the profile from parish records, and removed the unsupported 1636 entry; workbook rows 240–241. Check Catherine, Martine and Antoine individually next.
 
 - **Dec. 20 cutover guard:** Same-audience offline comparison now catches lost alternate names, recorded surnames, and historical distinction badges even when the affected profile has no photo or citation. Stable aliases are honored. No release switch or application version change.
 

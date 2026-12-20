@@ -43,8 +43,42 @@ for (const {id,take=[],drop=[]} of manifest.people.concat(manifest.families)){
  }
  entries.push({id,kind,before,drop:dropLines,add:[...new Set(add)]});
 }
+// Project named public source references from the canonical historical record,
+// including references attached to events not displayed by the website.
+const publicSourceUpdates=new Map();
+for(const {id,sourceId,url} of manifest.publicSourceLinks??[]){
+  const person=master.get(id), source=master.get(sourceId);
+  if(!/^S_LAA_[A-Z0-9_]+$/.test(sourceId)||!authored.unmarked.individuals.has(id)||
+    !person?.split('\n').some(line=>line.trim().match(/^\d+ SOUR /)&&line.endsWith(' SOUR @'+sourceId+'@'))||
+    !source||gedcomHeader(source)?.[2]!=='SOUR'||
+    !gedcomGroups(source).some(g=>tag(g)==='1 WWW '+url)) throw Error('Unverified public source reference');
+  const parsedUrl=new URL(url);
+  if(parsedUrl.protocol!=='https:'||parsedUrl.username||parsedUrl.password) throw Error('Invalid public source URL');
+  let entry=entries.find(e=>e.id===id&&e.kind==='INDI');
+  if(!entry){
+    const existing=legacy.get(id);
+    if(!existing)throw Error('Public source subject not in release');
+    entries.push(entry={id,kind:'INDI',before:await gedcomBlockDigest(existing),drop:[],add:[]});
+  }
+  const pointer='1 SOUR @'+sourceId+'@';
+  if(!entry.add.includes(pointer)&&!gedcomGroups(legacy.get(id)??'').some(g=>tag(g)===pointer))entry.add.push(pointer);
+  const previous=publicSourceUpdates.get(sourceId);
+  if(previous&&previous!==url)throw Error('Conflicting source URLs');
+  sources.add(sourceId);
+  publicSourceUpdates.set(sourceId,url);
+}
 for(const id of sources) {
-  if(legacy.has(id))continue;
+  if(legacy.has(id)){
+    const url=publicSourceUpdates.get(id);
+    if(!url)continue;
+    const old=legacy.get(id), urls=gedcomGroups(old).filter(g=>/^1 WWW /.test(g)).map(tag);
+    if(urls.length){
+      if(urls.length!==1||urls[0]!=='1 WWW '+url)throw Error('Existing public source URL would be replaced');
+      continue;
+    }
+    entries.push({id,kind:'SOUR',before:await gedcomBlockDigest(old),drop:[],add:['1 WWW '+url]});
+    continue;
+  }
   const b=master.get(id);
   if(!b||gedcomHeader(b)[2]!=='SOUR')throw Error('Missing selected sources');
   entries.push({id,kind:'SOUR',before:null,drop:[],add:gedcomGroups(b).slice(1).filter(x=>/^1 (TITL|WWW) /.test(x)).map(tag)});

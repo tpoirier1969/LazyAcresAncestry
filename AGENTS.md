@@ -12,6 +12,7 @@
 - v0.4.602 adds free public reading links on nine verified historical profiles, keyed by stable GEDCOM ID. No changes to people, relationships, source citations or the private story document’s permissions. Catharina Stopia remains an unlinked lead. Regression: `tests/remarkable-lives.test.mjs`.
 
 ## Genealogy source-of-truth cutover
+- **Dec. 20 public evidence links:** Publishes reviewed archive references for six already visible profiles. The offline compiler requires an exact canonical source reference and public subject, allows only matching HTTPS locators, and refuses to replace an existing source URL. No vital fact, family link, or runtime changed.
 - **Dec. 20 vital facts and name:** Uses the reviewed master for Michelle Renny’s previously published burial correction (no database write), identifies Martine under Hébert with Bariault retained, adds the indexed 1939–1945 death range for Alvar Mäkelä and withdraws a death date inherited from the conflated François Michel record. No family link changed; revert this data-only batch alone if needed.
 - **Dec. 20 Stiernfelt dates:** Projects already reviewed vital facts from the master for six public profiles, including the corrected 1647 death of Anna Skute and the documented births and deaths of Catharina and Britta. No relationship change. Projected links to Riddarhuset, with source page and original evidence retained in the master. Data only; revert this isolated batch if necessary.
 

@@ -302,7 +302,8 @@
         "1 FAMS @F298@",
         "1 BIRT\n2 DATE ABT 1690\n2 SOUR @S_LAA_PORT_ROYAL_FRANCOIS_MICHEL_CENSUS_1693@\n2 SOUR @S_LAA_ISLE_ST_JEAN_MICHEL_CENSUS_1752@",
         "1 SOUR @S_LAA_PORT_ROYAL_MICHEL_LEGER_1715@",
-        "1 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@"
+        "1 SOUR @S_LAA_PORT_LAJOIE_MICHEL_LEJUGE_1751@",
+        "1 SOUR @S_LAA_LAROQUE_1752_ANSE_PINET@"
       ]
     },
     {
@@ -984,7 +985,9 @@
       "drop": [
         "1 FAMC @F39@"
       ],
-      "add": []
+      "add": [
+        "1 SOUR @S_LAA_PERHO_KIRVESMAKI_1850_1857_F66@"
+      ]
     },
     {
       "id": "I350117771274",
@@ -1031,7 +1034,8 @@
       "before": "6c3b8dc4e573d4d836ccd790c032a064f62f654a6b73c40cd28496ba07fc56e8",
       "drop": [],
       "add": [
-        "1 DEAT\n2 DATE BET 1939 AND 1945\n2 SOUR @S_LAA_KELA_DECEASED_1939_1945@"
+        "1 DEAT\n2 DATE BET 1939 AND 1945\n2 SOUR @S_LAA_KELA_DECEASED_1939_1945@",
+        "1 SOUR @S_LAA_KELA_DECEASED_1939_1945@"
       ]
     },
     {
@@ -1486,6 +1490,33 @@
         "1 CHIL @I352467708203@"
       ],
       "add": []
+    },
+    {
+      "id": "I40538615917",
+      "kind": "INDI",
+      "before": "6afe592efa67467a11d3ef7941ba2a7645f330b685506f16cef8992823205e6a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MONTREAL_CENSUS_LAPORTE_1666@"
+      ]
+    },
+    {
+      "id": "I48570997594",
+      "kind": "INDI",
+      "before": "6a152232af98998f0d3fe2f5f3ff58248948ae11fa7ebdf21dd356fd0b9cd588",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HEBERT_GAUDET_PORT_ROYAL_1671@"
+      ]
+    },
+    {
+      "id": "I48570997595",
+      "kind": "INDI",
+      "before": "4ed1a3f3a5e1ffe986fa0527d2e4176a9021c4fed560d0e50dc6fde1b833074c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HEBERT_GAUDET_PORT_ROYAL_1671@"
+      ]
     },
     {
       "id": "S_LAA_GRANDPRE_LEBLANC_LANDRY_CHILDREN",
@@ -1981,6 +2012,15 @@
       ]
     },
     {
+      "id": "S_LAA_KELA_DECEASED_1939_1945",
+      "kind": "SOUR",
+      "before": "08fc12ea6da11edb40b4e13f7a8866bed76dedcd0cbffd4021c033aa2205308b",
+      "drop": [],
+      "add": [
+        "1 WWW https://digihakemisto.net/aineisto/1045695837"
+      ]
+    },
+    {
       "id": "S_LAA_DB_VITAL_I40538616667",
       "kind": "SOUR",
       "before": null,
@@ -2008,6 +2048,26 @@
       "add": [
         "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
         "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_PERHO_KIRVESMAKI_1850_1857_F66",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Perho parish communion book 1850-1857, Kirvesmaki household, page 66",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/171.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_LAROQUE_1752_ANSE_PINET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Roque census of Île Saint-Jean, 1752: François Michel household at Anse-à-Pinet",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c4582/464"
       ]
     },
     {

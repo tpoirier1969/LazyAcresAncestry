@@ -17,7 +17,7 @@ const safeBadgeText = value => typeof value === 'string' && value === value.trim
 // Projected citation context is separately reviewed. This is a shape check,
 // not a detector of private information.
 export const isHistoricalCitationDetail = value => typeof value === 'string' &&
-  value === value.trim() && value.length > 0 && value.length <= 240 &&
+  value === value.trim() && value.length > 0 && value.length <= 800 &&
   !/[\x00-\x1f\x7f<>]|(?:https?:|mailto:|www\.)/i.test(value);
 
 function buildBadgeFields(value) {

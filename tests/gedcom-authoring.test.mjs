@@ -136,7 +136,23 @@ assert(!JSON.stringify(releaseWithDetail).includes(shortKey));
 assert.throws(() => projectReviewedHistoricalRecords(shortLocator, ['I1'], [], [shortKey]), /detail approvals/);
 assert.throws(() => projectReviewedHistoricalRecords(shortLocator, ['I1'], [shortKey], [shortKey, shortKey]), /detail approvals/);
 assert.throws(() => projectReviewedHistoricalRecords(modifiedCitation, ['I1'], [shortKey], [shortKey]), /citation changed/);
-const longLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', 'X'.repeat(250)));
+// The legacy renderer already shows reviewed plain-text locators longer than
+// 240 characters. Preserve the exact text without approving unreviewed notes.
+const fullLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', 'X'.repeat(740)));
+const [fullRecord] = savedRecordsForIndividual(fullLocator.unmarked.individuals.get('I1'), fullLocator.unmarked.sources);
+const fullKey = historicalRecordReviewKey('I1', fullRecord);
+const fullRelease = buildReviewedFamilyRelease(fullLocator, {
+  reviewedIds: ['I1', 'I2'], focusId: 'I1', approvedKeys: [fullKey], approvedDetailKeys: [fullKey],
+});
+assert.equal(fullRelease.publicFeed.citations[0].records[0].reviewedDetail, fullRecord.detail);
+assert(!('reviewedDetail' in projectReviewedHistoricalRecords(fullLocator, ['I1'], [fullKey])[0].records[0]));
+for (const unsafe of ['Locator <img>', 'Note https://example.org/private', 'Note mailto:owner@example.org']) {
+  const badLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', unsafe));
+  const [badRecord] = savedRecordsForIndividual(badLocator.unmarked.individuals.get('I1'), badLocator.unmarked.sources);
+  const badKey = historicalRecordReviewKey('I1', badRecord);
+  assert.throws(() => projectReviewedHistoricalRecords(badLocator, ['I1'], [badKey], [badKey]), /invalid reviewed citation detail/);
+}
+const longLocator = extractGedcomAuthoringViews(withRecords.replace('p. 3; unpublished household details', 'X'.repeat(801)));
 const [longRecord] = savedRecordsForIndividual(longLocator.unmarked.individuals.get('I1'), longLocator.unmarked.sources);
 const longKey = historicalRecordReviewKey('I1', longRecord);
 assert.throws(() => projectReviewedHistoricalRecords(longLocator, ['I1'], [longKey], [longKey]), /invalid reviewed citation detail/);

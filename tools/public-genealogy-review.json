@@ -476,6 +476,88 @@
     },
     {
       "id": "I_LAA_OLIVIER_LANDRY_CECILE_POIRIER"
+    },
+    {
+      "id": "I350036588901",
+      "drop": [
+        "FAMC @F777@"
+      ],
+      "take": [
+        "FAMC @F1813@",
+        "SOUR @S_LAA_RIDDARHUSET_MOLLER_454_2026@",
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037378914",
+      "drop": [
+        "FAMC @F1028@"
+      ],
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADOLF_WILHELM_VON_BECKER_1650"
+    },
+    {
+      "id": "I350037373054",
+      "drop": [
+        "FAMS @F1029@"
+      ]
+    },
+    {
+      "id": "I350036586563",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037372384",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037372682",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037373108",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037378757",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350036586640",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
     }
   ],
   "families": [
@@ -694,6 +776,48 @@
     },
     {
       "id": "F_LAA_OLIVIER_LANDRY_CECILE_POIRIER"
+    },
+    {
+      "id": "F777",
+      "drop": [
+        "CHIL @I350036588901@"
+      ]
+    },
+    {
+      "id": "F1813",
+      "take": [
+        "CHIL @I350036588901@"
+      ]
+    },
+    {
+      "id": "F1030",
+      "drop": [
+        "CHIL @I350036588902@",
+        "CHIL @I350036588903@",
+        "CHIL @I350036588904@",
+        "CHIL @I350036588905@"
+      ]
+    },
+    {
+      "id": "F1028",
+      "drop": [
+        "CHIL @I352330950277@",
+        "CHIL @I350037378914@",
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "F1029",
+      "drop": [
+        "HUSB"
+      ],
+      "take": [
+        "HUSB"
+      ]
     }
   ],
   "retire": [
@@ -715,7 +839,12 @@
     "I352119181191",
     "I350119607789",
     "I350119607787",
-    "I350119607984"
+    "I350119607984",
+    "I350036588902",
+    "I350036588903",
+    "I350036588904",
+    "I350036588905",
+    "I352330950277"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -725,7 +854,12 @@
     "I48571016605",
     "I48574027863",
     "I350119607787",
-    "I350119607984"
+    "I350119607984",
+    "I350036588902",
+    "I350036588903",
+    "I350036588904",
+    "I350036588905",
+    "I352330950277"
   ],
   "retainAliasRecords": [
     {

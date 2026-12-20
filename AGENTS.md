@@ -13,6 +13,8 @@
 
 ## Genealogy source-of-truth cutover
 
+- **Dec. 20 Morath/Möller:** Projects the documented Morath and Möller corrections, preserves five confirmed duplicate links to their keepers, moves Barbara to her documented parents, and no longer displays her son as her spouse. The 1650 divorce and narrative events remain in the master; the public card does not display those event types. The other Barbro’s separate household was preserved. Catharina’s duplicate is held for a follow-up because her documented dates do not yet permit the legacy bookmark to resolve safely. Data only; no app version bump.
+
 - **Dec. 20 Poirier and Cormier data release:** The 1700 and 1714 census sources distinguish Pierre and Jean-Baptiste. Keeps existing children and links, removes the conflated alternative Pierre facts, and projects Jean-Baptiste’s documented family with Marie Cormier and daughter Cécile’s 1748 marriage. Original archives remain unchanged; no app version change.
 
 - **Dec. 20 Langlois and Coutancineau:** Projects Marie Langlois and Julien as Marie-Catherine’s documented parents from the 1671 marriage citation. The unrelated inherited attachment is removed; the Arbour household and all existing children are unchanged. Independently reversible data batch without an app version bump.

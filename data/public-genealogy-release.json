@@ -855,6 +855,117 @@
       ]
     },
     {
+      "id": "I350036588901",
+      "kind": "INDI",
+      "before": "54dcb4a8e364db2127ddcaf7e6e6657600b6ddfcd9e398fa1538ab2a387ae308",
+      "drop": [
+        "1 FAMC @F777@"
+      ],
+      "add": [
+        "1 FAMC @F1813@",
+        "1 SOUR @S_LAA_RIDDARHUSET_MOLLER_454_2026@",
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037378914",
+      "kind": "INDI",
+      "before": "42ff1dd0fb2b5450deca09eb5ce347fd0391cf60778b21623389c6abb0a29fef",
+      "drop": [
+        "1 FAMC @F1028@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADOLF_WILHELM_VON_BECKER_1650",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adolf Wilhelm /von Becker/\n2 GIVN Adolf Wilhelm\n2 SURN von Becker",
+        "1 SEX M",
+        "1 FAMS @F1029@",
+        "1 SOUR @S_LAA_RIDDARHUSET_MOLLER_454_2026@"
+      ]
+    },
+    {
+      "id": "I350037373054",
+      "kind": "INDI",
+      "before": "e412c5eabbf605ecc1c4cf1e3672da5d9860c23b0e89fb2d16708b6923851646",
+      "drop": [
+        "1 FAMS @F1029@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I350036586563",
+      "kind": "INDI",
+      "before": "e5364e23113a7fe088ba94dac86202879c7cf9fe5fe92fe5deaea0bc9e573a14",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037372384",
+      "kind": "INDI",
+      "before": "7a5aebe9c984e542bda2b3db7c8613493a8238b0b3147e709234b7f341ffa5a4",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE JUN 1704\n2 PLAC Narva\n2 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@",
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037372682",
+      "kind": "INDI",
+      "before": "80bd53c2c0cd062d75639d05ed84b674bc081f077a0943a86ada78ec0a2ce4a6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037373108",
+      "kind": "INDI",
+      "before": "0cb83d3b013e0170cb01ee7e062c4b477088fc04e96c544474f8fecddc5aba53",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 20 MAY 1661 AND 21 MAY 1661\n2 PLAC Stockholm",
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350037378757",
+      "kind": "INDI",
+      "before": "bbef6956badf1110a96cc280bc2c3bfe4d9057bd11bb624aafab50d7cc3c825a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "I350036586640",
+      "kind": "INDI",
+      "before": "58bf6eac9f9a64e58ce75454a8d32b31a8048d4e51c9de1e1e75e37eb3eafafb",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 17 FEB 1687\n2 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1226,6 +1337,62 @@
         "1 HUSB @I_LAA_OLIVIER_LANDRY_CECILE_POIRIER@",
         "1 WIFE @I_LAA_CECILE_POIRIER_OLIVIER_LANDRY@",
         "1 MARR\n2 DATE 1748\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@"
+      ]
+    },
+    {
+      "id": "F777",
+      "kind": "FAM",
+      "before": "710ae25ebfa52c16da7e29c57a9b4185465b98e98786adf04f5e17d1c4806c32",
+      "drop": [
+        "1 CHIL @I350036588901@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1813",
+      "kind": "FAM",
+      "before": "fe5e94512ba9d9f7e9fd6129809102e14a2d662f27c135235a6d6e04d4b83508",
+      "drop": [],
+      "add": [
+        "1 CHIL @I350036588901@"
+      ]
+    },
+    {
+      "id": "F1030",
+      "kind": "FAM",
+      "before": "f428614f67832888127b8f93dc0143cb145aa51f202a54fc6046de3a013ea07c",
+      "drop": [
+        "1 CHIL @I350036588902@",
+        "1 CHIL @I350036588903@",
+        "1 CHIL @I350036588904@",
+        "1 CHIL @I350036588905@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1028",
+      "kind": "FAM",
+      "before": "82989e3568c8ec182de32d664600d0d3c92d84c5257b9d19b2469e801f13dd57",
+      "drop": [
+        "1 CHIL @I352330950277@",
+        "1 CHIL @I350037378914@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1658",
+        "1 MARR\n2 DATE 1664",
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+      ]
+    },
+    {
+      "id": "F1029",
+      "kind": "FAM",
+      "before": "ebe02ecfbe017b2f2813ff825ddef02604ecab7dd153ec4a2bdfc4c06b9c1015",
+      "drop": [
+        "1 HUSB @I350037373054@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_ADOLF_WILHELM_VON_BECKER_1650@"
       ]
     },
     {
@@ -1704,6 +1871,24 @@
       ]
     },
     {
+      "id": "S_LAA_RIDDARHUSET_MOLLER_454_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset, Möller no. 454, v1 (2026), ARK 19-2910"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_MORATH_559_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset, Pereswetoff-Morath no. 559, v1 (2026)"
+      ]
+    },
+    {
       "id": "S_LAA_KITEE_LONG_KROOK_MARRIAGE_1725",
       "kind": "SOUR",
       "before": null,
@@ -1876,6 +2061,46 @@
       "retire": true
     },
     {
+      "id": "I350036588902",
+      "kind": "INDI",
+      "before": "8f907d5e4e87ce6a533a643684651d0fade1fe154b892f89933881c9d62f89b5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350036588903",
+      "kind": "INDI",
+      "before": "c8c74549402e7cc768c6451c9584480b137c5ed4090e8c5f258ea6aefa85fadc",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350036588904",
+      "kind": "INDI",
+      "before": "f208ebe0d3db4b11da9fe5b1e9f98791c713313797a548a17420f803f9b40354",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350036588905",
+      "kind": "INDI",
+      "before": "d66b4ba4808d59d0bedc99fe30106cae4eb0316b3236040409775517b0e2d961",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352330950277",
+      "kind": "INDI",
+      "before": "f54fc34b299b323a0c8131bd79d580b4528d4539b7400356c05e53f069a9c08b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -1928,6 +2153,26 @@
     [
       "I350119607984",
       "I350119607781"
+    ],
+    [
+      "I350036588902",
+      "I350037373108"
+    ],
+    [
+      "I350036588903",
+      "I350037372682"
+    ],
+    [
+      "I350036588904",
+      "I350036586563"
+    ],
+    [
+      "I350036588905",
+      "I350037372384"
+    ],
+    [
+      "I352330950277",
+      "I350037378757"
     ]
   ]
 }

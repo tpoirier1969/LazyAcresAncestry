@@ -94,6 +94,12 @@ assert.equal(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').wife,'I3501345416
 assert.deepEqual(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').children,['I352460269940']);
 assert.deepEqual(after.families.get('F2536').children,before.families.get('F2536').children.filter(x=>x!=='I350134541695'));
 assert.deepEqual(after.families.get('F2170'),before.families.get('F2170'));
+assert.equal(after.families.get('F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER').husb,'I40538616458');
+assert.deepEqual(after.families.get('F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER').children,['I_LAA_CECILE_POIRIER_OLIVIER_LANDRY']);
+assert.equal(after.families.get('F_LAA_OLIVIER_LANDRY_CECILE_POIRIER').wife,'I_LAA_CECILE_POIRIER_OLIVIER_LANDRY');
+assert(after.individuals.get('I40538616525').rawLines.includes('2 DATE 7 Jul 1744'));
+assert(after.individuals.get('I40538616458').rawLines.includes('2 DATE BEF 1749'));
+for(const group of before.individuals.get('I40538616525').fams) assert.deepEqual(after.families.get(group),before.families.get(group));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);

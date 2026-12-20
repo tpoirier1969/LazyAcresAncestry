@@ -13,6 +13,8 @@
 
 ## Genealogy source-of-truth cutover
 
+- **Dec. 20 Poirier and Cormier data release:** The 1700 and 1714 census sources distinguish Pierre and Jean-Baptiste. Keeps existing children and links, removes the conflated alternative Pierre facts, and projects Jean-Baptiste’s documented family with Marie Cormier and daughter Cécile’s 1748 marriage. Original archives remain unchanged; no app version change.
+
 - **Dec. 20 Langlois and Coutancineau:** Projects Marie Langlois and Julien as Marie-Catherine’s documented parents from the 1671 marriage citation. The unrelated inherited attachment is removed; the Arbour household and all existing children are unchanged. Independently reversible data batch without an app version bump.
 
 - **Dec. 20 Stiernfelt and Leclerc data release:** Separates Peder Stiernfelt’s two documented households, with five children in the Bjornram family and two preserved in the later marriage. Two proven duplicate IDs resolve to their keepers; no unrelated children are pruned. The unsupported Huitfeldt attachment and impossible older Leclerc entry are removed under the documented dispositions, keeping archived evidence and the younger Antoine. Revert only this batch if needed; no app version change.

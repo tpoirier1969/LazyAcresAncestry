@@ -775,6 +775,86 @@
       ]
     },
     {
+      "id": "I40538616458",
+      "kind": "INDI",
+      "before": "fbbce37040438e37f326558264661b3c8684feb1aae28969be3dc2100333a3bc",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 FAMS @F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER@",
+        "1 DEAT Y\n2 DATE BEF 1749\n2 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1700@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+      ]
+    },
+    {
+      "id": "I40538616407",
+      "kind": "INDI",
+      "before": "b4037e3d074f8169702fce6022a22a6cd04ed0775a2f468d6f53fa45e90a5209",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+      ]
+    },
+    {
+      "id": "I40538616525",
+      "kind": "INDI",
+      "before": "0f8ea5422b143382ce2434146d1142984a4d6763748f16859097869adc865d8b",
+      "drop": [
+        "1 NAME Jean Baptiste /Poirier/",
+        "1 NAME Jean-Baptiste /Poirier/",
+        "1 BIRT",
+        "1 DEAT Y",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT Y\n2 DATE 07 JUL 1744\n2 PLAC Amherst, (Beaubassin) Nova Scotia, Canada",
+        "1 DEAT Y\n2 DATE 7 Jul 1744\n2 PLAC Beaubassin, Acadia, Nova Scotia, Canada\n2 SOUR @S_LAA_BEAUBASSIN_PIERRE_POIRIER_1744_BURIAL@",
+        "1 BIRT\n2 DATE ABT 1680\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1700@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1700@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_CORMIER_JEAN_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Cormier/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER@",
+        "1 DEAT Y\n2 DATE BEF 1749\n2 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+      ]
+    },
+    {
+      "id": "I_LAA_CECILE_POIRIER_OLIVIER_LANDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Poirier/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER@",
+        "1 FAMS @F_LAA_OLIVIER_LANDRY_CECILE_POIRIER@",
+        "1 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLIVIER_LANDRY_CECILE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Landry/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_OLIVIER_LANDRY_CECILE_POIRIER@",
+        "1 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1122,6 +1202,30 @@
         "1 WIFE @I350134541695@",
         "1 CHIL @I352460269940@",
         "1 SOUR @S_LAA_QUEBEC_ARBOUR_COUTANCINEAU_1671@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616458@",
+        "1 WIFE @I_LAA_MARIE_CORMIER_JEAN_POIRIER@",
+        "1 CHIL @I_LAA_CECILE_POIRIER_OLIVIER_LANDRY@",
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@",
+        "1 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@"
+      ]
+    },
+    {
+      "id": "F_LAA_OLIVIER_LANDRY_CECILE_POIRIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_OLIVIER_LANDRY_CECILE_POIRIER@",
+        "1 WIFE @I_LAA_CECILE_POIRIER_OLIVIER_LANDRY@",
+        "1 MARR\n2 DATE 1748\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748@"
       ]
     },
     {
@@ -1557,6 +1661,46 @@
       "add": [
         "1 TITL Fichier Origine, Julien Coutancineau, fiche 21005",
         "1 WWW https://www.fichierorigine.com/fr/repertoire/coutancineau/-coustantineau/-constantineau"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_LANDRY_POIRIER_MARRIAGE_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: Olivier Landry and Cécile Poirier marriage, 1748",
+        "1 WWW https://www.archinoe.fr/v2/ad17/visualiseur/ir_ead_visu_lien.html?ir=23107&id=528167231&vue=358"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_CENSUS_POIRIER_1700",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin census of 1700: Michel Poirier household",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/170"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin census of 1714: Pierre and Jean-Baptiste Poirier households",
+        "1 WWW https://data2.archives.ca/e/e081/e002014497.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_PIERRE_POIRIER_1744_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: burial of Pierre Poirier, 1744",
+        "1 WWW https://www.archinoe.fr/v2/ad17/visualiseur/ir_ead_visu_lien.html?ir=23107&id=528167231&vue=262"
       ]
     },
     {

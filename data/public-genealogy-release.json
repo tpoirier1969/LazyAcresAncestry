@@ -1071,6 +1071,32 @@
       ]
     },
     {
+      "id": "I40538615240",
+      "kind": "INDI",
+      "before": "48e008264656f88523e5aff576a13a745b9cc7001c59481832fd02751f83d524",
+      "drop": [
+        "1 FAMC @F640@"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_VINCENT_CHAUMORET@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_VINCENT_CHAUMORET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vincent /Chaumoret/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1627\n2 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@",
+        "1 FAMS @F_LAA_VINCENT_CHAUMORET@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1511,6 +1537,37 @@
       "add": []
     },
     {
+      "id": "F640",
+      "kind": "FAM",
+      "before": "26de497a15f4cfa3ecf776a6117b8cc99a7b3658706f72e218765dc3050a4ff3",
+      "drop": [
+        "1 CHIL @I40538615240@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F2414",
+      "kind": "FAM",
+      "before": "77e27a32233e82f3a1cf62b12b71a1121ca82e31879d3bb3780f6899f6e0b3f8",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE BEF 1627\n2 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
+      "id": "F_LAA_VINCENT_CHAUMORET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VINCENT_CHAUMORET@",
+        "1 CHIL @I40538615240@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007@"
+      ]
+    },
+    {
       "id": "I40538615917",
       "kind": "INDI",
       "before": "6afe592efa67467a11d3ef7941ba2a7645f330b685506f16cef8992823205e6a",
@@ -1544,6 +1601,15 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_TANGUAY_LACHENAIE_LECLERC_1783@"
+      ]
+    },
+    {
+      "id": "I40538615222",
+      "kind": "INDI",
+      "before": "092ca184de47ad1e1514fb4519b805d2f5db515a718b366c7898a767e7d88dd4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
     },
     {
@@ -2079,6 +2145,26 @@
       "add": [
         "1 TITL Haute-Marne parish burial register",
         "1 WWW https://recherche.archives.haute-marne.fr/viewer/series/E/1E/AD52_1E0044_001_01/?img=AD52_1E0044_001_01_0003.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, corrections to the Acadian families dictionary, p. 338 (September 2003)",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=40"
+      ]
+    },
+    {
+      "id": "S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, corrections to the Acadian families dictionary, p. 338 (August 2007)",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=41"
       ]
     },
     {

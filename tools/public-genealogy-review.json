@@ -684,6 +684,24 @@
       "take": [
         "SOUR @S_LAA_DCB_MOTIN_LA_TOUR_MARIE@"
       ]
+    },
+    {
+      "id": "I350057071751",
+      "drop": [
+        "FAMC @F894@"
+      ],
+      "take": [
+        "SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+      ]
+    },
+    {
+      "id": "I350057071750",
+      "drop": [
+        "FAMC @F894@"
+      ],
+      "take": [
+        "SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+      ]
     }
   ],
   "families": [
@@ -980,6 +998,13 @@
       "drop": [
         "CHIL @I350039315998@"
       ]
+    },
+    {
+      "id": "F894",
+      "drop": [
+        "CHIL @I350057071751@",
+        "CHIL @I350057071750@"
+      ]
     }
   ],
   "retire": [
@@ -1149,6 +1174,16 @@
       "id": "I350039315998",
       "sourceId": "S_LAA_DCB_MOTIN_LA_TOUR_MARIE",
       "url": "https://www.biographi.ca/en/bio/motin_jeanne_1E.html?revision_id=301"
+    },
+    {
+      "id": "I350057071751",
+      "sourceId": "S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf#page=24"
+    },
+    {
+      "id": "I350057071750",
+      "sourceId": "S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf#page=24"
     }
   ],
   "historicalAliasEvidence": [

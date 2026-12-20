@@ -1132,6 +1132,28 @@
       ]
     },
     {
+      "id": "I350057071751",
+      "kind": "INDI",
+      "before": "ee8c28a53da0da935f232912c3c37565f26b7a9640c9363f418dc7325a4322dd",
+      "drop": [
+        "1 FAMC @F894@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+      ]
+    },
+    {
+      "id": "I350057071750",
+      "kind": "INDI",
+      "before": "2b33dd7230a00e8f6524fabe98d787c946ead643eda8095b6787f74df9ff3eff",
+      "drop": [
+        "1 FAMC @F894@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1621,6 +1643,16 @@
       "before": "2d139107f1b3877974901fd361e4912af9d0ad91c0b83ddcdf02454123b6ccff",
       "drop": [
         "1 CHIL @I350039315998@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F894",
+      "kind": "FAM",
+      "before": "fa6ea1c9d54f938e34a0a765e638d1a87a91a4127e38a341a9ab1abc5f4158b7",
+      "drop": [
+        "1 CHIL @I350057071751@",
+        "1 CHIL @I350057071750@"
       ],
       "add": []
     },
@@ -2232,6 +2264,16 @@
       "add": [
         "1 TITL George MacBeath, Jeanne Motin, Dictionary of Canadian Biography",
         "1 WWW https://www.biographi.ca/en/bio/motin_jeanne_1E.html?revision_id=301"
+      ]
+    },
+    {
+      "id": "S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joan Bourque Campbell, The Seigneurs of Acadie: History and Genealogy, Les Cahiers de la Societe historique acadienne 26 (1995), page 155",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf#page=24"
       ]
     },
     {

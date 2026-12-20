@@ -277,6 +277,66 @@
       "take": [
         "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
       ]
+    },
+    {
+      "id": "I40538616784",
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMC @F2593@",
+        "FAMS @F374@"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "FAMC @F_LAA_SIKIO_TYRJA14_JOHAN_MARIA@",
+        "SOUR @S_LAA_PARIKKALA_COMMUNION_1856_1864_1599@"
+      ]
+    },
+    {
+      "id": "I79013118977",
+      "drop": [
+        "FAMS @F2593@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOHAN_JOHANSSON_SIKIO_1811"
+    },
+    {
+      "id": "I_LAA_MARIA_CHRISTIERNSDOTTER_SIKIO_1810"
+    },
+    {
+      "id": "I_LAA_ANNA_SIKIO_KAPANEN_C1831"
+    },
+    {
+      "id": "I79013118978",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352122694009",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I352122694008",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "BAPM"
+      ]
     }
   ],
   "families": [
@@ -440,6 +500,19 @@
         "CHIL @I48574027859@",
         "SOUR"
       ]
+    },
+    {
+      "id": "F_LAA_SIKIO_TYRJA14_JOHAN_MARIA"
+    },
+    {
+      "id": "F374",
+      "drop": [
+        "WIFE"
+      ],
+      "take": [
+        "WIFE",
+        "SOUR"
+      ]
     }
   ],
   "retire": [
@@ -456,7 +529,8 @@
     "I48571011645",
     "I48571016605",
     "I48574027863",
-    "I48574027864"
+    "I48574027864",
+    "F2593"
   ],
   "retainAliasNames": [
     "I40539090803",

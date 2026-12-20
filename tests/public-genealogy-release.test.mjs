@@ -83,6 +83,12 @@ assert.deepEqual(after.families.get('F_LAA_SIKIO_TYRJA14_JOHAN_MARIA').children,
 assert(after.individuals.get('I40538616784').rawLines.includes('2 DATE 30 DEC 1839'));
 assert(after.individuals.get('I_LAA_ANNA_SIKIO_KAPANEN_C1831').rawLines.includes('2 DATE 22 AUG 1907'));
 assert(!after.individuals.get('I40538616784').rawLines.includes('2 DATE 22 AUG 1907'));
+assert(!after.individuals.has('I352119181191'));
+assert.deepEqual(after.families.get('F1892').children,before.families.get('F1892').children.filter(i=>i!=='I352119181191'));
+assert.equal(after.families.get('F_LAA_STIERNFELT_BJORNRAM_1595').children.length,5);
+assert.equal(after.families.get('F2368').children.length,2);
+assert.equal(after.families.get('F_LAA_STIERNFELT_BJORNRAM_1595').husb,after.families.get('F2368').husb);
+assert(!after.individuals.has('I350119607789'));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);

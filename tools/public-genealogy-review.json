@@ -337,6 +337,78 @@
         "BIRT",
         "BAPM"
       ]
+    },
+    {
+      "id": "I350119607781",
+      "drop": [
+        "FAMC @F2368@",
+        "BIRT"
+      ],
+      "take": [
+        "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "NAME",
+        "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "BIRT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350119607791",
+      "drop": [
+        "FAMC @F2368@"
+      ],
+      "take": [
+        "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "NAME",
+        "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350119607985",
+      "drop": [
+        "FAMC @F2368@"
+      ],
+      "take": [
+        "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "NAME",
+        "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350119607986",
+      "drop": [
+        "FAMC @F2368@"
+      ],
+      "take": [
+        "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "NAME",
+        "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350119607784",
+      "drop": [
+        "FAMC @F2368@"
+      ],
+      "take": [
+        "FAMC @F_LAA_STIERNFELT_BJORNRAM_1595@",
+        "NAME",
+        "SOUR @S_LAA_ELGENSTIERNA_STIERNFELT_171@",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "I350117771271",
+      "take": [
+        "FAMS @F_LAA_STIERNFELT_BJORNRAM_1595@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNA_ANDERSDOTTER_BJORNRAM_1603"
     }
   ],
   "families": [
@@ -513,6 +585,33 @@
         "WIFE",
         "SOUR"
       ]
+    },
+    {
+      "id": "F1892",
+      "drop": [
+        "CHIL @I352119181191@"
+      ]
+    },
+    {
+      "id": "F2368",
+      "drop": [
+        "CHIL @I350119607781@",
+        "CHIL @I350119607791@",
+        "CHIL @I350119607985@",
+        "CHIL @I350119607986@",
+        "CHIL @I350119607784@",
+        "CHIL @I350119607789@",
+        "CHIL @I350119607787@",
+        "CHIL @I350119607984@",
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+      ]
+    },
+    {
+      "id": "F_LAA_STIERNFELT_BJORNRAM_1595"
     }
   ],
   "retire": [
@@ -530,7 +629,11 @@
     "I48571016605",
     "I48574027863",
     "I48574027864",
-    "F2593"
+    "F2593",
+    "I352119181191",
+    "I350119607789",
+    "I350119607787",
+    "I350119607984"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -538,7 +641,9 @@
     "I48571011643",
     "I48571011645",
     "I48571016605",
-    "I48574027863"
+    "I48574027863",
+    "I350119607787",
+    "I350119607984"
   ],
   "retainAliasRecords": [
     {

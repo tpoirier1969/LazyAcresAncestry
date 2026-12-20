@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildReviewedFamilyRelease, extractGedcomAuthoringViews } from '../tools/gedcom-authoring.mjs';
-import { auditGedcomRelease } from '../tools/gedcom-release-audit.mjs';
+import { auditGedcomRelease, auditGedcomReleaseDependencies } from '../tools/gedcom-release-audit.mjs';
 import { buildHistoricalFamily } from '../src/historical-family.js';
 import { mergePrivateFamily } from '../src/private-family.js';
 
@@ -51,3 +51,27 @@ assert.equal(mismatch.missingRelationships.length,1);
 assert.equal(mismatch.unexpectedRelationships.length,1);
 assert.ok(auditGedcomRelease(views,runtime,{...options,publicRuntime:runtime}).exposedProtectedGraph.length >= 3);
 assert.deepEqual(auditGedcomRelease(views,publicRuntime,{withheldIds:['I4','I_LAA_PRIVATE_5']}).invalidDispositions,['I_LAA_PRIVATE_5']);
+
+const cite = {kind:'Birth',title:'Parish register',url:'https://example.org/records/3',detail:'image 12'};
+const oldDependencies = {people:[
+  {id:'I1',photo:'portraits/one.png',rawGedcom:{saved_records:[cite,cite]}},
+  {id:'I2',historicalPortrait:{url:'https://example.org/portraits/2',focalCrop:[.1,.2,.3,.4]}},
+  {id:'I3',photo:'portraits/three.png'},
+  {id:'I90',photo:'portraits/one.png'},
+  {id:'I4'},
+]};
+const nextDependencies = {people:[
+  {id:'I1',photo:'portraits/one.png',rawGedcom:{saved_records:[{...cite,detail:undefined}]}},
+  {id:'I2',historicalPortrait:{url:'https://example.org/portraits/2'}},
+],aliases:[['I90','I1']]};
+const deps = auditGedcomReleaseDependencies(oldDependencies,nextDependencies);
+assert.deepEqual(deps.absentPeopleWithDependencies,['I3']);
+assert.deepEqual(deps.missingPortraits,[]);
+assert.deepEqual(deps.missingPortraitCrops,['I2']);
+assert.equal(deps.missingRecordDetails.length,1);
+assert.deepEqual(deps.missingRecordLinks,[]);
+const changedDependencies = {people:[{id:'I1'}],aliases:[['I90','I1']]};
+const missing = auditGedcomReleaseDependencies(oldDependencies,changedDependencies);
+assert.deepEqual(missing.missingPortraits,[['I1','portraits/one.png'],['I90','portraits/one.png']]);
+assert.equal(missing.missingRecordLinks.length,1);
+assert.ok(Object.values(auditGedcomReleaseDependencies(oldDependencies,oldDependencies)).every(rows=>!rows.length));

@@ -69,3 +69,64 @@ export function auditGedcomRelease(views, runtime, {withheldIds = [], reviewedAn
   // Redact this list before sharing any release or diagnosis publicly.
   return result;
 }
+
+// The previous and candidate projections must represent the same audience
+// (anonymous or approved). Run separately for each. A dropped profile with
+// dependencies still gets reported, even if omission was approved for the
+// graph. Review the result locally; this is not authorization to publish.
+export function auditGedcomReleaseDependencies(previous, candidate) {
+  const result = {
+    absentPeopleWithDependencies: [],
+    missingPortraits: [],
+    missingPortraitCrops: [],
+    missingRecordLinks: [],
+    missingRecordDetails: [],
+  };
+  const byId = new Map(candidate.people.map(person => [person.id, person]));
+  const aliases = new Map(candidate.aliases || []);
+  const portraits = p => new Set([p?.photo, p?.historicalPortrait?.url].filter(
+    value => typeof value === 'string' && value.trim()
+  ));
+  const records = p => (p?.rawGedcom?.saved_records || []).filter(
+    record => typeof record?.url === 'string' && record.url.trim()
+  );
+  const key = record => JSON.stringify([record.kind || '', record.title || '', record.url]);
+  const detail = record => typeof record.detail === 'string' && record.detail.trim() ? record.detail : '';
+  for (const old of previous.people) {
+    const now = byId.get(old.id) || byId.get(aliases.get(old.id));
+    const oldPortraits = portraits(old), oldRecords = records(old);
+    if (!oldPortraits.size && !oldRecords.length) continue;
+    if (!now) {
+      result.absentPeopleWithDependencies.push(old.id);
+      continue;
+    }
+    const newPortraits = portraits(now);
+    for (const url of oldPortraits) if (!newPortraits.has(url)) {
+      result.missingPortraits.push([old.id,url]);
+    }
+    const oldCrop = old.historicalPortrait?.focalCrop;
+    if (oldCrop && old.historicalPortrait.url === now.historicalPortrait?.url &&
+        JSON.stringify(oldCrop) !== JSON.stringify(now.historicalPortrait.focalCrop)) {
+      result.missingPortraitCrops.push(old.id);
+    }
+    const newRecords = new Map();
+    for (const record of records(now)) {
+      const id = key(record);
+      if (!newRecords.has(id)) newRecords.set(id,new Set());
+      newRecords.get(id).add(detail(record));
+    }
+    const noticed = new Set();
+    for (const record of oldRecords) {
+      const id = key(record), note = detail(record);
+      const details = newRecords.get(id);
+      const loss = !details ? 'missingRecordLinks' : note && !details.has(note) ? 'missingRecordDetails' : null;
+      if (!loss) continue;
+      const entry = loss === 'missingRecordLinks' ? [old.id,id] : [old.id,id,note];
+      const unique = JSON.stringify(entry);
+      if (noticed.has(unique)) continue;
+      noticed.add(unique);
+      result[loss].push(entry);
+    }
+  }
+  return result;
+}

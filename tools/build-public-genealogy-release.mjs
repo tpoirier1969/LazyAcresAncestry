@@ -3,7 +3,7 @@
 // writes a raw GEDCOM, master path, protected note, source APID or raw record.
 import {readFileSync,writeFileSync,readdirSync} from 'node:fs';
 import {reconcileGedcom} from '../src/gedcom-reconciliation.js';
-import {parseGedcomFamilies,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
+import {parseGedcomFamilies,savedRecordsForIndividual,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
 import {applyPublicGenealogyRelease,gedcomGroups,gedcomBlocks,gedcomHeader,gedcomBlockDigest} from '../src/public-genealogy-release.js';
 import {extractGedcomAuthoringViews} from './gedcom-authoring.mjs';
 
@@ -66,6 +66,27 @@ for(const id of manifest.retainAliasNames??[]){
   const names=gedcomGroups(legacy.get(id)).slice(1).filter(g=>/^1 NAME /.test(g));
   const kept=new Set(gedcomGroups(legacy.get(keep)??master.get(keep)).slice(1).filter(g=>/^1 NAME /.test(g)).map(tag));
   target.add=[...new Set([...target.add,...names.filter(g=>!kept.has(tag(g))).map(g=>g.split('\n').filter((line,i)=>!i||/^2 (GIVN|SURN) .+$/.test(line)).join('\n'))])];
+}
+// Transfer an explicitly reviewed, previously public citation URL to the
+// keeper of a confirmed alias, without copying claims or private note text.
+const aliasRecords=manifest.retainAliasRecords??[];
+if(aliasRecords.length){
+  const parsedLegacy=parseGedcomFamilies(baseline), selected=new Set();
+  for(const {id,url} of aliasRecords){
+    const keep=aliases.find(([from])=>from===id)?.[1];
+    const target=entries.find(e=>e.kind==='INDI'&&!e.retire&&e.id===keep);
+    if(!target||selected.has(id))throw Error('Invalid reviewed alias citation');
+    const result=savedRecordsForIndividual(parsedLegacy.individuals.get(id),parsedLegacy.sources)
+      .find(r=>r.kind==='source'&&r.url===url);
+    if(!result)throw Error('Reviewed citation not in public baseline');
+    const locator=new URL(url);
+    if(locator.protocol!=='https:'||locator.username||locator.password)throw Error('Unsupported legacy locator');
+    const sourceId='S_LAA_PRIOR_PUBLIC_CITATION_'+id;
+    if(legacy.has(sourceId)||master.has(sourceId)||entries.some(e=>e.id===sourceId))throw Error('Duplicate release citation');
+    selected.add(id);
+    entries.push({id:sourceId,kind:'SOUR',before:null,drop:[],add:['1 TITL '+result.title,'1 WWW '+url]});
+    target.add.push('1 SOUR @'+sourceId+'@');
+  }
 }
 const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{})};
 const parsed=parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,release));

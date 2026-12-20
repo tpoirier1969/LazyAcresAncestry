@@ -190,6 +190,7 @@ export async function loadFamily() {
     const aliases = new Map(approvedMerges.map(({remove,keep})=>[remove,keep]));
     for (const [from,to] of publicRelease.aliases) aliases.set(from,to);
     family.aliases=[...aliases];
+    family.reviewedPublicAliasIds=publicRelease.aliases.map(([from])=>from);
   }
   if (!family.people.length || family.metadata?.expectedPeople !== family.people.length) {
     throw new Error(`GEDCOM produced an invalid population (${family.people.length} people)`);

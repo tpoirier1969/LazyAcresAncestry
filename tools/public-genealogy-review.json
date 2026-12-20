@@ -174,6 +174,109 @@
       "take": [
         "SOUR @S_LAA_MONTREAL_LAPORTE_DUCHESNE_MARRIAGE_1657@"
       ]
+    },
+    {
+      "id": "I350134545285",
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "FAMC @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@"
+      ]
+    },
+    {
+      "id": "I48571016610",
+      "take": [
+        "FAMS @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_LEFRANC_C1613"
+    },
+    {
+      "id": "I48570997602",
+      "drop": [
+        "NAME",
+        "SEX",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "NAME",
+        "SEX",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I48571011639",
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "NAME",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48570997608",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I48573932791",
+      "drop": [
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
+      ]
+    },
+    {
+      "id": "I48574027859",
+      "drop": [
+        "FAMC @F1329@",
+        "DEAT"
+      ],
+      "take": [
+        "FAMC @F2890@",
+        "SOUR @S_LAA_ANNAPOLIS_FRANCOIS_GIROUARD_MARRIAGE_1708@"
+      ]
+    },
+    {
+      "id": "I48574027858",
+      "take": [
+        "FAMS @F2890@",
+        "SOUR @S_LAA_ANNAPOLIS_JACOB_GIROUARD_BURIAL_1703@",
+        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
+      ]
+    },
+    {
+      "id": "I350039315675",
+      "take": [
+        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
+      ]
+    },
+    {
+      "id": "I352459954958",
+      "take": [
+        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
+      ]
     }
   ],
   "families": [
@@ -299,14 +402,78 @@
       "drop": [
         "CHIL @I40538615349@"
       ]
+    },
+    {
+      "id": "F1864",
+      "drop": [
+        "CHIL @I48570997600@",
+        "CHIL @I48570997606@",
+        "CHIL @I48570997612@",
+        "CHIL @I48570997614@",
+        "CHIL @I48570997616@",
+        "CHIL @I48570997610@",
+        "CHIL @I48571011643@",
+        "CHIL @I48571011645@"
+      ]
+    },
+    {
+      "id": "F1260",
+      "drop": [
+        "CHIL @I48571016605@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC"
+    },
+    {
+      "id": "F1329",
+      "drop": [
+        "CHIL @I48574027863@",
+        "CHIL @I48574027864@",
+        "CHIL @I48574027859@"
+      ]
+    },
+    {
+      "id": "F2890",
+      "take": [
+        "HUSB",
+        "CHIL @I48574027859@",
+        "SOUR"
+      ]
     }
   ],
   "retire": [
     "I40539090801",
     "I40539090802",
-    "I40539090803"
+    "I40539090803",
+    "I48570997600",
+    "I48570997606",
+    "I48570997612",
+    "I48570997614",
+    "I48570997616",
+    "I48570997610",
+    "I48571011643",
+    "I48571011645",
+    "I48571016605",
+    "I48574027863",
+    "I48574027864"
   ],
   "retainAliasNames": [
-    "I40539090803"
+    "I40539090803",
+    "I48570997610",
+    "I48571011643",
+    "I48571011645",
+    "I48571016605",
+    "I48574027863"
+  ],
+  "retainAliasRecords": [
+    {
+      "id": "I48571011643",
+      "url": "https://www.ancestry.com/discoveryui-content/view/3021622:60527"
+    },
+    {
+      "id": "I48571011645",
+      "url": "https://www.ancestry.com/discoveryui-content/view/3158704:60527"
+    }
   ]
 }

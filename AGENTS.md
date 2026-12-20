@@ -13,6 +13,8 @@
 
 ## Genealogy source-of-truth cutover
 
+- **v0.4.605 Hébert and Girouard:** Publishes the sourced corrections from the single editable master, preserving existing families and descendants, retaining public source links and redirecting five confirmed duplicate profiles. Removes six narrowly reviewed unsupported profiles; those have no linked images, clickable sources or other audited dependencies. The version bump is for alias routing: an established, centuries-old public birth can still resolve through a saved link without inventing a death date or opening private profiles. Revert the release if needed; archived genealogy and application access controls are unchanged.
+
 - **v0.4.604 Laporte/Duchesne release:** A versioned, checksum-checked retirement feed reconciles three reviewed Laporte profiles without altering the archived file or the other eleven children. The verified duplicate links to Jacques’s established ID; two unsupported profiles are removed without inventing another relationship. François Duchesne is no longer a child in the family that married in 1791. Catherine’s incorrect 1700 death is removed and her 1701 source retained. To reverse, revert this release, not the private master. The previous loader rejects the new feed schema rather than displaying a partly applied batch.
 
 - **Dec. 20 parish dates release:** Projects the recorded baptism of René Meunier II and sourced marriage of his parents, Katrina Pajari’s sourced birth alongside her baptism, and the named daughter Marie Poirier with her original birth and baptism source. No death was inferred for Marie and no existing descendants were moved. Preserve the exact historical evidence and verify the derived feed after deployment.

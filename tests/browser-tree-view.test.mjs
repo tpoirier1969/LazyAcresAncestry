@@ -117,3 +117,16 @@ store.save({...fixture,familyChoices:[['PRIVATE_PERSON',[],true]]});
 assert.equal(data.get(key),familyBytes);
 const shrunk=browserTreeViewStore(host,people,new Set()).load();
 assert.deepEqual(shrunk.familyChoices,[['mother',[],false]]);
+
+const dating = [
+  {id:'I90',living:true,birth:{date:'ABT 1665'}},
+  {id:'I91',living:true,birth:{date:'AFT 1665'}},
+  {id:'I92',living:true,birth:{date:'1940'}},
+  {id:'I93',living:true,privateRelative:true,birth:{date:'1665'}},
+];
+const datingAliases=dating.map(({id}, i)=>({remove:'I800'+i,keep:id,historicalBirth:true}));
+const eligibleBoth=new Set(dating.map(p=>p.id));
+assert.equal(resolveTreePersonLink('I8000',dating,eligibleBoth,datingAliases)?.id,'I90');
+for(const i of [1,2,3])assert.equal(resolveTreePersonLink('I800'+i,dating,eligibleBoth,datingAliases),null);
+assert.equal(resolveTreePersonLink('I8000',dating,new Set(),datingAliases),null);
+assert.equal(resolveTreePersonLink('I8000',dating,eligibleBoth,[{remove:'I8000',keep:'I90'}]),null);

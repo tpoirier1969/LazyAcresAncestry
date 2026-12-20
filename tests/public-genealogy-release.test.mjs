@@ -52,7 +52,7 @@ for(const family of ['F2194','F199']){
   assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children);
 }
 assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD_1748'));
-assert.deepEqual(patch.aliases,[['I40539090803','I40538615919']]);
+assert(patch.aliases.some(([from,to])=>from==='I40539090803'&&to==='I40538615919'));
 const retiredIds=['I40539090801','I40539090802','I40539090803'];
 for(const id of retiredIds) assert(!after.individuals.has(id));
 assert.deepEqual(after.families.get('F44').children,before.families.get('F44').children.filter(id=>!retiredIds.includes(id)));
@@ -63,6 +63,18 @@ for (const aliases of [
   [['I40539090801','I_LAA_PRIVATE_INVALID']],
   [['I40538615919','I40539090806']]
 ]) await assert.rejects(applyPublicGenealogyRelease(raw,{...patch,aliases}),/Invalid or stale/);
+const newCatherineParents=after.families.get('F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC');
+assert.equal(newCatherineParents.husb,'I48571016610');
+assert.equal(newCatherineParents.wife,'I_LAA_GENEVIEVE_LEFRANC_C1613');
+assert.deepEqual(newCatherineParents.children,['I350134545285']);
+assert.deepEqual(after.families.get('F1499'),before.families.get('F1499'));
+assert.equal(after.individuals.get('I48570997602').sex,'F');
+assert(!after.individuals.get('I48571011639').rawLines.some(l=>l.startsWith('1 DEAT')));
+assert.equal(after.families.get('F2890').husb,'I48574027858');
+assert.deepEqual(after.families.get('F2890').children,[...before.families.get('F2890').children,'I48574027859']);
+assert.equal(after.families.get('F2890').wife,before.families.get('F2890').wife);
+assert(after.individuals.get('I48573932791').rawLines.includes('2 DATE BEF 1694'));
+for(const id of ['I48574027863','I48574027864','I48574027859'])assert(!after.families.get('F1329').children.includes(id));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
@@ -101,6 +113,9 @@ try {
   assert(!after.individuals.get('I_LAA_MARIE_POIRIER_BERNARD_1748').rawLines.some(line=>line.startsWith('1 DEAT')));
   assert(live.aliases.some(([a,b])=>a==='I40539090803'&&b==='I40538615919'));
   assert(!live.people.some(p=>retiredIds.includes(p.id)));
+  assert(live.aliases.some(([from,to])=>from==='I48574027863'&&to==='I48573932791'));
+  assert(live.people.find(p=>p.id==='I48573932791').rawGedcom.saved_records.some(r=>r.url.includes('heritage.canadiana.ca')));
+  assert(live.families.find(f=>f.id==='F1499').wife==='I350134545285');
   serve=broken;
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}

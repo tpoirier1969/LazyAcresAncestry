@@ -2,6 +2,13 @@ import { TREE_CAMERA_GAP } from './camera-behavior.js';
 
 export const normalizeTreePersonId = id => String(id || '').trim().replace(/^@|@$/g, '').toUpperCase();
 
+// A centuries-old birth remains historical even when no reliable death date
+// survived. This affects existing public-link routing, not access or death facts.
+function historicBirthForPublicAlias(person) {
+  const match=/^(?:(?:ABT|CAL|EST|BEF)\s+)?(?:(?:[0-3]?\d\s+)?(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+)?(\d{4})$/i.exec(person.birth?.date?.trim?.() || '');
+  const year=Number(match?.[1]);
+  return year>=1000 && year<=new Date().getUTCFullYear()-140;
+}
 export function resolveTreePersonLink(requestedId, people, publicIds, approvedMerges) {
   const requested = normalizeTreePersonId(requestedId);
   if (!requested) return null;
@@ -13,6 +20,7 @@ export function resolveTreePersonLink(requestedId, people, publicIds, approvedMe
   // merge. Never add aliases to the tree or use them to reach protected people.
   const aliases = new Map(approvedMerges.map(({ remove, keep }) =>
     [normalizeTreePersonId(remove), normalizeTreePersonId(keep)]));
+  const historicalReleaseAlias=approvedMerges.some(a=>normalizeTreePersonId(a.remove)===requested && a.historicalBirth===true);
   const seen = new Set();
   let current = requested;
   while (aliases.has(current)) {
@@ -22,7 +30,7 @@ export function resolveTreePersonLink(requestedId, people, publicIds, approvedMe
     if (!/^I(?:\d+|_LAA_(?!PRIVATE_)[A-Z0-9_]+)$/.test(current)) return null;
   }
   if (current === requested || !publicIds.has(current)) return null;
-  return people.find(person => person.id === current && !person.privateRelative && !person.living) || null;
+  return people.find(person => person.id === current && !person.privateRelative && (!person.living || historicalReleaseAlias && historicBirthForPublicAlias(person))) || null;
 }
 
 // Browser-local preference, not a data store. Only stable IDs already in the

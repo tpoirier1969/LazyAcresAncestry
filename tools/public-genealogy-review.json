@@ -1121,16 +1121,46 @@
         "FAMC @F1871@",
         "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
       ]
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCHER_1622"
+    },
+    {
+      "id": "I350134402826",
+      "drop": [
+        "FAMC @F1767@",
+        "FAMC @F1913@",
+        "FAMS @F1817@"
+      ],
+      "take": [
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
+    },
+    {
+      "id": "I352090810861",
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622@",
+        "SOUR @S_LAA_DCB_PIERRE_BOUCHER_658@"
+      ]
     }
   ],
   "families": [
     {
       "id": "F1767",
       "drop": [
-        "MARR"
+        "MARR",
+        "CHIL @I350134402826@"
       ],
       "take": [
-        "MARR"
+        "MARR",
+        "CHIL @I_LAA_PIERRE_BOUCHER_1622@"
       ]
     },
     {
@@ -1585,8 +1615,10 @@
         "CHIL @I352061115694@",
         "CHIL @I352061115685@",
         "CHIL @I352061115670@",
-        "CHIL @I352061115667@"
-      ]
+        "CHIL @I352061115667@",
+        "CHIL @I350134402826@"
+      ],
+      "take": []
     },
     {
       "id": "F1871",
@@ -1596,6 +1628,19 @@
         "CHIL @I352061115685@",
         "CHIL @I352061115670@",
         "CHIL @I352061115667@"
+      ]
+    },
+    {
+      "id": "F1817",
+      "drop": [
+        "HUSB @I350134402826@",
+        "MARR"
+      ],
+      "take": [
+        "HUSB @I_LAA_PIERRE_BOUCHER_1622@",
+        "MARR",
+        "SOUR @S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622@",
+        "SOUR @S_LAA_DCB_PIERRE_BOUCHER_658@"
       ]
     }
   ],
@@ -1995,6 +2040,31 @@
     },
     {
       "id": "I352061115667",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCHER_1622",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher/-grosbois/-boucherville"
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCHER_1622",
+      "sourceId": "S_LAA_DCB_PIERRE_BOUCHER_658",
+      "url": "https://www.biographi.ca/en/bio/658"
+    },
+    {
+      "id": "I352090810861",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher/-grosbois/-boucherville"
+    },
+    {
+      "id": "I352090810861",
+      "sourceId": "S_LAA_DCB_PIERRE_BOUCHER_658",
+      "url": "https://www.biographi.ca/en/bio/658"
+    },
+    {
+      "id": "I350134402826",
       "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
       "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
     }

@@ -1854,13 +1854,60 @@
       ]
     },
     {
+      "id": "I_LAA_PIERRE_BOUCHER_1622",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Boucher/\n2 GIVN Pierre\n2 SURN Boucher",
+        "1 SEX M",
+        "1 FAMC @F1767@",
+        "1 FAMS @F1817@",
+        "1 BAPM\n2 DATE 1 AUG 1622\n2 PLAC Notre-Dame, Mortagne-au-Perche, Orne, France",
+        "1 DEAT\n2 DATE 19 APR 1717\n2 PLAC Boucherville, Québec, Canada",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622@",
+        "1 SOUR @S_LAA_DCB_PIERRE_BOUCHER_658@"
+      ]
+    },
+    {
+      "id": "I350134402826",
+      "kind": "INDI",
+      "before": "dbc7db09b2e760a3fa84a4f34242cd504cd5fd457f10ee8a3c622769f3d14168",
+      "drop": [
+        "1 FAMC @F1767@",
+        "1 FAMC @F1913@",
+        "1 FAMS @F1817@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
+    },
+    {
+      "id": "I352090810861",
+      "kind": "INDI",
+      "before": "0da1e6794994439b00964e0377815b579b5ea5c107300f1aba7926096fef6f1c",
+      "drop": [
+        "1 NAME Marie (Mary) Madeleine /Ouebadinoukowe dit Crevier/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marie-Madeleine /Ouébadinourkoué/\n2 GIVN Marie-Madeleine\n2 SURN Ouébadinourkoué",
+        "1 DEAT Y\n2 DATE BEF 9 JUL 1652",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622@",
+        "1 SOUR @S_LAA_DCB_PIERRE_BOUCHER_658@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
       "drop": [
+        "1 CHIL @I350134402826@",
         "1 MARR"
       ],
       "add": [
+        "1 CHIL @I_LAA_PIERRE_BOUCHER_1622@",
         "1 MARR\n2 DATE 12 DEC 1619\n2 PLAC Notre-Dame, Mamers, Sarthe, France\n2 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
       ]
     },
@@ -2616,6 +2663,7 @@
       "drop": [
         "1 CHIL @I352061115694@",
         "1 CHIL @I352061115685@",
+        "1 CHIL @I350134402826@",
         "1 CHIL @I352061115670@",
         "1 CHIL @I352061115667@",
         "1 CHIL @I352061115679@"
@@ -2633,6 +2681,21 @@
         "1 CHIL @I352061115685@",
         "1 CHIL @I352061115670@",
         "1 CHIL @I352061115667@"
+      ]
+    },
+    {
+      "id": "F1817",
+      "kind": "FAM",
+      "before": "b5126864886923867d00ade28a93cc27e9dd05e945d911069ddcc19e01da206f",
+      "drop": [
+        "1 HUSB @I350134402826@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_BOUCHER_1622@",
+        "1 MARR\n2 DATE 1649",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622@",
+        "1 SOUR @S_LAA_DCB_PIERRE_BOUCHER_658@"
       ]
     },
     {
@@ -3639,6 +3702,26 @@
       "add": [
         "1 TITL Marin Boucher and Julienne Baril family study; Jehan’s 1617 burial",
         "1 WWW https://dubuc-landry.ca/autres/Boucher-Marin-Julienne-Baril.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, Pierre Boucher, dossier 240480",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/boucher/-grosbois/-boucherville"
+      ]
+    },
+    {
+      "id": "S_LAA_DCB_PIERRE_BOUCHER_658",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Pierre Boucher",
+        "1 WWW https://www.biographi.ca/en/bio/658"
       ]
     },
     {

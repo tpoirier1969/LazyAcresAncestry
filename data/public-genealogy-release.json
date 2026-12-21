@@ -1283,6 +1283,21 @@
       ]
     },
     {
+      "id": "I_LAA_MARIE_DE_MENOU_1639",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de Menou/",
+        "1 SEX F",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE 21 SEP 1639\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@",
+        "1 BAPM\n2 DATE 21 SEP 1639\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@",
+        "1 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@",
+        "1 SOUR @S_LAA_ANOM_MENOU_LA_TOUR_HEIRS@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1847,6 +1862,18 @@
       "add": [
         "1 CHIL @I_LAA_MARIE_DUGAS_LEBLANC_1686@",
         "1 SOUR @S_LAA_RGP_MARIE_DUGAS_1734@"
+      ]
+    },
+    {
+      "id": "F895",
+      "kind": "FAM",
+      "before": "5968e885d8c7eb9e5a4d39701d12dde514c2929d82282ceb512d42fbaa6e2404",
+      "drop": [
+        "1 CHIL @I350058506038@"
+      ],
+      "add": [
+        "1 CHIL @I_LAA_MARIE_DE_MENOU_1639@",
+        "1 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@"
       ]
     },
     {
@@ -2550,6 +2577,26 @@
       ]
     },
     {
+      "id": "S_LAA_MASSIGNON_MENOU_BAPT_1639",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Geneviève Massignon, La seigneurie de Charles de Menou d’Aulnay, RHAF 16(4), pp 483–484, reproduced 1639 baptism extract",
+        "1 WWW https://www.erudit.org/en/journals/haf/1963-v16-n4-haf2041/302226ar.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_ANOM_MENOU_LA_TOUR_HEIRS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archives de la Nouvelle-France, COL C11D 1 fols 55–60v: La Tour heirs and Dame Marie de Menou d’Aulnay",
+        "1 WWW https://nouvelle-france.org/fra/item/details?id=7075"
+      ]
+    },
+    {
       "id": "S_LAA_KITEE_LONG_KROOK_MARRIAGE_1725",
       "kind": "SOUR",
       "before": null,
@@ -2805,6 +2852,14 @@
       "id": "I350036588906",
       "kind": "INDI",
       "before": "88a02e41c8ea90420c87e53774b91b6059e080af06c5f736f57fac8eac68faa4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350058506038",
+      "kind": "INDI",
+      "before": "469b39a8cce874c413c05deca52bb5243985789a3c74f5ddc1e17976846cce0e",
       "drop": [],
       "add": [],
       "retire": true

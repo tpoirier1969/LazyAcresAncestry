@@ -1364,6 +1364,7 @@
       "kind": "INDI",
       "before": "2bb0e10e974082a2afe4e7cbf081ac5d8ecdcf34092e9a26bb69ddb61ba258f9",
       "drop": [
+        "1 FAMS @F1622@",
         "1 FAMS @F1621@"
       ],
       "add": []
@@ -1381,6 +1382,59 @@
         "1 DEAT\n2 DATE 1894\n2 PLAC Vaudreuil, Québec, Canada",
         "1 SOUR @S_LAA_CERRE_POIRIER_VAUDREUIL_INDEX@",
         "1 SOUR @S_LAA_CERRE_POIRIER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I350129617780",
+      "kind": "INDI",
+      "before": "cf3380592018bd0a6a20cc7f82b67b64c4192cfdfedd37fb278c7590a5f569a4",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_CHARTRAND_POIRIER_1845@",
+        "1 FAMC @F_LAA_CHARTRAND_PETIT@",
+        "1 BAPM\n2 DATE 3 NOV 1823\n2 PLAC La Visitation, Sault-au-Récollet, Québec\n2 SOUR @S_LAA_CHARTRAND_BAP_1823@",
+        "1 SOUR @S_LAA_CHARTRAND_BAP_1823@",
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPHTE_POIRIER_BRIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephte /Poirier/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_CHARTRAND_POIRIER_1845@",
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@",
+        "1 SOUR @S_LAA_BRUNET_POIRIER_1834@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTOINE_CHARTRAND_PETIT_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Chartrand/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_CHARTRAND_PETIT@",
+        "1 SOUR @S_LAA_CHARTRAND_BAP_1823@",
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@",
+        "1 DEAT\n2 DATE BEF 30 SEP 1845"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPHTE_PETIT_CHARTRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephte /Petit/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_CHARTRAND_PETIT@",
+        "1 SOUR @S_LAA_CHARTRAND_BAP_1823@",
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@"
       ]
     },
     {
@@ -1998,6 +2052,42 @@
         "1 WIFE @I_LAA_JOSEPHTE_POIRIER_HUNAULT_1820@",
         "1 SOUR @S_LAA_CERRE_POIRIER_VAUDREUIL_INDEX@",
         "1 SOUR @S_LAA_CERRE_POIRIER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F1622",
+      "kind": "FAM",
+      "before": "85625ac4620808d06dfe9f018890d7f304ac9800d5f3f16e8d58f0466c0bc4aa",
+      "drop": [
+        "1 WIFE @I40568128022@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@"
+      ]
+    },
+    {
+      "id": "F_LAA_CHARTRAND_POIRIER_1845",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350129617780@",
+        "1 WIFE @I_LAA_JOSEPHTE_POIRIER_BRIEN@",
+        "1 MARR\n2 DATE 30 SEP 1845\n2 PLAC La Visitation, Sault-au-Récollet, Québec\n2 SOUR @S_LAA_CHARTRAND_POIRIER_1845@",
+        "1 SOUR @S_LAA_CHARTRAND_POIRIER_1845@"
+      ]
+    },
+    {
+      "id": "F_LAA_CHARTRAND_PETIT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ANTOINE_CHARTRAND_PETIT_FATHER@",
+        "1 WIFE @I_LAA_JOSEPHTE_PETIT_CHARTRAND@",
+        "1 CHIL @I350129617780@",
+        "1 SOUR @S_LAA_CHARTRAND_BAP_1823@"
       ]
     },
     {
@@ -2795,6 +2885,36 @@
       "add": [
         "1 TITL Vaudreuil family and parish index compilation: Antoine Céré and Josephte Poirier",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Josephte&pid=279389"
+      ]
+    },
+    {
+      "id": "S_LAA_CHARTRAND_BAP_1823",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Visitation, Sault-au-Récollet: 3 November 1823 Antoine Chartrand baptism (archive transcript, C-2921, p. 1873)",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2921/7"
+      ]
+    },
+    {
+      "id": "S_LAA_CHARTRAND_POIRIER_1845",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Visitation, Sault-au-Récollet: 30 September 1845 Chartrand–Poirier marriage (archive transcript, C-2921, pp. 2735–2736)",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2921/884"
+      ]
+    },
+    {
+      "id": "S_LAA_BRUNET_POIRIER_1834",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Visitation, Sault-au-Récollet: 27 January 1834 Brunet–Poirier marriage identifies the bride’s parents (archive transcript, C-2921, p. 2301)",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2921/442"
       ]
     },
     {

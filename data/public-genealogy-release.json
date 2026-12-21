@@ -2076,6 +2076,64 @@
       ]
     },
     {
+      "id": "I_LAA_JOHAN_JOHANSSON_HARONEN_1851",
+      "kind": "INDI",
+      "before": "fc9dd5952311a68002402857449ac8b59610f98099f6018957aef4bd2d1e84fc",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@"
+      ]
+    },
+    {
+      "id": "I40538615557",
+      "kind": "INDI",
+      "before": "34412c621ece5f9bcf61a990387c03af54e0fd9faf03d26b45d58ae85cef198f",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARONEN_GRETA_SOFIA_1876",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Greta Sofia /Härönen/\n2 GIVN Greta Sofia\n2 SURN Härönen",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 MAY 1876\n2 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
+        "1 DEAT\n2 DATE 1880\n2 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
+        "1 FAMC @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@",
+        "1 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARONEN_JOHAN_1878",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Härönen/\n2 GIVN Johan\n2 SURN Härönen",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1878\n2 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
+        "1 FAMC @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@",
+        "1 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARONEN_JAKOB_EMIL_1880",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jakob Emil /Härönen/\n2 GIVN Jakob Emil\n2 SURN Härönen",
+        "1 SEX M",
+        "1 BIRT\n2 DATE DEC 1880\n2 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
+        "1 FAMC @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@",
+        "1 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -2937,6 +2995,21 @@
         "1 WIFE @I_LAA_JEHANNE_DUPRE_1537@",
         "1 CHIL @I_LAA_MARGUERITE_JUMAULT_1501@",
         "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOHAN_HARONEN_BEATA_HELLMAN",
+      "kind": "FAM",
+      "before": "4a85b6c8de109a37c00faa7ffbecbf6a13ab9f5c09020297b39cb686101d206c",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JOHAN_JOHANSSON_HARONEN_1851@",
+        "1 WIFE @I40538615557@",
+        "1 CHIL @I_LAA_HARONEN_GRETA_SOFIA_1876@",
+        "1 CHIL @I_LAA_HARONEN_JOHAN_1878@",
+        "1 CHIL @I_LAA_HARONEN_JAKOB_EMIL_1880@",
+        "1 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
+        "1 MARR\n2 DATE 31 OCT 1875\n2 PLAC Liminka, Finland\n2 SOUR @S_LAA_LIMINKA_COMMUNION_BEATA_HELLMAN_HARONEN@"
       ]
     },
     {
@@ -4091,6 +4164,16 @@
       "add": [
         "1 TITL Saint-Remi epitaph and the 1043 Siegfried letter, with source references",
         "1 WWW https://fasg.org/projects/henryproject/data/alber000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Liminka parish, children’s register (1875–1884), p. 51, image 159",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/liminka/lastenkirja_1875-1884_mko443-450/159.htm"
       ]
     },
     {

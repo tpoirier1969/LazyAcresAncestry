@@ -1565,9 +1565,16 @@
       "kind": "INDI",
       "before": "9c26c9be4bd0609893ed848fd5aa941d58f3f879cc47f99b9a56421060c64a90",
       "drop": [
-        "1 FAMS @F1754@"
+        "1 FAMS @F1753@",
+        "1 FAMS @F1754@",
+        "1 BIRT",
+        "1 DEAT"
       ],
-      "add": []
+      "add": [
+        "1 BIRT\n2 DATE ABT 1730",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_ARSENEAU_1746@"
+      ]
     },
     {
       "id": "I_LAA_MARIE_GAUDET_POIRIER_1722",
@@ -1633,6 +1640,34 @@
       "add": [
         "1 FAMC @F1754@",
         "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_MARIE_POIRIER_BEAUBASSIN_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne-Marie /Poirier/\n2 GIVN Anne-Marie\n2 SURN Poirier",
+        "1 SEX F",
+        "1 FAMC @F469@",
+        "1 BIRT\n2 DATE 29 AUG 1748\n2 PLAC Beaubassin, Acadie",
+        "1 BAPM\n2 DATE 29 AUG 1748\n2 PLAC Beaubassin, Acadie",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_BEAUBASSIN_ANNE_MARIE_POIRIER_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_ARSENEAU_LAMBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Arseneau/\n2 GIVN Marguerite\n2 SURN Arseneau",
+        "1 SEX F",
+        "1 FAMS @F1753@",
+        "1 DEAT\n2 DATE BEF 1752",
+        "1 SOUR @S_LAA_WHITE_LAMBERT_ARSENEAU@"
       ]
     },
     {
@@ -2321,7 +2356,11 @@
         "1 CHIL @I350185298587@",
         "1 CHIL @I350185298588@"
       ],
-      "add": []
+      "add": [
+        "1 CHIL @I_LAA_ANNE_MARIE_POIRIER_BEAUBASSIN_1748@",
+        "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_ARSENEAU_1746@",
+        "1 SOUR @S_LAA_BEAUBASSIN_ANNE_MARIE_POIRIER_1748@"
+      ]
     },
     {
       "id": "F1754",
@@ -2340,6 +2379,18 @@
         "1 CHIL @I350185298588@",
         "1 MARR\n2 DATE 10 JUN 1745\n2 PLAC Beaubassin, Acadie",
         "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@"
+      ]
+    },
+    {
+      "id": "F1753",
+      "kind": "FAM",
+      "before": "7f070abbb4b8c4357784b5c1b8d1020065f4a83d16b0e0bc2264070fa487ca38",
+      "drop": [
+        "1 WIFE @I350185298585@"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_MARGUERITE_ARSENEAU_LAMBERT@",
+        "1 SOUR @S_LAA_WHITE_LAMBERT_ARSENEAU@"
       ]
     },
     {
@@ -3239,6 +3290,16 @@
       ]
     },
     {
+      "id": "S_LAA_BEAUBASSIN_POIRIER_ARSENEAU_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin, 10 January 1746 marriage of Claude Poirier and Marie Arseneau (archival register copy, C-1207 image 128)",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/128"
+      ]
+    },
+    {
       "id": "S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745",
       "kind": "SOUR",
       "before": null,
@@ -3256,6 +3317,26 @@
       "add": [
         "1 TITL Cap-Saint-Ignace parish register, François-Gabriel Poirier baptism, 23 April 1766 (cited register abstract)",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=531693&pid=531694"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_ANNE_MARIE_POIRIER_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin, 29 August 1748 birth and baptism of Anne-Marie Poirier (archival register copy, C-1207 image 170, p. 321)",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/170"
+      ]
+    },
+    {
+      "id": "S_LAA_WHITE_LAMBERT_ARSENEAU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes, p. 911 and later draft death bound, as cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=arseneau&oc=2&p=marie+marguerite"
       ]
     },
     {

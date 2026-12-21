@@ -923,7 +923,15 @@
     {
       "id": "I350185298585",
       "drop": [
-        "FAMS @F1754@"
+        "FAMS @F1754@",
+        "FAMS @F1753@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_BEAUBASSIN_POIRIER_ARSENEAU_1746@"
       ]
     },
     {
@@ -973,6 +981,12 @@
         "FAMC @F1754@",
         "SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
       ]
+    },
+    {
+      "id": "I_LAA_ANNE_MARIE_POIRIER_BEAUBASSIN_1748"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_ARSENEAU_LAMBERT"
     }
   ],
   "families": [
@@ -1383,6 +1397,11 @@
         "CHIL @I350185298590@",
         "CHIL @I350185298592@",
         "CHIL @I350185298597@"
+      ],
+      "take": [
+        "CHIL @I_LAA_ANNE_MARIE_POIRIER_BEAUBASSIN_1748@",
+        "SOUR @S_LAA_BEAUBASSIN_POIRIER_ARSENEAU_1746@",
+        "SOUR @S_LAA_BEAUBASSIN_ANNE_MARIE_POIRIER_1748@"
       ]
     },
     {
@@ -1396,6 +1415,16 @@
         "CHIL",
         "MARR",
         "SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@"
+      ]
+    },
+    {
+      "id": "F1753",
+      "drop": [
+        "WIFE @I350185298585@"
+      ],
+      "take": [
+        "WIFE @I_LAA_MARGUERITE_ARSENEAU_LAMBERT@",
+        "SOUR @S_LAA_WHITE_LAMBERT_ARSENEAU@"
       ]
     }
   ],

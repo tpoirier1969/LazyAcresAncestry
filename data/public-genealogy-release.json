@@ -17,6 +17,7 @@
       "drop": [
         "1 NAME Jean Rene /LeBlanc  /",
         "1 FAMS @F226@",
+        "1 FAMS @F223@",
         "1 FAMS @F227@",
         "1 FAMS @F228@",
         "1 FAMS @F224@",
@@ -1334,6 +1335,19 @@
       ]
     },
     {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_THERIOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /LeBlanc/",
+        "1 SEX M",
+        "1 FAMS @F223@",
+        "1 DEAT\n2 DATE BEF 27 FEB 1767\n2 PLAC Falmouth, Cornwall, England\n2 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@",
+        "1 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -1925,6 +1939,19 @@
       ]
     },
     {
+      "id": "F223",
+      "kind": "FAM",
+      "before": "4572d89d715958e6f414b25caa0fa38f083f7d9fa16664740f16bf856f0b7384",
+      "drop": [
+        "1 HUSB @I40538615978@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_LEBLANC_RICHARD_THERIOT@",
+        "1 MARR\n2 DATE ABT 1728\n2 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
+      ]
+    },
+    {
       "id": "I352090810574",
       "kind": "INDI",
       "before": "da0cd7cd93893f03263c90ed024f68f4730237235e6533285e8984ab113102f3",
@@ -1985,6 +2012,15 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
+      "id": "I350134545286",
+      "kind": "INDI",
+      "before": "581499cdf6acc4222692c927baee8c4360a4130a6d02acd47f0c6096f25e511f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
       ]
     },
     {
@@ -2670,6 +2706,16 @@
       "add": [
         "1 TITL Les Cahiers de la Société historique acadienne, vol. 26, no. 2 (1995), p. 89: Charles de Menou d’Aulnay and Jeanne Motin’s children",
         "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2602_total2.pdf#page=22"
+      ]
+    },
+    {
+      "id": "S_LAA_BELLE_ILE_DUPUIS_1767",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Belle-Île-en-Mer declarations: Marie-Josèphe Dupuis, 27 February 1767",
+        "1 WWW https://www.acadian-home.org/declarations-BIM.html"
       ]
     },
     {

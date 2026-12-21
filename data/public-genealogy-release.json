@@ -1988,7 +1988,8 @@
         "1 FAMS @F_LAA_GUERINEAU_JUMAULT@",
         "1 BIRT\n2 DATE BEF 11 JUN 1489\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
         "1 DEAT\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
-        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 FAMC @F_LAA_JUMAULT_DUPRE@"
       ]
     },
     {
@@ -2001,6 +2002,33 @@
       "add": [
         "1 FAMC @F_LAA_GUERINEAU_JUMAULT@",
         "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_JACQUES_JUMAULT_1489",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Jumault/\n2 GIVN Jacques\n2 SURN Jumault",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JUMAULT_DUPRE@",
+        "1 DEAT\n2 DATE BET 1480 AND 1489\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEHANNE_DUPRE_1537",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jehanne /Dupré/\n2 GIVN Jehanne\n2 SURN Dupré",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JUMAULT_DUPRE@",
+        "1 DEAT\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
         "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
         "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
       ]
@@ -2842,6 +2870,18 @@
         "1 HUSB @I_LAA_CLAUDE_GUERINEAU_1501@",
         "1 WIFE @I_LAA_MARGUERITE_JUMAULT_1501@",
         "1 CHIL @I48571037651@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "F_LAA_JUMAULT_DUPRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JACQUES_JUMAULT_1489@",
+        "1 WIFE @I_LAA_JEHANNE_DUPRE_1537@",
+        "1 CHIL @I_LAA_MARGUERITE_JUMAULT_1501@",
         "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
       ]
     },
@@ -3951,6 +3991,16 @@
       ]
     },
     {
+      "id": "S_LAA_PARIS_DUPRE_INVENTORY_1537",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paris notarial inventory of Jehanne Dupré, 4 April 1537, AN MC/ET/III/46, image 7",
+        "1 WWW https://www.geneanet.org/registres/view/30430/7"
+      ]
+    },
+    {
       "id": "S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619",
       "kind": "SOUR",
       "before": null,
@@ -3978,16 +4028,6 @@
       "add": [
         "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
         "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
-      ]
-    },
-    {
-      "id": "S_LAA_PARIS_DUPRE_INVENTORY_1537",
-      "kind": "SOUR",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 TITL Paris notarial inventory of Jehanne Dupré, 4 April 1537, AN MC/ET/III/46, image 7",
-        "1 WWW https://www.geneanet.org/registres/view/30430/7"
       ]
     },
     {

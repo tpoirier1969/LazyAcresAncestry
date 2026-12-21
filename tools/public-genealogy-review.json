@@ -1081,6 +1081,46 @@
         "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
         "SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@"
       ]
+    },
+    {
+      "id": "I352061115694",
+      "drop": [
+        "FAMC @F1913@"
+      ],
+      "take": [
+        "FAMC @F1871@",
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
+    },
+    {
+      "id": "I352061115685",
+      "drop": [
+        "FAMC @F1913@"
+      ],
+      "take": [
+        "FAMC @F1871@",
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
+    },
+    {
+      "id": "I352061115670",
+      "drop": [
+        "FAMC @F1913@"
+      ],
+      "take": [
+        "FAMC @F1871@",
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
+    },
+    {
+      "id": "I352061115667",
+      "drop": [
+        "FAMC @F1913@"
+      ],
+      "take": [
+        "FAMC @F1871@",
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+      ]
     }
   ],
   "families": [
@@ -1541,13 +1581,21 @@
     {
       "id": "F1913",
       "drop": [
-        "CHIL @I352061115679@"
+        "CHIL @I352061115679@",
+        "CHIL @I352061115694@",
+        "CHIL @I352061115685@",
+        "CHIL @I352061115670@",
+        "CHIL @I352061115667@"
       ]
     },
     {
       "id": "F1871",
       "take": [
-        "CHIL @I352061115679@"
+        "CHIL @I352061115679@",
+        "CHIL @I352061115694@",
+        "CHIL @I352061115685@",
+        "CHIL @I352061115670@",
+        "CHIL @I352061115667@"
       ]
     }
   ],
@@ -1929,6 +1977,26 @@
       "id": "I352061115679",
       "sourceId": "S_LAA_BOUCHER_BARIL_BURIAL_1617",
       "url": "https://dubuc-landry.ca/autres/Boucher-Marin-Julienne-Baril.pdf"
+    },
+    {
+      "id": "I352061115694",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
+    },
+    {
+      "id": "I352061115685",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
+    },
+    {
+      "id": "I352061115670",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
+    },
+    {
+      "id": "I352061115667",
+      "sourceId": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "url": "https://www.fichierorigine.com/fr/repertoire/boucher"
     }
   ],
   "historicalAliasEvidence": [

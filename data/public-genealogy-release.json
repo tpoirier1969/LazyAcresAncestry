@@ -1906,6 +1906,29 @@
       ]
     },
     {
+      "id": "I352039502594",
+      "kind": "INDI",
+      "before": "557b700f6c877f8b54ae75ca19782a204588ede4fd600dea9f19b6bcbbab5281",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 29 MAR 1671\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
+        "1 BURI\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
+        "1 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@"
+      ]
+    },
+    {
+      "id": "I352039502604",
+      "kind": "INDI",
+      "before": "c8917254e769d8a710eeb60c15cdb911ffb457d2ecdff135983380b3cbf8720b",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 16 DEC 1627\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France\n2 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@",
+        "1 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2681,13 +2704,16 @@
       "id": "F1871",
       "kind": "FAM",
       "before": "6349bbadf107fa0a7c52aba286d89f7a040b890c254b0e3b316d1b54e324a59e",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
         "1 CHIL @I352061115679@",
         "1 CHIL @I352061115694@",
         "1 CHIL @I352061115685@",
         "1 CHIL @I352061115670@",
-        "1 CHIL @I352061115667@"
+        "1 CHIL @I352061115667@",
+        "1 MARR\n2 DATE 7 FEB 1611\n2 PLAC Saint-Jean, Mortagne-au-Perche, Orne, France\n2 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@"
       ]
     },
     {
@@ -3739,6 +3765,26 @@
       "add": [
         "1 TITL François Boucher: death range 1672–1678 (René Jetté, cited in the Florence Gareman register index)",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Florence&pid=782"
+      ]
+    },
+    {
+      "id": "S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Château-Richer register, Marin Boucher, death and burial entry, 29 March 1671",
+        "1 WWW https://www.nosorigines.qc.ca/images_biography/1_2078_Boucher.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_ORNE_MARIN_JULIENNE_1611_1627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Orne registers: Boucher–Baril marriage, 7 February 1611; Julienne Baril burial, 16 December 1627 (Fichier Origine 240491)",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/240491.pdf"
       ]
     },
     {

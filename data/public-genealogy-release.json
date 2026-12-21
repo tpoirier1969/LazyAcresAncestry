@@ -1360,6 +1360,30 @@
       ]
     },
     {
+      "id": "I40568128022",
+      "kind": "INDI",
+      "before": "2bb0e10e974082a2afe4e7cbf081ac5d8ecdcf34092e9a26bb69ddb61ba258f9",
+      "drop": [
+        "1 FAMS @F1621@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I_LAA_JOSEPHTE_POIRIER_HUNAULT_1820",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josephte /Poirier dit Desloges/",
+        "1 SEX F",
+        "1 FAMS @F1621@",
+        "1 BIRT\n2 DATE 1820",
+        "1 DEAT\n2 DATE 1894\n2 PLAC Vaudreuil, Québec, Canada",
+        "1 SOUR @S_LAA_CERRE_POIRIER_VAUDREUIL_INDEX@",
+        "1 SOUR @S_LAA_CERRE_POIRIER_CHILDREN@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -1961,6 +1985,19 @@
       "add": [
         "1 HUSB @I_LAA_JEAN_LEBLANC_RICHARD_THERIOT@",
         "1 MARR\n2 DATE ABT 1728\n2 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
+      ]
+    },
+    {
+      "id": "F1621",
+      "kind": "FAM",
+      "before": "f63224cbaa451e8b7bc29ee5b393d516724649e79ffcd519cce926259182127d",
+      "drop": [
+        "1 WIFE @I40568128022@"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_JOSEPHTE_POIRIER_HUNAULT_1820@",
+        "1 SOUR @S_LAA_CERRE_POIRIER_VAUDREUIL_INDEX@",
+        "1 SOUR @S_LAA_CERRE_POIRIER_CHILDREN@"
       ]
     },
     {
@@ -2738,6 +2775,26 @@
       "add": [
         "1 TITL Sainte-Élisabeth parish burial of Marie Anne Pelland, 9 August 1819 (transcribed)",
         "1 WWW https://www.wikitree.com/wiki/Martin-67693"
+      ]
+    },
+    {
+      "id": "S_LAA_CERRE_POIRIER_VAUDREUIL_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Michel, Vaudreuil marriage index: Antoine Cerré and Josephte Poirier",
+        "1 WWW https://genealogieroy.ca/Livres/American-Canadian-Marriages-1599-1984.pdf#page=948"
+      ]
+    },
+    {
+      "id": "S_LAA_CERRE_POIRIER_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vaudreuil family and parish index compilation: Antoine Céré and Josephte Poirier",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Josephte&pid=279389"
       ]
     },
     {

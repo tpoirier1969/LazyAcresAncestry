@@ -1263,6 +1263,26 @@
       ]
     },
     {
+      "id": "I350039316063",
+      "kind": "INDI",
+      "before": "e9cc5e497000316ac4078ea9c3879c69d05ae2a8c55bd0861674c3378caef776",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RAYMOND_MOTIN_LA_TOUR_1653@",
+        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
+      ]
+    },
+    {
+      "id": "I350057071739",
+      "kind": "INDI",
+      "before": "e6448cc28d856a06188f04f1e10efdc7e888569f283bf503726f65a2bc425296",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RAYMOND_MOTIN_LA_TOUR_1653@",
+        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1762,9 +1782,12 @@
       "before": "fa6ea1c9d54f938e34a0a765e638d1a87a91a4127e38a341a9ab1abc5f4158b7",
       "drop": [
         "1 CHIL @I350057071751@",
-        "1 CHIL @I350057071750@"
+        "1 CHIL @I350057071750@",
+        "1 MARR"
       ],
-      "add": []
+      "add": [
+        "1 MARR\n2 DATE 1653\n2 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
+      ]
     },
     {
       "id": "F_LAA_MARTIGNON_LA_TOUR_1686",
@@ -2504,6 +2527,26 @@
       "add": [
         "1 TITL Les Amis de Grand-Pré burial index, RGP-2 p132, Marie Dugas",
         "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/burials-St-Charles-des-Mines.pdf#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_RAYMOND_MOTIN_LA_TOUR_1653",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL W. O. Raymond, Glimpses of the Past, chapter 3: translated La Tour–Motin marriage contract excerpt",
+        "1 WWW https://www.gutenberg.org/files/31368/31368-h/31368-h.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_DCB_MOTIN_LA_TOUR_1653",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Jeanne Motin: marriage to Charles de La Tour in 1653",
+        "1 WWW https://www.biographi.ca/en/bio/motin_jeanne_1E.html"
       ]
     },
     {

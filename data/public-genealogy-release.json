@@ -1584,6 +1584,58 @@
       ]
     },
     {
+      "id": "I350185298588",
+      "kind": "INDI",
+      "before": "0de7ea734a9ffb6ff5141a7b06cfe1355a4d058ad097d7ccc61c1adb57f66c21",
+      "drop": [
+        "1 FAMC @F469@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 BIRT\n2 DATE 22 APR 1766\n2 PLAC Cap-Saint-Ignace, Québec",
+        "1 BAPM\n2 DATE 23 APR 1766\n2 PLAC Cap-Saint-Ignace, Québec",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@",
+        "1 SOUR @S_LAA_CAP_ST_IGNACE_POIRIER_1766@"
+      ]
+    },
+    {
+      "id": "I350185298590",
+      "kind": "INDI",
+      "before": "79b7f668c351554fc66cc07cae5e74e620cc1815d91ed98c8d7889085e886aad",
+      "drop": [
+        "1 FAMC @F469@"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
+      "id": "I350185298592",
+      "kind": "INDI",
+      "before": "b27d0a18af8e044065e32a9e6cb0c9fab83f697a36ed45da7c037ae132e4fd2e",
+      "drop": [
+        "1 FAMC @F469@"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
+      "id": "I350185298597",
+      "kind": "INDI",
+      "before": "0c60b26ac2e69f44048c4d87339397f30d2fc309268fed07a1f45910f9f7183a",
+      "drop": [
+        "1 FAMC @F469@"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2262,8 +2314,12 @@
       "kind": "FAM",
       "before": "82bf760dcff75eed1e506f16aee652bc5e5c2fe4ea37f69ea515778f7f88d5d2",
       "drop": [
+        "1 CHIL @I350185298597@",
+        "1 CHIL @I350185298590@",
+        "1 CHIL @I350185298592@",
         "1 CHIL @I350185298586@",
-        "1 CHIL @I350185298587@"
+        "1 CHIL @I350185298587@",
+        "1 CHIL @I350185298588@"
       ],
       "add": []
     },
@@ -2276,8 +2332,12 @@
       ],
       "add": [
         "1 WIFE @I_LAA_MARIE_GAUDET_POIRIER_1722@",
+        "1 CHIL @I350185298597@",
+        "1 CHIL @I350185298590@",
+        "1 CHIL @I350185298592@",
         "1 CHIL @I350185298586@",
         "1 CHIL @I350185298587@",
+        "1 CHIL @I350185298588@",
         "1 MARR\n2 DATE 10 JUN 1745\n2 PLAC Beaubassin, Acadie",
         "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@"
       ]
@@ -3186,6 +3246,16 @@
       "add": [
         "1 TITL PRDH marriage of Pierre Poirier and Marie Gaudet, Beaubassin, 10 June 1745, abstracted by the Drouin Institute",
         "1 WWW https://www.genealogiequebec.com/fr/noms-familles/poirier"
+      ]
+    },
+    {
+      "id": "S_LAA_CAP_ST_IGNACE_POIRIER_1766",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cap-Saint-Ignace parish register, François-Gabriel Poirier baptism, 23 April 1766 (cited register abstract)",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=531693&pid=531694"
       ]
     },
     {

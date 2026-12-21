@@ -1438,6 +1438,32 @@
       ]
     },
     {
+      "id": "I40538616907",
+      "kind": "INDI",
+      "before": "0732106d4a7dfbed22683b1826a9aa2b5ff40110633eae4b6ebefa6e07c07862",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 7 NOV 1775\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_MONTMAGNY_THIBAULT_BURIAL_1775@",
+        "1 BURI\n2 DATE 8 NOV 1775\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_MONTMAGNY_THIBAULT_BURIAL_1775@",
+        "1 SOUR @S_LAA_MONTMAGNY_THIBAULT_BURIAL_1775@"
+      ]
+    },
+    {
+      "id": "I40538616307",
+      "kind": "INDI",
+      "before": "807f972646ae487df4881c702b32f69e36917a7cc1e6fcf6a02cce5bf45b480d",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 7 OCT 1759\n2 PLAC Hôpital Général de Québec, Québec, Canada\n2 SOUR @S_LAA_QUEBEC_PELLETIER_BURIAL_1759@",
+        "1 BURI\n2 DATE 7 OCT 1759\n2 PLAC Hôpital Général de Québec, Québec, Canada\n2 SOUR @S_LAA_QUEBEC_PELLETIER_BURIAL_1759@",
+        "1 SOUR @S_LAA_QUEBEC_PELLETIER_BURIAL_1759@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2160,6 +2186,15 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
+      ]
+    },
+    {
+      "id": "I352058969978",
+      "kind": "INDI",
+      "before": "f981d1f62b68bdab59182e594f6b4ee3e11b67b7aa1a9adfe4b7ebfa68e8affd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_KARSTULA_POLKKI_BAPTISM_1816@"
       ]
     },
     {
@@ -2918,6 +2953,26 @@
       ]
     },
     {
+      "id": "S_LAA_MONTMAGNY_THIBAULT_BURIAL_1775",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Thomas de Montmagny: burial of Élisabeth-Marie Thibault, 8 November 1775 (register citation in NosOrigines, entry 6)",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=189931&pid=46487"
+      ]
+    },
+    {
+      "id": "S_LAA_QUEBEC_PELLETIER_BURIAL_1759",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hôpital Général de Québec: burial of Joseph Pelletier, 7 October 1759 (register citation in NosOrigines, last act on left page)",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=189931&pid=46487"
+      ]
+    },
+    {
       "id": "S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619",
       "kind": "SOUR",
       "before": null,
@@ -2985,6 +3040,15 @@
       "add": [
         "1 TITL Gabriel Anrep, Svenska adelns ättar-taflor, part 3, page 164",
         "1 WWW https://runeberg.org/anrep/3/0168.html"
+      ]
+    },
+    {
+      "id": "S_LAA_KARSTULA_POLKKI_BAPTISM_1816",
+      "kind": "SOUR",
+      "before": "86245c1585598803fb94b41542b4591f7a5c5713c57b90b3f3f9b4db3ca0c858",
+      "drop": [],
+      "add": [
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1793-1816_uk600/117.htm"
       ]
     },
     {

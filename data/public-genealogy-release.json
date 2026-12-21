@@ -1494,6 +1494,43 @@
       ]
     },
     {
+      "id": "I48570996942",
+      "kind": "INDI",
+      "before": "6cd2cae36b823746692fa1968a79a17c12c2d7f2458226b964be605d17fd07fd",
+      "drop": [
+        "1 FAMC @F2219@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_TRAHAN_BENOIT_1693@",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Les Mines, Acadie",
+        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ]
+    },
+    {
+      "id": "I350045118361",
+      "kind": "INDI",
+      "before": "fd19233736b615c675dc1ddaf6c3b5c36aa55b7e51847123ac7e771dd9cc6cfc",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_TRAHAN_BENOIT_1693@",
+        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ]
+    },
+    {
+      "id": "I_LAA_GUILLAUME_TRAHAN_BENOIT_1667",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Trahan/\n2 GIVN Guillaume\n2 SURN Trahan",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1667",
+        "1 FAMS @F_LAA_TRAHAN_BENOIT_1693@",
+        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2144,6 +2181,27 @@
         "1 WIFE @I_LAA_JOSEPHTE_PETIT_CHARTRAND@",
         "1 CHIL @I350129617780@",
         "1 SOUR @S_LAA_CHARTRAND_BAP_1823@"
+      ]
+    },
+    {
+      "id": "F2219",
+      "kind": "FAM",
+      "before": "e0dd8da7bdcd42a0cb28953ae69dff919f4ad030538fc689df6546b4c71cde5e",
+      "drop": [
+        "1 CHIL @I48570996942@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_TRAHAN_BENOIT_1693",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GUILLAUME_TRAHAN_BENOIT_1667@",
+        "1 WIFE @I350045118361@",
+        "1 CHIL @I48570996942@",
+        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
       ]
     },
     {
@@ -3010,6 +3068,16 @@
       "add": [
         "1 TITL Berthier-en-Haut register, burial of Antoine Boucher dit Barbel, 9 May 1825; NosOrigines register abstract and Lanoraie marriage, 10 November 1766",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Antoine&pid=1110083"
+      ]
+    },
+    {
+      "id": "S_LAA_TRAHAN_BENOIT_CENSUS_1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Mines, Acadie: original 1693 census, household of Guillaume Trahan and Jacqueline Benoist (LAC C-2572, image 90)",
+        "1 WWW https://data2.archives.ca/e/e081/e002014403.jpg"
       ]
     },
     {

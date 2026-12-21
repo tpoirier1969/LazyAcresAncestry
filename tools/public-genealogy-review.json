@@ -869,6 +869,28 @@
         "BURI",
         "SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@"
       ]
+    },
+    {
+      "id": "I48570996942",
+      "take": [
+        "BIRT",
+        "FAMC",
+        "SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ],
+      "drop": [
+        "BIRT",
+        "FAMC @F2219@"
+      ]
+    },
+    {
+      "id": "I350045118361",
+      "take": [
+        "FAMS @F_LAA_TRAHAN_BENOIT_1693@",
+        "SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ]
+    },
+    {
+      "id": "I_LAA_GUILLAUME_TRAHAN_BENOIT_1667"
     }
   ],
   "families": [
@@ -1260,6 +1282,15 @@
     },
     {
       "id": "F_LAA_CHARTRAND_PETIT"
+    },
+    {
+      "id": "F2219",
+      "drop": [
+        "CHIL @I48570996942@"
+      ]
+    },
+    {
+      "id": "F_LAA_TRAHAN_BENOIT_1693"
     }
   ],
   "retire": [

@@ -2034,6 +2034,19 @@
       ]
     },
     {
+      "id": "I48571038074",
+      "kind": "INDI",
+      "before": "85de89000f207905062c2f82dd4c060a0aeab17fa5eba0efce8d45066b10da61",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1546\n2 PLAC Paris, Paris, Ile-de-France, France",
+        "1 SOUR @S_LAA_JURGENS_ISAAC_PAJOT_1590@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2854,6 +2867,7 @@
       "before": "9793ca73e934928051ae476204e76bea19928a39c2c0ab445be84f6735f9ccff",
       "drop": [
         "1 CHIL @I48571039077@",
+        "1 CHIL @I48571038079@",
         "1 CHIL @I48571038078@",
         "1 MARR"
       ],
@@ -4090,6 +4104,16 @@
       ]
     },
     {
+      "id": "S_LAA_JURGENS_ISAAC_PAJOT_1590",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Jurgens, Recherches sur Louis Hébert et sa famille, MSGCF VIII (1957), pp. 106–112 (published transcription)",
+        "1 WWW https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+      ]
+    },
+    {
       "id": "I40539090801",
       "kind": "INDI",
       "before": "c4cfa807d66803e348b632a3df429b52692c3b6076f77e1c9ccacb3d4152aed7",
@@ -4338,6 +4362,14 @@
       "retire": true
     },
     {
+      "id": "I48571038079",
+      "kind": "INDI",
+      "before": "acde31544539277d9221b80c4ce21fb48257238e4cb6b10c7851037035bc09ca",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -4414,6 +4446,10 @@
     [
       "I350036588906",
       "I350037372732"
+    ],
+    [
+      "I48571038079",
+      "I48571038074"
     ]
   ],
   "aliasHistoricalYears": [
@@ -4421,6 +4457,11 @@
       "I350036588906",
       "I350037372732",
       1697
+    ],
+    [
+      "I48571038079",
+      "I48571038074",
+      1546
     ]
   ]
 }

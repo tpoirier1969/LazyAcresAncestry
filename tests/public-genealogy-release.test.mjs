@@ -105,7 +105,11 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546]]);
+assert(!after.individuals.has('I48571038079'));
+assert(after.individuals.get('I48571038074').rawLines.includes('2 DATE ABT 1546'));
+assert(after.families.get('F2144').children.includes('I48571038074'));
+assert(!after.families.get('F2144').children.includes('I48571038079'));
 for(const point of [['I350036588906','I350036586640',1697],['I350036588906','I350037372732',2000]]){
   const invalid=structuredClone(patch);
   invalid.aliasHistoricalYears=[point];

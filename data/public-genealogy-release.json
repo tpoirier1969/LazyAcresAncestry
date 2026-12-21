@@ -10,6 +10,7 @@
         "1 FAMS @F226@",
         "1 FAMS @F227@",
         "1 FAMS @F228@",
+        "1 FAMS @F224@",
         "1 BIRT",
         "1 DEAT"
       ],
@@ -1181,7 +1182,44 @@
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1662\n2 SOUR @S_LAA_C2572_MARTIGNON_1686@",
         "1 FAMC @F_LAA_MARTIGNON_LA_TOUR_1686@",
-        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
+        "1 SOUR @S_LAA_C2572_MARTIGNON_1686@",
+        "1 FAMS @F_LAA_BOURGEOIS_MARTIGNON@",
+        "1 SOUR @S_LAA_DCB_MARTIGNON_BOURGEOIS_1686@"
+      ]
+    },
+    {
+      "id": "I350134545287",
+      "kind": "INDI",
+      "before": "e5ea9df22edd99472eac2599bbb165c2fbc962c3a361675aa389bbd73c296c60",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_BOURGEOIS_MARTIGNON@",
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+      ]
+    },
+    {
+      "id": "I_LAA_GUILLAUME_BOURGEOIS_MARTIGNON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Bourgeois/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_BOURGEOIS_MARTIGNON@",
+        "1 SOUR @S_LAA_DCB_MARTIGNON_BOURGEOIS_1686@",
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_DUGAS_1704",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /LeBlanc/",
+        "1 SEX M",
+        "1 FAMS @F224@",
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
       ]
     },
     {
@@ -1697,6 +1735,31 @@
         "1 WIFE @I350057071751@",
         "1 CHIL @I_LAA_MARIANNE_MARTIGNON_1686@",
         "1 SOUR @S_LAA_C2572_MARTIGNON_1686@"
+      ]
+    },
+    {
+      "id": "F_LAA_BOURGEOIS_MARTIGNON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GUILLAUME_BOURGEOIS_MARTIGNON@",
+        "1 WIFE @I_LAA_MARIANNE_MARTIGNON_1686@",
+        "1 CHIL @I350134545287@",
+        "1 MARR\n2 DATE 1686\n2 PLAC Riviere Saint-Jean, Acadie\n2 SOUR @S_LAA_DCB_MARTIGNON_BOURGEOIS_1686@",
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+      ]
+    },
+    {
+      "id": "F224",
+      "kind": "FAM",
+      "before": "b31aecffe1c2f4206177bec725239006302074acf21edadf397015b2e7ebce42",
+      "drop": [
+        "1 HUSB @I40538615978@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_LEBLANC_DUGAS_1704@",
+        "1 MARR\n2 DATE 25 JAN 1704\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
       ]
     },
     {
@@ -2327,6 +2390,26 @@
       "add": [
         "1 TITL 1686 Acadian census, Riviere Saint-Jean district: Martin, Jeanne and their daughter Marianne",
         "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
+      ]
+    },
+    {
+      "id": "S_LAA_DCB_MARTIGNON_BOURGEOIS_1686",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL U. J. Bourgeois, Martin d’Aprendestiguy dit Martignon, Dictionary of Canadian Biography",
+        "1 WWW https://www.biographi.ca/en/bio/aprendestiguy_martin_d_1F.html"
+      ]
+    },
+    {
+      "id": "S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Port-Royal parish marriage of Jean LeBlanc and Jeanne Bourgeois, 25 January 1704, Gaudet research notes #161",
+        "1 WWW https://www.arslanmb.org/gaudet/Notes-Acadia-PortRoyal.pdf#page=34"
       ]
     },
     {

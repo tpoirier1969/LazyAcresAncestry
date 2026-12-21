@@ -8,7 +8,8 @@
         "DEAT",
         "FAMS @F226@",
         "FAMS @F227@",
-        "FAMS @F228@"
+        "FAMS @F228@",
+        "FAMS @F224@"
       ],
       "take": [
         "NAME",
@@ -712,7 +713,24 @@
       "id": "I_LAA_MARTIN_APRENDESTIGUY_1686"
     },
     {
-      "id": "I_LAA_MARIANNE_MARTIGNON_1686"
+      "id": "I_LAA_MARIANNE_MARTIGNON_1686",
+      "take": [
+        "FAMS @F_LAA_BOURGEOIS_MARTIGNON@",
+        "SOUR @S_LAA_DCB_MARTIGNON_BOURGEOIS_1686@"
+      ]
+    },
+    {
+      "id": "I350134545287",
+      "take": [
+        "FAMC @F_LAA_BOURGEOIS_MARTIGNON@",
+        "SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+      ]
+    },
+    {
+      "id": "I_LAA_GUILLAUME_BOURGEOIS_MARTIGNON"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_DUGAS_1704"
     }
   ],
   "families": [
@@ -1019,6 +1037,19 @@
     },
     {
       "id": "F_LAA_MARTIGNON_LA_TOUR_1686"
+    },
+    {
+      "id": "F_LAA_BOURGEOIS_MARTIGNON"
+    },
+    {
+      "id": "F224",
+      "drop": [
+        "HUSB @I40538615978@"
+      ],
+      "take": [
+        "HUSB @I_LAA_JEAN_LEBLANC_DUGAS_1704@",
+        "MARR"
+      ]
     }
   ],
   "retire": [
@@ -1213,6 +1244,31 @@
       "id": "I_LAA_MARIANNE_MARTIGNON_1686",
       "sourceId": "S_LAA_C2572_MARTIGNON_1686",
       "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/49"
+    },
+    {
+      "id": "I350134545287",
+      "sourceId": "S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704",
+      "url": "https://www.arslanmb.org/gaudet/Notes-Acadia-PortRoyal.pdf#page=34"
+    },
+    {
+      "id": "I_LAA_GUILLAUME_BOURGEOIS_MARTIGNON",
+      "sourceId": "S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704",
+      "url": "https://www.arslanmb.org/gaudet/Notes-Acadia-PortRoyal.pdf#page=34"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_DUGAS_1704",
+      "sourceId": "S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704",
+      "url": "https://www.arslanmb.org/gaudet/Notes-Acadia-PortRoyal.pdf#page=34"
+    },
+    {
+      "id": "I_LAA_GUILLAUME_BOURGEOIS_MARTIGNON",
+      "sourceId": "S_LAA_DCB_MARTIGNON_BOURGEOIS_1686",
+      "url": "https://www.biographi.ca/en/bio/aprendestiguy_martin_d_1F.html"
+    },
+    {
+      "id": "I_LAA_MARIANNE_MARTIGNON_1686",
+      "sourceId": "S_LAA_DCB_MARTIGNON_BOURGEOIS_1686",
+      "url": "https://www.biographi.ca/en/bio/aprendestiguy_martin_d_1F.html"
     }
   ],
   "historicalAliasEvidence": [

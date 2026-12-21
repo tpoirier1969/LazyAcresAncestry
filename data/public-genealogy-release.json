@@ -1298,6 +1298,33 @@
       ]
     },
     {
+      "id": "I350058506034",
+      "kind": "INDI",
+      "before": "490fedaa3eb00afd7d41ed164197599374dda1d164280cbe1ac9ad04bf49a4c5",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1648\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAUL_DE_MENOU_1650",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /de Menou d'Aulnay/",
+        "1 SEX M",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE ABT 1650\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 DEAT\n2 DATE 1684\n2 PLAC Luxembourg\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
       "id": "F226",
       "kind": "FAM",
       "before": "a94fac8d6f025fd3b80d0c744f88e9b33da1ff41ccec9fc9e21f837508a74c9a",
@@ -1873,6 +1900,7 @@
       ],
       "add": [
         "1 CHIL @I_LAA_MARIE_DE_MENOU_1639@",
+        "1 CHIL @I_LAA_PAUL_DE_MENOU_1650@",
         "1 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@"
       ]
     },
@@ -2594,6 +2622,16 @@
       "add": [
         "1 TITL Archives de la Nouvelle-France, COL C11D 1 fols 55–60v: La Tour heirs and Dame Marie de Menou d’Aulnay",
         "1 WWW https://nouvelle-france.org/fra/item/details?id=7075"
+      ]
+    },
+    {
+      "id": "S_LAA_CAMPBELL_MENOU_CHILDREN_1995",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Cahiers de la Société historique acadienne, vol. 26, no. 2 (1995), p. 89: Charles de Menou d’Aulnay and Jeanne Motin’s children",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2602_total2.pdf#page=22"
       ]
     },
     {

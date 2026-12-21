@@ -7,6 +7,10 @@
 - After every material batch, update the rolling checkpoint below in place (replace stale state rather than accumulating a transcript), even if blocked. Record the version/commit, changed files, tests and deployment status, unfinished work, and precise next action. Keep this file short. Use Git history for older changes. Recheck HEAD before writes. Do not change app version for documentation alone.
 - After each verified live ancestry deployment, tell Tod the exact current version and what changed. Do not call a docs-only commit a release or report a superseded version as latest. Otherwise report only material changes, failures and decisions. Distinguish committed, tested, deployed and visually verified; do not claim one implies the others. Preserve existing app features and genealogical evidence. Do not place private personal/photo information, credentials, or restricted images in this public repo or checkpoint.
 
+## Dec. 21 connector clearance
+
+- v0.4.607 is a presentation-only change: leave more room below wrapped compact captions, keep overlapping horizontal tracks distinct, and try coordinated child-row or rail placement for two unions sharing a parent. Keep spouse blocks, full-sibling order, focal person, and recorded parent links intact. Do not change the GEDCOM for a routing defect. Regression: `tests/kauppila-maki-routes.test.mjs`.
+
 ## Remarkable Lives profile links
 
 - v0.4.602 adds free public reading links on nine verified historical profiles, keyed by stable GEDCOM ID. No changes to people, relationships, source citations or the private story document’s permissions. Catharina Stopia remains an unlinked lead. Regression: `tests/remarkable-lives.test.mjs`.

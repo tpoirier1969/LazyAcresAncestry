@@ -1749,3 +1749,67 @@ export function preferCoupleOrientation(input,people,relationships,score,normali
   }
   return best;
 }
+
+// Children of two unions that share a parent need two adjacent lanes, not
+// alternating cards beneath the same parent. Keep each child's partner unit
+// intact, keep full siblings in their existing order, and only repack the
+// affected slots. Unrelated couples keep their relative order.
+export function separateSharedParentChildRows(input, groups, relationships, anchors = [], assess = null) {
+  const byParent = new Map(), spouses = buildSpouseAdjacency(relationships);
+  const pinned = new Set(anchors.filter(Boolean));
+  const childGroups = groups.filter(g=>g.parents.length===2 && g.children.length && g.parents.every(id=>input.has(id)));
+  for (const group of childGroups) for (const parent of group.parents) {
+    if (!byParent.has(parent)) byParent.set(parent,[]);
+    byParent.get(parent).push(group);
+  }
+  let best = input, attempts = 0;
+  const minGap = FAMILY_VIEW_SPACING.MIN_PERSON_GAP;
+  for (const [parent, siblings] of byParent) {
+    if (siblings.length < 2 || siblings.length > 5) continue;
+    const p = best.get(parent), owner = new Map();
+    let valid = true, childRow;
+    const orderedGroups = [...siblings].sort((a,b) =>
+      best.get(a.parents.find(id=>id!==parent)).x-best.get(b.parents.find(id=>id!==parent)).x);
+    for (const [i, g] of orderedGroups.entries()) {
+      if (g.parents.some(id=>rowKey(best.get(id).y)!==rowKey(p.y))) valid=false;
+      for (const id of g.children) {
+        const child = best.get(id);
+        if (!child || child.y>=p.y-.05 || owner.has(id)) { valid=false; continue; }
+        const row = rowKey(child.y);
+        childRow ??= row;
+        if (row !== childRow) valid=false;
+        owner.set(id,i);
+      }
+    }
+    if (!valid) continue;
+    const row = [...best].filter(([,p])=>rowKey(p.y)===childRow).sort((a,b)=>a[1].x-b[1].x);
+    const known = new Set(row.map(([id])=>id)), seen = new Set(), units=[];
+    for (const [id] of row) {
+      if (seen.has(id)) continue;
+      const ids=[id]; seen.add(id);
+      for (const member of ids) for (const mate of spouses.get(member)||[]) {
+        if (known.has(mate)&&!seen.has(mate)) { seen.add(mate);ids.push(mate); }
+      }
+      const orders=[...new Set(ids.filter(id=>owner.has(id)).map(id=>owner.get(id)))];
+      if (orders.length>1) valid=false;
+      units.push({ids,order:orders[0],left:Math.min(...ids.map(id=>best.get(id).x)),right:Math.max(...ids.map(id=>best.get(id).x))});
+    }
+    if (!valid) continue;
+    const sortable=units.filter(u=>u.order!==undefined), arranged=[...sortable].sort((a,b)=>a.order-b.order);
+    if (sortable.every((u,i)=>u===arranged[i])||sortable.some(u=>u.ids.some(id=>pinned.has(id)))) continue;
+    const start=units.indexOf(sortable[0]), end=units.indexOf(sortable.at(-1));
+    const band=units.slice(start,end+1);
+    if (band.some(u=>u.ids.some(id=>pinned.has(id)))) continue;
+    const gaps=band.slice(1).map((u,i)=>u.left-band[i].right);
+    if (gaps.some(g=>g<minGap-1e-5)) continue; // Preserve existing packed-person spacing.
+    let x=band[0].left, slot=0;
+    const trial = new Map(best);
+    for (const [i,current] of band.entries()) {
+      const unit=current.order===undefined?current:arranged[slot++];
+      for(const id of unit.ids){const p=best.get(id);trial.set(id,{...p,x:p.x+x-unit.left});}
+      x+=unit.right-unit.left+(gaps[i]||0);
+    }
+    if (!assess || (attempts++<5 && assess(best,trial,orderedGroups))) best=trial;
+  }
+  return best;
+}

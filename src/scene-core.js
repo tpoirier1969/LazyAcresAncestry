@@ -161,6 +161,9 @@ export const FAMILY_VERTICAL_CLEARANCE = PLAQUE.width * 0.62;
 export const FAMILY_SINGLE_CHILD_SNAP_MAX = PLAQUE.width * 0.52;
 export const FAMILY_TRUNK_SHIFT_MAX = PLAQUE.width * 0.62;
 const FAMILY_PARENT_CLEARANCE = PLAQUE.height * 0.72;
+// Compact captions (up to several wrapped lines) extend well below the
+// portrait artwork. Keep the horizontal connector out of that lower band.
+const COMPACT_CAPTION_CLEARANCE = PLAQUE.height * 1.54;
 const NAMEPLATE_HALF_CLEARANCE = PLAQUE.width * .56;
 const SIBLING_DASH_PATTERN = [4, 4];
 const FAMILY_ROUTE_OVERLAP_MARGIN = PLAQUE.width * 0.12;
@@ -371,7 +374,7 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     while (occupied.has(lane)) lane += 1;
     route.parentBarLane = lane;
     route.parentBarY = route.source.y - route.direction * (
-      lane ? Math.min(FAMILY_OVERPASS_CLEARANCE + (lane - 1) * FAMILY_OVERPASS_STEP, route.generationSpan * .48) : 0
+      lane ? Math.min((paint && route.direction > 0 ? COMPACT_CAPTION_CLEARANCE : FAMILY_OVERPASS_CLEARANCE) + (lane - 1) * FAMILY_OVERPASS_STEP, route.generationSpan * (paint ? .68 : .48)) : 0
     );
     if (lane) route.stemRange = familyStemRange(Math.abs(route.parentBarY - route.childAnchorY));
     coupleLanes.push(route);
@@ -390,6 +393,26 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
 
   // Optimize against all nearby routes, not only the ones placed earlier.
   // In crowded views perform bounded reverse/forward improvement passes.
+  const joinedRails = (route, neighbors) => paint && !route.directSingleChild
+    ? neighbors.filter(other=>!other.directSingleChild &&
+      Math.abs(route.railY-other.railY)<.205 &&
+      intervalOverlapLength(route.minX,route.maxX,other.minX,other.maxX)>.02).length : 0;
+  const householdCrossings = (route, neighbors) => {
+    if (!paint || route.parents.length!==2) return 0;
+    const parts = route.conflictSegments || routeSegmentsForConflict(route);
+    let n=0;
+    const inside = (q,a,b)=>q>Math.min(a,b)+FAMILY_ROUTE_EPSILON && q<Math.max(a,b)-FAMILY_ROUTE_EPSILON;
+    for (const other of neighbors) {
+      if (other.familyId===route.familyId || other.parents.length!==2
+        || route.parents.filter(id=>other.parents.includes(id)).length!==1) continue;
+      for (const a of parts) for (const b of other.conflictSegments || routeSegmentsForConflict(other)) {
+        if (a.kind===b.kind) continue;
+        const h=a.kind==='horizontal'?a:b,v=a.kind==='vertical'?a:b;
+        if(inside(v.x1,h.x1,h.x2)&&inside(h.y1,v.y1,v.y2)) n++;
+      }
+    }
+    return n;
+  };
   const chooseRoute = (route, neighbors) => {
     const options = [];
     const sourceXs = familySourceCandidates(route,paint);
@@ -397,8 +420,9 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
       const direct = {...route,directSingleChild:true,stemLength:route.generationSpan,routeSlot:0,sourceSlot:0,railY:route.children[0].point.y};
       const clearanceCost = foreignArrowClearanceCost(direct, arrowPoints, arrowHeight, arrowMargin);
       const cost = familyRouteConflictScore(direct,direct.railY,neighbors);
-      if(cost===0 && clearanceCost===0)return cacheRouteConflictGeometry({...direct,cost,clearanceCost});
-      options.push({...direct,cost,clearanceCost});
+      const householdCross = householdCrossings(direct,neighbors);
+      if(cost===0 && clearanceCost===0 && householdCross===0)return cacheRouteConflictGeometry({...direct,cost,clearanceCost});
+      options.push({...direct,cost,clearanceCost,joins:0,householdCross});
     }
     const ownChildren = new Set(route.children.map(entry => entry.id));
     const foreignArrows = arrowPoints.filter(({id, point}) => (
@@ -415,7 +439,13 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     )).flatMap(other => [other.railY - FAMILY_PARALLEL_GAP, other.railY + FAMILY_PARALLEL_GAP])
       .map(y => (y - route.childAnchorY) * direction)
       .filter(value => value >= route.stemRange.minimum && value <= route.stemRange.maximum);
-    const stems = [...new Set([...familyStemCandidates(route.stemRange, paint), ...extraSlots, ...nearbyRailSlots])];
+    // Add candidates just below an unrelated caption instead of only
+    // shifting above the child's arrow or using evenly spaced bands.
+    const captionSlots = paint ? arrowPoints.filter(({id,point})=>!ownChildren.has(id) &&
+      point.x >= route.minX - NAMEPLATE_HALF_CLEARANCE && point.x <= route.maxX + NAMEPLATE_HALF_CLEARANCE)
+      .map(({point})=>(point.y-COMPACT_CAPTION_CLEARANCE-.06-route.childAnchorY)*direction)
+      .filter(value=>value>=route.stemRange.minimum && value<=route.stemRange.maximum) : [];
+    const stems = [...new Set([...familyStemCandidates(route.stemRange, paint), ...extraSlots, ...nearbyRailSlots, ...captionSlots])];
     stems.forEach((stemLength, stemIndex) => {
       const railY = railYForStem(route, stemLength);
       sourceXs.forEach((sourceX, sourceIndex) => {
@@ -432,10 +462,10 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const arrowPenalty = foreignArrowClearanceCost(candidateRoute, arrowPoints, arrowHeight, arrowMargin);
         const span = candidateRoute.maxX - candidateRoute.minX;
         const proximity = paint && route.children.length === 1 ? span*12 : 0;
-        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8+proximity,clearanceCost:arrowPenalty});
+        options.push({...candidateRoute,cost:collision+stemDeviation*1.5+trunkShift*8+proximity,clearanceCost:arrowPenalty,joins:joinedRails(candidateRoute,neighbors),householdCross:householdCrossings(candidateRoute,neighbors)});
       });
     });
-    options.sort((a,b)=>a.clearanceCost-b.clearanceCost||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
+    options.sort((a,b)=>a.joins-b.joins||a.clearanceCost-b.clearanceCost||a.householdCross-b.householdCross||a.cost-b.cost||a.routeSlot-b.routeSlot||a.sourceSlot-b.sourceSlot);
     return cacheRouteConflictGeometry(options[0]);
   };
   const planned=[];
@@ -454,8 +484,11 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
         const next=chooseRoute(original,nearby);
         const newClearance = foreignArrowClearanceCost(next,arrowPoints,arrowHeight,arrowMargin);
         const nextScore=familyRouteConflictScore(next,next.railY,nearby);
-        if(newClearance < oldClearance - 1e-7 ||
-          (Math.abs(newClearance-oldClearance)<1e-7 && nextScore+1e-7<previous)){
+        const oldJoins = joinedRails(old,nearby), newJoins = joinedRails(next,nearby);
+        const oldHousehold = householdCrossings(old,nearby), newHousehold = householdCrossings(next,nearby);
+        if(newJoins<oldJoins || (newJoins===oldJoins && (newClearance < oldClearance - 1e-7 ||
+          (Math.abs(newClearance-oldClearance)<1e-7 && (newHousehold<oldHousehold ||
+            (newHousehold===oldHousehold && nextScore+1e-7<previous)))))){
           planned[i]=next;changed=true;
         }
       }
@@ -463,6 +496,41 @@ export function planFamilyRoutes(familyGroups, pointForId, ancestorArrowIds = []
     }
   }
 
+  // Two tracks sharing a parent sometimes need to change slots together.
+  // A greedy single-track move can transiently add a crossing, so that
+  // otherwise-clear combination would never be tried.
+  if (paint) {
+    const slotOptions = route => {
+      if (route.directSingleChild) return [route];
+      return [route,...familyStemCandidates(route.stemRange,true).map(stemLength=>
+        cacheRouteConflictGeometry({...route,stemLength,railY:railYForStem(route,stemLength)}))]
+        .filter((candidate,index,options)=>options.findIndex(q=>Math.abs(q.railY-candidate.railY)<1e-5)===index)
+        .map(candidate=>({...candidate,clearanceCost:foreignArrowClearanceCost(candidate,arrowPoints,arrowHeight,arrowMargin)}))
+        .filter(candidate=>candidate.clearanceCost<=route.clearanceCost+1e-6);
+    };
+    let considered=0;
+    for(let i=0;i<planned.length && considered<16;i++) for(let j=i+1;j<planned.length && considered<16;j++) {
+      const a=planned[i],b=planned[j];
+      const start=householdCrossings(a,[b]);
+      if(!start)continue;
+      considered++;
+      const neighbors=planned.filter((r,k)=>k!==i&&k!==j &&
+        (routeBoundsOverlap(r.conflictBounds,a.conflictBounds,a.generationSpan)||
+          routeBoundsOverlap(r.conflictBounds,b.conflictBounds,b.generationSpan)));
+      const joins=(a,b)=>joinedRails(a,[b,...neighbors])+joinedRails(b,neighbors);
+      const maxJoins=joins(a,b);
+      let top=[a,b], crossings=start, cost=Infinity;
+      const leftSlots=slotOptions(a),rightSlots=slotOptions(b);
+      for (const left of leftSlots) for (const right of rightSlots) {
+        const n=householdCrossings(left,[right]);
+        if(n>=start || n>crossings || joins(left,right)>maxJoins)continue;
+        const c=familyRouteConflictScore(left,left.railY,neighbors)+familyRouteConflictScore(right,right.railY,neighbors)+
+          Math.abs(left.railY-a.railY)+Math.abs(right.railY-b.railY);
+        if(n<crossings || c<cost){crossings=n;cost=c;top=[left,right];}
+      }
+      planned[i]=top[0];planned[j]=top[1];
+    }
+  }
   markFamilyCrossings(planned,paint);
   return planned;
 }
@@ -481,7 +549,17 @@ export function planDisplayedFamilyRoutes(families, point, arrows, people, estab
   const needsShorterJunction = routes.some(route=>!route.directSingleChild && route.children.length===1 &&
     familySourceCandidates(route,true).some(x=>Math.abs(x-route.children[0].point.x) + .25 <
       Math.abs(route.source.x-route.children[0].point.x)));
-  if (overlap || needsShorterJunction) return planFamilyRoutes(families,point,arrows,people,{paint:true});
+  const visible = [...new Set([...people,...families.flatMap(g=>[...g.parents,...g.children])])]
+    .map(point).filter(Boolean);
+  const nameplateConflict = rails.some(h=>h.key==='rail' && visible.some(p=>
+    p.y-h.y1 > 0 && p.y-h.y1 < COMPACT_CAPTION_CLEARANCE &&
+    h.x1 <= p.x+NAMEPLATE_HALF_CLEARANCE && h.x2 >= p.x-NAMEPLATE_HALF_CLEARANCE));
+  const sharedParentCrossing = routes.some((route,i) => Object.keys(route.crossings || {}).length &&
+    route.parents.length===2 && routes.some((other,j)=>i!==j && other.parents.length===2
+      && route.parents.filter(id=>other.parents.includes(id)).length===1));
+  if (overlap || needsShorterJunction || nameplateConflict || sharedParentCrossing) {
+    return planFamilyRoutes(families,point,arrows,people,{paint:true});
+  }
   // Drawing gaps must not feed back into household placement or its cached routes.
   const displayed = routes.map(route=>({...route}));
   markFamilyCrossings(displayed,true);
@@ -509,7 +587,10 @@ function foreignArrowClearanceCost(route, arrowPoints, arrowHeight, arrowMargin)
       const ceiling = point.y + (hasArrow && !ownEndpoint ? arrowHeight : ANCESTOR_ARROW_TOP + .10);
       const left = Math.min(x1,x2), right = Math.max(x1,x2);
       const bottom = Math.min(y1,y2), top = Math.max(y1,y2);
-      const floor = point.y - PLAQUE.height * .60;
+      // Vertical routes may legitimately need narrow gaps between cards;
+      // reserve the taller compact caption envelope for horizontal rails.
+      const floor = point.y - (route.reserveDistinctTracks && key === 'rail' ?
+        COMPACT_CAPTION_CLEARANCE : PLAQUE.height * .60);
       if (right < point.x - margin || left > point.x + margin ||
           top < floor || bottom >= ceiling - FAMILY_ROUTE_EPSILON) continue;
       const depth = Math.abs(top - bottom) < FAMILY_ROUTE_EPSILON

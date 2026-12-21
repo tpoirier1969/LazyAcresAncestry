@@ -2,7 +2,7 @@ import { familyDisplayIndex, familyPartnerOptions, projectFamilyDisplay, visible
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
-import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactDetachedBranches, compactCrossedParentHouseholds } from './layout-spacing.js';
+import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactDetachedBranches, compactCrossedParentHouseholds, separateSharedParentChildRows } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
 import {
@@ -30,6 +30,7 @@ import {
   planFamilyRoutes,
   planDisplayedFamilyRoutes,
   renderedRouteLayoutScore,
+  familyRouteParts,
   RELATIONSHIP_COLORS,
   relationshipLineMetrics,
 } from './scene-core.js';
@@ -426,6 +427,33 @@ export class GlobeScene extends CoreGlobeScene {
           routePlan, this.viewTargetId, [this.focusedId, ancestorAnchorId, siblingAnchorId, ...explicit]);
         ordered = compactDetachedBranches(ordered, familyGroups, relationships, this.siblingBridgeLinks,
           this.viewTargetId, routePlan, this.radius * Math.PI * .9);
+      }
+      if (people.length <= 220) {
+        const { familyGroups } = buildRelationshipGroups(relationships,this.visibleIds,people);
+        const plan = points => planDisplayedFamilyRoutes(familyGroups,id=>points.get(id),ancestorArrowIds,[...this.visibleIds]);
+        ordered = separateSharedParentChildRows(ordered,familyGroups,relationships,
+          [siblingAnchorId,ancestorAnchorId,this.viewTargetId,this.focusedId],(before,after,households)=>{
+            const ids=new Set(households.map(g=>g.familyId));
+            const score = routes => routes.reduce((v,r)=>v+Object.values(r.crossings).flat().length,0);
+            const old=plan(before), next=plan(after);
+            const distinctBefore=old.filter(r=>ids.has(r.familyId));
+            const distinctAfter=next.filter(r=>ids.has(r.familyId));
+            const between=(v,a,b)=>v>Math.min(a,b)+1e-6 && v<Math.max(a,b)-1e-6;
+            const parts = r => familyRouteParts(r).map(({points:[[x1,y1],[x2,y2]]})=>({x1,y1,x2,y2,
+              horizontal:Math.abs(y1-y2)<1e-6}));
+            const familyIntersections = routes => routes.reduce((n,r,i)=>n+routes.slice(i+1).reduce((sum,q)=>
+              sum+parts(r).reduce((s,a)=>s+parts(q).filter(b=>{
+                if(a.horizontal===b.horizontal)return false;
+                const h=a.horizontal?a:b,v=a.horizontal?b:a;
+                return between(v.x1,h.x1,h.x2) && between(h.y1,v.y1,v.y2);
+              }).length,0),0),0);
+            const oldPair=familyIntersections(distinctBefore),newPair=familyIntersections(distinctAfter);
+            const width=routes=>routes.reduce((total,r)=>total+r.maxX-r.minX,0);
+            const corridors=ancestryCorridorPenalties(before,relationships,this.viewTargetId);
+            if (ancestryCorridorPenalties(after,relationships,this.viewTargetId).some((n,i)=>n>corridors[i]+1e-6)) return false;
+            return score(next)<=score(old) && (newPair<oldPair ||
+              (newPair===oldPair && width(distinctAfter)<width(distinctBefore)-.2));
+          });
       }
       for (const [id, point] of ordered) {
         const previous=planar.get(id);

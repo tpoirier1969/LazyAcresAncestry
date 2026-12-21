@@ -1238,7 +1238,10 @@
         "1 BIRT\n2 DATE ABT 1660",
         "1 SOUR @S_LAA_LAC_1671_DANIEL_LEBLANC@",
         "1 SOUR @S_LAA_C2572_ANDRE_LEBLANC_1686@",
-        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@",
+        "1 DEAT\n2 DATE 4 MAY 1743\n2 PLAC Grand-Pré, Acadie\n2 SOUR @S_LAA_RGP_ANDRE_LEBLANC_1743@",
+        "1 BURI\n2 DATE 5 MAY 1743\n2 PLAC Saint-Charles-des-Mines, Grand-Pré, Acadie\n2 SOUR @S_LAA_RGP_ANDRE_LEBLANC_1743@",
+        "1 SOUR @S_LAA_RGP_ANDRE_LEBLANC_1743@"
       ]
     },
     {
@@ -1252,7 +1255,11 @@
         "1 FAMS @F_LAA_ANDRE_LEBLANC_MARIE_DUGAS@",
         "1 BIRT\n2 DATE ABT 1667",
         "1 SOUR @S_LAA_C2572_ANDRE_LEBLANC_1686@",
-        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+        "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@",
+        "1 DEAT\n2 DATE 13 JAN 1734\n2 PLAC Grand-Pré, Acadie\n2 SOUR @S_LAA_RGP_MARIE_DUGAS_1734@",
+        "1 BURI\n2 DATE 14 JAN 1734\n2 PLAC Saint-Charles-des-Mines, Grand-Pré, Acadie\n2 SOUR @S_LAA_RGP_MARIE_DUGAS_1734@",
+        "1 SOUR @S_LAA_RGP_MARIE_DUGAS_1734@",
+        "1 FAMC @F2048@"
       ]
     },
     {
@@ -1807,6 +1814,16 @@
         "1 CHIL @I_LAA_JEAN_LEBLANC_DUGAS_1704@",
         "1 SOUR @S_LAA_C2572_ANDRE_LEBLANC_1686@",
         "1 SOUR @S_LAA_GAUDET_LEBLANC_BOURGEOIS_1704@"
+      ]
+    },
+    {
+      "id": "F2048",
+      "kind": "FAM",
+      "before": "1d6df85e725da8d0734d452e581581136ead9fb8fbe092da8d06a4343593c4ef",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_MARIE_DUGAS_LEBLANC_1686@",
+        "1 SOUR @S_LAA_RGP_MARIE_DUGAS_1734@"
       ]
     },
     {
@@ -2467,6 +2484,26 @@
       "add": [
         "1 TITL Library and Archives Canada, 1686 Port-Royal census, p 27, C-2572 image 28",
         "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/28"
+      ]
+    },
+    {
+      "id": "S_LAA_RGP_ANDRE_LEBLANC_1743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Amis de Grand-Pré burial index, RGP-3 p40, André LeBlanc",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/burials-St-Charles-des-Mines.pdf#page=11"
+      ]
+    },
+    {
+      "id": "S_LAA_RGP_MARIE_DUGAS_1734",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Amis de Grand-Pré burial index, RGP-2 p132, Marie Dugas",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/burials-St-Charles-des-Mines.pdf#page=6"
       ]
     },
     {

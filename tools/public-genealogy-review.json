@@ -1012,6 +1012,59 @@
         "SOUR @S_LAA_GLADU_BERTHIER_DEATH_1792@",
         "SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@"
       ]
+    },
+    {
+      "id": "I48574661187",
+      "take": [
+        "FAMS @F_LAA_GUIMOND_ROY_1685@",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_GUIMOND_1660"
+    },
+    {
+      "id": "I350187505616",
+      "drop": [
+        "FAMC @F1417@",
+        "DEAT"
+      ],
+      "take": [
+        "FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350187505610",
+      "drop": [
+        "FAMC @F1417@"
+      ],
+      "take": [
+        "FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
+    },
+    {
+      "id": "I350187505618",
+      "drop": [
+        "FAMC @F1417@"
+      ],
+      "take": [
+        "FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
+    },
+    {
+      "id": "I350187505614",
+      "drop": [
+        "FAMC @F1417@"
+      ],
+      "take": [
+        "FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
     }
   ],
   "families": [
@@ -1451,6 +1504,23 @@
         "WIFE @I_LAA_MARGUERITE_ARSENEAU_LAMBERT@",
         "SOUR @S_LAA_WHITE_LAMBERT_ARSENEAU@"
       ]
+    },
+    {
+      "id": "F1417",
+      "drop": [
+        "MARR",
+        "CHIL @I350187505616@",
+        "CHIL @I350187505610@",
+        "CHIL @I350187505618@",
+        "CHIL @I350187505614@"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
+    },
+    {
+      "id": "F_LAA_GUIMOND_ROY_1685"
     }
   ],
   "retire": [
@@ -1791,6 +1861,36 @@
       "id": "I350154896241",
       "sourceId": "S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
+    },
+    {
+      "id": "I48574661187",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+    },
+    {
+      "id": "I_LAA_CLAUDE_GUIMOND_1660",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+    },
+    {
+      "id": "I350187505616",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+    },
+    {
+      "id": "I350187505610",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+    },
+    {
+      "id": "I350187505618",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+    },
+    {
+      "id": "I350187505614",
+      "sourceId": "S_LAA_SGQ_ANNE_ROY_ANCETRE_309",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
     }
   ],
   "historicalAliasEvidence": [

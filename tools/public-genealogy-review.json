@@ -891,6 +891,43 @@
     },
     {
       "id": "I_LAA_GUILLAUME_TRAHAN_BENOIT_1667"
+    },
+    {
+      "id": "I350185298586",
+      "drop": [
+        "FAMC @F469@",
+        "BIRT",
+        "BAPM"
+      ],
+      "take": [
+        "FAMC @F1754@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
+      "id": "I350185298587",
+      "drop": [
+        "FAMC @F469@",
+        "BIRT",
+        "BAPM"
+      ],
+      "take": [
+        "FAMC @F1754@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_CAP_ST_IGNACE_POIRIER_1763@"
+      ]
+    },
+    {
+      "id": "I350185298585",
+      "drop": [
+        "FAMS @F1754@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_GAUDET_POIRIER_1722"
     }
   ],
   "families": [
@@ -1291,6 +1328,26 @@
     },
     {
       "id": "F_LAA_TRAHAN_BENOIT_1693"
+    },
+    {
+      "id": "F469",
+      "drop": [
+        "CHIL @I350185298586@",
+        "CHIL @I350185298587@"
+      ]
+    },
+    {
+      "id": "F1754",
+      "drop": [
+        "WIFE",
+        "MARR"
+      ],
+      "take": [
+        "WIFE",
+        "CHIL",
+        "MARR",
+        "SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@"
+      ]
     }
   ],
   "retire": [

@@ -1531,6 +1531,59 @@
       ]
     },
     {
+      "id": "I350185298586",
+      "kind": "INDI",
+      "before": "16dbba6e7e42f625d7c39a8d11dc256ddb20bfce2f87f4ea654a2ad53cae6f1e",
+      "drop": [
+        "1 FAMC @F469@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 BIRT\n2 DATE 1761\n2 PLAC Cap-Saint-Ignace, Québec, Canada",
+        "1 BAPM\n2 DATE 27 NOV 1761\n2 PLAC Saint-Ignace-de-Loyola, Cap-Saint-Ignace, Québec, Canada",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
+      "id": "I350185298587",
+      "kind": "INDI",
+      "before": "7cf5017827b2e1ca813192abebec148cf7ee9ebe449a8b3157725016ea6bda31",
+      "drop": [
+        "1 FAMC @F469@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F1754@",
+        "1 BIRT\n2 DATE 25 AUG 1763\n2 PLAC Cap-Saint-Ignace, Québec, Canada",
+        "1 BAPM\n2 DATE 31 AUG 1763\n2 PLAC Saint-Ignace-de-Loyola, Cap-Saint-Ignace, Québec, Canada",
+        "1 SOUR @S_LAA_CAP_ST_IGNACE_POIRIER_1763@"
+      ]
+    },
+    {
+      "id": "I350185298585",
+      "kind": "INDI",
+      "before": "9c26c9be4bd0609893ed848fd5aa941d58f3f879cc47f99b9a56421060c64a90",
+      "drop": [
+        "1 FAMS @F1754@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I_LAA_MARIE_GAUDET_POIRIER_1722",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gaudet/\n2 GIVN Marie\n2 SURN Gaudet",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1722",
+        "1 FAMS @F1754@",
+        "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@",
+        "1 SOUR @S_LAA_POIRIER_GAUDET_BOIS_FRANCS@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2202,6 +2255,31 @@
         "1 WIFE @I350045118361@",
         "1 CHIL @I48570996942@",
         "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+      ]
+    },
+    {
+      "id": "F469",
+      "kind": "FAM",
+      "before": "82bf760dcff75eed1e506f16aee652bc5e5c2fe4ea37f69ea515778f7f88d5d2",
+      "drop": [
+        "1 CHIL @I350185298586@",
+        "1 CHIL @I350185298587@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1754",
+      "kind": "FAM",
+      "before": "352d97f0858b20a61d92ea530cf92d9529869aa5d6cb26ce493e330579f9dd3f",
+      "drop": [
+        "1 WIFE @I350185298585@"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_MARIE_GAUDET_POIRIER_1722@",
+        "1 CHIL @I350185298586@",
+        "1 CHIL @I350185298587@",
+        "1 MARR\n2 DATE 10 JUN 1745\n2 PLAC Beaubassin, Acadie",
+        "1 SOUR @S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745@"
       ]
     },
     {
@@ -3078,6 +3156,36 @@
       "add": [
         "1 TITL Les Mines, Acadie: original 1693 census, household of Guillaume Trahan and Jacqueline Benoist (LAC C-2572, image 90)",
         "1 WWW https://data2.archives.ca/e/e081/e002014403.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_GAUDET_BOIS_FRANCS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Histoire des Bois-Francs, vol. III, scanned p. 121: Pierre Poirier and Marie Gaudet household; Claude baptized 27 November 1761 in Cap-Saint-Ignace",
+        "1 WWW https://www.patrimoinequebec.ca/Archive/BIBLIOTHEQUE/Boisfrancs03.pdf#page=121"
+      ]
+    },
+    {
+      "id": "S_LAA_CAP_ST_IGNACE_POIRIER_1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cap-Saint-Ignace baptism abstract for Marie-Anne-Catherine Poirier, born 25 August and baptized 31 August 1763, daughter of Pierre Poirier and Marie Gaudet",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marie-Anne-Catherine&pid=860737"
+      ]
+    },
+    {
+      "id": "S_LAA_BEAUBASSIN_POIRIER_GAUDET_1745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH marriage of Pierre Poirier and Marie Gaudet, Beaubassin, 10 June 1745, abstracted by the Drouin Institute",
+        "1 WWW https://www.genealogiequebec.com/fr/noms-familles/poirier"
       ]
     },
     {

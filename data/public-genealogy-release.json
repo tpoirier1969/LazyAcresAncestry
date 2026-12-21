@@ -1964,6 +1964,48 @@
       ]
     },
     {
+      "id": "I_LAA_CLAUDE_GUERINEAU_1501",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Guérineau/\n2 GIVN Claude\n2 SURN Guérineau",
+        "1 SEX M",
+        "1 FAMS @F_LAA_GUERINEAU_JUMAULT@",
+        "1 BIRT\n2 DATE BEF 15 FEB 1501\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 DEAT\n2 DATE BEF 6 JUL 1526\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_JUMAULT_1501",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Jumault/\n2 GIVN Marguerite\n2 SURN Jumault",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GUERINEAU_JUMAULT@",
+        "1 BIRT\n2 DATE BEF 11 JUN 1489\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 DEAT\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I48571037651",
+      "kind": "INDI",
+      "before": "bc2cfcc689a86c788f91800405dc9def70ba5a3108bf752a40b307f2b5180982",
+      "drop": [
+        "1 FAMC @F30@"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_GUERINEAU_JUMAULT@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2784,9 +2826,24 @@
       "before": "9793ca73e934928051ae476204e76bea19928a39c2c0ab445be84f6735f9ccff",
       "drop": [
         "1 CHIL @I48571039077@",
-        "1 CHIL @I48571038078@"
+        "1 CHIL @I48571038078@",
+        "1 MARR"
       ],
-      "add": []
+      "add": [
+        "1 MARR\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
+      ]
+    },
+    {
+      "id": "F_LAA_GUERINEAU_JUMAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLAUDE_GUERINEAU_1501@",
+        "1 WIFE @I_LAA_MARGUERITE_JUMAULT_1501@",
+        "1 CHIL @I48571037651@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
     },
     {
       "id": "I352090810574",
@@ -2875,16 +2932,8 @@
       "before": "8ed5e3f903b307c699ae43485798c8ad8d5ba6d3bb235cf4bb4e1a78dcad8e9e",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
-      ]
-    },
-    {
-      "id": "I48571037651",
-      "kind": "INDI",
-      "before": "bc2cfcc689a86c788f91800405dc9def70ba5a3108bf752a40b307f2b5180982",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
       ]
     },
     {
@@ -3892,6 +3941,16 @@
       ]
     },
     {
+      "id": "S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Transcription of Jehanne Dupré inventory and extracts of Guérineau/Jumault family documents, MC/ET/III/46",
+        "1 WWW https://conversationsancetres.wordpress.com/2021/12/17/145-louis-hebert-ascendance-par-les-femmes/"
+      ]
+    },
+    {
       "id": "S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619",
       "kind": "SOUR",
       "before": null,
@@ -3919,6 +3978,16 @@
       "add": [
         "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
         "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_PARIS_DUPRE_INVENTORY_1537",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paris notarial inventory of Jehanne Dupré, 4 April 1537, AN MC/ET/III/46, image 7",
+        "1 WWW https://www.geneanet.org/registres/view/30430/7"
       ]
     },
     {
@@ -4200,6 +4269,30 @@
       "id": "I48571038078",
       "kind": "INDI",
       "before": "a9312bab0f5b7a2ecbd56ac53bfe6fbbb67425e5f2f1a24e274c10228dc586b1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460271624",
+      "kind": "INDI",
+      "before": "09d6afc85ce99aeb66e26703d3564f2572814156315b1aa139bb642529237ed5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955574",
+      "kind": "INDI",
+      "before": "85011d2c4856388b8e0e337ffa10018dab70a16c1a9dda17cb4a69b91bbb7239",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F30",
+      "kind": "FAM",
+      "before": "ab6d5da53ef93d3ffaa99c87cc034a8fbf7a0d4776bc7259e04c7594add97645",
       "drop": [],
       "add": [],
       "retire": true

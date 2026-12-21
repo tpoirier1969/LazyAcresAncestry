@@ -2047,6 +2047,22 @@
       ]
     },
     {
+      "id": "I350149113641",
+      "kind": "INDI",
+      "before": "d26a9244215813e16532e8f45bc42e5b0f92908a3efe78cb32a9f652ce2b6637",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 991\n2 SOUR @S_LAA_ROUCY_COUNCIL_REIMS_991@",
+        "1 DEAT\n2 DATE AFT 991\n2 SOUR @S_LAA_ROUCY_GISELBERT_NECROLOGY@",
+        "1 BURI\n2 PLAC Saint-Remi Abbey, Reims, France\n2 SOUR @S_LAA_ROUCY_GISELBERT_NECROLOGY@",
+        "1 SOUR @S_LAA_ROUCY_COUNCIL_REIMS_991@",
+        "1 SOUR @S_LAA_ROUCY_GISELBERT_NECROLOGY@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -4012,6 +4028,26 @@
       "add": [
         "1 TITL Paris notarial inventory of Jehanne Dupré, 4 April 1537, AN MC/ET/III/46, image 7",
         "1 WWW https://www.geneanet.org/registres/view/30430/7"
+      ]
+    },
+    {
+      "id": "S_LAA_ROUCY_COUNCIL_REIMS_991",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acta concilii Remensis (991), MGH Scriptores III, p. 661",
+        "1 WWW https://www.dmgh.de/mgh_ss_3/index.htm#page/661/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_ROUCY_GISELBERT_NECROLOGY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL The Henry Project: Ragenold of Roucy, source discussion on Giselbert, with Saint-Remi epitaph cited from Moranvillé",
+        "1 WWW https://fasg.org/projects/henryproject/data/ragen000.htm"
       ]
     },
     {

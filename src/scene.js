@@ -2,6 +2,7 @@ import { familyDisplayIndex, familyPartnerOptions, projectFamilyDisplay, visible
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
+import { planFoldedSiblingRails } from './sibling-rail-routing.js';
 import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactDetachedBranches, compactCrossedParentHouseholds, separateSharedParentChildRows } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
 import { solveFocusedZoomAnchor } from './zoom-anchor.js';
@@ -673,25 +674,31 @@ export class GlobeScene extends CoreGlobeScene {
     // A worker may still be planning routes, or a legacy family record may
     // contain a parent edge not covered by a grouped route. Draw real edges
     // as a fallback rather than showing cards without their connectors.
-    this.drawUnroutedRelationships(camera);
-    if (this.relationshipPath || !this.siblingBridgeLinks?.length) return;
-    // The dashed bracket denotes shared parentage when the parent plaques
-    // are folded. It is intentionally distinct from the solid marriage and
-    // descent lines and never creates a genealogical edge.
-    const ctx=this.ctx;
-    ctx.save();
-    ctx.setLineDash([4,4]);
-    for(const {from,to} of this.siblingBridgeLinks){
-      const a=this.surfaceXY(this.positions.get(from)), b=this.surfaceXY(this.positions.get(to));
-      if(!a||!b)continue;
-      const railY=Math.max(a.y,b.y)+1.65;
-      const metrics = relationshipLineMetrics(camera.centerZ - this.radius);
-      this.drawSurfacePolyline([[a.x,a.y],[a.x,railY],[b.x,railY],[b.x,b.y]],camera,RELATIONSHIP_COLORS.rail,metrics.primary,metrics.haloExtra);
+    const plan = this.relationshipPlan;
+    const bridges = !this.relationshipPath && this.siblingBridgeLinks?.length ? this.siblingBridgeLinks : null;
+    const cached = bridges && this.siblingRailGeometry;
+    const needsPlan = bridges && (!cached || cached.plan!==plan || cached.positions!==this.positions || cached.bridges!==bridges);
+    const familyStrokes = needsPlan ? plan.familyRoutes.flatMap(route=>familyRouteParts(route).map(part=>part.points)) : null;
+    this.drawUnroutedRelationships(camera,familyStrokes);
+    if (!bridges) return;
+    if (needsPlan) {
+      const points = new Map([...this.positions].map(([id,pos])=>[id,this.surfaceXY(pos)]).filter(([,p])=>p));
+      for (const [from,to] of plan.spousePairs || []) {
+        const a=points.get(from), b=points.get(to);
+        if (a&&b&&!plan.familyPairKeys.has(pairKey(from,to))) {
+          const y=(a.y+b.y)/2;
+          familyStrokes.push([[a.x,y],[b.x,y]]);
+        }
+      }
+      this.siblingRailGeometry = {plan,positions:this.positions,bridges,lines:planFoldedSiblingRails(bridges,points,familyStrokes)};
     }
-    ctx.restore();
+    const metrics = relationshipLineMetrics(camera.centerZ-this.radius);
+    for(const line of this.siblingRailGeometry.lines) {
+      this.drawSurfacePolyline(line,camera,RELATIONSHIP_COLORS.rail,metrics.primary,metrics.haloExtra,{track:true,dotted:true});
+    }
   }
 
-  drawUnroutedRelationships(camera) {
+  drawUnroutedRelationships(camera, familyStrokes = null) {
     const plan = this.relationshipPlan;
     const parentEdges = new Set(), routedCouples = new Set();
     for (const route of plan.familyRoutes || []) {
@@ -706,7 +713,14 @@ export class GlobeScene extends CoreGlobeScene {
     }
     for (const [a, b] of plan.spousePairs || []) {
       const key = pairKey(a, b);
-      if (plan.familyPairKeys.has(key) && !routedCouples.has(key)) this.drawCoupleBar(a, b, camera);
+      if (plan.familyPairKeys.has(key) && !routedCouples.has(key)) {
+        this.drawCoupleBar(a, b, camera);
+        const from=familyStrokes&&this.surfaceXY(this.positions.get(a)),to=familyStrokes&&this.surfaceXY(this.positions.get(b));
+        if (from&&to) {
+          const y=(from.y+to.y)/2;
+          familyStrokes.push([[from.x,y],[to.x,y]]);
+        }
+      }
     }
     const metrics = relationshipLineMetrics(camera.centerZ - this.radius);
     const drawn = new Set();
@@ -719,10 +733,12 @@ export class GlobeScene extends CoreGlobeScene {
       if (!a || !b) continue;
       drawn.add(key);
       const y = (a.y + b.y) / 2;
-      this.drawSurfacePolyline([[a.x,a.y],[a.x,y],[b.x,y],[b.x,b.y]],
+      const points = [[a.x,a.y],[a.x,y],[b.x,y],[b.x,b.y]];
+      if (familyStrokes) for(let i=1;i<points.length;i++) familyStrokes.push([points[i-1],points[i]]);
+      this.drawSurfacePolyline(points,
         camera, (!this.relationshipPath || this.relationshipPath.kind === 'surname-line') &&
           this.directTrace?.isDirectEdge(link) ? RELATIONSHIP_COLORS.direct : RELATIONSHIP_COLORS.descent,
-        metrics.primary, metrics.haloExtra);
+        metrics.primary, metrics.haloExtra, { track:true, soleChildId:link.to });
     }
   }
 
@@ -775,7 +791,7 @@ export class GlobeScene extends CoreGlobeScene {
       const { c, d } = hit.placement;
       const tilt = Math.hypot(c,d);
       if (!tilt) continue;
-      const point = [0,8,16].flatMap(extra=>[0,-13,13,-24,24].map(nudge=>{
+      const point = [0,8,16,24].flatMap(extra=>[0,-13,13,-24,24,-34,34].map(nudge=>{
         const offset=hit.height/2+(radius+4+extra)/tilt;
         return {x:hit.x+c*offset-d*nudge/tilt,y:hit.y+d*offset+c*nudge/tilt};
       })).find(p=>clearance.fits(p.x,p.y,radius) && clearsFamilyRails(p,radius,this.projectedFamilyRails,id));
@@ -892,7 +908,7 @@ export class GlobeScene extends CoreGlobeScene {
         const x=hit.x+side*a*horizontal-b/edge*rise, y=hit.y+side*b*horizontal+a/edge*rise;
         const space=Math.min(...projectedSpouses.map(spouse=>Math.hypot(spouse.x-x,spouse.y-y)));
         return {x,y,side,cost:extra+Math.abs(rise),space};
-      }))).filter(p=>clearance.fits(p.x,p.y,radius));
+      }))).filter(p=>clearance.fits(p.x,p.y,radius) && clearsFamilyRails(p,radius,this.projectedFamilyRails,control.personId));
       options.sort((first,second)=>first.cost-second.cost || second.space-first.space || second.side-first.side);
       if (!options.length) continue;
       const {x,y,side}=options[0];

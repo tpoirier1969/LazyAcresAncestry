@@ -9,6 +9,8 @@
 
 ## Dec. 21 connector clearance
 
+- v0.4.608: Fit open family is a manual camera action in the left menu. It frames only the open branches, does not open or hide people, preserves the selected person, and leaves the view alone if a readable fit is unavailable. Folded-parent dashed rails use family connector and plaque clearance, select a nearby free lane where possible, and break at an unavoidable conflicting stroke rather than suggesting a false junction. Family and branch button placement now checks projected strokes, including dashed and fallback connectors. No relationship, portrait, or GEDCOM changes. This release does not change the sphere radius or generation spacing. Tests: open-family-frame unit/browser, family-display browser, and Kauppila–Maki routing. Revert this isolated display release to reverse.
+
 - v0.4.607 is a presentation-only change: leave more room below wrapped compact captions, keep overlapping horizontal tracks distinct, and try coordinated child-row or rail placement for two unions sharing a parent. Keep spouse blocks, full-sibling order, focal person, and recorded parent links intact. Do not change the GEDCOM for a routing defect. Regression: `tests/kauppila-maki-routes.test.mjs`.
 
 ## Remarkable Lives profile links

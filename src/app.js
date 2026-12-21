@@ -322,6 +322,7 @@ function wireNavigation(archiveSession) {
     if (rail.classList.contains('is-open')) {
       setRailOpen(false, { restoreFocus: button.dataset.action !== 'search' });
     }
+    if (button.dataset.action === 'fit-family') { fitOpenFamily(); return; }
     rail.querySelectorAll('button').forEach(item => item.classList.toggle('active', item === button));
     switch (button.dataset.action) {
       case 'home': goHome(); break;
@@ -391,6 +392,32 @@ function toggleSurnameLine() {
     bottom:Math.min(rect.bottom,topOf('.line-focus-status'),topOf('.interaction-hint'))-rect.top-10,
   };
   scene.showRelationshipPath(result, visibleMapFocusPoint(),bounds);
+}
+
+function fitOpenFamily() {
+  const rect = canvas.getBoundingClientRect();
+  const obstacle = selector => {
+    const element = document.querySelector(selector);
+    return element?.getClientRects().length ? element.getBoundingClientRect() : null;
+  };
+  const railBounds = !compactRail.matches ? obstacle('.rail') : null;
+  const top = Math.max(rect.top, obstacle('.search-shell label')?.bottom ?? rect.top,
+    ...[...document.querySelectorAll('.tree-hud button, .source-pill, .scale-pill, .density-warning')]
+      .filter(element => element.getClientRects().length)
+      .map(element => element.getBoundingClientRect().bottom));
+  const fit = scene.fitOpenFamily({
+    left: Math.max(0,(railBounds?.right ?? rect.left)-rect.left)+18,
+    right: rect.width-18,
+    top: top-rect.top+18,
+    bottom: Math.min(rect.bottom,obstacle('.interaction-hint')?.top ?? rect.bottom)-rect.top-18,
+  });
+  if (!fit) {
+    setLineStatus('These open branches are too wide to fit at a readable size. Close a branch and try again.');
+    return;
+  }
+  placesView?.hide();
+  details.classList.remove('open');
+  if (!linePrevious) setLineStatus();
 }
 
 function goHome() {

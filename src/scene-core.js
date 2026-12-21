@@ -1061,7 +1061,12 @@ export class GlobeScene {
     this.animateCameraTo(target,targetGap);
   }
 
-  fitVisibleLine(focusedId, bounds) {
+  // Frame the already displayed topology without opening a branch or changing selection.
+  fitOpenFamily(bounds) {
+    return this.fitVisibleLine(this.focusedId, bounds, { readableOnly: true });
+  }
+
+  fitVisibleLine(focusedId, bounds, { readableOnly = false } = {}) {
     const knownPeople = new Map((this.people || []).map(person => [person.id, person]));
     const units = [...this.positions].map(([id,unit]) => ({unit,person:knownPeople.get(id)}));
     const {left,right,top,bottom} = bounds || {};
@@ -1080,14 +1085,16 @@ export class GlobeScene {
       const centered = solveFocusedZoomAnchor({local:center,...front,camera,radius:RADIUS,target,iterations:12});
       const pose = centered.solved ? centered : front;
       let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+      let readable = true;
       for(const {unit:local,person} of units) {
         const unit = rotatePoint(local,pose.yaw,pose.pitch);
         const projected = projectSpherePoint(unit,camera,RADIUS);
         const frame = projected && projectedTangentFrame(unit,camera,RADIUS,PLAQUE.width,PLAQUE.height);
-        if (!frame) return null;
+        if (!frame || (readableOnly && !isVisible(unit,projected))) return null;
         // Match the renderer: tiny cards become overview markers; larger
         // cards must fit as full projected artwork, not just as center points.
         const {mode} = plaqueDisplay(frame,tier);
+        if (mode === 'dot') readable = false;
         const label = mode === 'name' ? this.compactLayout(person?.name,112,Boolean(phonePlate)) : null;
         const expanded = mode === 'portrait' ? extendPlaqueFrame(frame,artwork.baseHeight,artwork.topPadding) : null;
         const compact = mode === 'name' ? compactPortraitGeometry(frame) : null;
@@ -1109,7 +1116,7 @@ export class GlobeScene {
           }
         }
       }
-      return {pose,x0,x1,y0,y1};
+      return {pose,x0,x1,y0,y1,readable};
     };
     const at = gap => {
       const projected = projectionAt(gap,desired);
@@ -1125,6 +1132,7 @@ export class GlobeScene {
       const gap=(lo+hi)/2,candidate=at(gap);
       if(fits(candidate)){hi=gap;best=candidate;}else lo=gap;
     }
+    if (readableOnly && !best.readable) return false;
     this.clearHover();
     this.stopMotion();
     this.cancelFocus();
@@ -1228,7 +1236,7 @@ export class GlobeScene {
       this.strokeSampledSurfacePolyline(sampled, 'rgba(255,219,37,.23)', metrics.primary + 15, moving);
       this.strokeSampledSurfacePolyline(sampled, 'rgba(255,239,114,.82)', metrics.primary + 5, moving);
     }
-    this.drawSurfacePolyline(line, camera, RELATIONSHIP_COLORS.couple, metrics.primary, metrics.haloExtra);
+    this.drawSurfacePolyline(line, camera, RELATIONSHIP_COLORS.couple, metrics.primary, metrics.haloExtra, { track: true });
   }
 
   drawFamilyRoute(route, camera) {
@@ -1247,19 +1255,16 @@ export class GlobeScene {
           .map(piece => ({
             sampled: this.sampleSurfacePolyline(piece.points, camera, moving),
             color: RELATIONSHIP_COLORS[piece.direct ? 'direct' : part.color],
-            horizontal: part.key === 'rail' || part.key === 'partners',
+            key: part.key,
             dotted,
             width: piece.direct ? width + .5 : width,
           })))
         .filter(part => part.sampled.length);
     });
     const soleChildId = route.children.length === 1 ? route.children[0].id : null;
-    for (const part of sampledParts) {
-      if (!route.reserveDistinctTracks || !part.horizontal) continue;
-      for (let i = 1; i < part.sampled.length; i++) {
-        const a = part.sampled[i-1], b = part.sampled[i];
-        if (a && b) this.projectedFamilyRails?.push({a,b,soleChildId,halfWidth:(part.width+metrics.haloExtra)/2});
-      }
+    for (const {sampled, key, width} of sampledParts) {
+      this.registerProjectedRail(sampled,width+metrics.haloExtra,
+        key.startsWith('child:') ? soleChildId : null);
     }
     const emphasized = this.relationshipPath && this.relationshipPath.kind !== 'surname-line' && route.children.some(child =>
       route.parents.some(parentId =>
@@ -1406,28 +1411,39 @@ export class GlobeScene {
     ctx.restore();
   }
 
+  registerProjectedRail(sampled, width, soleChildId = null) {
+    if (!this.projectedFamilyRails) return;
+    for (let i=1;i<sampled.length;i++) {
+      const a=sampled[i-1], b=sampled[i];
+      if (a && b) this.projectedFamilyRails.push({a,b,soleChildId,halfWidth:width/2});
+    }
+  }
+
   drawSurfacePolyline(
     xyPoints,
     camera,
     stroke = null,
     width = RELATIONSHIP_LINE_WIDTH,
     haloExtra = 1.35,
+    { track = false, dotted = false, soleChildId = null } = {},
   ) {
     const moving = Boolean(this.drag || this.motionFrame || this.focusFrame);
     const sampled = this.sampleSurfacePolyline(xyPoints, camera, moving);
     if (!sampled.length) return;
+    if (track) this.registerProjectedRail(sampled,width+haloExtra,soleChildId);
     this.strokeSampledSurfacePolyline(
       sampled,
       RELATIONSHIP_COLORS.halo,
       width + haloExtra,
       moving,
+      { dotted },
     );
     this.strokeSampledSurfacePolyline(
       sampled,
       stroke || RELATIONSHIP_COLORS.descent,
       width,
       moving,
-      { shadow: true },
+      { shadow: true, dotted },
     );
   }
 

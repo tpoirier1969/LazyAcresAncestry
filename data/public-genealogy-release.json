@@ -1788,6 +1788,24 @@
       ]
     },
     {
+      "id": "I352061115679",
+      "kind": "INDI",
+      "before": "dac74adef23841b1c95a1d13bff7c9c4a0e212e95607645f0f5418a9bd1d89e4",
+      "drop": [
+        "1 FAMC @F1913@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F1871@",
+        "1 BAPM\n2 DATE 1613\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 BURI\n2 DATE 21 SEP 1617\n2 PLAC Saint-Jean de Mortagne, Orne, France",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@"
+      ]
+    },
+    {
       "id": "F1767",
       "kind": "FAM",
       "before": "88a6247c5c9436c285c5d6e72ccbf41ede9eaf29efb00d2159fc460d2fd39f25",
@@ -2541,6 +2559,24 @@
         "1 CHIL @I350187505614@",
         "1 MARR\n2 DATE 8 OCT 1685\n2 PLAC Québec, Canada",
         "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+      ]
+    },
+    {
+      "id": "F1913",
+      "kind": "FAM",
+      "before": "70eb5f557d40e089c51800b198544283831c4d4cdcf17907097d4720f6d0a08a",
+      "drop": [
+        "1 CHIL @I352061115679@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1871",
+      "kind": "FAM",
+      "before": "6349bbadf107fa0a7c52aba286d89f7a040b890c254b0e3b316d1b54e324a59e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I352061115679@"
       ]
     },
     {
@@ -3527,6 +3563,26 @@
       "add": [
         "1 TITL Société de généalogie de Québec, L’Ancêtre 41 (309), pp. 83–84, Anne Roy",
         "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, Marin Boucher; Jean’s 1613 baptism, Saint-Langis-lès-Mortagne",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/boucher"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHER_BARIL_BURIAL_1617",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marin Boucher and Julienne Baril family study; Jehan’s 1617 burial",
+        "1 WWW https://dubuc-landry.ca/autres/Boucher-Marin-Julienne-Baril.pdf"
       ]
     },
     {

@@ -2247,7 +2247,10 @@
       "add": [
         "1 BIRT\n2 DATE 19 MAY 1719\n2 PLAC Beaubassin, Acadia",
         "1 BAPM\n2 DATE 2 JUN 1719\n2 PLAC Beaubassin, Acadia",
-        "1 SOUR @S_LAA_LAC_POIRIER_HACHE_1719@"
+        "1 SOUR @S_LAA_LAC_POIRIER_HACHE_1719@",
+        "1 FAMS @F_LAA_POIRIER_LABAUVE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_LABAUVE_1746@",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_LABAUVE_1752@"
       ]
     },
     {
@@ -2282,6 +2285,177 @@
       "add": [
         "1 DEAT\n2 DATE BEF 23 JUL 1726",
         "1 SOUR @S_LAA_NSA_POIRIER_BRUN_1726@"
+      ]
+    },
+    {
+      "id": "I48572889831",
+      "kind": "INDI",
+      "before": "8a6083444130d5df74b9cd2cc0dd3f68793d446e6d7de647e7298165f8e7848a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 26 FEB 1748",
+        "1 FAMS @F_LAA_HACHE_RASSICOT_1729@",
+        "1 SOUR @S_LAA_LAC_POIRIER_MYRE_1748@",
+        "1 SOUR @S_LAA_PORT_LA_JOYE_HACHE_RASSICOT_1729@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_RASSICOT_1729",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Rassicot/\n2 GIVN René\n2 SURN Rassicot",
+        "1 SEX M",
+        "1 FAMS @F_LAA_HACHE_RASSICOT_1729@",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_PORT_LA_JOYE_HACHE_RASSICOT_1729@"
+      ]
+    },
+    {
+      "id": "I_LAA_CECILE_LABAUVE_1746",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Labauve/\n2 GIVN Cécile\n2 SURN Labauve",
+        "1 SEX F",
+        "1 FAMS @F_LAA_POIRIER_LABAUVE_1746@",
+        "1 BIRT\n2 DATE ABT 1717\n2 PLAC Acadia",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_LABAUVE_1746@",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_LABAUVE_1752@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_MARIE_POIRIER_LABAUVE_1746",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Poirier/\n2 GIVN Anne Marie\n2 SURN Poirier",
+        "1 SEX F",
+        "1 FAMC @F_LAA_POIRIER_LABAUVE_1746@",
+        "1 BIRT\n2 DATE 23 NOV 1746\n2 PLAC Beaubassin, Acadia",
+        "1 BAPM\n2 DATE 23 NOV 1746\n2 PLAC Beaubassin, Acadia",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_ANNE_MARIE_1746@",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_LABAUVE_1752@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOTILDE_POIRIER_LABAUVE_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clotilde /Poirier/\n2 GIVN Clotilde\n2 SURN Poirier",
+        "1 SEX F",
+        "1 FAMC @F_LAA_POIRIER_LABAUVE_1746@",
+        "1 BIRT\n2 DATE 31 MAY 1748\n2 PLAC Beaubassin, Acadia",
+        "1 BAPM\n2 DATE 24 JUN 1748\n2 PLAC Beaubassin, Acadia",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_CLOTILDE_1748@",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_LABAUVE_1752@"
+      ]
+    },
+    {
+      "id": "I48572891919",
+      "kind": "INDI",
+      "before": "81d898dde2362d51af61422c56b2acc697b749f7f598e4466038175ba3d68134",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1720\n2 PLAC Beaubassin, Acadia",
+        "1 FAMS @F_LAA_POIRIER_BRASSE_1746@",
+        "1 FAMS @F_LAA_POIRIER_RENAUD_1748@",
+        "1 SOUR @S_LAA_LAC_POIRIER_BRASSE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_JEAN_BAPTISTE_1748@",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_RENAUD_1752@",
+        "1 SOUR @S_LAA_BELLE_ILE_JOSEPH_POIRIER_1767@"
+      ]
+    },
+    {
+      "id": "I_LAA_ISABELLE_BRASSE_1746",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Brassé/\n2 GIVN Isabelle\n2 SURN Brassé",
+        "1 SEX F",
+        "1 FAMS @F_LAA_POIRIER_BRASSE_1746@",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_BRASSE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_JEAN_BAPTISTE_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_POIRIER_BRASSE_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Poirier/\n2 GIVN Jean Baptiste\n2 SURN Poirier",
+        "1 SEX M",
+        "1 FAMC @F_LAA_POIRIER_BRASSE_1746@",
+        "1 BIRT\n2 DATE 24 FEB 1748\n2 PLAC Beaubassin, Acadia",
+        "1 BAPM\n2 DATE 24 FEB 1748\n2 PLAC Beaubassin, Acadia",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_JEAN_BAPTISTE_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_URSULE_RENAUD_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Renaud/\n2 GIVN Ursule\n2 SURN Renaud",
+        "1 SEX F",
+        "1 FAMS @F_LAA_POIRIER_RENAUD_1748@",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_RENAUD_1752@",
+        "1 SOUR @S_LAA_BELLE_ILE_JOSEPH_POIRIER_1767@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_POIRIER_RENAUD_1750",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/\n2 GIVN Marie\n2 SURN Poirier",
+        "1 SEX F",
+        "1 FAMC @F_LAA_POIRIER_RENAUD_1748@",
+        "1 BIRT\n2 DATE ABT 1750\n2 PLAC Acadia",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_RENAUD_1752@"
+      ]
+    },
+    {
+      "id": "I48572891923",
+      "kind": "INDI",
+      "before": "f4557108a59cf3c14f1c98bc47810b157de3fcfd9031b2eaeab43cd0f8bcfe3a",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_POIRIER_MYRE_1748@",
+        "1 SOUR @S_LAA_LAC_POIRIER_MYRE_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_PETRONILLE_MYRE_1748",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pétronille /Myre/\n2 GIVN Pétronille\n2 SURN Myre",
+        "1 SEX F",
+        "1 FAMS @F_LAA_POIRIER_MYRE_1748@",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_LAC_POIRIER_MYRE_1748@"
       ]
     },
     {
@@ -3202,6 +3376,74 @@
       "drop": [],
       "add": [
         "1 CHIL @I350186050601@"
+      ]
+    },
+    {
+      "id": "F_LAA_HACHE_RASSICOT_1729",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_RASSICOT_1729@",
+        "1 WIFE @I48572889831@",
+        "1 MARR\n2 DATE 31 OCT 1729\n2 PLAC Port La Joye, Île Saint-Jean, Acadia",
+        "1 SOUR @S_LAA_PORT_LA_JOYE_HACHE_RASSICOT_1729@"
+      ]
+    },
+    {
+      "id": "F_LAA_POIRIER_LABAUVE_1746",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48572891921@",
+        "1 WIFE @I_LAA_CECILE_LABAUVE_1746@",
+        "1 CHIL @I_LAA_ANNE_MARIE_POIRIER_LABAUVE_1746@",
+        "1 CHIL @I_LAA_CLOTILDE_POIRIER_LABAUVE_1748@",
+        "1 MARR\n2 DATE 15 FEB 1746\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAC_POIRIER_LABAUVE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_ANNE_MARIE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_CLOTILDE_1748@"
+      ]
+    },
+    {
+      "id": "F_LAA_POIRIER_BRASSE_1746",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48572891919@",
+        "1 WIFE @I_LAA_ISABELLE_BRASSE_1746@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_POIRIER_BRASSE_1748@",
+        "1 MARR\n2 DATE 23 NOV 1746\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAC_POIRIER_BRASSE_1746@",
+        "1 SOUR @S_LAA_LAC_POIRIER_JEAN_BAPTISTE_1748@"
+      ]
+    },
+    {
+      "id": "F_LAA_POIRIER_RENAUD_1748",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48572891919@",
+        "1 WIFE @I_LAA_URSULE_RENAUD_1748@",
+        "1 CHIL @I_LAA_MARIE_POIRIER_RENAUD_1750@",
+        "1 MARR\n2 DATE 6 OCT 1748\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAROQUE_POIRIER_RENAUD_1752@",
+        "1 SOUR @S_LAA_BELLE_ILE_JOSEPH_POIRIER_1767@"
+      ]
+    },
+    {
+      "id": "F_LAA_POIRIER_MYRE_1748",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48572891923@",
+        "1 WIFE @I_LAA_PETRONILLE_MYRE_1748@",
+        "1 MARR\n2 DATE 26 FEB 1748\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAC_POIRIER_MYRE_1748@"
       ]
     },
     {
@@ -4449,6 +4691,26 @@
       ]
     },
     {
+      "id": "S_LAA_LAC_POIRIER_LABAUVE_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: François Poirier and Cécile Labauve marriage, 15 February 1746",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/130"
+      ]
+    },
+    {
+      "id": "S_LAA_LAROQUE_POIRIER_LABAUVE_1752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1752 La Roque census, François Poirier and Cécile Labauve household",
+        "1 WWW https://www.mwlandry.ca/ref/recensement_du_sieur_de_la_roque.htm"
+      ]
+    },
+    {
       "id": "S_LAA_LAC_POIRIER_HACHE_1722",
       "kind": "SOUR",
       "before": null,
@@ -4476,6 +4738,86 @@
       "add": [
         "1 TITL Beaubassin marriage: Michel Poirier and Marie-Joseph Brun, 23 July 1726",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1125"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_MYRE_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: Michel Poirier and Pétronille Myre marriage, 26 February 1748",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/162"
+      ]
+    },
+    {
+      "id": "S_LAA_PORT_LA_JOYE_HACHE_RASSICOT_1729",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Port La Joye register: Marie Haché and René Rassicot marriage, 31 October 1729",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=hache&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_ANNE_MARIE_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: Anne Marie Poirier birth and baptism, 23 November 1746",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/148"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_CLOTILDE_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: Clotilde Poirier birth and baptism, 1748",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/167"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_BRASSE_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: Joseph Poirier and Isabelle Brassé marriage, 23 November 1746",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/148"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_JEAN_BAPTISTE_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin register: Jean Baptiste Poirier birth and baptism, 24 February 1748",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/162"
+      ]
+    },
+    {
+      "id": "S_LAA_LAROQUE_POIRIER_RENAUD_1752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1752 La Roque census, Joseph Poirier and Ursule Renaud household",
+        "1 WWW https://www.islandregister.com/1752_page4.html"
+      ]
+    },
+    {
+      "id": "S_LAA_BELLE_ILE_JOSEPH_POIRIER_1767",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph Poirier’s declaration at Belle-Île-en-Mer, 13 February 1767",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a6/Collection_des_documents_in%C3%A9dits_sur_le_Canada_et_l%27Am%C3%A9rique_%28microforme%29_%28IA_cihm_05324%29.pdf#page=15"
       ]
     },
     {

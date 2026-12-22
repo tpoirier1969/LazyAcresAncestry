@@ -2267,6 +2267,80 @@
         "FAMS",
         "SOUR @S_LAA_BELLE_ILE_JUDITH_BOUDROT@"
       ]
+    },
+    {
+      "id": "I352177549259",
+      "drop": [],
+      "take": [
+        "NAME Peder Anton Oleson /Liset/",
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@",
+        "SOUR @S_LAA_NORWAY_1910_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I352467407177",
+      "drop": [],
+      "take": [
+        "NAME Ragna Oladotter /Liset/",
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I352467407176",
+      "drop": [],
+      "take": [
+        "NAME Edvard Peder Olason /Liseth/",
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I40539309059",
+      "drop": [],
+      "take": [
+        "NAME Jorgine /Berentsdatter/",
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@",
+        "SOUR @S_LAA_NORWAY_1910_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I40539309058",
+      "drop": [
+        "FAMS @F421@",
+        "BIRT"
+      ],
+      "take": [
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@",
+        "SOUR @S_LAA_NORWAY_1910_LISETH_HOUSEHOLD@",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352177549260",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I40538616025",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I352467407178",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "I352177549261",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
     }
   ],
   "families": [
@@ -3079,6 +3153,23 @@
         "CHIL",
         "MARR"
       ]
+    },
+    {
+      "id": "F378",
+      "drop": [
+        "CHIL @I352467407172@",
+        "CHIL @I352467407174@"
+      ],
+      "take": []
+    },
+    {
+      "id": "F1869",
+      "drop": [
+        "MARR"
+      ],
+      "take": [
+        "MARR"
+      ]
     }
   ],
   "retire": [
@@ -3153,7 +3244,12 @@
     "I48571018157",
     "I48571018162",
     "F2914",
-    "I350142321642"
+    "I350142321642",
+    "I352467407172",
+    "I352467407174",
+    "I352467407168",
+    "I352467407167",
+    "F421"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -3168,7 +3264,11 @@
     "I350036588903",
     "I350036588904",
     "I350036588905",
-    "I352330950277"
+    "I352330950277",
+    "I352467407172",
+    "I352467407174",
+    "I352467407168",
+    "I352467407167"
   ],
   "retainAliasRecords": [
     {
@@ -4070,6 +4170,66 @@
       "id": "I352464253092",
       "sourceId": "S_LAA_BASIA_PELAGIA_DEATH_1891",
       "url": "https://www.basia.famula.pl/en/"
+    },
+    {
+      "id": "I40539309058",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I40539309058",
+      "sourceId": "S_LAA_NORWAY_1910_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1910/14Sogn_og_fjordane/f9101438_hefte.pdf#page=25"
+    },
+    {
+      "id": "I40539309059",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I40539309059",
+      "sourceId": "S_LAA_NORWAY_1910_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1910/14Sogn_og_fjordane/f9101438_hefte.pdf#page=25"
+    },
+    {
+      "id": "I352467407176",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I352177549260",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I352177549259",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I352177549259",
+      "sourceId": "S_LAA_NORWAY_1910_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1910/14Sogn_og_fjordane/f9101438_hefte.pdf#page=25"
+    },
+    {
+      "id": "I352467407177",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I40538616025",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I352467407178",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
+    },
+    {
+      "id": "I352177549261",
+      "sourceId": "S_LAA_NORWAY_1900_LISETH_HOUSEHOLD",
+      "url": "https://xml.arkivverket.no/folketellinger/hefter/1900/14Sogn_og_fjordane/f01438_hefte.pdf#page=11"
     }
   ],
   "historicalAliasEvidence": [

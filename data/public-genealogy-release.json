@@ -3442,6 +3442,20 @@
       ]
     },
     {
+      "id": "I352464253092",
+      "kind": "INDI",
+      "before": "70ed10c9c26eda8728563867af5664b2af6825149a409ffc6f571025ba2c4b0c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1884\n2 PLAC Janowo, Kreis Schroda, Prussia (now Środa Wielkopolska County, Poland)\n2 SOUR @S_LAA_BASIA_PELAGIA_DEATH_1891@",
+        "1 DEAT\n2 DATE 1891\n2 PLAC At sea, on a voyage from Bremen to Baltimore\n2 SOUR @S_LAA_BASIA_SRODA_OWCZARZAK_1882_1891@\n2 SOUR @S_LAA_BASIA_PELAGIA_DEATH_1891@",
+        "1 SOUR @S_LAA_BASIA_PELAGIA_DEATH_1891@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -6592,6 +6606,16 @@
       "add": [
         "1 TITL Vilnis, 4 May 1939 p. 3 — probable Joseph Liepinaitis military funeral, 29 April 1939",
         "1 WWW https://www.spauda2.org/vilnis/archive/1939/1939-05-04-VILNIS.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_PELAGIA_DEATH_1891",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA Środa 1891 death register, Pelagia Owczarzak age 7 (ID 3275159, scan 67)",
+        "1 WWW https://www.basia.famula.pl/en/"
       ]
     },
     {

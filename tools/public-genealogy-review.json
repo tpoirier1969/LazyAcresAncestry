@@ -209,7 +209,13 @@
     {
       "id": "I48571016610",
       "take": [
-        "FAMS @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@"
+        "FAMS @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@",
+        "FAMC @F_LAA_HEBERT_ACADIAN_BROTHERS@",
+        "BIRT"
+      ],
+      "drop": [
+        "FAMC @F1260@",
+        "BIRT"
       ]
     },
     {
@@ -1761,6 +1767,83 @@
     },
     {
       "id": "I_LAA_ANDERS_OLOFSSON_BERG_1619"
+    },
+    {
+      "id": "I48570997589",
+      "take": [
+        "FAMC @F_LAA_HEBERT_ACADIAN_BROTHERS@",
+        "BIRT"
+      ],
+      "drop": [
+        "FAMC @F1260@",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48571015852",
+      "drop": [
+        "FAMS @F1260@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48571016600",
+      "drop": [
+        "FAMS @F1260@"
+      ]
+    },
+    {
+      "id": "I48571016608",
+      "take": [
+        "BAPM"
+      ],
+      "drop": [
+        "FAMC @F1260@",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I48571018152",
+      "take": [
+        "BIRT",
+        "FAMS @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48571019435",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_JEAN_ROLLET_ANNE_COGU@",
+        "FAMS @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@"
+      ],
+      "drop": [
+        "BIRT",
+        "FAMC @F2549@"
+      ]
+    },
+    {
+      "id": "I48574659075",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_ROLLET_SEDAN"
+    },
+    {
+      "id": "I_LAA_ANNE_COGU_SEDAN"
     }
   ],
   "families": [
@@ -1918,12 +2001,6 @@
         "CHIL @I48570997610@",
         "CHIL @I48571011643@",
         "CHIL @I48571011645@"
-      ]
-    },
-    {
-      "id": "F1260",
-      "drop": [
-        "CHIL @I48571016605@"
       ]
     },
     {
@@ -2421,6 +2498,27 @@
     },
     {
       "id": "F_LAA_BERG_SKUTE_1645"
+    },
+    {
+      "id": "F_LAA_HEBERT_ACADIAN_BROTHERS"
+    },
+    {
+      "id": "F1371",
+      "drop": [
+        "CHIL @I48571036758@"
+      ]
+    },
+    {
+      "id": "F2549",
+      "drop": [
+        "CHIL @I48571019435@"
+      ]
+    },
+    {
+      "id": "F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601"
+    },
+    {
+      "id": "F_LAA_JEAN_ROLLET_ANNE_COGU"
     }
   ],
   "retire": [
@@ -2485,7 +2583,10 @@
     "I352048615626",
     "I352048615643",
     "I352048615668",
-    "I352048615755"
+    "I352048615755",
+    "F1260",
+    "I48571016606",
+    "I48571036758"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -3207,6 +3308,101 @@
       "id": "I_LAA_ANDERS_OLOFSSON_BERG_1619",
       "sourceId": "S_LAA_SKUTENHIELM_ELGENSTIERNA",
       "url": "https://www.adelsvapen.com/genealogi/Skutenhielm_nr_1462"
+    },
+    {
+      "id": "I48571016610",
+      "sourceId": "S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988",
+      "url": "https://www.werelate.org/wiki/Person:Etienne_Hebert_(17)"
+    },
+    {
+      "id": "I48571016610",
+      "sourceId": "S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Hebert_Jean&pid=18749"
+    },
+    {
+      "id": "I48570997589",
+      "sourceId": "S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988",
+      "url": "https://www.werelate.org/wiki/Person:Etienne_Hebert_(17)"
+    },
+    {
+      "id": "I48570997589",
+      "sourceId": "S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Hebert_Jean&pid=18749"
+    },
+    {
+      "id": "I48571015852",
+      "sourceId": "S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988",
+      "url": "https://www.werelate.org/wiki/Person:Etienne_Hebert_(17)"
+    },
+    {
+      "id": "I48571016600",
+      "sourceId": "S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988",
+      "url": "https://www.werelate.org/wiki/Person:Etienne_Hebert_(17)"
+    },
+    {
+      "id": "I48571016600",
+      "sourceId": "S_LAA_HABERT_DESCARTES_BAPTISM_1638",
+      "url": "https://www.ville-descartes.fr/index.php?id_article=35&id_categorieA=3&page=article"
+    },
+    {
+      "id": "I48571016608",
+      "sourceId": "S_LAA_HABERT_DESCARTES_BAPTISM_1638",
+      "url": "https://www.ville-descartes.fr/index.php?id_article=35&id_categorieA=3&page=article"
+    },
+    {
+      "id": "I48571018152",
+      "sourceId": "S_LAA_LOUIS_HEBERT_FICHIER_350070",
+      "url": "https://www.fichierorigine.com/fr/repertoire/hebert-4"
+    },
+    {
+      "id": "I48571018152",
+      "sourceId": "S_LAA_HEBERT_ROLLET_MARRIAGE_1601",
+      "url": "https://www.cfqlmc.org/pdf/Mariage-Hebert-Rollet.pdf#page=1"
+    },
+    {
+      "id": "I48571019435",
+      "sourceId": "S_LAA_MARIE_ROLLET_FICHIER_390073",
+      "url": "https://www.fichierorigine.com/fr/repertoire/rolet/-rollet"
+    },
+    {
+      "id": "I48571019435",
+      "sourceId": "S_LAA_HEBERT_ROLLET_MARRIAGE_1601",
+      "url": "https://www.cfqlmc.org/pdf/Mariage-Hebert-Rollet.pdf#page=1"
+    },
+    {
+      "id": "I48571019435",
+      "sourceId": "S_LAA_ROLLET_SEDAN_1577",
+      "url": "https://conversationsancetres.wordpress.com/2024/04/22/189-marie-rolet-acte-de-bapteme/"
+    },
+    {
+      "id": "I48574659075",
+      "sourceId": "S_LAA_GUILLAUME_HEBERT_PATRIMOINE",
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=26805&methode=consulter&type=pge"
+    },
+    {
+      "id": "I48571015852",
+      "sourceId": "S_LAA_LOUIS_HEBERT_FICHIER_350070",
+      "url": "https://www.fichierorigine.com/fr/repertoire/hebert-4"
+    },
+    {
+      "id": "I_LAA_JEAN_ROLLET_SEDAN",
+      "sourceId": "S_LAA_MARIE_ROLLET_FICHIER_390073",
+      "url": "https://www.fichierorigine.com/fr/repertoire/rolet/-rollet"
+    },
+    {
+      "id": "I_LAA_JEAN_ROLLET_SEDAN",
+      "sourceId": "S_LAA_ROLLET_SEDAN_1577",
+      "url": "https://conversationsancetres.wordpress.com/2024/04/22/189-marie-rolet-acte-de-bapteme/"
+    },
+    {
+      "id": "I_LAA_ANNE_COGU_SEDAN",
+      "sourceId": "S_LAA_MARIE_ROLLET_FICHIER_390073",
+      "url": "https://www.fichierorigine.com/fr/repertoire/rolet/-rollet"
+    },
+    {
+      "id": "I_LAA_ANNE_COGU_SEDAN",
+      "sourceId": "S_LAA_ROLLET_SEDAN_1577",
+      "url": "https://conversationsancetres.wordpress.com/2024/04/22/189-marie-rolet-acte-de-bapteme/"
     }
   ],
   "historicalAliasEvidence": [

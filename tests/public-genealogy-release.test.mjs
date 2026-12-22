@@ -148,6 +148,30 @@ assert(!after.individuals.get('I350022505638').rawLines.includes('2 DATE 02 NOVE
 assert.deepEqual(acadian.fams,before.individuals.get('I40538616438').fams.filter(f=>f!=='F485'));
 assert(!acadian.rawLines.includes('2 PLAC Chambly, Quebec, Canada'));
 for(const f of acadian.fams)assert.deepEqual(after.families.get(f),before.families.get(f));
+// F1260 conflated unrelated families and an impossible 1806 child.
+const acadianBrothers='F_LAA_HEBERT_ACADIAN_BROTHERS';
+assert(!after.families.has('F1260'));
+assert(!after.individuals.has('I48571016606'));
+assert(!after.individuals.has('I48571036758'));
+assert(!after.families.get('F1371').children.includes('I48571036758'));
+assert(patch.aliases.some(([a,b])=>a==='I48571036758'&&b==='I48570997589'));
+assert.deepEqual(after.families.get(acadianBrothers).children,['I48571016610','I48570997589']);
+assert.equal(after.families.get(acadianBrothers).husb,null);
+assert.equal(after.families.get(acadianBrothers).wife,null);
+for(const id of ['I48571016610','I48570997589']) assert(after.individuals.get(id).famc.some(f=>f.familyId===acadianBrothers));
+assert(after.individuals.get('I48571016608').rawLines.includes('2 DATE 2 SEP 1638'));
+for(const f of ['F1264','F1265']) assert.deepEqual(after.families.get(f),before.families.get(f));
+const louisFamily=after.families.get('F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601');
+assert.equal(louisFamily.husb,'I48571018152');
+assert.equal(louisFamily.wife,'I48571019435');
+assert.deepEqual(louisFamily.children,['I48574659075']);
+assert(after.individuals.get('I48574659075').famc.some(f=>f.familyId===louisFamily.id));
+assert(!after.families.get('F2549').children.includes('I48571019435'));
+assert.deepEqual(after.families.get('F_LAA_JEAN_ROLLET_ANNE_COGU').children,['I48571019435']);
+assert(after.individuals.get('I48571019435').rawLines.includes('2 DATE 7 NOV 1577'));
+assert(!after.individuals.get('I48571015852').rawLines.includes('2 DATE 1590'));
+assert.deepEqual(after.families.get('F1921'),before.families.get('F1921'));
+
 // Karin of Linköping is distinct from the Stockholm goldsmith's wife.
 // The false ancestry and its disconnected components have been retired.
 const linkopingKarin=after.individuals.get('I350119607980');
@@ -204,6 +228,12 @@ try {
   assert(live.people.find(p=>p.id==='I48573932791').rawGedcom.saved_records.some(r=>r.url.includes('heritage.canadiana.ca')));
   assert(live.families.find(f=>f.id==='F1499').wife==='I350134545285');
   assert(!live.families.some(f=>f.id==='F485'));
+  assert(!live.families.some(f=>f.id==='F1260'));
+  assert(!live.people.some(p=>p.id==='I48571016606'));
+  assert.deepEqual(live.families.find(f=>f.id===acadianBrothers).children,['I48571016610','I48570997589']);
+  assert(!live.relationships.some(r=>r.type==='parent'&&r.familyId===acadianBrothers));
+  assert(live.people.find(p=>p.id==='I48571016610').rawGedcom.saved_records.some(r=>r.url.includes('werelate.org')));
+
   assert.equal(live.families.find(f=>f.id==='F1909').wife,'I40538615353');
   assert(live.people.find(p=>p.id==='I40538615353').rawGedcom.saved_records.some(r=>r.url.includes('Poirier-1087')));
   const josephte=live.people.find(p=>p.id===dumesnilChild);

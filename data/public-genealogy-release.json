@@ -429,9 +429,16 @@
       "id": "I48571016610",
       "kind": "INDI",
       "before": "ccaf0c04e243fd71aa78c04f1ce3e21358c96f1e113f8e51d847ac8b0cddefc2",
-      "drop": [],
+      "drop": [
+        "1 FAMC @F1260@",
+        "1 BIRT"
+      ],
       "add": [
-        "1 FAMS @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@"
+        "1 FAMS @F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEFRANC@",
+        "1 BIRT\n2 DATE 1621\n2 PLAC France",
+        "1 FAMC @F_LAA_HEBERT_ACADIAN_BROTHERS@",
+        "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
+        "1 SOUR @S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734@"
       ]
     },
     {
@@ -3044,6 +3051,133 @@
       ]
     },
     {
+      "id": "I48570997589",
+      "kind": "INDI",
+      "before": "cc18cc9d6c0d9d8f05217a45f5a149528cedb17ed1d26c5836649309ac1c2529",
+      "drop": [
+        "1 FAMC @F1260@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1625\n2 PLAC France",
+        "1 FAMC @F_LAA_HEBERT_ACADIAN_BROTHERS@",
+        "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
+        "1 SOUR @S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734@"
+      ]
+    },
+    {
+      "id": "I48571015852",
+      "kind": "INDI",
+      "before": "13be2e83b490d36e22166c25e98dd833d743298d7754db52c42840dd59ba53da",
+      "drop": [
+        "1 FAMS @F1260@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 PLAC Paris, France\n2 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@",
+        "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
+        "1 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@"
+      ]
+    },
+    {
+      "id": "I48571016600",
+      "kind": "INDI",
+      "before": "5e1765099502d4cdc07190d5d90affcd55fac98c93a0e355f2c200c26f63cbfe",
+      "drop": [
+        "1 FAMS @F1260@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
+        "1 SOUR @S_LAA_HABERT_DESCARTES_BAPTISM_1638@"
+      ]
+    },
+    {
+      "id": "I48571016608",
+      "kind": "INDI",
+      "before": "71e05255c8f1aa07ce2720024e1f1cfbf8d925616b82e6469fb8da8f55e4ac5a",
+      "drop": [
+        "1 FAMC @F1260@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 2 SEP 1638\n2 PLAC Saint-Georges, La Haye-Descartes, Touraine, France\n2 SOUR @S_LAA_HABERT_DESCARTES_BAPTISM_1638@",
+        "1 SOUR @S_LAA_HABERT_DESCARTES_BAPTISM_1638@"
+      ]
+    },
+    {
+      "id": "I48571018152",
+      "kind": "INDI",
+      "before": "ef779ef7721fde463e333f369228736ed3f2306ab0d580ec0ee2b9deeb538e81",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1575\n2 PLAC Paris, France\n2 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@",
+        "1 FAMS @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@",
+        "1 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@",
+        "1 SOUR @S_LAA_HEBERT_ROLLET_MARRIAGE_1601@"
+      ]
+    },
+    {
+      "id": "I48571019435",
+      "kind": "INDI",
+      "before": "d8cc504846fc7fd38bff6d26fc793f32ee3b30b124ee7b4fc865c941fc34e187",
+      "drop": [
+        "1 FAMC @F2549@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 7 NOV 1577\n2 PLAC Temple protestant, Sedan, Ardennes, France\n2 SOUR @S_LAA_ROLLET_SEDAN_1577@",
+        "1 FAMC @F_LAA_JEAN_ROLLET_ANNE_COGU@",
+        "1 FAMS @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@",
+        "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
+        "1 SOUR @S_LAA_HEBERT_ROLLET_MARRIAGE_1601@",
+        "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
+      ]
+    },
+    {
+      "id": "I48574659075",
+      "kind": "INDI",
+      "before": "5263301cb890595d79068741843f7ef400b4fdf8638d017543e2eabccbea23e3",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1614\n2 PLAC France\n2 SOUR @S_LAA_GUILLAUME_HEBERT_PATRIMOINE@",
+        "1 FAMC @F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601@",
+        "1 SOUR @S_LAA_GUILLAUME_HEBERT_PATRIMOINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_ROLLET_SEDAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Rollet/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JEAN_ROLLET_ANNE_COGU@",
+        "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
+        "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_COGU_SEDAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Cogu/",
+        "1 NAME Anne /Coqu/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JEAN_ROLLET_ANNE_COGU@",
+        "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
+        "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -3281,15 +3415,6 @@
         "1 CHIL @I48571011645@",
         "1 CHIL @I48570997606@",
         "1 CHIL @I48570997610@"
-      ],
-      "add": []
-    },
-    {
-      "id": "F1260",
-      "kind": "FAM",
-      "before": "9e85c7c75cecf24f782fa037bfa58e2a3d30f1915342c1b439c007c7fe7dbd1f",
-      "drop": [
-        "1 CHIL @I48571016605@"
       ],
       "add": []
     },
@@ -4260,6 +4385,62 @@
         "1 WIFE @I_LAA_BRITA_GUDMUNDSDOTTER_SKUTE_1623@",
         "1 MARR\n2 DATE 10 JUN 1645",
         "1 SOUR @S_LAA_SKUTENHIELM_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "F_LAA_HEBERT_ACADIAN_BROTHERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 CHIL @I48571016610@",
+        "1 CHIL @I48570997589@",
+        "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
+        "1 SOUR @S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734@"
+      ]
+    },
+    {
+      "id": "F1371",
+      "kind": "FAM",
+      "before": "117f5386226b10d152dfd3c72e5c332a6da6706b718e6a2c3fa01f93a8f7eb43",
+      "drop": [
+        "1 CHIL @I48571036758@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F2549",
+      "kind": "FAM",
+      "before": "3d3bc95bf78a9a7d09bfd592c12de9b2158ec3fe4eb7723e0fcd9943230a88ee",
+      "drop": [
+        "1 CHIL @I48571019435@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_LOUIS_HEBERT_MARIE_ROLLET_1601",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48571018152@",
+        "1 WIFE @I48571019435@",
+        "1 CHIL @I48574659075@",
+        "1 MARR\n2 DATE 19 FEB 1601\n2 PLAC Saint-Sulpice, Paris, France\n2 SOUR @S_LAA_HEBERT_ROLLET_MARRIAGE_1601@",
+        "1 SOUR @S_LAA_GUILLAUME_HEBERT_PATRIMOINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_ROLLET_ANNE_COGU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_ROLLET_SEDAN@",
+        "1 WIFE @I_LAA_ANNE_COGU_SEDAN@",
+        "1 CHIL @I48571019435@",
+        "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
+        "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
       ]
     },
     {
@@ -5917,6 +6098,56 @@
       ]
     },
     {
+      "id": "S_LAA_LOUIS_HEBERT_FICHIER_350070",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 350070, Louis Hébert",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/hebert-4"
+      ]
+    },
+    {
+      "id": "S_LAA_HABERT_DESCARTES_BAPTISM_1638",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ville de Descartes: Jacques Habert, Quebec pioneer; Jean-Marie Germe, DGFQ p. 552; AGCP no. 3 (1996) p. 27",
+        "1 WWW https://www.ville-descartes.fr/index.php?id_article=35&id_categorieA=3&page=article"
+      ]
+    },
+    {
+      "id": "S_LAA_ROLLET_SEDAN_1577",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sedan Protestant baptism transcripts, SHAS Fonds Philippoteaux carton 3032, 1577 third cahier; Fonds Gourjault",
+        "1 WWW https://conversationsancetres.wordpress.com/2024/04/22/189-marie-rolet-acte-de-bapteme/"
+      ]
+    },
+    {
+      "id": "S_LAA_GUILLAUME_HEBERT_PATRIMOINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec cultural heritage register, Guillaume Hébert, no. 26805",
+        "1 WWW https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=26805&methode=consulter&type=pge"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIE_ROLLET_FICHIER_390073",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 390073, Marie Rolet/Rollet",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/rolet/-rollet"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -5954,6 +6185,36 @@
       "add": [
         "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
         "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Acadian Genealogy Exchange vol. XVI no. 4 (1987), p. 108; Janet Jehn and Bona Arsenault, Corrections and Additions (1988), p. 10",
+        "1 WWW https://www.werelate.org/wiki/Person:Etienne_Hebert_(17)"
+      ]
+    },
+    {
+      "id": "S_LAA_HEBERT_LEPRINCE_GRAND_PRE_1734",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grand-Pré, St-Charles-des-Mines, marriage of Jean Hébert and Marguerite Leprince, 27 Apr 1734, dispensation 3-3; Stephen A. White, DGFA pp. 801, 815, 918",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Hebert_Jean&pid=18749"
+      ]
+    },
+    {
+      "id": "S_LAA_HEBERT_ROLLET_MARRIAGE_1601",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paris Saint-Sulpice marriage register, 19 Feb 1601, reproduction by Commission de la mémoire franco-québécoise",
+        "1 WWW https://www.cfqlmc.org/pdf/Mariage-Hebert-Rollet.pdf#page=1"
       ]
     },
     {
@@ -6522,6 +6783,30 @@
       "retire": true
     },
     {
+      "id": "F1260",
+      "kind": "FAM",
+      "before": "9e85c7c75cecf24f782fa037bfa58e2a3d30f1915342c1b439c007c7fe7dbd1f",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571016606",
+      "kind": "INDI",
+      "before": "1f949abc4a5711471956c4d9903681997030ec38ac281521f2b94652ca1c72f0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571036758",
+      "kind": "INDI",
+      "before": "c5e7b5b1afd656835a835cca63ff86956194b867cb0f4b0adb27c483d69ec8de",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -6610,6 +6895,10 @@
     [
       "I350025058934",
       "I350025057877"
+    ],
+    [
+      "I48571036758",
+      "I48570997589"
     ]
   ],
   "aliasHistoricalYears": [

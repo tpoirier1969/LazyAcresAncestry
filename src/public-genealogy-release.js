@@ -44,7 +44,7 @@ export function reviewedAliasYears(release) {
   return result;
 }
 export async function applyPublicGenealogyRelease(text, release) {
-  if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>400) fail();
+  if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>512) fail();
   const blocks=gedcomBlocks(text);
   const index=new Map(blocks.map((block,i)=>[gedcomHeader(block)?.[1],i]));
   const ids=new Set(), appended=[], retired=new Set();

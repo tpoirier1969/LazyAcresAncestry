@@ -123,6 +123,14 @@ assert(!after.individuals.get('I352467708203').famc.some(f=>f.familyId==='F39'))
 assert.deepEqual(after.individuals.get('I352467708203').fams,before.individuals.get('I352467708203').fams);
 for(const f of after.individuals.get('I352467708203').fams)assert.deepEqual(after.families.get(f),before.families.get(f));
 assert.doesNotMatch(JSON.stringify(patch),/_LAA_PRIVATE|_APID|\bNOTE\b/);
+const dumesnilChild='I40539170130', firstDumesnil='F_LAA_DUMESNIL_LALONDE_1766';
+assert.deepEqual(after.families.get('F1909').children,before.families.get('F1909').children.filter(id=>id!==dumesnilChild));
+assert.equal(after.families.get('F1909').wife,before.families.get('F1909').wife);
+assert.deepEqual(after.families.get(firstDumesnil).children,[dumesnilChild]);
+assert.equal(after.families.get(firstDumesnil).wife,'I_LAA_FRANCOISE_LALONDE_DUMESNIL');
+assert.equal(after.families.get(firstDumesnil).husb,before.families.get('F1909').husb);
+assert.deepEqual(after.families.get('F485'),before.families.get('F485'));
+await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(513).fill(patch.entries[0])}),/Invalid or stale/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
 await assert.rejects(applyPublicGenealogyRelease(raw,broken),/Invalid or stale/);
@@ -163,6 +171,9 @@ try {
   assert(live.aliases.some(([from,to])=>from==='I48574027863'&&to==='I48573932791'));
   assert(live.people.find(p=>p.id==='I48573932791').rawGedcom.saved_records.some(r=>r.url.includes('heritage.canadiana.ca')));
   assert(live.families.find(f=>f.id==='F1499').wife==='I350134545285');
+  const josephte=live.people.find(p=>p.id===dumesnilChild);
+  assert(josephte.rawGedcom.saved_records.some(r=>r.url.includes('pid=79556')));
+  assert(live.relationships.some(r=>r.type==='parent'&&r.familyId===firstDumesnil&&[r.from,r.to].includes(dumesnilChild)));
   serve=broken;
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}

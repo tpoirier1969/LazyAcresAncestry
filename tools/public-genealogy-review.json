@@ -1466,6 +1466,99 @@
     },
     {
       "id": "I_LAA_PETRONILLE_MYRE_1748"
+    },
+    {
+      "id": "I350025057873",
+      "take": [
+        "FAMS @F_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350025057876",
+      "take": [
+        "FAMS @F_LAA_COULOMBE_GROISSARD_1733@",
+        "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
+        "SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@",
+        "SOUR @S_LAA_COULOMBE_GROISSARD_1733@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350025057888",
+      "take": [
+        "FAMC @F_LAA_COULOMBE_GROISSARD_1733@",
+        "BIRT",
+        "DEAT",
+        "FAMS @F_LAA_COULOMBE_VALLIERE_1756@",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
+        "SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@",
+        "SOUR @S_LAA_COULOMBE_BURIAL_1771@"
+      ],
+      "drop": [
+        "FAMC @F2160@",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350025057881",
+      "take": [
+        "FAMC @F_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+      ],
+      "drop": [
+        "FAMC @F2160@"
+      ]
+    },
+    {
+      "id": "I350025057880",
+      "take": [
+        "FAMC @F_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+      ],
+      "drop": [
+        "FAMC @F2160@"
+      ]
+    },
+    {
+      "id": "I350025057882",
+      "take": [
+        "FAMC @F_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+      ],
+      "drop": [
+        "FAMC @F2160@"
+      ]
+    },
+    {
+      "id": "I350025057885",
+      "take": [
+        "FAMC @F_LAA_BISSONNETTE_LEBLANC_1709@",
+        "SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+      ],
+      "drop": [
+        "FAMC @F2160@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_MADELEINE_GROISSARD_1711"
+    },
+    {
+      "id": "I_LAA_MARIE_JEANNE_LEBLANC_1683"
+    },
+    {
+      "id": "I_LAA_JEAN_BISSONNETTE_1709"
+    },
+    {
+      "id": "I_LAA_SUZANNE_VALLIERE_1756"
     }
   ],
   "families": [
@@ -2041,6 +2134,36 @@
     },
     {
       "id": "F_LAA_POIRIER_MYRE_1748"
+    },
+    {
+      "id": "F2160",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
+        "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
+        "SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+      ],
+      "drop": [
+        "MARR",
+        "CHIL @I350025057888@",
+        "CHIL @I350025057881@",
+        "CHIL @I350025057880@",
+        "CHIL @I350025057882@",
+        "CHIL @I350025057885@"
+      ]
+    },
+    {
+      "id": "F_LAA_COULOMBE_GROISSARD_1733"
+    },
+    {
+      "id": "F_LAA_COULOMBE_LEBLANC_1716"
+    },
+    {
+      "id": "F_LAA_BISSONNETTE_LEBLANC_1709"
+    },
+    {
+      "id": "F_LAA_COULOMBE_VALLIERE_1756"
     }
   ],
   "retire": [

@@ -2473,12 +2473,18 @@
       "id": "I350025057876",
       "kind": "INDI",
       "before": "9cb1987069148cbc154336238bcf04c931e66cde4f0f54ac801abca351499d9d",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
+        "1 BIRT\n2 DATE 10 OCT 1710\n2 PLAC Saint-Thomas, Montmagny, Québec, New France",
         "1 FAMS @F_LAA_COULOMBE_GROISSARD_1733@",
         "1 SOUR @S_LAA_COULOMBE_BIRTH_1733@",
         "1 SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@",
-        "1 SOUR @S_LAA_COULOMBE_GROISSARD_1733@"
+        "1 SOUR @S_LAA_COULOMBE_GROISSARD_1733@",
+        "1 BAPM\n2 DATE 10 OCT 1710\n2 PLAC Saint-Thomas, Montmagny, Québec",
+        "1 SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "1 SOUR @S_LAA_COULOMBE_DONATION_1745@"
       ]
     },
     {
@@ -2611,6 +2617,96 @@
         "1 FAMS @F_LAA_COULOMBE_VALLIERE_1756@",
         "1 DEAT Y\n2 DATE (date unknown)",
         "1 SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@"
+      ]
+    },
+    {
+      "id": "I350025057878",
+      "kind": "INDI",
+      "before": "f6e024a4efa83d7b244ab5433710aeb7a224408e569b6ef05e7c73d88df290bc",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1708",
+        "1 DEAT\n2 DATE 27 MAY 1796\n2 PLAC Berthier-sur-Mer, Québec",
+        "1 BURI\n2 DATE 29 MAY 1796\n2 PLAC Berthier-sur-Mer, Québec",
+        "1 FAMS @F_LAA_FRANCOIS_COULOMBE_LAVOIE_1746@",
+        "1 SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "1 SOUR @S_LAA_COULOMBE_TANGUAY_1746@",
+        "1 SOUR @S_LAA_COULOMBE_DONATION_1745@"
+      ]
+    },
+    {
+      "id": "I350025057879",
+      "kind": "INDI",
+      "before": "9a4b4c4860952f12521a11328fe26275af7badff3c449ea02343e58fca3b8fa1",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 17 JUL 1712\n2 PLAC Berthier-sur-Mer, Québec",
+        "1 SOUR @S_LAA_COULOMBE_PIERRE_1712@"
+      ]
+    },
+    {
+      "id": "I350025057877",
+      "kind": "INDI",
+      "before": "66b4d235452398c4c2bf5d66edda76ebb22a06841310677c6b13a52fd8ed5da9",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 23 JUN 1797\n2 PLAC Beaumont, Québec",
+        "1 BAPM\n2 DATE 10 APR 1707\n2 PLAC Montmagny, Québec",
+        "1 BURI\n2 DATE 24 JUN 1797\n2 PLAC Beaumont, Québec",
+        "1 FAMS @F_LAA_NOLET_COULOMBE_1727@",
+        "1 SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "1 SOUR @S_LAA_COULOMBE_NOLET_1727@"
+      ]
+    },
+    {
+      "id": "I350024926400",
+      "kind": "INDI",
+      "before": "64a50b616be577d0378102cc23d6ef9209233b26615b16b804918004a6fca295",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 19 AUG 1778\n2 PLAC Berthierville, Québec",
+        "1 BURI\n2 DATE 20 AUG 1778\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHTE_LAVOIE_1746",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephte /Lavoie/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_FRANCOIS_COULOMBE_LAVOIE_1746@",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "1 SOUR @S_LAA_COULOMBE_TANGUAY_1746@"
+      ]
+    },
+    {
+      "id": "I_LAA_JACQUES_NOLET_1694",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Nolet/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_NOLET_COULOMBE_1727@",
+        "1 BIRT\n2 DATE 23 JAN 1694\n2 PLAC Pointe-de-Lévy, Lauzon, Québec",
+        "1 DEAT Y\n2 DATE (date unknown)",
+        "1 BURI\n2 DATE 12 JAN 1756\n2 PLAC Beaumont, Québec",
+        "1 SOUR @S_LAA_COULOMBE_NOLET_1727@"
       ]
     },
     {
@@ -3606,7 +3702,9 @@
       "kind": "FAM",
       "before": "87bf85121cc567c0a2012e634ea6e3838259022b575bd5e6df036b2f5eb16e31",
       "drop": [
+        "1 CHIL @I350025058934@",
         "1 CHIL @I350025057885@",
+        "1 CHIL @I350025262568@",
         "1 CHIL @I350025057881@",
         "1 CHIL @I350025057880@",
         "1 CHIL @I350025057882@",
@@ -3674,6 +3772,32 @@
         "1 WIFE @I_LAA_SUZANNE_VALLIERE_1756@",
         "1 MARR\n2 DATE 7 JAN 1756\n2 PLAC Saint-Pierre-du-Sud, Québec, New France",
         "1 SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANCOIS_COULOMBE_LAVOIE_1746",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350025057878@",
+        "1 WIFE @I_LAA_MARIE_JOSEPHTE_LAVOIE_1746@",
+        "1 MARR\n2 DATE 25 JUL 1746\n2 PLAC Berthier-sur-Mer, Québec",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "1 SOUR @S_LAA_COULOMBE_TANGUAY_1746@"
+      ]
+    },
+    {
+      "id": "F_LAA_NOLET_COULOMBE_1727",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JACQUES_NOLET_1694@",
+        "1 WIFE @I350025057877@",
+        "1 MARR\n2 DATE 26 NOV 1727\n2 PLAC Beaumont, Québec",
+        "1 SOUR @S_LAA_COULOMBE_NOLET_1727@",
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
       ]
     },
     {
@@ -5101,6 +5225,26 @@
       ]
     },
     {
+      "id": "S_LAA_COULOMBE_PIERRE_1712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Berthier parish register, Pierre Coulombe baptism, 17 July 1712",
+        "1 WWW https://clairgen.blogspot.com/2024/08/la-genealogie-de-bruce-coulombe-epoux.html"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_DONATION_1745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Inventaire des insinuations de la Prévôté de Québec, printed page 177",
+        "1 WWW https://patrimoinequebec.ca/Archive/BIBLIOTHEQUE/31-inventairedesinsinuations1.pdf#page=189"
+      ]
+    },
+    {
       "id": "S_LAA_COULOMBE_BURIAL_1771",
       "kind": "SOUR",
       "before": null,
@@ -5118,6 +5262,36 @@
       "add": [
         "1 TITL Jean Bissonnette and Marie Jeanne Leblanc, marriage contract 11 January 1709; Joseph born 22 November 1711",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=4254&pid=4253"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_PRDH_FAMILY_9603",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGène household 9603, citing PRDH-RAB",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9603"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_TANGUAY_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Tanguay, Dictionnaire généalogique, vol. 3, p. 118",
+        "1 WWW https://bowergenealogy.ca/resources/DGFC/Vol%203%20-%20001-135%20Charbonneau-Cossau.pdf#page=118"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_NOLET_1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jacques Nolet and Marie Jeanne Coulombe marriage, Beaumont, 26 November 1727",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Nolet_Jacques&lng=fr&pid=20792"
       ]
     },
     {
@@ -5486,6 +5660,22 @@
       "retire": true
     },
     {
+      "id": "I350025262568",
+      "kind": "INDI",
+      "before": "943d000d2d9e6edfc5fc9f42979b12870ec2ac4991acc01c80e643a84b36f04d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025058934",
+      "kind": "INDI",
+      "before": "20af3f4e772517655722e11698e04237390fb4f06f18d4e3100c7d81ddc45cb9",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -5566,6 +5756,14 @@
     [
       "I48571038079",
       "I48571038074"
+    ],
+    [
+      "I350025262568",
+      "I350025057878"
+    ],
+    [
+      "I350025058934",
+      "I350025057877"
     ]
   ],
   "aliasHistoricalYears": [

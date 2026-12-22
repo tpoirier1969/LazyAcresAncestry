@@ -1482,9 +1482,15 @@
         "FAMS @F_LAA_COULOMBE_GROISSARD_1733@",
         "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
         "SOUR @S_LAA_COULOMBE_VALLIERE_MARR_1756@",
-        "SOUR @S_LAA_COULOMBE_GROISSARD_1733@"
+        "SOUR @S_LAA_COULOMBE_GROISSARD_1733@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "SOUR @S_LAA_COULOMBE_DONATION_1745@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I350025057888",
@@ -1559,6 +1565,65 @@
     },
     {
       "id": "I_LAA_SUZANNE_VALLIERE_1756"
+    },
+    {
+      "id": "I350025057878",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "FAMS @F_LAA_FRANCOIS_COULOMBE_LAVOIE_1746@",
+        "SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "SOUR @S_LAA_COULOMBE_TANGUAY_1746@",
+        "SOUR @S_LAA_COULOMBE_DONATION_1745@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350025057879",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_COULOMBE_PIERRE_1712@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350025057877",
+      "take": [
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_NOLET_COULOMBE_1727@",
+        "SOUR @S_LAA_COULOMBE_PIERRE_1712@",
+        "SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "SOUR @S_LAA_COULOMBE_NOLET_1727@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350024926400",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHTE_LAVOIE_1746"
+    },
+    {
+      "id": "I_LAA_JACQUES_NOLET_1694"
     }
   ],
   "families": [
@@ -2150,7 +2215,9 @@
         "CHIL @I350025057881@",
         "CHIL @I350025057880@",
         "CHIL @I350025057882@",
-        "CHIL @I350025057885@"
+        "CHIL @I350025057885@",
+        "CHIL @I350025262568@",
+        "CHIL @I350025058934@"
       ]
     },
     {
@@ -2164,6 +2231,12 @@
     },
     {
       "id": "F_LAA_COULOMBE_VALLIERE_1756"
+    },
+    {
+      "id": "F_LAA_FRANCOIS_COULOMBE_LAVOIE_1746"
+    },
+    {
+      "id": "F_LAA_NOLET_COULOMBE_1727"
     }
   ],
   "retire": [
@@ -2198,7 +2271,9 @@
     "I352460271624",
     "I352459955574",
     "F30",
-    "I48571038079"
+    "I48571038079",
+    "I350025262568",
+    "I350025058934"
   ],
   "retainAliasNames": [
     "I40539090803",

@@ -3926,6 +3926,29 @@
       ]
     },
     {
+      "id": "I40538615633",
+      "kind": "INDI",
+      "before": "9f5ee7dbc7cb9a8b0baf2b6cb5d53ca92c58223520fddee10c349975be91b6fe",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 29 MAY 1986\n2 PLAC Seattle, King, Washington, USA\n2 SOUR @S_LAA_WA_VERNER_HILLMAN_DEATH_1986@",
+        "1 SOUR @S_LAA_WA_VERNER_HILLMAN_DEATH_1986@",
+        "1 SOUR @S_LAA_WA_HILLMAN_HLADKY_MARR_1939@"
+      ]
+    },
+    {
+      "id": "I352045804549",
+      "kind": "INDI",
+      "before": "0897f839450e8a0432a763d2de0949ff07f5b1cc8a2affedb2c4a63094af4fde",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_WA_HILLMAN_HLADKY_MARR_1939@",
+        "1 SOUR @S_LAA_WA_EMILY_HILLMAN_DEATH_2004@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -5452,6 +5475,15 @@
         "1 SOUR @S_LAA_JANOWO_FRANCISKA_1886@",
         "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
         "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
+      ]
+    },
+    {
+      "id": "F2284",
+      "kind": "FAM",
+      "before": "9c9123af390ae54f1ba51b165a84937931e33eeb5570fe86d284d92ed38d10bf",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_WA_HILLMAN_HLADKY_MARR_1939@"
       ]
     },
     {
@@ -7476,6 +7508,36 @@
       "add": [
         "1 TITL Środa civil birth index — Janowo Franciska Owczarzak 1886, named parents (exact day and later identity uncertain)",
         "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzM3XzMwXzFfX18xODg2XzQwMWNlMmY2NTJiNmFmMWVkMWUzOTcyMTExMmEyMTcwX3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_WA_VERNER_HILLMAN_DEATH_1986",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Washington Department of Health death index — Verner H Hillman, 29 May 1986",
+        "1 WWW https://digitalarchives.wa.gov/Record/View/0F81EF7413C509CB97EFF3CAA236AC89"
+      ]
+    },
+    {
+      "id": "S_LAA_WA_HILLMAN_HLADKY_MARR_1939",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL King County marriage index — Verner Hillman and Emily Hladky, 8 April 1939",
+        "1 WWW https://digitalarchives.wa.gov/Record/View/D395A9936E6866135CA3536872FE16EF"
+      ]
+    },
+    {
+      "id": "S_LAA_WA_EMILY_HILLMAN_DEATH_2004",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Washington Department of Health death index — Emily J Hillman, 23 March 2004",
+        "1 WWW https://digitalarchives.wa.gov/Record/View/844F290FA4275E74B65DC5B56B1D08DF"
       ]
     },
     {

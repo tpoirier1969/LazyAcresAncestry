@@ -2,6 +2,19 @@
   "schema": 2,
   "entries": [
     {
+      "id": "I48571037648",
+      "kind": "INDI",
+      "before": "8ed5e3f903b307c699ae43485798c8ad8d5ba6d3bb235cf4bb4e1a78dcad8e9e",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE ABT 1563\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@\n2 PLAC Paris, Paris, Ile-De-France, France",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
+      ]
+    },
+    {
       "id": "I352010851032",
       "kind": "INDI",
       "before": "18f0bf1c448a23a0666fcff6ad4fcb86361e10c50a0aa7b250967d3a7606ce60",
@@ -3191,22 +3204,22 @@
       ]
     },
     {
-      "id": "I48571037648",
-      "kind": "INDI",
-      "before": "8ed5e3f903b307c699ae43485798c8ad8d5ba6d3bb235cf4bb4e1a78dcad8e9e",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
-        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
-      ]
-    },
-    {
       "id": "I48571018151",
       "kind": "INDI",
       "before": "fd58dfdba7ebf48b3aba0e47649993a1fafd9667de012f2c05a9f176763bd175",
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+      ]
+    },
+    {
+      "id": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Jurgens - La famille maternelle de Louis Hebert : les Pajot (1957), vol. VIII no. 2, pp. 106-112",
+        "1 WWW https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
       ]
     },
     {

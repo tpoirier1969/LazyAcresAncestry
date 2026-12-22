@@ -3283,13 +3283,15 @@
       "kind": "INDI",
       "before": "73c2ddb29f316303b2dc3c42e64887321f4d034ae5fb60b061d014c3e67d74f8",
       "drop": [
-        "1 SEX M"
+        "1 SEX M",
+        "1 FAMC @F2650@"
       ],
       "add": [
         "1 NAME Anthony /Liepinaitis I. Liepinaitie/\n2 GIVN Anthony\n2 SURN Liepinaitis I. Liepinaitie",
         "1 SEX M",
         "1 SOUR @S_LAA_CT_WATERBURY_1920_NAMESAKE@",
-        "1 SOUR @S_LAA_CT_WATERBURY_1910_NAMESAKE@"
+        "1 SOUR @S_LAA_CT_WATERBURY_1910_NAMESAKE@",
+        "1 SOUR @S_LAA_NARA_1909_WATERBURY_NAMESAKE@"
       ],
       "dropGroupDigests": [
         "374531897e3827afd04527cdba553a5b5a093abe9d45b53691a2c580be2de5be",
@@ -3299,7 +3301,12 @@
         "92793d4ffa4c56d2ecba2d8320dd5132b410464bc819cb67a37e5a7c59144187",
         "633d5e195fb893572039544825a5d938f64e698340a618a2a57d9114d40743ab",
         "ffa8debc81172c79ea6fbe68ba7cbd329421098e6edf8fed7633f4b5bca4beb0",
-        "b8fb89bcde329c8eac3be7ca2c05af1874e7cf2fa1f519491607b5a5d92e472e"
+        "b8fb89bcde329c8eac3be7ca2c05af1874e7cf2fa1f519491607b5a5d92e472e",
+        "9d878f55fdbd3edc7efc6623e177c73cc6bbb4a3c6515a98787fff23c41ee0c1",
+        "ac474f1c0a89f2fb8c12d97386adcd8d518fab32e7c0b300be055dd9a8936ceb",
+        "b4e0f4efeb270be4104e510a2505de5ebda85987af5490d611bee17b24e2a185",
+        "db725df20c8cc2d6c59e65dd92d34416df27e2113092f551c94cb99eac3a4fa8",
+        "21f11d75bb5c68cf1e04929442ff2a6a0c5e0b44236098adea416bf3634a154e"
       ]
     },
     {
@@ -4627,6 +4634,15 @@
         "1 WIFE @I48571018167@",
         "1 MARR\n2 DATE JUN 1602\n2 PLAC Paris, France\n2 SOUR @S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE@"
       ]
+    },
+    {
+      "id": "F2650",
+      "kind": "FAM",
+      "before": "11a4f4b4e64caffecba0c11595f3ae6b722fc89aeb09df4fff72daf796907923",
+      "drop": [
+        "1 CHIL @I352475391979@"
+      ],
+      "add": []
     },
     {
       "id": "I350147379574",
@@ -6529,6 +6545,16 @@
       "add": [
         "1 TITL 1910 Waterbury census: excluded young Anton Liponaitis, not Joseph’s father",
         "1 WWW https://archive.org/details/13thcensus1910po141unit/page/n72/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_NARA_1909_WATERBURY_NAMESAKE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1909 S.S. Zieten manifest: excluded 22-year-old Antanas Liponaitis, not Joseph’s father",
+        "1 WWW https://archive.org/details/passengercrewlis1390unit/page/n645/mode/1up"
       ]
     },
     {

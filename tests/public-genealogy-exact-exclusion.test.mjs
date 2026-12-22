@@ -33,6 +33,12 @@ assert.deepEqual(next.families.get('F2650').children,original.families.get('F265
 assert.doesNotMatch(after,/FAMC @F2650@/);
 assert.match(after,/FAMS @F2007@/);
 assert.deepEqual(validateGedcomFamilyGraph(next),[]);
+const j=next.families.get('F_LAA_ADOMAS_MARIJONA_JOKUBYNAS');
+assert.equal(j.husb,'I_LAA_ADOMAS_JOKUBYNAS');assert.equal(j.wife,'I_LAA_MARIJONA_MIKULYTE');
+assert.deepEqual(j.children,['I352563669611','I_LAA_PRANCISKUS_JOKUBYNAS_1895']);
+assert.equal(next.individuals.get('I_LAA_PRANCISKUS_JOKUBYNAS_1895').birth.date,'ABT 1895');
+assert.deepEqual(next.families.get('F2313'),original.families.get('F2313'));
+assert(!next.individuals.has('I_LAA_STANISLOVA_SAKALAUSKAITE_1908'));
 const links=savedRecordsForIndividual(next.individuals.get(id),next.sources);
 assert(links.some(x=>x.title.includes('excluded younger Anthony')&&x.url.includes('/page/n366/')));
 assert(!links.some(x=>x.url.includes('114738778')));

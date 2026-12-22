@@ -1031,7 +1031,8 @@
       "add": [
         "1 BIRT\n2 DATE Abt 1580\n2 PLAC Linköping, Östergötlands län",
         "1 DEAT\n2 DATE 10 mars 1647\n2 PLAC Ryd, Linköpings S:t Lars, Östergötlands län, Östergötland",
-        "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+        "1 SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "1 SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
       ]
     },
     {
@@ -2899,6 +2900,117 @@
       ]
     },
     {
+      "id": "I350119607980",
+      "kind": "INDI",
+      "before": "6e11beca3e76e33e66fda60b2ad031a9b8d309fed886fa24165a0226afee8d3c",
+      "drop": [
+        "1 NAME Karin Olofsdotter /Kase Tre musslor/",
+        "1 FAMC @F929@",
+        "1 FAMS @F933@"
+      ],
+      "add": [
+        "1 NAME Karin /Olofsdotter/\n2 GIVN Karin\n2 SURN Olofsdotter",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@",
+        "1 SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "1 SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "I350119608627",
+      "kind": "INDI",
+      "before": "ae627de4e51bbd0d413fd34e1d0df57a587bef19e9f8347ce7578fc1cfbb9e16",
+      "drop": [
+        "1 NAME Olof /Eriksson Kase Tre musslor/",
+        "1 FAMS @F930@"
+      ],
+      "add": [
+        "1 NAME Olof /Eriksson/\n2 GIVN Olof\n2 SURN Eriksson",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "I350123510430",
+      "kind": "INDI",
+      "before": "10d4c5fdc17457acb192244f90e6c295b5dde083d20b28512be90dda8b3bdb43",
+      "drop": [
+        "1 FAMS @F1478@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ]
+    },
+    {
+      "id": "I350123510431",
+      "kind": "INDI",
+      "before": "ef0d52d9391bcf0354dcca1821c8b2170f49f8b1e50352d1089142efbfae158a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ]
+    },
+    {
+      "id": "I350123510432",
+      "kind": "INDI",
+      "before": "14455e9ce35074fd6c37657d9f17ca85815baad9ff868a58e36ca752a7f850b6",
+      "drop": [
+        "1 FAMS @F930@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I350123510433",
+      "kind": "INDI",
+      "before": "425c4c1ce683fb7404a1c200adc773c72db59a9e6aa7010f2cf0fa08d8154845",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "I350119608630",
+      "kind": "INDI",
+      "before": "33b1a054400b6d98af34acaa972a3962662810e13ebf721799a0c5501a863a8c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "I350119608631",
+      "kind": "INDI",
+      "before": "032f9bb545a920280fbb357da56f2fad2ade8ba8b931551db8cbeaa46f19f373",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "I350119607978",
+      "kind": "INDI",
+      "before": "ad9bf716c9d7ff5c0bf56e882528f2f1e4e4ecb7352f70ee1e508582d7291f2f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "1 SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_KARIN_SKEPPAR_OLOF_1550",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karin /Olofsdotter/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 28 APR 1550",
+        "1 FAMC @F931@",
+        "1 FAMS @F933@",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -4056,6 +4168,60 @@
       ]
     },
     {
+      "id": "F1478",
+      "kind": "FAM",
+      "before": "3cc886db90271510417f629383992220ebb92c32c859973c7fe1d6cab3055061",
+      "drop": [
+        "1 HUSB @I350123510430@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ]
+    },
+    {
+      "id": "F929",
+      "kind": "FAM",
+      "before": "26ed58c19c1e5dbcb8030ad8d402d2cbd2672690eb4a214a4bb781699573f854",
+      "drop": [
+        "1 CHIL @I350119607980@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "F931",
+      "kind": "FAM",
+      "before": "149dc70ee8c4157a886d3c6fca47653488f65a34b7b87bb0a6b4042af97dcb85",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "F933",
+      "kind": "FAM",
+      "before": "eeedb6418f2cb003686bc3a9f5e7cc5a785627e5b8220199ba63f76e736ab7bb",
+      "drop": [
+        "1 WIFE @I350119607980@"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
+        "1 SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ]
+    },
+    {
+      "id": "F2218",
+      "kind": "FAM",
+      "before": "cd61066f05e6e4166e07b37f424860d7a3d908e84cded25296d28e719a1dd5d9",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "1 SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -4678,6 +4844,16 @@
       "drop": [],
       "add": [
         "1 TITL Riddarhuset, Pereswetoff-Morath no. 559, v1 (2026)"
+      ]
+    },
+    {
+      "id": "S_LAA_STIERFELT_SKUTE_ELGENSTIERNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stiernfelt eller Grubbe nr 171, Elgenstierna-based lineage",
+        "1 WWW https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
       ]
     },
     {
@@ -5640,6 +5816,36 @@
       ]
     },
     {
+      "id": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stockholms rådhus och råd, part II, entry 291, p. 135",
+        "1 WWW https://runeberg.org/radhusrad/2/0179.html"
+      ]
+    },
+    {
+      "id": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Minerva, Adler-Salvius A 170, updated 2026, p. 3",
+        "1 WWW https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_OLOF_STOCKHOLM_RAD_291",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stockholms rådhus och råd, part II, entry 291, p. 134",
+        "1 WWW https://runeberg.org/radhusrad/2/0178.html"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -6024,6 +6230,14 @@
       "id": "F485",
       "kind": "FAM",
       "before": "20cc2398c685af4fdd4a75ea4321ee01c48ff91e09f25db164cfe9ccf818b85a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F930",
+      "kind": "FAM",
+      "before": "617cfaf870f7cd0cf826bbb9c57507d8e7dd80124e279ce2eabe8668164716f4",
       "drop": [],
       "add": [],
       "retire": true

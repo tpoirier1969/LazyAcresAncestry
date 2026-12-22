@@ -148,6 +148,21 @@ assert(!after.individuals.get('I350022505638').rawLines.includes('2 DATE 02 NOVE
 assert.deepEqual(acadian.fams,before.individuals.get('I40538616438').fams.filter(f=>f!=='F485'));
 assert(!acadian.rawLines.includes('2 PLAC Chambly, Quebec, Canada'));
 for(const f of acadian.fams)assert.deepEqual(after.families.get(f),before.families.get(f));
+// Separate the two Karin Olofsdotter identities and the two-century Erik conflation.
+const linkopingKarin=after.individuals.get('I350119607980'), stockholmKarin=after.individuals.get('I_LAA_KARIN_SKEPPAR_OLOF_1550');
+assert(!linkopingKarin.famc.some(f=>f.familyId==='F929'));
+assert(!linkopingKarin.fams.includes('F933'));
+assert(after.families.get('F2218').children.includes('I350117771274'));
+assert.equal(after.families.get('F2218').wife,'I350119607980');
+assert.equal(after.families.get('F933').wife,'I_LAA_KARIN_SKEPPAR_OLOF_1550');
+assert(after.families.get('F931').children.includes('I_LAA_KARIN_SKEPPAR_OLOF_1550'));
+assert(stockholmKarin.rawLines.includes('2 DATE BEF 28 APR 1550'));
+assert(!after.families.get('F1478').husb);
+assert.equal(after.families.get('F1478').wife,'I350123510431');
+assert(after.families.get('F1478').children.includes('I350119608627'));
+assert(after.families.get('F2062').children.includes('I350123510430'));
+assert(!after.individuals.get('I350123510430').rawLines.includes('2 DATE 1494'));
+assert(!after.families.has('F930'));
 await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(MAX_REVIEWED_RECORDS+1).fill(patch.entries[0])}),/Invalid or stale/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);

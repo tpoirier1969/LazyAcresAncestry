@@ -605,7 +605,8 @@
       "take": [
         "BIRT",
         "DEAT",
-        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@"
+        "SOUR @S_LAA_RIDDARHUSET_STIERNFELT_171_2026@",
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
       ]
     },
     {
@@ -1712,6 +1713,88 @@
     },
     {
       "id": "I_LAA_THOMAS_LEGER_1748"
+    },
+    {
+      "id": "I350119607980",
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@",
+        "SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ],
+      "drop": [
+        "NAME",
+        "FAMC @F929@",
+        "FAMS @F933@"
+      ]
+    },
+    {
+      "id": "I350119608627",
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@",
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": [
+        "NAME",
+        "FAMS @F930@"
+      ]
+    },
+    {
+      "id": "I350123510430",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ],
+      "drop": [
+        "DEAT",
+        "FAMS @F1478@"
+      ]
+    },
+    {
+      "id": "I350123510431",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350123510432",
+      "take": [],
+      "drop": [
+        "FAMS @F930@"
+      ]
+    },
+    {
+      "id": "I350123510433",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119608630",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119608631",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119607978",
+      "take": [
+        "SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_KARIN_SKEPPAR_OLOF_1550"
     }
   ],
   "families": [
@@ -2350,6 +2433,50 @@
     },
     {
       "id": "F_LAA_LEGER_POIRIER_1782"
+    },
+    {
+      "id": "F1478",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
+      ],
+      "drop": [
+        "HUSB @I350123510430@"
+      ]
+    },
+    {
+      "id": "F929",
+      "take": [
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": [
+        "CHIL @I350119607980@"
+      ]
+    },
+    {
+      "id": "F931",
+      "take": [
+        "CHIL @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F933",
+      "take": [
+        "WIFE @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
+        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
+      ],
+      "drop": [
+        "WIFE @I350119607980@"
+      ]
+    },
+    {
+      "id": "F2218",
+      "take": [
+        "SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -2387,7 +2514,8 @@
     "I48571038079",
     "I350025262568",
     "I350025058934",
-    "F485"
+    "F485",
+    "F930"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -3024,6 +3152,76 @@
       "id": "I_LAA_FRANCOISE_CECIRE_1692",
       "sourceId": "S_LAA_POIRIER_ROBILLARD_1756",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=36531"
+    },
+    {
+      "id": "I350119607980",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
+    },
+    {
+      "id": "I350119607980",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I350119607980",
+      "sourceId": "S_LAA_STIERFELT_SKUTE_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
+    },
+    {
+      "id": "I350119608627",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
+      "url": "https://runeberg.org/radhusrad/2/0178.html"
+    },
+    {
+      "id": "I350119608627",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
+    },
+    {
+      "id": "I350123510430",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
+      "url": "https://runeberg.org/radhusrad/2/0178.html"
+    },
+    {
+      "id": "I350123510431",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
+      "url": "https://runeberg.org/radhusrad/2/0178.html"
+    },
+    {
+      "id": "I350123510433",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
+    },
+    {
+      "id": "I350119608630",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
+    },
+    {
+      "id": "I350119608631",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
+    },
+    {
+      "id": "I350119607978",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I350119607978",
+      "sourceId": "S_LAA_STIERFELT_SKUTE_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
+    },
+    {
+      "id": "I350117771274",
+      "sourceId": "S_LAA_STIERFELT_SKUTE_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
+    },
+    {
+      "id": "I_LAA_KARIN_SKEPPAR_OLOF_1550",
+      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
+      "url": "https://runeberg.org/radhusrad/2/0179.html"
     }
   ],
   "historicalAliasEvidence": [

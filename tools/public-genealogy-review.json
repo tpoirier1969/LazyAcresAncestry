@@ -1338,6 +1338,65 @@
     },
     {
       "id": "I_LAA_FRANCOISE_LALONDE_DUMESNIL"
+    },
+    {
+      "id": "I350036566677",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RAMSAY_SJUNDBY_394@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615269",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_LAC_RICHARD_BOURGEOIS_1746@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I48572891921",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_LAC_POIRIER_HACHE_1719@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48572891910",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_LAC_POIRIER_HACHE_1722@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350186050601",
+      "take": [
+        "FAMC @F627@",
+        "SOUR @S_LAA_LAC_POIRIER_BOURGEOIS_1743@"
+      ],
+      "drop": [
+        "FAMC @F626@"
+      ]
+    },
+    {
+      "id": "I350186050612",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_NSA_POIRIER_BRUN_1726@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     }
   ],
   "families": [
@@ -1884,6 +1943,20 @@
     },
     {
       "id": "F_LAA_DUMESNIL_LALONDE_1766"
+    },
+    {
+      "id": "F626",
+      "take": [],
+      "drop": [
+        "CHIL @I350186050601@"
+      ]
+    },
+    {
+      "id": "F627",
+      "take": [
+        "CHIL @I350186050601@"
+      ],
+      "drop": []
     }
   ],
   "retire": [

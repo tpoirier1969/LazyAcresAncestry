@@ -2214,6 +2214,77 @@
       ]
     },
     {
+      "id": "I350036566677",
+      "kind": "INDI",
+      "before": "522155f929676bd418e7a2bb9e58f15176c1a480d13fa50e46390060fd2b173d",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 1539 AND 1561",
+        "1 SOUR @S_LAA_RAMSAY_SJUNDBY_394@"
+      ]
+    },
+    {
+      "id": "I40538615269",
+      "kind": "INDI",
+      "before": "08630e54555399ea417045f1ac33a6cc94871d1e19e9b141ba5f38bc636df7c4",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1745",
+        "1 SOUR @S_LAA_LAC_RICHARD_BOURGEOIS_1746@"
+      ]
+    },
+    {
+      "id": "I48572891921",
+      "kind": "INDI",
+      "before": "58f8e4a64a61042d3841e2fc5f61591ffa1fba80194a4e7e3bc5b2c710191e47",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 19 MAY 1719\n2 PLAC Beaubassin, Acadia",
+        "1 BAPM\n2 DATE 2 JUN 1719\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAC_POIRIER_HACHE_1719@"
+      ]
+    },
+    {
+      "id": "I48572891910",
+      "kind": "INDI",
+      "before": "5910707b9a2c317978cebeddc7af5bf7a7185c04dc06e26080447470715aa320",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 6 MAY 1722\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_LAC_POIRIER_HACHE_1722@"
+      ]
+    },
+    {
+      "id": "I350186050601",
+      "kind": "INDI",
+      "before": "045ae85118320bdc4880a9aff7ac6fa7148c31c8963742173f1439396b0ca03d",
+      "drop": [
+        "1 FAMC @F626@"
+      ],
+      "add": [
+        "1 FAMC @F627@",
+        "1 SOUR @S_LAA_LAC_POIRIER_BOURGEOIS_1743@"
+      ]
+    },
+    {
+      "id": "I350186050612",
+      "kind": "INDI",
+      "before": "96d45a85d60dcac721ec0f068988b762b75edf4e45377408a4186f29fd02c3dc",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 23 JUL 1726",
+        "1 SOUR @S_LAA_NSA_POIRIER_BRUN_1726@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -3113,6 +3184,24 @@
         "1 MARR\n2 DATE 20 OCT 1766\n2 PLAC Sainte-Anne-de-Bellevue, Québec\n2 SOUR @S_LAA_DUMESNIL_LALONDE_1766@",
         "1 SOUR @S_LAA_VAUDREUIL_JOSEPH_DUMINI_1799_1845@",
         "1 SOUR @S_LAA_DUMESNIL_LALONDE_1766@"
+      ]
+    },
+    {
+      "id": "F626",
+      "kind": "FAM",
+      "before": "3c5344ee14a2b86ae49b0c7d9631c5ea0ba5a443755df627b49036fe502c3204",
+      "drop": [
+        "1 CHIL @I350186050601@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F627",
+      "kind": "FAM",
+      "before": "c28dcfff426ca06eea5d90c7dfa82db5171345317a389bb1f185f6bfe43cb312",
+      "drop": [],
+      "add": [
+        "1 CHIL @I350186050601@"
       ]
     },
     {
@@ -4327,6 +4416,66 @@
       "add": [
         "1 TITL Sainte-Anne-de-Bellevue marriage of François Dumesnil and Françoise Lalonde, 20 October 1766, indexed in NosOrigines",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=62201&pid=79558"
+      ]
+    },
+    {
+      "id": "S_LAA_RAMSAY_SJUNDBY_394",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jully Ramsay, Frälsesläkter i Finland intill stora ofreden, p. 394, Sjundby",
+        "1 WWW https://runeberg.org/frfinl/0412.html"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_RICHARD_BOURGEOIS_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: Marie Richard and Pierre Bourgeois marriage, 14 February 1746",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/130"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_HACHE_1719",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: François Poirier, born 19 May 1719",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/6"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_HACHE_1722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: Jean-Baptiste Poirier, baptism 1722",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/11"
+      ]
+    },
+    {
+      "id": "S_LAA_LAC_POIRIER_BOURGEOIS_1743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin parish register: Anne Poirier and Charles Bourgeois, 12 February 1743",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1207/107"
+      ]
+    },
+    {
+      "id": "S_LAA_NSA_POIRIER_BRUN_1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Beaubassin marriage: Michel Poirier and Marie-Joseph Brun, 23 July 1726",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1125"
       ]
     },
     {

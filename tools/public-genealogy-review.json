@@ -1720,70 +1720,15 @@
         "NAME",
         "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@",
         "SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
-        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@",
+        "SOUR @S_LAA_STOCKHOLM_OLOF_FAMILY_MUSEUM@",
+        "SOUR @S_LAA_LINDWALL_SKUTE_KARIN@"
       ],
       "drop": [
         "NAME",
         "FAMC @F929@",
         "FAMS @F933@"
       ]
-    },
-    {
-      "id": "I350119608627",
-      "take": [
-        "NAME",
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@",
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": [
-        "NAME",
-        "FAMS @F930@"
-      ]
-    },
-    {
-      "id": "I350123510430",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
-      ],
-      "drop": [
-        "DEAT",
-        "FAMS @F1478@"
-      ]
-    },
-    {
-      "id": "I350123510431",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
-      ],
-      "drop": []
-    },
-    {
-      "id": "I350123510432",
-      "take": [],
-      "drop": [
-        "FAMS @F930@"
-      ]
-    },
-    {
-      "id": "I350123510433",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": []
-    },
-    {
-      "id": "I350119608630",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": []
-    },
-    {
-      "id": "I350119608631",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": []
     },
     {
       "id": "I350119607978",
@@ -1794,7 +1739,28 @@
       "drop": []
     },
     {
-      "id": "I_LAA_KARIN_SKEPPAR_OLOF_1550"
+      "id": "I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560"
+    },
+    {
+      "id": "I_LAA_BRITA_PEDERSDOTTER_SKUTE"
+    },
+    {
+      "id": "I_LAA_LORENTZ_HARTMAN_D1619"
+    },
+    {
+      "id": "I_LAA_JOHAN_ADLER_SALVIUS_1590"
+    },
+    {
+      "id": "I_LAA_GUDMUND_GUDMUNDSSON_LINKOPING"
+    },
+    {
+      "id": "I_LAA_PETER_GUDMUNDSSON_SKUTENBERG_1613"
+    },
+    {
+      "id": "I_LAA_BRITA_GUDMUNDSDOTTER_SKUTE_1623"
+    },
+    {
+      "id": "I_LAA_ANDERS_OLOFSSON_BERG_1619"
     }
   ],
   "families": [
@@ -2435,48 +2401,26 @@
       "id": "F_LAA_LEGER_POIRIER_1782"
     },
     {
-      "id": "F1478",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_291@"
-      ],
-      "drop": [
-        "HUSB @I350123510430@"
-      ]
-    },
-    {
-      "id": "F929",
-      "take": [
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": [
-        "CHIL @I350119607980@"
-      ]
-    },
-    {
-      "id": "F931",
-      "take": [
-        "CHIL @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": []
-    },
-    {
-      "id": "F933",
-      "take": [
-        "WIFE @I_LAA_KARIN_SKEPPAR_OLOF_1550@",
-        "SOUR @S_LAA_OLOF_STOCKHOLM_RAD_292@"
-      ],
-      "drop": [
-        "WIFE @I350119607980@"
-      ]
-    },
-    {
       "id": "F2218",
       "take": [
         "SOUR @S_LAA_SKUTHE_RIDDARHUSET_2026@",
-        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@"
+        "SOUR @S_LAA_STIERFELT_SKUTE_ELGENSTIERNA@",
+        "CHIL @I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560@",
+        "CHIL @I_LAA_BRITA_PEDERSDOTTER_SKUTE@"
       ],
       "drop": []
+    },
+    {
+      "id": "F_LAA_HARTMAN_SKUTHE_1595"
+    },
+    {
+      "id": "F_LAA_ADLER_SALVIUS_SKUTHE_1620"
+    },
+    {
+      "id": "F_LAA_GUDMUND_BRITA_SKUTE"
+    },
+    {
+      "id": "F_LAA_BERG_SKUTE_1645"
     }
   ],
   "retire": [
@@ -2515,7 +2459,33 @@
     "I350025262568",
     "I350025058934",
     "F485",
-    "F930"
+    "F930",
+    "F1001",
+    "F1045",
+    "F1478",
+    "F1479",
+    "F2062",
+    "F2859",
+    "F929",
+    "F931",
+    "F933",
+    "I350119608627",
+    "I350119608630",
+    "I350119608631",
+    "I350123510430",
+    "I350123510431",
+    "I350123510432",
+    "I350123510433",
+    "I350123512612",
+    "I350123512613",
+    "I350123512614",
+    "I350143705728",
+    "I350143705729",
+    "I352048615609",
+    "I352048615626",
+    "I352048615643",
+    "I352048615668",
+    "I352048615755"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -3169,41 +3139,6 @@
       "url": "https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
     },
     {
-      "id": "I350119608627",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
-      "url": "https://runeberg.org/radhusrad/2/0178.html"
-    },
-    {
-      "id": "I350119608627",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
-      "url": "https://runeberg.org/radhusrad/2/0179.html"
-    },
-    {
-      "id": "I350123510430",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
-      "url": "https://runeberg.org/radhusrad/2/0178.html"
-    },
-    {
-      "id": "I350123510431",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_291",
-      "url": "https://runeberg.org/radhusrad/2/0178.html"
-    },
-    {
-      "id": "I350123510433",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
-      "url": "https://runeberg.org/radhusrad/2/0179.html"
-    },
-    {
-      "id": "I350119608630",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
-      "url": "https://runeberg.org/radhusrad/2/0179.html"
-    },
-    {
-      "id": "I350119608631",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
-      "url": "https://runeberg.org/radhusrad/2/0179.html"
-    },
-    {
       "id": "I350119607978",
       "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
       "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
@@ -3219,9 +3154,59 @@
       "url": "https://www.adelsvapen.com/genealogi/Stiernfelt_eller_Grubbe_nr_171"
     },
     {
-      "id": "I_LAA_KARIN_SKEPPAR_OLOF_1550",
-      "sourceId": "S_LAA_OLOF_STOCKHOLM_RAD_292",
-      "url": "https://runeberg.org/radhusrad/2/0179.html"
+      "id": "I350119607980",
+      "sourceId": "S_LAA_STOCKHOLM_OLOF_FAMILY_MUSEUM",
+      "url": "https://sklivedata.blob.core.windows.net/postfiles/SMF/SD/SSMB_0021863_03.pdf#page=2"
+    },
+    {
+      "id": "I350119607980",
+      "sourceId": "S_LAA_LINDWALL_SKUTE_KARIN",
+      "url": "https://www.rotter.se/faktabanken/rotterarkivet/antavlor/1141-bo-lindwall-malte-karlssons-anor"
+    },
+    {
+      "id": "I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I_LAA_BRITA_PEDERSDOTTER_SKUTE",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I_LAA_BRITA_PEDERSDOTTER_SKUTE",
+      "sourceId": "S_LAA_SKUTENBERG_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Skutenberg_nr_715"
+    },
+    {
+      "id": "I_LAA_LORENTZ_HARTMAN_D1619",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I_LAA_JOHAN_ADLER_SALVIUS_1590",
+      "sourceId": "S_LAA_SKUTHE_RIDDARHUSET_2026",
+      "url": "https://minerva.riddarhuset.se/wp-content/uploads/2026/03/Adler-Salvius-A-170-F-Oint-v-01-2026.pdf#page=3"
+    },
+    {
+      "id": "I_LAA_GUDMUND_GUDMUNDSSON_LINKOPING",
+      "sourceId": "S_LAA_SKUTENBERG_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Skutenberg_nr_715"
+    },
+    {
+      "id": "I_LAA_PETER_GUDMUNDSSON_SKUTENBERG_1613",
+      "sourceId": "S_LAA_SKUTENBERG_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Skutenberg_nr_715"
+    },
+    {
+      "id": "I_LAA_BRITA_GUDMUNDSDOTTER_SKUTE_1623",
+      "sourceId": "S_LAA_SKUTENHIELM_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Skutenhielm_nr_1462"
+    },
+    {
+      "id": "I_LAA_ANDERS_OLOFSSON_BERG_1619",
+      "sourceId": "S_LAA_SKUTENHIELM_ELGENSTIERNA",
+      "url": "https://www.adelsvapen.com/genealogi/Skutenhielm_nr_1462"
     }
   ],
   "historicalAliasEvidence": [

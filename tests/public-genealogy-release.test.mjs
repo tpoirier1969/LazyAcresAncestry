@@ -148,21 +148,20 @@ assert(!after.individuals.get('I350022505638').rawLines.includes('2 DATE 02 NOVE
 assert.deepEqual(acadian.fams,before.individuals.get('I40538616438').fams.filter(f=>f!=='F485'));
 assert(!acadian.rawLines.includes('2 PLAC Chambly, Quebec, Canada'));
 for(const f of acadian.fams)assert.deepEqual(after.families.get(f),before.families.get(f));
-// Separate the two Karin Olofsdotter identities and the two-century Erik conflation.
-const linkopingKarin=after.individuals.get('I350119607980'), stockholmKarin=after.individuals.get('I_LAA_KARIN_SKEPPAR_OLOF_1550');
+// Karin of Linköping is distinct from the Stockholm goldsmith's wife.
+// The false ancestry and its disconnected components have been retired.
+const linkopingKarin=after.individuals.get('I350119607980');
 assert(!linkopingKarin.famc.some(f=>f.familyId==='F929'));
 assert(!linkopingKarin.fams.includes('F933'));
 assert(after.families.get('F2218').children.includes('I350117771274'));
 assert.equal(after.families.get('F2218').wife,'I350119607980');
-assert.equal(after.families.get('F933').wife,'I_LAA_KARIN_SKEPPAR_OLOF_1550');
-assert(after.families.get('F931').children.includes('I_LAA_KARIN_SKEPPAR_OLOF_1550'));
-assert(stockholmKarin.rawLines.includes('2 DATE BEF 28 APR 1550'));
-assert(!after.families.get('F1478').husb);
-assert.equal(after.families.get('F1478').wife,'I350123510431');
-assert(after.families.get('F1478').children.includes('I350119608627'));
-assert(after.families.get('F2062').children.includes('I350123510430'));
-assert(!after.individuals.get('I350123510430').rawLines.includes('2 DATE 1494'));
-assert(!after.families.has('F930'));
+for(const id of 'I350119608627 I350119608630 I350119608631 I350123510431 I350123510433 I352048615609 I352048615626 I352048615643 I352048615668 I352048615755 I_LAA_KARIN_SKEPPAR_OLOF_1550 I350123510430 I350123512612 I350123512613 I350123512614 I350143705728 I350143705729 I350123510432'.split(' '))assert(!after.individuals.has(id));
+for(const id of 'F1001 F1045 F1478 F1479 F2062 F2859 F929 F930 F931 F933'.split(' '))assert(!after.families.has(id));
+assert.deepEqual(after.families.get('F2218').children,['I350117771274','I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560','I_LAA_BRITA_PEDERSDOTTER_SKUTE']);
+assert.equal(after.families.get('F_LAA_HARTMAN_SKUTHE_1595').wife,'I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560');
+assert.equal(after.families.get('F_LAA_ADLER_SALVIUS_SKUTHE_1620').wife,'I_LAA_MARGARETA_PEDERSDOTTER_SKUTHE_1560');
+assert.deepEqual(after.families.get('F_LAA_GUDMUND_BRITA_SKUTE').children,['I_LAA_PETER_GUDMUNDSSON_SKUTENBERG_1613','I_LAA_BRITA_GUDMUNDSDOTTER_SKUTE_1623']);
+assert.equal(after.families.get('F_LAA_BERG_SKUTE_1645').wife,'I_LAA_BRITA_GUDMUNDSDOTTER_SKUTE_1623');
 await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(MAX_REVIEWED_RECORDS+1).fill(patch.entries[0])}),/Invalid or stale/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);

@@ -21,7 +21,7 @@ const tag=group=>group.split('\n')[0];
 const filterGroup=group=>group.split('\n').filter((line,i)=>!i ||
   /^2 (GIVN|SURN|DATE|PLAC) .+$/.test(line) || /^2 SOUR @S_LAA_[A-Z0-9_]+@$/.test(line)).join('\n');
 const sources=new Set();
-for (const {id,take=[],drop=[]} of manifest.people.concat(manifest.families)){
+for (const {id,take=[],drop=[],dropGroupDigests=[]} of manifest.people.concat(manifest.families)){
  const m=master.get(id), b=legacy.get(id);
  if(!m) throw Error('Manifest subject absent');
  const dgs=gedcomGroups(m).slice(1);
@@ -41,7 +41,16 @@ for (const {id,take=[],drop=[]} of manifest.people.concat(manifest.families)){
    before=await gedcomBlockDigest(b);
    dropLines=[...new Set(gedcomGroups(b).slice(1).map(tag).filter(first=>drop.some(x=>first==='1 '+x||first.startsWith('1 '+x+' '))))];
  }
- entries.push({id,kind,before,drop:dropLines,add:[...new Set(add)]});
+ if (dropGroupDigests.length) {
+   if (!b || kind!=='INDI' || new Set(dropGroupDigests).size!==dropGroupDigests.length) throw Error('Invalid exact exclusion');
+   const beforeHashes=new Map(await Promise.all(gedcomGroups(b).slice(1).map(async g=>[await gedcomBlockDigest(g),g])));
+   const afterHashes=new Set(await Promise.all(dgs.map(gedcomBlockDigest)));
+   for(const h of dropGroupDigests){
+     const group=beforeHashes.get(h);
+     if(!group || !/^1 (?:NAME|RESI|EVEN|SOUR)(?: |$)/.test(group.split('\n')[0]) || afterHashes.has(h)) throw Error('Exact exclusion not proven by canonical master');
+   }
+ }
+ entries.push({id,kind,before,drop:dropLines,add:[...new Set(add)],...(dropGroupDigests.length?{dropGroupDigests}:{})});
 }
 // Project named public source references from the canonical historical record,
 // including references attached to events not displayed by the website.

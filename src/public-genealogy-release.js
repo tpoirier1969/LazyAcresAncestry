@@ -58,10 +58,16 @@ export async function applyPublicGenealogyRelease(text, release) {
         (e.retire!==undefined && (release.schema!==2 || e.retire!==true)) ||
         !Array.isArray(e.add) || e.add.length>MAX_GROUPS_PER_RECORD || !e.add.every(validGroup) || new Set(e.add).size!==e.add.length ||
         !Array.isArray(e.drop) || e.add.length+e.drop.length>MAX_GROUPS_PER_RECORD || new Set(e.drop).size!==e.drop.length ||
-        !e.drop.every(x=>typeof x==='string' && x.length<=2000 && /^1 (?:[A-Z_]+)(?: [^\r\n]+)?$/.test(x))) fail();
+        !e.drop.every(x=>typeof x==='string' && x.length<=2000 && /^1 (?:[A-Z_]+)(?: [^\r\n]+)?$/.test(x)) ||
+        (e.dropGroupDigests!==undefined && (!Array.isArray(e.dropGroupDigests) ||
+          e.add.length+e.drop.length+e.dropGroupDigests.length>MAX_GROUPS_PER_RECORD ||
+          new Set(e.dropGroupDigests).size!==e.dropGroupDigests.length ||
+          !e.dropGroupDigests.every(h=>typeof h==='string' && /^[a-f0-9]{64}$/.test(h))))) fail();
     reviewedCharacters+=e.add.reduce((n,value)=>n+value.length,0)+e.drop.reduce((n,value)=>n+value.length,0);
     if (reviewedCharacters>MAX_REVIEWED_CHARACTERS) fail();
     ids.add(e.id);
+    const exactDrops=new Set(e.dropGroupDigests??[]);
+    if (exactDrops.size && (e.retire===true || e.kind!=='INDI')) fail();
     const i=index.get(e.id);
     if (e.retire===true) {
       if (i===undefined || e.add.length || e.drop.length || !['INDI','FAM'].includes(e.kind) ||
@@ -69,7 +75,7 @@ export async function applyPublicGenealogyRelease(text, release) {
       retired.add(e.id);
       blocks[i]='';
     } else if (i===undefined) {
-      if (e.before!==null || e.drop.length || !['INDI','FAM','SOUR'].includes(e.kind) ||
+      if (e.before!==null || e.drop.length || exactDrops.size || !['INDI','FAM','SOUR'].includes(e.kind) ||
           e.kind!==({I:'INDI',F:'FAM',S:'SOUR'}[e.id[0]]) || !e.add.length) fail();
       appended.push([`0 @${e.id}@ ${e.kind}`,...e.add].join('\n'));
     } else {
@@ -77,7 +83,23 @@ export async function applyPublicGenealogyRelease(text, release) {
       const [header,...groups]=gedcomGroups(blocks[i]);
       const drop=new Set(e.drop);
       if ([...drop].some(line=>!groups.some(g=>g.split('\n')[0]===line))) fail();
-      blocks[i]=[header,...groups.filter(g=>!drop.has(g.split('\n')[0])),...e.add].join('\n');
+      const retained=[];
+      for (const g of groups) {
+        if (drop.has(g.split('\n')[0])) continue;
+        if (exactDrops.size) {
+          // Permit narrowly reviewed exclusions of single non-relationship
+          // source, residence, arrival or alternative-name groups only.
+          const digest=await gedcomBlockDigest(g);
+          if (exactDrops.has(digest)) {
+            if (!/^1 (?:NAME|RESI|EVEN|SOUR)(?: |$)/.test(g.split('\n')[0])) fail();
+            exactDrops.delete(digest);
+            continue;
+          }
+        }
+        retained.push(g);
+      }
+      if (exactDrops.size) fail();
+      blocks[i]=[header,...retained,...e.add].join('\n');
     }
   }
   const targets=new Set(appended.map(b=>gedcomHeader(b)[1]));

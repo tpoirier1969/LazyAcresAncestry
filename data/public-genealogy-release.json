@@ -3077,7 +3077,8 @@
       "add": [
         "1 BIRT\n2 PLAC Paris, France\n2 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@",
         "1 SOUR @S_LAA_HEBERT_PARENTS_WHITE_JEHN_1988@",
-        "1 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@"
+        "1 SOUR @S_LAA_LOUIS_HEBERT_FICHIER_350070@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@"
       ]
     },
     {
@@ -3175,6 +3176,106 @@
         "1 FAMS @F_LAA_JEAN_ROLLET_ANNE_COGU@",
         "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
         "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
+      ]
+    },
+    {
+      "id": "I48571018161",
+      "kind": "INDI",
+      "before": "b5c4e0851ecc2f0986964ed1d25074ecb7428f17ff38db5fae1690b7eb7f1c50",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1564\n2 PLAC Paris, France\n2 SOUR @S_LAA_HEBERT_1954_FAMILY@",
+        "1 DEAT\n2 DATE AFT 1583\n2 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 FAMS @F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_HEBERT_1954_FAMILY@"
+      ]
+    },
+    {
+      "id": "I48571018166",
+      "kind": "INDI",
+      "before": "ff6a716f3b0c1203c52001130788b1cc7a6b8c200d6418105b953e2fe8d0d1f7",
+      "drop": [
+        "1 FAMC @F835@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1562",
+        "1 FAMC @F_LAA_JEAN_MAHEUT_MARIE_AUVRY@",
+        "1 FAMS @F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_MAHEUT_AUVRY_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "I48571018167",
+      "kind": "INDI",
+      "before": "a75e337d490263be38635c1f458faaafbdb90df8274d5680f890a730c8a8db5e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1577\n2 PLAC Paris, France\n2 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 FAMS @F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I48571018149",
+      "kind": "INDI",
+      "before": "f77cc33528005a2908d305cdba2a509245c7b1c28225488eece865522625ecee",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_HEBERT_1954_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_MAHEUT_PARIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Maheut/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 27 OCT 1583\n2 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 FAMS @F_LAA_JEAN_MAHEUT_MARIE_AUVRY@",
+        "1 SOUR @S_LAA_MAHEUT_AUVRY_FRANCOGENE@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_AUVRY_PARIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Auvry/",
+        "1 NAME Marie /Auvery/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JEAN_MAHEUT_MARIE_AUVRY@",
+        "1 FAMS @F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_MAHEUT_AUVRY_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_THOMAS_DE_LA_RUELLE_1602",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /de la Ruelle/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602@",
+        "1 SOUR @S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE@"
       ]
     },
     {
@@ -4441,6 +4542,66 @@
         "1 CHIL @I48571019435@",
         "1 SOUR @S_LAA_MARIE_ROLLET_FICHIER_390073@",
         "1 SOUR @S_LAA_ROLLET_SEDAN_1577@"
+      ]
+    },
+    {
+      "id": "F835",
+      "kind": "FAM",
+      "before": "1db3f7858f2af2dc7252991ebcc086b3cc17d5124521d2d882785bd0c56d79ae",
+      "drop": [
+        "1 CHIL @I48571018163@",
+        "1 CHIL @I48571018166@",
+        "1 CHIL @I48571018164@",
+        "1 CHIL @I48571018162@",
+        "1 CHIL @I48571018157@",
+        "1 CHIL @I48571018160@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48571018166@",
+        "1 WIFE @I48571018161@",
+        "1 MARR\n2 DATE 1583\n2 PLAC Paris, France\n2 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
+        "1 SOUR @S_LAA_MAHEUT_AUVRY_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_MAHEUT_MARIE_AUVRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_MAHEUT_PARIS@",
+        "1 WIFE @I_LAA_MARIE_AUVRY_PARIS@",
+        "1 CHIL @I48571018166@",
+        "1 MARR\n2 DATE BEF 1558\n2 SOUR @S_LAA_MAHEUT_AUVRY_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48571018149@",
+        "1 WIFE @I_LAA_MARIE_AUVRY_PARIS@",
+        "1 MARR\n2 DATE BEF 4 APR 1584\n2 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_THOMAS_DE_LA_RUELLE_1602@",
+        "1 WIFE @I48571018167@",
+        "1 MARR\n2 DATE JUN 1602\n2 PLAC Paris, France\n2 SOUR @S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE@"
       ]
     },
     {
@@ -6148,6 +6309,46 @@
       ]
     },
     {
+      "id": "S_LAA_HEBERT_1954_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société d’Histoire de la Pharmacie, Louis Hébert; historical account of the Paris household",
+        "1 WWW https://www.shp-asso.org/hebert/"
+      ]
+    },
+    {
+      "id": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Jurgens, Recherches sur Louis Hébert et sa famille, MSGCF VIII (1957), p. 136, with Paris notarial abstracts",
+        "1 WWW https://www.lemarois.com/jlm/data/potpourri.html"
+      ]
+    },
+    {
+      "id": "S_LAA_MAHEUT_AUVRY_FRANCOGENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGène, GFAN 45480, Jean Maheut and Marie Auvry; MSGCF",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=45480"
+      ]
+    },
+    {
+      "id": "S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Jurgens, New Findings on Louis Hébert and his family before his departure for New France, FCAGR V 1–2 (1975), pp. 35–73",
+        "1 WWW https://www.wikitree.com/wiki/Hebert-538"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -6807,6 +7008,46 @@
       "retire": true
     },
     {
+      "id": "I48571018160",
+      "kind": "INDI",
+      "before": "d4cace29ca0eb14806aa5efd7fc2c863bd5a55429388061f004aa33f38f9daa5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571018163",
+      "kind": "INDI",
+      "before": "0f4668bcd123d335bef2f515f545d0a1dfa0a808fb7f97754cee242604cd6441",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571018164",
+      "kind": "INDI",
+      "before": "7f9e57a8fa02f74b199e0b5ee96483ff766585f2b639b0fe6be54c77912c4309",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571018157",
+      "kind": "INDI",
+      "before": "ccdb018bb401352d0548911065a1161fb693512ee060b669368d758858437b58",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571018162",
+      "kind": "INDI",
+      "before": "0ebd9116715fde07a4a490caab5f09918dc12c0e6520c90cec6c3112eb837bfc",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -6899,6 +7140,10 @@
     [
       "I48571036758",
       "I48570997589"
+    ],
+    [
+      "I48571018162",
+      "I48571015852"
     ]
   ],
   "aliasHistoricalYears": [

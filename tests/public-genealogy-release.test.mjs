@@ -170,6 +170,16 @@ assert(!after.families.get('F2549').children.includes('I48571019435'));
 assert.deepEqual(after.families.get('F_LAA_JEAN_ROLLET_ANNE_COGU').children,['I48571019435']);
 assert(after.individuals.get('I48571019435').rawLines.includes('2 DATE 7 NOV 1577'));
 assert(!after.individuals.get('I48571015852').rawLines.includes('2 DATE 1590'));
+const parisFour=after.families.get('F835');
+assert.deepEqual(new Set(parisFour.children),new Set(['I48571018161','I48571015852','I48571018152','I48571018167']));
+for(const id of ['I48571018160','I48571018163','I48571018164','I48571018157','I48571018162'])assert(!after.individuals.has(id));
+assert(patch.aliases.some(([a,b])=>a==='I48571018162'&&b==='I48571015852'));
+assert.equal(after.families.get('F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583').husb,'I48571018166');
+assert.equal(after.families.get('F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583').wife,'I48571018161');
+assert.deepEqual(after.families.get('F_LAA_JEAN_MAHEUT_MARIE_AUVRY').children,['I48571018166']);
+assert(!after.individuals.get('I48571018161').rawLines.includes('2 DATE 1571'));
+assert.equal(after.families.get('F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602').wife,'I48571018167');
+
 assert.deepEqual(after.families.get('F1921'),before.families.get('F1921'));
 
 // Karin of Linköping is distinct from the Stockholm goldsmith's wife.

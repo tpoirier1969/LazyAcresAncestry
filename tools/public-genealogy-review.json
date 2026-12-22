@@ -1844,6 +1844,58 @@
     },
     {
       "id": "I_LAA_ANNE_COGU_SEDAN"
+    },
+    {
+      "id": "I48571018161",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "FAMS @F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I48571018166",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_JEAN_MAHEUT_MARIE_AUVRY@",
+        "FAMS @F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "FAMC @F835@"
+      ]
+    },
+    {
+      "id": "I48571018167",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "FAMS @F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I48571018149",
+      "take": [
+        "FAMS @F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_MAHEUT_PARIS"
+    },
+    {
+      "id": "I_LAA_MARIE_AUVRY_PARIS"
+    },
+    {
+      "id": "I_LAA_THOMAS_DE_LA_RUELLE_1602"
     }
   ],
   "families": [
@@ -2519,6 +2571,29 @@
     },
     {
       "id": "F_LAA_JEAN_ROLLET_ANNE_COGU"
+    },
+    {
+      "id": "F835",
+      "drop": [
+        "CHIL @I48571018160@",
+        "CHIL @I48571018163@",
+        "CHIL @I48571018164@",
+        "CHIL @I48571018157@",
+        "CHIL @I48571018162@",
+        "CHIL @I48571018166@"
+      ]
+    },
+    {
+      "id": "F_LAA_CHARLOTTE_HEBERT_NICOLAS_MAHEUT_1583"
+    },
+    {
+      "id": "F_LAA_JEAN_MAHEUT_MARIE_AUVRY"
+    },
+    {
+      "id": "F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584"
+    },
+    {
+      "id": "F_LAA_MARIE_HEBERT_THOMAS_RUELLE_1602"
     }
   ],
   "retire": [
@@ -2586,7 +2661,12 @@
     "I352048615755",
     "F1260",
     "I48571016606",
-    "I48571036758"
+    "I48571036758",
+    "I48571018160",
+    "I48571018163",
+    "I48571018164",
+    "I48571018157",
+    "I48571018162"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -3403,6 +3483,76 @@
       "id": "I_LAA_ANNE_COGU_SEDAN",
       "sourceId": "S_LAA_ROLLET_SEDAN_1577",
       "url": "https://conversationsancetres.wordpress.com/2024/04/22/189-marie-rolet-acte-de-bapteme/"
+    },
+    {
+      "id": "I48571015852",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I48571018161",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I48571018161",
+      "sourceId": "S_LAA_HEBERT_1954_FAMILY",
+      "url": "https://www.shp-asso.org/hebert/"
+    },
+    {
+      "id": "I48571018166",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I48571018166",
+      "sourceId": "S_LAA_MAHEUT_AUVRY_FRANCOGENE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45480"
+    },
+    {
+      "id": "I48571018167",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I48571018167",
+      "sourceId": "S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE",
+      "url": "https://www.wikitree.com/wiki/Hebert-538"
+    },
+    {
+      "id": "I48571018149",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I48571018149",
+      "sourceId": "S_LAA_HEBERT_1954_FAMILY",
+      "url": "https://www.shp-asso.org/hebert/"
+    },
+    {
+      "id": "I_LAA_JEAN_MAHEUT_PARIS",
+      "sourceId": "S_LAA_MAHEUT_AUVRY_FRANCOGENE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45480"
+    },
+    {
+      "id": "I_LAA_JEAN_MAHEUT_PARIS",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I_LAA_MARIE_AUVRY_PARIS",
+      "sourceId": "S_LAA_HEBERT_JURGENS_PARIS_FAMILY",
+      "url": "https://www.lemarois.com/jlm/data/potpourri.html"
+    },
+    {
+      "id": "I_LAA_MARIE_AUVRY_PARIS",
+      "sourceId": "S_LAA_MAHEUT_AUVRY_FRANCOGENE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45480"
+    },
+    {
+      "id": "I_LAA_THOMAS_DE_LA_RUELLE_1602",
+      "sourceId": "S_LAA_HEBERT_JURGENS_MARIE_MARRIAGE",
+      "url": "https://www.wikitree.com/wiki/Hebert-538"
     }
   ],
   "historicalAliasEvidence": [

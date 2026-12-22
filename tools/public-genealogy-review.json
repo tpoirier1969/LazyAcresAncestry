@@ -1624,6 +1624,37 @@
     },
     {
       "id": "I_LAA_JACQUES_NOLET_1694"
+    },
+    {
+      "id": "I40538615353",
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMS @F485@",
+        "FAMC @F1907@"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_DUDEVOIR_1757@",
+        "SOUR @S_LAA_MARGUERITE_LABINE_1842@",
+        "SOUR @S_LAA_MARGUERITE_LEGER_1782@",
+        "SOUR @S_LAA_MARGUERITE_DUMESNIL_1785@"
+      ]
+    },
+    {
+      "id": "I40538616438",
+      "drop": [
+        "BIRT",
+        "FAMS @F485@"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_DUDEVOIR_1757@",
+        "SOUR @S_LAA_POIRIER_CHAMBLY_1727@"
+      ]
     }
   ],
   "families": [
@@ -2237,6 +2268,15 @@
     },
     {
       "id": "F_LAA_NOLET_COULOMBE_1727"
+    },
+    {
+      "id": "F1907",
+      "drop": [
+        "CHIL @I40538615353@"
+      ],
+      "take": [
+        "SOUR @S_LAA_MARGUERITE_LEGER_1782@"
+      ]
     }
   ],
   "retire": [
@@ -2273,7 +2313,8 @@
     "F30",
     "I48571038079",
     "I350025262568",
-    "I350025058934"
+    "I350025058934",
+    "F485"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -2815,6 +2856,36 @@
       "id": "I350039331242",
       "sourceId": "S_LAA_BEATRIX_ROBERT_HENRYPROJECT",
       "url": "https://fasg.org/projects/henryproject/data/beatr001.htm"
+    },
+    {
+      "id": "I40538615353",
+      "sourceId": "S_LAA_DUDEVOIR_1757",
+      "url": "https://sgdrummond.quebec/cjutras/CJ_POIRIER-Fra.html"
+    },
+    {
+      "id": "I40538615353",
+      "sourceId": "S_LAA_MARGUERITE_LABINE_1842",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marguerite&pid=1317997"
+    },
+    {
+      "id": "I40538615353",
+      "sourceId": "S_LAA_MARGUERITE_LEGER_1782",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marguerite&pid=845496"
+    },
+    {
+      "id": "I40538615353",
+      "sourceId": "S_LAA_MARGUERITE_DUMESNIL_1785",
+      "url": "https://www.wikitree.com/wiki/Poirier-1087"
+    },
+    {
+      "id": "I40538616438",
+      "sourceId": "S_LAA_DUDEVOIR_1757",
+      "url": "https://sgdrummond.quebec/cjutras/CJ_POIRIER-Fra.html"
+    },
+    {
+      "id": "I40538616438",
+      "sourceId": "S_LAA_POIRIER_CHAMBLY_1727",
+      "url": "https://archive.org/details/dictionnaireg06tang/page/398/mode/2up"
     }
   ],
   "historicalAliasEvidence": [

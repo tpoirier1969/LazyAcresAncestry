@@ -2710,6 +2710,41 @@
       ]
     },
     {
+      "id": "I40538615353",
+      "kind": "INDI",
+      "before": "062eee7cbb4c4aa3a7b3603ae40da74106f3719d8c9669ad2b12a2c285f7061d",
+      "drop": [
+        "1 NAME Marguerite /Dudenoir/",
+        "1 FAMC @F1907@",
+        "1 FAMS @F485@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marguerite /Poirier/\n2 GIVN Marguerite\n2 SURN Poirier",
+        "1 BIRT\n2 DATE BEF 1785",
+        "1 DEAT\n2 DATE AFT 1785",
+        "1 SOUR @S_LAA_DUDEVOIR_1757@",
+        "1 SOUR @S_LAA_MARGUERITE_LABINE_1842@",
+        "1 SOUR @S_LAA_MARGUERITE_LEGER_1782@",
+        "1 SOUR @S_LAA_MARGUERITE_DUMESNIL_1785@"
+      ]
+    },
+    {
+      "id": "I40538616438",
+      "kind": "INDI",
+      "before": "ab3be91ee6ac2350ca7734aefcc687624dc773b1c4a00880eecbbf2ecf3bf745",
+      "drop": [
+        "1 FAMS @F485@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 29 Jun 1727\n2 PLAC Beaubassin, Cumberland, New Brunswick, Canada",
+        "1 SOUR @S_LAA_DUDEVOIR_1757@",
+        "1 SOUR @S_LAA_POIRIER_CHAMBLY_1727@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -3798,6 +3833,17 @@
         "1 MARR\n2 DATE 26 NOV 1727\n2 PLAC Beaumont, Québec",
         "1 SOUR @S_LAA_COULOMBE_NOLET_1727@",
         "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
+      ]
+    },
+    {
+      "id": "F1907",
+      "kind": "FAM",
+      "before": "62429d0a0bfab1895fcef6cd2055c7521a5bf15864d4afba854b9dc3d920ce42",
+      "drop": [
+        "1 CHIL @I40538615353@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MARGUERITE_LEGER_1782@"
       ]
     },
     {
@@ -5295,6 +5341,56 @@
       ]
     },
     {
+      "id": "S_LAA_DUDEVOIR_1757",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jutras genealogy society, François Poirier and Marguerite Dudevoir, marriage 7 February 1757",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_POIRIER-Fra.html"
+      ]
+    },
+    {
+      "id": "S_LAA_MARGUERITE_LABINE_1842",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Jacques-de-Montcalm burial 7 December 1842, published transcription",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marguerite&pid=1317997"
+      ]
+    },
+    {
+      "id": "S_LAA_MARGUERITE_LEGER_1782",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH birth and Parchemin contract, Marguerite Poirier and Thomas Léger, 8 Jan 1782",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marguerite&pid=845496"
+      ]
+    },
+    {
+      "id": "S_LAA_MARGUERITE_DUMESNIL_1785",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Michel-de-Vaudreuil marriage 18 April 1785, source citation",
+        "1 WWW https://www.wikitree.com/wiki/Poirier-1087"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_CHAMBLY_1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Tanguay, Dictionnaire généalogique volume 6 page 398",
+        "1 WWW https://archive.org/details/dictionnaireg06tang/page/398/mode/2up"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -5671,6 +5767,14 @@
       "id": "I350025058934",
       "kind": "INDI",
       "before": "20af3f4e772517655722e11698e04237390fb4f06f18d4e3100c7d81ddc45cb9",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F485",
+      "kind": "FAM",
+      "before": "20cc2398c685af4fdd4a75ea4321ee01c48ff91e09f25db164cfe9ccf818b85a",
       "drop": [],
       "add": [],
       "retire": true

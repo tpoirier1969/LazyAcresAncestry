@@ -129,7 +129,18 @@ assert.equal(after.families.get('F1909').wife,before.families.get('F1909').wife)
 assert.deepEqual(after.families.get(firstDumesnil).children,[dumesnilChild]);
 assert.equal(after.families.get(firstDumesnil).wife,'I_LAA_FRANCOISE_LALONDE_DUMESNIL');
 assert.equal(after.families.get(firstDumesnil).husb,before.families.get('F1909').husb);
-assert.deepEqual(after.families.get('F485'),before.families.get('F485'));
+// The cited 1757 marriage identifies a different Poirier–Dudevoir couple.
+assert.equal(before.families.get('F485').children.length,0);
+assert(!after.families.has('F485'));
+const marguerite=after.individuals.get('I40538615353'), acadian=after.individuals.get('I40538616438');
+assert(!marguerite.fams.includes('F485'));
+assert(!marguerite.famc.some(f=>f.familyId==='F1907'));
+assert(marguerite.rawLines.includes('1 NAME Marguerite /Poirier/'));
+assert(!marguerite.rawLines.some(l=>l.includes('05 Dec 1842')));
+assert.deepEqual(after.families.get('F1907').children,[]);
+assert.deepEqual(acadian.fams,before.individuals.get('I40538616438').fams.filter(f=>f!=='F485'));
+assert(!acadian.rawLines.includes('2 PLAC Chambly, Quebec, Canada'));
+for(const f of acadian.fams)assert.deepEqual(after.families.get(f),before.families.get(f));
 await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(513).fill(patch.entries[0])}),/Invalid or stale/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
@@ -171,6 +182,9 @@ try {
   assert(live.aliases.some(([from,to])=>from==='I48574027863'&&to==='I48573932791'));
   assert(live.people.find(p=>p.id==='I48573932791').rawGedcom.saved_records.some(r=>r.url.includes('heritage.canadiana.ca')));
   assert(live.families.find(f=>f.id==='F1499').wife==='I350134545285');
+  assert(!live.families.some(f=>f.id==='F485'));
+  assert.equal(live.families.find(f=>f.id==='F1909').wife,'I40538615353');
+  assert(live.people.find(p=>p.id==='I40538615353').rawGedcom.saved_records.some(r=>r.url.includes('Poirier-1087')));
   const josephte=live.people.find(p=>p.id===dumesnilChild);
   assert(josephte.rawGedcom.saved_records.some(r=>r.url.includes('pid=79556')));
   assert(live.relationships.some(r=>r.type==='parent'&&r.familyId===firstDumesnil&&[r.from,r.to].includes(dumesnilChild)));

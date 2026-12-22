@@ -3862,6 +3862,70 @@
       ]
     },
     {
+      "id": "I352464252843",
+      "kind": "INDI",
+      "before": "1986761f5d210a5a147f5ab5ba86859b7b46297885b7203c6864e635cab01525",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1887\n2 PLAC Janowo, Środa Wielkopolska, Poland\n2 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
+        "1 SOUR @S_LAA_JOSEPHINE_KWILOS_SSDI_TRANSCRIPT@",
+        "1 SOUR @S_LAA_ST_ALBERTUS_KWILOS_1911@",
+        "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
+        "1 NAME Josephine /Kwilos/\n2 SOUR @S_LAA_ST_ALBERTUS_KWILOS_1911@"
+      ]
+    },
+    {
+      "id": "I352464595953",
+      "kind": "INDI",
+      "before": "e386e27cfaf1a63fa6c903e8c1122eaad88f37d9178dffb49e6690f456c4cefc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ST_ALBERTUS_KWILOS_1911@"
+      ]
+    },
+    {
+      "id": "I352464252959",
+      "kind": "INDI",
+      "before": "1dc930e29235a6f6e94d616a9054e4e24b46ead825ff072f67ac5585990afc91",
+      "drop": [
+        "1 NAME Emelia /Izydorczyk I. Owczarzak I. Ozarzak/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Aniela (possibly Emelia) /Owczarzak/\n2 SOUR @S_LAA_JANOWO_ANIELA_1888@",
+        "1 NAME Emelia /Izydorczyk I. Owczarzak I. Ozarzak/\n2 GIVN Emelia\n2 SURN Izydorczyk I. Owczarzak I. Ozarzak",
+        "1 BIRT\n2 DATE 1888\n2 PLAC Janowo, Środa Wielkopolska, Poland\n2 SOUR @S_LAA_JANOWO_ANIELA_1888@",
+        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
+      ]
+    },
+    {
+      "id": "I352464243688",
+      "kind": "INDI",
+      "before": "b78114e49638d2335fa4d05d6004160bec4fcafd017ca1ba65d795cf119f8392",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_JANOWO_MARYANNA_1883@",
+        "1 SOUR @S_LAA_JANOWO_FRANCISKA_1886@",
+        "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
+        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
+      ]
+    },
+    {
+      "id": "I352464243831",
+      "kind": "INDI",
+      "before": "673fd47f0c14c0b86ce869f7b73e4274f2bc16fcbbd80019e7385b3e098ea15d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_JANOWO_MARYANNA_1883@",
+        "1 SOUR @S_LAA_JANOWO_FRANCISKA_1886@",
+        "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
+        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -5367,6 +5431,27 @@
       ],
       "add": [
         "1 MARR\n2 DATE BEF 1901\n2 SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "F2259",
+      "kind": "FAM",
+      "before": "59b3d892d4c15c966c2e6a6e751f5a02679c529660981377783ede625b5210aa",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ST_ALBERTUS_KWILOS_1911@"
+      ]
+    },
+    {
+      "id": "F2269",
+      "kind": "FAM",
+      "before": "110a0fcf2922c49848efab06fb9ff91cf5aacafd6ec55ee9ab6e18adf7b33636",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_JANOWO_MARYANNA_1883@",
+        "1 SOUR @S_LAA_JANOWO_FRANCISKA_1886@",
+        "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
+        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
       ]
     },
     {
@@ -7331,6 +7416,66 @@
       "add": [
         "1 TITL Norway 1910 Bremanger Liseth household — Ole, Jørgine and Peder, 22 July 1890",
         "1 WWW https://xml.arkivverket.no/folketellinger/hefter/1910/14Sogn_og_fjordane/f9101438_hefte.pdf#page=25"
+      ]
+    },
+    {
+      "id": "S_LAA_JANOWO_JOSEFA_1887",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil birth index — Janowo Josefa Owczarzak 1887, named parents (exact day and later identity uncertain)",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzQwXzg0XzFfX18xODg3XzA2ZWRhOThjZDQ1ZDIzY2NiOWVmOWU5ZDA1ZTAyY2YwX3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_JOSEPHINE_KWILOS_SSDI_TRANSCRIPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Josephine Kwilos, birth 5 May 1888 (death-index-derived, later reported date)",
+        "1 WWW https://www.ancientfaces.com/person/josephine-kwilos-birth-1888-death-1970/53695991"
+      ]
+    },
+    {
+      "id": "S_LAA_ST_ALBERTUS_KWILOS_1911",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St. Albertus Detroit marriage extraction, 15 May 1911: Louis Kwilos and Józefina Owczarzak",
+        "1 WWW https://www.mipolonia.net/wp-content/uploads/2021/04/St.-Albertus_Marriage_Extractions_1872-1912.pdf#page=90"
+      ]
+    },
+    {
+      "id": "S_LAA_JANOWO_ANIELA_1888",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil birth index — Janowo Aniela Owczarzak 1888, named parents (exact day and later identity uncertain)",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzQzXzI1Ml8xX19fMTg4OF8xMGU1YjU1NDgxOWYzM2UxNGIzMDM5OTBhNDc5MTA4M191c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_JANOWO_MARYANNA_1883",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil birth index — Janowo Maryanna Owczarzak 1883, named parents (exact day and later identity uncertain)",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzI4Xzk2XzJfX18xODgzXzQ3NzE4YzQ0MmYwM2U5MTZmN2VjN2Q4MDQzYjRjZTdlX3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_JANOWO_FRANCISKA_1886",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil birth index — Janowo Franciska Owczarzak 1886, named parents (exact day and later identity uncertain)",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzM3XzMwXzFfX18xODg2XzQwMWNlMmY2NTJiNmFmMWVkMWUzOTcyMTExMmEyMTcwX3VzY19h"
       ]
     },
     {

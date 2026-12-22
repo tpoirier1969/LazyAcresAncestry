@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync} from 'node:fs';
 import {loadFamily} from '../src/data.js';
-import {applyPublicGenealogyRelease} from '../src/public-genealogy-release.js';
+import {applyPublicGenealogyRelease,MAX_REVIEWED_RECORDS} from '../src/public-genealogy-release.js';
 import {reconcileGedcom} from '../src/gedcom-reconciliation.js';
 import {parseGedcomFamilies,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
 
@@ -148,7 +148,7 @@ assert(!after.individuals.get('I350022505638').rawLines.includes('2 DATE 02 NOVE
 assert.deepEqual(acadian.fams,before.individuals.get('I40538616438').fams.filter(f=>f!=='F485'));
 assert(!acadian.rawLines.includes('2 PLAC Chambly, Quebec, Canada'));
 for(const f of acadian.fams)assert.deepEqual(after.families.get(f),before.families.get(f));
-await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(513).fill(patch.entries[0])}),/Invalid or stale/);
+await assert.rejects(applyPublicGenealogyRelease(raw,{schema:2,entries:Array(MAX_REVIEWED_RECORDS+1).fill(patch.entries[0])}),/Invalid or stale/);
 const broken=structuredClone(patch);
 broken.entries[0].before='0'.repeat(64);
 await assert.rejects(applyPublicGenealogyRelease(raw,broken),/Invalid or stale/);

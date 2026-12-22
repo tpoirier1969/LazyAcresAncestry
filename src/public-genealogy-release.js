@@ -5,6 +5,10 @@ export const publicGenealogyReleasePath = 'data/public-genealogy-release.json';
 const idPattern = /^[IFS][A-Za-z0-9_]{0,90}$/;
 const head = /^0 @([IFS][A-Za-z0-9_]{0,90})@ (INDI|FAM|SOUR)$/;
 const privateMarker = /(?:[IFN]_LAA_PRIVATE_|_LAA_(?:PRIVATE|PROVENANCE|RESEARCH_SOURCE))/;
+// Keep a finite review budget while allowing sustained sourced genealogy corrections.
+export const MAX_REVIEWED_RECORDS = 2048;
+const MAX_GROUPS_PER_RECORD = 512;
+const MAX_REVIEWED_CHARACTERS = 2_000_000;
 const fail = () => { throw Error('Invalid or stale public genealogy release'); };
 export const gedcomBlocks = text => text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trimEnd().split(/\n(?=0 )/);
 export const gedcomGroups = block => block.split(/\n(?=1 )/);
@@ -44,16 +48,19 @@ export function reviewedAliasYears(release) {
   return result;
 }
 export async function applyPublicGenealogyRelease(text, release) {
-  if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>512) fail();
+  if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>MAX_REVIEWED_RECORDS) fail();
   const blocks=gedcomBlocks(text);
   const index=new Map(blocks.map((block,i)=>[gedcomHeader(block)?.[1],i]));
   const ids=new Set(), appended=[], retired=new Set();
+  let reviewedCharacters=0;
   for (const e of release.entries) {
     if (!e || typeof e.id!=='string' || !idPattern.test(e.id) || privateMarker.test(e.id) || ids.has(e.id) ||
         (e.retire!==undefined && (release.schema!==2 || e.retire!==true)) ||
-        !Array.isArray(e.add) || !e.add.every(validGroup) || new Set(e.add).size!==e.add.length ||
-        !Array.isArray(e.drop) || new Set(e.drop).size!==e.drop.length ||
-        !e.drop.every(x=>typeof x==='string' && /^1 (?:[A-Z_]+)(?: [^\r\n]+)?$/.test(x))) fail();
+        !Array.isArray(e.add) || e.add.length>MAX_GROUPS_PER_RECORD || !e.add.every(validGroup) || new Set(e.add).size!==e.add.length ||
+        !Array.isArray(e.drop) || e.add.length+e.drop.length>MAX_GROUPS_PER_RECORD || new Set(e.drop).size!==e.drop.length ||
+        !e.drop.every(x=>typeof x==='string' && x.length<=2000 && /^1 (?:[A-Z_]+)(?: [^\r\n]+)?$/.test(x))) fail();
+    reviewedCharacters+=e.add.reduce((n,value)=>n+value.length,0)+e.drop.reduce((n,value)=>n+value.length,0);
+    if (reviewedCharacters>MAX_REVIEWED_CHARACTERS) fail();
     ids.add(e.id);
     const i=index.get(e.id);
     if (e.retire===true) {

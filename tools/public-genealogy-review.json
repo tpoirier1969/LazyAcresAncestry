@@ -1655,6 +1655,63 @@
         "SOUR @S_LAA_DUDEVOIR_1757@",
         "SOUR @S_LAA_POIRIER_CHAMBLY_1727@"
       ]
+    },
+    {
+      "id": "I350022505638",
+      "take": [
+        "DEAT",
+        "FAMS @F_LAA_ROBILLARD_COUTU_1715@",
+        "SOUR @S_LAA_COUTU_ROBILLARD_MARR_1715@",
+        "SOUR @S_LAA_COUTU_ROBILLARD_WIDOW_1744@",
+        "BAPM"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40539170124",
+      "take": [
+        "DEAT",
+        "BURI",
+        "FAMC @F_LAA_ROBILLARD_CECIRE_1709@",
+        "SOUR @S_LAA_POIRIER_ROBILLARD_1756@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40539170123",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_POIRIER_ROBILLARD_1756@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_ROBILLARD_1692"
+    },
+    {
+      "id": "I_LAA_NICOLAS_ROBILLARD_1684"
+    },
+    {
+      "id": "I_LAA_CLAUDE_ROBILLARD_C1650"
+    },
+    {
+      "id": "I_LAA_MARIE_GRONDIN_C1648"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_CECIRE_1692"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_POIRIER_ROBILLARD_1762"
+    },
+    {
+      "id": "I_LAA_THOMAS_LEGER_1748"
     }
   ],
   "families": [
@@ -2272,11 +2329,27 @@
     {
       "id": "F1907",
       "drop": [
-        "CHIL @I40538615353@"
+        "CHIL @I40538615353@",
+        "MARR"
       ],
       "take": [
-        "SOUR @S_LAA_MARGUERITE_LEGER_1782@"
+        "SOUR @S_LAA_MARGUERITE_LEGER_1782@",
+        "MARR",
+        "SOUR @S_LAA_POIRIER_ROBILLARD_1756@",
+        "CHIL @I_LAA_MARGUERITE_POIRIER_ROBILLARD_1762@"
       ]
+    },
+    {
+      "id": "F_LAA_ROBILLARD_COUTU_1715"
+    },
+    {
+      "id": "F_LAA_ROBILLARD_GRONDIN"
+    },
+    {
+      "id": "F_LAA_ROBILLARD_CECIRE_1709"
+    },
+    {
+      "id": "F_LAA_LEGER_POIRIER_1782"
     }
   ],
   "retire": [
@@ -2886,6 +2959,71 @@
       "id": "I40538616438",
       "sourceId": "S_LAA_POIRIER_CHAMBLY_1727",
       "url": "https://archive.org/details/dictionnaireg06tang/page/398/mode/2up"
+    },
+    {
+      "id": "I350022505638",
+      "sourceId": "S_LAA_COUTU_ROBILLARD_MARR_1715",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Coutu_Catherine&pid=11110"
+    },
+    {
+      "id": "I350022505638",
+      "sourceId": "S_LAA_COUTU_ROBILLARD_WIDOW_1744",
+      "url": "https://www.wikitree.com/wiki/Robillard-117"
+    },
+    {
+      "id": "I40539170124",
+      "sourceId": "S_LAA_POIRIER_ROBILLARD_1756",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=36531"
+    },
+    {
+      "id": "I40539170123",
+      "sourceId": "S_LAA_POIRIER_ROBILLARD_1756",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=36531"
+    },
+    {
+      "id": "I_LAA_PIERRE_ROBILLARD_1692",
+      "sourceId": "S_LAA_ROBILLARD_GRONDIN_FRANCOGENE",
+      "url": "https://francogene.com/triangulation/TRI0657.php"
+    },
+    {
+      "id": "I_LAA_PIERRE_ROBILLARD_1692",
+      "sourceId": "S_LAA_COUTU_ROBILLARD_MARR_1715",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Coutu_Catherine&pid=11110"
+    },
+    {
+      "id": "I_LAA_PIERRE_ROBILLARD_1692",
+      "sourceId": "S_LAA_COUTU_ROBILLARD_WIDOW_1744",
+      "url": "https://www.wikitree.com/wiki/Robillard-117"
+    },
+    {
+      "id": "I_LAA_NICOLAS_ROBILLARD_1684",
+      "sourceId": "S_LAA_ROBILLARD_GRONDIN_FRANCOGENE",
+      "url": "https://francogene.com/triangulation/TRI0657.php"
+    },
+    {
+      "id": "I_LAA_NICOLAS_ROBILLARD_1684",
+      "sourceId": "S_LAA_POIRIER_ROBILLARD_1756",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=36531"
+    },
+    {
+      "id": "I_LAA_CLAUDE_ROBILLARD_C1650",
+      "sourceId": "S_LAA_ROBILLARD_GRONDIN_FRANCOGENE",
+      "url": "https://francogene.com/triangulation/TRI0657.php"
+    },
+    {
+      "id": "I_LAA_MARIE_GRONDIN_C1648",
+      "sourceId": "S_LAA_ROBILLARD_GRONDIN_FRANCOGENE",
+      "url": "https://francogene.com/triangulation/TRI0657.php"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_CECIRE_1692",
+      "sourceId": "S_LAA_ROBILLARD_GRONDIN_FRANCOGENE",
+      "url": "https://francogene.com/triangulation/TRI0657.php"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_CECIRE_1692",
+      "sourceId": "S_LAA_POIRIER_ROBILLARD_1756",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=36531"
     }
   ],
   "historicalAliasEvidence": [

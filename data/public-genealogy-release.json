@@ -3284,11 +3284,16 @@
       "before": "73c2ddb29f316303b2dc3c42e64887321f4d034ae5fb60b061d014c3e67d74f8",
       "drop": [
         "1 SEX M",
-        "1 FAMC @F2650@"
+        "1 FAMC @F2650@",
+        "1 DEAT"
       ],
       "add": [
         "1 NAME Anthony /Liepinaitis I. Liepinaitie/\n2 GIVN Anthony\n2 SURN Liepinaitis I. Liepinaitie",
         "1 SEX M",
+        "1 DEAT\n2 DATE BEF 21 FEB 1925\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 NAME Antanas /Liepinys/\n2 GIVN Antanas\n2 SURN Liepinys\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
         "1 SOUR @S_LAA_CT_WATERBURY_1920_NAMESAKE@",
         "1 SOUR @S_LAA_CT_WATERBURY_1910_NAMESAKE@",
         "1 SOUR @S_LAA_NARA_1909_WATERBURY_NAMESAKE@"
@@ -3306,7 +3311,8 @@
         "ac474f1c0a89f2fb8c12d97386adcd8d518fab32e7c0b300be055dd9a8936ceb",
         "b4e0f4efeb270be4104e510a2505de5ebda85987af5490d611bee17b24e2a185",
         "db725df20c8cc2d6c59e65dd92d34416df27e2113092f551c94cb99eac3a4fa8",
-        "21f11d75bb5c68cf1e04929442ff2a6a0c5e0b44236098adea416bf3634a154e"
+        "21f11d75bb5c68cf1e04929442ff2a6a0c5e0b44236098adea416bf3634a154e",
+        "510ab5ca6765561d5618019acc2091c51bc46d14df1b11dcafcefc956d6fabc0"
       ]
     },
     {
@@ -3406,6 +3412,21 @@
         "a4df7d5b831e100b528c9bacd476d8f801d8c2b060bf6544c1029f91e708df0e",
         "50729c4119acde78ec600bfe554362a87a27b15f44a03943d5bcbf2601e2b1ed",
         "3fdfc1af8d3f7d51224c98ad1247da7b72eca0ea4255bc81785692e81af564b1"
+      ]
+    },
+    {
+      "id": "I352475391980",
+      "kind": "INDI",
+      "before": "90a0f89a7b6c995fe036e9b315dab22bf167c8032d43e8ad815138ad46ef7f55",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 5 AUG 1928\n2 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "1 NAME Antanina /Piečinytė/\n2 GIVN Antanina\n2 SURN Piečinytė\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 NAME Antanina /Pečiūniūtė/\n2 GIVN Antanina\n2 SURN Pečiūniūtė\n2 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@"
       ]
     },
     {
@@ -6529,6 +6550,16 @@
       "add": [
         "1 TITL Lankeliškiai 1925 marriage — Albinas Liepinys and Veronika Piečinytė; parents and village match Kazimieras's 1928 record, Joseph link unverified",
         "1 WWW https://euri.lt/?F6=Lankeli%C5%A1ki%C5%B3+RKB&title=Liepinys"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTANINA_1928_PARENT_STATUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keturvalakiai 1928 marriage register: Antanina Pečiūniūtė alive in Pagerniavė; groom's father deceased, Joseph link unverified",
+        "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB&title=Liepinaitien%C4%97"
       ]
     },
     {

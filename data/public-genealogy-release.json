@@ -3282,15 +3282,24 @@
       "id": "I352475391979",
       "kind": "INDI",
       "before": "73c2ddb29f316303b2dc3c42e64887321f4d034ae5fb60b061d014c3e67d74f8",
-      "drop": [],
+      "drop": [
+        "1 SEX M"
+      ],
       "add": [
-        "1 SOUR @S_LAA_CT_WATERBURY_1920_NAMESAKE@"
+        "1 NAME Anthony /Liepinaitis I. Liepinaitie/\n2 GIVN Anthony\n2 SURN Liepinaitis I. Liepinaitie",
+        "1 SEX M",
+        "1 SOUR @S_LAA_CT_WATERBURY_1920_NAMESAKE@",
+        "1 SOUR @S_LAA_CT_WATERBURY_1910_NAMESAKE@"
       ],
       "dropGroupDigests": [
         "374531897e3827afd04527cdba553a5b5a093abe9d45b53691a2c580be2de5be",
         "0762c8060cf61ef3834dc2e8ecd216cb6f4a2121a24f8c14bc3b381a4384a38c",
         "896c453084fe3375b4bb948a05798621dcc81683ed3fb69c679342f91c4a9054",
-        "12561a9ec3f427f6c6067ac87f85bf32e1d3e61b8c3fd58ff52eaf2a0aac4120"
+        "12561a9ec3f427f6c6067ac87f85bf32e1d3e61b8c3fd58ff52eaf2a0aac4120",
+        "92793d4ffa4c56d2ecba2d8320dd5132b410464bc819cb67a37e5a7c59144187",
+        "633d5e195fb893572039544825a5d938f64e698340a618a2a57d9114d40743ab",
+        "ffa8debc81172c79ea6fbe68ba7cbd329421098e6edf8fed7633f4b5bca4beb0",
+        "b8fb89bcde329c8eac3be7ca2c05af1874e7cf2fa1f519491607b5a5d92e472e"
       ]
     },
     {
@@ -6510,6 +6519,16 @@
       "add": [
         "1 TITL 1920 Waterbury census: excluded younger Anthony Liponaitis, 28, not Joseph’s father",
         "1 WWW https://archive.org/details/14thcensusofpopu195unit/page/n366/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_CT_WATERBURY_1910_NAMESAKE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1910 Waterbury census: excluded young Anton Liponaitis, not Joseph’s father",
+        "1 WWW https://archive.org/details/13thcensus1910po141unit/page/n72/mode/1up"
       ]
     },
     {

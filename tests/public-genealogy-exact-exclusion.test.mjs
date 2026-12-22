@@ -7,11 +7,14 @@ const source=readFileSync(readdirSync(new URL('..',import.meta.url)).find(p=>p.e
 const raw=reconcileGedcom(source);
 const patch=JSON.parse(readFileSync(new URL('../data/public-genealogy-release.json',import.meta.url),'utf8'));
 const id='I352475391979',block=gedcomBlocks(raw).find(b=>gedcomHeader(b)?.[1]===id),entry=patch.entries.find(e=>e.id===id);
-assert.equal(entry.dropGroupDigests.length,4);
+assert.equal(entry.dropGroupDigests.length,8);
 const afterText=await applyPublicGenealogyRelease(raw,patch);
 const after=gedcomBlocks(afterText).find(b=>gedcomHeader(b)?.[1]===id);
 assert.doesNotMatch(after,/114738778/);
-assert.match(after,/1 RESI\n2 DATE 1910\n/);
+assert.doesNotMatch(after,/1 RESI\n2 DATE 1910\n/);
+assert.doesNotMatch(after,/2581748|129815467/);
+assert.match(after,/1 NAME Anthony \/Liepinaitis I. Liepinaitie\//);
+assert.match(after,/1 SEX M/);
 assert.match(after,/1 RESI\n2 DATE 1923\n/);
 assert.match(after,/1 DEAT\n2 DATE 15 Jun 1913/);
 const original=parseGedcomFamilies(raw),next=parseGedcomFamilies(afterText);

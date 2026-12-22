@@ -3310,6 +3310,33 @@
       ]
     },
     {
+      "id": "I_LAA_ALBINAS_LIEPINYS_1893",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albinas /Liepinys/\n2 GIVN Albinas\n2 SURN Liepinys",
+        "1 SEX M",
+        "1 FAMC @F2007@",
+        "1 FAMS @F_LAA_ALBINAS_VERONIKA_1925@",
+        "1 BIRT\n2 DATE 1893\n2 PLAC Pagerniavė, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@"
+      ]
+    },
+    {
+      "id": "I_LAA_VERONIKA_PIECINYTE_1902",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Veronika /Piečinytė/\n2 GIVN Veronika\n2 SURN Piečinytė",
+        "1 SEX F",
+        "1 FAMS @F_LAA_ALBINAS_VERONIKA_1925@",
+        "1 BIRT\n2 DATE 1902\n2 PLAC Padvariai, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -4643,6 +4670,26 @@
         "1 CHIL @I352475391979@"
       ],
       "add": []
+    },
+    {
+      "id": "F2007",
+      "kind": "FAM",
+      "before": "8bb04dac76adb71fb1f3c7a3b518694b912291e011095406140808a9a1b8bebd",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_ALBINAS_LIEPINYS_1893@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALBINAS_VERONIKA_1925",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALBINAS_LIEPINYS_1893@",
+        "1 WIFE @I_LAA_VERONIKA_PIECINYTE_1902@",
+        "1 MARR\n2 DATE 21 FEB 1925\n2 PLAC Lankeliškiai, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@"
+      ]
     },
     {
       "id": "I350147379574",
@@ -6386,6 +6433,16 @@
       "add": [
         "1 TITL Madeleine Jurgens, New Findings on Louis Hébert and his family before his departure for New France, FCAGR V 1–2 (1975), pp. 35–73",
         "1 WWW https://www.wikitree.com/wiki/Hebert-538"
+      ]
+    },
+    {
+      "id": "S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lankeliškiai 1925 marriage — Albinas Liepinys and Veronika Piečinytė; parents and village match Kazimieras's 1928 record, Joseph link unverified",
+        "1 WWW https://euri.lt/?F6=Lankeli%C5%A1ki%C5%B3+RKB&title=Liepinys"
       ]
     },
     {

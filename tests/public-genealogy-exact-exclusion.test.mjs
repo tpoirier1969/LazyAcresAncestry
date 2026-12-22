@@ -39,6 +39,13 @@ assert.deepEqual(j.children,['I352563669611','I_LAA_PRANCISKUS_JOKUBYNAS_1895'])
 assert.equal(next.individuals.get('I_LAA_PRANCISKUS_JOKUBYNAS_1895').birth.date,'ABT 1895');
 assert.deepEqual(next.families.get('F2313'),original.families.get('F2313'));
 assert(!next.individuals.has('I_LAA_STANISLOVA_SAKALAUSKAITE_1908'));
+const jimId='I352464367185',jimOld=original.individuals.get(jimId),jim=next.individuals.get(jimId);
+assert.deepEqual(jim.birth,jimOld.birth);assert.deepEqual(jim.death,jimOld.death);assert.equal(jim.name,jimOld.name);
+assert.deepEqual(next.families.get('F1020'),original.families.get('F1020'));
+const jimBlock=gedcomBlocks(afterText).find(b=>gedcomHeader(b)?.[1]===jimId);
+assert.doesNotMatch(jimBlock,/12846009|1 RESI\n2 DATE 1930|1 EVEN\n2 TYPE Arrival\n2 DATE 1913/);
+assert.match(jimBlock,/1 RESI\n2 DATE 1950/);
+assert.match(gedcomBlocks(afterText).find(b=>gedcomHeader(b)?.[1]==='I352464221724'),/12846009/);
 const links=savedRecordsForIndividual(next.individuals.get(id),next.sources);
 assert(links.some(x=>x.title.includes('excluded younger Anthony')&&x.url.includes('/page/n366/')));
 assert(!links.some(x=>x.url.includes('114738778')));

@@ -3386,6 +3386,29 @@
       ]
     },
     {
+      "id": "I352464367185",
+      "kind": "INDI",
+      "before": "8641cec216525e99383fcd8366f6b97b8ba156bc3fbc652d0c9960b2183bd8f3",
+      "drop": [
+        "1 NAME James (Jim) Joseph  /Samuelis I. Samuels /",
+        "1 NAME James J /Samuels/",
+        "1 NAME Jim /Samuels/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME James (Jim) Joseph  /Samuelis I. Samuels /\n2 GIVN James (Jim) Joseph \n2 SURN Samuelis I. Samuels ",
+        "1 NAME James J /Samuels/\n2 GIVN James J\n2 SURN Samuels",
+        "1 NAME Jim /Samuels/\n2 GIVN Jim\n2 SURN Samuels",
+        "1 BIRT\n2 DATE 15 Mar 1893\n2 PLAC Lithuania",
+        "1 SOUR @S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION@"
+      ],
+      "dropGroupDigests": [
+        "a4df7d5b831e100b528c9bacd476d8f801d8c2b060bf6544c1029f91e708df0e",
+        "50729c4119acde78ec600bfe554362a87a27b15f44a03943d5bcbf2601e2b1ed",
+        "3fdfc1af8d3f7d51224c98ad1247da7b72eca0ea4255bc81785692e81af564b1"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -6685,6 +6708,16 @@
       "add": [
         "1 TITL 1909 S.S. Zieten manifest: excluded 22-year-old Antanas Liponaitis, not Joseph’s father",
         "1 WWW https://archive.org/details/passengercrewlis1390unit/page/n645/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1930 Detroit census: Joseph Liepinaitis, excluded from James Samuels profile",
+        "1 WWW https://archive.org/details/michigancensus00reel1051/page/n163/mode/1up"
       ]
     },
     {

@@ -7042,6 +7042,105 @@
         "SOUR @S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885@",
         "SOUR @S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908@"
       ]
+    },
+    {
+      "id": "I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835",
+      "drop": [],
+      "take": [
+        "NAME Liisa Elisabeth Andersdotter /Pölkki/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_GABRIEL_POLKKI_LIISA_ANDERSDOTTER@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_KARSTULA_HENRIK_POLKKI_1855@",
+        "SOUR @S_LAA_KARSTULA_ELISABETH_1858_DEATH@",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_LIISA_1855_MARR@"
+      ]
+    },
+    {
+      "id": "I350034390535",
+      "drop": [],
+      "take": [
+        "FAMS @F_LAA_GABRIEL_POLKKI_LIISA_ANDERSDOTTER@",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_LIISA_1855_MARR@",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_MARIANA_1859_MARR@",
+        "SOUR @S_LAA_KARSTULA_ELISABETH_1858_DEATH@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@"
+      ]
+    },
+    {
+      "id": "I350034563441",
+      "drop": [
+        "FAMC @F1506@"
+      ],
+      "take": [
+        "FAMC @F_LAA_GABRIEL_POLKKI_LIISA_ANDERSDOTTER@",
+        "SOUR @S_LAA_KARSTULA_HENRIK_POLKKI_1855@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@"
+      ]
+    },
+    {
+      "id": "I350034563435",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_KARSTULA_JOHANNES_POLKKI_1877@",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_MARIANA_1859_MARR@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@",
+        "SOUR @S_LAA_KARSTULA_MARIANA_POLKKI_1861@"
+      ]
+    },
+    {
+      "id": "I350034563438",
+      "drop": [
+        "BAPM"
+      ],
+      "take": [
+        "SOUR @S_LAA_KARSTULA_MARIANA_POLKKI_1861@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350034563439",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@"
+      ]
+    },
+    {
+      "id": "I350034563436",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@"
+      ]
+    },
+    {
+      "id": "I350034563440",
+      "drop": [
+        "BAPM"
+      ],
+      "take": [
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@",
+        "SOUR @S_LAA_KARSTULA_JOHANNES_POLKKI_1877@",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_VIKTOR_GABRIELSSON_POLKKI_1868",
+      "drop": [],
+      "take": [
+        "NAME Viktor Gabrielsson /Pölkki/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F1506@",
+        "BAPM",
+        "SOUR @S_LAA_KARSTULA_VIKTOR_POLKKI_1868@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@"
+      ]
     }
   ],
   "families": [
@@ -9219,6 +9318,32 @@
       "take": [
         "MARR",
         "SOUR @S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908@"
+      ]
+    },
+    {
+      "id": "F_LAA_GABRIEL_POLKKI_LIISA_ANDERSDOTTER",
+      "drop": [],
+      "take": [
+        "HUSB @I350034390535@",
+        "WIFE @I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835@",
+        "CHIL @I350034563441@",
+        "MARR",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_LIISA_1855_MARR@"
+      ]
+    },
+    {
+      "id": "F1506",
+      "drop": [
+        "CHIL @I350034563441@",
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_KARSTULA_GABRIEL_MARIANA_1859_MARR@",
+        "SOUR @S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880@",
+        "SOUR @S_LAA_KARSTULA_MARIANA_POLKKI_1861@",
+        "SOUR @S_LAA_KARSTULA_JOHANNES_POLKKI_1877@",
+        "CHIL @I_LAA_VIKTOR_GABRIELSSON_POLKKI_1868@"
       ]
     }
   ],
@@ -14900,6 +15025,131 @@
       "id": "I40538615566",
       "sourceId": "S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908",
       "url": "https://genealogytrails.com/minn/itasca/marriage_records.html"
+    },
+    {
+      "id": "I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835",
+      "sourceId": "S_LAA_KARSTULA_HENRIK_POLKKI_1855",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/58.htm"
+    },
+    {
+      "id": "I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835",
+      "sourceId": "S_LAA_KARSTULA_ELISABETH_1858_DEATH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/25.htm"
+    },
+    {
+      "id": "I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835",
+      "sourceId": "S_LAA_KARSTULA_GABRIEL_LIISA_1855_MARR",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/21.htm"
+    },
+    {
+      "id": "I_LAA_LIISA_ANDERSDOTTER_POLKKI_1835",
+      "sourceId": "S_LAA_KARSTULA_ELISABETH_1858_DEATH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/25.htm"
+    },
+    {
+      "id": "I350034563441",
+      "sourceId": "S_LAA_KARSTULA_HENRIK_POLKKI_1855",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/58.htm"
+    },
+    {
+      "id": "I350034563441",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563435",
+      "sourceId": "S_LAA_KARSTULA_JOHANNES_POLKKI_1877",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1872-1880_mko33-35/59.htm"
+    },
+    {
+      "id": "I350034563435",
+      "sourceId": "S_LAA_KARSTULA_GABRIEL_MARIANA_1859_MARR",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/29.htm"
+    },
+    {
+      "id": "I350034563435",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563435",
+      "sourceId": "S_LAA_KARSTULA_MARIANA_POLKKI_1861",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/86.htm"
+    },
+    {
+      "id": "I350034563435",
+      "sourceId": "S_LAA_KARSTULA_JOHANNES_POLKKI_1877",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1872-1880_mko33-35/59.htm"
+    },
+    {
+      "id": "I350034390535",
+      "sourceId": "S_LAA_KARSTULA_GABRIEL_LIISA_1855_MARR",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/21.htm"
+    },
+    {
+      "id": "I350034390535",
+      "sourceId": "S_LAA_KARSTULA_GABRIEL_MARIANA_1859_MARR",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/29.htm"
+    },
+    {
+      "id": "I350034390535",
+      "sourceId": "S_LAA_KARSTULA_ELISABETH_1858_DEATH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/25.htm"
+    },
+    {
+      "id": "I350034390535",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563438",
+      "sourceId": "S_LAA_KARSTULA_MARIANA_POLKKI_1861",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/86.htm"
+    },
+    {
+      "id": "I350034563438",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563438",
+      "sourceId": "S_LAA_KARSTULA_MARIANA_POLKKI_1861",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/86.htm"
+    },
+    {
+      "id": "I350034563439",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563436",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563440",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
+    },
+    {
+      "id": "I350034563440",
+      "sourceId": "S_LAA_KARSTULA_JOHANNES_POLKKI_1877",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1872-1880_mko33-35/59.htm"
+    },
+    {
+      "id": "I350034563440",
+      "sourceId": "S_LAA_KARSTULA_JOHANNES_POLKKI_1877",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1872-1880_mko33-35/59.htm"
+    },
+    {
+      "id": "I_LAA_VIKTOR_GABRIELSSON_POLKKI_1868",
+      "sourceId": "S_LAA_KARSTULA_VIKTOR_POLKKI_1868",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/129.htm"
+    },
+    {
+      "id": "I_LAA_VIKTOR_GABRIELSSON_POLKKI_1868",
+      "sourceId": "S_LAA_KARSTULA_POLKKI_HOUSEHOLD_1873_1880",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1873-1880_mko17-47/632.htm"
     }
   ],
   "historicalAliasEvidence": [

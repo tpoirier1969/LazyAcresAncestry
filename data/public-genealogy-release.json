@@ -5658,9 +5658,17 @@
       "id": "I352464381960",
       "kind": "INDI",
       "before": "634eaa7382a1024292e8e906a439ead0ec8b3b2803bca26e27d35b480ca66bd0",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@"
+        "1 BIRT\n2 DATE 3 Sep 1869\n2 PLAC Sroda Poznan, Wielkopolskie, Poland\n2 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
+        "1 DEAT\n2 DATE 16 Apr 1931\n2 PLAC Owosso, Shiawassee, Michigan, United States\n2 SOUR @S_LAA_OWOSSO_FRANK_CEBULSKI_1931@\n2 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
+        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@",
+        "1 BURI\n2 DATE 20 APR 1931\n2 PLAC Catholic Cemetery, Owosso, Shiawassee, Michigan, United States\n2 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
+        "1 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
+        "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
       ]
     },
     {
@@ -5806,6 +5814,30 @@
         "1 DEAT\n2 DATE 2 NOV 1857\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@",
         "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
         "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+      ]
+    },
+    {
+      "id": "I_LAA_WLADYSLAWA_CEBULSKI_19140609",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wladyslawa /Cebulski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 JUN 1914\n2 PLAC Detroit, Wayne, Michigan, United States\n2 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@",
+        "1 FAMC @F_LAA_FRANK_CEBULSKI_CECILIA_JANKOWIAK@",
+        "1 DEAT\n2 DATE 9 JUL 1915\n2 PLAC Detroit, Wayne, Michigan, United States\n2 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@",
+        "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@",
+        "1 BURI\n2 DATE 12 JUL 1915\n2 PLAC Mount Olivet Cemetery, Detroit, Michigan, United States\n2 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
+      ]
+    },
+    {
+      "id": "I_LAA_CECILIA_JANKOWIAK_CEBULSKI_19560501",
+      "kind": "INDI",
+      "before": "6186a3d2af8333a3d5581cd98d6b2965567e3a2cf1072d209da000a0db1cd847",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
       ]
     },
     {
@@ -7813,6 +7845,17 @@
         "1 CHIL @I_LAA_SIMON_OLEJNICZAK_1842@",
         "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
         "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANK_CEBULSKI_CECILIA_JANKOWIAK",
+      "kind": "FAM",
+      "before": "1b206335fa5a34103a0c55d0b4dae83a3c30633c90168271b4f31f8efe083cd4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
+        "1 CHIL @I_LAA_WLADYSLAWA_CEBULSKI_19140609@",
+        "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
       ]
     },
     {
@@ -11293,6 +11336,16 @@
       ]
     },
     {
+      "id": "S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Michigan original death certificate — Frank Cebulski, 16 April1931",
+        "1 WWW https://michigan.access.preservica.com/uncategorized/IO_5a73576e-5634-4c6a-92e6-e7961f6b6313/"
+      ]
+    },
+    {
       "id": "S_LAA_NIETRZANOWO_FRANCISZEK_1869_64",
       "kind": "SOUR",
       "before": null,
@@ -11300,6 +11353,16 @@
       "add": [
         "1 TITL Nietrzanowo baptism register 1869 act64 — Franciszek Cebulski",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482821#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Michigan original death certificate — Wladyslawa Cebulski, 9 July1915",
+        "1 WWW https://michigan.access.preservica.com/uncategorized/IO_2fa04e7a-fed6-4bce-8c0f-c5b9db8efe83/"
       ]
     },
     {

@@ -110,7 +110,7 @@ export async function fetchPrivateFamily(config, session, request = fetch) {
   } catch { return null; }
 }
 
-export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false } = {}) {
+export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false, allowExistingChildRelinks = false } = {}) {
   if (!isObject(payload) || !Array.isArray(payload.people) || !Array.isArray(payload.families) ||
       !payload.people.length || !payload.families.length || payload.people.length > 1000 ||
       payload.families.length > 2000) fail();
@@ -143,6 +143,7 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
   const relationships = [...base.relationships];
   const combinedFamilyIds = new Set();
   const parentByChild = new Set();
+  const existingChildEdges = [];
   const privateEdges = new Map();
   function join(a, b) {
     if (!privateEdges.has(a)) privateEdges.set(a, new Set());
@@ -155,6 +156,34 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
         !Array.isArray(f.children) || f.children.length > 100) fail();
     combinedFamilyIds.add(f.id);
     const original = originalFamilies.get(f.id);
+    if (Object.hasOwn(f, 'addPrivateMother')) {
+      if (!allowExistingChildRelinks || f.addPrivateMother !== true ||
+          Object.keys(f).some(key => !['id','wife','children','addPrivateMother'].includes(key)) ||
+          !original || !/^F(?:[0-9]{1,64}|_LAA_(?!PRIVATE_)[A-Z0-9_]{1,84})$/.test(f.id) ||
+          original.wife || !publicIds.has(original.husb) || !people.get(original.husb)?.death?.date || people.get(original.husb)?.living === true ||
+          !personId.test(f.wife ?? '') || publicIds.has(f.wife) || people.get(f.wife)?.sex !== 'F' ||
+          !f.children.length || f.children.length !== original.children?.length) fail();
+      const reviewed = new Set();
+      for (const c of f.children) {
+        if (!isObject(c) || Object.keys(c).some(key => !['id','pedigree','existingChild'].includes(key)) ||
+            c.existingChild !== true || c.pedigree !== 'birth' ||
+            !reviewedAnchorPersonId.test(c.id ?? '') || !publicIds.has(c.id) ||
+            !original.children.includes(c.id) || reviewed.has(c.id) || parentByChild.has(c.id) ||
+            c.id === original.husb) fail();
+        const primary = base.relationships.filter(l => l.type === 'parent' && l.to === c.id);
+        if (primary.length !== 1 || primary[0].familyId !== f.id || primary[0].from !== original.husb ||
+            ![null,undefined,'birth'].includes(primary[0].pedigree)) fail();
+        reviewed.add(c.id);
+        parentByChild.add(c.id);
+        relationships.push({type:'parent',from:f.wife,to:c.id,familyId:f.id,pedigree:'birth'});
+        existingChildEdges.push([f.wife,c.id]);
+        join(f.wife,c.id);
+      }
+      relationships.push({type:'spouse',from:original.husb,to:f.wife,familyId:f.id});
+      join(original.husb,f.wife);
+      families.set(f.id, {...original,wife:f.wife});
+      continue;
+    }
     const restoredAnchorFamily = allowReviewedAnchors && !original && f.reviewedAnchor === true &&
       (/^F[0-9]{1,64}$/.test(f.id) || familyId.test(f.id));
     if ((!original && !familyId.test(f.id) && !restoredAnchorFamily) || ('reviewedAnchor' in f && !restoredAnchorFamily)) fail();
@@ -183,8 +212,9 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
     }
     const children = [...(original?.children || [])];
     for (const c of f.children) {
-      if (!isObject(c) || !people.has(c.id) || publicIds.has(c.id) || reviewedAnchors.has(c.id) ||
+      if (!isObject(c) || !people.has(c.id) || reviewedAnchors.has(c.id) ||
           parents.includes(c.id) || children.includes(c.id) || !pedigrees.has(c.pedigree)) fail();
+      if (Object.hasOwn(c, 'existingChild') || publicIds.has(c.id)) fail();
       // Explicit null means documented parentage with the kind of link unknown.
       const primary = c.pedigree === null || c.pedigree === 'birth';
       if (primary) {
@@ -217,7 +247,7 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
   const incoming = new Map(added.map(p => [p.id, 0]));
   const outgoing = new Map(added.map(p => [p.id, []]));
   for (const l of relationships.slice(base.relationships.length)) {
-    if (l.type !== 'spouse' && outgoing.has(l.from)) {
+    if (l.type !== 'spouse' && outgoing.has(l.from) && incoming.has(l.to)) {
       outgoing.get(l.from).push(l.to);
       incoming.set(l.to, incoming.get(l.to) + 1);
     }
@@ -230,6 +260,28 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
     }
   }
   if (ready.length !== added.length) fail();
+  if (existingChildEdges.length) {
+    // A restored edge can close a path through the public graph or one of
+    // the other overlay families. Check all ancestry edges, not only new IDs.
+    const descendants = new Map();
+    for (const l of relationships) {
+      if (l.type === 'spouse') continue;
+      if (!descendants.has(l.from)) descendants.set(l.from, []);
+      descendants.get(l.from).push(l.to);
+    }
+    for (const [parent, child] of existingChildEdges) {
+      const reached = new Set([child]), queue = [child];
+      for (let i = 0; i < queue.length; i++) {
+        if (queue[i] === parent) fail();
+        for (const next of descendants.get(queue[i]) ?? []) {
+          if (!reached.has(next)) {
+            reached.add(next);
+            queue.push(next);
+          }
+        }
+      }
+    }
+  }
   return {
     ...base, people: [...people.values()], families: [...families.values()], relationships,
     metadata: { ...base.metadata, expectedPeople: people.size },
@@ -245,6 +297,7 @@ export async function addAuthorizedPrivateFamily(base, config, session, request)
   }
   try {
     const family = mergePrivateFamily(base, data, {
+      allowExistingChildRelinks: true,
       allowReviewedAnchors: config.useReviewedHistoricalTree === true && Boolean(base.metadata?.historicalFocusId),
     });
     return session.activate() ? { ...family, privateFamilyAccess: true } : base;

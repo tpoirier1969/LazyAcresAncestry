@@ -16,6 +16,7 @@ const provenance = '1 _LAA_PROVENANCE ';
 const familyProvenance = '1 _LAA_PRIVATE_PROVENANCE ';
 const researchSource = '1 _LAA_RESEARCH_SOURCE ';
 const familyChildMark = '2 _LAA_PRIVATE Y';
+const privateMotherMark = '2 _LAA_PRIVATE_MOTHER Y';
 const pedigreeTag = '2 _LAA_PEDIGREE ';
 const aliasTag = '1 _LAA_ALIAS ';
 
@@ -37,6 +38,8 @@ export function extractGedcomAuthoringViews(text) {
   const parsed = parseGedcomFamilies(master);
   if (!parsed.individuals.size || parsed.warnings.length || validateGedcomFamilyGraph(parsed).length) fail('invalid complete graph');
   const blocks = master.trimEnd().split(/\n(?=0 )/);
+  const partialFamilyIds = new Set(blocks.filter(block => block.split('\n').includes(privateMotherMark))
+    .map(block => block.match(/^0 @([^@]+)@ FAM\n/)?.[1]).filter(Boolean));
   const unmarkedBlocks = [];
   const approved = { people: [], families: [], research: [] };
   const aliases = new Map();
@@ -66,7 +69,12 @@ export function extractGedcomAuthoringViews(text) {
       }
       // Remove protected family pointer and its subordinate fields as a unit.
       const visible = lines.join('\n').split(/\n(?=1 )/).filter(group =>
-        !/^1 FAM[CS] @F_LAA_PRIVATE_[A-Z0-9_]+@(?:\n|$)/.test(group) && !group.startsWith(aliasTag));
+        !/^1 FAM[CS] @F_LAA_PRIVATE_[A-Z0-9_]+@(?:\n|$)/.test(group) && !group.startsWith(aliasTag))
+        .map(group => {
+          const [first, ...details] = group.split('\n');
+          const pointer = first.match(/^1 FAM[CS] @([^@]+)@$/)?.[1];
+          return partialFamilyIds.has(pointer) ? [first, ...details.filter(l => l === '2 PEDI birth')].join('\n') : group;
+        });
       unmarkedBlocks.push([head, ...visible].join('\n'));
       continue;
     }
@@ -84,6 +92,25 @@ export function extractGedcomAuthoringViews(text) {
       const children = [];
       const retained = [];
       const source = once(lines, familyProvenance);
+      if (partialFamilyIds.has(id)) {
+        const wife = complete.wife;
+        const husband = parsed.individuals.get(complete.husb);
+        const mother = parsed.individuals.get(wife);
+        const wives = groups.filter(group=>group.startsWith('1 WIFE '));
+        if (isProtected || !source?.trim() || !wife || !protectedPerson.test(wife) ||
+            !mother?.rawLines.includes(marker) || mother.sex !== 'F' || !mother.fams.includes(id) ||
+            !husband?.death.date || protectedPerson.test(husband.id) || !husband.fams.includes(id) ||
+            wives.length !== 1 || wives[0].split('\n').filter(line=>line===privateMotherMark).length !== 1 ||
+            lines.filter(line=>line===privateMotherMark).length !== 1 ||
+            !complete.children.length || complete.children.some(child => protectedPerson.test(child) ||
+              !parsed.individuals.get(child)?.famc.some(f=>f.familyId===id && f.pedigree==='birth')))
+          fail('invalid protected mother household');
+        approved.families.push({id,wife,addPrivateMother:true,children:complete.children.map(id=>({id,pedigree:'birth',existingChild:true})),source});
+        // Keep only the public structure, never marriage details or sources
+        // for a household whose other parent is authenticated-only.
+        unmarkedBlocks.push([head,'1 HUSB @'+husband.id+'@',...complete.children.map(id=>'1 CHIL @'+id+'@')].join('\n'));
+        continue;
+      }
       for (const group of groups) {
         const [tag, ...details] = group.split('\n');
         const child = tag.match(/^1 CHIL @([^@]+)@$/)?.[1];
@@ -158,7 +185,8 @@ export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorI
   const permitted = new Set(approvedAnchorIds);
   const anchors = new Set();
   const people = views.approved.people.map(({ id, name, sex }) => ({ id, name, sex }));
-  const families = views.approved.families.map(({ id, children, husb, wife }) => {
+  const families = views.approved.families.map(({ id, children, husb, wife, addPrivateMother }) => {
+    if (addPrivateMother) return {id,wife,children,addPrivateMother};
     const entry = { id, children: children.map(({ id, pedigree }) => ({ id, pedigree })),
       ...(husb ? { husb } : {}), ...(wife ? { wife } : {}) };
     const original = views.unmarked.families.get(id);
@@ -190,7 +218,7 @@ export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorI
   if (anchors.size !== permitted.size) fail('authenticated-only anchor is not used by a reviewed family');
   if (!people.length && !families.length) return { people, families };
   try {
-    mergePrivateFamily(base, { people, families }, { allowReviewedAnchors:true });
+    mergePrivateFamily(base, { people, families }, { allowReviewedAnchors:true, allowExistingChildRelinks:true });
   } catch {
     fail('approved family payload is incompatible with the reviewed public graph');
   }

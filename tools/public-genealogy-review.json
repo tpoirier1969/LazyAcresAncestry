@@ -7409,6 +7409,106 @@
         "FAMC @F_LAA_JOHAN_KAUTTO_ANNA_PEHRSDOTTER@",
         "SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_TABLE7@"
       ]
+    },
+    {
+      "id": "I352063444623",
+      "drop": [],
+      "take": [
+        "SOUR @S_440194833@",
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@",
+        "SOUR @S_LAA_JOANNE_HELGREN_CAREY_2016_OBIT@",
+        "FAMS @F_LAA_JOHN_CAREY_JOANNE_HELGREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOHN_R_CAREY_1929",
+      "drop": [],
+      "take": [
+        "NAME John R. /Carey/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_JOHN_CAREY_JOANNE_HELGREN@",
+        "DEAT",
+        "SOUR @S_LAA_JOHN_CAREY_2020_OBIT@",
+        "SOUR @S_LAA_JOANNE_HELGREN_CAREY_2016_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_JAMES_C_HELGREN_1934",
+      "drop": [],
+      "take": [
+        "NAME James C. /Helgren/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F1486@",
+        "DEAT",
+        "EVEN",
+        "SOUR @S_LAA_JAMES_HELGREN_2026_OBIT@",
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@",
+        "SOUR @S_LAA_JAMES_HELGREN_MILITARY_OBIT@"
+      ]
+    },
+    {
+      "id": "I352063444614",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@",
+        "SOUR @S_LAA_JAMES_HELGREN_2026_OBIT@"
+      ]
+    },
+    {
+      "id": "I352063444615",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@",
+        "SOUR @S_LAA_JAMES_HELGREN_2026_OBIT@"
+      ]
+    },
+    {
+      "id": "I352063444626",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615551",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@"
+      ]
+    },
+    {
+      "id": "I352063444616",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@"
+      ]
+    },
+    {
+      "id": "I352464940375",
+      "drop": [
+        "FAMC @F1702@"
+      ],
+      "take": [
+        "FAMC @F_LAA_MALO_RAYMOND_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352464940374",
+      "drop": [
+        "FAMC @F1702@"
+      ],
+      "take": [
+        "FAMC @F_LAA_MALO_RAYMOND_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352464438130",
+      "drop": [],
+      "take": [
+        "FAMS @F_LAA_MALO_RAYMOND_CHILDREN@"
+      ]
     }
   ],
   "families": [
@@ -9662,6 +9762,52 @@
         "CHIL @I_LAA_LIISA_JOHANSDOTTER_KAUTTO_1753@",
         "CHIL @I_LAA_EEVA_KRISTIINA_KAUTTO_1757@"
       ]
+    },
+    {
+      "id": "F1486",
+      "drop": [
+        "CHIL @I352063444628@"
+      ],
+      "take": [
+        "CHIL @I_LAA_JAMES_C_HELGREN_1934@",
+        "SOUR @S_LAA_HELGREN_1940_SAGOLA_CENSUS@",
+        "SOUR @S_LAA_JAMES_HELGREN_2026_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOHN_CAREY_JOANNE_HELGREN",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_JOHN_R_CAREY_1929@",
+        "WIFE @I352063444623@",
+        "MARR",
+        "SOUR @S_LAA_JOANNE_HELGREN_CAREY_2016_OBIT@",
+        "SOUR @S_LAA_JOHN_CAREY_2020_OBIT@"
+      ]
+    },
+    {
+      "id": "F1591",
+      "drop": [
+        "CHIL @I352464445857@"
+      ],
+      "take": []
+    },
+    {
+      "id": "F1702",
+      "drop": [
+        "CHIL @I352464940375@",
+        "CHIL @I352464940374@"
+      ],
+      "take": []
+    },
+    {
+      "id": "F_LAA_MALO_RAYMOND_CHILDREN",
+      "drop": [],
+      "take": [
+        "HUSB @I352464438130@",
+        "CHIL @I352464940375@",
+        "CHIL @I352464940374@"
+      ]
     }
   ],
   "retire": [
@@ -9782,7 +9928,9 @@
     "I352133973920",
     "I352133975510",
     "I352133974361",
-    "I352133974262"
+    "I352133974262",
+    "I352063444628",
+    "I352464445857"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -15837,6 +15985,91 @@
       "id": "I_LAA_EEVA_KRISTIINA_KAUTTO_1757",
       "sourceId": "S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_TABLE7",
       "url": "https://vaksy.com/pukkimaki/wp-content/uploads/2026/04/LAUKAAN-PAADENTAIPALEEN-MAMMENNIEMEN.pdf#page=5"
+    },
+    {
+      "id": "I352063444623",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I352063444623",
+      "sourceId": "S_LAA_JOANNE_HELGREN_CAREY_2016_OBIT",
+      "url": "https://www.yourdailyglobe.com/story/2016/01/12/obituaries/joanne-m-carey/6021.html"
+    },
+    {
+      "id": "I352063444623",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I_LAA_JOHN_R_CAREY_1929",
+      "sourceId": "S_LAA_JOHN_CAREY_2020_OBIT",
+      "url": "https://www.yourdailyglobe.com/story/2020/08/01/obituaries/john-jack-carey/14222.html"
+    },
+    {
+      "id": "I_LAA_JOHN_R_CAREY_1929",
+      "sourceId": "S_LAA_JOHN_CAREY_2020_OBIT",
+      "url": "https://www.yourdailyglobe.com/story/2020/08/01/obituaries/john-jack-carey/14222.html"
+    },
+    {
+      "id": "I_LAA_JOHN_R_CAREY_1929",
+      "sourceId": "S_LAA_JOANNE_HELGREN_CAREY_2016_OBIT",
+      "url": "https://www.yourdailyglobe.com/story/2016/01/12/obituaries/joanne-m-carey/6021.html"
+    },
+    {
+      "id": "I_LAA_JAMES_C_HELGREN_1934",
+      "sourceId": "S_LAA_JAMES_HELGREN_2026_OBIT",
+      "url": "https://www.ernashfuneralhomes.com/obituaries/james-helgren/"
+    },
+    {
+      "id": "I_LAA_JAMES_C_HELGREN_1934",
+      "sourceId": "S_LAA_JAMES_HELGREN_2026_OBIT",
+      "url": "https://www.ernashfuneralhomes.com/obituaries/james-helgren/"
+    },
+    {
+      "id": "I_LAA_JAMES_C_HELGREN_1934",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I_LAA_JAMES_C_HELGREN_1934",
+      "sourceId": "S_LAA_JAMES_HELGREN_MILITARY_OBIT",
+      "url": "https://www.uppermichiganssource.com/2026/06/15/james-c-helgren-channing-mi-november-19-1934-june-10-2026/"
+    },
+    {
+      "id": "I352063444614",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I352063444614",
+      "sourceId": "S_LAA_JAMES_HELGREN_2026_OBIT",
+      "url": "https://www.ernashfuneralhomes.com/obituaries/james-helgren/"
+    },
+    {
+      "id": "I352063444615",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I352063444615",
+      "sourceId": "S_LAA_JAMES_HELGREN_2026_OBIT",
+      "url": "https://www.ernashfuneralhomes.com/obituaries/james-helgren/"
+    },
+    {
+      "id": "I352063444626",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I40538615551",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I352063444616",
+      "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
+      "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
     }
   ],
   "historicalAliasEvidence": [

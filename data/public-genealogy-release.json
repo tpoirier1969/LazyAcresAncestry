@@ -9211,6 +9211,75 @@
       ]
     },
     {
+      "id": "I40538615617",
+      "kind": "INDI",
+      "before": "cd66cc3b29fa490e1a2b22dceb37dcddab0af693e18098fdc7ad5967b1992417",
+      "drop": [
+        "1 FAMS @F433@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 3 OCT 1874\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_PAAVOLA_JOHAN_KIISKILA_BIRTH_1874@",
+        "1 SOUR @S_LAA_PAAVOLA_JOHAN_KIISKILA_BIRTH_1874@",
+        "1 BAPM\n2 DATE 4 OCT 1874\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_PAAVOLA_JOHAN_KIISKILA_BIRTH_1874@"
+      ]
+    },
+    {
+      "id": "I350053026151",
+      "kind": "INDI",
+      "before": "829698f1bbf964bfb42a1fdd5d5bc3f80fb7415acb1fa25d136936fef2ec39c8",
+      "drop": [
+        "1 DEAT",
+        "1 BURI"
+      ],
+      "add": [
+        "1 FAMS @F433@",
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882@",
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_NENOLA_MARRIAGE_1877@",
+        "1 SOUR @S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885@",
+        "1 SOUR @S_LAA_WA_HELLMAN_DEATH_NOT_MATCH_1915@"
+      ]
+    },
+    {
+      "id": "I40538616239",
+      "kind": "INDI",
+      "before": "7d803a023a4441e72c9c346558bd618d5c9ca5e8b222233d67ce4fe75c17df03",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882@",
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_NENOLA_MARRIAGE_1877@",
+        "1 SOUR @S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885@"
+      ]
+    },
+    {
+      "id": "I40538615571",
+      "kind": "INDI",
+      "before": "ec08b9cdf89ccea394911da77869e9ce5fba1c6bba9548c8ab65d56d28af2382",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882@"
+      ]
+    },
+    {
+      "id": "I40538615570",
+      "kind": "INDI",
+      "before": "17f40c4e12ed09185812c3b6e25a54e8ea48aa2db58900b16dcb84aab38118e4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882@"
+      ]
+    },
+    {
+      "id": "I40538615566",
+      "kind": "INDI",
+      "before": "2b74f5b77f897820e599254e5ddef5b3405737366626bf97fd0d8068d0f2d270",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885@",
+        "1 SOUR @S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -12261,6 +12330,34 @@
         "1 WIFE @I_LAA_WALBORG_JACOBSDOTTER_HIIRO_1813@",
         "1 MARR\n2 DATE 15 NOV 1835\n2 PLAC Kuortane, Finland\n2 SOUR @S_LAA_KUORTANE_JOHAN_MAENPAA_HIIRO_MARRIAGE_1835@",
         "1 SOUR @S_LAA_KUORTANE_JOHAN_MAENPAA_HIIRO_MARRIAGE_1835@"
+      ]
+    },
+    {
+      "id": "F433",
+      "kind": "FAM",
+      "before": "cc746958b7a23c9fd7b206bc934f3584fe3c13ef6727f94572ea38479a0bb2a9",
+      "drop": [
+        "1 HUSB @I40538615617@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I350053026151@",
+        "1 MARR\n2 DATE 1 DEC 1877\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_PAAVOLA_HELLMAN_NENOLA_MARRIAGE_1877@",
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_NENOLA_MARRIAGE_1877@",
+        "1 SOUR @S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882@",
+        "1 SOUR @S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885@"
+      ]
+    },
+    {
+      "id": "F2379",
+      "kind": "FAM",
+      "before": "09f2b711f6c6d4bfe3dcd616d07e80ac6fbd602ad719ccff62cb283133c74238",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 19 SEP 1908\n2 PLAC Itasca County, Minnesota, USA\n2 SOUR @S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908@",
+        "1 SOUR @S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908@"
       ]
     },
     {
@@ -17549,6 +17646,66 @@
       "add": [
         "1 TITL Kuortane deaths UK331 1812 p5 scan6",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kuortane/kuolleet_1809-1855_uk331/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PAAVOLA_JOHAN_KIISKILA_BIRTH_1874",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola births 1873–1879 MKO26–27 scan13",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1873-1879_mko26-27/13.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PAAVOLA_HELLMAN_HOUSEHOLD_1875_1882",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola communion book 1875–82 p251 scan227",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1875-1882_mko118-131/227.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PAAVOLA_HELLMAN_NENOLA_MARRIAGE_1877",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola marriages 1873–79 MKO7 scan6",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vihityt_1873-1879_mko7/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PAAVOLA_HILJA_SOFIA_HELLMAN_1885",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola births 1880–1887 MKO28–32 p200 scan101",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1880-1887_mko28-32/101.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WA_HELLMAN_DEATH_NOT_MATCH_1915",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Washington State Digital Archives, John Hellman Aberdeen death index",
+        "1 WWW https://digitalarchives.wa.gov/Record/View/9DE8D762050D5CD7E08ED4EFBAFEC1B9"
+      ]
+    },
+    {
+      "id": "S_LAA_ITASCA_HELMAN_PENNALA_MARRIAGE_1908",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Itasca County Minnesota marriage book B p387, marriage index transcription",
+        "1 WWW https://genealogytrails.com/minn/itasca/marriage_records.html"
       ]
     },
     {

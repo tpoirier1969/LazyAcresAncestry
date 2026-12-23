@@ -7921,7 +7921,9 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_EILOLA_1940_NARA_1B@",
-        "1 SOUR @S_LAA_HANCOCK_LAKEVIEW_EILOLA@"
+        "1 SOUR @S_LAA_HANCOCK_LAKEVIEW_EILOLA@",
+        "1 SOUR @S_LAA_HANCOCK_KEMPAINEN_CEMETERY@",
+        "1 SOUR @S_LAA_KEMPAINEN_DAVID_OBIT_2009@"
       ]
     },
     {
@@ -10377,6 +10379,589 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_PERHO_SOPHIA_KIRVESMAKI_DEATH_1855@"
+      ]
+    },
+    {
+      "id": "I40538616144",
+      "kind": "INDI",
+      "before": "8a45ad5962fbff609c01d2f5c26737ceff0db9a2f6623465a8962a6e24c12c60",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@",
+        "1 BURI\n2 DATE 23 APR 1812\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@"
+      ]
+    },
+    {
+      "id": "I40538616761",
+      "kind": "INDI",
+      "before": "56f5813c52807a820438c8040e8d6ca827b38aae0c111816708edc218273a6ef",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@",
+        "1 BIRT\n2 DATE ABT 1753\n2 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@",
+        "1 DEAT\n2 DATE 8 SEP 1808\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@",
+        "1 BURI\n2 DATE 10 SEP 1808\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@"
+      ]
+    },
+    {
+      "id": "I40538616304",
+      "kind": "INDI",
+      "before": "9b5445a2c91f2d9f76c7a39b3af2ff081818cf31becf6c29e718b9ac933138a0",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 6 SEP 1779\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 BAPM\n2 DATE 7 SEP 1779\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 FAMS @F_LAA_LOUIS_MARTIN_MARGUERITE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_CHAMBERLAND_1782",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Chamberland/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 APR 1782\n2 PLAC Lavaltrie, Québec\n2 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 FAMS @F_LAA_LOUIS_MARTIN_MARGUERITE_CHAMBERLAND@",
+        "1 BAPM\n2 DATE 2 APR 1782\n2 PLAC Lavaltrie, Québec\n2 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@"
+      ]
+    },
+    {
+      "id": "I40538616143",
+      "kind": "INDI",
+      "before": "232b835a4b949ee3949d809d6612470b93188418af64c85e7a367f0ca7c5c49a",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 28 JAN 1776\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 DEAT\n2 DATE 6 DEC 1839\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 FAMS @F_LAA_BASILE_MARTIN_FELICITE_BONIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_FELICITE_BONIN_1781",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Félicité /Bonin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 NOV 1781\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 FAMS @F_LAA_BASILE_MARTIN_FELICITE_BONIN@",
+        "1 DEAT\n2 DATE 15 JUN 1859\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@"
+      ]
+    },
+    {
+      "id": "I_LAA_ELISABETH_BONIN_1776",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Bonin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1776\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 FAMS @F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN@",
+        "1 DEAT\n2 DATE 6 MAR 1830\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@"
+      ]
+    },
+    {
+      "id": "I40538616151",
+      "kind": "INDI",
+      "before": "3067d009fc00addfe736aca37e077a2f6c1b59084de684b9e5af236549e9d3f4",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@"
+      ]
+    },
+    {
+      "id": "I_LAA_CATHERINE_MARTIN_1804",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 FEB 1804\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 FAMC @F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAUL_MARTIN_1804",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 FEB 1804\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 FAMC @F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_MARTIN_1806",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1806\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 FAMC @F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_MARTIN_1787",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Martin Pellant/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 OCT 1787\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 FAMC @F262@",
+        "1 FAMS @F_LAA_MARGUERITE_MARTIN_BASILE_CORNELLIER@",
+        "1 DEAT\n2 DATE 10 FEB 1853\n2 PLAC Sainte-Mélanie, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@"
+      ]
+    },
+    {
+      "id": "I_LAA_BASILE_CORNELLIER_1782",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile /Cornellier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 JAN 1782\n2 PLAC Sainte-Famille, Île d’Orléans, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 FAMS @F_LAA_MARGUERITE_MARTIN_BASILE_CORNELLIER@",
+        "1 DEAT\n2 DATE 9 NOV 1844\n2 PLAC Sainte-Mélanie, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 BAPM\n2 DATE 20 JAN 1782\n2 PLAC Sainte-Famille, Île d’Orléans, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 BURI\n2 DATE 11 NOV 1844\n2 PLAC Sainte-Mélanie, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@"
+      ]
+    },
+    {
+      "id": "I350047878355",
+      "kind": "INDI",
+      "before": "c6cf7a7b7b7a467ae40faf9cf1be499e226fd68468a5b8be877ad51c71fc8381",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HANCOCK_KEMPAINEN_CEMETERY@",
+        "1 SOUR @S_LAA_KEMPAINEN_DAVID_OBIT_2009@"
+      ]
+    },
+    {
+      "id": "I40538616455",
+      "kind": "INDI",
+      "before": "c271625774fd4a831bb4a7b749dfda77c0cb68f9f80890a568a5cb3b6533a579",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_COULOMBE_CHILDREN_REPERTOIRE@"
+      ]
+    },
+    {
+      "id": "I40538615290",
+      "kind": "INDI",
+      "before": "f66ce5bbeecfb6e1deefc6e24059de362d4f4ee1363a5b90a76dbbc7e1558207",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_COULOMBE_CHILDREN_REPERTOIRE@"
+      ]
+    },
+    {
+      "id": "I40568128021",
+      "kind": "INDI",
+      "before": "c235066b9543e683fc81af58677bb0479b09f625e072513fe423815e3b83236d",
+      "drop": [
+        "1 FAMC @F587@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_CATHERINE_POIRIER_BASILE_DAVID_1827@"
+      ]
+    },
+    {
+      "id": "I40568128023",
+      "kind": "INDI",
+      "before": "3be1fe0892f5bf8f08fc8670f5fcd9dbdb61f816541756469bfe584b74b11033",
+      "drop": [
+        "1 FAMS @F1619@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_SAULT_POIRIER_DAVID_1817@",
+        "1 SOUR @S_LAA_SAULT_BOYER_POIRIER_DAVID_1822@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_POIRIER_OLIVE_JOLY",
+      "kind": "INDI",
+      "before": "e376c9434578383bac7998aed5f306bd997a08fc83144c2b5577c46af1437ec0",
+      "drop": [],
+      "add": [
+        "1 FAMC @F587@",
+        "1 BIRT\n2 DATE 3 SEP 1820\n2 PLAC Saint-Cuthbert, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 DEAT\n2 DATE 5 MAR 1895\n2 PLAC Saint-Norbert, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@"
+      ]
+    },
+    {
+      "id": "I350129617932",
+      "kind": "INDI",
+      "before": "7b86058824226de35eeceed98cc0df85ed2ab5434dc532fd4607e94d11c7194e",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 29 APR 1825\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 BAPM\n2 DATE 29 APR 1825\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 DEAT\n2 DATE 17 DEC 1894\n2 PLAC Saint-Norbert, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@"
+      ]
+    },
+    {
+      "id": "I40568128026",
+      "kind": "INDI",
+      "before": "1b4fa626252ef98c244dac5eb9c6a25d10d4176fa17c1150035d1accb07a14c6",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1 NOV 1823\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@",
+        "1 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@"
+      ]
+    },
+    {
+      "id": "I350130194434",
+      "kind": "INDI",
+      "before": "9081ee2beba922f9763d55d3b56f03016325aab46ab747c9743f90eef9f8758b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 15 SEP 1825\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@",
+        "1 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@",
+        "1 BAPM\n2 DATE 16 SEP 1825\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@",
+        "1 BURI\n2 DATE 6 DEC 1913\n2 PLAC Saint-Cléophas-de-Brandon, Québec\n2 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@"
+      ]
+    },
+    {
+      "id": "I40568128019",
+      "kind": "INDI",
+      "before": "6907154080bf1946ed87cf87bd510aee8337d3b945e9002d47d1c451a39d0d10",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 4 MAY 1905\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NORBERT_1905@",
+        "1 SOUR @S_LAA_POIRIER_NORBERT_1905@",
+        "1 BURI\n2 DATE 6 MAY 1905\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NORBERT_1905@"
+      ]
+    },
+    {
+      "id": "I40568130481",
+      "kind": "INDI",
+      "before": "3693f9ccc1836b2b3cf9beefff358da85e05c1e330f42f011cec822c14189f4c",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 27 OCT 1833\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NORBERT_1905@",
+        "1 SOUR @S_LAA_POIRIER_NORBERT_1905@",
+        "1 BURI\n2 DATE 18 SEP 1915\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NORBERT_1905@"
+      ]
+    },
+    {
+      "id": "I40568128024",
+      "kind": "INDI",
+      "before": "6de1903f94af299fad214008ebc61781d47aeef25e30ff886cca72c70fca3ebf",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_ONESIME_MINVILLE_1858@"
+      ]
+    },
+    {
+      "id": "I352117187490",
+      "kind": "INDI",
+      "before": "bcf418abbb8972c01c7c9e6ed6b202cb24fdb554fbcfeb8f61d8e884440b5245",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_ONESIME_MINVILLE_1858@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_POIRIER_1825",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 APR 1825\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 FAMC @F587@",
+        "1 FAMS @F_LAA_GENEVIEVE_POIRIER_AYOTTE@",
+        "1 DEAT\n2 DATE 16 SEP 1915\n2 PLAC Saint-Jean-de-Matha, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 BAPM\n2 DATE 4 APR 1825\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 BURI\n2 DATE 18 SEP 1915\n2 PLAC Saint-Jean-de-Matha, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 FAMS @F_LAA_GENEVIEVE_POIRIER_BOURRET@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXIS_AYOTTE_1816",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Ayotte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 APR 1816\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 FAMS @F_LAA_GENEVIEVE_POIRIER_AYOTTE@",
+        "1 DEAT\n2 DATE 11 OCT 1859\n2 PLAC Saint-Jean-de-Matha, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 BAPM\n2 DATE 16 APR 1816\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 BURI\n2 DATE 13 OCT 1859\n2 PLAC Saint-Jean-de-Matha, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEROME_BOURRET_1837",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jérôme /Bourret/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1837\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@",
+        "1 FAMS @F_LAA_GENEVIEVE_POIRIER_BOURRET@",
+        "1 DEAT\n2 DATE 27 AUG 1910\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@",
+        "1 BURI\n2 DATE 29 AUG 1910\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@"
+      ]
+    },
+    {
+      "id": "I_LAA_NARCISSE_POIRIER_1833",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Narcisse /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 NOV 1833\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 FAMC @F587@",
+        "1 FAMS @F_LAA_NARCISSE_POIRIER_JOSEPHINE_COUTU@",
+        "1 BAPM\n2 DATE 21 NOV 1833\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 FAMS @F_LAA_NARCISSE_POIRIER_NATHALIE_HOUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_COUTU_1833",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joséphine /Coutu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 SEP 1833\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 FAMS @F_LAA_NARCISSE_POIRIER_JOSEPHINE_COUTU@",
+        "1 DEAT\n2 DATE 14 MAR 1860\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 BAPM\n2 DATE 17 SEP 1833\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 BURI\n2 DATE 16 MAR 1860\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@"
+      ]
+    },
+    {
+      "id": "I_LAA_NATHALIE_HOUDE_1840",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nathalie /Houde/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAR 1840\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 FAMS @F_LAA_NARCISSE_POIRIER_NATHALIE_HOUDE@",
+        "1 DEAT\n2 DATE 24 OCT 1889\n2 PLAC United States\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 BAPM\n2 DATE 13 MAR 1840\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 BURI\n2 DATE 28 OCT 1889\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@"
+      ]
+    },
+    {
+      "id": "I_LAA_DAVID_POIRIER_1844",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 SEP 1844\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 FAMC @F587@",
+        "1 FAMS @F_LAA_DAVID_POIRIER_HENRIETTE_CHARRON@",
+        "1 BAPM\n2 DATE 22 SEP 1844\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 FAMS @F_LAA_DAVID_POIRIER_MARIE_MANEGRE@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRIETTE_CHARRON_1847",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henriette /Charron/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1847\n2 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 FAMS @F_LAA_DAVID_POIRIER_HENRIETTE_CHARRON@",
+        "1 DEAT\n2 DATE BEF 28 SEP 1896\n2 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@",
+        "1 NAME Henriette /Ducharme/",
+        "1 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_MANEGRE_1842",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Manègre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 MAR 1842\n2 PLAC Saint-Cuthbert, Québec\n2 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@",
+        "1 FAMS @F_LAA_DAVID_POIRIER_MARIE_MANEGRE@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@"
+      ]
+    },
+    {
+      "id": "I40538616453",
+      "kind": "INDI",
+      "before": "bab1efde9091dd79f5a2c2e01361fda7d6ad20ab3ed2ea7f87b8a488b022f641",
+      "drop": [
+        "1 DEAT Y",
+        "1 BURI"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 4 MAY 1800\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 BURI\n2 DATE 6 MAY 1800\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 SOUR @S_LAA_PRDH_POIRIER_BOUCHARD_1766@"
+      ]
+    },
+    {
+      "id": "I40538615118",
+      "kind": "INDI",
+      "before": "39c1d47e3efe315a0ef25fc18b1fb70ecd0fd4a76f1a6608b9bdf7eb7979293d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 11 MAR 1740\n2 PLAC Montmagny, Québec\n2 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 BAPM\n2 DATE 12 MAR 1740\n2 PLAC Montmagny, Québec\n2 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 BURI\n2 DATE 28 APR 1800\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@"
+      ]
+    },
+    {
+      "id": "I40568164295",
+      "kind": "INDI",
+      "before": "076eedf536af0a93383cfda03c3c6b0b6db7ad59c62680d859ae725808fd4cbc",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 16 MAR 1837\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 FAMS @F_LAA_MARIE_ELISABETH_POIRIER_ANTOINE_COUTU@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTOINE_COUTU_1774",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Coutu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 AUG 1774\n2 PLAC Saint-Cuthbert, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 FAMS @F_LAA_MARIE_ELISABETH_POIRIER_ANTOINE_COUTU@",
+        "1 DEAT\n2 DATE 28 JUN 1853\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 BAPM\n2 DATE 1 AUG 1774\n2 PLAC Saint-Cuthbert, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 BURI\n2 DATE 30 JUN 1853\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@"
+      ]
+    },
+    {
+      "id": "I40568164299",
+      "kind": "INDI",
+      "before": "e76c8e4a18a3bf5b3406a04e30be9a0ee2adf7c54ec02bca8bc60ba4b011e384",
+      "drop": [
+        "1 SEX F"
+      ],
+      "add": [
+        "1 SEX M",
+        "1 BURI\n2 DATE 23 AUG 1841\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 FAMS @F_LAA_SIMON_POIRIER_DESROSIERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_DESROSIERS_1771",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Desrosiers-Lafrenière/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 DEC 1771\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 FAMS @F_LAA_SIMON_POIRIER_DESROSIERS@",
+        "1 DEAT\n2 DATE 11 MAR 1838\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 BAPM\n2 DATE 17 DEC 1771\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 BURI\n2 DATE 12 MAR 1838\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@"
+      ]
+    },
+    {
+      "id": "I40568164297",
+      "kind": "INDI",
+      "before": "993d711925209a9c1b427f4445affa13756a8552396297fe7e1b8d1b46151a34",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 27 DEC 1863\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 BURI\n2 DATE 29 DEC 1863\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 BAPM\n2 DATE 12 AUG 1781\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 NAME Antoine-Benjamin /Poirier/",
+        "1 FAMS @F_LAA_BENJAMIN_POIRIER_CHARRON@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_CHARRON_1784",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Charron-Ducharme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1784\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 FAMS @F_LAA_BENJAMIN_POIRIER_CHARRON@",
+        "1 DEAT\n2 DATE 8 NOV 1846\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 BAPM\n2 DATE 24 MAY 1784\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 BURI\n2 DATE 10 NOV 1846\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@"
       ]
     },
     {
@@ -13799,6 +14384,268 @@
         "1 WIFE @I_LAA_METAIDE_GRATIA_BOUCHER_1867@",
         "1 MARR\n2 DATE 14 JAN 1884\n2 PLAC Saint-Paulin, Québec\n2 SOUR @S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884@",
         "1 SOUR @S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884@"
+      ]
+    },
+    {
+      "id": "F262",
+      "kind": "FAM",
+      "before": "1d5c0df4d8053ecfee10a3ecba91897f6798b3386e1dda966059d561de560d51",
+      "drop": [
+        "1 CHIL @I40538616305@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_AMBROISE_SAVOIE_1773@",
+        "1 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 CHIL @I_LAA_MARGUERITE_MARTIN_1787@"
+      ]
+    },
+    {
+      "id": "F_LAA_LOUIS_MARTIN_MARGUERITE_CHAMBERLAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616304@",
+        "1 WIFE @I_LAA_MARGUERITE_CHAMBERLAND_1782@",
+        "1 MARR\n2 DATE 7 FEB 1803\n2 PLAC Sainte-Geneviève-de-Berthier, Québec\n2 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@",
+        "1 SOUR @S_LAA_MARTIN_LOUIS_PELLANT_1779@"
+      ]
+    },
+    {
+      "id": "F_LAA_BASILE_MARTIN_FELICITE_BONIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616143@",
+        "1 WIFE @I_LAA_FELICITE_BONIN_1781@",
+        "1 MARR\n2 DATE 15 OCT 1804\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@",
+        "1 SOUR @S_LAA_MARTIN_BASILE_BONIN_1804@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_MARTIN_ELISABETH_BONIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616151@",
+        "1 WIFE @I_LAA_ELISABETH_BONIN_1776@",
+        "1 MARR\n2 DATE 29 JUL 1799\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 SOUR @S_LAA_MARTIN_JOSEPH_BONIN_1799@",
+        "1 CHIL @I_LAA_CATHERINE_MARTIN_1804@",
+        "1 CHIL @I_LAA_PAUL_MARTIN_1804@",
+        "1 CHIL @I_LAA_GENEVIEVE_MARTIN_1806@"
+      ]
+    },
+    {
+      "id": "F_LAA_MARGUERITE_MARTIN_BASILE_CORNELLIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BASILE_CORNELLIER_1782@",
+        "1 WIFE @I_LAA_MARGUERITE_MARTIN_1787@",
+        "1 MARR\n2 DATE 13 FEB 1809\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@",
+        "1 SOUR @S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809@"
+      ]
+    },
+    {
+      "id": "F1576",
+      "kind": "FAM",
+      "before": "b02b96e2733945b38bbdf8f9f7e6bcce456df316828f5a5df85c873a68d21fa8",
+      "drop": [
+        "1 WIFE @I352150024714@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_HANCOCK_KEMPAINEN_CEMETERY@",
+        "1 SOUR @S_LAA_KEMPAINEN_DAVID_OBIT_2009@"
+      ]
+    },
+    {
+      "id": "F587",
+      "kind": "FAM",
+      "before": "413077ae6a5602e021232bb94907fbc035ebfafcaa1757096a42c0fcafbd0b72",
+      "drop": [
+        "1 CHIL @I40568128021@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_COULOMBE_CHILDREN_REPERTOIRE@",
+        "1 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@",
+        "1 SOUR @S_LAA_POIRIER_NORBERT_1905@",
+        "1 SOUR @S_LAA_POIRIER_ONESIME_MINVILLE_1858@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_POIRIER_OLIVE_JOLY@",
+        "1 CHIL @I_LAA_GENEVIEVE_POIRIER_1825@",
+        "1 CHIL @I_LAA_NARCISSE_POIRIER_1833@",
+        "1 CHIL @I_LAA_DAVID_POIRIER_1844@"
+      ]
+    },
+    {
+      "id": "F1617",
+      "kind": "FAM",
+      "before": "f2653e3a108114d5f61572ec74c3bf891cc707aec2e5cd7572a88fbab19d27b7",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 25 MAY 1841\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@",
+        "1 SOUR @S_LAA_POIRIER_OLIVE_JOLY_1841@"
+      ]
+    },
+    {
+      "id": "F1425",
+      "kind": "FAM",
+      "before": "07c35b426b0e8737142de618206b1dfa3228afb3dc6701aebb2395c831e20ff2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_MAXIME_COUTU_1847@"
+      ]
+    },
+    {
+      "id": "F1625",
+      "kind": "FAM",
+      "before": "60fb3aae15ec8da00e1623f3ab3f2f0609f235f0a5c1255ffcdbae75bc7c24f6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_NORBERT_1905@"
+      ]
+    },
+    {
+      "id": "F1627",
+      "kind": "FAM",
+      "before": "666eaba48faf2bc3d986bf2c80b699b67f0defcaa255d7165a8c3305ae005899",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 27 JUL 1858\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_ONESIME_MINVILLE_1858@",
+        "1 SOUR @S_LAA_POIRIER_ONESIME_MINVILLE_1858@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEVIEVE_POIRIER_AYOTTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALEXIS_AYOTTE_1816@",
+        "1 WIFE @I_LAA_GENEVIEVE_POIRIER_1825@",
+        "1 MARR\n2 DATE 13 FEB 1844\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEVIEVE_POIRIER_BOURRET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEROME_BOURRET_1837@",
+        "1 WIFE @I_LAA_GENEVIEVE_POIRIER_1825@",
+        "1 MARR\n2 DATE 5 NOV 1860\n2 PLAC Saint-Jean-de-Matha, Québec\n2 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@",
+        "1 SOUR @S_LAA_POIRIER_GENEVIEVE_BOURRET_1860@"
+      ]
+    },
+    {
+      "id": "F_LAA_NARCISSE_POIRIER_JOSEPHINE_COUTU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_NARCISSE_POIRIER_1833@",
+        "1 WIFE @I_LAA_JOSEPHINE_COUTU_1833@",
+        "1 MARR\n2 DATE 17 OCT 1854\n2 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_COUTU_1854@"
+      ]
+    },
+    {
+      "id": "F_LAA_NARCISSE_POIRIER_NATHALIE_HOUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_NARCISSE_POIRIER_1833@",
+        "1 WIFE @I_LAA_NATHALIE_HOUDE_1840@",
+        "1 MARR\n2 DATE 20 AUG 1860\n2 PLAC Saint-Félix-de-Valois, Québec\n2 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@",
+        "1 SOUR @S_LAA_POIRIER_NARCISSE_HOUDE_1860@"
+      ]
+    },
+    {
+      "id": "F_LAA_DAVID_POIRIER_HENRIETTE_CHARRON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DAVID_POIRIER_1844@",
+        "1 WIFE @I_LAA_HENRIETTE_CHARRON_1847@",
+        "1 MARR\n2 DATE 4 FEB 1867\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_CHARRON_1867@"
+      ]
+    },
+    {
+      "id": "F_LAA_DAVID_POIRIER_MARIE_MANEGRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DAVID_POIRIER_1844@",
+        "1 WIFE @I_LAA_MARIE_MANEGRE_1842@",
+        "1 MARR\n2 DATE 28 SEP 1896\n2 PLAC Saint-Cuthbert, Québec\n2 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@",
+        "1 SOUR @S_LAA_POIRIER_DAVID_MANEGRE_1896@"
+      ]
+    },
+    {
+      "id": "F589",
+      "kind": "FAM",
+      "before": "c0003b37b60f2a121c20e7f3b1de6613d64f24a2c17b1821b4d727c9e7f9fe96",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800@",
+        "1 SOUR @S_LAA_PRDH_POIRIER_BOUCHARD_1766@",
+        "1 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@"
+      ]
+    },
+    {
+      "id": "F_LAA_MARIE_ELISABETH_POIRIER_ANTOINE_COUTU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ANTOINE_COUTU_1774@",
+        "1 WIFE @I40568164295@",
+        "1 MARR\n2 DATE 18 AUG 1794\n2 PLAC Berthierville, Québec\n2 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@",
+        "1 SOUR @S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794@"
+      ]
+    },
+    {
+      "id": "F_LAA_SIMON_POIRIER_DESROSIERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40568164299@",
+        "1 WIFE @I_LAA_MARIE_ANNE_DESROSIERS_1771@",
+        "1 MARR\n2 DATE 3 FEB 1794\n2 PLAC Berthier, Québec\n2 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@",
+        "1 SOUR @S_LAA_POIRIER_SIMON_DESROSIERS_1794@"
+      ]
+    },
+    {
+      "id": "F_LAA_BENJAMIN_POIRIER_CHARRON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40568164297@",
+        "1 WIFE @I_LAA_MARGUERITE_CHARRON_1784@",
+        "1 MARR\n2 DATE 15 OCT 1804\n2 PLAC Sainte-Élisabeth, Québec\n2 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@",
+        "1 SOUR @S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804@"
       ]
     },
     {
@@ -18660,6 +19507,26 @@
       ]
     },
     {
+      "id": "S_LAA_HANCOCK_KEMPAINEN_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL City of Hancock, Lakeview Cemetery register pp84–85",
+        "1 WWW https://cityofhancock.com/docs/Lakeview_Cemetery.pdf#page=84"
+      ]
+    },
+    {
+      "id": "S_LAA_KEMPAINEN_DAVID_OBIT_2009",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Erickson Crowley Peterson Funeral Home, David Raymond Kempeinen obituary",
+        "1 WWW https://ericksoncrowleypeterson.com/runtime.php?ListType=past&NavigatorId=1145762&SiteId=251161&StartLetter=K&start=180"
+      ]
+    },
+    {
       "id": "S_LAA_PERRAULT_CHAMPOUX_PRDH",
       "kind": "SOUR",
       "before": null,
@@ -19627,6 +20494,246 @@
       "add": [
         "1 TITL Perho parish 1850–1857 communion register, Kirvesmäki folio66 facing page",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/171.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_LOUIS_PELLANT_1779",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Berthier parish repertoire 1727–1992, Louis Martin Pellant baptism and marriage",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Louis&pid=942004"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_AMBROISE_SAVOIE_1773",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH and parish repertoire, Joseph Ambroise Martin and Elizabeth Savoie",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Joseph-Ambroise&pid=236127"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_BASILE_BONIN_1804",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Basile Martin and Félicité Bonin",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Basile&pid=242704"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_JOSEPH_BONIN_1799",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Berthier parish repertoire, Joseph Martin and Élisabeth Bonin",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Joseph&pid=236136"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_MARGUERITE_CORNELLIER_1809",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Berthier parish and LAFRANCE index, Marguerite Martin and Basile Cornellier",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Marguerite&pid=236144"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_COULOMBE_CHILDREN_REPERTOIRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish repertoire, Jean-Baptiste Poirier and Madeleine Coulombe family",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Jean-Baptiste&pid=1141535"
+      ]
+    },
+    {
+      "id": "S_LAA_CATHERINE_POIRIER_BASILE_DAVID_1827",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux marriage index, Basile David and Catherine Poirier 1827",
+        "1 WWW https://www.mesaieux.com/genealogy/basile_david"
+      ]
+    },
+    {
+      "id": "S_LAA_SAULT_POIRIER_DAVID_1817",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sault-au-Récollet parish repertoire, Joseph-Marie Poirier and Marie-Louise David",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Joseph&pid=2078891"
+      ]
+    },
+    {
+      "id": "S_LAA_SAULT_BOYER_POIRIER_DAVID_1822",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ste-Geneviève parish repertoire, Joseph Boyer/Poirier and Marie-Louise David",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Joseph&pid=1454089"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_OLIVE_JOLY_1841",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Jean-Baptiste Poirier and Olive Joly",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Jean-Baptiste&pid=1327287"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_MAXIME_COUTU_1847",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire and register m33732, Maxime Poirier and Émerence Coutu",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Maxime&pid=1319213"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_NORBERT_1905",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Félix register S-27 image16 and marriage M-7 image13, Norbert Poirier and Domithilde Joly",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Norbert&pid=1611642"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_ONESIME_MINVILLE_1858",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Onésime Poirier and Élisabeth Minville",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Onesime&pid=1999589"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_GENEVIEVE_AYOTTE_1844",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Geneviève Poirier and Alexis Ayotte",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Genevieve&pid=1966630"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_GENEVIEVE_BOURRET_1860",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire 1855–1991: Geneviève Poirier and Jérôme Bourret",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1966649&pid=1966630"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_NARCISSE_HOUDE_1860",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire: Narcisse Poirier and Nathalie Houde",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Narcisse&pid=1751316"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_NARCISSE_COUTU_1854",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire: Narcisse Poirier and Joséphine Coutu",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1751318&pid=1751316"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_DAVID_CHARRON_1867",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire: David Poirier and Henriette Charron",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2041965&pid=1099867"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_DAVID_MANEGRE_1896",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, David Poirier and Marie Manègre",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_David&pid=1099867"
+      ]
+    },
+    {
+      "id": "S_LAA_BERTHIER_POIRIER_BOUCHARD_BURIALS_1800",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ste-Geneviève-de-Berthier parish repertoire, Jean-Baptiste Poirier and Marie-Élisabeth Bouchard burials",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Jean-Baptiste&pid=1141561"
+      ]
+    },
+    {
+      "id": "S_LAA_PRDH_POIRIER_BOUCHARD_1766",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Institut Drouin/PRDH surname data, Poirier marriage",
+        "1 WWW https://www.genealogiequebec.com/fr/noms-familles/poirier"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_MARIE_ELISABETH_COUTU_1794",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Marie-Élisabeth Poirier and Antoine Coutu",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marie-Elizabeth&pid=821189"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_SIMON_DESROSIERS_1794",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Simon Poirier and Marie-Anne Desrosiers-Lafrenière",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Simon&pid=1529957"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_ANTOINE_BENJAMIN_CHARRON_1804",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish repertoire, Antoine-Benjamin Poirier and Marguerite Charron-Ducharme",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Antoine-Benjamin&pid=1689371"
       ]
     },
     {
@@ -20806,6 +21913,54 @@
       "id": "I352467708205",
       "kind": "INDI",
       "before": "905a156e040b8c5458bd09bb2f15505a3582d85b67df65533a333c6bbd878fc2",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538616305",
+      "kind": "INDI",
+      "before": "a9a5622f12d7fa11df250a2da4733c44cf75e713690f54af155b4324606290ed",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352150024714",
+      "kind": "INDI",
+      "before": "f9123d98571a9b1559e357fad6592dfc27c50c100f8ee75698c6778242f63a0c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350129617533",
+      "kind": "INDI",
+      "before": "27f89b5c7a41c1a170ed00a11f58badd14cd034a05f182bb4181dd5cfdac5d84",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350129617537",
+      "kind": "INDI",
+      "before": "e5164809809f7a5329f8e61d2be07c046c02314e16a6aa22f2bf046d08211e3a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350129617535",
+      "kind": "INDI",
+      "before": "d10d1cd024954e8c0b3f65e0f9942fcab593878f2b70c94e6a3564892a094be3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1619",
+      "kind": "FAM",
+      "before": "0f07609d50f7d2d97844b5ac33144ecbfaf23170e7e216adc0bdd8ac7859af8e",
       "drop": [],
       "add": [],
       "retire": true

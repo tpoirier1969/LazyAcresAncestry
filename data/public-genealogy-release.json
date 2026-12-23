@@ -5387,7 +5387,8 @@
       "kind": "INDI",
       "before": "3bd4120fc65faab957ac156257efc61241f79873a28dc3e415f32181ec1768ab",
       "drop": [
-        "1 NAME Antonina /Lesinska/"
+        "1 NAME Antonina /Lesinska/",
+        "1 BIRT"
       ],
       "add": [
         "1 NAME Antonina /Olejniczak/\n2 GIVN Antonina\n2 SURN Olejniczak\n2 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
@@ -5397,7 +5398,10 @@
         "1 FAMS @F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848@",
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
-        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@"
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 BIRT\n2 DATE 26 MAY 1832\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 BAPM\n2 DATE 3 JUN 1832\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@"
       ]
     },
     {
@@ -5657,6 +5661,151 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@"
+      ]
+    },
+    {
+      "id": "I352464382024",
+      "kind": "INDI",
+      "before": "805414c42a3b8503bdbe567f838ab17ad88ce016845a03df07f1893b7edf3f04",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
+        "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+      ]
+    },
+    {
+      "id": "I352464382026",
+      "kind": "INDI",
+      "before": "29ccb62a415c2080db02a0c853f639d6680da755800639f268de269fd891baf1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
+        "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_ANDREAS_1821",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andreas /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1821\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_ANDREAS_1821@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_ANDREAS_1821@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_MALGORZATA_1824",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Małgorzata /Olejniczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1824\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_MALGORZATA_1824@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_MALGORZATA_1824@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_WIKTORYA_1827",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wiktorya /Olejniczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1827\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WIKTORYA_1830_DEATH@",
+        "1 FAMC @F2126@",
+        "1 DEAT\n2 DATE 1830\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WIKTORYA_1830_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WIKTORYA_1830_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_NICOLAUS_1829",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolaus /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1829\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_NICOLAUS_1829@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_NICOLAUS_1829@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_JAKOB_1834",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jakob /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1834\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_JAKOB_1834@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_JAKOB_1834@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_WALENTY_1836",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walenty /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1836\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_KAZIMIERZ_1837",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kazimierz /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 NOV 1837\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_KAZIMIERZ_OLEJNICZAK_1837_86@",
+        "1 FAMC @F2126@",
+        "1 DEAT\n2 DATE 1839\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_KAZIMIERZ_1839_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_KAZIMIERZ_OLEJNICZAK_1837_86@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_KAZIMIERZ_1839_DEATH@",
+        "1 BAPM\n2 DATE 26 NOV 1837\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_KAZIMIERZ_OLEJNICZAK_1837_86@"
+      ]
+    },
+    {
+      "id": "I_LAA_OLEJNICZAK_XAVERIUS_1839",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Xaverius /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1839\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_XAVERIUS_1839@",
+        "1 FAMC @F2126@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_XAVERIUS_1839@"
+      ]
+    },
+    {
+      "id": "I_LAA_SIMON_OLEJNICZAK_1842",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1842\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
+        "1 FAMC @F2126@",
+        "1 DEAT\n2 DATE 2 NOV 1857\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
+        "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
       ]
     },
     {
@@ -7631,6 +7780,39 @@
       "add": [
         "1 MARR\n2 DATE 1828\n2 PLAC Książ Wielkopolski, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
         "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+      ]
+    },
+    {
+      "id": "F2126",
+      "kind": "FAM",
+      "before": "ca40f4faa9e9ef84dde11d509b205f6526a53bc3940d56a8588b08f453784884",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 MARR\n2 DATE 12 FEB 1821\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
+        "1 CHIL @I_LAA_OLEJNICZAK_ANDREAS_1821@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_ANDREAS_1821@",
+        "1 CHIL @I_LAA_OLEJNICZAK_MALGORZATA_1824@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_MALGORZATA_1824@",
+        "1 CHIL @I_LAA_OLEJNICZAK_WIKTORYA_1827@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WIKTORYA_1830_DEATH@",
+        "1 CHIL @I_LAA_OLEJNICZAK_NICOLAUS_1829@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_NICOLAUS_1829@",
+        "1 CHIL @I_LAA_OLEJNICZAK_JAKOB_1834@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_JAKOB_1834@",
+        "1 CHIL @I_LAA_OLEJNICZAK_WALENTY_1836@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@",
+        "1 CHIL @I_LAA_OLEJNICZAK_KAZIMIERZ_1837@",
+        "1 SOUR @S_LAA_NIETRZANOWO_KAZIMIERZ_OLEJNICZAK_1837_86@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_KAZIMIERZ_1839_DEATH@",
+        "1 CHIL @I_LAA_OLEJNICZAK_XAVERIUS_1839@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_XAVERIUS_1839@",
+        "1 CHIL @I_LAA_SIMON_OLEJNICZAK_1842@",
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
+        "1 SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
       ]
     },
     {
@@ -10871,6 +11053,16 @@
       ]
     },
     {
+      "id": "S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo original baptism register 1832 act21 — Antonina Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan9"
+      ]
+    },
+    {
       "id": "S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72",
       "kind": "SOUR",
       "before": null,
@@ -11108,6 +11300,126 @@
       "add": [
         "1 TITL Nietrzanowo baptism register 1869 act64 — Franciszek Cebulski",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482821#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo original marriage register 1821 entry2 — Franciscus Olejniczak and Cecilia Bogdańska",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482896#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register 1857 entry71 — Simon Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482869#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_ANDREAS_1821",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Andreas /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482896#scan11"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_MALGORZATA_1824",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Małgorzata /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482899#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_WIKTORYA_1830_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo parish death register 1830 act34 — Wiktorya Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482888#scan17"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_NICOLAUS_1829",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Nicolaus /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482887#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_JAKOB_1834",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Jakob /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan22"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Walenty /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan32"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_KAZIMIERZ_OLEJNICZAK_1837_86",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo original baptism register 1837 act86 — Kazimierz Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan43"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_KAZIMIERZ_1839_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register1839 act73 — Kazimierz Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482889#scan41"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_XAVERIUS_1839",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Xaverius /Olejniczak/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482889#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register1842 act62 — Simon Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482890#scan11"
       ]
     },
     {

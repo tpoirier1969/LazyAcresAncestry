@@ -2973,7 +2973,9 @@
         "SEX M",
         "BIRT",
         "FAMC @F_LAA_RODOWSKI_MARYANNA_1877@",
-        "SOUR @S_LAA_BASIA_1796102@"
+        "SOUR @S_LAA_BASIA_1796102@",
+        "FAMS @F_LAA_RODOWSKI_OWCZARZAK_1910@",
+        "SOUR @S_LAA_BASIA_7529785@"
       ]
     },
     {
@@ -2984,7 +2986,9 @@
         "SEX M",
         "BIRT",
         "FAMC @F_LAA_RODOWSKI_MARYANNA_1877@",
-        "SOUR @S_LAA_BASIA_1777764@"
+        "SOUR @S_LAA_BASIA_1777764@",
+        "FAMS @F_LAA_RODOWSKI_BRZOZOWSKA_1908@",
+        "SOUR @S_LAA_BASIA_7527666@"
       ]
     },
     {
@@ -3185,7 +3189,9 @@
         "SEX F",
         "BIRT",
         "FAMC @F_LAA_JOSEFA_PELAGIA_1884@",
-        "SOUR @S_LAA_BASIA_2220443@"
+        "SOUR @S_LAA_BASIA_2220443@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_421569@"
       ]
     },
     {
@@ -3316,6 +3322,55 @@
         "DEAT",
         "SOUR @S_LAA_BASIA_3328508@",
         "SOUR @S_LAA_BASIA_3329808@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOZEFA_OWCZARZAK_1891",
+      "drop": [],
+      "take": [
+        "NAME Józefa /Owczarzak/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_RODOWSKI_OWCZARZAK_1910@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7509771@",
+        "SOUR @S_LAA_BASIA_7529785@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIANNA_BRZOZOWSKA_1889",
+      "drop": [],
+      "take": [
+        "NAME Marianna /Brzozowska/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_RODOWSKI_BRZOZOWSKA_1908@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7527666@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALERIA_RODOWSKA_1909",
+      "drop": [],
+      "take": [
+        "NAME Waleria /Rodowska/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_RODOWSKI_BRZOZOWSKA_1908@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7519598@"
+      ]
+    },
+    {
+      "id": "I_LAA_CZESLAWA_RODOWSKA_1915",
+      "drop": [],
+      "take": [
+        "NAME Czesława /Rodowska/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_RODOWSKI_BRZOZOWSKA_1908@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_8485000@"
       ]
     }
   ],
@@ -4374,6 +4429,28 @@
         "WIFE @I_LAA_ELISABETH_KMIEC_1897@",
         "MARR",
         "SOUR @S_LAA_BASIA_7078338@"
+      ]
+    },
+    {
+      "id": "F_LAA_RODOWSKI_OWCZARZAK_1910",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_STANISLAW_RODOWSKI_1883@",
+        "WIFE @I_LAA_JOZEFA_OWCZARZAK_1891@",
+        "MARR",
+        "SOUR @S_LAA_BASIA_7529785@"
+      ]
+    },
+    {
+      "id": "F_LAA_RODOWSKI_BRZOZOWSKA_1908",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_FRANZ_RODOWSKI_1884@",
+        "WIFE @I_LAA_MARIANNA_BRZOZOWSKA_1889@",
+        "MARR",
+        "SOUR @S_LAA_BASIA_7527666@",
+        "CHIL @I_LAA_WALERIA_RODOWSKA_1909@",
+        "CHIL @I_LAA_CZESLAWA_RODOWSKA_1915@"
       ]
     }
   ],
@@ -6259,6 +6336,66 @@
       "id": "I_LAA_WLADISLAWA_FRACKOWIAK_1906",
       "sourceId": "S_LAA_BASIA_3329808",
       "url": "https://www.basia.famula.pl/record/NTNfMTk2NV80Xzk5XzE1NF8xX19fMTkwNl8wYTkwYTY4ODgyY2FkN2I5MDliNzBmZWUyODY3ZjdlMl91c2NfYw"
+    },
+    {
+      "id": "I_LAA_PELAGIA_OWCZARZAK_1884",
+      "sourceId": "S_LAA_BASIA_421569",
+      "url": "https://www.basia.famula.pl/record/NTNfMTg3N180XzM2XzE3XzE0X19fMTg4NV82MGEwNzBiNzViMGE1ODlhN2YwZWRiOGVhYTkxOTY0N191c2NfYw"
+    },
+    {
+      "id": "I_LAA_JOZEFA_OWCZARZAK_1891",
+      "sourceId": "S_LAA_BASIA_7509771",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzUyXzQxXzFfX18xODkxXzU1ZWZlNzBmNGYwZmMwMzJkNWM3N2Q4ODAxMGI2ZjYwX3VzY19h"
+    },
+    {
+      "id": "I_LAA_JOZEFA_OWCZARZAK_1891",
+      "sourceId": "S_LAA_BASIA_7509771",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzUyXzQxXzFfX18xODkxXzU1ZWZlNzBmNGYwZmMwMzJkNWM3N2Q4ODAxMGI2ZjYwX3VzY19h"
+    },
+    {
+      "id": "I_LAA_JOZEFA_OWCZARZAK_1891",
+      "sourceId": "S_LAA_BASIA_7529785",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzI1Ml84XzFfX18xOTEwXzE2OWI0Y2JhZWQ3ODc1NTI4MGE0NmNkNjE1YTYzZGU2X3VzY19i"
+    },
+    {
+      "id": "I_LAA_STANISLAW_RODOWSKI_1883",
+      "sourceId": "S_LAA_BASIA_7529785",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzI1Ml84XzFfX18xOTEwXzE2OWI0Y2JhZWQ3ODc1NTI4MGE0NmNkNjE1YTYzZGU2X3VzY19i"
+    },
+    {
+      "id": "I_LAA_MARIANNA_BRZOZOWSKA_1889",
+      "sourceId": "S_LAA_BASIA_7527666",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzIwM18yNl8xX19fMTkwOF85OTNmNjY0MmZkZTQyMjU3ZTcwZmZkM2I1NTBjZWJlZF91c2NfYg"
+    },
+    {
+      "id": "I_LAA_MARIANNA_BRZOZOWSKA_1889",
+      "sourceId": "S_LAA_BASIA_7527666",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzIwM18yNl8xX19fMTkwOF85OTNmNjY0MmZkZTQyMjU3ZTcwZmZkM2I1NTBjZWJlZF91c2NfYg"
+    },
+    {
+      "id": "I_LAA_FRANZ_RODOWSKI_1884",
+      "sourceId": "S_LAA_BASIA_7527666",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzIwM18yNl8xX19fMTkwOF85OTNmNjY0MmZkZTQyMjU3ZTcwZmZkM2I1NTBjZWJlZF91c2NfYg"
+    },
+    {
+      "id": "I_LAA_WALERIA_RODOWSKA_1909",
+      "sourceId": "S_LAA_BASIA_7519598",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzI0NF83XzFfX18xOTA5XzM2M2RkMzMyMDAxZjAwNjU3YzM0OWFiMWI1YzgxOWRmX3VzY19h"
+    },
+    {
+      "id": "I_LAA_WALERIA_RODOWSKA_1909",
+      "sourceId": "S_LAA_BASIA_7519598",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzI0NF83XzFfX18xOTA5XzM2M2RkMzMyMDAxZjAwNjU3YzM0OWFiMWI1YzgxOWRmX3VzY19h"
+    },
+    {
+      "id": "I_LAA_CZESLAWA_RODOWSKA_1915",
+      "sourceId": "S_LAA_BASIA_8485000",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzI4Ml8yNl8xX19fMTkxNV9hYTdhNThhMmNhZTJmYTJkODA5YjljMTg3M2NlZGExNl91c2NfYQ"
+    },
+    {
+      "id": "I_LAA_CZESLAWA_RODOWSKA_1915",
+      "sourceId": "S_LAA_BASIA_8485000",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzI4Ml8yNl8xX19fMTkxNV9hYTdhNThhMmNhZTJmYTJkODA5YjljMTg3M2NlZGExNl91c2NfYQ"
     }
   ],
   "historicalAliasEvidence": [

@@ -9837,7 +9837,8 @@
       "add": [
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
-        "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@"
+        "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -9873,7 +9874,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1875\n2 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
         "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
-        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -9927,6 +9929,100 @@
         "1 FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
       ]
+    },
+    {
+      "id": "I350101094436",
+      "kind": "INDI",
+      "before": "68bd061c2006ca4ccf81112d3667b27f438c0833a52ba7bb62476849ff19409b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@",
+        "1 SOUR @S_LAA_MCHS_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "I350101094437",
+      "kind": "INDI",
+      "before": "a79cbef4ec57e07e09f877f145a6dbc307d4afcee52df58553046f522a6fcf19",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "I352094476708",
+      "kind": "INDI",
+      "before": "20566b6fe8a93f8715fec745f42b2d20f9a68c0fd5dd963c9e5366137f16c033",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 16 JUL 1876\n2 PLAC Andreis, Italy\n2 SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "1 SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@"
+      ]
+    },
+    {
+      "id": "I352094455472",
+      "kind": "INDI",
+      "before": "bf5e8d3157b8a6f7e8a4d4a18d6e802cdf0d207274b797d08ce306728e07a837",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 7 MAY 1882\n2 PLAC Andreis, Italy\n2 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I352094476641",
+      "kind": "INDI",
+      "before": "6b839a1a8ffe5388ae27dc7042fac40abb99860022283ee619327058d0ff1109",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I352494353434",
+      "kind": "INDI",
+      "before": "9dd360b16aeb64fa728af2515bb1dda18f67314121e3b437fef96ecb0e70b52c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_1880",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Domenico /Bucco/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 FEB 1880\n2 PLAC Andreis, Italy\n2 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@",
+        "1 FAMC @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
+      ]
+    },
+    {
+      "id": "I352094476778",
+      "kind": "INDI",
+      "before": "e19a4c5f8b60a08ca7a9f96a21d5cbf06d1d216e551caae84a520ac2775379d0",
+      "drop": [
+        "1 FAMC @F2843@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I352098437369",
+      "kind": "INDI",
+      "before": "445a3f8027918c3b0618b5b166a765eb837652ed30e0b62f43d05bf629609a2b",
+      "drop": [
+        "1 FAMS @F2843@"
+      ],
+      "add": []
     },
     {
       "id": "F535",
@@ -13170,7 +13266,9 @@
         "1 HUSB @I40538615167@",
         "1 WIFE @I_LAA_ANNA_DE_PAOLI_BUCCO@",
         "1 CHIL @I352093458973@",
-        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
+        "1 CHIL @I_LAA_DOMENICO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -13193,6 +13291,28 @@
         "1 WIFE @I_LAA_TERESA_DE_PAULI_BUCCO@",
         "1 CHIL @I352093459018@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "F730",
+      "kind": "FAM",
+      "before": "3f282509b92b3dd65846dc9aa0dab58b1b05ff5e34482a29fd3ec17979f715d7",
+      "drop": [
+        "1 CHIL @I350101094755@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@",
+        "1 SOUR @S_LAA_MCHS_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "F655",
+      "kind": "FAM",
+      "before": "bcad153805274afecc5e65071520b68784dc13a3b0972fc0d44fd84c5d364f25",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
       ]
     },
     {
@@ -18814,6 +18934,16 @@
       ]
     },
     {
+      "id": "S_LAA_ASUD_DOMENICO_BUCCO_1880",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin, Domenico Bucco 1880",
+        "1 WWW https://friulinprin.cultura.gov.it/act/199886"
+      ]
+    },
+    {
       "id": "S_LAA_ASUD_PIETRO_BUCCO_1875",
       "kind": "SOUR",
       "before": null,
@@ -18831,6 +18961,46 @@
       "add": [
         "1 TITL Archivio di Stato di Udine, Friuli in Prin list of military-age men Luigi Bucco 1862",
         "1 WWW https://friulinprin.cultura.gov.it/person/262800"
+      ]
+    },
+    {
+      "id": "S_LAA_MCT_HOLE_IN_THE_DAY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Minnesota Chippewa Tribe, History of the Minnesota Chippewa Tribe, 1978, pp22–24",
+        "1 WWW https://mnchippewatribe.org/wp-content/uploads/2024/12/History-of-MCT_1978.pdf#page=30"
+      ]
+    },
+    {
+      "id": "S_LAA_MCHS_HOLE_IN_THE_DAY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Morrison County Historical Society, The Legend of Hole-in-the-Day",
+        "1 WWW https://morrisoncountyhistory.org/legendofhitdbklt.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_GUGLIELMO_BUCCO_1876",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin, Guglielmo Bucco 1876",
+        "1 WWW https://friulinprin.cultura.gov.it/person/198328"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_DOMENICO_BUCCO_1882",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin, Domenico Bucco 1882",
+        "1 WWW https://friulinprin.cultura.gov.it/act/201510"
       ]
     },
     {
@@ -19978,6 +20148,22 @@
       "id": "I352464445857",
       "kind": "INDI",
       "before": "08d2e4b9dfc9a7398db544a7533810ef81c7afa06c7808189941acb919bfb812",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350101094755",
+      "kind": "INDI",
+      "before": "27094217c5f787bc78ca804a32b25f15a5ff4894e86807f97461d5d055e2b1a7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2843",
+      "kind": "FAM",
+      "before": "5b77445164d2778c926cf64d5068e57c72db520ee5084a434fdf9c63d6db89ef",
       "drop": [],
       "add": [],
       "retire": true

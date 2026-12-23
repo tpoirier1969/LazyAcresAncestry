@@ -7525,7 +7525,8 @@
       "take": [
         "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
-        "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@"
+        "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -7555,7 +7556,8 @@
         "SEX F",
         "BIRT",
         "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
-        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -7601,6 +7603,82 @@
         "FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
       ]
+    },
+    {
+      "id": "I350101094436",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@",
+        "SOUR @S_LAA_MCHS_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "I350101094437",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "I352094476708",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@"
+      ]
+    },
+    {
+      "id": "I352094455472",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I352094476641",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I352494353434",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_1880",
+      "drop": [],
+      "take": [
+        "NAME Domenico /Bucco/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
+      ]
+    },
+    {
+      "id": "I352094476778",
+      "drop": [
+        "FAMC @F2843@"
+      ],
+      "take": []
+    },
+    {
+      "id": "I352098437369",
+      "drop": [
+        "FAMS @F2843@"
+      ],
+      "take": []
     }
   ],
   "families": [
@@ -9919,7 +9997,9 @@
         "HUSB @I40538615167@",
         "WIFE @I_LAA_ANNA_DE_PAOLI_BUCCO@",
         "CHIL @I352093458973@",
-        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
+        "CHIL @I_LAA_DOMENICO_BUCCO_1880@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
       ]
     },
     {
@@ -9938,6 +10018,24 @@
         "WIFE @I_LAA_TERESA_DE_PAULI_BUCCO@",
         "CHIL @I352093459018@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "F730",
+      "drop": [
+        "CHIL @I350101094755@"
+      ],
+      "take": [
+        "SOUR @S_LAA_MCT_HOLE_IN_THE_DAY@",
+        "SOUR @S_LAA_MCHS_HOLE_IN_THE_DAY@"
+      ]
+    },
+    {
+      "id": "F655",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
       ]
     }
   ],
@@ -10061,7 +10159,9 @@
     "I352133974361",
     "I352133974262",
     "I352063444628",
-    "I352464445857"
+    "I352464445857",
+    "I350101094755",
+    "F2843"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -16256,6 +16356,66 @@
       "id": "I352093459018",
       "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1862",
       "url": "https://friulinprin.cultura.gov.it/person/262800"
+    },
+    {
+      "id": "I350101094436",
+      "sourceId": "S_LAA_MCT_HOLE_IN_THE_DAY",
+      "url": "https://mnchippewatribe.org/wp-content/uploads/2024/12/History-of-MCT_1978.pdf#page=30"
+    },
+    {
+      "id": "I350101094436",
+      "sourceId": "S_LAA_MCHS_HOLE_IN_THE_DAY",
+      "url": "https://morrisoncountyhistory.org/legendofhitdbklt.pdf#page=7"
+    },
+    {
+      "id": "I350101094437",
+      "sourceId": "S_LAA_MCT_HOLE_IN_THE_DAY",
+      "url": "https://mnchippewatribe.org/wp-content/uploads/2024/12/History-of-MCT_1978.pdf#page=30"
+    },
+    {
+      "id": "I352094476708",
+      "sourceId": "S_LAA_ASUD_GUGLIELMO_BUCCO_1876",
+      "url": "https://friulinprin.cultura.gov.it/person/198328"
+    },
+    {
+      "id": "I352094455472",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/act/201510"
+    },
+    {
+      "id": "I352094476641",
+      "sourceId": "S_LAA_ASUD_GUGLIELMO_BUCCO_1876",
+      "url": "https://friulinprin.cultura.gov.it/person/198328"
+    },
+    {
+      "id": "I352094476641",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/act/201510"
+    },
+    {
+      "id": "I352494353434",
+      "sourceId": "S_LAA_ASUD_GUGLIELMO_BUCCO_1876",
+      "url": "https://friulinprin.cultura.gov.it/person/198328"
+    },
+    {
+      "id": "I352494353434",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/act/201510"
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_1880",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/act/199886"
+    },
+    {
+      "id": "I40538615167",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/act/199886"
+    },
+    {
+      "id": "I_LAA_ANNA_DE_PAOLI_BUCCO",
+      "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/act/199886"
     }
   ],
   "historicalAliasEvidence": [

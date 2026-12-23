@@ -5339,6 +5339,45 @@
       ]
     },
     {
+      "id": "I352464244439",
+      "kind": "INDI",
+      "before": "6f9047a43ef4aa87a5911768d9dcf61f0917c48323855aa63a8c92ceec7b9293",
+      "drop": [
+        "1 NAME Anna /Marnysowski/",
+        "1 NAME Anna /Marynowska/",
+        "1 NAME Anna /Namysłowska/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Anna /Namysłowska/\n2 GIVN Anna\n2 SURN Namysłowska\n2 SOUR @S_LAA_ZERKOW_ANNA_DEATH_1912_131@",
+        "1 NAME Anna /Marnysowski/\n2 GIVN Anna\n2 SURN Marnysowski",
+        "1 NAME Anna /Marynowska/\n2 GIVN Anna\n2 SURN Marynowska",
+        "1 SOUR @S_LAA_ZERKOW_ANNA_DEATH_1912_131@",
+        "1 BIRT\n2 DATE 2 JUL 1850\n2 PLAC Kretków, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_KRETKOW_ANNA_BAPTISM_1850_39@",
+        "1 SOUR @S_LAA_KRETKOW_ANNA_BAPTISM_1850_39@",
+        "1 BAPM\n2 DATE 10 JUL 1850\n2 PLAC Kretków, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_KRETKOW_ANNA_BAPTISM_1850_39@",
+        "1 DEAT\n2 DATE 19 NOV 1912\n2 PLAC Żerniki, Żerków civil district, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_ZERKOW_ANNA_DEATH_1912_131@",
+        "1 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@"
+      ]
+    },
+    {
+      "id": "I352464244404",
+      "kind": "INDI",
+      "before": "83138b3916ecd5f329ba064a3bf8b994c5ea7b36d9ade40ca96c9ad40f746b81",
+      "drop": [
+        "1 NAME Ignacy (Ignatz, Ignatius) /Izydorczyk/ changed surname to Sherwood?",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Ignacy (Ignatz, Ignatius) /Izydorczyk/\n2 GIVN Ignacy (Ignatz, Ignatius)\n2 SURN Izydorczyk\n2 SOUR @S_LAA_ZERKOW_IGNATZ_DEATH_1918_91@",
+        "1 SOUR @S_LAA_ZERKOW_IGNATZ_DEATH_1918_91@",
+        "1 BIRT\n2 DATE 30 JUL 1845\n2 PLAC Lisewo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_ZERKOW_IGNATZ_DEATH_1918_91@",
+        "1 DEAT\n2 DATE 22 JUL 1918\n2 PLAC Żerniki, Żerków civil district, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_ZERKOW_IGNATZ_DEATH_1918_91@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -7223,6 +7262,17 @@
         "1 SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@",
         "1 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
         "1 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@"
+      ]
+    },
+    {
+      "id": "F2444",
+      "kind": "FAM",
+      "before": "ca5984aad2a2ebce59d77d86e56664c0616a21d0f6dbf4691a2c7c6f3fb5d6f3",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 1867\n2 PLAC Kretków, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@"
       ]
     },
     {
@@ -10370,6 +10420,36 @@
       "add": [
         "1 TITL City of St. Louis Michigan, Oak Grove Cemetery municipal interment record — Joseph Marion Nako",
         "1 WWW https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=7464&RecordKeyType=10&ReferenceKey=7464&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+      ]
+    },
+    {
+      "id": "S_LAA_ZERKOW_ANNA_DEATH_1912_131",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Żerków civil death register 1912, act 131 — Anna Izydorczyk née Namysłowska",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962067#scan70"
+      ]
+    },
+    {
+      "id": "S_LAA_KRETKOW_ANNA_BAPTISM_1850_39",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kretków Roman Catholic baptism register 1850, entry 39 — Anna",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479756#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_ZERKOW_IGNATZ_DEATH_1918_91",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Żerków civil death register 1918, act 91 — Ignatz Izydorczyk",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450318#scan49"
       ]
     },
     {

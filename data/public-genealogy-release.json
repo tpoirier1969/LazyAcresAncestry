@@ -4173,7 +4173,9 @@
         "1 NAME Marianna /Hubionka/",
         "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
         "1 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
-        "1 SOUR @S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL@"
+        "1 SOUR @S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL@",
+        "1 DEAT\n2 DATE BET 26 FEB 1855 AND 21 OCT 1889\n2 SOUR @S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL@"
       ]
     },
     {
@@ -4511,7 +4513,16 @@
       "drop": [],
       "add": [
         "1 BIRT\n2 DATE 1829\n2 PLAC Turka, Krerowo Parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_5196058@",
-        "1 SOUR @S_LAA_BASIA_5196058@"
+        "1 SOUR @S_LAA_BASIA_5196058@",
+        "1 DEAT\n2 DATE 21 OCT 1889\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL@",
+        "1 FAMS @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 SOUR @S_LAA_MIELOCH_FILARY_1851_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL@",
+        "1 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 SOUR @S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@"
       ]
     },
     {
@@ -5429,17 +5440,24 @@
         "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
         "1 BIRT\n2 DATE 26 MAY 1832\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
-        "1 BAPM\n2 DATE 3 JUN 1832\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@"
+        "1 BAPM\n2 DATE 3 JUN 1832\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
       "id": "I352464244167",
       "kind": "INDI",
       "before": "2bbc91312316bf22576a8e118e9cbeb088586840c5fd9ba6f5a43a76886a2104",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
+        "1 BIRT\n2 DATE 1830\n2 PLAC Zaborowo, Śrem district, Wielkopolskie, Poland\n2 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@",
         "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
-        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@"
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 DEAT\n2 DATE 26 AUG 1896\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
@@ -5478,18 +5496,26 @@
       "id": "I352464381957",
       "kind": "INDI",
       "before": "d90d24b1d9a11cb8fe54dc0ae80eaca77dbc203af398ce7f35cc34f8d567407a",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+        "1 DEAT\n2 PLAC Poland\n2 DATE BEF 26 AUG 1896\n2 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@",
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
       "id": "I352464381958",
       "kind": "INDI",
       "before": "fc22463bf9237aac8a0cf8ef9c2da7080621367c6c819de1246e6ff593b8e708",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+        "1 DEAT\n2 PLAC Poland\n2 DATE BEF 26 AUG 1896\n2 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@",
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
@@ -5910,6 +5936,128 @@
         "1 SEX F",
         "1 FAMS @F2783@",
         "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "I_LAA_CASPARUS_MIELOCH_1820",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Casparus /Mieloch/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1819 AND 1823\n2 PLAC Nadziejewo, Wielkopolskie, Poland\n2 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@",
+        "1 FAMS @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 DEAT\n2 DATE 31 MAY 1895\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@",
+        "1 NAME Kasper /Mieloch/",
+        "1 NAME Gasparus /Mieloch/",
+        "1 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_FILARY_1851_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 SOUR @S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARYANNA_MIELOCH_1853",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maryanna /Mieloch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1853\n2 PLAC Piętkowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 FAMC @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 FAMS @F_LAA_FRANZ_KOWALSKI_MARYANNA_MIELOCH@",
+        "1 NAME Marganna /Mieloch/",
+        "1 NAME Maria /Kowalska/",
+        "1 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANZ_KOWALSKI_1849",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franz /Kowalski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1849\n2 PLAC Brzezie, Wielkopolskie, Poland\n2 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 FAMS @F_LAA_FRANZ_KOWALSKI_MARYANNA_MIELOCH@",
+        "1 DEAT\n2 DATE BEF 1 JUN 1895\n2 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 SOUR @S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTONINA_MIELOCH_1868",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonina /Mieloch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 1867 AND 1868\n2 PLAC Piętkowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL@",
+        "1 FAMC @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 DEAT\n2 DATE 4 MAR 1877\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL@",
+        "1 SOUR @S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_MIELOCH_1857",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Mieloch/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1857\n2 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@",
+        "1 FAMC @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 FAMS @F_LAA_JOSEPH_MIELOCH_HEDWIG_DOMAGALA@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_HEDWIG_DOMAGALA_1859",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hedwig /Domagala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1859\n2 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@",
+        "1 FAMS @F_LAA_JOSEPH_MIELOCH_HEDWIG_DOMAGALA@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_MAGDALENA_MIELOCH_1859",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /Mieloch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1859\n2 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@",
+        "1 FAMC @F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY@",
+        "1 FAMS @F_LAA_JOHANN_ANTKOWIAK_MAGDALENA_MIELOCH@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOHANN_ANTKOWIAK_1855",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann /Antkowiak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1855\n2 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@",
+        "1 FAMS @F_LAA_JOHANN_ANTKOWIAK_MAGDALENA_MIELOCH@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@"
       ]
     },
     {
@@ -7880,7 +8028,8 @@
         "1 CHIL @I_LAA_CEBULSKI_ADAM_1873@",
         "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873@",
         "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873_DEATH@",
-        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@"
+        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
@@ -7890,7 +8039,8 @@
       "drop": [],
       "add": [
         "1 MARR\n2 DATE 1828\n2 PLAC Książ Wielkopolski, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
-        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
+        "1 SOUR @S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL@"
       ]
     },
     {
@@ -7955,6 +8105,58 @@
       "add": [
         "1 WIFE @I_LAA_REGINA_KOTT_HUBA@",
         "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "F_LAA_CASPARUS_MIELOCH_MARIANNA_FILARY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CASPARUS_MIELOCH_1820@",
+        "1 WIFE @I352503409737@",
+        "1 MARR\n2 DATE 16 FEB 1851\n2 PLAC Krerowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_MIELOCH_FILARY_1851_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_FILARY_1851_ORIGINAL@",
+        "1 CHIL @I_LAA_MARYANNA_MIELOCH_1853@",
+        "1 CHIL @I_LAA_ANTONINA_MIELOCH_1868@",
+        "1 CHIL @I_LAA_JOSEPH_MIELOCH_1857@",
+        "1 CHIL @I_LAA_MAGDALENA_MIELOCH_1859@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANZ_KOWALSKI_MARYANNA_MIELOCH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FRANZ_KOWALSKI_1849@",
+        "1 WIFE @I_LAA_MARYANNA_MIELOCH_1853@",
+        "1 MARR\n2 DATE 7 NOV 1874\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@",
+        "1 SOUR @S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_MIELOCH_HEDWIG_DOMAGALA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JOSEPH_MIELOCH_1857@",
+        "1 WIFE @I_LAA_HEDWIG_DOMAGALA_1859@",
+        "1 MARR\n2 DATE 1880\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOHANN_ANTKOWIAK_MAGDALENA_MIELOCH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JOHANN_ANTKOWIAK_1855@",
+        "1 WIFE @I_LAA_MAGDALENA_MIELOCH_1859@",
+        "1 MARR\n2 DATE 1883\n2 PLAC Środa, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@",
+        "1 SOUR @S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883@"
       ]
     },
     {
@@ -10302,6 +10504,16 @@
       ]
     },
     {
+      "id": "S_LAA_MARIE_MIELOCH_DEATH_1889_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original 1889 death reg215, Marie Mieloch née Filary",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1414365#scan218"
+      ]
+    },
+    {
       "id": "S_LAA_WAWRZYN_OWCZARZAK_PUDLO_RECORDS",
       "kind": "SOUR",
       "before": null,
@@ -10559,6 +10771,66 @@
       "add": [
         "1 TITL Krerowo indexed infant death Teressia Filary, 1816",
         "1 WWW https://www.basia.famula.pl/en/record/QUFQX1BNIDEzOV8tXzRNXzBfNF9fXzE4MTZfZTliYTU1YTc4ZmYzOGQ0MDMzMDRiMTFmODc2OGMxNGFfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_MIELOCH_FILARY_1851_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo original marriage Casparus Mieloch and Marianna Filarzanka, 16 Feb1851",
+        "1 WWW https://photos.szukajwarchiwach.gov.pl/09f19ef635e2a5512cfeaebb4fed2546108827b5b976f404630e27639cbe2b7d_max"
+      ]
+    },
+    {
+      "id": "S_LAA_CASPAR_MIELOCH_DEATH_1895_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original Casper Mieloch death 31 May 1895",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1414372#scan121"
+      ]
+    },
+    {
+      "id": "S_LAA_MIELOCH_KOWALSKI_1874_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original marriage 7 November1874, Franz Kowalski and Marganna Mieloch",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1414323#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTONINA_MIELOCH_DEATH_1877_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original Antonina Mieloch death act39, 4 March1877",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1414352#scan42"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_MIELOCH_DOMAGALA_MARR_1880",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil indexed 1880 marriage, Joseph Mieloch and Hedwig Domagala",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8zXzIwXzI4XzFfX18xODgwX2U2YjRlYzExNDgxMWU3YTRjYjgwMWIzNzJhMDhhYmI5X3VzY19i"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_MIELOCH_ANTKOWIAK_MARR_1883",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa civil indexed 1883 marriage, Magdalena Mieloch and Johann Antkowiak",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8zXzI5XzYxXzFfX18xODgzXzZiZDE4Zjk2ZmUwMTczYzZjYzU1NzdlZmVmNzc5ZDVkX3VzY19i"
       ]
     },
     {
@@ -11282,6 +11554,16 @@
       "add": [
         "1 TITL Nietrzanowo original baptism register 1832 act21 — Antonina Olejniczak",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_MARTIN_CEBULSKI_DEATH_1896_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original Martin Cebulski death act210 26 Aug1896",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1414373#scan213"
       ]
     },
     {

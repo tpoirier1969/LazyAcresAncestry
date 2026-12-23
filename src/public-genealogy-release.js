@@ -121,6 +121,27 @@ export async function applyPublicGenealogyRelease(text, release) {
     from.add(oldId);
   }
   reviewedAliasYears(release);
+  // Explicit media continuity for a proven public alias. Only transfer a
+  // pointer already present in the immutable public source record and an
+  // existing public object. Never accept arbitrary object IDs or crop changes.
+  const media = release.aliasMedia ?? [];
+  if (!Array.isArray(media) || media.length > MAX_REVIEWED_RECORDS) fail();
+  const mediaPairs = new Set(), aliasMap = new Map(aliases);
+  const sourceBlocks = gedcomBlocks(text);
+  const objects = new Set(sourceBlocks.map(b=>/^0 @(O[A-Za-z0-9_]{0,90})@ OBJE$/.exec(b.split('\n')[0])?.[1]).filter(Boolean));
+  for (const entry of media) {
+    if (!Array.isArray(entry) || entry.length!==3) fail();
+    const [oldId,newId,objectId] = entry;
+    if (aliasMap.get(oldId)!==newId || typeof objectId!=='string' ||
+        !objects.has(objectId) || mediaPairs.has(oldId+'|'+objectId)) fail();
+    const source=sourceBlocks[index.get(oldId)];
+    const pointer='1 OBJE @'+objectId+'@';
+    if (!source || !gedcomGroups(source).some(g=>g.split('\n')[0]===pointer)) fail();
+    const idx=index.get(newId);
+    if (idx===undefined || !blocks[idx] || gedcomHeader(blocks[idx])?.[2]!=='INDI') fail();
+    if (!gedcomGroups(blocks[idx]).some(g=>g.split('\n')[0]===pointer)) blocks[idx]+='\n'+pointer;
+    mediaPairs.add(oldId+'|'+objectId);
+  }
   if (blocks.at(-1)!=='0 TRLR') fail();
   blocks.splice(blocks.length-1,0,...appended);
   // Only explicitly approved, deceased historical subjects may receive a new

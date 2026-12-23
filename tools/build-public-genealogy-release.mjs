@@ -164,7 +164,13 @@ const aliasHistoricalYears=(manifest.historicalAliasEvidence??[]).map(({from,to,
       !manifest.publicSourceLinks?.some(r=>r.id===to&&r.sourceId===sourceId))throw Error('Historical alias requires a reviewed public citation');
   return [from,to,year];
 });
-const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{}),...(aliasHistoricalYears.length?{aliasHistoricalYears}:{})};
+const aliasMedia=(manifest.aliasMedia??[]).map(({from,to,objectId})=>{
+  if(!aliases.some(([a,b])=>a===from&&b===to)||
+     !master.get(to)||!authored.unmarked.individuals.has(to)||
+     !gedcomGroups(master.get(to)).some(g=>tag(g)==='1 OBJE @'+objectId+'@'))throw Error('Unverified canonical alias media');
+  return [from,to,objectId];
+});
+const release={schema:retirements.length?2:1,entries,...(aliasMedia.length?{aliasMedia}:{}),...(aliases.length?{aliases}:{}),...(aliasHistoricalYears.length?{aliasHistoricalYears}:{})};
 if(/(?:[IFN]_LAA_PRIVATE_|_LAA_PRIVATE|_LAA_PROVENANCE|_LAA_RESEARCH_SOURCE)/.test(JSON.stringify(release))) throw Error('Protected namespace or marker in public release');
 const parsed=parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,release));
 if(parsed.warnings.length||validateGedcomFamilyGraph(parsed).length)throw Error('Derived release breaks the graph');

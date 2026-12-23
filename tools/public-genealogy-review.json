@@ -3372,6 +3372,114 @@
         "DEAT",
         "SOUR @S_LAA_BASIA_8485000@"
       ]
+    },
+    {
+      "id": "I352478736040",
+      "drop": [
+        "NAME"
+      ],
+      "take": [
+        "DEAT",
+        "BURI",
+        "OCCU",
+        "EVEN",
+        "SOUR @S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_VYTIS_1999@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_NECROLOGY_1999@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@",
+        "NAME"
+      ]
+    },
+    {
+      "id": "I352478736029",
+      "drop": [],
+      "take": [
+        "BURI",
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+      ]
+    },
+    {
+      "id": "I352475672143",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911@",
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "BURI",
+        "EVEN",
+        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+      ]
+    },
+    {
+      "id": "I352506964132",
+      "drop": [
+        "NAME",
+        "BIRT"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "RESI",
+        "OCCU",
+        "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@"
+      ]
+    },
+    {
+      "id": "I352478736438",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "I352496894411",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "drop": [],
+      "take": [
+        "NAME Joseph /Ozalas/",
+        "SEX M",
+        "FAMC @F2522@",
+        "DEAT",
+        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+      ]
+    },
+    {
+      "id": "I_LAA_CHARLES_SAMUELS_OZALAS_1939",
+      "drop": [],
+      "take": [
+        "NAME Charles Samuels /Ozalas/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F294@",
+        "FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
+        "DEAT",
+        "OCCU Business owner",
+        "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANNY_OZALAS_D2022",
+      "drop": [],
+      "take": [
+        "NAME Franny /?/",
+        "SEX F",
+        "FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
+        "DEAT",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
     }
   ],
   "families": [
@@ -4451,6 +4559,33 @@
         "SOUR @S_LAA_BASIA_7527666@",
         "CHIL @I_LAA_WALERIA_RODOWSKA_1909@",
         "CHIL @I_LAA_CZESLAWA_RODOWSKA_1915@"
+      ]
+    },
+    {
+      "id": "F2522",
+      "drop": [],
+      "take": [
+        "CHIL @I_LAA_JOSEPH_OZALAS_CASIMIR_SON@",
+        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+      ]
+    },
+    {
+      "id": "F294",
+      "drop": [],
+      "take": [
+        "CHIL @I_LAA_CHARLES_SAMUELS_OZALAS_1939@",
+        "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "F_LAA_CHARLES_FRANNY_OZALAS",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_CHARLES_SAMUELS_OZALAS_1939@",
+        "WIFE @I_LAA_FRANNY_OZALAS_D2022@",
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
       ]
     }
   ],
@@ -6396,6 +6531,116 @@
       "id": "I_LAA_CZESLAWA_RODOWSKA_1915",
       "sourceId": "S_LAA_BASIA_8485000",
       "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzI4Ml8yNl8xX19fMTkxNV9hYTdhNThhMmNhZTJmYTJkODA5YjljMTg3M2NlZGExNl91c2NfYQ"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1911-O.PDF#page=93"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999",
+      "url": "https://archive.timesleader.com/article/953027/monsignor-michael-ozalas-february-28-1999-monsignor-michael-c-ozalas-pastor-emeritus-of-st-josephs-lithuanian-church-scranton-died-sunday-at-mercy-hospital-wilkes-barre-following-an-illn"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_VYTIS_1999",
+      "url": "https://www.spauda2.org/vytis/archive/1999/1999-nr05-VYTIS.pdf#page=12"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_NECROLOGY_1999",
+      "url": "https://www.dioceseofscranton.org/wp-content/uploads/2019/03/PRIEST-NECROLOGY.pdf#page=30"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_GARSAS_1983",
+      "url": "https://www.spauda2.org/garsas/archive/1983/1983-04-GARSAS.pdf#page=8"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_OZALAS_CASIMIR_GARSAS_1936",
+      "url": "https://www.spauda2.org/garsas/archive/1936/1936-08-06-GARSAS.pdf#page=6"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911",
+      "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1911-O.PDF#page=93"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_OZALAS_CASIMIR_GARSAS_1936",
+      "url": "https://www.spauda2.org/garsas/archive/1936/1936-08-06-GARSAS.pdf#page=6"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_OZALAS_ANTONIA_GARSAS_1937",
+      "url": "https://www.spauda2.org/garsas/archive/1937/1937-02-11-GARSAS.pdf#page=6"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_OZALAS_ANTONIA_GARSAS_1937",
+      "url": "https://www.spauda2.org/garsas/archive/1937/1937-02-11-GARSAS.pdf#page=6"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_OZALAS_JOHN_NARA_1950",
+      "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-195463/43290879-Pennsylvania-195463-0021.jpg"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
+      "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999",
+      "url": "https://archive.timesleader.com/article/953027/monsignor-michael-ozalas-february-28-1999-monsignor-michael-c-ozalas-pastor-emeritus-of-st-josephs-lithuanian-church-scranton-died-sunday-at-mercy-hospital-wilkes-barre-following-an-illn"
+    },
+    {
+      "id": "I352478736438",
+      "sourceId": "S_LAA_OZALAS_JOHN_NARA_1950",
+      "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-195463/43290879-Pennsylvania-195463-0021.jpg"
+    },
+    {
+      "id": "I352478736438",
+      "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
+      "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+    },
+    {
+      "id": "I352496894411",
+      "sourceId": "S_LAA_OZALAS_JOHN_NARA_1950",
+      "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-195463/43290879-Pennsylvania-195463-0021.jpg"
+    },
+    {
+      "id": "I352496894411",
+      "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
+      "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999",
+      "url": "https://archive.timesleader.com/article/953027/monsignor-michael-ozalas-february-28-1999-monsignor-michael-c-ozalas-pastor-emeritus-of-st-josephs-lithuanian-church-scranton-died-sunday-at-mercy-hospital-wilkes-barre-following-an-illn"
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "sourceId": "S_LAA_OZALAS_CASIMIR_GARSAS_1936",
+      "url": "https://www.spauda2.org/garsas/archive/1936/1936-08-06-GARSAS.pdf#page=6"
+    },
+    {
+      "id": "I_LAA_CHARLES_SAMUELS_OZALAS_1939",
+      "sourceId": "S_LAA_OZALAS_JOHN_NARA_1950",
+      "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-195463/43290879-Pennsylvania-195463-0021.jpg"
+    },
+    {
+      "id": "I_LAA_CHARLES_SAMUELS_OZALAS_1939",
+      "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
+      "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+    },
+    {
+      "id": "I_LAA_FRANNY_OZALAS_D2022",
+      "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
+      "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
     }
   ],
   "historicalAliasEvidence": [

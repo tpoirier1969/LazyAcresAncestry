@@ -6988,7 +6988,9 @@
         "1 DEAT\n2 DATE AFT 1693\n2 SOUR @S_LAA_ACADIAN_CENSUS_1693_LANDRY@",
         "1 SOUR @S_LAA_ACADIAN_CENSUS_1693_LANDRY@",
         "1 SOUR @S_LAA_WHITE_LANDRY_SIBLING_CENSUS@",
-        "1 SOUR @S_LAA_BOURG_LANDRY_1671_CENSUS@"
+        "1 SOUR @S_LAA_BOURG_LANDRY_1671_CENSUS@",
+        "1 FAMC @F_LAA_ANTOINETTE_RENE_LANDRY_SIBLINGS@",
+        "1 SOUR @S_LAA_WHITE_RENE_ANTOINETTE_LANDRY_SIBLING_PROOF@"
       ]
     },
     {
@@ -7334,6 +7336,299 @@
         "1 BIRT\n2 DATE BEF 1690\n2 SOUR @S_LAA_MARGUERITE_BOURG_LOUIS_ALLAIN_1716@",
         "1 FAMS @F_LAA_LOUIS_ALLAIN_MARGUERITE_BOURG@",
         "1 SOUR @S_LAA_MARGUERITE_BOURG_LOUIS_ALLAIN_1716@"
+      ]
+    },
+    {
+      "id": "I_LAA_LANDRY_SHARED_PARENT_UNKNOWN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unknown shared parent //",
+        "1 SEX U",
+        "1 BIRT\n2 DATE BEF 1630",
+        "1 FAMS @F_LAA_ANTOINETTE_RENE_LANDRY_SIBLINGS@",
+        "1 SOUR @S_LAA_WHITE_RENE_ANTOINETTE_LANDRY_SIBLING_PROOF@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_LANDRY_ELDER_1618",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Landry/ l’aîné",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1618\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_ANTOINETTE_RENE_LANDRY_SIBLINGS@",
+        "1 FAMS @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 DEAT\n2 DATE BET 1678 AND 1686\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_WHITE_RENE_ANTOINETTE_LANDRY_SIBLING_PROOF@"
+      ]
+    },
+    {
+      "id": "I_LAA_PERRINE_BOURG_1626",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Perrine /Bourg/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1626\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMS @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 DEAT\n2 DATE AFT 1693\n2 SOUR @S_LAA_PERRINE_BOURG_1693_CENSUS@",
+        "1 FAMS @F_LAA_SIMON_PELLETRET_PERRINE_BOURG@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_PERRINE_BOURG_1693_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_SIMON_PELLETRET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Pelletret/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1646\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMS @F_LAA_SIMON_PELLETRET_PERRINE_BOURG@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LANDRY_ELDER_1646",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Landry/ (elder daughter)",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1646\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 FAMS @F_LAA_GERMAIN_DOUCET_MARIE_LANDRY@",
+        "1 FAMS @F_LAA_ETIENNE_COMEAU_MARIE_LANDRY@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_ETIENNE_COMEAU_MARIE_LANDRY_1701@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LANDRY_YOUNGER_1648",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Landry/ (younger daughter)",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1648\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 FAMS @F_LAA_LAURENT_GRANGER_MARIE_LANDRY@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LAURENT_GRANGER_MARIE_LANDRY_1711@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_LANDRY_1656",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1656\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 FAMS @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
+        "1 DEAT\n2 DATE 17 FEB 1740\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MADELEINE_LANDRY_1740_BURIAL@",
+        "1 FAMS @F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY@",
+        "1 BURI\n2 DATE 18 FEB 1740\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MADELEINE_LANDRY_1740_BURIAL@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_MADELEINE_LANDRY_1740_BURIAL@",
+        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "1 SOUR @S_LAA_MARIE_DUPUIS_ALEXANDRE_HEBERT_1712@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_LANDRY_1658",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1658\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 FAMS @F_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD@",
+        "1 DEAT\n2 DATE AFT 1710\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_LANDRY_1663",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1663\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMC @F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG@",
+        "1 FAMS @F_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@",
+        "1 SOUR @S_LAA_PERRINE_BOURG_1693_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_GERMAIN_DOUCET_1641",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germain /Doucet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1641\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMS @F_LAA_GERMAIN_DOUCET_MARIE_LANDRY@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@"
+      ]
+    },
+    {
+      "id": "I350154896784",
+      "kind": "INDI",
+      "before": "a8eca5a686ce0722c4238eb284c77e1bab35f57dcf59c43a444b48c666b0fd28",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_ETIENNE_COMEAU_MARIE_LANDRY@",
+        "1 SOUR @S_LAA_ETIENNE_COMEAU_MARIE_LANDRY_1701@"
+      ]
+    },
+    {
+      "id": "I_LAA_LAURENT_GRANGER_1637",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurent /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1637\n2 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 FAMS @F_LAA_LAURENT_GRANGER_MARIE_LANDRY@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538616712",
+      "kind": "INDI",
+      "before": "26036ba4c5e0825a451b77938fb0e0d14f30f1d3c55e09d21ba63193337885f3",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
+        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_DUPUIS_1672",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1672\n2 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
+        "1 FAMS @F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY@",
+        "1 DEAT\n2 DATE 9 SEP 1709\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
+        "1 BURI\n2 DATE 9 SEP 1709\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
+        "1 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@"
+      ]
+    },
+    {
+      "id": "I352484826624",
+      "kind": "INDI",
+      "before": "ef5aa2a3bf3e35ada61730909fd4a028f2afb6ace0990300995b6840aa66728b",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY@",
+        "1 SOUR @S_LAA_MARIE_DUPUIS_ALEXANDRE_HEBERT_1712@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_ROBICHAUD_1665",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1665\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 FAMC @F2876@",
+        "1 FAMS @F_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD@",
+        "1 DEAT\n2 DATE 8 JUN 1710\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 BURI\n2 DATE 8 JUN 1710\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "I352484826681",
+      "kind": "INDI",
+      "before": "f34fcc64bbe8597c1cfad4a6f40dcc5124444534f222e64d9ccfe6798527c2fa",
+      "drop": [],
+      "add": [
+        "1 FAMC @F2343@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 NAME Francoise /Boudrot/\n2 GIVN Francoise\n2 SURN Boudrot"
+      ]
+    },
+    {
+      "id": "I_LAA_ETIENNE_ROBICHAUD_1639",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /Robichaud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1639\n2 PLAC Martaizé, Vienne, France\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 FAMS @F2876@",
+        "1 DEAT\n2 DATE AFT 1678\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "I352460405167",
+      "kind": "INDI",
+      "before": "8301ecf6ce9766dee135ac444b39bd91632528bbcadbf5d5c6a8ff70d0f5b486",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_THERIOT_1667",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Thériot/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1667\n2 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@",
+        "1 FAMS @F_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT@",
+        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_LANDRY_CLAUDE1704",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAR 1704\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@",
+        "1 FAMC @F_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT@",
+        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@"
       ]
     },
     {
@@ -9765,9 +10060,12 @@
       "kind": "FAM",
       "before": "5287fb33dc7b4f3465c1d47b1cba7c77c2575fc0bc59d5bfec97623a52ecf299",
       "drop": [
+        "1 CHIL @I40576142716@",
         "1 CHIL @I40538615128@"
       ],
-      "add": []
+      "add": [
+        "1 CHIL @I352484826681@"
+      ]
     },
     {
       "id": "F_LAA_JEAN_BOURG_MARGUERITE_MARTIN",
@@ -9851,6 +10149,159 @@
         "1 WIFE @I_LAA_MARGUERITE_BOURG_1667@",
         "1 MARR\n2 DATE ABT 1690\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MARGUERITE_BOURG_LOUIS_ALLAIN_1716@",
         "1 SOUR @S_LAA_MARGUERITE_BOURG_LOUIS_ALLAIN_1716@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANTOINETTE_RENE_LANDRY_SIBLINGS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_LANDRY_SHARED_PARENT_UNKNOWN@",
+        "1 CHIL @I350181028559@",
+        "1 CHIL @I_LAA_RENE_LANDRY_ELDER_1618@",
+        "1 SOUR @S_LAA_WHITE_RENE_ANTOINETTE_LANDRY_SIBLING_PROOF@"
+      ]
+    },
+    {
+      "id": "F_LAA_SIMON_PELLETRET_PERRINE_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_SIMON_PELLETRET@",
+        "1 WIFE @I_LAA_PERRINE_BOURG_1626@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_LANDRY_ELDER_PERRINE_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_LANDRY_ELDER_1618@",
+        "1 WIFE @I_LAA_PERRINE_BOURG_1626@",
+        "1 CHIL @I_LAA_MARIE_LANDRY_ELDER_1646@",
+        "1 CHIL @I_LAA_MARIE_LANDRY_YOUNGER_1648@",
+        "1 CHIL @I_LAA_MADELEINE_LANDRY_1656@",
+        "1 CHIL @I_LAA_PIERRE_LANDRY_1658@",
+        "1 CHIL @I_LAA_CLAUDE_LANDRY_1663@",
+        "1 MARR\n2 DATE ABT 1646\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_GERMAIN_DOUCET_MARIE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GERMAIN_DOUCET_1641@",
+        "1 WIFE @I_LAA_MARIE_LANDRY_ELDER_1646@",
+        "1 MARR\n2 DATE ABT 1664\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_1671_CENSUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_ETIENNE_COMEAU_MARIE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350154896784@",
+        "1 WIFE @I_LAA_MARIE_LANDRY_ELDER_1646@",
+        "1 MARR\n2 DATE BEF 1698\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_ETIENNE_COMEAU_MARIE_LANDRY_1701@",
+        "1 SOUR @S_LAA_ETIENNE_COMEAU_MARIE_LANDRY_1701@"
+      ]
+    },
+    {
+      "id": "F_LAA_LAURENT_GRANGER_MARIE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_LAURENT_GRANGER_1637@",
+        "1 WIFE @I_LAA_MARIE_LANDRY_YOUNGER_1648@",
+        "1 MARR\n2 DATE ABT 1667\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LAURENT_GRANGER_MARIE_LANDRY_1711@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_RICHARD_MADELEINE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616712@",
+        "1 WIFE @I_LAA_MADELEINE_LANDRY_1656@",
+        "1 MARR\n2 DATE ABT 1679\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_DUPUIS_1672@",
+        "1 WIFE @I_LAA_MADELEINE_LANDRY_1656@",
+        "1 CHIL @I352484826624@",
+        "1 MARR\n2 DATE ABT 1692\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_MARIE_DUPUIS_ALEXANDRE_HEBERT_1712@",
+        "1 SOUR @S_LAA_MADELEINE_LANDRY_1740_BURIAL@"
+      ]
+    },
+    {
+      "id": "F1346",
+      "kind": "FAM",
+      "before": "c79b102cea1a411916919a0503791fbe7d75314fe51c941028d3a044a79b8c52",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MARIE_DUPUIS_ALEXANDRE_HEBERT_1712@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_LANDRY_1658@",
+        "1 WIFE @I_LAA_MADELEINE_ROBICHAUD_1665@",
+        "1 MARR\n2 DATE ABT 1682\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "F2876",
+      "kind": "FAM",
+      "before": "dfce9595c9b44105398d95700e2698e02b141351e14052b26730047d11dd2b6c",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ETIENNE_ROBICHAUD_1639@",
+        "1 CHIL @I_LAA_MADELEINE_ROBICHAUD_1665@",
+        "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLAUDE_LANDRY_1663@",
+        "1 WIFE @I_LAA_MARGUERITE_THERIOT_1667@",
+        "1 CHIL @I_LAA_PIERRE_LANDRY_CLAUDE1704@",
+        "1 MARR\n2 DATE ABT 1684\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
+        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@"
       ]
     },
     {
@@ -14321,6 +14772,16 @@
       ]
     },
     {
+      "id": "S_LAA_WHITE_RENE_ANTOINETTE_LANDRY_SIBLING_PROOF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A White, Société historique acadienne, Landry sibling evidence pp264–266",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1991-1994.pdf#page=264"
+      ]
+    },
+    {
       "id": "S_LAA_BOURG_LANDRY_DGFA",
       "kind": "SOUR",
       "before": null,
@@ -14418,6 +14879,116 @@
       "add": [
         "1 TITL Cited Stephen White Acadian household reconstruction, Bourg–Landry children and spouses",
         "1 WWW https://www.lazeut.com/genweb2/familygroup.php?familyID=F5149&tree=arbre1"
+      ]
+    },
+    {
+      "id": "S_LAA_LANDRY_ELDER_1671_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1671 Port-Royal Acadian census, elder René and Perrine Bourg household",
+        "1 WWW https://www.acadian-home.org/census1671.html"
+      ]
+    },
+    {
+      "id": "S_LAA_LANDRY_ELDER_FRANCOGENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene, elder and younger Landry household distinction, TRI0393",
+        "1 WWW https://www.francogene.com/triangulation/TRI0393.php"
+      ]
+    },
+    {
+      "id": "S_LAA_PERRINE_BOURG_1693_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1693 Acadian census transcription, Claude Landry household",
+        "1 WWW https://www.wikitree.com/wiki/Space%3A1693_Acadian_Census_Transcript"
+      ]
+    },
+    {
+      "id": "S_LAA_ETIENNE_COMEAU_MARIE_LANDRY_1701",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1701 Acadian census and DGFA citation, Étienne Comeau household with Marie Landry",
+        "1 WWW https://www.werelate.org/wiki/Person%3AEtienne_Comeau_%281%29"
+      ]
+    },
+    {
+      "id": "S_LAA_LAURENT_GRANGER_MARIE_LANDRY_1711",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, Laurent Granger and Marie Bourg marriage 24 Apr1711",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1274"
+      ]
+    },
+    {
+      "id": "S_LAA_MADELEINE_LANDRY_1740_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, Magdelaine Landry burial 18 Feb1740",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2407"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Port-Royal census and White cited reconstruction, René Richard and Madeleine Landry",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I7320&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIE_DUPUIS_ALEXANDRE_HEBERT_1712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, Alexandre Hebert and Marie Dupuis marriage 26 Jan1712",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1277"
+      ]
+    },
+    {
+      "id": "S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp921, 1403, Madeleine Robichaud and Pierre Landry, specific record citations",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I6199&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, Pierre Landry baptism 25 Mar1704",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=49"
+      ]
+    },
+    {
+      "id": "S_LAA_PIERRE_DUPUIS_1709_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, Pierre Dupuis burial 9 Sep1709",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1455"
       ]
     },
     {
@@ -15402,6 +15973,14 @@
       "retire": true
     },
     {
+      "id": "I40576142716",
+      "kind": "INDI",
+      "before": "ba3b903a7cb2e105b1fec3abeb683796e0963159f69e2bbda2261533537e6182",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -15530,6 +16109,10 @@
     [
       "I352507428686",
       "I352503409736"
+    ],
+    [
+      "I40576142716",
+      "I352484826681"
     ]
   ],
   "aliasHistoricalYears": [
@@ -15547,6 +16130,11 @@
       "I352507428686",
       "I352503409736",
       1782
+    ],
+    [
+      "I40576142716",
+      "I352484826681",
+      1642
     ]
   ]
 }

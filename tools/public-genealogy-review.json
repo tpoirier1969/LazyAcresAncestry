@@ -7509,6 +7509,98 @@
       "take": [
         "FAMS @F_LAA_MALO_RAYMOND_CHILDREN@"
       ]
+    },
+    {
+      "id": "I40538615166",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I40538615167",
+      "drop": [
+        "FAMC @F832@"
+      ],
+      "take": [
+        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@"
+      ]
+    },
+    {
+      "id": "I40538616822",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "I_LAA_LUIGI_BUCCO_1879",
+      "drop": [],
+      "take": [
+        "NAME Luigi /Bucco/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F715@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNA_DE_PAOLI_BUCCO",
+      "drop": [],
+      "take": [
+        "NAME Anna /De Paoli/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "I352093458973",
+      "drop": [
+        "FAMC @F715@"
+      ],
+      "take": [
+        "FAMC @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "I352093459018",
+      "drop": [
+        "FAMC @F832@",
+        "BIRT"
+      ],
+      "take": [
+        "FAMC @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "BIRT",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "I_LAA_GIOVANNI_BATTISTA_BUCCO_TERESA",
+      "drop": [],
+      "take": [
+        "NAME Giovanni Battista /Bucco/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "I_LAA_TERESA_DE_PAULI_BUCCO",
+      "drop": [],
+      "take": [
+        "NAME Teresa /De Pauli/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
     }
   ],
   "families": [
@@ -9807,6 +9899,45 @@
         "HUSB @I352464438130@",
         "CHIL @I352464940375@",
         "CHIL @I352464940374@"
+      ]
+    },
+    {
+      "id": "F715",
+      "drop": [
+        "CHIL @I352093458973@"
+      ],
+      "take": [
+        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "CHIL @I_LAA_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "F_LAA_GIO_BUCCO_ANNA_DE_PAOLI",
+      "drop": [],
+      "take": [
+        "HUSB @I40538615167@",
+        "WIFE @I_LAA_ANNA_DE_PAOLI_BUCCO@",
+        "CHIL @I352093458973@",
+        "SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "F832",
+      "drop": [
+        "CHIL @I40538615167@",
+        "CHIL @I352093459018@"
+      ],
+      "take": []
+    },
+    {
+      "id": "F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_GIOVANNI_BATTISTA_BUCCO_TERESA@",
+        "WIFE @I_LAA_TERESA_DE_PAULI_BUCCO@",
+        "CHIL @I352093459018@",
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
       ]
     }
   ],
@@ -16070,6 +16201,61 @@
       "id": "I352063444616",
       "sourceId": "S_LAA_HELGREN_1940_SAGOLA_CENSUS",
       "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/mi/dickinson-county/ed/22-20A/m-t0627-01746-00751.jpg"
+    },
+    {
+      "id": "I40538615166",
+      "sourceId": "S_LAA_ASUD_ANTONIO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/person/201966"
+    },
+    {
+      "id": "I40538615167",
+      "sourceId": "S_LAA_ASUD_ANTONIO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/person/201966"
+    },
+    {
+      "id": "I40538615167",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1879",
+      "url": "https://friulinprin.cultura.gov.it/person/199831"
+    },
+    {
+      "id": "I40538616822",
+      "sourceId": "S_LAA_ASUD_ANTONIO_BUCCO_1882",
+      "url": "https://friulinprin.cultura.gov.it/person/201966"
+    },
+    {
+      "id": "I40538616822",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1879",
+      "url": "https://friulinprin.cultura.gov.it/person/199831"
+    },
+    {
+      "id": "I_LAA_LUIGI_BUCCO_1879",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1879",
+      "url": "https://friulinprin.cultura.gov.it/person/199831"
+    },
+    {
+      "id": "I_LAA_ANNA_DE_PAOLI_BUCCO",
+      "sourceId": "S_LAA_ASUD_PIETRO_BUCCO_1875",
+      "url": "https://friulinprin.cultura.gov.it/person/197952"
+    },
+    {
+      "id": "I352093458973",
+      "sourceId": "S_LAA_ASUD_PIETRO_BUCCO_1875",
+      "url": "https://friulinprin.cultura.gov.it/person/197952"
+    },
+    {
+      "id": "I_LAA_GIOVANNI_BATTISTA_BUCCO_TERESA",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1862",
+      "url": "https://friulinprin.cultura.gov.it/person/262800"
+    },
+    {
+      "id": "I_LAA_TERESA_DE_PAULI_BUCCO",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1862",
+      "url": "https://friulinprin.cultura.gov.it/person/262800"
+    },
+    {
+      "id": "I352093459018",
+      "sourceId": "S_LAA_ASUD_LUIGI_BUCCO_1862",
+      "url": "https://friulinprin.cultura.gov.it/person/262800"
     }
   ],
   "historicalAliasEvidence": [

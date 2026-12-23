@@ -9819,6 +9819,116 @@
       ]
     },
     {
+      "id": "I40538615166",
+      "kind": "INDI",
+      "before": "278c341d686b41502f1a25de69d808cedb82bfbb5bb6dbc05d3da25f8d375334",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "I40538615167",
+      "kind": "INDI",
+      "before": "aa615899f82daec594442962bd9532096c4bf43b91ec5f23511e2f12da3dcc10",
+      "drop": [
+        "1 FAMC @F832@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@"
+      ]
+    },
+    {
+      "id": "I40538616822",
+      "kind": "INDI",
+      "before": "f41ad82a54192ac37e01f19e1f5e59038e74e91aa7114769ef0e3429b671ce55",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "I_LAA_LUIGI_BUCCO_1879",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luigi /Bucco/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 JUL 1879\n2 PLAC Andreis, Italy\n2 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "1 FAMC @F715@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNA_DE_PAOLI_BUCCO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /De Paoli/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1875\n2 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@",
+        "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "I352093458973",
+      "kind": "INDI",
+      "before": "53e62c8856fc67bebf7223aaf0ba3ee098d95fef1e62f9cdaccb9af4175f9885",
+      "drop": [
+        "1 FAMC @F715@"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
+        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "I352093459018",
+      "kind": "INDI",
+      "before": "1ee96ee361136d7a0b641d2a56009e01e0afe1869b5bc6b8170985bcff5396aa",
+      "drop": [
+        "1 FAMC @F832@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "1 BIRT\n2 DATE 6 NOV 1862\n2 PLAC Andreis, Italy\n2 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "I_LAA_GIOVANNI_BATTISTA_BUCCO_TERESA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Giovanni Battista /Bucco/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1862\n2 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@",
+        "1 FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
+      "id": "I_LAA_TERESA_DE_PAULI_BUCCO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Teresa /De Pauli/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1862\n2 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@",
+        "1 FAMS @F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -13036,6 +13146,53 @@
         "1 HUSB @I352464438130@",
         "1 CHIL @I352464940375@",
         "1 CHIL @I352464940374@"
+      ]
+    },
+    {
+      "id": "F715",
+      "kind": "FAM",
+      "before": "b74e5bd8be6e17a3fc71ae9bed989cb3f36aae432ff5ec1a0a824ef8592dc8b5",
+      "drop": [
+        "1 CHIL @I352093458973@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "1 CHIL @I_LAA_LUIGI_BUCCO_1879@"
+      ]
+    },
+    {
+      "id": "F_LAA_GIO_BUCCO_ANNA_DE_PAOLI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615167@",
+        "1 WIFE @I_LAA_ANNA_DE_PAOLI_BUCCO@",
+        "1 CHIL @I352093458973@",
+        "1 SOUR @S_LAA_ASUD_PIETRO_BUCCO_1875@"
+      ]
+    },
+    {
+      "id": "F832",
+      "kind": "FAM",
+      "before": "1f618c0be8f7a0f6b41ed10a5c41325a51c2184d66cdbc1bff9a054813ef453b",
+      "drop": [
+        "1 CHIL @I352093459018@",
+        "1 CHIL @I40538615167@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_GIOVANNI_BUCCO_TERESA_DE_PAULI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GIOVANNI_BATTISTA_BUCCO_TERESA@",
+        "1 WIFE @I_LAA_TERESA_DE_PAULI_BUCCO@",
+        "1 CHIL @I352093459018@",
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1862@"
       ]
     },
     {
@@ -18634,6 +18791,46 @@
       "add": [
         "1 TITL James C. Helgren obituary, Upper Michigan Source, 15 Jun2026",
         "1 WWW https://www.uppermichiganssource.com/2026/06/15/james-c-helgren-channing-mi-november-19-1934-june-10-2026/"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_ANTONIO_BUCCO_1882",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin official list of military-age men Antonio Bucco 1882",
+        "1 WWW https://friulinprin.cultura.gov.it/person/201966"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_LUIGI_BUCCO_1879",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin list of military-age men Luigi Bucco 1879",
+        "1 WWW https://friulinprin.cultura.gov.it/person/199831"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_PIETRO_BUCCO_1875",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin list of military-age men Pietro Bucco 1875",
+        "1 WWW https://friulinprin.cultura.gov.it/person/197952"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_LUIGI_BUCCO_1862",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli in Prin list of military-age men Luigi Bucco 1862",
+        "1 WWW https://friulinprin.cultura.gov.it/person/262800"
       ]
     },
     {

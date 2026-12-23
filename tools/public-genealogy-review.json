@@ -3388,7 +3388,8 @@
         "SOUR @S_LAA_OZALAS_MICHAEL_VYTIS_1999@",
         "SOUR @S_LAA_OZALAS_MICHAEL_NECROLOGY_1999@",
         "SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@",
-        "NAME"
+        "NAME",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@"
       ]
     },
     {
@@ -3397,18 +3398,31 @@
       "take": [
         "BURI",
         "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
-        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
       "id": "I352475672143",
-      "drop": [],
+      "drop": [
+        "FAMC @F3022@"
+      ],
       "take": [
         "SOUR @S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911@",
         "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
         "BURI",
         "EVEN",
-        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+        "SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@",
+        "FAMC @F2072@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "SOUR @S_LAA_RADAVICIENE_NAUJIENOS_1947@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
@@ -3424,7 +3438,11 @@
         "OCCU",
         "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
         "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
-        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@"
+        "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "EVEN",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "BAPM"
       ]
     },
     {
@@ -3445,14 +3463,22 @@
     },
     {
       "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
-      "drop": [],
+      "drop": [
+        "BIRT"
+      ],
       "take": [
         "NAME Joseph /Ozalas/",
         "SEX M",
         "FAMC @F2522@",
         "DEAT",
         "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
-        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "BIRT",
+        "EVEN",
+        "RESI",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@",
+        "BAPM"
       ]
     },
     {
@@ -3479,6 +3505,86 @@
         "FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
         "DEAT",
         "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "I352475670210",
+      "drop": [],
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "I352475670230",
+      "drop": [
+        "FAMS @F3022@"
+      ],
+      "take": [
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "I352487261103",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@"
+      ]
+    },
+    {
+      "id": "I352487261104",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "drop": [],
+      "take": [
+        "NAME Elżbieta /Samolis/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F2072@",
+        "FAMS @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
+        "RESI",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "SOUR @S_LAA_RADAVICIENE_NAUJIENOS_1947@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOZEF_GRONSKI_1869",
+      "drop": [],
+      "take": [
+        "NAME Józef /Groński/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
+      ]
+    },
+    {
+      "id": "I352478736037",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@"
       ]
     }
   ],
@@ -4567,7 +4673,12 @@
       "take": [
         "CHIL @I_LAA_JOSEPH_OZALAS_CASIMIR_SON@",
         "SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
-        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+        "SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "MARR",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
@@ -4586,6 +4697,35 @@
         "HUSB @I_LAA_CHARLES_SAMUELS_OZALAS_1939@",
         "WIFE @I_LAA_FRANNY_OZALAS_D2022@",
         "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "F2072",
+      "drop": [],
+      "take": [
+        "CHIL @I352475672143@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "CHIL @I_LAA_ELZBIETA_SAMOLIS_1876@"
+      ]
+    },
+    {
+      "id": "F1732",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@"
+      ]
+    },
+    {
+      "id": "F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_JOZEF_GRONSKI_1869@",
+        "WIFE @I_LAA_ELZBIETA_SAMOLIS_1876@",
+        "MARR",
+        "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
       ]
     }
   ],
@@ -4675,7 +4815,8 @@
     "F1167",
     "I352482258091",
     "F2317",
-    "I352503389848"
+    "I352503389848",
+    "F3022"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -6641,6 +6782,171 @@
       "id": "I_LAA_FRANNY_OZALAS_D2022",
       "sourceId": "S_LAA_OZALAS_CHARLES_OBIT_2022",
       "url": "https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+    },
+    {
+      "id": "I352475670210",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352475670210",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+    },
+    {
+      "id": "I352475670230",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352475670230",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I352487261103",
+      "sourceId": "S_LAA_KLOVAINIAI_DEATH_1881_39",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0012-C7B9B641CB11FF3F9179B76F25A4D758.jpg"
+    },
+    {
+      "id": "I352487261103",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352487261103",
+      "sourceId": "S_LAA_KLOVAINIAI_DEATH_1881_39",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0012-C7B9B641CB11FF3F9179B76F25A4D758.jpg"
+    },
+    {
+      "id": "I352487261104",
+      "sourceId": "S_LAA_KLOVAINIAI_DEATH_1887_88",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0110-428CE0930011804F33ACDF5DDBFA8C4F.jpg"
+    },
+    {
+      "id": "I352487261104",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+    },
+    {
+      "id": "I352487261104",
+      "sourceId": "S_LAA_KLOVAINIAI_DEATH_1887_88",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0110-428CE0930011804F33ACDF5DDBFA8C4F.jpg"
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+    },
+    {
+      "id": "I_LAA_JOZEF_GRONSKI_1869",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "sourceId": "S_LAA_RADAVICIENE_NAUJIENOS_1947",
+      "url": "https://www.spauda.org/naujienos/archive/1947/1947-07-08-NAUJIENOS-i7-8.pdf#page=2"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_RADAVICIENE_NAUJIENOS_1947",
+      "url": "https://www.spauda.org/naujienos/archive/1947/1947-07-08-NAUJIENOS-i7-8.pdf#page=2"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "sourceId": "S_LAA_OZALAS_NARA_1920_42B",
+      "url": "https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+    },
+    {
+      "id": "I_LAA_JOSEPH_OZALAS_CASIMIR_SON",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+    },
+    {
+      "id": "I352478736029",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+    },
+    {
+      "id": "I352475672143",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+    },
+    {
+      "id": "I_LAA_JOZEF_GRONSKI_1869",
+      "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
     }
   ],
   "historicalAliasEvidence": [

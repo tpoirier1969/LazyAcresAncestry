@@ -5090,7 +5090,8 @@
         "1 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_VYTIS_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_NECROLOGY_1999@",
-        "1 SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@"
+        "1 SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@"
       ]
     },
     {
@@ -5101,20 +5102,33 @@
       "add": [
         "1 BURI\n2 DATE 22 JUL 1936\n2 PLAC Sacred Heart parish cemetery, Palmerton, Carbon, Pennsylvania, USA\n2 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
         "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
-        "1 SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+        "1 SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
       "id": "I352475672143",
       "kind": "INDI",
       "before": "a3afd4e4cd0c54d779749c540dedc9d9d1fcbf9b102054e972d4c85fb9c18a25",
-      "drop": [],
+      "drop": [
+        "1 FAMC @F3022@"
+      ],
       "add": [
+        "1 FAMC @F2072@",
         "1 BURI\n2 PLAC Palmerton, Carbon County, Pennsylvania, United States of America",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_PA_BIRTH_INDEX_1911@",
         "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
         "1 BURI\n2 DATE 14 JAN 1937\n2 PLAC Sacred Heart parish cemetery, Palmerton, Carbon, Pennsylvania, USA\n2 SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@",
-        "1 SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@"
+        "1 SOUR @S_LAA_OZALAS_ANTONIA_GARSAS_1937@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 SOUR @S_LAA_RADAVICIENE_NAUJIENOS_1947@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
@@ -5128,10 +5142,13 @@
       ],
       "add": [
         "1 NAME John J. /Ozalas/\n2 GIVN John J.\n2 SURN Ozalas",
-        "1 BIRT\n2 DATE 11 November 1902\n2 PLAC Lithuania",
         "1 SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
         "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
-        "1 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@"
+        "1 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 BIRT\n2 DATE 9 NOV 1902\n2 PLAC Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 BAPM\n2 DATE 10 NOV 1902\n2 PLAC Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@"
       ]
     },
     {
@@ -5165,7 +5182,11 @@
         "1 FAMC @F2522@",
         "1 DEAT\n2 DATE BEF 28 FEB 1999\n2 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
-        "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+        "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 BIRT\n2 DATE 17 SEP 1904\n2 PLAC Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@",
+        "1 BAPM\n2 DATE 19 SEP 1904\n2 PLAC Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
@@ -5195,6 +5216,101 @@
         "1 FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
         "1 DEAT\n2 DATE BEF 10 AUG 2022\n2 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
         "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "I352475670210",
+      "kind": "INDI",
+      "before": "0e8346418b5bc470add5e2b4f0a2bf2613d7b9c20392486906499b0d2070805e",
+      "drop": [],
+      "add": [
+        "1 NAME Julia /Kaslavickaiti/\n2 GIVN Julia\n2 SURN Kaslavickaiti",
+        "1 NAME Juliana /Kozlovska/\n2 GIVN Juliana\n2 SURN Kozlovska\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "I352475670230",
+      "kind": "INDI",
+      "before": "33cbf0049f26dedc536c79143efd3feffe8fb5521c20be34b4a95bb11c30b086",
+      "drop": [
+        "1 FAMS @F3022@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "I352487261103",
+      "kind": "INDI",
+      "before": "1711b43f6957588f64f954addd83f0875ccdd722858c8f3f2985ae1faa5cb0cf",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1841\n2 PLAC Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "1 SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "1 DEAT\n2 DATE 29 JUN 1881\n2 PLAC Kančiūnai, Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "1 BURI\n2 DATE 1 JUL 1881\n2 PLAC Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@"
+      ]
+    },
+    {
+      "id": "I352487261104",
+      "kind": "INDI",
+      "before": "9ec6da85bbb91e4e6f42fa4b1a40a6e1f46d7a64bb58ddc384f45fa72bee303b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Mary //\n2 GIVN Mary",
+        "1 BIRT\n2 DATE ABT 1837\n2 PLAC Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@",
+        "1 SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@",
+        "1 DEAT\n2 DATE 25 AUG 1887\n2 PLAC Kančiūnai, Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@",
+        "1 BURI\n2 DATE 27 AUG 1887\n2 PLAC Klovainiai parish, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 NAME Marianna //\n2 GIVN Marianna\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@"
+      ]
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elżbieta /Samolis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1876\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 FAMC @F2072@",
+        "1 FAMS @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 SOUR @S_LAA_RADAVICIENE_NAUJIENOS_1947@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOZEF_GRONSKI_1869",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józef /Groński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1869\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 FAMS @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
+      ]
+    },
+    {
+      "id": "I352478736037",
+      "kind": "INDI",
+      "before": "c6afd2de25e371fb589f5eab444cf5828c28c63cd276706856830d164a9e0ccd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@"
       ]
     },
     {
@@ -7008,7 +7124,12 @@
       "add": [
         "1 CHIL @I_LAA_JOSEPH_OZALAS_CASIMIR_SON@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_TIMES_LEADER_1999@",
-        "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@"
+        "1 SOUR @S_LAA_OZALAS_CASIMIR_GARSAS_1936@",
+        "1 MARR\n2 DATE 23 APR 1901\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1904_103@"
       ]
     },
     {
@@ -7031,6 +7152,41 @@
         "1 HUSB @I_LAA_CHARLES_SAMUELS_OZALAS_1939@",
         "1 WIFE @I_LAA_FRANNY_OZALAS_D2022@",
         "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+      ]
+    },
+    {
+      "id": "F2072",
+      "kind": "FAM",
+      "before": "0869b9d82559eafc3133623ea3c713afe0bfa3181e741544b4d427d422c5d69e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I352475672143@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 CHIL @I_LAA_ELZBIETA_SAMOLIS_1876@"
+      ]
+    },
+    {
+      "id": "F1732",
+      "kind": "FAM",
+      "before": "b93948ea39175e162928712e073fadeb5b71a2a0c00127b869506ae67c47b2d0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1901_14@",
+        "1 SOUR @S_LAA_KLOVAINIAI_DEATH_1881_39@",
+        "1 SOUR @S_LAA_KLOVAINIAI_DEATH_1887_88@"
+      ]
+    },
+    {
+      "id": "F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JOZEF_GRONSKI_1869@",
+        "1 WIFE @I_LAA_ELZBIETA_SAMOLIS_1876@",
+        "1 MARR\n2 DATE 28 FEB 1899\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
+        "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
       ]
     },
     {
@@ -10028,6 +10184,16 @@
       ]
     },
     {
+      "id": "S_LAA_OZALAS_NARA_1920_42B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1920 United States census original, Palmerton Borough, Carbon County PA ED35 sheet42B, T625 roll1534",
+        "1 WWW https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+      ]
+    },
+    {
       "id": "S_LAA_OZALAS_CASIMIR_GARSAS_1936",
       "kind": "SOUR",
       "before": null,
@@ -10048,6 +10214,56 @@
       ]
     },
     {
+      "id": "S_LAA_KLOVAINIAI_MARRIAGE_1901_14",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai Roman Catholic parish marriage register, 1901 act 14 (LVIA 1412/1/16, frame83) — dates as recorded, calendar unconfirmed",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0083-AC8BD23C63303C72A3BCC67CD031C859.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_KLOVAINIAI_BAPTISM_1902_124",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai baptism 1902 act124, dates as recorded (calendar unconfirmed), LVIA 1412/1/17 frame174",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0174-934DB3B7948F2178B7E2809C4F89AE67.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai baptism 1904 act103, dates as recorded (calendar unconfirmed), LVIA 1412/1/17 frame219",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_KLOVAINIAI_MARRIAGE_1899_23",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai Roman Catholic parish marriage register, 1899 act 23 (LVIA 1412/1/16, frame68) — dates as recorded, calendar unconfirmed",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-16/original/0068-164B7D99DAE108AA0689029C16ABA96A.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_RADAVICIENE_NAUJIENOS_1947",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Naujienos 8 July 1947 p2 — Karolina Radavičienė obituary",
+        "1 WWW https://www.spauda.org/naujienos/archive/1947/1947-07-08-NAUJIENOS-i7-8.pdf#page=2"
+      ]
+    },
+    {
       "id": "S_LAA_OZALAS_JOHN_NARA_1950",
       "kind": "SOUR",
       "before": null,
@@ -10065,6 +10281,26 @@
       "add": [
         "1 TITL Times News obituary — Charles Samuels Ozalas",
         "1 WWW https://www.legacy.com/us/obituaries/tnonline/name/charles-ozalas-obituary?id=36262845"
+      ]
+    },
+    {
+      "id": "S_LAA_KLOVAINIAI_DEATH_1881_39",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai parish death register, 1881 act39 (LVIA 1412/1/5, frame12) — dates as recorded, calendar unconfirmed",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0012-C7B9B641CB11FF3F9179B76F25A4D758.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_KLOVAINIAI_DEATH_1887_88",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klovainiai parish death register, 1887 act88 (LVIA 1412/1/5, frame110) — dates as recorded, calendar unconfirmed",
+        "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0110-428CE0930011804F33ACDF5DDBFA8C4F.jpg"
       ]
     },
     {
@@ -10940,6 +11176,14 @@
       "id": "I352503389848",
       "kind": "INDI",
       "before": "bc2f5e841d4e841ece43ae6a0d2365b013a8c512d0be31d7aed7d1f456314b07",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F3022",
+      "kind": "FAM",
+      "before": "c3f2626c8bc2bec331a4bd131d814dee24abde05898a398d2e72fb536879fe7f",
       "drop": [],
       "add": [],
       "retire": true

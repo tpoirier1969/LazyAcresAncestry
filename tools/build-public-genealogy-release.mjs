@@ -24,8 +24,12 @@ const sources=new Set();
 for (const {id,take=[],drop=[],dropGroupDigests=[]} of manifest.people.concat(manifest.families)){
  const m=master.get(id), b=legacy.get(id);
  if(!m) throw Error('Manifest subject absent');
- const dgs=gedcomGroups(m).slice(1);
  const kind=gedcomHeader(m)[2];
+ // Authoring validation removes protected records and reciprocal pointers as
+ // whole groups. Only the unmarked view is eligible for public additions.
+ const record=(kind==='INDI'?authored.unmarked.individuals:authored.unmarked.families).get(id);
+ if(!record) throw Error('Manifest subject absent from unmarked graph');
+ const dgs=gedcomGroups(record.rawLines.join('\n')).slice(1);
  const allowed=kind==='INDI'?/^(NAME|SEX|BIRT|DEAT|BAPM|CHR|BURI|FAMC|FAMS|SOUR)$/:/^(HUSB|WIFE|CHIL|MARR|SOUR)$/;
  const add=[];
  for(const group of dgs){
@@ -44,7 +48,7 @@ for (const {id,take=[],drop=[],dropGroupDigests=[]} of manifest.people.concat(ma
  if (dropGroupDigests.length) {
    if (!b || kind!=='INDI' || new Set(dropGroupDigests).size!==dropGroupDigests.length) throw Error('Invalid exact exclusion');
    const beforeHashes=new Map(await Promise.all(gedcomGroups(b).slice(1).map(async g=>[await gedcomBlockDigest(g),g])));
-   const afterHashes=new Set(await Promise.all(dgs.map(gedcomBlockDigest)));
+   const afterHashes=new Set(await Promise.all(gedcomGroups(m).slice(1).map(gedcomBlockDigest)));
    for(const h of dropGroupDigests){
      const group=beforeHashes.get(h);
      if(!group || !/^1 (?:NAME|RESI|EVEN|SOUR)(?: |$)/.test(group.split('\n')[0]) || afterHashes.has(h)) throw Error('Exact exclusion not proven by canonical master');
@@ -143,6 +147,7 @@ const aliasHistoricalYears=(manifest.historicalAliasEvidence??[]).map(({from,to,
   return [from,to,year];
 });
 const release={schema:retirements.length?2:1,entries,...(aliases.length?{aliases}:{}),...(aliasHistoricalYears.length?{aliasHistoricalYears}:{})};
+if(/(?:[IFN]_LAA_PRIVATE_|_LAA_PRIVATE|_LAA_PROVENANCE|_LAA_RESEARCH_SOURCE)/.test(JSON.stringify(release))) throw Error('Protected namespace or marker in public release');
 const parsed=parseGedcomFamilies(await applyPublicGenealogyRelease(baseline,release));
 if(parsed.warnings.length||validateGedcomFamilyGraph(parsed).length)throw Error('Derived release breaks the graph');
 writeFileSync(output,JSON.stringify(release,null,2)+'\n');

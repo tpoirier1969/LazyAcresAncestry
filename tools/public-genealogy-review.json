@@ -2608,7 +2608,10 @@
         "SEX F",
         "BIRT",
         "FAMS @F_LAA_WAWRZYN_MAGDALENA_1879@",
-        "SOUR @S_LAA_BASIA_2199545@"
+        "SOUR @S_LAA_BASIA_2199545@",
+        "FAMS @F_LAA_MENES_SZWED_1894@",
+        "SOUR @S_LAA_BASIA_7524605@",
+        "SOUR @S_LAA_BASIA_7528223@"
       ]
     },
     {
@@ -2619,7 +2622,10 @@
         "SEX F",
         "BIRT",
         "FAMC @F_LAA_WAWRZYN_MAGDALENA_1879@",
-        "SOUR @S_LAA_BASIA_1847142@"
+        "SOUR @S_LAA_BASIA_1847142@",
+        "FAMS @F_LAA_CUKROWSKI_OWCZARZAK_1902@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7528223@"
       ]
     },
     {
@@ -2854,6 +2860,76 @@
       "take": [
         "BIRT",
         "SOUR @S_LAA_BASIA_5196058@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOZEF_CUKROWSKI_1877",
+      "drop": [],
+      "take": [
+        "NAME Józef /Cukrowski/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_CUKROWSKI_OWCZARZAK_1902@",
+        "SOUR @S_LAA_BASIA_7528223@"
+      ]
+    },
+    {
+      "id": "I_LAA_STEFANIA_CUKROWSKA_1903",
+      "drop": [],
+      "take": [
+        "NAME Stefania /Cukrowska/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_CUKROWSKI_OWCZARZAK_1902@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7518378@"
+      ]
+    },
+    {
+      "id": "I_LAA_WAWRZYN_MENES_1847",
+      "drop": [],
+      "take": [
+        "NAME Wawrzyn /Menes/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_MENES_SZWED_1894@",
+        "SOUR @S_LAA_BASIA_7524605@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIANNA_MENES_1896",
+      "drop": [],
+      "take": [
+        "NAME Marianna /Menes/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_MENES_SZWED_1894@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7514672@"
+      ]
+    },
+    {
+      "id": "I_LAA_STANISLAWA_MENES_1898",
+      "drop": [],
+      "take": [
+        "NAME Stanisława /Menes/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_MENES_SZWED_1894@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7513589@"
+      ]
+    },
+    {
+      "id": "I_LAA_SZCZEPAN_MENES_1900",
+      "drop": [],
+      "take": [
+        "NAME Szczepan /Menes/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_MENES_SZWED_1894@",
+        "DEAT",
+        "SOUR @S_LAA_BASIA_7516167@"
       ]
     }
   ],
@@ -3802,6 +3878,30 @@
         "CHIL @I_LAA_CASIMIRUS_FILARY_1818@",
         "CHIL @I_LAA_NORBERTUS_FILARY_1822@",
         "CHIL @I_LAA_PHILIPPUS_FILARY_1824@"
+      ]
+    },
+    {
+      "id": "F_LAA_CUKROWSKI_OWCZARZAK_1902",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_JOZEF_CUKROWSKI_1877@",
+        "WIFE @I_LAA_AGNIESZKA_OWCZARZAK_1883@",
+        "CHIL @I_LAA_STEFANIA_CUKROWSKA_1903@",
+        "MARR",
+        "SOUR @S_LAA_BASIA_7528223@"
+      ]
+    },
+    {
+      "id": "F_LAA_MENES_SZWED_1894",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_WAWRZYN_MENES_1847@",
+        "WIFE @I_LAA_MAGDALENA_SZWED_1862@",
+        "MARR",
+        "SOUR @S_LAA_BASIA_7524605@",
+        "CHIL @I_LAA_MARIANNA_MENES_1896@",
+        "CHIL @I_LAA_STANISLAWA_MENES_1898@",
+        "CHIL @I_LAA_SZCZEPAN_MENES_1900@"
       ]
     }
   ],
@@ -5402,6 +5502,71 @@
       "id": "I352464244464",
       "sourceId": "S_LAA_BASIA_5196058",
       "url": "https://www.basia.famula.pl/record/NTNfMzM1OV8tXzIxXzVfMjNfX18xODI5Xzk4OTZjNDFjYWEwNGZhMjE3MTRlMTEzYjdhOGM2ZTkxX2thdF9h"
+    },
+    {
+      "id": "I_LAA_JOZEF_CUKROWSKI_1877",
+      "sourceId": "S_LAA_BASIA_7528223",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzE3N181OF8xX19fMTkwMl9kYmEyNjQzYjIxOWRhOTZiMTg5NjY2ODQ3ZmM3YWIwOV91c2NfYg"
+    },
+    {
+      "id": "I_LAA_AGNIESZKA_OWCZARZAK_1883",
+      "sourceId": "S_LAA_BASIA_7528223",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzE3N181OF8xX19fMTkwMl9kYmEyNjQzYjIxOWRhOTZiMTg5NjY2ODQ3ZmM3YWIwOV91c2NfYg"
+    },
+    {
+      "id": "I_LAA_STEFANIA_CUKROWSKA_1903",
+      "sourceId": "S_LAA_BASIA_7518378",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzE3Nl8zMzdfMV9fXzE5MDNfYTkzM2M0YjVmYmI2ZmJhZDBiNjNmNTM1NmM4MjllZDJfdXNjX2E"
+    },
+    {
+      "id": "I_LAA_STEFANIA_CUKROWSKA_1903",
+      "sourceId": "S_LAA_BASIA_7518378",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzE3Nl8zMzdfMV9fXzE5MDNfYTkzM2M0YjVmYmI2ZmJhZDBiNjNmNTM1NmM4MjllZDJfdXNjX2E"
+    },
+    {
+      "id": "I_LAA_WAWRZYN_MENES_1847",
+      "sourceId": "S_LAA_BASIA_7524605",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzYyXzQ4XzFfX18xODk0XzExMWI4ZjNhOGM3MmM3ZGVjZTEzM2YzODg5ZWJmN2MyX3VzY19i"
+    },
+    {
+      "id": "I_LAA_MAGDALENA_SZWED_1862",
+      "sourceId": "S_LAA_BASIA_7524605",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzYyXzQ4XzFfX18xODk0XzExMWI4ZjNhOGM3MmM3ZGVjZTEzM2YzODg5ZWJmN2MyX3VzY19i"
+    },
+    {
+      "id": "I_LAA_MAGDALENA_SZWED_1862",
+      "sourceId": "S_LAA_BASIA_7528223",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8zXzE3N181OF8xX19fMTkwMl9kYmEyNjQzYjIxOWRhOTZiMTg5NjY2ODQ3ZmM3YWIwOV91c2NfYg"
+    },
+    {
+      "id": "I_LAA_MARIANNA_MENES_1896",
+      "sourceId": "S_LAA_BASIA_7514672",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzY3XzE1Nl8xX19fMTg5Nl80YzhiNjE1ODk1NzFiMDRiOWJmY2Y2OTYyYmM1ZWYzN191c2NfYQ"
+    },
+    {
+      "id": "I_LAA_MARIANNA_MENES_1896",
+      "sourceId": "S_LAA_BASIA_7514672",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzY3XzE1Nl8xX19fMTg5Nl80YzhiNjE1ODk1NzFiMDRiOWJmY2Y2OTYyYmM1ZWYzN191c2NfYQ"
+    },
+    {
+      "id": "I_LAA_STANISLAWA_MENES_1898",
+      "sourceId": "S_LAA_BASIA_7513589",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzczXzg2XzFfX18xODk4XzBkNTI5MDdmMzIwMzU5OGFkYjQwMDVjZmI3YTllOTdkX3VzY19h"
+    },
+    {
+      "id": "I_LAA_STANISLAWA_MENES_1898",
+      "sourceId": "S_LAA_BASIA_7513589",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzczXzg2XzFfX18xODk4XzBkNTI5MDdmMzIwMzU5OGFkYjQwMDVjZmI3YTllOTdkX3VzY19h"
+    },
+    {
+      "id": "I_LAA_SZCZEPAN_MENES_1900",
+      "sourceId": "S_LAA_BASIA_7516167",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzE2N18xNTdfMV9fXzE5MDBfYzdkYjA5MzVhMGU5YTU0NmY3MjRiNTFmODg1Y2UyM2ZfdXNjX2E"
+    },
+    {
+      "id": "I_LAA_SZCZEPAN_MENES_1900",
+      "sourceId": "S_LAA_BASIA_7516167",
+      "url": "https://www.basia.famula.pl/record/NTNfMTkwOF8xXzE2N18xNTdfMV9fXzE5MDBfYzdkYjA5MzVhMGU5YTU0NmY3MjRiNTFmODg1Y2UyM2ZfdXNjX2E"
     }
   ],
   "historicalAliasEvidence": [

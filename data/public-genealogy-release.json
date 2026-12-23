@@ -3923,12 +3923,17 @@
       "id": "I352464243831",
       "kind": "INDI",
       "before": "673fd47f0c14c0b86ce869f7b73e4274f2bc16fcbbd80019e7385b3e098ea15d",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
         "1 SOUR @S_LAA_JANOWO_MARYANNA_1883@",
         "1 SOUR @S_LAA_JANOWO_FRANCISKA_1886@",
         "1 SOUR @S_LAA_JANOWO_JOSEFA_1887@",
-        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@"
+        "1 SOUR @S_LAA_JANOWO_ANIELA_1888@",
+        "1 BIRT\n2 DATE 8 MAY 1861\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MAGDALENA_CEBULSKI_1861_32@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MAGDALENA_CEBULSKI_1861_32@",
+        "1 BAPM\n2 DATE 9 MAY 1861\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MAGDALENA_CEBULSKI_1861_32@"
       ]
     },
     {
@@ -5391,7 +5396,8 @@
         "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
         "1 FAMS @F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848@",
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
-        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@"
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@"
       ]
     },
     {
@@ -5400,7 +5406,8 @@
       "before": "2bbc91312316bf22576a8e118e9cbeb088586840c5fd9ba6f5a43a76886a2104",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@"
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@"
       ]
     },
     {
@@ -5433,6 +5440,223 @@
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
         "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
         "1 BAPM\n2 DATE 9 MAY 1852\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@"
+      ]
+    },
+    {
+      "id": "I352464381957",
+      "kind": "INDI",
+      "before": "d90d24b1d9a11cb8fe54dc0ae80eaca77dbc203af398ce7f35cc34f8d567407a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+      ]
+    },
+    {
+      "id": "I352464381958",
+      "kind": "INDI",
+      "before": "fc22463bf9237aac8a0cf8ef9c2da7080621367c6c819de1246e6ff593b8e708",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
+      ]
+    },
+    {
+      "id": "I352464381961",
+      "kind": "INDI",
+      "before": "569bd0616b6d728349c5fe9e5059151f65806590abe7410a5909d3b8a55f0731",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 6 NOV 1866\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 BAPM\n2 DATE 11 NOV 1866\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARTINUS_CEBULSKI_TWIN_1866",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martinus /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 NOV 1866\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 19 NOV 1866\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MARTINUS_CEBULSKI_1866_47@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARTINUS_CEBULSKI_1866_47@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_MARIANNA_1854",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1854\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1859\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_MARIANNA_1858",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1858\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1858\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_MICHALINA_1865",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michalina /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1865\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 10 SEP 1865\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_MICHAEL_1868",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michael /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1868\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1868\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_LAURENTIUS_1871",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurentius /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1871\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_LAURENTIUS_1871@",
+        "1 FAMC @F2374@",
+        "1 SOUR @S_LAA_NIETRZANOWO_LAURENTIUS_1871@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_EVA_1859",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1859\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_EVA_1859@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1859\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_EVA_1859_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_EVA_1859@",
+        "1 SOUR @S_LAA_NIETRZANOWO_EVA_1859_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_JOSEPHUS_1856",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephus /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1856\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_JOSEPHUS_1859_DEATH@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1859\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_JOSEPHUS_1859_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_JOSEPHUS_1859_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_STILLBORN_DAUGHTER_1860",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed stillborn daughter /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1860\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1860\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_STILLBORN_DAUGHTER_1863",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed stillborn daughter /Cebulska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1863\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1863\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_ADAM_1864",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1864\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ADAM_1864@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1864\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ADAM_1864_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1864@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1864_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_CEBULSKI_ADAM_1873",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam /Cebulski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1873\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ADAM_1873@",
+        "1 FAMC @F2374@",
+        "1 DEAT\n2 DATE 1873\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ADAM_1873_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873_DEATH@"
+      ]
+    },
+    {
+      "id": "I352464381960",
+      "kind": "INDI",
+      "before": "634eaa7382a1024292e8e906a439ead0ec8b3b2803bca26e27d35b480ca66bd0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@"
       ]
     },
     {
@@ -7360,7 +7584,53 @@
       "add": [
         "1 MARR\n2 DATE JAN 1853\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
         "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
-        "1 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@"
+        "1 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MAGDALENA_CEBULSKI_1861_32@",
+        "1 CHIL @I_LAA_MARTINUS_CEBULSKI_TWIN_1866@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARTINUS_CEBULSKI_1866_47@",
+        "1 CHIL @I_LAA_CEBULSKI_MARIANNA_1854@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1854_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_MARIANNA_1858@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MARIANNA_1858_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_MICHALINA_1865@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHALINA_1865_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_MICHAEL_1868@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868@",
+        "1 SOUR @S_LAA_NIETRZANOWO_MICHAEL_1868_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_LAURENTIUS_1871@",
+        "1 SOUR @S_LAA_NIETRZANOWO_LAURENTIUS_1871@",
+        "1 CHIL @I_LAA_CEBULSKI_EVA_1859@",
+        "1 SOUR @S_LAA_NIETRZANOWO_EVA_1859@",
+        "1 SOUR @S_LAA_NIETRZANOWO_EVA_1859_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_JOSEPHUS_1856@",
+        "1 SOUR @S_LAA_NIETRZANOWO_JOSEPHUS_1859_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_STILLBORN_DAUGHTER_1860@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_STILLBORN_DAUGHTER_1863@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863@",
+        "1 SOUR @S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_ADAM_1864@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1864@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1864_DEATH@",
+        "1 CHIL @I_LAA_CEBULSKI_ADAM_1873@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ADAM_1873_DEATH@",
+        "1 SOUR @S_LAA_NIETRZANOWO_FRANCISZEK_1869_64@"
+      ]
+    },
+    {
+      "id": "F2146",
+      "kind": "FAM",
+      "before": "3755c90959b269c4903478f1b939ead3a30fcd27727eb0b502292ec3721bb550",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 1828\n2 PLAC Książ Wielkopolski, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@",
+        "1 SOUR @S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10@"
       ]
     },
     {
@@ -9408,6 +9678,16 @@
       ]
     },
     {
+      "id": "S_LAA_NIETRZANOWO_MAGDALENA_CEBULSKI_1861_32",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register 1861 entry32 — Magdalena Cebulski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482813#scan4"
+      ]
+    },
+    {
       "id": "S_LAA_WA_VERNER_HILLMAN_DEATH_1986",
       "kind": "SOUR",
       "before": null,
@@ -10581,6 +10861,16 @@
       ]
     },
     {
+      "id": "S_LAA_NIETRZANOWO_CEBULSKI_TWINS_1866_90_91",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register 1866 entries90 and91 — Martinus and Catharina Cebulski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482818#scan8"
+      ]
+    },
+    {
       "id": "S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72",
       "kind": "SOUR",
       "before": null,
@@ -10588,6 +10878,236 @@
       "add": [
         "1 TITL Nietrzanowo death register 1852 entry 72 — Joannes Lesinski",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482864#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_KSIAZ_CEBULSKI_KRAJEWSKA_1828_10",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poznań Project, Książ Wielkopolski Catholic marriage 1828 entry10 — Adalbertus Cebulski and Marianna Kraiewska",
+        "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MARTINUS_CEBULSKI_1866_47",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register 1866 entry47 — infant Martinus Cebulski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482878#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MARIANNA_1854",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Marianna /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482806#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MARIANNA_1854_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Marianna /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482871#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MARIANNA_1858",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Marianna /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482810#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MARIANNA_1858_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Marianna /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482870#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MICHALINA_1865",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Michalina /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482817#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MICHALINA_1865_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Michalina /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482877#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MICHAEL_1868",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Michael /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482820#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_MICHAEL_1868_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Michael /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482880#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_LAURENTIUS_1871",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Laurentius /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482823#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_EVA_1859",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Eva /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482811#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_EVA_1859_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Eva /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482871#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_JOSEPHUS_1859_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register1859 entry10 — Josephus Cebulski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482871#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Unnamed stillborn daughter /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482812#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1860_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Unnamed stillborn daughter /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482872#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Unnamed stillborn daughter /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482815#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_STILLBORN_DAUGHTER_1863_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Unnamed stillborn daughter /Cebulska/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482875#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ADAM_1864",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Adam /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482816#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ADAM_1864_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Adam /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482876#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ADAM_1873",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register — Adam /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482795#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ADAM_1873_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register — Adam /Cebulski/",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482855#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_FRANCISZEK_1869_64",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register 1869 act64 — Franciszek Cebulski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482821#scan6"
       ]
     },
     {

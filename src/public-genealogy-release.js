@@ -20,9 +20,10 @@ export async function gedcomBlockDigest(block) {
 function validGroup(group) {
   if (typeof group !== 'string' || !group.length || group.length>2000 || privateMarker.test(group)) return false;
   const [first,...rest] = group.split('\n');
-  const entry = /^1 (NAME|SEX|BIRT|DEAT|BAPM|CHR|BURI|FAMC|FAMS|HUSB|WIFE|CHIL|MARR|SOUR|TITL|WWW)(?: (.*))?$/.exec(first);
+  const entry = /^1 (NAME|SEX|BIRT|DEAT|BAPM|CHR|BURI|FAMC|FAMS|HUSB|WIFE|CHIL|MARR|SOUR|TITL|WWW|_PHOTO)(?: (.*))?$/.exec(first);
   if (!entry || /[<>\x00-\x1f\x7f]/.test(first)) return false;
   const [,kind,value] = entry;
+  if (kind === '_PHOTO') return /^@I[A-Za-z0-9_]{0,90}@$/.test(value??'') && !rest.length;
   if (kind === 'WWW') {
     try { const url = new URL(value); if (url.protocol !== 'https:' || url.username || url.password) return false; }
     catch { return false; }
@@ -51,7 +52,7 @@ export async function applyPublicGenealogyRelease(text, release) {
   if (![1,2].includes(release?.schema) || !Array.isArray(release.entries) || !release.entries.length || release.entries.length>MAX_REVIEWED_RECORDS) fail();
   const blocks=gedcomBlocks(text);
   const index=new Map(blocks.map((block,i)=>[gedcomHeader(block)?.[1],i]));
-  const ids=new Set(), appended=[], retired=new Set();
+  const ids=new Set(), appended=[], retired=new Set(), newPhotoLinks=[];
   let reviewedCharacters=0;
   for (const e of release.entries) {
     if (!e || typeof e.id!=='string' || !idPattern.test(e.id) || privateMarker.test(e.id) || ids.has(e.id) ||
@@ -66,6 +67,10 @@ export async function applyPublicGenealogyRelease(text, release) {
     reviewedCharacters+=e.add.reduce((n,value)=>n+value.length,0)+e.drop.reduce((n,value)=>n+value.length,0);
     if (reviewedCharacters>MAX_REVIEWED_CHARACTERS) fail();
     ids.add(e.id);
+    for (const group of e.add) if (group.startsWith('1 _PHOTO ')) {
+      if (e.kind!=='SOUR') fail();
+      newPhotoLinks.push([e.id,group.slice(10,-1)]);
+    }
     const exactDrops=new Set(e.dropGroupDigests??[]);
     if (exactDrops.size && (e.retire===true || e.kind!=='INDI')) fail();
     const i=index.get(e.id);
@@ -118,5 +123,18 @@ export async function applyPublicGenealogyRelease(text, release) {
   reviewedAliasYears(release);
   if (blocks.at(-1)!=='0 TRLR') fail();
   blocks.splice(blocks.length-1,0,...appended);
+  // Only explicitly approved, deceased historical subjects may receive a new
+  // public linked-photo claim. Source must be a true cited record with a URL.
+  if (newPhotoLinks.length) {
+    const final=new Map(blocks.filter(Boolean).map(b=>[gedcomHeader(b)?.[1],b]));
+    for (const [sourceId,subjectId] of newPhotoLinks) {
+      const src=final.get(sourceId), subject=final.get(subjectId);
+      if(!src||!subject||gedcomHeader(src)?.[2]!=='SOUR'||gedcomHeader(subject)?.[2]!=='INDI'||
+        !gedcomGroups(src).some(g=>g.startsWith('1 WWW https://'))||
+        !gedcomGroups(subject).some(g=>g.startsWith('1 DEAT\n')&&g.split('\n').some(l=>/^2 DATE .+$/.test(l)))||
+        !subject.split('\n').some(l=>l.endsWith(' SOUR @'+sourceId+'@'))||
+        privateMarker.test(subjectId)||/^1 (?:_LAA_PRIVATE(?: |$)|RESN (?:privacy|confidential|locked)$)/im.test(subject)) fail();
+    }
+  }
   return blocks.filter(Boolean).join('\n')+'\n';
 }

@@ -3582,9 +3582,34 @@
     },
     {
       "id": "I352478736037",
-      "drop": [],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
       "take": [
-        "SOUR @S_LAA_OZALAS_NARA_1920_42B@"
+        "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "BIRT",
+        "SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "DEAT",
+        "BURI",
+        "OCCU",
+        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
+      ]
+    },
+    {
+      "id": "I352496894286",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "DEAT",
+        "BURI",
+        "NAME",
+        "OCCU",
+        "EVEN",
+        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
       ]
     }
   ],
@@ -4726,6 +4751,15 @@
         "WIFE @I_LAA_ELZBIETA_SAMOLIS_1876@",
         "MARR",
         "SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "F1811",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@",
+        "SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@"
       ]
     }
   ],
@@ -6947,6 +6981,36 @@
       "id": "I_LAA_JOZEF_GRONSKI_1869",
       "sourceId": "S_LAA_KLOVAINIAI_BAPTISM_1904_103",
       "url": "https://www.epaveldas.lt/static/arch-bucket/1412-1-17/original/0219-CD843F93FFF5FD69CD89D0679DC0F614.jpg"
+    },
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_NAKO_PAULINE_CEMETERY_2002",
+      "url": "https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=4687&RecordKeyType=10&ReferenceKey=4687&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+    },
+    {
+      "id": "I352496894286",
+      "sourceId": "S_LAA_NAKO_JOSEPH_CEMETERY_2011",
+      "url": "https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=7464&RecordKeyType=10&ReferenceKey=7464&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+    },
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_NAKO_PAULINE_CEMETERY_2002",
+      "url": "https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=4687&RecordKeyType=10&ReferenceKey=4687&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+    },
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_NAKO_DANDY_1957_HISTORY",
+      "url": "https://goodspeedgratiotcountyhistorical.blog/2023/09/10/we-remember-the-dandy/"
+    },
+    {
+      "id": "I352496894286",
+      "sourceId": "S_LAA_NAKO_JOSEPH_CEMETERY_2011",
+      "url": "https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=7464&RecordKeyType=10&ReferenceKey=7464&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+    },
+    {
+      "id": "I352496894286",
+      "sourceId": "S_LAA_NAKO_DANDY_1957_HISTORY",
+      "url": "https://goodspeedgratiotcountyhistorical.blog/2023/09/10/we-remember-the-dandy/"
     }
   ],
   "historicalAliasEvidence": [
@@ -6961,6 +7025,20 @@
       "year": 1546,
       "sourceId": "S_LAA_JURGENS_ISAAC_PAJOT_1590",
       "from": "I48571038079"
+    }
+  ],
+  "publicPhotoSubjects": [
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_NAKO_DANDY_1957_HISTORY"
+    },
+    {
+      "id": "I352496894286",
+      "sourceId": "S_LAA_NAKO_DANDY_1957_HISTORY"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_OZALAS_MICHAEL_VYTIS_1999"
     }
   ]
 }

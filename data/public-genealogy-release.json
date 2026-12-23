@@ -5308,9 +5308,34 @@
       "id": "I352478736037",
       "kind": "INDI",
       "before": "c6afd2de25e371fb589f5eab444cf5828c28c63cd276706856830d164a9e0ccd",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@"
+        "1 DEAT\n2 DATE 2 Dec 2001\n2 PLAC St. Louis, Gratiot, Michigan, USA\n2 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 BIRT\n2 DATE 8 APR 1915\n2 PLAC Palmerton, Carbon, Pennsylvania, USA\n2 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "1 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "1 BURI\n2 DATE 19 JUN 2002\n2 PLAC Oak Grove Cemetery, St. Louis, Gratiot, Michigan, USA\n2 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "1 SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
+      ]
+    },
+    {
+      "id": "I352496894286",
+      "kind": "INDI",
+      "before": "6e97f6d480d57ba51207821e11f9fa73f342c463344ffe340a79bb31d73f323d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Joseph /Nakonieczny/\n2 GIVN Joseph\n2 SURN Nakonieczny",
+        "1 BIRT\n2 DATE 27 APR 1917\n2 PLAC Hamtramck, Wayne, Michigan, USA\n2 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "1 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "1 DEAT\n2 DATE BEF 25 JUN 2011\n2 PLAC St. Louis, Gratiot, Michigan, USA\n2 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "1 BURI\n2 DATE 25 JUN 2011\n2 PLAC Oak Grove Cemetery, St. Louis, Gratiot, Michigan, USA\n2 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "1 NAME Joseph Marion /Nako/\n2 GIVN Joseph Marion\n2 SURN Nako\n2 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@",
+        "1 SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
       ]
     },
     {
@@ -7187,6 +7212,17 @@
         "1 WIFE @I_LAA_ELZBIETA_SAMOLIS_1876@",
         "1 MARR\n2 DATE 28 FEB 1899\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
         "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@"
+      ]
+    },
+    {
+      "id": "F1811",
+      "kind": "FAM",
+      "before": "e4324c3de9b48814c05924b1a03028361d481a759adf229fa8b6f1c291987584",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@",
+        "1 SOUR @S_LAA_NAKO_PAULINE_CEMETERY_2002@",
+        "1 SOUR @S_LAA_NAKO_JOSEPH_CEMETERY_2011@"
       ]
     },
     {
@@ -10170,7 +10206,8 @@
       "drop": [],
       "add": [
         "1 TITL Vytis, May 1999, pp 10–11 and PDF page 29 — Michael C. Ozalas",
-        "1 WWW https://www.spauda2.org/vytis/archive/1999/1999-nr05-VYTIS.pdf#page=12"
+        "1 WWW https://www.spauda2.org/vytis/archive/1999/1999-nr05-VYTIS.pdf#page=12",
+        "1 _PHOTO @I352478736040@"
       ]
     },
     {
@@ -10301,6 +10338,38 @@
       "add": [
         "1 TITL Klovainiai parish death register, 1887 act88 (LVIA 1412/1/5, frame110) — dates as recorded, calendar unconfirmed",
         "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0110-428CE0930011804F33ACDF5DDBFA8C4F.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_NAKO_PAULINE_CEMETERY_2002",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL City of St. Louis Michigan, Oak Grove Cemetery municipal interment record — Pauline M. Nako",
+        "1 WWW https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=4687&RecordKeyType=10&ReferenceKey=4687&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
+      ]
+    },
+    {
+      "id": "S_LAA_NAKO_DANDY_1957_HISTORY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Goodspeed Gratiot County historical article — Joseph and Pauline Nako, labeled photograph and 1957 advertisement",
+        "1 WWW https://goodspeedgratiotcountyhistorical.blog/2023/09/10/we-remember-the-dandy/",
+        "1 _PHOTO @I352478736037@",
+        "1 _PHOTO @I352496894286@"
+      ]
+    },
+    {
+      "id": "S_LAA_NAKO_JOSEPH_CEMETERY_2011",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL City of St. Louis Michigan, Oak Grove Cemetery municipal interment record — Joseph Marion Nako",
+        "1 WWW https://bsaonline.com/SiteSearch/PropertyDetails?uid=2024&RecordKey=7464&RecordKeyType=10&ReferenceKey=7464&ReferenceType=6&SearchFocus=Cemetery%20Management&SearchCategory=Name&SearchText=Nako&PageIndex=1"
       ]
     },
     {

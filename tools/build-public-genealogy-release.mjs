@@ -103,6 +103,24 @@ for(const id of sources) {
   entries.push({id,kind:'SOUR',before:null,drop:[],add});
 }
 const aliases=[];
+// Photo claims are individually approved, canonical source tags for deceased
+// historical people. No blanket transfer of source photo subjects.
+const reviewedPhotos=new Set();
+for (const {id,sourceId} of manifest.publicPhotoSubjects??[]) {
+  const p=authored.unmarked.individuals.get(id), source=master.get(sourceId);
+  const wanted='1 _PHOTO @'+id+'@', pair=id+'|'+sourceId;
+  if(!p?.death?.date||reviewedPhotos.has(pair)||!/^I[A-Za-z0-9_]{0,90}$/.test(id)||
+      !manifest.publicSourceLinks?.some(r=>r.id===id&&r.sourceId===sourceId)||
+      !source||!gedcomGroups(source).some(g=>tag(g)===wanted)) throw Error('Unverified public photo subject');
+  reviewedPhotos.add(pair);
+  let entry=entries.find(e=>e.id===sourceId&&e.kind==='SOUR');
+  if(!entry){
+    const old=legacy.get(sourceId);if(!old)throw Error('Missing reviewed photo source');
+    if(gedcomGroups(old).some(g=>tag(g)===wanted))continue;
+    entries.push(entry={id:sourceId,kind:'SOUR',before:await gedcomBlockDigest(old),drop:[],add:[]});
+  }
+  if(!entry.add.includes(wanted)&&!gedcomGroups(legacy.get(sourceId)??'').some(g=>tag(g)===wanted))entry.add.push(wanted);
+}
 const retirements=manifest.retire??[];
 if(!Array.isArray(retirements))throw Error('Invalid retirement manifest');
 for(const id of retirements){

@@ -133,7 +133,12 @@ for(const point of [['I350036588906','I350036586640',1697],['I350036588906','I35
 assert(after.families.get('F1813').children.includes('I350036588901'));
 assert(!after.families.get('F777').children.includes('I350036588901'));
 assert(!after.individuals.get('I350037378914').famc.some(p=>p.familyId==='F1028'));
-assert.deepEqual(after.families.get('F39').children,before.families.get('F39').children.filter(id=>id!=='I352467708203'));
+// Ananias retains his established spouse/descendants; two later, isolated imported
+// children born after Sophia's documented 1855 death had no corroborated family
+// connections or media, and were retired following the bounded Perho audit.
+const retiredPerho=['I352467708205','I352467708207'];
+assert.deepEqual(after.families.get('F39').children,before.families.get('F39').children.filter(id=>id!=='I352467708203'&&!retiredPerho.includes(id)));
+for(const id of retiredPerho)assert(!after.individuals.has(id));
 assert(!after.individuals.get('I352467708203').famc.some(f=>f.familyId==='F39'));
 assert.deepEqual(after.individuals.get('I352467708203').fams,before.individuals.get('I352467708203').fams);
 for(const f of after.individuals.get('I352467708203').fams)assert.deepEqual(after.families.get(f),before.families.get(f));

@@ -7877,6 +7877,118 @@
         "EDUC",
         "SOUR @S_LAA_PENN_IR_HALMI_OBITUARY@"
       ]
+    },
+    {
+      "id": "I352063444705",
+      "drop": [
+        "BIRT",
+        "BURI"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_SAVARD_SICARD_1830@",
+        "BURI",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@",
+        "SOUR @S_LAA_SAVARD_JEROME_1855@",
+        "FAMS @F_LAA_FRANCOIS_SAVARD_JULIE_ALARIE@",
+        "FAMS @F_LAA_FRANCOIS_SAVARD_JULIE_JEROME@"
+      ]
+    },
+    {
+      "id": "I352063445018",
+      "drop": [
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_SAVARD_SICARD_1830@",
+        "BURI",
+        "SOUR @S_LAA_MESAIEUX_HENRIETTE_SICARD_1830@"
+      ]
+    },
+    {
+      "id": "I352063444662",
+      "drop": [
+        "FAMC @F207@",
+        "BAPM"
+      ],
+      "take": [
+        "FAMC @F_LAA_FRANCOIS_SAVARD_JULIE_JEROME@",
+        "BAPM",
+        "SOUR @S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884@",
+        "FAMS @F_LAA_LUC_SAVARD_METAIDE_BOUCHER@",
+        "SOUR @S_LAA_MESAIEUX_LUC_SAVARD_1884@"
+      ]
+    },
+    {
+      "id": "I_LAA_JULIE_ALARIE_1805",
+      "drop": [],
+      "take": [
+        "NAME Julie /Alarie/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_FRANCOIS_SAVARD_JULIE_ALARIE@",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@"
+      ]
+    },
+    {
+      "id": "I_LAA_JULIE_JEROME_LAFLEUR_1832",
+      "drop": [],
+      "take": [
+        "NAME Julie /Jérôme dite Lafleur/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_FRANCOIS_SAVARD_JULIE_JEROME@",
+        "BAPM",
+        "SOUR @S_LAA_SAVARD_JEROME_1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_LOUISE_SAVARD_1840",
+      "drop": [],
+      "take": [
+        "NAME Louise /Savard/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_FRANCOIS_SAVARD_JULIE_ALARIE@",
+        "FAMS @F_LAA_ELIE_BELLEMARE_LOUISE_SAVARD@",
+        "DEAT",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@"
+      ]
+    },
+    {
+      "id": "I_LAA_ELIE_BELLEMARE_LOUISE",
+      "drop": [],
+      "take": [
+        "NAME Élie /Bellemare/",
+        "SEX M",
+        "FAMS @F_LAA_ELIE_BELLEMARE_LOUISE_SAVARD@",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@"
+      ]
+    },
+    {
+      "id": "I_LAA_METAIDE_GRATIA_BOUCHER_1867",
+      "drop": [],
+      "take": [
+        "NAME Métaïde Gratia /Boucher/",
+        "SEX F",
+        "BIRT",
+        "FAMS @F_LAA_LUC_SAVARD_METAIDE_BOUCHER@",
+        "BAPM",
+        "SOUR @S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884@",
+        "SOUR @S_LAA_MESAIEUX_LUC_SAVARD_1884@"
+      ]
+    },
+    {
+      "id": "I352256222307",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_SOPHIA_KIRVESMAKI_DEATH_1855@"
+      ]
     }
   ],
   "families": [
@@ -8156,7 +8268,12 @@
     {
       "id": "F39",
       "drop": [
-        "CHIL @I352467708203@"
+        "CHIL @I352467708203@",
+        "CHIL @I352467708207@",
+        "CHIL @I352467708205@"
+      ],
+      "take": [
+        "SOUR @S_LAA_PERHO_SOPHIA_KIRVESMAKI_DEATH_1855@"
       ]
     },
     {
@@ -10292,6 +10409,58 @@
         "MARR",
         "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
       ]
+    },
+    {
+      "id": "F207",
+      "drop": [
+        "MARR",
+        "CHIL @I352063444662@"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_SAVARD_SICARD_1830@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANCOIS_SAVARD_JULIE_ALARIE",
+      "drop": [],
+      "take": [
+        "HUSB @I352063444705@",
+        "WIFE @I_LAA_JULIE_ALARIE_1805@",
+        "CHIL @I_LAA_LOUISE_SAVARD_1840@",
+        "MARR",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANCOIS_SAVARD_JULIE_JEROME",
+      "drop": [],
+      "take": [
+        "HUSB @I352063444705@",
+        "WIFE @I_LAA_JULIE_JEROME_LAFLEUR_1832@",
+        "CHIL @I352063444662@",
+        "MARR",
+        "SOUR @S_LAA_SAVARD_JEROME_1855@"
+      ]
+    },
+    {
+      "id": "F_LAA_ELIE_BELLEMARE_LOUISE_SAVARD",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_ELIE_BELLEMARE_LOUISE@",
+        "WIFE @I_LAA_LOUISE_SAVARD_1840@",
+        "SOUR @S_LAA_SAVARD_ALARIE_1835@"
+      ]
+    },
+    {
+      "id": "F_LAA_LUC_SAVARD_METAIDE_BOUCHER",
+      "drop": [],
+      "take": [
+        "HUSB @I352063444662@",
+        "WIFE @I_LAA_METAIDE_GRATIA_BOUCHER_1867@",
+        "MARR",
+        "SOUR @S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884@"
+      ]
     }
   ],
   "retire": [
@@ -10416,7 +10585,9 @@
     "I352063444628",
     "I352464445857",
     "I350101094755",
-    "F2843"
+    "F2843",
+    "I352467708207",
+    "I352467708205"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -16831,6 +17002,96 @@
       "id": "I352496894409",
       "sourceId": "S_LAA_PENN_IR_HALMI_OBITUARY",
       "url": "https://thepenngazette.com/obituaries-156/"
+    },
+    {
+      "id": "I352063444705",
+      "sourceId": "S_LAA_SAVARD_SICARD_1830",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2153766&pid=2153765"
+    },
+    {
+      "id": "I352063444705",
+      "sourceId": "S_LAA_SAVARD_SICARD_1830",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2153766&pid=2153765"
+    },
+    {
+      "id": "I352063445018",
+      "sourceId": "S_LAA_SAVARD_SICARD_1830",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2153766&pid=2153765"
+    },
+    {
+      "id": "I352063445018",
+      "sourceId": "S_LAA_SAVARD_SICARD_1830",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2153766&pid=2153765"
+    },
+    {
+      "id": "I352063445018",
+      "sourceId": "S_LAA_MESAIEUX_HENRIETTE_SICARD_1830",
+      "url": "https://www.mesaieux.com/genealogy/henriette_sicard"
+    },
+    {
+      "id": "I352063444705",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I352063444705",
+      "sourceId": "S_LAA_SAVARD_JEROME_1855",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Savard_Francois&pid=2153765"
+    },
+    {
+      "id": "I352063444662",
+      "sourceId": "S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Savard_Luc&pid=518943"
+    },
+    {
+      "id": "I_LAA_JULIE_ALARIE_1805",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I_LAA_JULIE_ALARIE_1805",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I_LAA_JULIE_JEROME_LAFLEUR_1832",
+      "sourceId": "S_LAA_SAVARD_JEROME_1855",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Savard_Francois&pid=2153765"
+    },
+    {
+      "id": "I_LAA_LOUISE_SAVARD_1840",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I_LAA_LOUISE_SAVARD_1840",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I_LAA_ELIE_BELLEMARE_LOUISE",
+      "sourceId": "S_LAA_SAVARD_ALARIE_1835",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2279645&pid=2153765"
+    },
+    {
+      "id": "I_LAA_METAIDE_GRATIA_BOUCHER_1867",
+      "sourceId": "S_LAA_SAVARD_LUC_BAPM_MARR_1858_1884",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Savard_Luc&pid=518943"
+    },
+    {
+      "id": "I_LAA_METAIDE_GRATIA_BOUCHER_1867",
+      "sourceId": "S_LAA_MESAIEUX_LUC_SAVARD_1884",
+      "url": "https://www.mesaieux.com/genealogy/jean-luc_savard"
+    },
+    {
+      "id": "I352063444662",
+      "sourceId": "S_LAA_MESAIEUX_LUC_SAVARD_1884",
+      "url": "https://www.mesaieux.com/genealogy/jean-luc_savard"
+    },
+    {
+      "id": "I352256222307",
+      "sourceId": "S_LAA_PERHO_SOPHIA_KIRVESMAKI_DEATH_1855",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/171.htm"
     }
   ],
   "historicalAliasEvidence": [

@@ -3,7 +3,7 @@
 import { createHash } from 'node:crypto';
 import { parseGedcomFamilies, savedRecordsForIndividual, validateGedcomFamilyGraph } from '../src/gedcom-family-parser.js';
 
-import { mergePrivateFamily, reviewedAnchorPersonId } from '../src/private-family.js';
+import { mergePrivateFamily, normalizePrivateMilitaryRole, normalizeVerifiedPrivateVitals, reviewedAnchorPersonId } from '../src/private-family.js';
 import { buildHistoricalFamily, isHistoricalCitationDetail, markHistoricalResearchAncestry } from '../src/historical-family.js';
 import { attachHistoricalDistinctions } from '../src/historical-distinction.js';
 import { settleAcrossAtlantic } from '../src/europe-americas.js';
@@ -13,6 +13,7 @@ const protectedFamily = /^F_LAA_PRIVATE_[A-Z0-9_]+$/;
 const fail = message => { throw new Error('GEDCOM authoring input: ' + message); };
 const marker = '1 _LAA_PRIVATE Y';
 const provenance = '1 _LAA_PROVENANCE ';
+const verifiedDeceasedTag = '1 _LAA_PRIVATE_VERIFIED_DECEASED ';
 const familyProvenance = '1 _LAA_PRIVATE_PROVENANCE ';
 const researchSource = '1 _LAA_RESEARCH_SOURCE ';
 const familyChildMark = '2 _LAA_PRIVATE Y';
@@ -59,7 +60,31 @@ export function extractGedcomAuthoringViews(text) {
         const p = parsed.individuals.get(id);
         if (!p?.name) fail('protected person has no name');
         const source = once(lines, provenance);
-        approved.people.push({ id, name: p.name, sex: p.sex, ...(source ? { source } : {}) });
+        const reviewedDeceased = once(lines, verifiedDeceasedTag);
+        let vitals = {};
+        if (reviewedDeceased !== undefined) {
+          if (reviewedDeceased !== 'Y' || !source?.trim()) fail('private deceased review lacks provenance');
+          const groups = lines.join('\n').split(/\n(?=1 )/);
+          for (const key of ['BIRT','DEAT']) {
+            const events = groups.filter(group=>new RegExp('^1 '+key+'(?: |\n|$)').test(group));
+            if (events.length > 1 || events.some(group=>
+              ['DATE','PLAC'].some(tag=>group.split('\n').filter(line=>line.startsWith('2 '+tag+' ')).length>1)))
+              fail('ambiguous verified private vital events');
+          }
+          const event = value => ({date:value?.date, ...(value?.place ? {place:value.place} : {})});
+          const roles = new Set();
+          for (const line of lines) {
+            const raw = /^1 MILI (.+)$/.exec(line)?.[1];
+            if (!raw) continue;
+            try { roles.add(normalizePrivateMilitaryRole(raw)); } catch { /* Never export raw service text. */ }
+          }
+          try {
+            vitals = normalizeVerifiedPrivateVitals({verifiedDeceased:true, death:event(p.death),
+              ...(p.birth?.date ? {birth:event(p.birth)} : {}),
+              ...(roles.size===1 ? {militaryRole:[...roles][0]} : {})});
+          } catch { fail('invalid verified private vital events'); }
+        }
+        approved.people.push({ id, name: p.name, sex: p.sex, ...vitals, ...(source ? { source } : {}) });
         continue;
       }
       for (const l of lines.filter(l => l.startsWith(aliasTag))) {
@@ -184,7 +209,8 @@ export function projectApprovedFamilyPayload(views, reviewedIds, approvedAnchorI
   }
   const permitted = new Set(approvedAnchorIds);
   const anchors = new Set();
-  const people = views.approved.people.map(({ id, name, sex }) => ({ id, name, sex }));
+  const people = views.approved.people.map(({ id, name, sex, verifiedDeceased, birth, death, militaryRole }) => ({ id, name, sex,
+    ...(verifiedDeceased ? normalizeVerifiedPrivateVitals({verifiedDeceased, ...(birth ? {birth} : {}), death, ...(militaryRole ? {militaryRole} : {})}) : {}) }));
   const families = views.approved.families.map(({ id, children, husb, wife, addPrivateMother }) => {
     if (addPrivateMother) return {id,wife,children,addPrivateMother};
     const entry = { id, children: children.map(({ id, pedigree }) => ({ id, pedigree })),

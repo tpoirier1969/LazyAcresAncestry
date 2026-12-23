@@ -472,6 +472,9 @@
         "1 BIRT\n2 DATE ABT 1661\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_HEBERT_GAUDET_PORT_ROYAL_1671@",
         "1 DEAT\n2 DATE 17 Feb 1713\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_HEBERT_FRANCOISE_1713@",
         "1 BURI\n2 DATE 17 FEB 1713\n2 PLAC St-Jean-Baptiste, Port-Royal, Acadie\n2 SOUR @S_LAA_HEBERT_FRANCOISE_1713@",
+        "1 FAMS @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
         "1 NAME Françoise /Comeau/\n2 GIVN Françoise\n2 SURN Comeau",
         "1 SOUR @S_LAA_PRIOR_PUBLIC_CITATION_I48571011643@"
       ]
@@ -1535,7 +1538,9 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_TRAHAN_BENOIT_1693@",
-        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
+        "1 SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@",
+        "1 SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@"
       ]
     },
     {
@@ -10025,6 +10030,229 @@
       "add": []
     },
     {
+      "id": "I48570996936",
+      "kind": "INDI",
+      "before": "b0e5e9f4dff14023864528e2cdb3cdc8220b36cd5e2b278c49e237881d0e39db",
+      "drop": [
+        "1 FAMC @F2219@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2220@",
+        "1 SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "1 DEAT\n2 DATE BEF 20 NOV 1730\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMS @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@"
+      ]
+    },
+    {
+      "id": "I48570996035",
+      "kind": "INDI",
+      "before": "9ab5388ed3a3886a992c8efa64c86f20a5e2d7f0fb7860179a9e3b7583d94cfc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@"
+      ]
+    },
+    {
+      "id": "I_LAA_ETIENNE_COMEAU_1680",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /Comeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1680\n2 PLAC Port Royal, Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "1 FAMS @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 DEAT\n2 DATE BET 3 JAN 1758 AND 21 JUN 1758\n2 PLAC Medfield, Massachusetts\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1656",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Comeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1656\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMS @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "1 DEAT\n2 DATE 1720\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELIQUE_COMEAU_1707",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Comeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1707\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_CHARLES_COMEAU_1709",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Comeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1709\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_COMEAU_1713",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Comeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1713\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 DEAT\n2 DATE BEF 1758\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1715",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Comeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1715\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 DEAT\n2 DATE BEF 1765\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_COMEAU_1718",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Comeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1718\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXIS_COMEAU_1720",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Comeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1720\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 DEAT\n2 DATE BEF 1768\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_HELENE_COMEAU_1722",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène Mélanie /Comeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1722\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "1 DEAT\n2 DATE BEF 1767\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I352496894402",
+      "kind": "INDI",
+      "before": "b35affc03e473909145dbd0a79f2f9162ff68b3a2d9a87436b94117c6cf63f5e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "1 FAMS @F_LAA_GEORGE_HALMI_JEAN_SIDDLOW@"
+      ]
+    },
+    {
+      "id": "I352496894397",
+      "kind": "INDI",
+      "before": "c142de092676773e6e9f6a994df2674b291729ea15e52d1b1263d924a5d319dc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I352496894399",
+      "kind": "INDI",
+      "before": "0729e550274a308b4d8ace3f70963e7e7d481a4a072ebad079b1e46cf95cfb60",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_L_SIDDLOW_HALMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean L. /Siddlow/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 20 FEB 2023\n2 SOUR @S_LAA_CARBON_JEAN_HALMI_PROBATE_2023@",
+        "1 FAMS @F_LAA_GEORGE_HALMI_JEAN_SIDDLOW@",
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "1 SOUR @S_LAA_CARBON_JEAN_HALMI_PROBATE_2023@"
+      ]
+    },
+    {
+      "id": "I352496894404",
+      "kind": "INDI",
+      "before": "ae1084b8988744fb61125192423da5ca7f4a283684eea7f71c2d3d94cc1beb36",
+      "drop": [
+        "1 NAME Mary /Halmi Sitos/"
+      ],
+      "add": [
+        "1 NAME Mary /Halmi Sipos/\n2 GIVN Mary\n2 SURN Halmi Sipos\n2 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "1 NAME Mary /Sipos/\n2 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I352496894408",
+      "kind": "INDI",
+      "before": "2e6b37e635b124815a4423d960bb6face068857a56a4b9d80283e5c44ad92f66",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NARA_HALMI_LEWIS_WWII@"
+      ]
+    },
+    {
+      "id": "I352496894409",
+      "kind": "INDI",
+      "before": "9c48e8424da4b3d48d2d6dab846826ec1abb72d39d6588529cc2889f7b5b98ed",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_PENN_IR_HALMI_OBITUARY@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -10686,6 +10914,7 @@
       "kind": "FAM",
       "before": "e0dd8da7bdcd42a0cb28953ae69dff919f4ad030538fc689df6546b4c71cde5e",
       "drop": [
+        "1 CHIL @I48570996936@",
         "1 CHIL @I48570996942@"
       ],
       "add": []
@@ -13316,6 +13545,71 @@
       ]
     },
     {
+      "id": "F2220",
+      "kind": "FAM",
+      "before": "95d13d0192f1d4f98882cdf357de3a8802ad0fb255604a2cd95eaa7b56d18146",
+      "drop": [],
+      "add": [
+        "1 CHIL @I48570996936@",
+        "1 SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_COMEAU_1656@",
+        "1 WIFE @I48570997602@",
+        "1 CHIL @I_LAA_ETIENNE_COMEAU_1680@",
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ETIENNE_COMEAU_1680@",
+        "1 WIFE @I48570996936@",
+        "1 MARR\n2 DATE ABT 1705\n2 PLAC Acadie\n2 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "1 CHIL @I_LAA_ANGELIQUE_COMEAU_1707@",
+        "1 CHIL @I_LAA_CHARLES_COMEAU_1709@",
+        "1 CHIL @I_LAA_MARIE_COMEAU_1713@",
+        "1 CHIL @I_LAA_JEAN_COMEAU_1715@",
+        "1 CHIL @I_LAA_ANNE_COMEAU_1718@",
+        "1 CHIL @I_LAA_ALEXIS_COMEAU_1720@",
+        "1 CHIL @I_LAA_HELENE_COMEAU_1722@"
+      ]
+    },
+    {
+      "id": "F1825",
+      "kind": "FAM",
+      "before": "35f9801434e35791322161a3c8ac4d6d6638209a674d89120484cd0090452196",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "F_LAA_GEORGE_HALMI_JEAN_SIDDLOW",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352496894402@",
+        "1 WIFE @I_LAA_JEAN_L_SIDDLOW_HALMI@",
+        "1 MARR\n2 DATE JUN 1951\n2 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "1 SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -13721,6 +14015,26 @@
       "add": [
         "1 TITL Burial of Françoise Hébert, wife of Jean Comeau, 17 February 1713",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1499"
+      ]
+    },
+    {
+      "id": "S_LAA_COMEAU_ACADIA_1686",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Acadian census, published transcription",
+        "1 WWW https://www.acadian-home.org/census1686.html"
+      ]
+    },
+    {
+      "id": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes, 1999 pp372,387,1306; cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
       ]
     },
     {
@@ -14226,6 +14540,16 @@
       "drop": [],
       "add": [
         "1 TITL Les Mines, Acadie: original 1693 census, household of Guillaume Trahan and Jacqueline Benoist (LAC C-2572, image 90)",
+        "1 WWW https://data2.archives.ca/e/e081/e002014403.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_BENOIT_CENSUS_1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Library and Archives Canada, Les Mines 1693 census, image 90, C-2572",
         "1 WWW https://data2.archives.ca/e/e081/e002014403.jpg"
       ]
     },
@@ -19001,6 +19325,46 @@
       "add": [
         "1 TITL Archivio di Stato di Udine, Friuli in Prin, Domenico Bucco 1882",
         "1 WWW https://friulinprin.cultura.gov.it/act/201510"
+      ]
+    },
+    {
+      "id": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL George Halmi 1997 Pennsylvania obituary, archived transcript",
+        "1 WWW https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+      ]
+    },
+    {
+      "id": "S_LAA_CARBON_JEAN_HALMI_PROBATE_2023",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Carbon County Law Journal, February 2023 probate notice",
+        "1 WWW https://www.palegalads.org/journals/pdf/669_CCLJ_CB_24_59.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_NARA_HALMI_LEWIS_WWII",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NARA WWII Army and Army Air Forces honor list, Pennsylvania, Carbon County, 1946 p37; checked transcription",
+        "1 WWW https://genealogytrails.com/penn/carbon/military/WWII_casualties.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PENN_IR_HALMI_OBITUARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Pennsylvania alumni obituary, Irene Halmi",
+        "1 WWW https://thepenngazette.com/obituaries-156/"
       ]
     },
     {

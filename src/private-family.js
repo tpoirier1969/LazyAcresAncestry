@@ -18,6 +18,47 @@ const pedigrees = new Set([null, 'birth', 'adopted', 'step', 'foster', 'guardian
 const isObject = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const fail = () => { throw Error('Private family data was not applied'); };
 
+// Explicitly reviewed, exact GEDCOM event dates only. Do not infer death
+// from age, a bare DEAT tag, or the presence of legacy free-form fields.
+const vitalMonths = 'JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC'.split(' ');
+function exactVitalEvent(value) {
+  if (!isObject(value) || Object.keys(value).some(key => !['date','place'].includes(key)) ||
+      typeof value.date !== 'string') fail();
+  const parts = /^(0?[1-9]|[12][0-9]|3[01]) (JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC) ([1-9][0-9]{3})$/
+    .exec(value.date.trim().toUpperCase());
+  if (!parts) fail();
+  const [, day, month, year] = parts;
+  const time = Date.UTC(+year, vitalMonths.indexOf(month), +day);
+  if (new Date(time).getUTCDate() !== +day || time > Date.now()) fail();
+  const result = {date: Number(day) + ' ' + month + ' ' + year};
+  if (Object.hasOwn(value, 'place')) {
+    if (typeof value.place !== 'string') fail();
+    const place = value.place.trim().normalize('NFC');
+    if (!/^[\p{L}\p{N}][\p{L}\p{M}\p{N} .,'’()–-]{0,149}$/u.test(place)) fail();
+    result.place = place;
+  }
+  return {result,time};
+}
+
+// Only the branch and documented veteran status are shared, not free-form
+// service prose (which can contain names, units, or source details).
+export function normalizePrivateMilitaryRole(value) {
+  if (typeof value !== 'string' || value.length > 60) fail();
+  const branch = /^(?:U\.?S\.?|United States) (army|navy|air force|marine corps|coast guard|space force) veteran$/i
+    .exec(value.trim())?.[1].toLowerCase();
+  if (!branch) fail();
+  return 'U.S. ' + branch.replace(/\b[a-z]/g, first=>first.toUpperCase()) + ' veteran';
+}
+
+export function normalizeVerifiedPrivateVitals(person) {
+  if (person?.verifiedDeceased !== true) fail();
+  const death = exactVitalEvent(person.death);
+  const birth = Object.hasOwn(person, 'birth') ? exactVitalEvent(person.birth) : null;
+  if (birth && birth.time > death.time) fail();
+  return {verifiedDeceased:true, ...(birth ? {birth:birth.result} : {}), death:death.result,
+    ...(Object.hasOwn(person, 'militaryRole') ? {militaryRole:normalizePrivateMilitaryRole(person.militaryRole)} : {})};
+}
+
 export function readArchiveSession(host = globalThis) {
   try {
     const s = JSON.parse(host.localStorage.getItem(ARCHIVE_SESSION_KEY) ||
@@ -129,10 +170,12 @@ export function mergePrivateFamily(base, payload, { allowReviewedAnchors = false
         retiredIds.has(person.id) ||
         people.has(person.id) || typeof person.name !== 'string' ||
         !person.name.trim() || person.name.length > 150) fail();
+    const vital = Object.hasOwn(person, 'verifiedDeceased') ? normalizeVerifiedPrivateVitals(person) : null;
     const p = {
       id: person.id, name: person.name.trim(), sex: ['M', 'F', 'U'].includes(person.sex) ? person.sex : 'U',
-      living: true, privateRelative: true, role: 'relative', branch: 'center', generationHint: 0,
-      birth: {}, death: {}, photo: null,
+      living: !vital, privateRelative: true, role: 'relative', branch: 'center', generationHint: 0,
+      birth: vital?.birth ?? {}, death: vital?.death ?? {}, photo: null,
+      ...(vital?.militaryRole ? {militaryRole:vital.militaryRole} : {}),
     };
     if (legacyAnchor) reviewedAnchors.add(p.id);
     people.set(p.id, p);

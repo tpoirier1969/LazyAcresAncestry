@@ -234,7 +234,10 @@
         "SEX",
         "BIRT",
         "DEAT",
-        "BURI"
+        "BURI",
+        "FAMS @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
       ]
     },
     {
@@ -902,8 +905,11 @@
       "id": "I350045118361",
       "take": [
         "FAMS @F_LAA_TRAHAN_BENOIT_1693@",
-        "SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@"
-      ]
+        "SOUR @S_LAA_TRAHAN_BENOIT_CENSUS_1693@",
+        "SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_GUILLAUME_TRAHAN_BENOIT_1667"
@@ -7679,6 +7685,198 @@
         "FAMS @F2843@"
       ],
       "take": []
+    },
+    {
+      "id": "I48570996936",
+      "drop": [
+        "FAMC @F2219@",
+        "DEAT"
+      ],
+      "take": [
+        "FAMC @F2220@",
+        "SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "DEAT",
+        "FAMS @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@"
+      ]
+    },
+    {
+      "id": "I48570996035",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@"
+      ]
+    },
+    {
+      "id": "I_LAA_ETIENNE_COMEAU_1680",
+      "drop": [],
+      "take": [
+        "NAME Étienne /Comeau/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "FAMS @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1656",
+      "drop": [],
+      "take": [
+        "NAME Jean /Comeau/",
+        "SEX M",
+        "BIRT",
+        "FAMS @F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELIQUE_COMEAU_1707",
+      "drop": [],
+      "take": [
+        "NAME Angélique /Comeau/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_CHARLES_COMEAU_1709",
+      "drop": [],
+      "take": [
+        "NAME Charles /Comeau/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_COMEAU_1713",
+      "drop": [],
+      "take": [
+        "NAME Marie /Comeau/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1715",
+      "drop": [],
+      "take": [
+        "NAME Jean /Comeau/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_COMEAU_1718",
+      "drop": [],
+      "take": [
+        "NAME Anne /Comeau/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXIS_COMEAU_1720",
+      "drop": [],
+      "take": [
+        "NAME Alexis /Comeau/",
+        "SEX M",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I_LAA_HELENE_COMEAU_1722",
+      "drop": [],
+      "take": [
+        "NAME Hélène Mélanie /Comeau/",
+        "SEX F",
+        "BIRT",
+        "FAMC @F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST@",
+        "DEAT",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "I352496894402",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "MILI",
+        "OCCU",
+        "FAMS @F_LAA_GEORGE_HALMI_JEAN_SIDDLOW@"
+      ]
+    },
+    {
+      "id": "I352496894397",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I352496894399",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_L_SIDDLOW_HALMI",
+      "drop": [],
+      "take": [
+        "NAME Jean L. /Siddlow/",
+        "SEX F",
+        "DEAT",
+        "FAMS @F_LAA_GEORGE_HALMI_JEAN_SIDDLOW@",
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@",
+        "SOUR @S_LAA_CARBON_JEAN_HALMI_PROBATE_2023@"
+      ]
+    },
+    {
+      "id": "I352496894404",
+      "drop": [
+        "NAME"
+      ],
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "I352496894408",
+      "drop": [],
+      "take": [
+        "MILI",
+        "SOUR @S_LAA_NARA_HALMI_LEWIS_WWII@"
+      ]
+    },
+    {
+      "id": "I352496894409",
+      "drop": [],
+      "take": [
+        "MILI",
+        "OCCU",
+        "EDUC",
+        "SOUR @S_LAA_PENN_IR_HALMI_OBITUARY@"
+      ]
     }
   ],
   "families": [
@@ -8079,8 +8277,10 @@
     {
       "id": "F2219",
       "drop": [
-        "CHIL @I48570996942@"
-      ]
+        "CHIL @I48570996942@",
+        "CHIL @I48570996936@"
+      ],
+      "take": []
     },
     {
       "id": "F_LAA_TRAHAN_BENOIT_1693"
@@ -10036,6 +10236,61 @@
       "take": [
         "SOUR @S_LAA_ASUD_GUGLIELMO_BUCCO_1876@",
         "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1882@"
+      ]
+    },
+    {
+      "id": "F2220",
+      "drop": [],
+      "take": [
+        "CHIL @I48570996936@",
+        "SOUR @S_LAA_FOREST_BENOIT_CENSUS_1693@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_COMEAU_FRANCOISE_HEBERT",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_JEAN_COMEAU_1656@",
+        "WIFE @I48570997602@",
+        "CHIL @I_LAA_ETIENNE_COMEAU_1680@",
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@"
+      ]
+    },
+    {
+      "id": "F_LAA_ETIENNE_COMEAU_MARGUERITE_FOREST",
+      "drop": [],
+      "take": [
+        "HUSB @I_LAA_ETIENNE_COMEAU_1680@",
+        "WIFE @I48570996936@",
+        "MARR",
+        "SOUR @S_LAA_WHITE_COMEAU_FOREST_1999@",
+        "CHIL @I_LAA_ANGELIQUE_COMEAU_1707@",
+        "CHIL @I_LAA_CHARLES_COMEAU_1709@",
+        "CHIL @I_LAA_MARIE_COMEAU_1713@",
+        "CHIL @I_LAA_JEAN_COMEAU_1715@",
+        "CHIL @I_LAA_ANNE_COMEAU_1718@",
+        "CHIL @I_LAA_ALEXIS_COMEAU_1720@",
+        "CHIL @I_LAA_HELENE_COMEAU_1722@"
+      ]
+    },
+    {
+      "id": "F1825",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
+      ]
+    },
+    {
+      "id": "F_LAA_GEORGE_HALMI_JEAN_SIDDLOW",
+      "drop": [],
+      "take": [
+        "HUSB @I352496894402@",
+        "WIFE @I_LAA_JEAN_L_SIDDLOW_HALMI@",
+        "MARR",
+        "SOUR @S_LAA_HALMI_GEORGE_OBIT_1997@"
       ]
     }
   ],
@@ -16416,6 +16671,166 @@
       "id": "I_LAA_ANNA_DE_PAOLI_BUCCO",
       "sourceId": "S_LAA_ASUD_DOMENICO_BUCCO_1880",
       "url": "https://friulinprin.cultura.gov.it/act/199886"
+    },
+    {
+      "id": "I48570996936",
+      "sourceId": "S_LAA_FOREST_BENOIT_CENSUS_1693",
+      "url": "https://data2.archives.ca/e/e081/e002014403.jpg"
+    },
+    {
+      "id": "I48570996936",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I48570996936",
+      "sourceId": "S_LAA_COMEAU_ACADIA_1686",
+      "url": "https://www.acadian-home.org/census1686.html"
+    },
+    {
+      "id": "I48570996035",
+      "sourceId": "S_LAA_COMEAU_ACADIA_1686",
+      "url": "https://www.acadian-home.org/census1686.html"
+    },
+    {
+      "id": "I350045118361",
+      "sourceId": "S_LAA_FOREST_BENOIT_CENSUS_1693",
+      "url": "https://data2.archives.ca/e/e081/e002014403.jpg"
+    },
+    {
+      "id": "I350045118361",
+      "sourceId": "S_LAA_COMEAU_ACADIA_1686",
+      "url": "https://www.acadian-home.org/census1686.html"
+    },
+    {
+      "id": "I48570996936",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ETIENNE_COMEAU_1680",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ETIENNE_COMEAU_1680",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1656",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1656",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I48570997602",
+      "sourceId": "S_LAA_COMEAU_ACADIA_1686",
+      "url": "https://www.acadian-home.org/census1686.html"
+    },
+    {
+      "id": "I48570997602",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ANGELIQUE_COMEAU_1707",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_CHARLES_COMEAU_1709",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_MARIE_COMEAU_1713",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_MARIE_COMEAU_1713",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1715",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_JEAN_COMEAU_1715",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ANNE_COMEAU_1718",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ALEXIS_COMEAU_1720",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_ALEXIS_COMEAU_1720",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_HELENE_COMEAU_1722",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I_LAA_HELENE_COMEAU_1722",
+      "sourceId": "S_LAA_WHITE_COMEAU_FOREST_1999",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+    },
+    {
+      "id": "I352496894402",
+      "sourceId": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "url": "https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+    },
+    {
+      "id": "I352496894397",
+      "sourceId": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "url": "https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+    },
+    {
+      "id": "I352496894399",
+      "sourceId": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "url": "https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+    },
+    {
+      "id": "I_LAA_JEAN_L_SIDDLOW_HALMI",
+      "sourceId": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "url": "https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+    },
+    {
+      "id": "I_LAA_JEAN_L_SIDDLOW_HALMI",
+      "sourceId": "S_LAA_CARBON_JEAN_HALMI_PROBATE_2023",
+      "url": "https://www.palegalads.org/journals/pdf/669_CCLJ_CB_24_59.pdf#page=1"
+    },
+    {
+      "id": "I352496894404",
+      "sourceId": "S_LAA_HALMI_GEORGE_OBIT_1997",
+      "url": "https://www.genlookups.com/pa/webbbs_config.pl/noframes/read/2498"
+    },
+    {
+      "id": "I352496894408",
+      "sourceId": "S_LAA_NARA_HALMI_LEWIS_WWII",
+      "url": "https://genealogytrails.com/penn/carbon/military/WWII_casualties.htm"
+    },
+    {
+      "id": "I352496894409",
+      "sourceId": "S_LAA_PENN_IR_HALMI_OBITUARY",
+      "url": "https://thepenngazette.com/obituaries-156/"
     }
   ],
   "historicalAliasEvidence": [

@@ -4104,19 +4104,28 @@
         "1 SOUR @S_LAA_BASIA_5210006@",
         "1 SOUR @S_LAA_BASIA_1682587@",
         "1 SOUR @S_LAA_BASIA_3265583@",
-        "1 SOUR @S_LAA_BASIA_3361617@"
+        "1 SOUR @S_LAA_BASIA_3361617@",
+        "1 SOUR @S_LAA_LUCAS_MAGDALENA_1847_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIANNA_OWCZARZAK_1848_ORIGINAL@"
       ]
     },
     {
       "id": "I352464243920",
       "kind": "INDI",
       "before": "6bc3679ff0f1814f06a179e90cd6905e10935c19e4519b15999d858e36f09132",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
         "1 SOUR @S_LAA_BASIA_5191963@",
         "1 SOUR @S_LAA_BASIA_5210006@",
         "1 SOUR @S_LAA_BASIA_3269196@",
-        "1 SOUR @S_LAA_BASIA_1682587@"
+        "1 SOUR @S_LAA_BASIA_1682587@",
+        "1 BIRT\n2 DATE 27 MAY 1826\n2 PLAC Bieganowo, Krerowo parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
+        "1 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
+        "1 BAPM\n2 DATE 28 MAY 1826\n2 PLAC Krerowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
+        "1 SOUR @S_LAA_LUCAS_MAGDALENA_1847_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIANNA_OWCZARZAK_1848_ORIGINAL@"
       ]
     },
     {
@@ -4133,14 +4142,24 @@
         "1 SOUR @S_LAA_BASIA_5184551@",
         "1 SOUR @S_LAA_BASIA_5187305@",
         "1 SOUR @S_LAA_BASIA_5187583@",
-        "1 SOUR @S_LAA_BASIA_5196058@"
+        "1 SOUR @S_LAA_BASIA_5196058@",
+        "1 NAME Adalbertus /Filary/",
+        "1 BIRT\n2 DATE 1782\n2 PLAC Bieganowo, Krerowo parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_FILARY_1782_8196810@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
+        "1 SOUR @S_LAA_BASIA_FILARY_1782_8196810@",
+        "1 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
+        "1 DEAT\n2 DATE 26 FEB 1855\n2 PLAC Turka, Krerowo parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL@",
+        "1 SOUR @S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL@",
+        "1 NAME Adalbertus /Filary/\n2 GIVN Adalbertus\n2 SURN Filary"
       ]
     },
     {
       "id": "I352464244464",
       "kind": "INDI",
       "before": "b7de26ff09b35f4df54aafaaf9463bcfe8d22eeeab712888a9cc52ae2961e085",
-      "drop": [],
+      "drop": [
+        "1 FAMS @F1343@"
+      ],
       "add": [
         "1 SOUR @S_LAA_BASIA_5191963@",
         "1 SOUR @S_LAA_BASIA_8199143@",
@@ -4150,7 +4169,11 @@
         "1 SOUR @S_LAA_BASIA_5184551@",
         "1 SOUR @S_LAA_BASIA_5187305@",
         "1 SOUR @S_LAA_BASIA_5187583@",
-        "1 SOUR @S_LAA_BASIA_5196058@"
+        "1 SOUR @S_LAA_BASIA_5196058@",
+        "1 NAME Marianna /Hubionka/",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
+        "1 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@",
+        "1 SOUR @S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL@"
       ]
     },
     {
@@ -4218,7 +4241,8 @@
         "1 FAMC @F2297@",
         "1 DEAT\n2 DATE 1848\n2 PLAC Mączniki Parish, Środa Wielkopolska, Poland\n2 SOUR @S_LAA_BASIA_5106927@",
         "1 SOUR @S_LAA_BASIA_5107901@",
-        "1 SOUR @S_LAA_BASIA_5106927@"
+        "1 SOUR @S_LAA_BASIA_5106927@",
+        "1 SOUR @S_LAA_MARIANNA_OWCZARZAK_1848_ORIGINAL@"
       ]
     },
     {
@@ -4421,7 +4445,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1814\n2 PLAC Bieganowo , Krerowo Parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_8199294@",
         "1 FAMC @F2456@",
-        "1 SOUR @S_LAA_BASIA_8199294@"
+        "1 SOUR @S_LAA_BASIA_8199294@",
+        "1 DEAT\n2 DATE 1814\n2 PLAC Krerowo parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_URBANUS_FILARY_DEATH_1814@",
+        "1 SOUR @S_LAA_BASIA_URBANUS_FILARY_DEATH_1814@"
       ]
     },
     {
@@ -4434,7 +4460,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1815\n2 PLAC Bieganowo , Krerowo Parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_8199369@",
         "1 FAMC @F2456@",
-        "1 SOUR @S_LAA_BASIA_8199369@"
+        "1 SOUR @S_LAA_BASIA_8199369@",
+        "1 DEAT\n2 DATE 1816\n2 PLAC Krerowo parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_TERESSIA_FILARY_DEATH_1816@",
+        "1 SOUR @S_LAA_BASIA_TERESSIA_FILARY_DEATH_1816@"
       ]
     },
     {
@@ -5838,6 +5866,50 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
+      ]
+    },
+    {
+      "id": "I352503897957",
+      "kind": "INDI",
+      "before": "6e0538f8b287adedc6ecdabed85758d6fe75e5aeff5e5d7ee2c894954345d659",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE BEF 1810\n2 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "I_LAA_CATHARINA_PINDRAS_FILARY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina /Pindras/",
+        "1 SEX F",
+        "1 FAMS @F3015@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "I352503412242",
+      "kind": "INDI",
+      "before": "64465b39a86d24bace8d57f690afb696657cc3cbe2e94987571bc88f900ada05",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE BEF 1810\n2 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "I_LAA_REGINA_KOTT_HUBA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Regina /Kott/",
+        "1 SEX F",
+        "1 FAMS @F2783@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
       ]
     },
     {
@@ -7401,7 +7473,9 @@
         "1 SOUR @S_LAA_BASIA_5210006@",
         "1 CHIL @I_LAA_MARIANNA_OWCZARZAK_1848@",
         "1 CHIL @I_LAA_JOANNES_OWCZARZAK_1858@",
-        "1 CHIL @I_LAA_CATHARINA_OWCZARZAK_1859@"
+        "1 CHIL @I_LAA_CATHARINA_OWCZARZAK_1859@",
+        "1 SOUR @S_LAA_LUCAS_MAGDALENA_1847_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIANNA_OWCZARZAK_1848_ORIGINAL@"
       ]
     },
     {
@@ -7498,15 +7572,20 @@
       "id": "F2456",
       "kind": "FAM",
       "before": "1a5dc8a56a858b0590a8bdc850f1bdaf527d6262379fcdd5aef0f6c4463a38d8",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
+        "1 MARR\n2 DATE 1810\n2 PLAC Krerowo, Pologne\n2 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
         "1 CHIL @I_LAA_VITALIS_FILARY_1811@",
         "1 CHIL @I_LAA_GEORGIUS_FILARY_1812@",
         "1 CHIL @I_LAA_URBANUS_FILARY_1814@",
         "1 CHIL @I_LAA_TERESSIA_FILARY_1815@",
         "1 CHIL @I_LAA_CASIMIRUS_FILARY_1818@",
         "1 CHIL @I_LAA_NORBERTUS_FILARY_1822@",
-        "1 CHIL @I_LAA_PHILIPPUS_FILARY_1824@"
+        "1 CHIL @I_LAA_PHILIPPUS_FILARY_1824@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@",
+        "1 SOUR @S_LAA_MAGDALENA_FILARY_1826_ORIGINAL@"
       ]
     },
     {
@@ -7856,6 +7935,26 @@
         "1 SOUR @S_LAA_MI_FRANK_CEBULSKI_DEATH_1931_ORIGINAL@",
         "1 CHIL @I_LAA_WLADYSLAWA_CEBULSKI_19140609@",
         "1 SOUR @S_LAA_MI_WLADYSLAWA_CEBULSKI_DEATH_1915_4944@"
+      ]
+    },
+    {
+      "id": "F3015",
+      "kind": "FAM",
+      "before": "5871e65624812f79bb94fadf3d8034d3057168f7ec949ba31f8f66585d59a444",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_CATHARINA_PINDRAS_FILARY@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
+      ]
+    },
+    {
+      "id": "F2783",
+      "kind": "FAM",
+      "before": "d88739422d05d03673c332687edd378dc081be4e8f19ab2d47d49da64612209b",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_REGINA_KOTT_HUBA@",
+        "1 SOUR @S_LAA_POZNAN_FILARY_HUBA_1810@"
       ]
     },
     {
@@ -10053,6 +10152,26 @@
       ]
     },
     {
+      "id": "S_LAA_LUCAS_MAGDALENA_1847_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo original 1847 marriage entry11, Lucas Owczarczak and Magdalena",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1479704#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIANNA_OWCZARZAK_1848_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Środa original 1848 baptism entry22, Marianna Owczarzak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1481499#scan5"
+      ]
+    },
+    {
       "id": "S_LAA_BASIA_5191963",
       "kind": "SOUR",
       "before": null,
@@ -10060,6 +10179,16 @@
       "add": [
         "1 TITL Krerowo baptism index — Magdalena Filary, 1826",
         "1 WWW https://www.basia.famula.pl/record/NTNfMzM1OV8tXzE3XzRfNl9fXzE4MjZfNGJlNzE2YzAxOTkzZGI3NjI2YmYzODFkYmM3MTlhMTNfa2F0X2E"
+      ]
+    },
+    {
+      "id": "S_LAA_MAGDALENA_FILARY_1826_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo original baptism, Magdalena Filary, act24 of 1826",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/1479652#scan4"
       ]
     },
     {
@@ -10140,6 +10269,36 @@
       "add": [
         "1 TITL Krerowo baptism index — Marianna Filary, 1829",
         "1 WWW https://www.basia.famula.pl/record/NTNfMzM1OV8tXzIxXzVfMjNfX18xODI5Xzk4OTZjNDFjYWEwNGZhMjE3MTRlMTEzYjdhOGM2ZTkxX2thdF9h"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_FILARY_1782_8196810",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed Krerowo baptism act22, Adalbertus Filary, 1782",
+        "1 WWW https://www.basia.famula.pl/record/QUFQX1BNIDEzOV8tXzJCXzBfMjJfX18xNzgyXzYwMGMwZWFjZTU2M2UwZTNjM2Y2NDBiOTgxN2VjNjQ2X2thdF9h"
+      ]
+    },
+    {
+      "id": "S_LAA_POZNAN_FILARY_HUBA_1810",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poznań Project indexed 1810 Krerowo Catholic marriage, entry 7",
+        "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
+      "id": "S_LAA_ADALBERTUS_FILARY_1855_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo original Adalbertus Filary death act5, 1855",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479731#scan4"
       ]
     },
     {
@@ -10380,6 +10539,26 @@
       "add": [
         "1 TITL Krerowo death index — Vitalis Filary, 1811",
         "1 WWW https://www.basia.famula.pl/record/QUFQX1BNIDEzOV8tXzRNXzBfMThfX18xODExXzZiYzI0M2Y5NjZjYWYxNTk5NDlkNDJlYzFkYjkwZDZjX2thdF9j"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_URBANUS_FILARY_DEATH_1814",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo indexed infant death Urbanus Filary, 1814",
+        "1 WWW https://www.basia.famula.pl/record/QUFQX1BNIDEzOV8tXzRNXzBfMzFfX18xODE0XzM1NWNmZTlmMjc5ZmJmZWI5NzYxMTljMDEyM2ZiOGY4X2thdF9j"
+      ]
+    },
+    {
+      "id": "S_LAA_BASIA_TERESSIA_FILARY_DEATH_1816",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Krerowo indexed infant death Teressia Filary, 1816",
+        "1 WWW https://www.basia.famula.pl/en/record/QUFQX1BNIDEzOV8tXzRNXzBfNF9fXzE4MTZfZTliYTU1YTc4ZmYzOGQ0MDMzMDRiMTFmODc2OGMxNGFfa2F0X2M"
       ]
     },
     {
@@ -12371,6 +12550,22 @@
       "retire": true
     },
     {
+      "id": "I352507428686",
+      "kind": "INDI",
+      "before": "eed27301ce3cadd24fccd01b447079bd02e974f933a2acf6f7a251a7aa854ef0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1343",
+      "kind": "FAM",
+      "before": "398dc678c86ac73f4ba676ef79e8c29ddb52d7b6664e6116bdb182e6877fb22e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -12495,6 +12690,10 @@
     [
       "I352503389848",
       "I352503389853"
+    ],
+    [
+      "I352507428686",
+      "I352503409736"
     ]
   ],
   "aliasHistoricalYears": [
@@ -12507,6 +12706,11 @@
       "I48571038079",
       "I48571038074",
       1546
+    ],
+    [
+      "I352507428686",
+      "I352503409736",
+      1782
     ]
   ]
 }

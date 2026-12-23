@@ -7998,7 +7998,10 @@
         "1 SOUR @S_LAA_PERRAULT_CHAMPOUX_LES_CARBEAU_REGISTER@",
         "1 DEAT\n2 DATE 3 MAR 1796\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_CHAMPOUX_PRDH@",
         "1 SOUR @S_LAA_PERRAULT_CHAMPOUX_PRDH@",
-        "1 BURI\n2 DATE 4 MAR 1796\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_CHAMPOUX_PRDH@"
+        "1 BURI\n2 DATE 4 MAR 1796\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_CHAMPOUX_PRDH@",
+        "1 FAMS @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
       ]
     },
     {
@@ -8007,7 +8010,9 @@
       "before": "ce660d8b92969d01ed6cabeed2ed1ee098aa02c25de489fc2ae048f2b52bbe59",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_PERRAULT_CHAMPOUX_LES_CARBEAU_REGISTER@"
+        "1 SOUR @S_LAA_PERRAULT_CHAMPOUX_LES_CARBEAU_REGISTER@",
+        "1 FAMS @F_LAA_JEAN_PERRAULT_AGATHE_DALPE@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@"
       ]
     },
     {
@@ -8057,7 +8062,9 @@
       ],
       "add": [
         "1 FAMC @F145@",
-        "1 SOUR @S_LAA_MARIE_ANNE_LESCARBEAU_1701@"
+        "1 SOUR @S_LAA_MARIE_ANNE_LESCARBEAU_1701@",
+        "1 FAMS @F_LAA_JEAN_GAUTHIER_MARIE_ANNE_PERRAULT@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@"
       ]
     },
     {
@@ -8128,7 +8135,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 7 JUN 1722\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU_1744@",
         "1 FAMC @F145@",
-        "1 SOUR @S_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU_1744@"
+        "1 SOUR @S_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMS @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
       ]
     },
     {
@@ -8142,7 +8151,11 @@
         "1 BIRT\n2 DATE 26 MAY 1705\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_MORIN_LESCARBEAU_1727@",
         "1 FAMS @F_LAA_LOUIS_MORIN_MARIE_ANNE_LESCARBEAU@",
         "1 DEAT\n2 DATE 28 OCT 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_MORIN_LESCARBEAU_1727@",
-        "1 SOUR @S_LAA_MORIN_LESCARBEAU_1727@"
+        "1 SOUR @S_LAA_MORIN_LESCARBEAU_1727@",
+        "1 FAMC @F_LAA_PIERRE_MORIN_MARIE_MADELEINE_LEPINAY@",
+        "1 BAPM\n2 DATE 27 MAY 1705\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_LOUIS_MORIN_PRDH_53985@",
+        "1 SOUR @S_LAA_LOUIS_MORIN_PRDH_53985@",
+        "1 BURI\n2 DATE 29 OCT 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_LOUIS_MORIN_PRDH_53985@"
       ]
     },
     {
@@ -8213,6 +8226,591 @@
         "1 FAMC @F_LAA_LOUIS_MORIN_MARIE_ANNE_LESCARBEAU@",
         "1 DEAT\n2 DATE 25 MAR 1790\n2 SOUR @S_LAA_MORIN_LESCARBEAU_1727@",
         "1 SOUR @S_LAA_MORIN_LESCARBEAU_1727@"
+      ]
+    },
+    {
+      "id": "I352459960697",
+      "kind": "INDI",
+      "before": "8e3a15bd2d172a13cfbe2cdf06cf1625c3ea9157ff247983e1c4edce0e966dcc",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1685\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 DEAT\n2 DATE 4 APR 1722\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 BURI\n2 DATE 5 APR 1722\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I352459960657",
+      "kind": "INDI",
+      "before": "6808ddea79de0b9e0ecb1b0dd21ed9689be34c850525f5f939cce4183f6a2989",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_AGATHE_DALPE_1716",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Agathe /Dalpé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1716\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 FAMC @F305@",
+        "1 FAMS @F_LAA_JEAN_PERRAULT_AGATHE_DALPE@",
+        "1 BAPM\n2 DATE 13 JUL 1716\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOIS_DALPE_1704",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Dalpé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 SEP 1704\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 28 NOV 1727\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_DALPE_1707",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Dalpé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 APR 1707\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 26 JAN 1726\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_DALPE_1709",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josèphe /Dalpé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 SEP 1709\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 19 JUN 1723\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_DALPE_1711",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Dalpé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 SEP 1711\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 22 FEB 1773\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ETIENNE_DALPE_1714",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /Dalpé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 FEB 1714\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 10 JUL 1714\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_MADELEINE_DALPE_1718",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Madeleine /Dalpé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JUN 1718\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 FAMC @F305@",
+        "1 DEAT\n2 DATE 20 JUN 1766\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I352011027344",
+      "kind": "INDI",
+      "before": "ffdca33f9b71cd6dc008beabc17762be3623f8e8c24e84780feaea84a6a7f394",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 7 FEB 1755\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_LOUIS_DALPE_1746_MARRIAGE@",
+        "1 SOUR @S_LAA_LOUIS_DALPE_1746_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I352011026560",
+      "kind": "INDI",
+      "before": "aafe7171fb5a048c9c4006e7333e646f0940463e3c7391e899505bf198ce14a4",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 8 JUN 1810\n2 PLAC Saint-Jacques-de-l’Achigan, Québec, Canada\n2 SOUR @S_LAA_JOSEPHE_DALPE_1810_BURIAL@",
+        "1 SOUR @S_LAA_JOSEPHE_DALPE_1810_BURIAL@",
+        "1 BURI\n2 DATE 9 JUN 1810\n2 PLAC Saint-Jacques-de-l’Achigan, Québec, Canada\n2 SOUR @S_LAA_JOSEPHE_DALPE_1810_BURIAL@"
+      ]
+    },
+    {
+      "id": "I352011027407",
+      "kind": "INDI",
+      "before": "844c161a4a82ad637df167067db90cb9690d4a034111dd64191ad9d024f0a0a4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 15 OCT 1712\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_NICOLAS_VIGNEAULT_1712_PRDH@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOIS_VIGNEAULT_1705",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Vigneault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 OCT 1705\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_NICOLAS_VIGNEAULT_1707",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Vigneault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 MAR 1707\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_VIGNEAULT_1708",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Vigneault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 AUG 1708\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 DEAT\n2 DATE 21 APR 1785\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_THERESE_VIGNEAULT_1710",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Vigneault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 AUG 1710\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 DEAT\n2 DATE 9 JAN 1742\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_VIGNEAULT_1714",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josèphe /Vigneault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAY 1714\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 DEAT\n2 DATE 3 JUN 1714\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_VIGNEAULT_1715",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josèphe /Vigneault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 SEP 1715\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 DEAT\n2 DATE 2 FEB 1777\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_LOUISE_VIGNEAULT_1717",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Vigneault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 SEP 1717\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 FAMC @F221@",
+        "1 DEAT\n2 DATE 21 MAY 1747\n2 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@",
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352459960564",
+      "kind": "INDI",
+      "before": "f95e953a033811685248de0edbd8ce57563ea7eedb22fc9c09860f2a54efe83e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352011028328",
+      "kind": "INDI",
+      "before": "598a6ea998f847cb09bfb356aee32b811ab49ce8126595a8040afcd288187173",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_PERRAULT_1749",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 AUG 1749\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 FAMC @F_LAA_JEAN_PERRAULT_AGATHE_DALPE@",
+        "1 DEAT\n2 DATE 29 JAN 1810\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOIS_PERRAULT_1751",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAR 1751\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 FAMC @F_LAA_JEAN_PERRAULT_AGATHE_DALPE@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_PERRAULT_1755",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Perrault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 OCT 1755\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 FAMC @F_LAA_JEAN_PERRAULT_AGATHE_DALPE@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_MORIN_1665",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1665\n2 PLAC Plaine-Haute, Bretagne, France\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 FAMS @F_LAA_PIERRE_MORIN_MARIE_MADELEINE_LEPINAY@",
+        "1 DEAT\n2 DATE 28 OCT 1722\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 BAPM\n2 DATE 26 APR 1665\n2 PLAC Plaine-Haute, Bretagne, France\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 BURI\n2 DATE 28 OCT 1722\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_MADELEINE_LEPINAY_1676",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Madeleine /Lépinay/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1676\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 FAMS @F_LAA_PIERRE_MORIN_MARIE_MADELEINE_LEPINAY@",
+        "1 DEAT\n2 DATE 28 NOV 1752\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 BURI\n2 DATE 29 NOV 1752\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@"
+      ]
+    },
+    {
+      "id": "I_LAA_NOEL_MORIN_1708",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 APR 1708\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 FAMC @F_LAA_PIERRE_MORIN_MARIE_MADELEINE_LEPINAY@",
+        "1 FAMS @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 20 MAR 1758\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 BAPM\n2 DATE 8 APR 1708\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 BURI\n2 DATE 21 MAR 1758\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_MORIN_1735",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 NOV 1735\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 25 MAR 1810\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BENOIT_MORIN_1738",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Benoît /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 AUG 1738\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 30 JUL 1806\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_CHARLES_MORIN_1744",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1744\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 2 APR 1802\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_MORIN_1744",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josèphe /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 JAN 1744\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELIQUE_MORIN_1745",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 NOV 1745\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 8 NOV 1832\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_LOUIS_MORIN_1751",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 NOV 1751\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 16 APR 1812\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_THERESE_MORIN_1755",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 SEP 1755\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 FAMC @F_LAA_NOEL_MORIN_MADELEINE_PERRAULT@",
+        "1 DEAT\n2 DATE 17 DEC 1838\n2 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@",
+        "1 SOUR @S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_LESCARBEAU_1722",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Lescarbeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1722\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMS @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 DEAT\n2 DATE 12 APR 1812\n2 PLAC Lanoraie, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 BURI\n2 DATE 14 APR 1812\n2 PLAC Lanoraie, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_PERRAULT_1745",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JUL 1745\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMC @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 DEAT\n2 DATE 11 FEB 1824\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELIQUE_PERRAULT_1756",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Perrault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 MAR 1756\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMC @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 DEAT\n2 DATE 15 MAY 1835\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
+      ]
+    },
+    {
+      "id": "I_LAA_BASILE_PERRAULT_1758",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 OCT 1758\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMC @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 DEAT\n2 DATE 1 APR 1814\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXIS_PERRAULT_1763",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 AUG 1763\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 FAMC @F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU@",
+        "1 DEAT\n2 DATE 23 JUL 1846\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@"
+      ]
+    },
+    {
+      "id": "I_LAA_LOUIS_DALPE_1755",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Dalpé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 FEB 1755\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 FAMC @F2018@",
+        "1 DEAT\n2 DATE 2 APR 1827\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_GAUTHIER_LANDREVILLE_1721",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 AUG 1721\n2 PLAC Varennes, Québec, Canada\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 FAMS @F_LAA_JEAN_GAUTHIER_MARIE_ANNE_PERRAULT@",
+        "1 DEAT\n2 DATE 1 SEP 1784\n2 PLAC L’Assomption, Québec, Canada\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_GAUTHIER_1760",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Gauthier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 SEP 1760\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 FAMC @F_LAA_JEAN_GAUTHIER_MARIE_ANNE_PERRAULT@",
+        "1 DEAT\n2 DATE 6 JUN 1820\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_THERESE_GAUTHIER_1770",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Gauthier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1770\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 FAMC @F_LAA_JEAN_GAUTHIER_MARIE_ANNE_PERRAULT@",
+        "1 DEAT\n2 DATE 3 JUN 1845\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@"
       ]
     },
     {
@@ -11043,10 +11641,13 @@
       "kind": "FAM",
       "before": "6e708243a51039539cad4b50ebf59a42d3d7e5a92ed07dac87c0a792c7aefed2",
       "drop": [
-        "1 WIFE @I352011027410@"
+        "1 WIFE @I352011027410@",
+        "1 MARR"
       ],
       "add": [
-        "1 WIFE @I40538615933@"
+        "1 WIFE @I40538615933@",
+        "1 MARR\n2 DATE 26 JUN 1741\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_NICOLAS_VIGNEAULT_1712_PRDH@",
+        "1 SOUR @S_LAA_NICOLAS_VIGNEAULT_1712_PRDH@"
       ]
     },
     {
@@ -11064,6 +11665,129 @@
         "1 CHIL @I_LAA_FRANCOIS_MORIN_1743@",
         "1 MARR\n2 DATE 29 OCT 1727\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_MORIN_LESCARBEAU_1727@",
         "1 SOUR @S_LAA_MORIN_LESCARBEAU_1727@"
+      ]
+    },
+    {
+      "id": "F305",
+      "kind": "FAM",
+      "before": "07a43480b33b2f852bd2fbd8355239b0e604834b14b33ecf0c5740682162857d",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 28 NOV 1703\n2 PLAC Repentigny, Québec, Canada\n2 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 SOUR @S_LAA_RICHAUME_DALPE_1703_MARRIAGE@",
+        "1 CHIL @I_LAA_MARIE_AGATHE_DALPE_1716@",
+        "1 CHIL @I_LAA_FRANCOIS_DALPE_1704@",
+        "1 CHIL @I_LAA_JEAN_DALPE_1707@",
+        "1 CHIL @I_LAA_MARIE_JOSEPHE_DALPE_1709@",
+        "1 CHIL @I_LAA_MARIE_LOUISE_DALPE_1711@",
+        "1 CHIL @I_LAA_ETIENNE_DALPE_1714@",
+        "1 CHIL @I_LAA_MARIE_MADELEINE_DALPE_1718@"
+      ]
+    },
+    {
+      "id": "F2018",
+      "kind": "FAM",
+      "before": "6ef111330804ec2d9b13f1527b5b5af1e19ce68e03bb0843ff4bb7aded5cd9e4",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 8 AUG 1746\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 CHIL @I_LAA_LOUIS_DALPE_1755@"
+      ]
+    },
+    {
+      "id": "F221",
+      "kind": "FAM",
+      "before": "e0ee99fd4276bdd65b5d4e959fe4851f16f7469424d32931201ef5e8ebaaea28",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_FRANCOIS_VIGNEAULT_1705@",
+        "1 CHIL @I_LAA_NICOLAS_VIGNEAULT_1707@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_VIGNEAULT_1708@",
+        "1 CHIL @I_LAA_THERESE_VIGNEAULT_1710@",
+        "1 CHIL @I_LAA_MARIE_JOSEPHE_VIGNEAULT_1714@",
+        "1 CHIL @I_LAA_MARIE_JOSEPHE_VIGNEAULT_1715@",
+        "1 CHIL @I_LAA_LOUISE_VIGNEAULT_1717@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_PERRAULT_AGATHE_DALPE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48587199111@",
+        "1 WIFE @I_LAA_MARIE_AGATHE_DALPE_1716@",
+        "1 MARR\n2 DATE 1 JUL 1748\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 SOUR @S_LAA_AGATHE_DALPE_PERRAULT_1748@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_PERRAULT_1749@",
+        "1 CHIL @I_LAA_FRANCOIS_PERRAULT_1751@",
+        "1 CHIL @I_LAA_MARIE_PERRAULT_1755@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_MORIN_MARIE_MADELEINE_LEPINAY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_MORIN_1665@",
+        "1 WIFE @I_LAA_MARIE_MADELEINE_LEPINAY_1676@",
+        "1 CHIL @I_LAA_LOUIS_MORIN_1705@",
+        "1 CHIL @I_LAA_NOEL_MORIN_1708@",
+        "1 MARR\n2 DATE 22 FEB 1694\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@",
+        "1 SOUR @S_LAA_PIERRE_MORIN_LEPINAY_1694@"
+      ]
+    },
+    {
+      "id": "F_LAA_NOEL_MORIN_MADELEINE_PERRAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_NOEL_MORIN_1708@",
+        "1 WIFE @I48587199109@",
+        "1 MARR\n2 DATE 25 JAN 1734\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 SOUR @S_LAA_NOEL_MORIN_PERRAULT_1734@",
+        "1 CHIL @I_LAA_MADELEINE_MORIN_1735@",
+        "1 CHIL @I_LAA_BENOIT_MORIN_1738@",
+        "1 CHIL @I_LAA_CHARLES_MORIN_1744@",
+        "1 CHIL @I_LAA_MARIE_JOSEPHE_MORIN_1744@",
+        "1 CHIL @I_LAA_ANGELIQUE_MORIN_1745@",
+        "1 CHIL @I_LAA_LOUIS_MORIN_1751@",
+        "1 CHIL @I_LAA_THERESE_MORIN_1755@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_PERRAULT_JEANNE_LESCARBEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_PERRAULT_1722@",
+        "1 WIFE @I_LAA_JEANNE_LESCARBEAU_1722@",
+        "1 MARR\n2 DATE 26 AUG 1744\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 SOUR @S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744@",
+        "1 CHIL @I_LAA_PIERRE_PERRAULT_1745@",
+        "1 CHIL @I_LAA_ANGELIQUE_PERRAULT_1756@",
+        "1 CHIL @I_LAA_BASILE_PERRAULT_1758@",
+        "1 CHIL @I_LAA_ALEXIS_PERRAULT_1763@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_GAUTHIER_MARIE_ANNE_PERRAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_GAUTHIER_LANDREVILLE_1721@",
+        "1 WIFE @I352011027346@",
+        "1 MARR\n2 DATE 4 JUL 1757\n2 PLAC L’Assomption, Québec, Canada\n2 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 SOUR @S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER@",
+        "1 CHIL @I_LAA_MARIE_ANNE_GAUTHIER_1760@",
+        "1 CHIL @I_LAA_THERESE_GAUTHIER_1770@"
       ]
     },
     {
@@ -15935,6 +16659,36 @@
       ]
     },
     {
+      "id": "S_LAA_NOEL_MORIN_PERRAULT_1734",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH #86356 and Drouin baptism 76544, marriage 127669, burial 284708",
+        "1 WWW https://www.test.familytree.website/pages/25200.html"
+      ]
+    },
+    {
+      "id": "S_LAA_MADELEINE_PERRAULT_NOEL_MORIN_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited Québec family register, Madeleine Perrault and Noel Morin",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Perrault_Madeleine-Marguerite&pid=110135"
+      ]
+    },
+    {
+      "id": "S_LAA_AGATHE_DALPE_PERRAULT_1748",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Agathe Dalpé and Jean Perrault, parish register citations",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dalpe_Agathe&pid=13112"
+      ]
+    },
+    {
       "id": "S_LAA_PIERRE_PERRAULT_INFANT_BURIAL",
       "kind": "SOUR",
       "before": null,
@@ -15952,6 +16706,16 @@
       "add": [
         "1 TITL PRDH/parish compiled Marie-Anne Lescarbeau, Pierre Perrault and Louis Morin",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=21775&pid=21777"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIE_ANNE_PERRAULT_DALPE_GAUTHIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited parish marriage and household extracts, Marie-Anne Perrault",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Perrault_Marie-Anne&pid=110140"
       ]
     },
     {
@@ -15975,6 +16739,16 @@
       ]
     },
     {
+      "id": "S_LAA_PERRAULT_JEANNE_LESCARBEAU_1744",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Sulpice parish register: Pierre Perrault and Jeanne Lescarbeau 1744",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Perrault_Pierre&pid=110138"
+      ]
+    },
+    {
       "id": "S_LAA_MORIN_LESCARBEAU_1727",
       "kind": "SOUR",
       "before": null,
@@ -15982,6 +16756,76 @@
       "add": [
         "1 TITL Cited parish registers and Senet marriage contract, Louis Morin/Marie-Anne Lescarbeau",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=21777&pid=21778"
+      ]
+    },
+    {
+      "id": "S_LAA_LOUIS_MORIN_PRDH_53985",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH #53985, Louis Morin vital and marriage records",
+        "1 WWW https://www.test.familytree.website/pages/29377.html"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHAUME_DALPE_1703_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Drouin and PRDH citations, François Delpelch and Marie-Anne Richaume 1703",
+        "1 WWW https://www.mccurdyfamilylineage.com/ancestry/g12/p12168.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_LOUIS_DALPE_1746_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Specific parish extracts, Louis Dalpé and Marie-Anne Perrault",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=13114&pid=110140"
+      ]
+    },
+    {
+      "id": "S_LAA_JOSEPHE_DALPE_1810_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAFRANCE cited death and burial of Josephte Dalpé",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dalpe_Josephe&pid=517966"
+      ]
+    },
+    {
+      "id": "S_LAA_FRANCOIS_VIGNEAULT_CATHERINE_LAURENCE_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH and parish extracts, François Vigneault and Catherine Laurence",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Francois_Vigneault&pid=13071"
+      ]
+    },
+    {
+      "id": "S_LAA_NICOLAS_VIGNEAULT_1712_PRDH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH-cited Nicolas Vigneault and Angélique Laporte 1741 marriage",
+        "1 WWW https://greenerpasture.com/Ancestors/Details/6649"
+      ]
+    },
+    {
+      "id": "S_LAA_PIERRE_MORIN_LEPINAY_1694",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PRDH #54150/#16644 and Drouin marriage act77331, burial78024/257733",
+        "1 WWW https://www.test.familytree.website/pages/5243.html"
       ]
     },
     {

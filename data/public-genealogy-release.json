@@ -5378,6 +5378,64 @@
       ]
     },
     {
+      "id": "I352464244272",
+      "kind": "INDI",
+      "before": "3bd4120fc65faab957ac156257efc61241f79873a28dc3e415f32181ec1768ab",
+      "drop": [
+        "1 NAME Antonina /Lesinska/"
+      ],
+      "add": [
+        "1 NAME Antonina /Olejniczak/\n2 GIVN Antonina\n2 SURN Olejniczak\n2 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 NAME Antonina /Lesinska/\n2 GIVN Antonina\n2 SURN Lesinska",
+        "1 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
+        "1 FAMS @F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@"
+      ]
+    },
+    {
+      "id": "I352464244167",
+      "kind": "INDI",
+      "before": "2bbc91312316bf22576a8e118e9cbeb088586840c5fd9ba6f5a43a76886a2104",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_JAN_LESINSKI_1824",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joannes (Jan) /Lesiński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1822 AND 1824\n2 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 FAMS @F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848@",
+        "1 DEAT\n2 DATE 11 SEP 1852\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72@",
+        "1 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 SOUR @S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTONINA_LESINSKA_1852",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonina /Lesińska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAY 1852\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
+        "1 FAMC @F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848@",
+        "1 DEAT\n2 DATE 6 OCT 1853\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
+        "1 BAPM\n2 DATE 9 MAY 1852\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -7273,6 +7331,36 @@
       ],
       "add": [
         "1 MARR\n2 DATE 1867\n2 PLAC Kretków, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@"
+      ]
+    },
+    {
+      "id": "F_LAA_JAN_LESINSKI_ANTONINA_OLEJNICZAK_1848",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JAN_LESINSKI_1824@",
+        "1 WIFE @I352464244272@",
+        "1 MARR\n2 DATE NOV 1848\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 SOUR @S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
+        "1 CHIL @I_LAA_ANTONINA_LESINSKA_1852@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40@",
+        "1 SOUR @S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52@",
+        "1 SOUR @S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72@"
+      ]
+    },
+    {
+      "id": "F2374",
+      "kind": "FAM",
+      "before": "62a9c9a6fc8675faa049c2948e075244ffd20c9bb6468aa45de5f0de55c011f3",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE JAN 1853\n2 PLAC Nietrzanowo, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
+        "1 SOUR @S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2@",
+        "1 SOUR @S_LAA_POZNAN_PROJECT_MARRIAGE_INDEX@"
       ]
     },
     {
@@ -10450,6 +10538,56 @@
       "add": [
         "1 TITL Żerków civil death register 1918, act 91 — Ignatz Izydorczyk",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450318#scan49"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_LESINSKI_OLEJNICZAK_1848_16",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo Catholic parish original marriage register 1848 entry 16 — Joannes Lesiński and Antonina Olejniczak",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482830#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_CEBULSKI_LESINSKA_1853_2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo Roman Catholic marriage register 1853, entry 2 — Martinus Cebulski and Antonina Lesińska",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482835#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1852_40",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo baptism register 1852 entry40 — Antonina Lesińska",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482804#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_ANTONINA_LESINSKA_1853_52",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register 1853 entry52 — Antonina Lesińska",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482865#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_NIETRZANOWO_JAN_LESINSKI_1852_72",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nietrzanowo death register 1852 entry 72 — Joannes Lesinski",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482864#scan7"
       ]
     },
     {

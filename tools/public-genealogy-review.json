@@ -7595,15 +7595,28 @@
         "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
         "FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
-        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
+        "SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@",
+        "SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
       ]
     },
     {
       "id": "I40538616822",
-      "drop": [],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "MARR",
+        "SOUR @S_435255807@"
+      ],
       "take": [
         "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
-        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+        "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "NAME",
+        "BIRT",
+        "SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
+      ],
+      "dropGroupDigests": [
+        "93d43256632d163f116122b5b1ccba7e06c2c5f83ebac0ce7e82eb4541818612",
+        "9b0327b191d2f182be53bef7d63e3fdf423243a6b29e8b1ed29b89f56b88434f"
       ]
     },
     {
@@ -14099,14 +14112,17 @@
       "id": "F715",
       "drop": [
         "CHIL @I352093458973@",
-        "CHIL @I352093461907@"
+        "CHIL @I352093461907@",
+        "MARR"
       ],
       "take": [
         "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
         "CHIL @I_LAA_LUIGI_BUCCO_1879@",
         "CHIL @I_LAA_BENIGNO_BUCCO_1883@",
-        "SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@"
+        "SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@",
+        "MARR",
+        "SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
       ]
     },
     {
@@ -26511,6 +26527,16 @@
       "id": "I_LAA_HAROLD_H_GENTNER_1913",
       "sourceId": "S_LAA_GENTNER_HAROLD_COMPILED",
       "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1027.html"
+    },
+    {
+      "id": "I40538616822",
+      "sourceId": "S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION",
+      "url": "https://archive.org/download/12thcensusofpopu973unit/page/n400.jpg"
+    },
+    {
+      "id": "I40538615167",
+      "sourceId": "S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION",
+      "url": "https://archive.org/download/12thcensusofpopu973unit/page/n400.jpg"
     }
   ],
   "historicalAliasEvidence": [

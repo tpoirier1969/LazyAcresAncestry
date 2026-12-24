@@ -9898,17 +9898,30 @@
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
         "1 FAMS @F_LAA_GIO_BUCCO_ANNA_DE_PAOLI@",
-        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@"
+        "1 SOUR @S_LAA_ASUD_DOMENICO_BUCCO_1880@",
+        "1 SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
       ]
     },
     {
       "id": "I40538616822",
       "kind": "INDI",
       "before": "f41ad82a54192ac37e01f19e1f5e59038e74e91aa7114769ef0e3429b671ce55",
-      "drop": [],
+      "drop": [
+        "1 NAME Catherine (Caterina) /Stella/",
+        "1 BIRT",
+        "1 MARR",
+        "1 SOUR @S_435255807@"
+      ],
       "add": [
+        "1 NAME Catherine (Caterina) /Stella/\n2 GIVN Catherine (Caterina)\n2 SURN Stella",
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
-        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@"
+        "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
+        "1 BIRT\n2 DATE ABT 1841\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy",
+        "1 SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
+      ],
+      "dropGroupDigests": [
+        "93d43256632d163f116122b5b1ccba7e06c2c5f83ebac0ce7e82eb4541818612",
+        "9b0327b191d2f182be53bef7d63e3fdf423243a6b29e8b1ed29b89f56b88434f"
       ]
     },
     {
@@ -20213,14 +20226,17 @@
       "before": "b74e5bd8be6e17a3fc71ae9bed989cb3f36aae432ff5ec1a0a824ef8592dc8b5",
       "drop": [
         "1 CHIL @I352093458973@",
-        "1 CHIL @I352093461907@"
+        "1 CHIL @I352093461907@",
+        "1 MARR"
       ],
       "add": [
+        "1 MARR\n2 DATE 18 January 1879",
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
         "1 CHIL @I_LAA_LUIGI_BUCCO_1879@",
         "1 CHIL @I_LAA_BENIGNO_BUCCO_1883@",
-        "1 SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@"
+        "1 SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@",
+        "1 SOUR @S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION@"
       ]
     },
     {
@@ -28532,6 +28548,16 @@
       "add": [
         "1 TITL Archivio di Stato di Udine, Friuli in Prin, Domenico Bucco 1880",
         "1 WWW https://friulinprin.cultura.gov.it/act/199886"
+      ]
+    },
+    {
+      "id": "S_LAA_HOBOKEN_BUCCO_1900_IDENTITY_EXCLUSION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1900 census, Hoboken New Jersey ward3 fourth precinct ED36, sheet24A stamped199A, June14, lines45–50. Household head Michael Bucco, wife Catherine born June1860, 22 years married, sons James, Anthony (Aug1883), and Janecarma, daughter Carolina. This is the unrelated Hoboken family, NOT Giovanni Battista Bucco and Caterina Stella of Andreis whose sons Antonio (1882), Luigi (1879) and Benigno (1883) are identified separately in official Udine levy extracts. The June1860 date, 1885 immigration, 1900 Hoboken residence, and inferred 1878 marriage attached to Caterina Stella are misattributed. Her inherited about1841 birth remains unverified.",
+        "1 WWW https://archive.org/download/12thcensusofpopu973unit/page/n400.jpg"
       ]
     },
     {

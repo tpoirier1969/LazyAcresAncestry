@@ -5013,7 +5013,11 @@
         "BIRT",
         "BAPM",
         "DEAT",
-        "BURI"
+        "BURI",
+        "SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_1693_WIDOW@",
+        "SOUR @S_LAA_AUCOIN_BURIAL_1706@"
       ]
     },
     {
@@ -5286,7 +5290,13 @@
       "take": [
         "FAMS @F_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT@",
         "SOUR @S_LAA_BOURG_LANDRY_1671_CENSUS@",
-        "SOUR @S_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT_HISTORICAL@"
+        "SOUR @S_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT_HISTORICAL@",
+        "FAMS @F2373@",
+        "BURI",
+        "SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@"
       ]
     },
     {
@@ -5599,11 +5609,17 @@
     },
     {
       "id": "I352484826681",
-      "drop": [],
+      "drop": [
+        "DEAT"
+      ],
       "take": [
         "SOUR @S_440194833@",
         "FAMC @F2343@",
-        "SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@"
+        "SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "DEAT",
+        "SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "SOUR @S_LAA_FRANCOISE_BOUDROT_DGFA@"
       ]
     },
     {
@@ -10954,6 +10970,121 @@
     },
     {
       "id": "I_LAA_JOSEPH_SIDDLOW_JR"
+    },
+    {
+      "id": "I40538615129",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_1693_WIDOW@",
+        "SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BOUDROT_1655",
+      "take": [
+        "FAMS @F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURGEOIS_1658",
+      "take": [
+        "FAMS @F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS@"
+      ]
+    },
+    {
+      "id": "I48588906724",
+      "take": [
+        "BIRT",
+        "FAMC",
+        "SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@"
+      ]
+    },
+    {
+      "id": "I40538615127",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@",
+        "SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "SOUR @S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE@"
+      ],
+      "drop": [
+        "DEAT",
+        "FAMS @F2373@"
+      ]
+    },
+    {
+      "id": "I40576142747",
+      "take": [
+        "SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_BABINEAU_1692",
+      "take": [
+        "FAMS @F_LAA_MARIE_BABINEAU_1692_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU",
+      "take": [
+        "FAMS @F_LAA_MARIE_BABINEAU_1692_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BABINEAU",
+      "take": [
+        "FAMS @F_LAA_MARGUERITE_BABINEAU_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_MELANSON_BABINEAU",
+      "take": [
+        "FAMS @F_LAA_MARGUERITE_BABINEAU_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I40538616514",
+      "take": [
+        "SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I40538616460",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_POIRIER_CHILDREN_1693_CENSUS@",
+        "SOUR @S_LAA_JEANNE_POIRIER_BEAUBASSIN_REGISTER@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "FAMS @F601@"
+      ]
+    },
+    {
+      "id": "I40538616401",
+      "take": [
+        "DEAT",
+        "FAMS",
+        "SOUR @S_LAA_POIRIER_POTHIER_1700_CENSUS@",
+        "SOUR @S_LAA_POIRIER_CHILDREN_1693_CENSUS@",
+        "SOUR @S_LAA_POIRIER_POTHIER_1710_HERITAGE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     }
   ],
   "families": [
@@ -11687,7 +11818,8 @@
         "WIFE",
         "CHIL @I_LAA_MARIE_MELANSON_1664@",
         "CHIL @I_LAA_MARGUERITE_MELANSON_1666@",
-        "CHIL @I_LAA_ANNE_MELANSON_1668@"
+        "CHIL @I_LAA_ANNE_MELANSON_1668@",
+        "CHIL @I_LAA_CLAUDE_MELANSON_BABINEAU@"
       ]
     },
     {
@@ -12591,10 +12723,18 @@
       "id": "F2343",
       "drop": [
         "CHIL @I40538615128@",
-        "CHIL @I40576142716@"
+        "CHIL @I40576142716@",
+        "MARR",
+        "CHIL @I40576142737@",
+        "CHIL @I350009872193@"
       ],
       "take": [
-        "CHIL @I352484826681@"
+        "CHIL @I352484826681@",
+        "MARR",
+        "SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@",
+        "CHIL @I_LAA_JEAN_BOUDROT_1655@"
       ]
     },
     {
@@ -12793,7 +12933,8 @@
         "CHIL @I_LAA_PIERRE_LANDRY_CLAUDE1704@",
         "MARR",
         "SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
-        "SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@"
+        "SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@",
+        "CHIL @I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU@"
       ]
     },
     {
@@ -14278,6 +14419,60 @@
     },
     {
       "id": "F_LAA_JOSEPH_SIDDLOW_HELEN_RAKUS_1925"
+    },
+    {
+      "id": "F2055",
+      "take": [
+        "CHIL @I_LAA_MARGUERITE_BOURGEOIS_1658@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS"
+    },
+    {
+      "id": "F2373",
+      "take": [
+        "WIFE",
+        "MARR",
+        "SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "CHIL @I_LAA_MARIE_BABINEAU_1692@",
+        "CHIL @I_LAA_MARGUERITE_BABINEAU@"
+      ],
+      "drop": [
+        "WIFE"
+      ]
+    },
+    {
+      "id": "F_LAA_MARIE_BABINEAU_1692_MARRIAGE"
+    },
+    {
+      "id": "F_LAA_MARGUERITE_BABINEAU_MARRIAGE"
+    },
+    {
+      "id": "F547",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE@",
+        "SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F601",
+      "take": [
+        "WIFE",
+        "MARR",
+        "SOUR @S_LAA_POIRIER_POTHIER_1700_CENSUS@",
+        "SOUR @S_LAA_POIRIER_POTHIER_1710_HERITAGE@"
+      ],
+      "drop": [
+        "WIFE",
+        "MARR"
+      ]
     }
   ],
   "retire": [
@@ -14446,7 +14641,9 @@
     "I40538615245",
     "I40538616667",
     "I40538615210",
-    "I40569435448"
+    "I40569435448",
+    "I40576142737",
+    "I350009872193"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -23880,6 +24077,206 @@
       "id": "I_LAA_JOSEPH_SIDDLOW_JR",
       "sourceId": "S_LAA_SIDDLOW_RAKUS_1975_LEGISLATIVE_JOURNAL",
       "url": "https://www.legis.state.pa.us/WU01/LI/HJ/1975/0/19750923.pdf#page=21"
+    },
+    {
+      "id": "I40538615129",
+      "sourceId": "S_LAA_BOUDROT_1671_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014343"
+    },
+    {
+      "id": "I40538615129",
+      "sourceId": "S_LAA_BOUDROT_1686_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014349"
+    },
+    {
+      "id": "I40538615129",
+      "sourceId": "S_LAA_BOUDROT_1693_WIDOW",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+    },
+    {
+      "id": "I40538615129",
+      "sourceId": "S_LAA_BOUDROT_HISTORICAL_FAMILY",
+      "url": "https://annapolisheritagesociety.com/genealogy/family-histories/acadian-boudreau-family/"
+    },
+    {
+      "id": "I40538615022",
+      "sourceId": "S_LAA_BOUDROT_1671_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014343"
+    },
+    {
+      "id": "I40538615022",
+      "sourceId": "S_LAA_BOUDROT_1686_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014349"
+    },
+    {
+      "id": "I40538615022",
+      "sourceId": "S_LAA_BOUDROT_1693_WIDOW",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+    },
+    {
+      "id": "I40538615022",
+      "sourceId": "S_LAA_AUCOIN_BURIAL_1706",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1419"
+    },
+    {
+      "id": "I_LAA_JEAN_BOUDROT_1655",
+      "sourceId": "S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA",
+      "url": "https://www.mount-royal.ca/heritage/getperson.php?personID=I4994&tree=godbout"
+    },
+    {
+      "id": "I_LAA_JEAN_BOUDROT_1655",
+      "sourceId": "S_LAA_BOUDROT_1671_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014343"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURGEOIS_1658",
+      "sourceId": "S_LAA_BOURGEOIS_MARGUERITE_PARISH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bourgeois_Marguerite&pid=18611"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURGEOIS_1658",
+      "sourceId": "S_LAA_BOURGEOIS_1671_CENSUS",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014342"
+    },
+    {
+      "id": "I48588906724",
+      "sourceId": "S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA",
+      "url": "https://www.mount-royal.ca/heritage/getperson.php?personID=I4994&tree=godbout"
+    },
+    {
+      "id": "I48588906724",
+      "sourceId": "S_LAA_BOURGEOIS_MARGUERITE_PARISH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bourgeois_Marguerite&pid=18611"
+    },
+    {
+      "id": "I40538615127",
+      "sourceId": "S_LAA_POIRIER_BOUDROT_1714_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014498"
+    },
+    {
+      "id": "I40538615127",
+      "sourceId": "S_LAA_MARGUERITE_BOUDROT_BURIAL_1718",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1548"
+    },
+    {
+      "id": "I40538615127",
+      "sourceId": "S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE",
+      "url": "https://www.mount-royal.ca/heritage/getperson.php?personID=I10764&tree=godbout"
+    },
+    {
+      "id": "I350009872194",
+      "sourceId": "S_LAA_BABINEAU_1693_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014390"
+    },
+    {
+      "id": "I350009872194",
+      "sourceId": "S_LAA_MARGUERITE_BOUDROT_BURIAL_1718",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1548"
+    },
+    {
+      "id": "I350009872194",
+      "sourceId": "S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1272"
+    },
+    {
+      "id": "I350009872194",
+      "sourceId": "S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1302"
+    },
+    {
+      "id": "I40576142747",
+      "sourceId": "S_LAA_BABINEAU_1693_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014390"
+    },
+    {
+      "id": "I40576142747",
+      "sourceId": "S_LAA_MARGUERITE_BOUDROT_BURIAL_1718",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1548"
+    },
+    {
+      "id": "I40576142747",
+      "sourceId": "S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1272"
+    },
+    {
+      "id": "I40576142747",
+      "sourceId": "S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1302"
+    },
+    {
+      "id": "I_LAA_MARIE_BABINEAU_1692",
+      "sourceId": "S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1272"
+    },
+    {
+      "id": "I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU",
+      "sourceId": "S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1272"
+    },
+    {
+      "id": "I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU",
+      "sourceId": "S_LAA_BABINEAU_1693_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014390"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BABINEAU",
+      "sourceId": "S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1302"
+    },
+    {
+      "id": "I_LAA_CLAUDE_MELANSON_BABINEAU",
+      "sourceId": "S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1302"
+    },
+    {
+      "id": "I_LAA_CLAUDE_MELANSON_BABINEAU",
+      "sourceId": "S_LAA_MELANSON_1693_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+    },
+    {
+      "id": "I40538616514",
+      "sourceId": "S_LAA_POIRIER_BOUDROT_1714_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014498"
+    },
+    {
+      "id": "I40538616460",
+      "sourceId": "S_LAA_POIRIER_CHILDREN_1693_CENSUS",
+      "url": "https://www.wikitree.com/wiki/Space:1693_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538616460",
+      "sourceId": "S_LAA_JEANNE_POIRIER_BEAUBASSIN_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-pr.php"
+    },
+    {
+      "id": "I40538616401",
+      "sourceId": "S_LAA_POIRIER_POTHIER_1700_CENSUS",
+      "url": "https://www.wikitree.com/wiki/Space:1700_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538616401",
+      "sourceId": "S_LAA_POIRIER_CHILDREN_1693_CENSUS",
+      "url": "https://www.wikitree.com/wiki/Space:1693_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538616401",
+      "sourceId": "S_LAA_POIRIER_POTHIER_1710_HERITAGE",
+      "url": "https://annapolisheritagesociety.com/wp-content/uploads/2024/05/Acadian-walking-tour-map-English.pdf#page=1"
+    },
+    {
+      "id": "I352484826681",
+      "sourceId": "S_LAA_BOUDROT_1671_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014343"
+    },
+    {
+      "id": "I352484826681",
+      "sourceId": "S_LAA_BABINEAU_1693_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014390"
+    },
+    {
+      "id": "I352484826681",
+      "sourceId": "S_LAA_FRANCOISE_BOUDROT_DGFA",
+      "url": "https://www.mount-royal.ca/heritage/getperson.php?personID=I5008&tree=godbout"
     }
   ],
   "historicalAliasEvidence": [

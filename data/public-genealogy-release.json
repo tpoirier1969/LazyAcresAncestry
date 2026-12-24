@@ -6915,7 +6915,12 @@
         "1 BIRT\n2 DATE ABT 1620\n2 SOUR @S_LAA_MICHELLE_AUCOIN_1620_BAPTISM@",
         "1 BAPM\n2 DATE 29 JAN 1620\n2 PLAC Les Sables-d’Olonne, Vendée, France\n2 SOUR @S_LAA_MICHELLE_AUCOIN_1620_BAPTISM@",
         "1 DEAT\n2 DATE 17 DEC 1706\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MICHELLE_AUCOIN_1620_BAPTISM@",
-        "1 BURI\n2 DATE 18 DEC 1706\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MICHELLE_AUCOIN_1620_BAPTISM@"
+        "1 BURI\n2 DATE 18 DEC 1706\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MICHELLE_AUCOIN_1620_BAPTISM@",
+        "1 BURI\n2 DATE 18 DEC 1706\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_AUCOIN_BURIAL_1706@",
+        "1 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_1693_WIDOW@",
+        "1 SOUR @S_LAA_AUCOIN_BURIAL_1706@"
       ]
     },
     {
@@ -7229,7 +7234,13 @@
       "add": [
         "1 FAMS @F_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT@",
         "1 SOUR @S_LAA_BOURG_LANDRY_1671_CENSUS@",
-        "1 SOUR @S_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT_HISTORICAL@"
+        "1 SOUR @S_LAA_FRANCOIS_BOURG_MARGUERITE_BOUDROT_HISTORICAL@",
+        "1 FAMS @F2373@",
+        "1 BURI\n2 DATE 9 NOV 1718\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "1 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@"
       ]
     },
     {
@@ -7594,10 +7605,16 @@
       "id": "I352484826681",
       "kind": "INDI",
       "before": "f34fcc64bbe8597c1cfad4a6f40dcc5124444534f222e64d9ccfe6798527c2fa",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
         "1 FAMC @F2343@",
         "1 SOUR @S_LAA_PIERRE_LANDRY_MADELEINE_ROBICHAUD_DGFA@",
+        "1 DEAT\n2 DATE AFT 1714\n2 SOUR @S_LAA_FRANCOISE_BOUDROT_DGFA@",
+        "1 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_FRANCOISE_BOUDROT_DGFA@",
         "1 NAME Francoise /Boudrot/\n2 GIVN Francoise\n2 SURN Boudrot"
       ]
     },
@@ -14956,6 +14973,195 @@
       ]
     },
     {
+      "id": "I40538615129",
+      "kind": "INDI",
+      "before": "8dca7e90e3e67d0772120a301e02fce4a8173babdedf2ea877d3de402a6b39b4",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1600\n2 PLAC France\n2 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 DEAT\n2 DATE BET 20 AUG 1688 AND 1693\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@",
+        "1 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_1693_WIDOW@",
+        "1 SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BOUDROT_1655",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Boudrot/",
+        "1 SEX M",
+        "1 FAMC @F2343@",
+        "1 BIRT\n2 DATE ABT 1655\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 DEAT\n2 DATE BEF 30 NOV 1679\n2 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 FAMS @F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURGEOIS_1658",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bourgeois/",
+        "1 SEX F",
+        "1 FAMC @F2055@",
+        "1 BIRT\n2 DATE ABT 1658\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@",
+        "1 DEAT\n2 DATE AUG 1732\n2 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@",
+        "1 SOUR @S_LAA_BOURGEOIS_1671_CENSUS@",
+        "1 BURI\n2 DATE 9 AUG 1732\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@",
+        "1 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@",
+        "1 FAMS @F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS@"
+      ]
+    },
+    {
+      "id": "I48588906724",
+      "kind": "INDI",
+      "before": "a3b5909fde1411f7f282fc07603d24e859911a30949a01a61bf8c960c96caa2f",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 1678\n2 PLAC Pisiguit, Acadia New, France",
+        "1 BIRT\n2 DATE ABT 1677\n2 PLAC Acadia\n2 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 FAMC @F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS@",
+        "1 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@"
+      ]
+    },
+    {
+      "id": "I40538615127",
+      "kind": "INDI",
+      "before": "adbf41a329e6355549f24f020bf8d44c21de5f9085581ef658ebca9d02b8c57d",
+      "drop": [
+        "1 FAMS @F2373@",
+        "1 DEAT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1714\n2 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@",
+        "1 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@",
+        "1 SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "1 SOUR @S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I40576142747",
+      "kind": "INDI",
+      "before": "5b56684dc50c8076c17d46bf51b32faee76b28b13a31871f0bbd6ccbe59dc3c8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_MARGUERITE_BOUDROT_BURIAL_1718@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_BABINEAU_1692",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babineau/",
+        "1 SEX F",
+        "1 FAMC @F2373@",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Acadia\n2 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 FAMS @F_LAA_MARIE_BABINEAU_1692_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Landry/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT@",
+        "1 BIRT\n2 DATE ABT 1690\n2 PLAC Acadia\n2 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 FAMS @F_LAA_MARIE_BABINEAU_1692_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BABINEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babineau/",
+        "1 SEX F",
+        "1 FAMC @F2373@",
+        "1 BIRT\n2 DATE BEF 1714\n2 PLAC Acadia\n2 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 FAMS @F_LAA_MARGUERITE_BABINEAU_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_MELANSON_BABINEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Melanson/",
+        "1 SEX M",
+        "1 FAMC @F2729@",
+        "1 BIRT\n2 DATE ABT 1690\n2 PLAC Acadia\n2 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 SOUR @S_LAA_MELANSON_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 FAMS @F_LAA_MARGUERITE_BABINEAU_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I40538616514",
+      "kind": "INDI",
+      "before": "a537411139c0b15e5d8e98fab3f93d00ce7bc8bd445b2c8d305b40e8b5add985",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I40538616460",
+      "kind": "INDI",
+      "before": "ceae76fd1f08fd845b3f8b14a13356050ec29db471ea11e966b7f9123429cb34",
+      "drop": [
+        "1 FAMS @F601@",
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1686\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_JEANNE_POIRIER_BEAUBASSIN_REGISTER@",
+        "1 DEAT\n2 DATE AFT 1693\n2 SOUR @S_LAA_POIRIER_CHILDREN_1693_CENSUS@",
+        "1 SOUR @S_LAA_POIRIER_CHILDREN_1693_CENSUS@",
+        "1 SOUR @S_LAA_JEANNE_POIRIER_BEAUBASSIN_REGISTER@"
+      ]
+    },
+    {
+      "id": "I40538616401",
+      "kind": "INDI",
+      "before": "60b00f83da33cf23bb81c34965afe123a778cd31b25e70f452d463b436c91d54",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 1710\n2 SOUR @S_LAA_POIRIER_POTHIER_1710_HERITAGE@",
+        "1 FAMS @F601@",
+        "1 SOUR @S_LAA_POIRIER_POTHIER_1700_CENSUS@",
+        "1 SOUR @S_LAA_POIRIER_CHILDREN_1693_CENSUS@",
+        "1 SOUR @S_LAA_POIRIER_POTHIER_1710_HERITAGE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -16335,7 +16541,8 @@
         "1 WIFE @I_LAA_MARIE_DUGAS_MELANSON_1648@",
         "1 CHIL @I_LAA_MARIE_MELANSON_1664@",
         "1 CHIL @I_LAA_MARGUERITE_MELANSON_1666@",
-        "1 CHIL @I_LAA_ANNE_MELANSON_1668@"
+        "1 CHIL @I_LAA_ANNE_MELANSON_1668@",
+        "1 CHIL @I_LAA_CLAUDE_MELANSON_BABINEAU@"
       ]
     },
     {
@@ -17391,10 +17598,18 @@
       "before": "5287fb33dc7b4f3465c1d47b1cba7c77c2575fc0bc59d5bfec97623a52ecf299",
       "drop": [
         "1 CHIL @I40576142716@",
-        "1 CHIL @I40538615128@"
+        "1 CHIL @I40576142737@",
+        "1 CHIL @I350009872193@",
+        "1 CHIL @I40538615128@",
+        "1 MARR"
       ],
       "add": [
-        "1 CHIL @I352484826681@"
+        "1 CHIL @I352484826681@",
+        "1 MARR\n2 DATE ABT 1641\n2 SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@",
+        "1 SOUR @S_LAA_BOUDROT_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_1686_ORIGINAL@",
+        "1 SOUR @S_LAA_BOUDROT_HISTORICAL_FAMILY@",
+        "1 CHIL @I_LAA_JEAN_BOUDROT_1655@"
       ]
     },
     {
@@ -17631,7 +17846,8 @@
         "1 CHIL @I_LAA_PIERRE_LANDRY_CLAUDE1704@",
         "1 MARR\n2 DATE ABT 1684\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
         "1 SOUR @S_LAA_LANDRY_ELDER_FRANCOGENE@",
-        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@"
+        "1 SOUR @S_LAA_CLAUDE_LANDRY_MARGUERITE_THERIOT_1704@",
+        "1 CHIL @I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU@"
       ]
     },
     {
@@ -19903,6 +20119,98 @@
         "1 MARR\n2 DATE 16 AUG 1925\n2 PLAC Sacred Heart Catholic Church, Palmerton, Carbon County, Pennsylvania, USA\n2 SOUR @S_LAA_SIDDLOW_RAKUS_1975_LEGISLATIVE_JOURNAL@",
         "1 SOUR @S_LAA_JEAN_SIDDLOW_HALMI_OBIT_2023@",
         "1 SOUR @S_LAA_SIDDLOW_RAKUS_1975_LEGISLATIVE_JOURNAL@"
+      ]
+    },
+    {
+      "id": "F2055",
+      "kind": "FAM",
+      "before": "b33d75625dba20c590faabb18ef1dc79ce0a43dc10dee9b882ff7137bbfa9518",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_MARGUERITE_BOURGEOIS_1658@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_BOUDROT_MARGUERITE_BOURGEOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_BOUDROT_1655@",
+        "1 WIFE @I_LAA_MARGUERITE_BOURGEOIS_1658@",
+        "1 CHIL @I48588906724@",
+        "1 MARR\n2 DATE ABT 1676\n2 PLAC Acadia\n2 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@",
+        "1 SOUR @S_LAA_BOURGEOIS_MARGUERITE_PARISH@",
+        "1 SOUR @S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA@"
+      ]
+    },
+    {
+      "id": "F2373",
+      "kind": "FAM",
+      "before": "c3fdfdab3600e7fa94804239cdcdac0f430b77674775e2915cae701d0313b623",
+      "drop": [
+        "1 WIFE @I40538615127@"
+      ],
+      "add": [
+        "1 WIFE @I350009872194@",
+        "1 MARR\n2 DATE BEF 1693\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_BABINEAU_1693_ORIGINAL@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 CHIL @I_LAA_MARIE_BABINEAU_1692@",
+        "1 CHIL @I_LAA_MARGUERITE_BABINEAU@"
+      ]
+    },
+    {
+      "id": "F_LAA_MARIE_BABINEAU_1692_MARRIAGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLAUDE_LANDRY_MARIE_BABINEAU@",
+        "1 WIFE @I_LAA_MARIE_BABINEAU_1692@",
+        "1 MARR\n2 DATE 23 APR 1711\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@",
+        "1 SOUR @S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711@"
+      ]
+    },
+    {
+      "id": "F_LAA_MARGUERITE_BABINEAU_MARRIAGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLAUDE_MELANSON_BABINEAU@",
+        "1 WIFE @I_LAA_MARGUERITE_BABINEAU@",
+        "1 MARR\n2 DATE 22 JAN 1714\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@",
+        "1 SOUR @S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714@"
+      ]
+    },
+    {
+      "id": "F547",
+      "kind": "FAM",
+      "before": "b0587028e41b5644befb23e57f03b950c5252527f67c22010d65a69d770136a3",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1673\n2 SOUR @S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE@",
+        "1 SOUR @S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE@",
+        "1 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F601",
+      "kind": "FAM",
+      "before": "c851d530eff1410a86049020749c2b27532c4ec6bacbdee08ffeb1007cde8d6c",
+      "drop": [
+        "1 WIFE @I40538616460@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 WIFE @I40538616401@",
+        "1 MARR\n2 DATE ABT 1699\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_POIRIER_POTHIER_1700_CENSUS@",
+        "1 SOUR @S_LAA_POIRIER_POTHIER_1700_CENSUS@",
+        "1 SOUR @S_LAA_POIRIER_POTHIER_1710_HERITAGE@"
       ]
     },
     {
@@ -24494,6 +24802,46 @@
       ]
     },
     {
+      "id": "S_LAA_AUCOIN_BURIAL_1706",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p344; Michelle Aucoin died17 Dec1706 and buried18 Dec1706, recorded age more than95, wife of Michel Boudrot. Census ages conflict.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1419"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUDROT_1671_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC Acadia census reel C-2572 e002014343, right page middle, original visually inspected. Michel Boudrot farmer aged 71, wife Michelle Aucoin 53; eleven children explicitly named: Francoise, Jeanne, Marguerite, Charles, Marie, Jehan, Abraham, Michel, Olivier, Claude, Francois. Exact dates not inferred.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014343"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUDROT_1686_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC census C-2572 e002014349, opening Port Royal page for 1686: Michel Boudrot, lieutenant-general of the jurisdiction of Port Royal, 85; Michelle Aucoin his wife 65, sons Michel 26 and Francois 20. Original inspected.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014349"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUDROT_1693_WIDOW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC census C-2572 e002014391, upper left; Michelle Aucoin widow age78, son Francois 28 and Magdeleine Belliveau 16. Original inspected.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+      ]
+    },
+    {
       "id": "S_LAA_JEANNE_AUCOIN_1630_BAPTISM",
       "kind": "SOUR",
       "before": null,
@@ -24621,6 +24969,46 @@
       "add": [
         "1 TITL Nova Scotia Archives, Port-Royal parish marriage of Joseph Comeau 24 Nov1710",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1265"
+      ]
+    },
+    {
+      "id": "S_LAA_MARGUERITE_BOUDROT_BURIAL_1718",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p361: death and burial of Marguerite Boudrot on 9 Nov1718, age70, wife of Jean Babinot. Distinct from sister Marie spouse of Michel Poirier.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1548"
+      ]
+    },
+    {
+      "id": "S_LAA_BABINEAU_1693_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC original 1693 census e002014390, right page, Jean Babineau 35, Marguerite Boudrot 44, Marie their daughter 1; Pierre Bourg 10. Also names Claude Landry with his wife Marguerite Theriot and son Claude age3. Original inspected.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014390"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIE_BABINEAU_CLAUDE_LANDRY_1711",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p300: marriage 23 Apr1711 Claude Landry (parents Claude Landry and Marguerite Terriot) and Marie Babineau (parents Jean Babineau and Marguerite Boudrot).",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1272"
+      ]
+    },
+    {
+      "id": "S_LAA_MARGUERITE_BABINOT_CLAUDE_MELANSON_1714",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p310: marriage 22 Jan1714, Claude Melanson, son of deceased Charles Melanson and Marie Dugast, and Marguerite Babinot, daughter of Jean Babinot and Marguerite Boudrot.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1302"
       ]
     },
     {
@@ -24771,6 +25159,16 @@
       "add": [
         "1 TITL Nova Scotia Archives, Pierre Dupuis burial 9 Sep1709",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1455"
+      ]
+    },
+    {
+      "id": "S_LAA_FRANCOISE_BOUDROT_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp184–185,1402–1411 cited: Francoise Boudrot age29 in 1671, widow of Etienne Robichaud; appears in 1714, death after1714 without exact burial.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I5008&tree=godbout"
       ]
     },
     {
@@ -27911,6 +28309,116 @@
       ]
     },
     {
+      "id": "S_LAA_BOUDROT_HISTORICAL_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annapolis Heritage Society family history, based on published Acadian census and historical records; Michel alive at retirement 20 Aug1688, widow in 1693 census. Eleven children, approximate origin in France not proved.",
+        "1 WWW https://annapolisheritagesociety.com/genealogy/family-histories/acadian-boudreau-family/"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUDROT_JEAN_BOURGEOIS_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Reputable genealogy cites Stephen White DGFA pp185,189 and Beaubassin marriage record: Jean Boudrot born ca1655, married Marguerite Bourgeois ca1676, died before her 30 Nov1679 remarriage; daughter Marie Anne Boudrot, wife of Pierre Arseneau.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I4994&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_BOURGEOIS_MARGUERITE_PARISH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines family entry identifies Marguerite Bourgeois daughter of Jacques Bourgeois and Jeanne Trahan, Jean Boudreau as first husband, Anne Boudreau born ca1677, later 30 Nov1679 remarriage; Stephen White burial 9 Aug1732.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bourgeois_Marguerite&pid=18611"
+      ]
+    },
+    {
+      "id": "S_LAA_BOURGEOIS_1671_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC original 1671 census e002014342, top left, Jacques Bourgeois and Jeanne Trahan with children including Marguerite age13. Original inspected.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014342"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_BOUDROT_1714_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LAC Acadia 1714 census reel C2572 e002014498, household9: Michel Poirier and wife Marie Boudrot, sons Francois, Jacques, Joseph and orphan Paul Boudrot. Original image visually inspected; both spouses documented living, not a widow.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014498"
+      ]
+    },
+    {
+      "id": "S_LAA_MARIE_BOUDROT_POIRIER_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp195–196 cited for Marie Boudrot, wife of Michel Poirier ca1673; 1686,1693,1700 censuses distinguish family, 1714 original names both spouses.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I10764&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_MELANSON_1693_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original LAC census image e002014391 lists Charles Melanson, wife Marie Dugas and son Claude age3. Original inspected.",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+      ]
+    },
+    {
+      "id": "S_LAA_JEANNE_POIRIER_BEAUBASSIN_REGISTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene historical Acadian family dictionary, Beaubassin ACR-1 cites Jeanne Poirier baptism between 27 Jan and 2 Mar1686, born preceding night; exact day not established.",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-pr.php"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_CHILDREN_1693_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Precise transcription of LAC C2572 images105–106 for Michel Poirier and Marie Boudrot with their distinct daughters Anne age15 and Jeanne age7.",
+        "1 WWW https://www.wikitree.com/wiki/Space:1693_Acadian_Census_Transcript"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_POTHIER_1710_HERITAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annapolis Heritage Society historical map of Port Royal 1710, specifically identifies Jean Pothier as widower of Anne Poirier.",
+        "1 WWW https://annapolisheritagesociety.com/wp-content/uploads/2024/05/Acadian-walking-tour-map-English.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_POTHIER_1700_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Transcription with exact original LAC C2572 image170, Beaubassin 1699–1700 census, Jean Potier 28 and Anne Poirier 22; 1693 census images105–106 separately names Anne 15 and Jeanne 7 in Michel Poirier and Marie Boudrot family.",
+        "1 WWW https://www.wikitree.com/wiki/Space:1700_Acadian_Census_Transcript"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -29423,6 +29931,22 @@
       "id": "I40569435448",
       "kind": "INDI",
       "before": "1676df5b0de2e1e84a771018b712e8ef822b7252f425bf0bab0eb135fcfb5390",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40576142737",
+      "kind": "INDI",
+      "before": "0cac1fd53e3a90e9ffb0757dd2a3a8e32bf9ef62b66a69a155f3ea4d42ca3099",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350009872193",
+      "kind": "INDI",
+      "before": "5edf884843a6106bfb6130138580cb48b468cf0d8a1bbc3d5783647a5336987e",
       "drop": [],
       "add": [],
       "retire": true

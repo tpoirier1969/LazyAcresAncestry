@@ -3839,7 +3839,10 @@
       "before": "4e7c147d18b1491504ca31cd1f19f81cf1004082dd3c97ed2d61a19228af2737",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+        "1 SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@",
+        "1 SOUR @S_LAA_LISET_1950_HENNEPIN@",
+        "1 SOUR @S_LAA_LISET_SUNCITY_1962@",
+        "1 SOUR @S_LAA_LISET_SUNCITY_1968@"
       ]
     },
     {
@@ -9864,9 +9867,24 @@
       "id": "I40538615166",
       "kind": "INDI",
       "before": "278c341d686b41502f1a25de69d808cedb82bfbb5bb6dbc05d3da25f8d375334",
-      "drop": [],
+      "drop": [
+        "1 NAME Tony (Antonio) Matteo /Bucco/",
+        "1 NAME Toney /Bucco/",
+        "1 NAME Tony /Bucco/",
+        "1 FAMS @F934@",
+        "1 SOUR @S_438005688@",
+        "1 BIRT"
+      ],
       "add": [
+        "1 NAME Tony (Antonio) Matteo /Bucco/\n2 GIVN Tony (Antonio) Matteo\n2 SURN Bucco",
+        "1 NAME Toney /Bucco/\n2 GIVN Toney\n2 SURN Bucco",
+        "1 NAME Tony /Bucco/\n2 GIVN Tony\n2 SURN Bucco",
+        "1 BIRT\n2 DATE 27 JAN 1882\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_UDINE_MANIAGO_LEVA_1882_ANTONIO_BUCCO@\n2 SOUR @S_LAA_MICHIGAN_DEATH_BUCCO_1927_1940@",
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@"
+      ],
+      "dropGroupDigests": [
+        "c18970f31e996d46c636332895e4ac6193ec6711db4652132e3b4934fd4fe436",
+        "62365a1641c403a061566f0651fd59db9d4834dc5083dc165aabceb25abd4a32"
       ]
     },
     {
@@ -16192,7 +16210,9 @@
         "1 SEX M",
         "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
         "1 BIRT\n2 DATE 20 MAR 1885\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1885@",
-        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1885@"
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1885@",
+        "1 FAMS @F934@",
+        "1 SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
       ]
     },
     {
@@ -16220,7 +16240,60 @@
         "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
         "1 BIRT\n2 DATE 28 OCT 1880\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
         "1 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
-        "1 SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
+        "1 SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@",
+        "1 SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
+      ]
+    },
+    {
+      "id": "I40538615600",
+      "kind": "INDI",
+      "before": "24ff17816b763273404f0c636520eae3953efd0b3d973d44e7b0dd2c0bf5e1c1",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 19 Feb 1897\n2 PLAC Ishpeming, Michigan\n2 SOUR @S_LAA_ADA_LISET_MN_DEATH_1991@",
+        "1 SOUR @S_LAA_ADA_LISET_MN_DEATH_1991@",
+        "1 SOUR @S_LAA_LISET_1950_HENNEPIN@",
+        "1 SOUR @S_LAA_ADA_LISET_NURSE_1948@",
+        "1 SOUR @S_LAA_LISET_SUNCITY_1962@",
+        "1 SOUR @S_LAA_LISET_SUNCITY_1968@"
+      ]
+    },
+    {
+      "id": "I40538616031",
+      "kind": "INDI",
+      "before": "22e2b378be8a3eb000d9ddc3d49b78aa8d44f525034ba55f52ed5c90badbf25d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_LISET_1950_HENNEPIN@"
+      ]
+    },
+    {
+      "id": "I40538616028",
+      "kind": "INDI",
+      "before": "5a0940449765a5354e20e7775fa4cc23060807534be879ea43a1e6eb275ae8c1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_LISET_1950_HENNEPIN@"
+      ]
+    },
+    {
+      "id": "I352094453641",
+      "kind": "INDI",
+      "before": "39aedc6816c336d6a3b3a00c026b3b1752e6829561da95d53caa53b1d4825fdd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
+      ]
+    },
+    {
+      "id": "I352094453642",
+      "kind": "INDI",
+      "before": "34d884af5af217c47b5374ae27ee25f6ea15eb8d655a62f47bdd39c422caa3a4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
       ]
     },
     {
@@ -21607,6 +21680,18 @@
       ]
     },
     {
+      "id": "F934",
+      "kind": "FAM",
+      "before": "6007aacb91b564dc2752b032c4b47a492c5f6d04ffb60ce69f932b641cbe71cd",
+      "drop": [
+        "1 HUSB @I40538615166@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_ANTONIO_BUCCO_1885@",
+        "1 SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -23709,6 +23794,36 @@
       "add": [
         "1 TITL Norway 1910 Bremanger Liseth household — Ole, Jørgine and Peder, 22 July 1890",
         "1 WWW https://xml.arkivverket.no/folketellinger/hefter/1910/14Sogn_og_fjordane/f9101438_hefte.pdf#page=25"
+      ]
+    },
+    {
+      "id": "S_LAA_LISET_1950_HENNEPIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1950 U.S. census, Hennepin, MN, ED 27-70, written sheet 1, 24 April, dwelling 7 lines 17–19: Bard R. Liset, 58, naturalized Norwegian carpenter at government sanitarium; Ada 54 born Michigan, practical nurse, both 40 hours weekly; daughter Marjorie 17 Minnesota. Dwelling 9 lines 22–25: Robert H. Liset, 27, accountant in flour milling, separate household.",
+        "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Minnesota/43290879-Minnesota-187306/43290879-Minnesota-187306-0002.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_LISET_SUNCITY_1962",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sun City Arizona 1962 Fall city directory, PDF page 57: Baard and Ada Liset.",
+        "1 WWW https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-AZ-City-Directory-1962-Fall.pdf#page=57"
+      ]
+    },
+    {
+      "id": "S_LAA_LISET_SUNCITY_1968",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sun City Arizona 1968–1969 directory, printed page 71, PDF page 74: Baard and Ada Liset, former residence Minnetonka, Baard carpenter.",
+        "1 WWW https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-Directory-1968-1969.pdf#page=74"
       ]
     },
     {
@@ -30673,6 +30788,16 @@
       ]
     },
     {
+      "id": "S_LAA_BUCCO_1910_MICHIGAMME_F135",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1910 U.S. census Michigamme, Marquette County, Michigan, ED 195, sheet 7A stamped p98, family 135, lines 44–47. Tony Bucco age 25, Italy, iron miner, arrived 1909, married three years; Marie wife age 22; Marie daughter age 1; Emil brother age 30. Age and brother match Antonio born 20 March 1885 to Domenico Bucco and Maria Palleva (official levy), and Emilio 1909 manifest identifies father Domenico and brother Antonio in Princeton. This is the best-supported household identification; marriage and subsequent residence unverified. Distinct from Antonio born 27 January 1882 to Giovanni Battista and Caterina Stella, documented with wife Paulina.",
+        "1 WWW https://archive.org/download/13thcensus1910po662unit/page/n716.jpg"
+      ]
+    },
+    {
       "id": "S_LAA_ASUD_ANGELO_BUCCO_1887",
       "kind": "SOUR",
       "before": null,
@@ -30680,6 +30805,26 @@
       "add": [
         "1 TITL Official Friuli In Prin levy detail IT/ASUD/LEVA/1887/E.419/MNG/L-315; Angelo Bucco born 24 Aug 1887 Andreis, son Domenico Bucco and Maria Palleva.",
         "1 WWW https://friulinprin.cultura.gov.it/person/239772"
+      ]
+    },
+    {
+      "id": "S_LAA_ADA_LISET_MN_DEATH_1991",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Minnesota Historical Society death index certificate 1991-MN-001178, Ada S. Liset. Born 19 February 1897; died 28 January 1991, Hennepin County; maternal maiden name Maki. Later official vital record supports 1897 rather than May 1896 from census. Original birth register remains unlocated.",
+        "1 WWW https://www.mnhs.org/search/people/record?uuid=bff9cf49-be4d-437d-9cf5-3289cb949e99&record_type=death-records&recordType=death-records"
+      ]
+    },
+    {
+      "id": "S_LAA_ADA_LISET_NURSE_1948",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Minnesota State Board of Examiners of Nurses, published list of practical nurses licensed to practice, 20 November 1948, entry 656 Ada Liset, Oak Terrace, PDF page 4.",
+        "1 WWW https://www.lrl.mn.gov/archive/sos/film/pdf/10712.pdf#page=4"
       ]
     },
     {

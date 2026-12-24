@@ -2336,7 +2336,10 @@
       "id": "I40538616025",
       "drop": [],
       "take": [
-        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@"
+        "SOUR @S_LAA_NORWAY_1900_LISETH_HOUSEHOLD@",
+        "SOUR @S_LAA_LISET_1950_HENNEPIN@",
+        "SOUR @S_LAA_LISET_SUNCITY_1962@",
+        "SOUR @S_LAA_LISET_SUNCITY_1968@"
       ]
     },
     {
@@ -7567,9 +7570,20 @@
     },
     {
       "id": "I40538615166",
-      "drop": [],
+      "drop": [
+        "BIRT",
+        "FAMS @F934@",
+        "SOUR @S_438005688@",
+        "NAME"
+      ],
       "take": [
-        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@"
+        "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
+        "NAME",
+        "BIRT"
+      ],
+      "dropGroupDigests": [
+        "c18970f31e996d46c636332895e4ac6193ec6711db4652132e3b4934fd4fe436",
+        "62365a1641c403a061566f0651fd59db9d4834dc5083dc165aabceb25abd4a32"
       ]
     },
     {
@@ -11412,11 +11426,50 @@
         "BIRT",
         "FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
         "SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
-        "SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
+        "SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@",
+        "SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
       ],
       "drop": [
         "BIRT",
         "FAMC @F715@"
+      ]
+    },
+    {
+      "id": "I40538615600",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_ADA_LISET_MN_DEATH_1991@",
+        "SOUR @S_LAA_LISET_1950_HENNEPIN@",
+        "SOUR @S_LAA_ADA_LISET_NURSE_1948@",
+        "SOUR @S_LAA_LISET_SUNCITY_1962@",
+        "SOUR @S_LAA_LISET_SUNCITY_1968@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I40538616031",
+      "take": [
+        "SOUR @S_LAA_LISET_1950_HENNEPIN@"
+      ]
+    },
+    {
+      "id": "I40538616028",
+      "take": [
+        "SOUR @S_LAA_LISET_1950_HENNEPIN@"
+      ]
+    },
+    {
+      "id": "I352094453641",
+      "take": [
+        "SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
+      ]
+    },
+    {
+      "id": "I352094453642",
+      "take": [
+        "SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
       ]
     }
   ],
@@ -14930,6 +14983,16 @@
     },
     {
       "id": "F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA"
+    },
+    {
+      "id": "F934",
+      "take": [
+        "HUSB @I_LAA_ANTONIO_BUCCO_1885@",
+        "SOUR @S_LAA_BUCCO_1910_MICHIGAMME_F135@"
+      ],
+      "drop": [
+        "HUSB @I40538615166@"
+      ]
     }
   ],
   "retire": [
@@ -25504,6 +25567,76 @@
       "id": "I352093461907",
       "sourceId": "S_LAA_ASUD_EMILIO_1909_MANIFEST",
       "url": "https://archive.org/download/passengercrewlis1385unit/page/n292.jpg"
+    },
+    {
+      "id": "I40538615600",
+      "sourceId": "S_LAA_ADA_LISET_MN_DEATH_1991",
+      "url": "https://www.mnhs.org/search/people/record?uuid=bff9cf49-be4d-437d-9cf5-3289cb949e99&record_type=death-records&recordType=death-records"
+    },
+    {
+      "id": "I40538615600",
+      "sourceId": "S_LAA_LISET_1950_HENNEPIN",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Minnesota/43290879-Minnesota-187306/43290879-Minnesota-187306-0002.jpg"
+    },
+    {
+      "id": "I40538615600",
+      "sourceId": "S_LAA_ADA_LISET_NURSE_1948",
+      "url": "https://www.lrl.mn.gov/archive/sos/film/pdf/10712.pdf#page=4"
+    },
+    {
+      "id": "I40538615600",
+      "sourceId": "S_LAA_LISET_SUNCITY_1962",
+      "url": "https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-AZ-City-Directory-1962-Fall.pdf#page=57"
+    },
+    {
+      "id": "I40538615600",
+      "sourceId": "S_LAA_LISET_SUNCITY_1968",
+      "url": "https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-Directory-1968-1969.pdf#page=74"
+    },
+    {
+      "id": "I40538616025",
+      "sourceId": "S_LAA_LISET_1950_HENNEPIN",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Minnesota/43290879-Minnesota-187306/43290879-Minnesota-187306-0002.jpg"
+    },
+    {
+      "id": "I40538616025",
+      "sourceId": "S_LAA_LISET_SUNCITY_1962",
+      "url": "https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-AZ-City-Directory-1962-Fall.pdf#page=57"
+    },
+    {
+      "id": "I40538616025",
+      "sourceId": "S_LAA_LISET_SUNCITY_1968",
+      "url": "https://delwebbsuncitiesmuseum.org/wp-content/uploads/2024/02/Sun-City-Directory-1968-1969.pdf#page=74"
+    },
+    {
+      "id": "I40538616031",
+      "sourceId": "S_LAA_LISET_1950_HENNEPIN",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Minnesota/43290879-Minnesota-187306/43290879-Minnesota-187306-0002.jpg"
+    },
+    {
+      "id": "I40538616028",
+      "sourceId": "S_LAA_LISET_1950_HENNEPIN",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Minnesota/43290879-Minnesota-187306/43290879-Minnesota-187306-0002.jpg"
+    },
+    {
+      "id": "I_LAA_ANTONIO_BUCCO_1885",
+      "sourceId": "S_LAA_BUCCO_1910_MICHIGAMME_F135",
+      "url": "https://archive.org/download/13thcensus1910po662unit/page/n716.jpg"
+    },
+    {
+      "id": "I352094453641",
+      "sourceId": "S_LAA_BUCCO_1910_MICHIGAMME_F135",
+      "url": "https://archive.org/download/13thcensus1910po662unit/page/n716.jpg"
+    },
+    {
+      "id": "I352094453642",
+      "sourceId": "S_LAA_BUCCO_1910_MICHIGAMME_F135",
+      "url": "https://archive.org/download/13thcensus1910po662unit/page/n716.jpg"
+    },
+    {
+      "id": "I352093461907",
+      "sourceId": "S_LAA_BUCCO_1910_MICHIGAMME_F135",
+      "url": "https://archive.org/download/13thcensus1910po662unit/page/n716.jpg"
     }
   ],
   "historicalAliasEvidence": [

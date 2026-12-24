@@ -14375,6 +14375,33 @@
       ]
     },
     {
+      "id": "I352093461334",
+      "kind": "INDI",
+      "before": "5c8c9ae2f9aff906ea5b60affc7cb38be064055068af334f17cf70b4645f1ec9",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 11 SEP 1966\n2 SOUR @S_LAA_JOSEPH_PETER_BUCCO_VA_3557177@",
+        "1 BURI\n2 PLAC Long Island National Cemetery, New York, USA\n2 SOUR @S_LAA_JOSEPH_PETER_BUCCO_VA_3557177@",
+        "1 SOUR @S_LAA_JOSEPH_PETER_BUCCO_VA_3557177@"
+      ]
+    },
+    {
+      "id": "I352315080098",
+      "kind": "INDI",
+      "before": "eda2062d4e47d5281ba0e54438c0c65c435260d161e8714a5bceac60b020d3e6",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 6 DEC 1921\n2 PLAC Brantwood, Wisconsin, USA\n2 SOUR @S_LAA_KENNETH_M_MAKI_SSDI@",
+        "1 DEAT\n2 DATE 4 OCT 1995\n2 SOUR @S_LAA_KENNETH_M_MAKI_SSDI@",
+        "1 SOUR @S_LAA_KENNETH_M_MAKI_SSDI@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -26884,6 +26911,26 @@
       "add": [
         "1 TITL Grosse Pointe News, 2 Aug1956 p12, names Helen Eilola, nursing chairman of Detroit Red Cross, recruiting nurses for Chicago polio response",
         "1 WWW https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1950s/1956/pdf/1956-08-02.pdf#page=12"
+      ]
+    },
+    {
+      "id": "S_LAA_JOSEPH_PETER_BUCCO_VA_3557177",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL United States Department of Veterans Affairs, Nationwide Gravesite Locator dataset, decedent3557177; direct official JSON read 24 Dec2026. Joseph Peter Bucco, birth19 Mar1909, death11 Sep1966, U.S. Navy S1, Long Island National Cemetery. Exact death location and dates of military service not given.",
+        "1 WWW https://www.data.va.gov/resource/3u66-fxug.json?decedent_id=3557177"
+      ]
+    },
+    {
+      "id": "S_LAA_KENNETH_M_MAKI_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived biography Kenneth M Maki of Silver Lake, Wisconsin: birth6 Dec1921, death4 Oct1995, age73. Corroborates existing Social Security Applications and Claims entry 32667665; exact death place not established.",
+        "1 WWW https://www.ancientfaces.com/directory/name/kenneth-maki"
       ]
     },
     {

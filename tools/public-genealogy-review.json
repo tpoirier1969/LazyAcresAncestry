@@ -1039,7 +1039,16 @@
       "id": "I48574661187",
       "take": [
         "FAMS @F_LAA_GUIMOND_ROY_1685@",
-        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM"
       ]
     },
     {
@@ -1071,21 +1080,31 @@
     {
       "id": "I350187505618",
       "drop": [
-        "FAMC @F1417@"
+        "FAMC @F1417@",
+        "BIRT",
+        "BAPM"
       ],
       "take": [
         "FAMC @F_LAA_GUIMOND_ROY_1685@",
-        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
       "id": "I350187505614",
       "drop": [
-        "FAMC @F1417@"
+        "FAMC @F1417@",
+        "BIRT",
+        "BAPM"
       ],
       "take": [
         "FAMC @F_LAA_GUIMOND_ROY_1685@",
-        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -9324,6 +9343,132 @@
         "SOUR @S_LAA_PERHO_F711_F@",
         "SOUR @S_LAA_PERHO_F711_G@"
       ]
+    },
+    {
+      "id": "I48574661186",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_JOSEPH_GUIMOND_1695",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_GUIMOND_1697",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_MICHEL_BOUCARD_1635",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_BOUCARD_1640",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOISE_BOUCARD_1645",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAUL_BOUCARD_1647",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I350187505591",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_C@",
+        "SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ]
+    },
+    {
+      "id": "I350187505593",
+      "drop": [
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ]
+    },
+    {
+      "id": "I40538616921",
+      "drop": [
+        "NAME",
+        "FAMC @F652@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "NAME",
+        "FAMS @F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_BOUCHARD_ROY_T@",
+        "SOUR @S_LAA_BOUCHARD_ROY_M@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCARD_1672",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "SOUR @S_LAA_BOUCHARD_ROY_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_BOURASSA_1680",
+      "take": [
+        "SOUR @S_LAA_BOUCHARD_ROY_P@"
+      ]
+    },
+    {
+      "id": "I350187505619",
+      "drop": [
+        "FAMC @F1417@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "FAMC @F_LAA_PIERRE_BOUCARD_BOURASSA@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "SOUR @S_LAA_BOUCHARD_ROY_R@",
+        "SOUR @S_LAA_BOUCHARD_ROY_B@"
+      ]
     }
   ],
   "families": [
@@ -9783,15 +9928,23 @@
         "CHIL @I350187505616@",
         "CHIL @I350187505610@",
         "CHIL @I350187505618@",
-        "CHIL @I350187505614@"
+        "CHIL @I350187505614@",
+        "CHIL @I350187505620@",
+        "CHIL @I350187505619@"
       ],
       "take": [
         "MARR",
-        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
-      "id": "F_LAA_GUIMOND_ROY_1685"
+      "id": "F_LAA_GUIMOND_ROY_1685",
+      "take": [
+        "CHIL @I_LAA_CLAUDE_JOSEPH_GUIMOND_1695@",
+        "SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "CHIL @I_LAA_JEAN_BAPTISTE_GUIMOND_1697@"
+      ]
     },
     {
       "id": "F1913",
@@ -12270,6 +12423,34 @@
       "id": "F_LAA_ERIK_KUUSJARVI_ANDERS_MARIA",
       "drop": [],
       "take": []
+    },
+    {
+      "id": "F1539",
+      "take": [
+        "CHIL @I_LAA_MICHEL_BOUCARD_1635@",
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "CHIL @I_LAA_JEANNE_BOUCARD_1640@",
+        "CHIL @I_LAA_FRANCOISE_BOUCARD_1645@",
+        "CHIL @I_LAA_PAUL_BOUCARD_1647@",
+        "MARR",
+        "SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F652",
+      "drop": [
+        "CHIL @I40538616921@"
+      ]
+    },
+    {
+      "id": "F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN"
+    },
+    {
+      "id": "F_LAA_PIERRE_BOUCARD_BOURASSA"
     }
   ],
   "retire": [
@@ -12407,7 +12588,8 @@
     "I352503897779",
     "I352507428082",
     "I352467408932",
-    "F639"
+    "F639",
+    "I350187505620"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -20224,6 +20406,146 @@
       "id": "I_LAA_MARIA_MATTSDOTTER_KUUSJARVI_1811",
       "sourceId": "S_LAA_PERHO_F711_G",
       "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I48574661187",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I48574661186",
+      "sourceId": "S_LAA_BOUCHARD_ROY_N",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+    },
+    {
+      "id": "I48574661186",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I350187505618",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I350187505614",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I_LAA_CLAUDE_JOSEPH_GUIMOND_1695",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_GUIMOND_1697",
+      "sourceId": "S_LAA_BOUCHARD_ROY_A",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
+    },
+    {
+      "id": "I_LAA_MICHEL_BOUCARD_1635",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I_LAA_MICHEL_BOUCARD_1635",
+      "sourceId": "S_LAA_BOUCHARD_ROY_N",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+    },
+    {
+      "id": "I_LAA_JEANNE_BOUCARD_1640",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I_LAA_JEANNE_BOUCARD_1640",
+      "sourceId": "S_LAA_BOUCHARD_ROY_N",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_BOUCARD_1645",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I_LAA_FRANCOISE_BOUCARD_1645",
+      "sourceId": "S_LAA_BOUCHARD_ROY_N",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+    },
+    {
+      "id": "I_LAA_PAUL_BOUCARD_1647",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I_LAA_PAUL_BOUCARD_1647",
+      "sourceId": "S_LAA_BOUCHARD_ROY_N",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+    },
+    {
+      "id": "I350187505591",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I350187505591",
+      "sourceId": "S_LAA_BOUCHARD_ROY_C",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Clement&pid=7243"
+    },
+    {
+      "id": "I350187505591",
+      "sourceId": "S_LAA_BOUCHARD_ROY_F",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=3424"
+    },
+    {
+      "id": "I350187505593",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I350187505593",
+      "sourceId": "S_LAA_BOUCHARD_ROY_F",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=3424"
+    },
+    {
+      "id": "I40538616921",
+      "sourceId": "S_LAA_BOUCHARD_ROY_T",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=7238&pid=7237"
+    },
+    {
+      "id": "I40538616921",
+      "sourceId": "S_LAA_BOUCHARD_ROY_M",
+      "url": "https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCARD_1672",
+      "sourceId": "S_LAA_BOUCHARD_ROY_P",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Pierre&pid=27252"
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCARD_1672",
+      "sourceId": "S_LAA_BOUCHARD_ROY_T",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=7238&pid=7237"
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_BOURASSA_1680",
+      "sourceId": "S_LAA_BOUCHARD_ROY_P",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Pierre&pid=27252"
+    },
+    {
+      "id": "I350187505619",
+      "sourceId": "S_LAA_BOUCHARD_ROY_P",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Pierre&pid=27252"
+    },
+    {
+      "id": "I350187505619",
+      "sourceId": "S_LAA_BOUCHARD_ROY_R",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=106969&pid=33593"
+    },
+    {
+      "id": "I350187505619",
+      "sourceId": "S_LAA_BOUCHARD_ROY_B",
+      "url": "https://www.nekg-vt.com/DTM/dtm/antoine/d1.htm"
     }
   ],
   "historicalAliasEvidence": [

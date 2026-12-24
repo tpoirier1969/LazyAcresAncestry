@@ -1741,10 +1741,17 @@
       "id": "I48574661187",
       "kind": "INDI",
       "before": "23942aa9025aae4546ad0c9f3e01484ef1812643508edd8ef1aa30cc4f3bc600",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
         "1 FAMS @F_LAA_GUIMOND_ROY_1685@",
-        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "1 BIRT\n2 DATE ABT 1654\n2 PLAC Sens, Yonne, France\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BAPM\n2 DATE 10 MAR 1654\n2 PLAC Saint-Hilaire, Sens, Yonne, France\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 DEAT\n2 DATE 11 NOV 1719\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -1794,11 +1801,15 @@
       "kind": "INDI",
       "before": "5ca72f5f6567b8d1dfd23c35a38f9e5efc9dac013af84b391cfbc6e73b4eef49",
       "drop": [
-        "1 FAMC @F1417@"
+        "1 FAMC @F1417@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F_LAA_GUIMOND_ROY_1685@",
-        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "1 BIRT\n2 DATE 28 OCT 1690\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BAPM\n2 DATE 29 OCT 1690\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -1806,11 +1817,15 @@
       "kind": "INDI",
       "before": "e90c722004162cfe07ed9be87c0b98f4d7faa466e60af9ee27942a15c3cac82c",
       "drop": [
-        "1 FAMC @F1417@"
+        "1 FAMC @F1417@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F_LAA_GUIMOND_ROY_1685@",
-        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "1 BIRT\n2 DATE 27 APR 1693\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BAPM\n2 DATE 17 MAY 1693\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -12115,6 +12130,213 @@
       ]
     },
     {
+      "id": "I48574661186",
+      "kind": "INDI",
+      "before": "f5608495efd8ec843df27cd888c978131feffc34f991c7a75270e5fc92f28533",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1637\n2 PLAC Andilly, Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "1 DEAT\n2 DATE BEF 16 JAN 1684\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLAUDE_JOSEPH_GUIMOND_1695",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude Joseph /Guimond/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "1 BIRT\n2 DATE 3 JUN 1695\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BAPM\n2 DATE 5 JUN 1695\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 DEAT\n2 DATE BEF 14 JUN 1712\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BURI\n2 DATE 13 JUN 1712\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_GUIMOND_1697",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Guimond/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_GUIMOND_ROY_1685@",
+        "1 BIRT\n2 DATE 25 OCT 1697\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BAPM\n2 DATE 26 OCT 1697\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 DEAT\n2 DATE 26 OCT 1697\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 BURI\n2 DATE 27 OCT 1697\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_A@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_MICHEL_BOUCARD_1635",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Boucard/",
+        "1 SEX M",
+        "1 FAMC @F1539@",
+        "1 BAPM\n2 DATE 16 NOV 1635\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 BIRT\n2 DATE ABT 1635\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 NAME Michel /Bouchard/",
+        "1 FAMS @F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN@",
+        "1 DEAT\n2 DATE 14 APR 1709\n2 PLAC Hôtel-Dieu, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_BOUCARD_1640",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Boucard/",
+        "1 SEX F",
+        "1 FAMC @F1539@",
+        "1 BAPM\n2 DATE 5 OCT 1640\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 BIRT\n2 DATE ABT 1640\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOISE_BOUCARD_1645",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Boucard/",
+        "1 SEX F",
+        "1 FAMC @F1539@",
+        "1 BAPM\n2 DATE 10 DEC 1645\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 BIRT\n2 DATE ABT 1645\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAUL_BOUCARD_1647",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Boucard/",
+        "1 SEX M",
+        "1 FAMC @F1539@",
+        "1 BAPM\n2 DATE 13 JAN 1647\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 BIRT\n2 DATE ABT 1647\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@"
+      ]
+    },
+    {
+      "id": "I350187505591",
+      "kind": "INDI",
+      "before": "e89379cea1ee80561cfe4bd3003d08b6a1109c584945f8c28163d0ff857c1168",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE ABT 1662\n2 PLAC France\n2 SOUR @S_LAA_BOUCHARD_ROY_C@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_C@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ]
+    },
+    {
+      "id": "I350187505593",
+      "kind": "INDI",
+      "before": "1d30a3357e7c6f8a9ec23494935fd36cf51209205a5437029ad7f5374549fde8",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 30 APR 1648\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 BURI\n2 DATE 29 APR 1648\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ]
+    },
+    {
+      "id": "I40538616921",
+      "kind": "INDI",
+      "before": "aab0c707637da448f7b5be73e19636a27f9f2c3e9580b2e5f5cb53b8ca0c0947",
+      "drop": [
+        "1 NAME Madeleine /Trottain/",
+        "1 FAMC @F652@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marie /Trottain/\n2 GIVN Marie\n2 SURN Trottain",
+        "1 BIRT\n2 DATE ABT 1646\n2 PLAC Vendée, France\n2 SOUR @S_LAA_BOUCHARD_ROY_T@",
+        "1 DEAT\n2 DATE BEF 27 OCT 1682\n2 PLAC Rivière-Ouelle, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_T@",
+        "1 FAMS @F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_T@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_BOUCARD_1672",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bouchard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN@",
+        "1 FAMS @F_LAA_PIERRE_BOUCARD_BOURASSA@",
+        "1 BIRT\n2 DATE 24 JAN 1672\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 DEAT\n2 DATE BEF 12 APR 1717\n2 PLAC La Pocatière, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 BURI\n2 DATE 11 APR 1717\n2 PLAC La Pocatière, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_BOURASSA_1680",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Bourassa/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_PIERRE_BOUCARD_BOURASSA@",
+        "1 BIRT\n2 DATE ABT 1680\n2 PLAC Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 DEAT\n2 DATE 4 NOV 1733\n2 PLAC Berthier-sur-Mer, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_P@"
+      ]
+    },
+    {
+      "id": "I350187505619",
+      "kind": "INDI",
+      "before": "c506d3eaca29325a4db4fc2de5bbd3b1f93777f7b252d1dac4de8901362796fd",
+      "drop": [
+        "1 FAMC @F1417@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_PIERRE_BOUCARD_BOURASSA@",
+        "1 BIRT\n2 DATE 13 NOV 1704\n2 PLAC Rivière-Ouelle, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_R@",
+        "1 DEAT\n2 DATE 3 FEB 1751\n2 PLAC Saint-Pierre-de-la-Rivière-du-Sud, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_R@",
+        "1 BURI\n2 DATE 5 FEB 1751\n2 PLAC Saint-Pierre-de-la-Rivière-du-Sud, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_B@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_R@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_B@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -12852,6 +13074,8 @@
       "kind": "FAM",
       "before": "c7ab21a427c1207593f1665a410bef6939632bf3b85c00b121123c3b8336769e",
       "drop": [
+        "1 CHIL @I350187505620@",
+        "1 CHIL @I350187505619@",
         "1 CHIL @I350187505616@",
         "1 CHIL @I350187505610@",
         "1 CHIL @I350187505618@",
@@ -12860,7 +13084,8 @@
       ],
       "add": [
         "1 MARR\n2 DATE 30 Sep 1670\n2 PLAC St-Anne-de-Beaupre, Montmorency, Québec",
-        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -12876,7 +13101,10 @@
         "1 CHIL @I350187505618@",
         "1 CHIL @I350187505614@",
         "1 MARR\n2 DATE 8 OCT 1685\n2 PLAC Québec, Canada",
-        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@"
+        "1 SOUR @S_LAA_SGQ_ANNE_ROY_ANCETRE_309@",
+        "1 CHIL @I_LAA_CLAUDE_JOSEPH_GUIMOND_1695@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_GUIMOND_1697@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_A@"
       ]
     },
     {
@@ -16225,6 +16453,61 @@
       ]
     },
     {
+      "id": "F1539",
+      "kind": "FAM",
+      "before": "1f5727d94e7e37949f514377f1eb4d7de34acffdc92b27f60b1396df92e8237f",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I_LAA_MICHEL_BOUCARD_1635@",
+        "1 CHIL @I_LAA_JEANNE_BOUCARD_1640@",
+        "1 CHIL @I_LAA_FRANCOISE_BOUCARD_1645@",
+        "1 CHIL @I_LAA_PAUL_BOUCARD_1647@",
+        "1 MARR\n2 DATE 29 OCT 1632\n2 PLAC Andilly (Saint-Nazaire), Charente-Maritime, France\n2 SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_N@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_F@"
+      ]
+    },
+    {
+      "id": "F652",
+      "kind": "FAM",
+      "before": "356445a1f35a3b41b435553b7791e4ec31cd0a2ab5ca23b28df85b643c277d21",
+      "drop": [
+        "1 CHIL @I40538616921@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MICHEL_BOUCARD_1635@",
+        "1 WIFE @I40538616921@",
+        "1 CHIL @I_LAA_PIERRE_BOUCARD_1672@",
+        "1 MARR\n2 DATE 2 DEC 1662\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_T@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_BOUCARD_BOURASSA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_BOUCARD_1672@",
+        "1 WIFE @I_LAA_MARIE_ANNE_BOURASSA_1680@",
+        "1 CHIL @I350187505619@",
+        "1 MARR\n2 DATE 29 OCT 1699\n2 PLAC Notre-Dame, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_P@",
+        "1 SOUR @S_LAA_BOUCHARD_ROY_R@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -17276,6 +17559,16 @@
       "add": [
         "1 TITL Société de généalogie de Québec, L’Ancêtre 41 (309), pp. 83–84, Anne Roy",
         "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V41-N309.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_A",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Ancêtre 47 (335), Pierre Le Clercq, Alain Noël and Gilles Brassard, Anne Le Roy et son ascendance dans l’Yonne, pp. 237–239, original Sens baptism and 12 children",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V47-N335.pdf#page=25"
       ]
     },
     {
@@ -22897,6 +23190,86 @@
       ]
     },
     {
+      "id": "S_LAA_BOUCHARD_ROY_N",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, fiche 240478, Nicolas Boucard, census and parish family records",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine, fiche 240477, Michel Boucard, baptism AD-17 and marriage",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/bouchard/-boucard-1"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_C",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines, Clément Bouchard, family of Louise Brillard, death year reported 1662",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Clement&pid=7243"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_F",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGène family 3424, with PRDH-RAB and Rapport de l’Archiviste de la Province de Québec references",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=3424"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_T",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Michel Bouchard with Marie Trottain, marriage 1662, 86th folio verso, Jetté and parish source references",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=7238&pid=7237"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_P",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Pierre Bouchard and Marie-Anne Bourassa, parish marriage register folio 187 recto, PRDH and burial",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Bouchard_Pierre&pid=27252"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_R",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Marthe Bouchard, 1732 parish marriage, PRDH references, parentage and death",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=106969&pid=33593"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHARD_ROY_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Destroismaisons family register compilation: Marie Marthe Bouchard death 3 February 1751; burial 5 February",
+        "1 WWW https://www.nekg-vt.com/DTM/dtm/antoine/d1.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -24161,6 +24534,14 @@
       "id": "F639",
       "kind": "FAM",
       "before": "503f99c3a57504690b1f765053fa21011eac08f4641b5f896b60ecf937dd3d4a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350187505620",
+      "kind": "INDI",
+      "before": "4257f92a237dc2e4e90851b4ce133033a73b2dc7b156a01f5a6fa8197eb574fc",
       "drop": [],
       "add": [],
       "retire": true

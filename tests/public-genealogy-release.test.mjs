@@ -39,7 +39,25 @@ for (const [family,wife] of [['F297','I350126027950'],['F298','I350126027952'],[
   assert(after.individuals.get(michel).fams.includes(family));
 }
 assert.deepEqual(after.individuals.get(olderMichel).fams,before.individuals.get(olderMichel).fams.filter(f=>!['F297','F298'].includes(f)));
-for(const f of after.individuals.get(olderMichel).fams) assert.deepEqual(after.families.get(f),before.families.get(f));
+for(const f of after.individuals.get(olderMichel).fams) {
+  if(f==='F291') {
+    const old=before.families.get(f), corrected=after.families.get(f);
+    assert.equal(corrected.husb,old.husb); assert.equal(corrected.wife,old.wife);
+    assert.deepEqual(corrected.children,old.children);
+    assert.equal(corrected.marriage.date,'ABT 1695'); // Scholarly reconstruction, erroneous 1732 marriage removed.
+  } else assert.deepEqual(after.families.get(f),before.families.get(f));
+}
+for (const child of ['I352503887603','I352503887604']) {
+  assert(after.families.get('F819').children.includes(child));
+  assert(!after.families.get('F818').children.includes(child));
+}
+assert(after.families.get('F819').children.includes('I_LAA_STEFAN_JANKOWSKI_1886'));
+assert.equal(after.families.get('F818').marriage.date,'17 NOV 1890');
+for (const family of ['F292','F2255']) {
+  const old=before.families.get(family), next=after.families.get(family);
+  assert.equal(next.husb,old.husb); assert.equal(next.wife,old.wife);
+  for(const child of old.children) assert(next.children.includes(child));
+}
 assert.deepEqual(after.families.get('F1569'),{...before.families.get('F1569'),children:[...before.families.get('F1569').children,michel],rawLines:[...before.families.get('F1569').rawLines,"1 CHIL @"+michel+"@"]});
 assert.deepEqual(after.individuals.get(olderMichel).famc,[]);
 assert.deepEqual(after.families.get('F1726').children,[]);

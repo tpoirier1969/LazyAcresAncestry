@@ -14468,6 +14468,64 @@
       ]
     },
     {
+      "id": "I_LAA_FRANK_THOMAS_BORON_1941",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frank Thomas /Boron/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_JOSEPH_M_BORON_HELEN_BILLYK@",
+        "1 FAMS @F_LAA_FRANK_BORON_AARON@",
+        "1 BIRT\n2 DATE 17 OCT 1941\n2 PLAC New Castle, Pennsylvania, USA\n2 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 DEAT\n2 DATE 28 JUL 2021\n2 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 BURI\n2 PLAC Holy Cross Cemetery, Brook Park, Ohio, USA\n2 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 SOUR @S_LAA_BORON_FRANK_OBIT@",
+        "1 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 SOUR @S_LAA_BORON_FRANK_BIO@"
+      ]
+    },
+    {
+      "id": "I_LAA_AARON_MICHAEL_BORON_1971",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aaron Michael \"Buzz\" /Boron/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_FRANK_BORON_AARON@",
+        "1 BIRT\n2 DATE 19 APR 1971\n2 SOUR @S_LAA_BORON_AARON_OBIT@",
+        "1 DEAT\n2 DATE 23 DEC 2021\n2 SOUR @S_LAA_BORON_AARON_OBIT@",
+        "1 BURI\n2 PLAC Lakewood Park Cemetery, Rocky River, Ohio, USA\n2 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 SOUR @S_LAA_BORON_AARON_OBIT@",
+        "1 SOUR @S_LAA_BORON_FRANK_GRAVE@",
+        "1 SOUR @S_LAA_BORON_AARON_BIO@"
+      ]
+    },
+    {
+      "id": "I352465264971",
+      "kind": "INDI",
+      "before": "5a97ecbeae8afb3f291767e56b6906f5f9d7031877e52b9025b80752c69a155a",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 PLAC Madonna Cemetery, Lawrence County, Pennsylvania, USA\n2 SOUR @S_LAA_BORON_JOSEPH_GRAVE@",
+        "1 SOUR @S_LAA_BORON_JOSEPH_GRAVE@",
+        "1 SOUR @S_LAA_BORON_FRANK_GRAVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_HELEN_R_BILLYK",
+      "kind": "INDI",
+      "before": "64822c75ae6466117ebdfea1b84b77dd7780f3ae21f9c60052a46dea3ec1643f",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 1917\n2 SOUR @S_LAA_BORON_HELEN_GRAVE@",
+        "1 BURI\n2 PLAC Madonna Cemetery, Lawrence County, Pennsylvania, USA\n2 SOUR @S_LAA_BORON_HELEN_GRAVE@",
+        "1 SOUR @S_LAA_BORON_HELEN_GRAVE@",
+        "1 SOUR @S_LAA_BORON_FRANK_GRAVE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -19254,6 +19312,25 @@
         "1 CHIL @I352294533092@",
         "1 SOUR @S_LAA_PIERRE_JEAN_LAC_1714@",
         "1 SOUR @S_LAA_JEAN_CAISSIE_PRDH@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANK_BORON_AARON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FRANK_THOMAS_BORON_1941@",
+        "1 CHIL @I_LAA_AARON_MICHAEL_BORON_1971@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_M_BORON_HELEN_BILLYK",
+      "kind": "FAM",
+      "before": "6e085fa4d6c42fba9087f448f2aa983cbc16979438f18c2716455a906be79c6d",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_FRANK_THOMAS_BORON_1941@"
       ]
     },
     {
@@ -27007,6 +27084,78 @@
       "add": [
         "1 TITL Merijärvi Lutheran parish communion register 1855–1874 (continued entries to 1877), IK336–337, p36 scan181, farm no14 Takalo Eilola. Original scan inspected 24 Dec2026. Matts Johansson and wife Maria Sofia Henriksdotter; Maria Henrika 14 Dec1869, Matts explicitly Maria Sofia son 5 Nov1862, Johannes 8 Jul1871, Anna Sofia 2 Sep1873, Ida Sofia 17 Feb1875, later child 25 Jan1877. A death annotation appears by Johannes but is not sufficiently clear to displace existing death data; exact death records needed.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1855-1874_ik336-337/181.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_FRANK_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Frank Thomas Boron (1941–2021), cemetery index naming both deceased parents and deceased son Aaron; secondary corroboration of funeral notice.",
+        "1 WWW https://peoplelegacy.com/frank_thomas_boron-602T6J1"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_FRANK_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL New Castle News, 4 Aug 2021, funeral notice by Busch Funeral. Exact date, parents, surviving relatives, career.",
+        "1 WWW https://obituaries.ncnewsonline.com/obituary/frank-boron-1082945959",
+        "1 _PHOTO @I_LAA_FRANK_THOMAS_BORON_1941@"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_FRANK_BIO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pulse Lorain, Jason Lloyd, Spring 2012; interview documenting BF Goodrich and founding of BioPlastics/BioThane.",
+        "1 WWW https://www.pulselorainmag.com/featured/market-leader"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_AARON_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cleveland.com, 28–29 Dec 2021, McGorray-Hanna Funeral notice. Exact dates and family relationships.",
+        "1 WWW https://obits.cleveland.com/us/obituaries/cleveland/name/aaron-boron-obituary?id=32016210"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_AARON_BIO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jim Szudy, CoolCleveland, Jan 2022, memorial biography and credited portrait documenting music and art career, death 23 Dec 2021 age 50.",
+        "1 WWW https://coolcleveland.com/2022/01/a-memorial-tribute-to-influential-cleveland-musician-aaron-buzz-boron-by-jim-szudy/",
+        "1 _PHOTO @I_LAA_AARON_MICHAEL_BORON_1971@"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_JOSEPH_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cemetery index for Joseph M. Boron, born 1913, died 1988, Madonna Cemetery, spouse Helen R Billyk Boron.",
+        "1 WWW https://peoplelegacy.com/joseph_m_boron-4B5I3w"
+      ]
+    },
+    {
+      "id": "S_LAA_BORON_HELEN_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cemetery index for Helen R Billyk Boron, born 1917, died 1993, Madonna Cemetery, spouse Joseph M. Boron.",
+        "1 WWW https://peoplelegacy.com/helen_r_billyk_boron-5D5I3w"
       ]
     },
     {

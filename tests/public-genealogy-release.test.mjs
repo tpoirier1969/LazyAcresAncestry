@@ -67,7 +67,13 @@ const newCatherineParents=after.families.get('F_LAA_ANTOINE_HEBERT_GENEVIEVE_LEF
 assert.equal(newCatherineParents.husb,'I48571016610');
 assert.equal(newCatherineParents.wife,'I_LAA_GENEVIEVE_LEFRANC_C1613');
 assert.deepEqual(newCatherineParents.children,['I350134545285']);
-assert.deepEqual(after.families.get('F1499'),before.families.get('F1499'));
+// The Richard–Blanchard audit documents Jean LeBlanc as Jacques and Catherine’s son.
+const originalLeBlanc=before.families.get('F1499'), updatedLeBlanc=after.families.get('F1499');
+assert.equal(updatedLeBlanc.husb,originalLeBlanc.husb);
+assert.equal(updatedLeBlanc.wife,originalLeBlanc.wife);
+assert.deepEqual(updatedLeBlanc.marriage,originalLeBlanc.marriage);
+assert.deepEqual(updatedLeBlanc.children,[...originalLeBlanc.children,'I_LAA_JEAN_LEBLANC_RICHARD_1674']);
+assert(updatedLeBlanc.rawLines.includes('1 SOUR @S_LAA_RICHARD_BLANC_LG@'));
 assert.equal(after.individuals.get('I48570997602').sex,'F');
 assert(!after.individuals.get('I48571011639').rawLines.some(l=>l.startsWith('1 DEAT')));
 assert.equal(after.families.get('F2890').husb,'I48574027858');
@@ -106,7 +112,10 @@ assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
 assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683]]);
-assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756']]);
+assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756'],['I352460266611','I40538616669','O2450'],['I40538616698','I350179551857','O2334'],['I40538616698','I350179551857','O962']]);
+assert(after.individuals.get('I40538616669').rawLines.includes('1 OBJE @O2450@'));
+assert(after.individuals.get('I350179551857').rawLines.includes('1 OBJE @O2334@'));
+assert(after.individuals.get('I350179551857').rawLines.includes('1 OBJE @O962@'));
 assert(after.individuals.get('I40538616008').rawLines.includes('1 OBJE @O1633@'));
 assert(after.individuals.get('I48588871993').rawLines.includes('1 OBJE @O1756@'));
 for (const aliasMedia of [[['I352460270301','I40538616008','O1756']],[['I352460270301','I40538616007','O1633']],[['I352460270301','I40538616008','O1633'],['I352460270301','I40538616008','O1633']]]) await assert.rejects(applyPublicGenealogyRelease(raw,{...patch,aliasMedia}),/Invalid or stale/);

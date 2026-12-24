@@ -3341,7 +3341,9 @@
         "1 SEX F",
         "1 FAMS @F_LAA_ALBINAS_VERONIKA_1925@",
         "1 BIRT\n2 DATE 1902\n2 PLAC Padvariai, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
-        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@"
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 FAMC @F_LAA_PECINIS_MACIULAITYTE_PADVARIAI@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@"
       ]
     },
     {
@@ -13304,6 +13306,126 @@
       ]
     },
     {
+      "id": "I_LAA_KAZIMIERAS_PECINIS_PADVARIAI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kazimieras /Pečinis/",
+        "1 SEX M",
+        "1 NAME Kazimieras /Piečinis/",
+        "1 FAMS @F_LAA_PECINIS_MACIULAITYTE_PADVARIAI@",
+        "1 BIRT\n2 DATE BEF 1902\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 DEAT\n2 DATE BEF 21 FEB 1925\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@"
+      ]
+    },
+    {
+      "id": "I_LAA_URSULE_MACIULAITYTE_PADVARIAI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Uršulė /Mačiulaitytė/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_PECINIS_MACIULAITYTE_PADVARIAI@",
+        "1 BIRT\n2 DATE BEF 1902\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 DEAT\n2 DATE BEF 21 FEB 1925\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@"
+      ]
+    },
+    {
+      "id": "I_LAA_KONSTANCIJA_PECINAITE_1908",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Konstancija /Pečinaitė/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_PECINIS_MACIULAITYTE_PADVARIAI@",
+        "1 FAMS @F_LAA_ZAKELIS_PECINAITE_1929@",
+        "1 BIRT\n2 DATE 1908\n2 PLAC Padvariai, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@"
+      ]
+    },
+    {
+      "id": "I_LAA_LUKOSIUS_SIMONAS_ZAKELIS_1884",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lukošius Simonas /Žakelis/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_JONAS_ZAKELIS_URSULE_ZUKAUSKAITE@",
+        "1 FAMS @F_LAA_ZAKELIS_PECINAITE_1929@",
+        "1 BIRT\n2 DATE 1884\n2 PLAC Skerpėjai, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@"
+      ]
+    },
+    {
+      "id": "I_LAA_JONAS_ZAKELIS_SKERPIEJAI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jonas /Žakelis/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JONAS_ZAKELIS_URSULE_ZUKAUSKAITE@",
+        "1 BIRT\n2 DATE BEF 1884\n2 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 DEAT\n2 DATE BEF 19 APR 1925\n2 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@"
+      ]
+    },
+    {
+      "id": "I_LAA_URSULE_ZUKAUSKAITE_SKERPIEJAI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Uršulė /Žukauskaitė/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JONAS_ZAKELIS_URSULE_ZUKAUSKAITE@",
+        "1 BIRT\n2 DATE BEF 1884\n2 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 DEAT\n2 DATE BEF 19 APR 1925\n2 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADELE_ZAKELYTE_1898",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelė /Žakelytė/",
+        "1 SEX F",
+        "1 NAME Adelė /Žakeliūtė/",
+        "1 FAMC @F_LAA_JONAS_ZAKELIS_URSULE_ZUKAUSKAITE@",
+        "1 FAMS @F_LAA_JIESMANTAS_ZAKELYTE_1925@",
+        "1 BIRT\n2 DATE 1898\n2 PLAC Skerpėjai, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@"
+      ]
+    },
+    {
+      "id": "I_LAA_BRONISLAVAS_JIESMANTAS_1900",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bronislavas /Jiešmantas/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JIESMANTAS_ZAKELYTE_1925@",
+        "1 BIRT\n2 DATE 1900\n2 PLAC Čyčkiai, Alvitas Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_ALVITAS_JIESMANTAS_GROOM_1925@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_ALVITAS_JIESMANTAS_GROOM_1925@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -17814,6 +17936,60 @@
       ]
     },
     {
+      "id": "F_LAA_PECINIS_MACIULAITYTE_PADVARIAI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_KAZIMIERAS_PECINIS_PADVARIAI@",
+        "1 WIFE @I_LAA_URSULE_MACIULAITYTE_PADVARIAI@",
+        "1 CHIL @I_LAA_VERONIKA_PIECINYTE_1902@",
+        "1 CHIL @I_LAA_KONSTANCIJA_PECINAITE_1908@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@"
+      ]
+    },
+    {
+      "id": "F_LAA_ZAKELIS_PECINAITE_1929",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_LUKOSIUS_SIMONAS_ZAKELIS_1884@",
+        "1 WIFE @I_LAA_KONSTANCIJA_PECINAITE_1908@",
+        "1 MARR\n2 DATE 11 FEB 1929\n2 PLAC Lankeliškiai, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@",
+        "1 SOUR @S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@"
+      ]
+    },
+    {
+      "id": "F_LAA_JONAS_ZAKELIS_URSULE_ZUKAUSKAITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JONAS_ZAKELIS_SKERPIEJAI@",
+        "1 WIFE @I_LAA_URSULE_ZUKAUSKAITE_SKERPIEJAI@",
+        "1 CHIL @I_LAA_LUKOSIUS_SIMONAS_ZAKELIS_1884@",
+        "1 CHIL @I_LAA_ADELE_ZAKELYTE_1898@",
+        "1 SOUR @S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@"
+      ]
+    },
+    {
+      "id": "F_LAA_JIESMANTAS_ZAKELYTE_1925",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BRONISLAVAS_JIESMANTAS_1900@",
+        "1 WIFE @I_LAA_ADELE_ZAKELYTE_1898@",
+        "1 MARR\n2 DATE 19 APR 1925\n2 PLAC Alvitas, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
+        "1 SOUR @S_LAA_ALVITAS_JIESMANTAS_GROOM_1925@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -19665,6 +19841,16 @@
       "add": [
         "1 TITL Keturvalakiai 1928 marriage register: Antanina Pečiūniūtė alive in Pagerniavė; groom's father deceased, Joseph link unverified",
         "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB&title=Liepinaitien%C4%97"
+      ]
+    },
+    {
+      "id": "S_LAA_LANKELISKIAI_KONSTANCIJA_ZAKELIS_1929",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lankeliškiai Roman Catholic parish 1929 marriage transcription, LVIA 1726/1/2 folio 54 act 5, Konstancija Pečinaitė and Lukošius Simonas Žakelis",
+        "1 WWW https://euri.lt/?F6=Lankeli%C5%A1ki%C5%B3+RKB&title=Ma%C4%8Diulaityt%C4%97"
       ]
     },
     {
@@ -25053,6 +25239,36 @@
       "add": [
         "1 TITL Madeleine Dugas, cited Annapolis Royal parish burial 9 August 1738 and death 8 August",
         "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I5052&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_LANKELISKIAI_ZAKELIS_GROOM_1929",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Same Lankeliškiai 1929 act 5, groom and parents, surname search",
+        "1 WWW https://euri.lt/?F6=Lankeli%C5%A1ki%C5%B3+RKB&title=%C5%BDakelis"
+      ]
+    },
+    {
+      "id": "S_LAA_ALVITAS_ADELE_JIESMANTAS_1925",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alvitas Roman Catholic parish 1925 marriage transcription, LVIA 1704/1/2 folio 39 act 14, Adelė Žakelytė and Bronislavas Jiešmantas",
+        "1 WWW https://eurite.lt/?F6=Alvito+RKB&title=%C5%BDakelis"
+      ]
+    },
+    {
+      "id": "S_LAA_ALVITAS_JIESMANTAS_GROOM_1925",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Same Alvitas act 14 groom details, surname search",
+        "1 WWW https://eurite.lt/?F6=Alvito+RKB&title=Jie%C5%A1mantas"
       ]
     },
     {

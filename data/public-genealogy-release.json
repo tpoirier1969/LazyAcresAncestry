@@ -1891,7 +1891,9 @@
       "drop": [
         "1 FAMC @F1767@",
         "1 FAMC @F1913@",
+        "1 FAMC @F2985@",
         "1 FAMS @F1817@",
+        "1 FAMS @F1826@",
         "1 BIRT",
         "1 BAPM",
         "1 DEAT"
@@ -1901,6 +1903,8 @@
         "1 BAPM\n2 DATE 22 NOV 1617\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France\n2 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
         "1 DEAT\n2 DATE BET 1672 AND 1678\n2 SOUR @S_LAA_BOUCHER_FRANCOIS_DATES_JETTE@",
         "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@",
         "1 SOUR @S_LAA_BOUCHER_FRANCOIS_DATES_JETTE@"
       ]
     },
@@ -19583,6 +19587,79 @@
       ]
     },
     {
+      "id": "I352061115130",
+      "kind": "INDI",
+      "before": "a04b751ca32683c5da2503f1cde54dfe01c7b0a22921b64714addcc4b3b19ef7",
+      "drop": [
+        "1 FAMS @F1667@",
+        "1 BIRT",
+        "1 BAPM",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1629\n2 PLAC Bagneux, near Soissons, Aisne, France\n2 SOUR @S_LAA_GAREMAN_REC_1666_1667@",
+        "1 DEAT\n2 DATE BET 23 JUL 1686 AND 21 NOV 1689\n2 SOUR @S_LAA_GAREMAN_MARRIAGES_DEATH_BOUND@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@",
+        "1 SOUR @S_LAA_GAREMAN_REC_1666_1667@",
+        "1 SOUR @S_LAA_GAREMAN_MARRIAGES_DEATH_BOUND@",
+        "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@",
+        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ]
+    },
+    {
+      "id": "I352090809445",
+      "kind": "INDI",
+      "before": "5de034eb4a2d034aa29c764c724f896178b429288d153ede3778b96c425f59e2",
+      "drop": [
+        "1 FAMS @F2366@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 4 APR 1658\n2 PLAC Québec (Sillery), Nouvelle-France\n2 SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@",
+        "1 SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@"
+      ]
+    },
+    {
+      "id": "I352061115255",
+      "kind": "INDI",
+      "before": "bddf6ce20bf73fc71a57c0f9308847e16eedcd84e920247970f7a50bb961fcb7",
+      "drop": [
+        "1 BAPM"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 5 OCT 1654\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "1 BAPM\n2 DATE 26 OCT 1654\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@"
+      ]
+    },
+    {
+      "id": "I352114903855",
+      "kind": "INDI",
+      "before": "e7fff11e3928793efa44b20ad2e548c10a89fbe8535b1399f4c6a7fb5c7f0ce8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ]
+    },
+    {
+      "id": "I_LAA_NICOLE_MADELEINE_GAREMAN_1630",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicole Madeleine /Gareman/",
+        "1 SEX F",
+        "1 FAMC @F1669@",
+        "1 FAMS @F1667@",
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Bagneux, Aisne, France\n2 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@",
+        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -25943,6 +26020,71 @@
       ]
     },
     {
+      "id": "F1785",
+      "kind": "FAM",
+      "before": "6da87d3808bb2b0a5289e1b2227ed1f78c084d5febff40bcacf7c23ee4c29cfe",
+      "drop": [
+        "1 CHIL @I352114903854@",
+        "1 CHIL @I352061115248@",
+        "1 CHIL @I350134402839@",
+        "1 CHIL @I352061115250@",
+        "1 CHIL @I352061115252@",
+        "1 CHIL @I352061115253@",
+        "1 CHIL @I48574808738@",
+        "1 CHIL @I352061115255@",
+        "1 CHIL @I352114903848@",
+        "1 CHIL @I352090809445@",
+        "1 CHIL @I40538615122@",
+        "1 CHIL @I352061115258@",
+        "1 CHIL @I352061115260@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I352061115248@",
+        "1 CHIL @I350134402839@",
+        "1 CHIL @I352061115250@",
+        "1 CHIL @I352061115252@",
+        "1 CHIL @I352061115253@",
+        "1 CHIL @I48574808738@",
+        "1 CHIL @I352061115255@",
+        "1 CHIL @I352090809445@",
+        "1 CHIL @I40538615122@",
+        "1 CHIL @I352061115258@",
+        "1 CHIL @I352061115260@",
+        "1 MARR\n2 DATE 3 SEP 1641\n2 PLAC Notre-Dame de Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "1 SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@"
+      ]
+    },
+    {
+      "id": "F1667",
+      "kind": "FAM",
+      "before": "3db096614c8698664e0cacda59d8cc3038f491ed9bc2817ee1b5c255520b2659",
+      "drop": [
+        "1 WIFE @I352061115130@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_NICOLE_MADELEINE_GAREMAN_1630@",
+        "1 MARR\n2 DATE OCT 1645\n2 PLAC Québec, Nouvelle-France (exact locality undetermined)\n2 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ]
+    },
+    {
+      "id": "F1669",
+      "kind": "FAM",
+      "before": "a1437de372f1a7581f4687abe83833a023cb587fca2cc43cbf5a4812ce30a997",
+      "drop": [
+        "1 CHIL @I352061115130@"
+      ],
+      "add": [
+        "1 CHIL @I352061115130@",
+        "1 CHIL @I_LAA_NICOLE_MADELEINE_GAREMAN_1630@",
+        "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -27114,6 +27256,26 @@
       "drop": [],
       "add": [
         "1 TITL François Boucher: death range 1672–1678 (René Jetté, cited in the Florence Gareman register index)",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Florence&pid=782"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_BOUCHER_GFAN139",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 139 (PRDH-RAB and published genealogical repertories): Francois Boucher, son of Marin and Julienne Baril, married Florence Gareman, daughter of Pierre and Madeleine Charlot, on 3 September 1641 at Quebec. Lists documented children including Elisabeth 1646, Florence born 5 and baptized 26 October 1654, and Charles born 4 and baptized 7 April 1658.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000139"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_BOUCHER_ND1641",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Notre-Dame de Quebec register, folio 104 recto, 3 September 1641 Boucher–Gareman marriage (cited; images not inspected).",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Florence&pid=782"
       ]
     },
@@ -36642,6 +36804,66 @@
       ]
     },
     {
+      "id": "S_LAA_GAREMAN_REC_1666_1667",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1666 and 1667 New France censuses in Benjamin Sulte, Histoire des Canadiens-francais vol. IV ch. IV: Florence aged 37 in 1666 and 38 in 1667; circa 1629. GFAN reports age 60 in 1681 (circa 1621), so exact birth or baptism not established.",
+        "1 WWW https://fr.wikisource.org/wiki/Histoire_des_Canadiens-fran%C3%A7ais,_Tome_IV/Chapitre_4"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_MARRIAGES_DEATH_BOUND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Parish marriage act transcriptions and cited register locators: Marie-Francoise Boucher to Nicolas Thibault, 23 July 1686, names Florence without deceased qualifier; Denis Boucher to Jeanne Miville, 21 November 1689, names Florence as deceased. Neither date is an exact death date or burial, and no place is established.",
+        "1 WWW https://genealogieroy.ca/getperson.php?personID=I5657&tree=JR"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_SISTERS_GFAN51",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 51 cites PRDH-RAB and distinguishes daughters Florence (wife of Francois Boucher) and Nicole Madeleine (wife of Rene Mezeray) of Pierre Gareman and Madeleine Charlot. The exact parental marriage date has not been resolved.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000051"
+      ]
+    },
+    {
+      "id": "S_LAA_MEZERAY_GAREMAN_GFAN205",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 205, citing Jette, Jesuit Journal, PRDH-RAB and Parchemin: Nicole Madeleine (circa 1630 or 1631) married Rene Mezeray in October 1645 at an undetermined Quebec locality; notarial marriage contract Guillaume Tronquet 14 September 1645. Do not infer an exact ceremony day from the contract.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000205"
+      ]
+    },
+    {
+      "id": "S_LAA_MEZERAY_CHATEL_ND1641",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cites Notre-Dame de Quebec marriage register folio 104 recto, last entry, 25 September 1641: Rene Mazuret and Helene Chatel, not Florence Gareman or Nicole Gareman. This prior union is not currently linked to a verified profile.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chatel_Helene&pid=26438"
+      ]
+    },
+    {
+      "id": "S_LAA_BOUCHER_CHARLES_GFAN4999",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 4999, PRDH-RAB and Parchemin: Charles, son of Francois Boucher and Florence Gareman, born 4 April and baptized 7 April 1658 at Quebec, buried 10 August 1728 at Berthierville. His 7 May 1685 Sorel event is his marriage to Marguerite Agnes Pelletier, not a birth. His son Pierre, born 1695, is the documented Boucher who subsequently married Marie Dorothee Chretien (different generation).",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -38316,6 +38538,70 @@
       "id": "I350057304803",
       "kind": "INDI",
       "before": "700aa5d619fb3f5ccd2ea4c358d2576bbc502875bed354d2f457ef7ccf92f6c4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352114903854",
+      "kind": "INDI",
+      "before": "7cf2820e81e346fd36bad462a13fbd2df1c979a30c3ec34089cbbfceee285e2c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352114903848",
+      "kind": "INDI",
+      "before": "1bdc0fe2b7195e8b9dc0e422aade31338aa1e38073301f2fb4a64176edc9ec6d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352090810864",
+      "kind": "INDI",
+      "before": "c5417da35f4f46e50ed7d15bd4a9b67dbfbb9725da66a864cb6634730dac0491",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352090810014",
+      "kind": "INDI",
+      "before": "19392892dc2d74313f0b24bee165e96d1bc21a57bf0406501a9e3d096957b365",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350061235981",
+      "kind": "INDI",
+      "before": "b543d779729e468589aebf317256021ea13f617e24fa91255d1b12bc2df1a1ec",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1826",
+      "kind": "FAM",
+      "before": "832e622d190af2fe11ec8481c057f0b2d2e0405e8c8569d967ce97cc57b0be88",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2366",
+      "kind": "FAM",
+      "before": "450146ad2375d56b165739655db592308c9fd595bdc95a7f86762a333590a4b7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2985",
+      "kind": "FAM",
+      "before": "e2e0b563458ca718c34ff5e9628e9d07a4a70cf5a09d873d2e3a7de0093cc46d",
       "drop": [],
       "add": [],
       "retire": true

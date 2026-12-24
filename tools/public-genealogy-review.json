@@ -1152,13 +1152,17 @@
         "FAMS @F1817@",
         "BIRT",
         "BAPM",
-        "DEAT"
+        "DEAT",
+        "FAMS @F1826@",
+        "FAMC @F2985@"
       ],
       "take": [
         "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
         "BIRT",
         "BAPM",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@"
       ]
     },
     {
@@ -12474,6 +12478,58 @@
     },
     {
       "id": "I_LAA_EDWARD_MAUSOLF_SON_ALBERT"
+    },
+    {
+      "id": "I352061115130",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@",
+        "SOUR @S_LAA_GAREMAN_REC_1666_1667@",
+        "SOUR @S_LAA_GAREMAN_MARRIAGES_DEATH_BOUND@",
+        "SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@",
+        "SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ],
+      "drop": [
+        "FAMS @F1667@",
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352090809445",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@"
+      ],
+      "drop": [
+        "FAMS @F2366@",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352061115255",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@"
+      ],
+      "drop": [
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I352114903855",
+      "take": [
+        "SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ]
+    },
+    {
+      "id": "I_LAA_NICOLE_MADELEINE_GAREMAN_1630"
     }
   ],
   "families": [
@@ -16272,6 +16328,42 @@
     },
     {
       "id": "F_LAA_MELVIN_MESSING_NANCY_SUSALLA"
+    },
+    {
+      "id": "F1785",
+      "take": [
+        "MARR",
+        "CHIL",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_GFAN139@",
+        "SOUR @S_LAA_GAREMAN_BOUCHER_ND1641@"
+      ],
+      "drop": [
+        "MARR",
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F1667",
+      "take": [
+        "WIFE",
+        "MARR",
+        "SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "SOUR @S_LAA_MEZERAY_CHATEL_ND1641@"
+      ],
+      "drop": [
+        "WIFE",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1669",
+      "take": [
+        "CHIL",
+        "SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@"
+      ],
+      "drop": [
+        "CHIL"
+      ]
     }
   ],
   "retire": [
@@ -16459,7 +16551,15 @@
     "I350009456533",
     "I40538615093",
     "I40569454247",
-    "I350057304803"
+    "I350057304803",
+    "I352114903854",
+    "I352114903848",
+    "I352090810864",
+    "I352090810014",
+    "I350061235981",
+    "F1826",
+    "F2366",
+    "F2985"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -29660,6 +29760,81 @@
       "id": "I_LAA_EDWARD_MAUSOLF_SON_ALBERT",
       "sourceId": "S_LAA_MAUSOLF_ROBERT_2011",
       "url": "https://www.michigansthumb.com/news/article/Obituaries-for-Saturday-April-2-2011-7290412.php"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_GAREMAN_BOUCHER_GFAN139",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000139"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_GAREMAN_BOUCHER_ND1641",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Florence&pid=782"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_GAREMAN_REC_1666_1667",
+      "url": "https://fr.wikisource.org/wiki/Histoire_des_Canadiens-fran%C3%A7ais,_Tome_IV/Chapitre_4"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_GAREMAN_MARRIAGES_DEATH_BOUND",
+      "url": "https://genealogieroy.ca/getperson.php?personID=I5657&tree=JR"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_GAREMAN_SISTERS_GFAN51",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000051"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_MEZERAY_GAREMAN_GFAN205",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000205"
+    },
+    {
+      "id": "I352061115130",
+      "sourceId": "S_LAA_MEZERAY_CHATEL_ND1641",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chatel_Helene&pid=26438"
+    },
+    {
+      "id": "I350134402826",
+      "sourceId": "S_LAA_GAREMAN_BOUCHER_GFAN139",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000139"
+    },
+    {
+      "id": "I350134402826",
+      "sourceId": "S_LAA_GAREMAN_BOUCHER_ND1641",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Florence&pid=782"
+    },
+    {
+      "id": "I352090809445",
+      "sourceId": "S_LAA_BOUCHER_CHARLES_GFAN4999",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+    },
+    {
+      "id": "I352061115255",
+      "sourceId": "S_LAA_GAREMAN_BOUCHER_GFAN139",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000139"
+    },
+    {
+      "id": "I352114903855",
+      "sourceId": "S_LAA_MEZERAY_GAREMAN_GFAN205",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000205"
+    },
+    {
+      "id": "I352114903855",
+      "sourceId": "S_LAA_MEZERAY_CHATEL_ND1641",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chatel_Helene&pid=26438"
+    },
+    {
+      "id": "I_LAA_NICOLE_MADELEINE_GAREMAN_1630",
+      "sourceId": "S_LAA_GAREMAN_SISTERS_GFAN51",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000051"
+    },
+    {
+      "id": "I_LAA_NICOLE_MADELEINE_GAREMAN_1630",
+      "sourceId": "S_LAA_MEZERAY_GAREMAN_GFAN205",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000205"
     }
   ],
   "historicalAliasEvidence": [

@@ -77,7 +77,13 @@ assert(updatedLeBlanc.rawLines.includes('1 SOUR @S_LAA_RICHARD_BLANC_LG@'));
 assert.equal(after.individuals.get('I48570997602').sex,'F');
 assert(!after.individuals.get('I48571011639').rawLines.some(l=>l.startsWith('1 DEAT')));
 assert.equal(after.families.get('F2890').husb,'I48574027858');
-assert.deepEqual(after.families.get('F2890').children,[...before.families.get('F2890').children,'I48574027859']);
+assert.deepEqual(after.families.get('F2890').children,[...before.families.get('F2890').children,'I48574027859','I_LAA_MARGUERITE_GIROUARD_DOUCET_1682']);
+// The Abraham Poirier chronology audit preserves the person, corrects his parents, and reconnects the collateral branch.
+assert.deepEqual(after.families.get('F489').children,before.families.get('F489').children.filter(id=>id!=='I48572891922'));
+assert.deepEqual(after.families.get('F_LAA_FRANCOIS_POIRIER_MARGUERITE_DOUCET').children,['I48572891922']);
+assert(after.individuals.get('I48572891922').famc.some(x=>x.familyId==='F_LAA_FRANCOIS_POIRIER_MARGUERITE_DOUCET'));
+assert(!after.individuals.get('I48572891922').famc.some(x=>x.familyId==='F489'));
+assert.deepEqual(after.families.get('F_LAA_LOUIS_DOUCET_MARGUERITE_GIROUARD').children,['I_LAA_MARGUERITE_DOUCET_POIRIER']);
 assert.equal(after.families.get('F2890').wife,before.families.get('F2890').wife);
 assert(after.individuals.get('I48573932791').rawLines.includes('2 DATE BEF 1694'));
 for(const id of ['I48574027863','I48574027864','I48574027859'])assert(!after.families.get('F1329').children.includes(id));

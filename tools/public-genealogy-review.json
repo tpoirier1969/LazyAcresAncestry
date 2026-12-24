@@ -11957,6 +11957,47 @@
     },
     {
       "id": "I_LAA_MARGUERITE_BROSSARD_1726"
+    },
+    {
+      "id": "I40538615161",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "FAMS",
+        "SOUR @S_LAA_PIERRE_BROSSARD_MARRIAGE_1709@",
+        "SOUR @S_LAA_PIERRE_BROSSARD_CENSUS_1698@",
+        "SOUR @S_LAA_PIERRE_BROSSARD_CENSUS_1700@",
+        "SOUR @S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT@",
+        "SOUR @S_LAA_PIERRE_BROSSARD_MADELEINE_1715@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURG_PIERRE_BROSSARD"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MARGUERITE_1709"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_JEAN_1711"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_JOSEPH_1713"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MADELEINE_1715"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_FRANCOIS_1716"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MARIE_1718"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_CHARLES_1720"
     }
   ],
   "families": [
@@ -15594,6 +15635,27 @@
     },
     {
       "id": "F_LAA_JEAN_BROUSSARD_OSITE_LANDRY_1747"
+    },
+    {
+      "id": "F645",
+      "take": [
+        "CHIL"
+      ],
+      "drop": [
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F1204",
+      "take": [
+        "CHIL"
+      ],
+      "drop": [
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_BROSSARD_MARGUERITE_BOURG"
     }
   ],
   "retire": [
@@ -15774,7 +15836,8 @@
     "I352477460269",
     "I40538616923",
     "I352477460271",
-    "F766"
+    "F766",
+    "I40538615145"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -15816,7 +15879,8 @@
     "I352460266611",
     "I40538616698",
     "I350178296879",
-    "I350178296867"
+    "I350178296867",
+    "I40538615145"
   ],
   "retainAliasRecords": [
     {
@@ -27403,6 +27467,91 @@
       "id": "I_LAA_MARGUERITE_BROSSARD_1726",
       "sourceId": "S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726",
       "url": "https://archives.novascotia.ca/acadian/archives/?ID=1088"
+    },
+    {
+      "id": "I40538615161",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MARRIAGE_1709",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1242"
+    },
+    {
+      "id": "I40538615161",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_CENSUS_1698",
+      "url": "https://www.acadian-home.org/census1698.html"
+    },
+    {
+      "id": "I40538615161",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_CENSUS_1700",
+      "url": "https://www.acadian-home.org/census1700.html"
+    },
+    {
+      "id": "I40538615161",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
+    },
+    {
+      "id": "I40538615161",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MADELEINE_1715",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=566"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURG_PIERRE_BROSSARD",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MARRIAGE_1709",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1242"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURG_PIERRE_BROSSARD",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_CENSUS_1700",
+      "url": "https://www.acadian-home.org/census1700.html"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BOURG_PIERRE_BROSSARD",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MARGUERITE_1709",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_JEAN_1711",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_JOSEPH_1713",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_JOSEPH_1713",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=449"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_JOSEPH_1713",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_SONS_MARRIAGES",
+      "url": "https://www.genealogieroy.ca/Livres/GrandPreRGPmariagesfr.pdf#page=7"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MADELEINE_1715",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MADELEINE_1715",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=566"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_FRANCOIS_1716",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_FAMILY_EXTRACT",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_MARIE_1718",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MARIE_1718",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=718"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_CHARLES_1720",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_CHARLES_1720",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=856"
+    },
+    {
+      "id": "I_LAA_PIERRE_BROSSARD_CHARLES_1720",
+      "sourceId": "S_LAA_PIERRE_BROSSARD_SONS_MARRIAGES",
+      "url": "https://www.genealogieroy.ca/Livres/GrandPreRGPmariagesfr.pdf#page=7"
     }
   ],
   "historicalAliasEvidence": [
@@ -27441,6 +27590,12 @@
       "to": "I48588871993",
       "year": 1683,
       "sourceId": "S_LAA_JEAN_LESCARBEAU_BEAUDOIN_PRDH"
+    },
+    {
+      "from": "I40538615145",
+      "to": "I40538615161",
+      "year": 1709,
+      "sourceId": "S_LAA_PIERRE_BROSSARD_MARRIAGE_1709"
     }
   ],
   "publicPhotoSubjects": [

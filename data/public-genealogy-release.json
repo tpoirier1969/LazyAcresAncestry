@@ -15964,6 +15964,72 @@
       ]
     },
     {
+      "id": "I_LAA_ANNA_R_DYSARZ_1895",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna R. /Dysarz/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_JOHANN_DYSARZ_EMELIA_GRUCZA@",
+        "1 FAMS @F_LAA_ANNA_DYSARZ_FELIX_WINTER@",
+        "1 BIRT\n2 DATE 8 JAN 1895\n2 PLAC Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 DEAT\n2 DATE 28 SEP 1943\n2 PLAC Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 SOUR @S_LAA_WINTER_ANNA_CARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_FELIX_WINTER_1890",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Felix /Winter/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_ANNA_DYSARZ_FELIX_WINTER@",
+        "1 BIRT\n2 DATE 5 NOV 1890\n2 PLAC Poland\n2 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 DEAT\n2 DATE 1961\n2 SOUR @S_LAA_WINTER_FELIX_GRAVE@",
+        "1 BURI\n2 PLAC St. Mary Catholic Cemetery, Gaylord, Otsego, Michigan, USA\n2 SOUR @S_LAA_WINTER_FELIX_GRAVE@",
+        "1 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 SOUR @S_LAA_WINTER_FELIX_GRAVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_NORBERT_A_WINTER_1924",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Norbert A. /Winter/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_ANNA_DYSARZ_FELIX_WINTER@",
+        "1 FAMS @F_LAA_NORBERT_WINTER_VIRGINIA_SWORT@",
+        "1 BIRT\n2 DATE 7 AUG 1924\n2 PLAC Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_WINTER_NORBERT_CARD@",
+        "1 DEAT\n2 DATE 26 APR 1999\n2 PLAC Harlingen, Cameron, Texas, USA\n2 SOUR @S_LAA_WINTER_NORBERT_CARD@",
+        "1 BURI\n2 PLAC Fort Sam Houston National Cemetery, San Antonio, Texas, USA\n2 SOUR @S_LAA_WINTER_VA_CEMETERY@",
+        "1 SOUR @S_LAA_WINTER_NORBERT_CARD@",
+        "1 SOUR @S_LAA_WINTER_VA_CEMETERY@",
+        "1 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@",
+        "1 SOUR @S_LAA_WINTER_NORBERT_RESEARCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_VIRGINIA_M_SWORT_1925",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Virginia M. /Swort/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_NORBERT_WINTER_VIRGINIA_SWORT@",
+        "1 BIRT\n2 DATE 12 DEC 1925\n2 PLAC Chicago, Cook, Illinois, USA\n2 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@",
+        "1 DEAT\n2 DATE 12 FEB 2013\n2 PLAC Casper, Natrona, Wyoming, USA\n2 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@",
+        "1 BURI\n2 PLAC Fort Sam Houston National Cemetery, San Antonio, Texas, USA\n2 SOUR @S_LAA_WINTER_VA_CEMETERY@",
+        "1 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@",
+        "1 SOUR @S_LAA_WINTER_VA_CEMETERY@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -21236,6 +21302,43 @@
         "1 CHIL @I_LAA_THEODORE_WYGOCKI_ABT1901@",
         "1 CHIL @I_LAA_ANNA_WYGOCKI_1905@",
         "1 SOUR @S_LAA_WYGOCKI_ANNA_CARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOHANN_DYSARZ_EMELIA_GRUCZA",
+      "kind": "FAM",
+      "before": "f9e25898d6a01f475263bf9714dd3feb771430c23779f46d186ec687f1ef5d4a",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_ANNA_R_DYSARZ_1895@",
+        "1 SOUR @S_LAA_WINTER_ANNA_CARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANNA_DYSARZ_FELIX_WINTER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FELIX_WINTER_1890@",
+        "1 WIFE @I_LAA_ANNA_R_DYSARZ_1895@",
+        "1 CHIL @I_LAA_NORBERT_A_WINTER_1924@",
+        "1 MARR\n2 DATE 8 AUG 1923\n2 PLAC Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "1 SOUR @S_LAA_WINTER_NORBERT_CARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_NORBERT_WINTER_VIRGINIA_SWORT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_NORBERT_A_WINTER_1924@",
+        "1 WIFE @I_LAA_VIRGINIA_M_SWORT_1925@",
+        "1 MARR\n2 DATE 1948\n2 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@",
+        "1 SOUR @S_LAA_WINTER_NORBERT_CARD@",
+        "1 SOUR @S_LAA_WINTER_VIRGINIA_OBIT@"
       ]
     },
     {
@@ -30111,6 +30214,67 @@
       "add": [
         "1 TITL Yagley descendant card Anna Wygocki born1905 Detroit died3 May1982 Madison Heights, parents John and Theresia; married Walter Kroll 23 Aug1932 Detroit; Walter 1911–1981. Original marriage not inspected.",
         "1 WWW https://robertyagley.com/Yagley-Hunt-Tree/ps07/ps07_197.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_ANNA_CARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Yagley, Dysarz-Aszyk descendant card for Anna R. Dysarz (1895–1943), identifies parents Johann Dysarz and Emelia Grucza, Felix Winter marriage and son Norbert. Compiled family history; not an original civil certificate.",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_137.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_FELIX_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Otsego County GenWeb, St. Mary Catholic Cemetery burial inscriptions compiled 2007, Felix Winter 1890–1961. No second marriage inferred.",
+        "1 WWW https://www.migenweb.org/otsego/Cemeteries/St.MaryList.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_NORBERT_CARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Yagley, Norbert A. Winter descendant card, 1924 Detroit–1999 Harlingen, names parents and 1948 marriage to Virginia Swort. Compiled history cross-checked with VA cemetery and funeral notice.",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_149.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_VA_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fort Sam Houston National Cemetery, National Cemetery Administration gravesite locator data released 16 Dec 2022: Norbert A Winter 7 Aug 1924–26 Apr 1999, PVT US Army WWII; Virginia M Winter 12 Dec 1925–12 Feb 2013, both Section 25 Site 231.",
+        "1 WWW https://www.interment.net/united-states/texas/bexar-county/san-antonio/fort-sam-houston-national-cemetery/transcription/837.php?page=38&sort=za"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_VIRGINIA_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Newcomer Casper funeral notice, Virginia M Winter, 12 December 1925–12 February 2013. Confirms husband and 1948 marriage, occupation, retirement and children; includes labeled portrait. Living relatives retained only in protected view.",
+        "1 WWW https://www.newcomercasper.com/obituaries/virginia-winter",
+        "1 _PHOTO @I_LAA_VIRGINIA_M_SWORT_1925@"
+      ]
+    },
+    {
+      "id": "S_LAA_WINTER_NORBERT_RESEARCH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Yagley, Brzoskowski-Dysarz family project, updated 30 May 2017; credits Norbert A Winter for extracting Wysin church records and submitting them to LDS International Genealogical Index circa 1996.",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/wc_toc.htm"
       ]
     },
     {

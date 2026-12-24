@@ -8731,6 +8731,52 @@
         "NAME Severeno /Piazza/",
         "SOUR @S_LAA_MONTGOMERY_SEVERENO_PIAZZA_1911@"
       ]
+    },
+    {
+      "id": "I352507428330",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897777",
+      "drop": [
+        "FAMC"
+      ],
+      "take": [
+        "FAMC @F1217@",
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352507428074",
+      "drop": [],
+      "take": [
+        "FAMC @F1352@",
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352507427501",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897774",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897775",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
     }
   ],
   "families": [
@@ -11518,6 +11564,32 @@
         "MARR",
         "SOUR @S_LAA_LAPERCHE_JOSEPH_BAIGNET_1760@"
       ]
+    },
+    {
+      "id": "F815",
+      "drop": [
+        "CHIL @I352503897779@",
+        "CHIL @I352503897777@"
+      ],
+      "take": []
+    },
+    {
+      "id": "F1217",
+      "drop": [
+        "CHIL @I352507428082@"
+      ],
+      "take": [
+        "CHIL @I352503897777@",
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "F1352",
+      "drop": [],
+      "take": [
+        "CHIL @I352507428074@",
+        "SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
     }
   ],
   "retire": [
@@ -11651,7 +11723,9 @@
     "I350129617537",
     "I350129617535",
     "F1619",
-    "I40571690184"
+    "I40571690184",
+    "I352503897779",
+    "I352507428082"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -11680,7 +11754,8 @@
     "I352252350871",
     "I352459959604",
     "I352133975510",
-    "I40571690184"
+    "I40571690184",
+    "I352507428082"
   ],
   "retainAliasRecords": [
     {
@@ -18752,6 +18827,36 @@
       "id": "I352542184242",
       "sourceId": "S_LAA_MONTGOMERY_SEVERENO_PIAZZA_1911",
       "url": "https://montgomery.illinoisgenweb.org/records/deaths1877p.html"
+    },
+    {
+      "id": "I352507428330",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+    },
+    {
+      "id": "I352503897777",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+    },
+    {
+      "id": "I352507428074",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+    },
+    {
+      "id": "I352507427501",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+    },
+    {
+      "id": "I352503897774",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+    },
+    {
+      "id": "I352503897775",
+      "sourceId": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
     }
   ],
   "historicalAliasEvidence": [

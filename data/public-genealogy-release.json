@@ -11210,6 +11210,65 @@
       ]
     },
     {
+      "id": "I352507428330",
+      "kind": "INDI",
+      "before": "3ec70fb3f9b1db091f10b6180834fa000b4cb3d29b187fd7be1b59223179ff83",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897777",
+      "kind": "INDI",
+      "before": "d3d2b497e0b4e5eb936b5c92fffcf4116695edf5673f83ea57b26568bf50f690",
+      "drop": [
+        "1 FAMC @F815@"
+      ],
+      "add": [
+        "1 FAMC @F1217@",
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@",
+        "1 NAME Elaine /Owczarzak (Ozark)/\n2 GIVN Elaine\n2 SURN Owczarzak (Ozark)"
+      ]
+    },
+    {
+      "id": "I352507428074",
+      "kind": "INDI",
+      "before": "208df12a001742e1f35ec4c1ee524111c290ad183d3e3a7acaaa6d1911147c7f",
+      "drop": [],
+      "add": [
+        "1 FAMC @F1352@",
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352507427501",
+      "kind": "INDI",
+      "before": "4f178c51537d710964089cc30d146e2364d7c3f57e84d3240839c437bfd68bc2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897774",
+      "kind": "INDI",
+      "before": "1fbdbedb0d26c1ddca5fab840c8e22e28aa0b4857bce45f1713a0c9063f67829",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "I352503897775",
+      "kind": "INDI",
+      "before": "17d0a28913bdd57abe319e1708f1a3e1fcd3b76221561099a834c01390a14828",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -15002,6 +15061,38 @@
         "1 WIFE @I_LAA_AGATHE_BAIGNET_1734@",
         "1 MARR\n2 DATE 20 OCT 1760\n2 PLAC Saint-Sulpice, Québec\n2 SOUR @S_LAA_LAPERCHE_JOSEPH_BAIGNET_1760@",
         "1 SOUR @S_LAA_LAPERCHE_JOSEPH_BAIGNET_1760@"
+      ]
+    },
+    {
+      "id": "F815",
+      "kind": "FAM",
+      "before": "468caaad257c1b5b8e777a6e6ead17ed46e6e2995b3afbe3d30cd01ee6f3e16e",
+      "drop": [
+        "1 CHIL @I352503897779@",
+        "1 CHIL @I352503897777@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1217",
+      "kind": "FAM",
+      "before": "826bbe27a9d0c0ccac50aa2eac87d746ad2c453fc95cfa8a729fd3e70872e231",
+      "drop": [
+        "1 CHIL @I352507428082@"
+      ],
+      "add": [
+        "1 CHIL @I352503897777@",
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "F1352",
+      "kind": "FAM",
+      "before": "c5c76771a3bbb3b49c39c3d206570279d44279aabee13997d1d3f5e37bed1e09",
+      "drop": [],
+      "add": [
+        "1 CHIL @I352507428074@",
+        "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
       ]
     },
     {
@@ -21193,6 +21284,16 @@
       ]
     },
     {
+      "id": "S_LAA_OZARK_DETROIT_NARA_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL United States 1950 Census, Detroit, Wayne County, Michigan, ED 85-2171, sheet 1",
+        "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -22430,6 +22531,22 @@
       "retire": true
     },
     {
+      "id": "I352503897779",
+      "kind": "INDI",
+      "before": "2fe5b609719e123229d424c435160f383ae46315e964cd297a6e253bdfd1cf86",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352507428082",
+      "kind": "INDI",
+      "before": "872bcbb6c0a1206f846752fa99eb5f97e79ece4be43c4fde8506d30c55196e8a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -22614,6 +22731,14 @@
     [
       "I40571690184",
       "I40571690186"
+    ],
+    [
+      "I352503897779",
+      "I352507428330"
+    ],
+    [
+      "I352507428082",
+      "I352503897777"
     ]
   ],
   "aliasHistoricalYears": [

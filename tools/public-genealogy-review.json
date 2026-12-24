@@ -10426,6 +10426,161 @@
     },
     {
       "id": "I_LAA_MARIE_ANNE_DUPRE_1671"
+    },
+    {
+      "id": "I40538615214",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_ROGER_WHITE_305@",
+        "SOUR @S_LAA_ROGER_MONCTON_94@",
+        "SOUR @S_LAA_ROGER_LAC_1714@",
+        "SOUR @S_LAA_ROGER_CENSUS_1700@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538616493",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_ROGER_WHITE_305@",
+        "SOUR @S_LAA_ROGER_LAC_1714@",
+        "SOUR @S_LAA_ROGER_CENSUS_1700@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350072604247",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "NAME",
+        "SOUR @S_LAA_MARIE_CAISSIE_OLDER_WHITE@",
+        "SOUR @S_LAA_ROGER_WHITE_305@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615211",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_MARIE_CAISSIE_YOUNGER_WHITE@",
+        "SOUR @S_LAA_ROGER_LAC_1714@",
+        "SOUR @S_LAA_ROGER_CENSUS_1700@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615209",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_MADELEINE_CAISSIE_WHITE@",
+        "SOUR @S_LAA_ROGER_CENSUS_1700@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615212",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_ROGER_MONCTON_94@",
+        "SOUR @S_LAA_MICHEL_CAISSIE_WHITE@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538615213",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_PIERRE_CAISSIE_WHITE@",
+        "SOUR @S_LAA_PIERRE_JEAN_LAC_1714@",
+        "FAMS @F_LAA_PIERRE_CAISSIE_MIRANDE_1704@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_THERESE_MIRANDE_1683"
+    },
+    {
+      "id": "I_LAA_ANNE_CAISSIE_PIERRE_1710"
+    },
+    {
+      "id": "I_LAA_CECILE_CAISSIE_PIERRE_1705"
+    },
+    {
+      "id": "I_LAA_MICHEL_CAISSIE_PIERRE_1707"
+    },
+    {
+      "id": "I_LAA_JOSEPH_CAISSIE_PIERRE_1710"
+    },
+    {
+      "id": "I_LAA_MARIE_CAISSIE_PIERRE_1715"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_CAISSIE_PIERRE_1717"
+    },
+    {
+      "id": "I_LAA_AGNES_CAISSIE_PIERRE_1719"
+    },
+    {
+      "id": "I_LAA_ALEXIS_CAISSIE_PIERRE_1721"
+    },
+    {
+      "id": "I40538615208",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_JEAN_CAISSIE_PRDH@",
+        "SOUR @S_LAA_PIERRE_JEAN_LAC_1714@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352294533092",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "FAMC",
+        "SOUR @S_LAA_JEAN_CAISSIE_PRDH@",
+        "SOUR @S_LAA_PIERRE_JEAN_LAC_1714@",
+        "SOUR @S_LAA_BRIGITTE_CAISSIE_RECON@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "FAMC"
+      ]
     }
   ],
   "families": [
@@ -13655,6 +13810,37 @@
     },
     {
       "id": "F_LAA_THIBAULT_DUPRE"
+    },
+    {
+      "id": "F620",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_ROGER_WHITE_305@",
+        "SOUR @S_LAA_ROGER_MONCTON_94@",
+        "SOUR @S_LAA_ROGER_LAC_1714@",
+        "SOUR @S_LAA_ROGER_CENSUS_1700@"
+      ],
+      "drop": [
+        "MARR",
+        "CHIL @I40538615210@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_CAISSIE_MIRANDE_1704"
+    },
+    {
+      "id": "F1720",
+      "drop": [
+        "CHIL @I352294533092@"
+      ]
+    },
+    {
+      "id": "F1728",
+      "take": [
+        "CHIL @I352294533092@",
+        "SOUR @S_LAA_PIERRE_JEAN_LAC_1714@",
+        "SOUR @S_LAA_JEAN_CAISSIE_PRDH@"
+      ]
     }
   ],
   "retire": [
@@ -13821,7 +14007,8 @@
     "I40538615243",
     "I40538615244",
     "I40538615245",
-    "I40538616667"
+    "I40538616667",
+    "I40538615210"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -22710,6 +22897,166 @@
       "id": "I_LAA_MARIE_ANNE_DUPRE_1671",
       "sourceId": "S_LAA_THIBAULT_PRDH",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Thibault_Athanase&pid=652482"
+    },
+    {
+      "id": "I40538615214",
+      "sourceId": "S_LAA_ROGER_WHITE_305",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=roger+dit+jean"
+    },
+    {
+      "id": "I40538615214",
+      "sourceId": "S_LAA_ROGER_MONCTON_94",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-caissie.pdf#page=1"
+    },
+    {
+      "id": "I40538615214",
+      "sourceId": "S_LAA_ROGER_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014499"
+    },
+    {
+      "id": "I40538615214",
+      "sourceId": "S_LAA_ROGER_CENSUS_1700",
+      "url": "https://www.wikitree.com/wiki/Space%3A1700_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538616493",
+      "sourceId": "S_LAA_ROGER_WHITE_305",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=roger+dit+jean"
+    },
+    {
+      "id": "I40538616493",
+      "sourceId": "S_LAA_ROGER_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014499"
+    },
+    {
+      "id": "I40538616493",
+      "sourceId": "S_LAA_ROGER_CENSUS_1700",
+      "url": "https://www.wikitree.com/wiki/Space%3A1700_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I350072604247",
+      "sourceId": "S_LAA_MARIE_CAISSIE_OLDER_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=marie"
+    },
+    {
+      "id": "I350072604247",
+      "sourceId": "S_LAA_ROGER_WHITE_305",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=roger+dit+jean"
+    },
+    {
+      "id": "I40538615211",
+      "sourceId": "S_LAA_MARIE_CAISSIE_YOUNGER_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie+dit+roger&p=marie"
+    },
+    {
+      "id": "I40538615211",
+      "sourceId": "S_LAA_ROGER_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014499"
+    },
+    {
+      "id": "I40538615211",
+      "sourceId": "S_LAA_ROGER_CENSUS_1700",
+      "url": "https://www.wikitree.com/wiki/Space%3A1700_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538615209",
+      "sourceId": "S_LAA_MADELEINE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=madeleine"
+    },
+    {
+      "id": "I40538615209",
+      "sourceId": "S_LAA_ROGER_CENSUS_1700",
+      "url": "https://www.wikitree.com/wiki/Space%3A1700_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538615212",
+      "sourceId": "S_LAA_ROGER_MONCTON_94",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-caissie.pdf#page=1"
+    },
+    {
+      "id": "I40538615212",
+      "sourceId": "S_LAA_MICHEL_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=michel"
+    },
+    {
+      "id": "I40538615213",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I40538615213",
+      "sourceId": "S_LAA_PIERRE_JEAN_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014500"
+    },
+    {
+      "id": "I_LAA_MARIE_THERESE_MIRANDE_1683",
+      "sourceId": "S_LAA_MIRANDE_WHITE_1198",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=mirande&p=marie+therese"
+    },
+    {
+      "id": "I_LAA_ANNE_CAISSIE_PIERRE_1710",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_CECILE_CAISSIE_PIERRE_1705",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_MICHEL_CAISSIE_PIERRE_1707",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_JOSEPH_CAISSIE_PIERRE_1710",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_MARIE_CAISSIE_PIERRE_1715",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_CAISSIE_PIERRE_1717",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_AGNES_CAISSIE_PIERRE_1719",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I_LAA_ALEXIS_CAISSIE_PIERRE_1721",
+      "sourceId": "S_LAA_PIERRE_CAISSIE_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=caissie&p=pierre"
+    },
+    {
+      "id": "I40538615208",
+      "sourceId": "S_LAA_JEAN_CAISSIE_PRDH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=119676&pid=87544"
+    },
+    {
+      "id": "I40538615208",
+      "sourceId": "S_LAA_PIERRE_JEAN_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014500"
+    },
+    {
+      "id": "I352294533092",
+      "sourceId": "S_LAA_JEAN_CAISSIE_PRDH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=119676&pid=87544"
+    },
+    {
+      "id": "I352294533092",
+      "sourceId": "S_LAA_PIERRE_JEAN_LAC_1714",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014500"
+    },
+    {
+      "id": "I352294533092",
+      "sourceId": "S_LAA_BRIGITTE_CAISSIE_RECON",
+      "url": "https://greenerpasture.com/Ancestors/Details/137106"
     }
   ],
   "historicalAliasEvidence": [

@@ -16538,6 +16538,92 @@
       ]
     },
     {
+      "id": "I_LAA_ALICE_KUCHARCZYK_ANDREWS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alice /Kucharczyk/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_JOSEPH_KUCHARCZYK_FRANCES_KOZFKA@",
+        "1 FAMS @F_LAA_ALICE_KUCHARCZYK_GEORGE_ANDREWS@",
+        "1 DEAT\n2 DATE BEF 11 SEP 2015\n2 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_GEORGE_ANDREWS_SPOUSE_ALICE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George /Andrews/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_ALICE_KUCHARCZYK_GEORGE_ANDREWS@",
+        "1 DEAT\n2 DATE BEF 11 SEP 2015\n2 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_EILEEN_M_KUCHARCZYK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eileen M. /Kucharczyk/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JACK_EILEEN_KUCHARCZYK@",
+        "1 BIRT\n2 DATE 16 MAR 1932\n2 SOUR @S_LAA_EILEEN_KUCHARCZYK_SSDI@",
+        "1 DEAT\n2 DATE 29 SEP 2009\n2 SOUR @S_LAA_EILEEN_KUCHARCZYK_SSDI@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@",
+        "1 SOUR @S_LAA_EILEEN_KUCHARCZYK_SSDI@"
+      ]
+    },
+    {
+      "id": "I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER",
+      "kind": "INDI",
+      "before": "4517fbc7f8d26eb7692208f302e104525aacd2b2b105b47c530fc3a729c84567",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Jackie U. /Kucharczyk/\n2 SOUR @S_LAA_JACK_KUCHARCZYK_SSDI@",
+        "1 BIRT\n2 DATE 29 SEP 1933\n2 PLAC Michigan, USA\n2 SOUR @S_LAA_NARA_1940_PARIS_JOSEPH_KUCHARCZYK@",
+        "1 DEAT\n2 DATE SEP 1995\n2 SOUR @S_LAA_SMIGIELSKI_ELIZABETH_SUSALLA_2015@",
+        "1 FAMS @F_LAA_JACK_EILEEN_KUCHARCZYK@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@",
+        "1 SOUR @S_LAA_JACK_KUCHARCZYK_SSDI@",
+        "1 SOUR @S_LAA_JACK_KUCHARCZYK_DETROIT_OBIT_INDEX@"
+      ]
+    },
+    {
+      "id": "I_LAA_RONALD_SUSALLA_SON_OF_HAROLD",
+      "kind": "INDI",
+      "before": "af4be9de0654aac21dec54822a6e3bf00f9a8f7a0a1a406f542a25b792db4bc2",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE NOV 1996\n2 SOUR @S_LAA_SMIGIELSKI_ELIZABETH_SUSALLA_2015@",
+        "1 BIRT\n2 DATE 5 APR 1957\n2 SOUR @S_LAA_RONALD_SUSALLA_SSDI@",
+        "1 BURI\n2 PLAC St. Mary Catholic Cemetery, Parisville, Huron, Michigan, USA\n2 SOUR @S_LAA_RONALD_SUSALLA_BAD_AXE_INDEX@",
+        "1 SOUR @S_LAA_RONALD_SUSALLA_SSDI@",
+        "1 SOUR @S_LAA_RONALD_SUSALLA_BAD_AXE_INDEX@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_J_KAPRALY",
+      "kind": "INDI",
+      "before": "0957071b748e10b7641f6fddceab92cab166039a79fdb02cf5cc49eba90324c3",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_JOSEPH_KAPRALY_WWII_INTERVIEW@",
+        "1 BIRT\n2 DATE ABT 1923\n2 PLAC Pennsylvania, USA\n2 SOUR @S_LAA_NARA_1950_NEW_CASTLE_BORON@",
+        "1 SOUR @S_LAA_KAPRALY_BORON_NCPL_1943@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -21945,6 +22031,47 @@
       "drop": [],
       "add": [
         "1 MARR\n2 DATE 19 JUN 1912\n2 PLAC Aberdeen, Brown, South Dakota, USA\n2 SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALICE_KUCHARCZYK_GEORGE_ANDREWS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GEORGE_ANDREWS_SPOUSE_ALICE@",
+        "1 WIFE @I_LAA_ALICE_KUCHARCZYK_ANDREWS@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_JACK_EILEEN_KUCHARCZYK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER@",
+        "1 WIFE @I_LAA_EILEEN_M_KUCHARCZYK@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_KUCHARCZYK_FRANCES_KOZFKA",
+      "kind": "FAM",
+      "before": "d33ad35bef989a6594d599f550d6ff62a3549f584e037c240953dd292eeb7bd0",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_ALICE_KUCHARCZYK_ANDREWS@",
+        "1 SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_KAPRALY_SOPHIE_BORON",
+      "kind": "FAM",
+      "before": "b3461bee81d7aaaeaaa9402935a6bfac7868ab9adc11845050659acf85a06120",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_KAPRALY_BORON_NCPL_1943@"
       ]
     },
     {
@@ -31249,6 +31376,86 @@
       "add": [
         "1 TITL Mount Elliott Cemetery official register Joseph Dysarz died23 Feb1897, Section H Lot12, same lot as mother Emelia and sister Emelia. Body of Yagley family reconstruction has matching death date; citation heading has conflicting 1898. Parentage based on named compiled household and burial-lot corroboration, not individual original birth.",
         "1 WWW https://mtelliott.cemsites.com/grave/Joseph-Dysarz-22004878/"
+      ]
+    },
+    {
+      "id": "S_LAA_ELIZABETH_SUSALLA_2015_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Zinger-Smigielski Funeral Home obituary, Elizabeth J Susalla, 11 Sep2015: names preceding-in-death sister and brother-in-law Alice and George Andrews, brothers and sisters-in-law Elmer/Delores and Jack/Eileen Kucharczyk, son Ronald. Parents Joseph and Frances Kozfka named. Exact remaining spouse dates not established.",
+        "1 WWW https://www.smigielskifuneralhomes.com/obituaries/3308249"
+      ]
+    },
+    {
+      "id": "S_LAA_EILEEN_KUCHARCZYK_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived individual biography Eileen M. Kucharczyk, 16 Mar1932–29 Sep2009, Dearborn Heights Michigan. Name and dates consistent with documented wife Eileen of Jack in Elizabeth Susalla obituary; maiden name and marriage date unverified.",
+        "1 WWW https://www.ancientfaces.com/person/eileen-m-kucharczyk-birth-1932-death-2009/50804811"
+      ]
+    },
+    {
+      "id": "S_LAA_JACK_KUCHARCZYK_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived individual biography Jackie U. Kucharczyk, born29 Sep1933 died6 Sep1995. Identity consistent with Jackie age6 and16 on original 1940/1950 Huron censuses and the 1995 Detroit obituary index. Competing death day 7 Sep is not resolved.",
+        "1 WWW https://www.ancientfaces.com/person/jackie-u-kucharczyk-birth-1933-death-1995/51113804"
+      ]
+    },
+    {
+      "id": "S_LAA_JACK_KUCHARCZYK_DETROIT_OBIT_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Detroit News obituary index published8 Sep1995, Jack U. Kucharczyk age61, death7 Sep1995. SSDI-derived source reports6 Sep; date retained at month/year pending original notice.",
+        "1 WWW https://obituariesonthenet.com/index.php?abc=K&pg=223801&st=MI"
+      ]
+    },
+    {
+      "id": "S_LAA_RONALD_SUSALLA_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived individual record Ronald Susalla born5 Apr1957 died15 Nov1996, Ruth, Huron County Michigan. Matches locality and death year in Bad Axe library newspaper index and relationship in parent obituaries; exact death day conflicts.",
+        "1 WWW https://www.ancientfaces.com/person/ronald-susalla-birth-1957-death-1996/51149551"
+      ]
+    },
+    {
+      "id": "S_LAA_RONALD_SUSALLA_BAD_AXE_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bad Axe District Library Huron Daily Tribune obituary index PDF page25, Ronald R Susalla date27 Nov1996, burial St Marys Parisville. Index date may be newspaper or obituary date rather than actual death; SSDI-derived source says15 Nov1996. November year corroborated; original obituary not inspected.",
+        "1 WWW https://www.badaxelibrary.org/huron-daily-tribune-obituaries-index/obituaries-pdf/s-obituaries.pdf#page=25"
+      ]
+    },
+    {
+      "id": "S_LAA_JOSEPH_KAPRALY_WWII_INTERVIEW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Big Spring newspaper archive (2002), Texas Tech Southwest Collection PDF p10, digitized newspaper OCR names Joseph Kapraly of New Castle, Pennsylvania as World War II veteran; exact issue date and original image not independently inspected. Branch, rank, unit, and combat not established.",
+        "1 WWW https://newspapers.swco.ttu.edu/bitstreams/e23ac586-fcf3-4b71-b9a7-6ea25d2b25a7/download#page=10"
+      ]
+    },
+    {
+      "id": "S_LAA_KAPRALY_BORON_NCPL_1943",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL New Castle Public Library marriage announcement index, New Castle News 22 September1943 p3, prior recorded index research identifies PFC Joseph J Kapraly and Sophia Boron. Original announcement unavailable; publication date is not marriage date. Independently consistent with 1950 census family.",
+        "1 WWW https://marriage-obit-ncdlc.org/"
       ]
     },
     {

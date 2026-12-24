@@ -11625,6 +11625,52 @@
     },
     {
       "id": "I_LAA_JOSEPH_INFANT_DYSARZ_1897"
+    },
+    {
+      "id": "I_LAA_ALICE_KUCHARCZYK_ANDREWS"
+    },
+    {
+      "id": "I_LAA_GEORGE_ANDREWS_SPOUSE_ALICE"
+    },
+    {
+      "id": "I_LAA_EILEEN_M_KUCHARCZYK"
+    },
+    {
+      "id": "I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER",
+      "take": [
+        "FAMS @F_LAA_JACK_EILEEN_KUCHARCZYK@",
+        "BIRT",
+        "DEAT",
+        "NAME Jackie U. /Kucharczyk/",
+        "SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@",
+        "SOUR @S_LAA_JACK_KUCHARCZYK_SSDI@",
+        "SOUR @S_LAA_JACK_KUCHARCZYK_DETROIT_OBIT_INDEX@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_RONALD_SUSALLA_SON_OF_HAROLD",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_RONALD_SUSALLA_SSDI@",
+        "SOUR @S_LAA_RONALD_SUSALLA_BAD_AXE_INDEX@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_J_KAPRALY",
+      "take": [
+        "SOUR @S_LAA_JOSEPH_KAPRALY_WWII_INTERVIEW@",
+        "BIRT",
+        "SOUR @S_LAA_KAPRALY_BORON_NCPL_1943@"
+      ]
     }
   ],
   "families": [
@@ -15158,6 +15204,25 @@
       "id": "F1091",
       "take": [
         "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_ALICE_KUCHARCZYK_GEORGE_ANDREWS"
+    },
+    {
+      "id": "F_LAA_JACK_EILEEN_KUCHARCZYK"
+    },
+    {
+      "id": "F_LAA_JOSEPH_KUCHARCZYK_FRANCES_KOZFKA",
+      "take": [
+        "CHIL @I_LAA_ALICE_KUCHARCZYK_ANDREWS@",
+        "SOUR @S_LAA_ELIZABETH_SUSALLA_2015_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOSEPH_KAPRALY_SOPHIE_BORON",
+      "take": [
+        "SOUR @S_LAA_KAPRALY_BORON_NCPL_1943@"
       ]
     }
   ],
@@ -26018,6 +26083,61 @@
       "id": "I_LAA_JOSEPH_INFANT_DYSARZ_1897",
       "sourceId": "S_LAA_MT_ELLIOTT_JOSEPH_INFANT_DYSARZ",
       "url": "https://mtelliott.cemsites.com/grave/Joseph-Dysarz-22004878/"
+    },
+    {
+      "id": "I_LAA_ALICE_KUCHARCZYK_ANDREWS",
+      "sourceId": "S_LAA_ELIZABETH_SUSALLA_2015_FAMILY",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/3308249"
+    },
+    {
+      "id": "I_LAA_GEORGE_ANDREWS_SPOUSE_ALICE",
+      "sourceId": "S_LAA_ELIZABETH_SUSALLA_2015_FAMILY",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/3308249"
+    },
+    {
+      "id": "I_LAA_EILEEN_M_KUCHARCZYK",
+      "sourceId": "S_LAA_ELIZABETH_SUSALLA_2015_FAMILY",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/3308249"
+    },
+    {
+      "id": "I_LAA_EILEEN_M_KUCHARCZYK",
+      "sourceId": "S_LAA_EILEEN_KUCHARCZYK_SSDI",
+      "url": "https://www.ancientfaces.com/person/eileen-m-kucharczyk-birth-1932-death-2009/50804811"
+    },
+    {
+      "id": "I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER",
+      "sourceId": "S_LAA_ELIZABETH_SUSALLA_2015_FAMILY",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/3308249"
+    },
+    {
+      "id": "I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER",
+      "sourceId": "S_LAA_JACK_KUCHARCZYK_SSDI",
+      "url": "https://www.ancientfaces.com/person/jackie-u-kucharczyk-birth-1933-death-1995/51113804"
+    },
+    {
+      "id": "I_LAA_JACK_KUCHARCZYK_BROTHER_OF_ELMER",
+      "sourceId": "S_LAA_JACK_KUCHARCZYK_DETROIT_OBIT_INDEX",
+      "url": "https://obituariesonthenet.com/index.php?abc=K&pg=223801&st=MI"
+    },
+    {
+      "id": "I_LAA_RONALD_SUSALLA_SON_OF_HAROLD",
+      "sourceId": "S_LAA_RONALD_SUSALLA_SSDI",
+      "url": "https://www.ancientfaces.com/person/ronald-susalla-birth-1957-death-1996/51149551"
+    },
+    {
+      "id": "I_LAA_RONALD_SUSALLA_SON_OF_HAROLD",
+      "sourceId": "S_LAA_RONALD_SUSALLA_BAD_AXE_INDEX",
+      "url": "https://www.badaxelibrary.org/huron-daily-tribune-obituaries-index/obituaries-pdf/s-obituaries.pdf#page=25"
+    },
+    {
+      "id": "I_LAA_JOSEPH_J_KAPRALY",
+      "sourceId": "S_LAA_JOSEPH_KAPRALY_WWII_INTERVIEW",
+      "url": "https://newspapers.swco.ttu.edu/bitstreams/e23ac586-fcf3-4b71-b9a7-6ea25d2b25a7/download#page=10"
+    },
+    {
+      "id": "I_LAA_JOSEPH_J_KAPRALY",
+      "sourceId": "S_LAA_KAPRALY_BORON_NCPL_1943",
+      "url": "https://marriage-obit-ncdlc.org/"
     }
   ],
   "historicalAliasEvidence": [

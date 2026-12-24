@@ -1368,7 +1368,10 @@
         "1 SEX M",
         "1 FAMS @F223@",
         "1 DEAT\n2 DATE BEF 27 FEB 1767\n2 PLAC Falmouth, Cornwall, England\n2 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@",
-        "1 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@"
+        "1 SOUR @S_LAA_BELLE_ILE_DUPUIS_1767@",
+        "1 FAMC @F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LB@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LG@"
       ]
     },
     {
@@ -7251,9 +7254,13 @@
       "id": "I40538616699",
       "kind": "INDI",
       "before": "02e3c7c149b4087a3c2366d54633b87174456c2186e53f0045021f26ee8d7cf6",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_MARIE_BOURG_MARTIN_RICHARD_HISTORICAL@"
+        "1 SOUR @S_LAA_MARIE_BOURG_MARTIN_RICHARD_HISTORICAL@",
+        "1 BIRT\n2 DATE ABT 1665\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
       ]
     },
     {
@@ -7533,10 +7540,14 @@
       "id": "I40538616712",
       "kind": "INDI",
       "before": "26036ba4c5e0825a451b77938fb0e0d14f30f1d3c55e09d21ba63193337885f3",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
         "1 FAMS @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
-        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "1 BIRT\n2 DATE ABT 1657\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
       ]
     },
     {
@@ -12262,7 +12273,9 @@
         "1 DEAT\n2 DATE BEF 27 OCT 1682\n2 PLAC Rivière-Ouelle, Québec, Canada\n2 SOUR @S_LAA_BOUCHARD_ROY_T@",
         "1 FAMS @F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN@",
         "1 SOUR @S_LAA_BOUCHARD_ROY_T@",
-        "1 SOUR @S_LAA_BOUCHARD_ROY_M@"
+        "1 SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "1 FAMC @F360@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
       ]
     },
     {
@@ -12432,9 +12445,13 @@
       "kind": "INDI",
       "before": "64fa3e3251e39f3476c771952426db02ff36fc940c04593720f0a029d7f43c84",
       "drop": [
-        "1 FAMS @F191@"
+        "1 FAMS @F191@",
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
+        "1 BIRT\n2 DATE 5 SEP 1740\n2 PLAC Ste Foy, Quebec, Canada",
+        "1 DEAT\n2 DATE 25 AUG 1836\n2 PLAC Berthier,,Quebec,Canada",
         "1 SOUR @S_LAA_GLADU_BOUCHER_M@"
       ]
     },
@@ -12602,6 +12619,688 @@
         "1 BIRT\n2 DATE 19 FEB 1717\n2 PLAC Villiers-les-Luxeuil, France\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
         "1 DEAT\n2 DATE 8 FEB 1801\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
         "1 SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
+    },
+    {
+      "id": "I40538615095",
+      "kind": "INDI",
+      "before": "423cf2728680dc3ba18afa61655ababf2afa998f4803568c922e64bad79b6dca",
+      "drop": [
+        "1 FAMS @F360@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1643\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_RW@",
+        "1 DEAT\n2 DATE BET 1678 AND 1684\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_RW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_RW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@"
+      ]
+    },
+    {
+      "id": "I40539173331",
+      "kind": "INDI",
+      "before": "c1a400621125466bf61b0f9fa48a704c1fe94a6d84b42769034e6effd4c500ba",
+      "drop": [
+        "1 NAME Jean Nicolas /Trotin/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Jean /Trottin/",
+        "1 BIRT\n2 DATE BEF 1635\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_BLANCHARD_TROTTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Blanchard/",
+        "1 SEX F",
+        "1 FAMS @F360@",
+        "1 BIRT\n2 DATE BEF 1635\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 DEAT\n2 DATE BEF 30 MAY 1660\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_TROTIN_1635",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Trotin/",
+        "1 SEX F",
+        "1 FAMC @F360@",
+        "1 BIRT\n2 DATE 26 SEP 1635\n2 PLAC La Copechagnière, Vendée, France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 BAPM\n2 DATE 26 SEP 1635\n2 PLAC La Copechagnière, Vendée, France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENEE_TROTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /Trotin/",
+        "1 SEX F",
+        "1 FAMC @F360@",
+        "1 BIRT\n2 DATE BEF 1660\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 FAMS @F_LAA_RENEE_TROTIN_DESRENTES@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_GEORGES_DESRENTES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georges /Desrentes/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_RENEE_TROTIN_DESRENTES@",
+        "1 BIRT\n2 DATE BEF 1660\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I40538615090",
+      "kind": "INDI",
+      "before": "01106c440ead6f55c5949262463b59841551c2a08379289849501ba62ebf3487",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1611\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 DEAT\n2 DATE BET 1686 AND 1693\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615892",
+      "kind": "INDI",
+      "before": "e225aa3944df939b8f749b48faccc8955591582336c8be99742322066626a665",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1621\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 DEAT\n2 DATE BET 1686 AND 1693\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615102",
+      "kind": "INDI",
+      "before": "5fef0d6f18f7cf9c8a3d6e79ee5896e5e3bded8053be0f5255fa44aa3fa9b6f2",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1645\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 DEAT\n2 DATE AFT 1714\n2 SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538615103",
+      "kind": "INDI",
+      "before": "d8e326b9c472b2b71624188df4ecd67d0d3a4526933c76074e3a9f70c78fa7f0",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1647\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 DEAT\n2 DATE AFT 4 JUL 1718\n2 SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538615086",
+      "kind": "INDI",
+      "before": "d11d323b7ee726d3e15fdded0652e2c0ce0a66797739cd49b3a11add1ffcda36",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1650\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 DEAT\n2 DATE BET 16 JAN 1714 AND 18 OCT 1717\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615079",
+      "kind": "INDI",
+      "before": "8f63a226c3c2550fe89daae4af43c2265e70610ded9e3a44b66cc0f8d5ad8983",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1653\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538615099",
+      "kind": "INDI",
+      "before": "5336af430a278bed25ae70dccb3d4de3fa82a395805fe188ddf80c528166181d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1656\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538616702",
+      "kind": "INDI",
+      "before": "47edd061487c2ecdb81ca5b4b61850d36c055265616f738a0beb1a4da91f56a8",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_RF@",
+        "1 DEAT\n2 DATE BET 1686 AND 1689\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_RF@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_RF@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 FAMS @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I40538616707",
+      "kind": "INDI",
+      "before": "edc139eb34af716d771940c9be668d000624019d904103ff5ea9f8bbd4a39a8b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1661\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616675",
+      "kind": "INDI",
+      "before": "00bdf61d4175c8d57d0a8675bdd7f843c10e645450791c0c33bd169ebc5697a4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1663\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616672",
+      "kind": "INDI",
+      "before": "a62cd3532a6653f0aa66bf6bfa7794fda614b241d33d44ae82875c769cebbdb0",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1671\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616687",
+      "kind": "INDI",
+      "before": "3e54e358ccc1680b4295c399022b40b5241dc28ae009db290152978f4e36bf9c",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1671\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616697",
+      "kind": "INDI",
+      "before": "f37d27413bea55e137260537ffc2dc2e5c5c897d36039e09c98c9ac9873af030",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1674\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@"
+      ]
+    },
+    {
+      "id": "I40538616676",
+      "kind": "INDI",
+      "before": "fcaf2d1935a0e1c35c4018707050bc812926ad95d474d766161dbe55a37db5ed",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1676\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@"
+      ]
+    },
+    {
+      "id": "I40538616668",
+      "kind": "INDI",
+      "before": "4d60f48eb02b53e6231caa2dab76865e807dc6ff37aa666db33645a9b5ff94c8",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1679\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LB@",
+        "1 FAMS @F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_1674",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /LeBlanc/",
+        "1 SEX M",
+        "1 FAMC @F1499@",
+        "1 FAMS @F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD@",
+        "1 BIRT\n2 DATE ABT 1674\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "1 DEAT\n2 DATE 10 JUN 1747\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LB@"
+      ]
+    },
+    {
+      "id": "I40538616669",
+      "kind": "INDI",
+      "before": "f417ab3f660cba85224d8ec345ce381b87a13b04f90f58dc990c8cf377813ca5",
+      "drop": [
+        "1 FAMS @F149@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RICHARD_BLANC_OL@",
+        "1 BIRT\n2 DATE ABT 1668\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OL@",
+        "1 DEAT\n2 DATE 4 OCT 1709\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OL@",
+        "1 BURI\n2 DATE 6 OCT 1709\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OL@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OA@",
+        "1 NAME Alexandre \"L'Ancien\" (Alexander or Andre) /Richard dit Boutin/\n2 GIVN Alexandre \"L'Ancien\" (Alexander or Andre)\n2 SURN Richard dit Boutin"
+      ]
+    },
+    {
+      "id": "I350179551857",
+      "kind": "INDI",
+      "before": "7bb03fef3dbb6e2301445d3bd5668a27fa9ebc368050341a1028bf848f1d34ad",
+      "drop": [
+        "1 FAMC @F2830@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F520@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MJ@",
+        "1 BIRT\n2 DATE ABT 1691\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_MC@",
+        "1 DEAT\n2 DATE AFT 2 JUN 1718\n2 SOUR @S_LAA_RICHARD_BLANC_MC@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_RICHARD_DUPUIS_1692",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Richard/",
+        "1 SEX F",
+        "1 FAMC @F520@",
+        "1 FAMS @F_LAA_JEAN_DUPUIS_MARGUERITE_RICHARD@",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OA@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OA@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_DUPUIS_RICHARD_1687",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Dupuis/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JEAN_DUPUIS_MARGUERITE_RICHARD@",
+        "1 BIRT\n2 DATE BEF 1713\n2 PLAC Acadia\n2 SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OM@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_BABIN_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Babin/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "1 BIRT\n2 DATE ABT 1668\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXANDRE_RICHARD_BABIN_1686",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre /Richard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "1 FAMS @F149@",
+        "1 BIRT\n2 DATE ABT 1686\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y@"
+      ]
+    },
+    {
+      "id": "I40538616012",
+      "kind": "INDI",
+      "before": "8ef8673c9754672faa047595fe046551b74d662328823521743a27f05d8303ab",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1687\n2 SOUR @S_LAA_RICHARD_BLANC_YD@",
+        "1 DEAT\n2 DATE 1 AUG 1727\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_YD@",
+        "1 BURI\n2 DATE 2 AUG 1727\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_YD@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_YD@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Toussain /Richard/",
+        "1 SEX M",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 1 OCT 1712\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y1@",
+        "1 BAPM\n2 DATE 2 OCT 1712\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y1@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Richard/",
+        "1 SEX M",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 27 JUN 1715\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y2@",
+        "1 BAPM\n2 DATE 30 JUN 1715\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y2@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Richard/",
+        "1 SEX F",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 17 JUN 1718\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y3@",
+        "1 BAPM\n2 DATE 18 JUN 1718\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y3@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y3@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Richard/",
+        "1 SEX F",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 1 MAY 1720\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y4@",
+        "1 BAPM\n2 DATE 3 MAY 1720\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y4@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y4@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Richard/",
+        "1 SEX F",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 14 MAY 1723\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y5@",
+        "1 BAPM\n2 DATE 16 MAY 1723\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y5@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y5@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Richard/",
+        "1 SEX M",
+        "1 FAMC @F149@",
+        "1 BIRT\n2 DATE 19 FEB 1727\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y6@",
+        "1 BAPM\n2 DATE 20 FEB 1727\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y6@",
+        "1 DEAT\n2 DATE 31 AUG 1747\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_Y7@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y6@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y7@"
+      ]
+    },
+    {
+      "id": "I350178296877",
+      "kind": "INDI",
+      "before": "dbb63e124c80163d55f8c4b0b3d3e107c5eaaf27a9820dc4d6a1d3d2587c464e",
+      "drop": [
+        "1 FAMS @F1363@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "1 FAMC @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "1 FAMS @F2698@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MW@",
+        "1 NAME Michel Richard /De Lafond/\n2 GIVN Michel Richard\n2 SURN De Lafond"
+      ]
+    },
+    {
+      "id": "I40538615134",
+      "kind": "INDI",
+      "before": "51de6bd20415115ff8bbb6dc6d86ff2049cd700e8c0ebe90150127b1c6f05895",
+      "drop": [
+        "1 FAMC @F1356@",
+        "1 FAMS @F1363@",
+        "1 FAMS @F1365@"
+      ],
+      "add": [
+        "1 FAMC @F3005@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BD@"
+      ]
+    },
+    {
+      "id": "I352459959540",
+      "kind": "INDI",
+      "before": "64d3249e88765b631182693a92a2ae8b6b64570310d2d758c0b0f3a7f76035f0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I350123939819",
+      "kind": "INDI",
+      "before": "d6a0fab374197dd489e61ee829a0701ee8e9c433496bbf43b8b6b4c15f0e3da9",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_RICHARD_BLANC_M4@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Richard/",
+        "1 SEX M",
+        "1 FAMC @F2698@",
+        "1 BIRT\n2 DATE 21 NOV 1708\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_M1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M1@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Richard/",
+        "1 SEX M",
+        "1 FAMC @F2698@",
+        "1 BIRT\n2 DATE 9 FEB 1710\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_M2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M2@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Richard/",
+        "1 SEX F",
+        "1 FAMC @F2698@",
+        "1 BIRT\n2 DATE 7 MAY 1712\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_M3@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M3@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Victor /Richard/",
+        "1 SEX M",
+        "1 FAMC @F2698@",
+        "1 FAMS @F_LAA_RICHARD_AGNES_M5_MARR@",
+        "1 BIRT\n2 DATE BEF 21 JAN 1744\n2 SOUR @S_LAA_RICHARD_BLANC_M5@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M5@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_RICHARD_VICTOR_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Richard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RICHARD_AGNES_M5_MARR@",
+        "1 BIRT\n2 DATE BEF 21 JAN 1744\n2 SOUR @S_LAA_RICHARD_BLANC_M5@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M5@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zacharie /Richard/",
+        "1 SEX M",
+        "1 FAMC @F2698@",
+        "1 FAMS @F_LAA_RICHARD_AGNES_M6_MARR@",
+        "1 BIRT\n2 DATE BEF 24 JAN 1746\n2 SOUR @S_LAA_RICHARD_BLANC_M6@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Blanchard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RICHARD_AGNES_M6_MARR@",
+        "1 BIRT\n2 DATE BEF 24 JAN 1746\n2 SOUR @S_LAA_RICHARD_BLANC_M6@",
+        "1 FAMC @F825@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "I352484826635",
+      "kind": "INDI",
+      "before": "2dcc4262315e2eed24cb7930369e6e139dae0a9e944904bdbf970625e58ede6a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RICHARD_BLANC_BD@",
+        "1 DEAT\n2 DATE 1711\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_BG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "1 NAME Michel /Bourgeois/\n2 GIVN Michel\n2 SURN Bourgeois"
+      ]
+    },
+    {
+      "id": "I350178296868",
+      "kind": "INDI",
+      "before": "052f5a781f59e67baae7525bf7e399eea682ef0568810596fcfa13d0b1f02901",
+      "drop": [
+        "1 FAMS @F1356@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMS @F3005@",
+        "1 BIRT\n2 DATE ABT 1663\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_DG@",
+        "1 DEAT\n2 DATE 8 AUG 1738\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_DG@",
+        "1 BURI\n2 DATE 9 AUG 1738\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_DG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_DG@"
       ]
     },
     {
@@ -16743,9 +17442,15 @@
       "kind": "FAM",
       "before": "356445a1f35a3b41b435553b7791e4ec31cd0a2ab5ca23b28df85b643c277d21",
       "drop": [
-        "1 CHIL @I40538616921@"
+        "1 CHIL @I40538616921@",
+        "1 CHIL @I40538615135@",
+        "1 MARR"
       ],
-      "add": []
+      "add": [
+        "1 MARR\n2 DATE ABT 1656\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_RW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_RW@"
+      ]
     },
     {
       "id": "F_LAA_MICHEL_BOUCARD_MARIE_TROTTAIN",
@@ -16916,6 +17621,196 @@
         "1 WIFE @I40538615499@",
         "1 MARR\n2 DATE 27 NOV 1775\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
         "1 SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
+    },
+    {
+      "id": "F360",
+      "kind": "FAM",
+      "before": "eccf3d9c6b06b175f0b65d934ae9800d92fce980e831fb31c9f97dd1953b9d45",
+      "drop": [
+        "1 WIFE @I40538615095@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_MADELEINE_BLANCHARD_TROTTIN@",
+        "1 MARR\n2 DATE BEF 26 SEP 1635\n2 PLAC France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 CHIL @I40538616921@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 CHIL @I_LAA_JEANNE_TROTIN_1635@",
+        "1 CHIL @I_LAA_RENEE_TROTIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENEE_TROTIN_DESRENTES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GEORGES_DESRENTES@",
+        "1 WIFE @I_LAA_RENEE_TROTIN@",
+        "1 MARR\n2 DATE 5 JUL 1660\n2 PLAC La Rochelle, Laleu (Saint-Pierre), France\n2 SOUR @S_LAA_RICHARD_BLANC_T@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "F24",
+      "kind": "FAM",
+      "before": "f99e414617a688314885c4aaefc4f29f67dc42e90640cc79088c12c136ca63eb",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1642\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_B2@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "F1499",
+      "kind": "FAM",
+      "before": "f056402156efd4f8b097dd582ab469ae5d36269fa345162ba77171630d28b3aa",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_JEAN_LEBLANC_RICHARD_1674@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LG@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_LEBLANC_RICHARD_1674@",
+        "1 WIFE @I40538616668@",
+        "1 CHIL @I_LAA_JEAN_LEBLANC_RICHARD_THERIOT@",
+        "1 MARR\n2 DATE ABT 1698\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_LG@"
+      ]
+    },
+    {
+      "id": "F520",
+      "kind": "FAM",
+      "before": "3d748977d7127fae1b20c3f690d5aacec63ab81ea3a8719d6ce63aebe92c2d87",
+      "drop": [
+        "1 CHIL @I40538616698@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I350179551857@",
+        "1 MARR\n2 DATE ABT 1686\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OA@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OA@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MJ@",
+        "1 CHIL @I_LAA_MARGUERITE_RICHARD_DUPUIS_1692@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OM@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_DUPUIS_MARGUERITE_RICHARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_DUPUIS_RICHARD_1687@",
+        "1 WIFE @I_LAA_MARGUERITE_RICHARD_DUPUIS_1692@",
+        "1 MARR\n2 DATE 1 AUG 1713\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_OM@"
+      ]
+    },
+    {
+      "id": "F149",
+      "kind": "FAM",
+      "before": "5b3c115c5fa097325a8ad13937e5cf6b6e81beeb02123ed1dee0df0915803df0",
+      "drop": [
+        "1 HUSB @I40538616669@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_ALEXANDRE_RICHARD_BABIN_1686@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y1@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y2@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y3@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y4@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y5@",
+        "1 CHIL @I_LAA_RICHARD_LEVRON_Y6@"
+      ]
+    },
+    {
+      "id": "F_LAA_MICHEL_RICHARD_JEANNE_BABIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616702@",
+        "1 WIFE @I_LAA_JEANNE_BABIN_RICHARD@",
+        "1 CHIL @I350178296877@",
+        "1 CHIL @I_LAA_ALEXANDRE_RICHARD_BABIN_1686@",
+        "1 MARR\n2 DATE ABT 1683\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_RF@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "F2698",
+      "kind": "FAM",
+      "before": "296a5924b90cd535796ca269215aad68ebcf38059cebd3acb918ade7464012d1",
+      "drop": [],
+      "add": [
+        "1 HUSB @I350178296877@",
+        "1 MARR\n2 DATE 25 FEB 1707\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "1 CHIL @I_LAA_RICHARD_AGNES_M1@",
+        "1 CHIL @I_LAA_RICHARD_AGNES_M2@",
+        "1 CHIL @I_LAA_RICHARD_AGNES_M3@",
+        "1 CHIL @I_LAA_RICHARD_AGNES_M5@",
+        "1 CHIL @I_LAA_RICHARD_AGNES_M6@"
+      ]
+    },
+    {
+      "id": "F_LAA_RICHARD_AGNES_M5_MARR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RICHARD_AGNES_M5@",
+        "1 WIFE @I_LAA_MARIE_RICHARD_VICTOR_WIFE@",
+        "1 MARR\n2 DATE 21 JAN 1744\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_M5@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M5@"
+      ]
+    },
+    {
+      "id": "F_LAA_RICHARD_AGNES_M6_MARR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RICHARD_AGNES_M6@",
+        "1 WIFE @I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE@",
+        "1 MARR\n2 DATE 24 JAN 1746\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_M6@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "F825",
+      "kind": "FAM",
+      "before": "1f992ae431c885caa66a170f6f1d19ad2ec2537bb33383b785efce3b7b07a3c2",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "F3005",
+      "kind": "FAM",
+      "before": "5c8fc0679bed9b814db5637cb2dbd32e2b4d66e114eb9033a369ed2864686d99",
+      "drop": [],
+      "add": [
+        "1 WIFE @I350178296868@",
+        "1 CHIL @I40538615134@",
+        "1 MARR\n2 DATE ABT 1682\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_BD@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_BD@",
+        "1 SOUR @S_LAA_RICHARD_BLANC_MB@"
       ]
     },
     {
@@ -17750,6 +18645,26 @@
       "add": [
         "1 TITL Belle-Île-en-Mer declarations: Marie-Josèphe Dupuis, 27 February 1767",
         "1 WWW https://www.acadian-home.org/declarations-BIM.html"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_LB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Belle-Île-en-Mer declarations, 1767, descendants of Jean LeBlanc and Marguerite Richard",
+        "1 WWW https://www.acadian-home.org/declarations-BIM"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_LG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen White family reconstruction, Jean LeBlanc son of Jacques and Catherine Hebert with Marguerite Richard",
+        "1 WWW https://acadian-home.org/genealogy-daniel-leblanc1.html"
       ]
     },
     {
@@ -21596,6 +22511,16 @@
       ]
     },
     {
+      "id": "S_LAA_RICHARD_BLANC_R1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1671 Port Royal census original p12 frame13: Michel Richard age41, Madeleine Blanchard age28 and seven children including twins Anne and Madeleine",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+      ]
+    },
+    {
       "id": "S_LAA_MARIE_BOURG_CHARLES_ROBICHAUD_1703",
       "kind": "SOUR",
       "before": null,
@@ -23681,6 +24606,16 @@
       ]
     },
     {
+      "id": "S_LAA_RICHARD_BLANC_T",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine Marie Trotin: contract 21 Nov1662, sister Jeanne baptism 26 Sep1635, Renée contract 30 May1660 and mother then deceased",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/trotin"
+      ]
+    },
+    {
       "id": "S_LAA_BOUCHARD_ROY_P",
       "kind": "SOUR",
       "before": null,
@@ -23808,6 +24743,316 @@
       "add": [
         "1 TITL NosOrigines: Jean-Baptiste Boucher II and Ursule Coulombe, baptism 14 October 1738 and parish burials",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1011851"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_RW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp1373–75 and 1678 census cited by Karen Theriot Reader: Madeleine Blanchard death between 1678 and 1684",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=blanchard&p=madeleine"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_B1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1671 Port Royal census original, MG1 G1 vol466 part1 p4 frame5: Jean Blanchard, Radegonde Lambert and six named children",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_BW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier compiled family reconstruction, White DGFA pp143–144, Jean Blanchard and Radegonde Lambert",
+        "1 WWW https://www.francogene.com/triangulation/TRI0019.php"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_B2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Port Royal census original p26 frame27: Jean Blanchard age75, Radegonde age65, Guillaume and Huguette separate household",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/27"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_RF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: documented Richard households and marriages, citing Acadian census and White",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Michel_Richard&lng=en&partID=33468&pid=33469"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_R2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Port Royal census original p21 frame22: Michel Richard age56, Jeanne Babin age18, older children listed",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p301 marriage 26 December 1711, Alexandre son of late Michel Richard and Jeanne Babin; Marie Levron",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1276"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_MB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 marriage 25 February 1707 Michel Richard son of Michel and Jeanne Babin, Agnes Bourgeois daughter of Germain and Madeleine Dugas",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1221"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_OL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives parish register RG1 v26 p350, older Alexandre death 4 October 1709 burial 6 October",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1462"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_OA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: older Alexandre Richard and Isabelle Petitpas, documented children and death",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Richard_Alexandre&pid=33899"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_MJ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp1378,1458,1460 and 1701 census reconstruction: Marie-Josephe Richard, daughter of Alexandre and Isabelle",
+        "1 WWW https://www.werelate.org/wiki/Person:Marie-Josephe_Richard_(4)"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_MC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p156 baptism 2 June 1718, child of François Savoye and Marie Richard",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=710"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_OM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26, 1 August 1713 marriage Jean Dupuis and Marguerite Richard names late Alexandre and Isabelle Petitpas",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1291"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_YD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p371, Marie Levron death 1 August 1727 about 40 years, burial 2 August",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1600"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Pierre Toussain, baptism 2 October 1712 birth 1 October",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=436"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Claude, baptism 30 June 1715 birth 27 June",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=570"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y3",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Marie Joseph, baptism 18 June 1718 birth 17 June",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=713"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y4",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Marguerite, baptism 3 May 1720 birth 1 May",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=828"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y5",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Isabelle, baptism 16 May 1723 birth 14 May",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=947"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y6",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Joseph, birth 19 February 1727, private baptism 20 February, registered 24 February",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1168"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_Y7",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Joseph Richard death 31 August 1747 age20",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2946"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_MW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives 24 January 1746 marriage, father Michel Richard named, mother Agnes Bourgeois deceased",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2829"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_BD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Germain Bourgeois and Madeleine Dugas, cited parish records and White, two daughters Madeleine and Agnes",
+        "1 WWW https://mount-royal.ca/heritage/familygroup.php?familyID=F2576&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M4",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Jean-Baptiste Richard baptism 1717 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=649"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Michel Richard baptism 1708 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=272"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Joseph Richard baptism 1710 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=329"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M3",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Marguerite Richard baptism 1712 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=410"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M5",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Victor Richard marriage 21 January 1744 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2678"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_M6",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St Jean-Baptiste, Zacharie Richard marriage 24 January 1746 parents Michel and Agnes",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2829"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_BG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p355 Germain Bourgeois burial, died 1711 during priest Durand captivity",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1490"
+      ]
+    },
+    {
+      "id": "S_LAA_RICHARD_BLANC_DG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Dugas, cited Annapolis Royal parish burial 9 August 1738 and death 8 August",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I5052&tree=godbout"
       ]
     },
     {
@@ -25192,6 +26437,78 @@
       "retire": true
     },
     {
+      "id": "I40538615135",
+      "kind": "INDI",
+      "before": "fbe896f95e2e72b22b3772a82007d02ea225fb094e9beceb819e7f4b7912db5d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460266611",
+      "kind": "INDI",
+      "before": "75319de30a1cf7a9ba14346ef5d65b4d7ff8b3aaf4769421048f189aa5ef972b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2830",
+      "kind": "FAM",
+      "before": "7024815a9837af46adf093d1247dc522262a45eecf166bda7351c95a19b4635d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538616698",
+      "kind": "INDI",
+      "before": "1e3714357f886f41ac356a94ae795fe21cf31b59326f04609b9ddcf90f07470a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350178296879",
+      "kind": "INDI",
+      "before": "fe2892fd154055a7b4d2d13450083c9a538c3f70de2f7b7a1a9fd187fb8a2a66",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1363",
+      "kind": "FAM",
+      "before": "55461f8e5e64c6b687a0439034346943da679ea2536f04e861cc9c0d9fcde83b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1365",
+      "kind": "FAM",
+      "before": "4aa269f975f0bf8c0c67acbc36f89c7990d4c1f426db56b432e5294c43b6f768",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350178296867",
+      "kind": "INDI",
+      "before": "44c31468d99afb485713091d9852c4a076711928fd561e11e566015ed8531c25",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1356",
+      "kind": "FAM",
+      "before": "6fe32c86238cee39d27f91a0a089f2b597a709f2a01a99001f605dd6ad67cbfb",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -25222,6 +26539,21 @@
       "I352459959604",
       "I48588871993",
       "O1756"
+    ],
+    [
+      "I352460266611",
+      "I40538616669",
+      "O2450"
+    ],
+    [
+      "I40538616698",
+      "I350179551857",
+      "O2334"
+    ],
+    [
+      "I40538616698",
+      "I350179551857",
+      "O962"
     ]
   ],
   "aliases": [
@@ -25416,6 +26748,22 @@
     [
       "I350154896254",
       "I350024925067"
+    ],
+    [
+      "I352460266611",
+      "I40538616669"
+    ],
+    [
+      "I40538616698",
+      "I350179551857"
+    ],
+    [
+      "I350178296879",
+      "I350178296877"
+    ],
+    [
+      "I350178296867",
+      "I352484826635"
     ]
   ],
   "aliasHistoricalYears": [

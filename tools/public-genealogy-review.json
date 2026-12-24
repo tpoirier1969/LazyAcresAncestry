@@ -796,7 +796,12 @@
       "id": "I_LAA_PAUL_DE_MENOU_1650"
     },
     {
-      "id": "I_LAA_JEAN_LEBLANC_RICHARD_THERIOT"
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_THERIOT",
+      "take": [
+        "FAMC @F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD@",
+        "SOUR @S_LAA_RICHARD_BLANC_LB@",
+        "SOUR @S_LAA_RICHARD_BLANC_LG@"
+      ]
     },
     {
       "id": "I40538616145",
@@ -5296,9 +5301,13 @@
     },
     {
       "id": "I40538616699",
-      "drop": [],
+      "drop": [
+        "BIRT"
+      ],
       "take": [
-        "SOUR @S_LAA_MARIE_BOURG_MARTIN_RICHARD_HISTORICAL@"
+        "SOUR @S_LAA_MARIE_BOURG_MARTIN_RICHARD_HISTORICAL@",
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
       ]
     },
     {
@@ -5538,10 +5547,14 @@
     },
     {
       "id": "I40538616712",
-      "drop": [],
+      "drop": [
+        "BIRT"
+      ],
       "take": [
         "FAMS @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
-        "SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+        "SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
       ]
     },
     {
@@ -9416,7 +9429,9 @@
         "BIRT",
         "DEAT",
         "SOUR @S_LAA_BOUCHARD_ROY_T@",
-        "SOUR @S_LAA_BOUCHARD_ROY_M@"
+        "SOUR @S_LAA_BOUCHARD_ROY_M@",
+        "FAMC @F360@",
+        "SOUR @S_LAA_RICHARD_BLANC_T@"
       ]
     },
     {
@@ -9553,10 +9568,14 @@
     {
       "id": "I350024925065",
       "drop": [
-        "FAMS @F191@"
+        "FAMS @F191@",
+        "BIRT",
+        "DEAT"
       ],
       "take": [
-        "SOUR @S_LAA_GLADU_BOUCHER_M@"
+        "SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "BIRT",
+        "DEAT"
       ]
     },
     {
@@ -9646,6 +9665,463 @@
       "id": "I_LAA_DOMINIQUE_MARANDA_1717",
       "take": [
         "SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
+    },
+    {
+      "id": "I40538615095",
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "FAMS @F360@"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_RW@",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@"
+      ]
+    },
+    {
+      "id": "I40539173331",
+      "drop": [
+        "BIRT",
+        "NAME"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_T@",
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_BLANCHARD_TROTTIN",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_TROTIN_1635",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENEE_TROTIN",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I_LAA_GEORGES_DESRENTES",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_T@"
+      ]
+    },
+    {
+      "id": "I40538615090",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615892",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615102",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615103",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615086",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_B2@"
+      ]
+    },
+    {
+      "id": "I40538615079",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538615099",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "I40538616702",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_RF@",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "FAMS @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I40538616707",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616675",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616672",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616687",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@"
+      ]
+    },
+    {
+      "id": "I40538616697",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R2@"
+      ]
+    },
+    {
+      "id": "I40538616676",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R2@"
+      ]
+    },
+    {
+      "id": "I40538616668",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "SOUR @S_LAA_RICHARD_BLANC_LB@",
+        "FAMS @F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_1674",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_LG@",
+        "SOUR @S_LAA_RICHARD_BLANC_LB@"
+      ]
+    },
+    {
+      "id": "I40538616669",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_OL@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "SOUR @S_LAA_RICHARD_BLANC_OA@"
+      ],
+      "drop": [
+        "FAMS @F149@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350179551857",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_MJ@",
+        "FAMC @F520@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_MC@"
+      ],
+      "drop": [
+        "FAMC @F2830@",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_RICHARD_DUPUIS_1692",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "SOUR @S_LAA_RICHARD_BLANC_OA@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_DUPUIS_RICHARD_1687",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_OM@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_BABIN_RICHARD",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALEXANDRE_RICHARD_BABIN_1686",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y@"
+      ]
+    },
+    {
+      "id": "I40538616012",
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_RICHARD_BLANC_YD@",
+        "SOUR @S_LAA_RICHARD_BLANC_Y@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y1",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y1@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y2",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y2@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y3",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y3@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y4",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y4@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y5",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y5@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y6",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_Y6@",
+        "SOUR @S_LAA_RICHARD_BLANC_Y7@"
+      ]
+    },
+    {
+      "id": "I350178296877",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "FAMC @F_LAA_MICHEL_RICHARD_JEANNE_BABIN@",
+        "FAMS @F2698@",
+        "SOUR @S_LAA_RICHARD_BLANC_MW@"
+      ],
+      "drop": [
+        "FAMS @F1363@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615134",
+      "drop": [
+        "FAMS @F1363@",
+        "FAMS @F1365@",
+        "FAMC @F1356@"
+      ],
+      "take": [
+        "FAMC @F3005@",
+        "SOUR @S_LAA_RICHARD_BLANC_BD@"
+      ]
+    },
+    {
+      "id": "I352459959540",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
+    },
+    {
+      "id": "I350123939819",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M4@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M1",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M1@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M2",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M2@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M3",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M3@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M5",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M5@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_RICHARD_VICTOR_WIFE",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M5@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M6",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "I352484826635",
+      "take": [
+        "SOUR @S_LAA_RICHARD_BLANC_BD@",
+        "DEAT",
+        "SOUR @S_LAA_RICHARD_BLANC_BG@",
+        "SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350178296868",
+      "drop": [
+        "FAMS @F1356@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "FAMS @F3005@",
+        "SOUR @S_LAA_RICHARD_BLANC_DG@",
+        "BIRT",
+        "DEAT",
+        "BURI"
       ]
     }
   ],
@@ -12621,7 +13097,14 @@
     {
       "id": "F652",
       "drop": [
-        "CHIL @I40538616921@"
+        "CHIL @I40538616921@",
+        "MARR",
+        "CHIL @I40538615135@"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "SOUR @S_LAA_RICHARD_BLANC_RW@"
       ]
     },
     {
@@ -12675,6 +13158,119 @@
     },
     {
       "id": "F_LAA_GLADU_GLADU_MARANDA"
+    },
+    {
+      "id": "F360",
+      "drop": [
+        "WIFE @I40538615095@",
+        "MARR"
+      ],
+      "take": [
+        "WIFE @I_LAA_MADELEINE_BLANCHARD_TROTTIN@",
+        "MARR",
+        "CHIL @I40538616921@",
+        "SOUR @S_LAA_RICHARD_BLANC_T@",
+        "CHIL @I_LAA_JEANNE_TROTIN_1635@",
+        "CHIL @I_LAA_RENEE_TROTIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENEE_TROTIN_DESRENTES"
+    },
+    {
+      "id": "F24",
+      "drop": [
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_RICHARD_BLANC_B1@",
+        "SOUR @S_LAA_RICHARD_BLANC_B2@",
+        "SOUR @S_LAA_RICHARD_BLANC_BW@"
+      ]
+    },
+    {
+      "id": "F1499",
+      "take": [
+        "CHIL @I_LAA_JEAN_LEBLANC_RICHARD_1674@",
+        "SOUR @S_LAA_RICHARD_BLANC_LG@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_LEBLANC_MARGUERITE_RICHARD"
+    },
+    {
+      "id": "F520",
+      "drop": [
+        "CHIL @I40538616698@",
+        "MARR"
+      ],
+      "take": [
+        "CHIL @I350179551857@",
+        "MARR",
+        "SOUR @S_LAA_RICHARD_BLANC_OA@",
+        "SOUR @S_LAA_RICHARD_BLANC_MJ@",
+        "CHIL @I_LAA_MARGUERITE_RICHARD_DUPUIS_1692@",
+        "SOUR @S_LAA_RICHARD_BLANC_OM@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_DUPUIS_MARGUERITE_RICHARD"
+    },
+    {
+      "id": "F149",
+      "drop": [
+        "HUSB @I40538616669@"
+      ],
+      "take": [
+        "HUSB @I_LAA_ALEXANDRE_RICHARD_BABIN_1686@",
+        "SOUR @S_LAA_RICHARD_BLANC_Y@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y1@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y2@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y3@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y4@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y5@",
+        "CHIL @I_LAA_RICHARD_LEVRON_Y6@"
+      ]
+    },
+    {
+      "id": "F_LAA_MICHEL_RICHARD_JEANNE_BABIN"
+    },
+    {
+      "id": "F2698",
+      "take": [
+        "HUSB @I350178296877@",
+        "MARR",
+        "SOUR @S_LAA_RICHARD_BLANC_MB@",
+        "CHIL @I_LAA_RICHARD_AGNES_M1@",
+        "CHIL @I_LAA_RICHARD_AGNES_M2@",
+        "CHIL @I_LAA_RICHARD_AGNES_M3@",
+        "CHIL @I_LAA_RICHARD_AGNES_M5@",
+        "CHIL @I_LAA_RICHARD_AGNES_M6@"
+      ]
+    },
+    {
+      "id": "F_LAA_RICHARD_AGNES_M5_MARR"
+    },
+    {
+      "id": "F_LAA_RICHARD_AGNES_M6_MARR"
+    },
+    {
+      "id": "F825",
+      "take": [
+        "CHIL @I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE@",
+        "SOUR @S_LAA_RICHARD_BLANC_M6@"
+      ]
+    },
+    {
+      "id": "F3005",
+      "take": [
+        "WIFE @I350178296868@",
+        "CHIL @I40538615134@",
+        "MARR",
+        "SOUR @S_LAA_RICHARD_BLANC_BD@",
+        "SOUR @S_LAA_RICHARD_BLANC_MB@"
+      ]
     }
   ],
   "retire": [
@@ -12826,7 +13422,16 @@
     "F191",
     "I350024926413",
     "F2780",
-    "I352090809470"
+    "I352090809470",
+    "I40538615135",
+    "I352460266611",
+    "F2830",
+    "I40538616698",
+    "I350178296879",
+    "F1363",
+    "F1365",
+    "I350178296867",
+    "F1356"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -12864,7 +13469,11 @@
     "I350154896247",
     "I352090809463",
     "I350154896242",
-    "I350154896254"
+    "I350154896254",
+    "I352460266611",
+    "I40538616698",
+    "I350178296879",
+    "I350178296867"
   ],
   "retainAliasRecords": [
     {
@@ -20901,6 +21510,421 @@
       "id": "I40538615499",
       "sourceId": "S_LAA_GLADU_BOUCHER_D",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
+    },
+    {
+      "id": "I40538615095",
+      "sourceId": "S_LAA_RICHARD_BLANC_RW",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=blanchard&p=madeleine"
+    },
+    {
+      "id": "I40538615095",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538615095",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40539173331",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I_LAA_MADELEINE_BLANCHARD_TROTTIN",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I40538616921",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I_LAA_JEANNE_TROTIN_1635",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I_LAA_RENEE_TROTIN",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I_LAA_GEORGES_DESRENTES",
+      "sourceId": "S_LAA_RICHARD_BLANC_T",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trotin"
+    },
+    {
+      "id": "I40538615090",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615090",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615090",
+      "sourceId": "S_LAA_RICHARD_BLANC_B2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/27"
+    },
+    {
+      "id": "I40538615892",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615892",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615892",
+      "sourceId": "S_LAA_RICHARD_BLANC_B2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/27"
+    },
+    {
+      "id": "I40538615102",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615102",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615103",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615103",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615086",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615086",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615079",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615079",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615099",
+      "sourceId": "S_LAA_RICHARD_BLANC_B1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/5"
+    },
+    {
+      "id": "I40538615099",
+      "sourceId": "S_LAA_RICHARD_BLANC_BW",
+      "url": "https://www.francogene.com/triangulation/TRI0019.php"
+    },
+    {
+      "id": "I40538615086",
+      "sourceId": "S_LAA_RICHARD_BLANC_B2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/27"
+    },
+    {
+      "id": "I40538616702",
+      "sourceId": "S_LAA_RICHARD_BLANC_RF",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Michel_Richard&lng=en&partID=33468&pid=33469"
+    },
+    {
+      "id": "I40538616702",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616702",
+      "sourceId": "S_LAA_RICHARD_BLANC_R2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+    },
+    {
+      "id": "I40538616712",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616707",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616675",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616699",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616672",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616687",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616697",
+      "sourceId": "S_LAA_RICHARD_BLANC_R2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+    },
+    {
+      "id": "I40538616676",
+      "sourceId": "S_LAA_RICHARD_BLANC_R2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+    },
+    {
+      "id": "I40538616668",
+      "sourceId": "S_LAA_RICHARD_BLANC_R2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+    },
+    {
+      "id": "I40538616668",
+      "sourceId": "S_LAA_RICHARD_BLANC_LG",
+      "url": "https://acadian-home.org/genealogy-daniel-leblanc1.html"
+    },
+    {
+      "id": "I40538616668",
+      "sourceId": "S_LAA_RICHARD_BLANC_LB",
+      "url": "https://www.acadian-home.org/declarations-BIM"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_1674",
+      "sourceId": "S_LAA_RICHARD_BLANC_LG",
+      "url": "https://acadian-home.org/genealogy-daniel-leblanc1.html"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_1674",
+      "sourceId": "S_LAA_RICHARD_BLANC_LB",
+      "url": "https://www.acadian-home.org/declarations-BIM"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_THERIOT",
+      "sourceId": "S_LAA_RICHARD_BLANC_LB",
+      "url": "https://www.acadian-home.org/declarations-BIM"
+    },
+    {
+      "id": "I_LAA_JEAN_LEBLANC_RICHARD_THERIOT",
+      "sourceId": "S_LAA_RICHARD_BLANC_LG",
+      "url": "https://acadian-home.org/genealogy-daniel-leblanc1.html"
+    },
+    {
+      "id": "I40538616669",
+      "sourceId": "S_LAA_RICHARD_BLANC_OL",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1462"
+    },
+    {
+      "id": "I40538616669",
+      "sourceId": "S_LAA_RICHARD_BLANC_R1",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/13"
+    },
+    {
+      "id": "I40538616669",
+      "sourceId": "S_LAA_RICHARD_BLANC_OA",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Richard_Alexandre&pid=33899"
+    },
+    {
+      "id": "I350179551857",
+      "sourceId": "S_LAA_RICHARD_BLANC_MJ",
+      "url": "https://www.werelate.org/wiki/Person:Marie-Josephe_Richard_(4)"
+    },
+    {
+      "id": "I350179551857",
+      "sourceId": "S_LAA_RICHARD_BLANC_MC",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=710"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_RICHARD_DUPUIS_1692",
+      "sourceId": "S_LAA_RICHARD_BLANC_OM",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1291"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_RICHARD_DUPUIS_1692",
+      "sourceId": "S_LAA_RICHARD_BLANC_OA",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Richard_Alexandre&pid=33899"
+    },
+    {
+      "id": "I_LAA_JEAN_DUPUIS_RICHARD_1687",
+      "sourceId": "S_LAA_RICHARD_BLANC_OM",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1291"
+    },
+    {
+      "id": "I_LAA_JEANNE_BABIN_RICHARD",
+      "sourceId": "S_LAA_RICHARD_BLANC_R2",
+      "url": "https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/22"
+    },
+    {
+      "id": "I_LAA_JEANNE_BABIN_RICHARD",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1276"
+    },
+    {
+      "id": "I_LAA_JEANNE_BABIN_RICHARD",
+      "sourceId": "S_LAA_RICHARD_BLANC_MB",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1221"
+    },
+    {
+      "id": "I40538616702",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1276"
+    },
+    {
+      "id": "I40538616702",
+      "sourceId": "S_LAA_RICHARD_BLANC_MB",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1221"
+    },
+    {
+      "id": "I_LAA_ALEXANDRE_RICHARD_BABIN_1686",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1276"
+    },
+    {
+      "id": "I40538616012",
+      "sourceId": "S_LAA_RICHARD_BLANC_YD",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1600"
+    },
+    {
+      "id": "I40538616012",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1276"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y1",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y1",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=436"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y2",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y2",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=570"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y3",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y3",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=713"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y4",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y4",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=828"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y5",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y5",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=947"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y6",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y6",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1168"
+    },
+    {
+      "id": "I_LAA_RICHARD_LEVRON_Y6",
+      "sourceId": "S_LAA_RICHARD_BLANC_Y7",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2946"
+    },
+    {
+      "id": "I350178296877",
+      "sourceId": "S_LAA_RICHARD_BLANC_MB",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1221"
+    },
+    {
+      "id": "I350178296877",
+      "sourceId": "S_LAA_RICHARD_BLANC_MW",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2829"
+    },
+    {
+      "id": "I352459959540",
+      "sourceId": "S_LAA_RICHARD_BLANC_MB",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1221"
+    },
+    {
+      "id": "I350123939819",
+      "sourceId": "S_LAA_RICHARD_BLANC_M4",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=649"
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M1",
+      "sourceId": "S_LAA_RICHARD_BLANC_M1",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=272"
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M2",
+      "sourceId": "S_LAA_RICHARD_BLANC_M2",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=329"
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M3",
+      "sourceId": "S_LAA_RICHARD_BLANC_M3",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=410"
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M5",
+      "sourceId": "S_LAA_RICHARD_BLANC_M5",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2678"
+    },
+    {
+      "id": "I_LAA_MARIE_RICHARD_VICTOR_WIFE",
+      "sourceId": "S_LAA_RICHARD_BLANC_M5",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2678"
+    },
+    {
+      "id": "I_LAA_RICHARD_AGNES_M6",
+      "sourceId": "S_LAA_RICHARD_BLANC_M6",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2829"
+    },
+    {
+      "id": "I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE",
+      "sourceId": "S_LAA_RICHARD_BLANC_M6",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=2829"
+    },
+    {
+      "id": "I352484826635",
+      "sourceId": "S_LAA_RICHARD_BLANC_BD",
+      "url": "https://mount-royal.ca/heritage/familygroup.php?familyID=F2576&tree=godbout"
+    },
+    {
+      "id": "I350178296868",
+      "sourceId": "S_LAA_RICHARD_BLANC_DG",
+      "url": "https://www.mount-royal.ca/heritage/getperson.php?personID=I5052&tree=godbout"
+    },
+    {
+      "id": "I40538615134",
+      "sourceId": "S_LAA_RICHARD_BLANC_BD",
+      "url": "https://mount-royal.ca/heritage/familygroup.php?familyID=F2576&tree=godbout"
+    },
+    {
+      "id": "I352484826635",
+      "sourceId": "S_LAA_RICHARD_BLANC_BG",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1490"
+    },
+    {
+      "id": "I352484826635",
+      "sourceId": "S_LAA_RICHARD_BLANC_MB",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1221"
     }
   ],
   "historicalAliasEvidence": [
@@ -20993,6 +22017,21 @@
       "from": "I352459959604",
       "to": "I48588871993",
       "objectId": "O1756"
+    },
+    {
+      "from": "I352460266611",
+      "to": "I40538616669",
+      "objectId": "O2450"
+    },
+    {
+      "from": "I40538616698",
+      "to": "I350179551857",
+      "objectId": "O2334"
+    },
+    {
+      "from": "I40538616698",
+      "to": "I350179551857",
+      "objectId": "O962"
     }
   ]
 }

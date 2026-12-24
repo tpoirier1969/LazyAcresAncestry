@@ -11805,7 +11805,10 @@
       "id": "I_LAA_STEPHAN_GENTNER_1849"
     },
     {
-      "id": "I_LAA_BARBARA_ARTMAN_1860"
+      "id": "I_LAA_BARBARA_ARTMAN_1860",
+      "take": [
+        "SOUR @S_LAA_GENTNER_JOHN_A_1950@"
+      ]
     },
     {
       "id": "I_LAA_FRANZ_ANTON_GENTNER",
@@ -11829,13 +11832,23 @@
       "id": "I_LAA_JOSEPH_GENTNER_1886"
     },
     {
-      "id": "I_LAA_MICHAEL_GENTNER_1888"
+      "id": "I_LAA_MICHAEL_GENTNER_1888",
+      "take": [
+        "FAMS",
+        "SOUR @S_LAA_GENTNER_CHILDREN_CITED_COMPILATION@"
+      ]
     },
     {
       "id": "I_LAA_MARY_GENTNER_1890"
     },
     {
-      "id": "I_LAA_JOHN_ALBERT_GENTNER_1893"
+      "id": "I_LAA_JOHN_ALBERT_GENTNER_1893",
+      "take": [
+        "FAMS",
+        "SOUR @S_LAA_GENTNER_JOHN_A_1950@",
+        "SOUR @S_LAA_JOHN_A_GENTNER_GRAVE@",
+        "SOUR @S_LAA_GENTNER_CHILDREN_CITED_COMPILATION@"
+      ]
     },
     {
       "id": "I_LAA_FRANCES_ANNA_GENTNER_1895"
@@ -11850,10 +11863,45 @@
       "id": "I_LAA_EDMOND_GENTNER_1898"
     },
     {
-      "id": "I_LAA_LEONARD_ANTHONY_GENTNER_1900"
+      "id": "I_LAA_LEONARD_ANTHONY_GENTNER_1900",
+      "take": [
+        "FAMS",
+        "SOUR @S_LAA_GENTNER_CHILDREN_CITED_COMPILATION@",
+        "SOUR @S_LAA_ROSE_ESSENMACHER_MOTHER_1953@"
+      ]
     },
     {
       "id": "I_LAA_ROBERT_F_GENTNER_1905_1906"
+    },
+    {
+      "id": "I_LAA_MARCELINE_FRANCES_MCCANN_GENTNER"
+    },
+    {
+      "id": "I_LAA_MARY_ELLEN_GENTNER_MARTINSEK"
+    },
+    {
+      "id": "I_LAA_ALBERT_JOHN_EDWARD_MARTINSEK"
+    },
+    {
+      "id": "I_LAA_JOHN_RAYMOND_GENTNER_1922"
+    },
+    {
+      "id": "I_LAA_LEO_CHARLES_GENTNER_1924"
+    },
+    {
+      "id": "I_LAA_JERRY_STEPHEN_GENTNER_1930"
+    },
+    {
+      "id": "I_LAA_AGNES_STEIN_GENTNER_1894"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916"
+    },
+    {
+      "id": "I_LAA_RITA_GENTNER_1920"
+    },
+    {
+      "id": "I_LAA_ROSE_MAGDELINE_ESSENMACHER_GENTNER"
     }
   ],
   "families": [
@@ -15464,6 +15512,21 @@
     },
     {
       "id": "F_LAA_STEPHAN_GENTNER_BARBARA_ARTMAN"
+    },
+    {
+      "id": "F_LAA_JOHN_ALBERT_GENTNER_MARCELINE_MCCANN"
+    },
+    {
+      "id": "F_LAA_MARY_ELLEN_GENTNER_EDWARD_MARTINSEK"
+    },
+    {
+      "id": "F_LAA_MICHAEL_GENTNER_AGNES_STEIN"
+    },
+    {
+      "id": "F_LAA_RALPH_GENTNER_RITA"
+    },
+    {
+      "id": "F_LAA_LEONARD_GENTNER_ROSE_ESSENMACHER"
     }
   ],
   "retire": [
@@ -26973,6 +27036,196 @@
       "id": "I_LAA_ROBERT_F_GENTNER_1905_1906",
       "sourceId": "S_LAA_ROBERT_GENTNER_CEMETERY",
       "url": "https://peoplelegacy.com/robert_f_gentner-5A0F5P1"
+    },
+    {
+      "id": "I_LAA_JOHN_ALBERT_GENTNER_1893",
+      "sourceId": "S_LAA_GENTNER_JOHN_A_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-120062/43290879-Michigan-120062-0037.jpg"
+    },
+    {
+      "id": "I_LAA_JOHN_ALBERT_GENTNER_1893",
+      "sourceId": "S_LAA_JOHN_A_GENTNER_GRAVE",
+      "url": "https://migenweb.org/archive_html/sanilac/photos/tombstones/stdenis/gentner173297gph.jpg"
+    },
+    {
+      "id": "I_LAA_JOHN_ALBERT_GENTNER_1893",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_BARBARA_ARTMAN_1860",
+      "sourceId": "S_LAA_GENTNER_JOHN_A_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-120062/43290879-Michigan-120062-0037.jpg"
+    },
+    {
+      "id": "I_LAA_MARCELINE_FRANCES_MCCANN_GENTNER",
+      "sourceId": "S_LAA_GENTNER_JOHN_A_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-120062/43290879-Michigan-120062-0037.jpg"
+    },
+    {
+      "id": "I_LAA_MARCELINE_FRANCES_MCCANN_GENTNER",
+      "sourceId": "S_LAA_MARCELINE_GENTNER_GRAVE",
+      "url": "https://migenweb.org/archive_html/sanilac/photos/tombstones/stdenis/gentner173298gph.jpg"
+    },
+    {
+      "id": "I_LAA_MARCELINE_FRANCES_MCCANN_GENTNER",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_MARY_ELLEN_GENTNER_MARTINSEK",
+      "sourceId": "S_LAA_GENTNER_MARTINSEK_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-125582/43290879-Michigan-125582-0035.jpg"
+    },
+    {
+      "id": "I_LAA_MARY_ELLEN_GENTNER_MARTINSEK",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_MARY_ELLEN_GENTNER_MARTINSEK",
+      "sourceId": "S_LAA_MARY_ELLEN_MARTINSEK_NOTICE",
+      "url": "https://www.martenson.com/obituaries?page=593"
+    },
+    {
+      "id": "I_LAA_MARY_ELLEN_GENTNER_MARTINSEK",
+      "sourceId": "S_LAA_EDWARD_MARTINSEK_NOTICE",
+      "url": "https://www.martenson.com/obituaries?page=688"
+    },
+    {
+      "id": "I_LAA_ALBERT_JOHN_EDWARD_MARTINSEK",
+      "sourceId": "S_LAA_GENTNER_MARTINSEK_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-125582/43290879-Michigan-125582-0035.jpg"
+    },
+    {
+      "id": "I_LAA_ALBERT_JOHN_EDWARD_MARTINSEK",
+      "sourceId": "S_LAA_EDWARD_MARTINSEK_NOTICE",
+      "url": "https://www.martenson.com/obituaries?page=688"
+    },
+    {
+      "id": "I_LAA_JOHN_RAYMOND_GENTNER_1922",
+      "sourceId": "S_LAA_GENTNER_MARTINSEK_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-125582/43290879-Michigan-125582-0035.jpg"
+    },
+    {
+      "id": "I_LAA_JOHN_RAYMOND_GENTNER_1922",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_JOHN_RAYMOND_GENTNER_1922",
+      "sourceId": "S_LAA_JOHN_R_GENTNER_SSDI_ENLISTMENT",
+      "url": "https://www.ancientfaces.com/person/john-r-gentner-birth-1922-death-1994/53875634"
+    },
+    {
+      "id": "I_LAA_LEO_CHARLES_GENTNER_1924",
+      "sourceId": "S_LAA_GENTNER_MARTINSEK_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-125582/43290879-Michigan-125582-0035.jpg"
+    },
+    {
+      "id": "I_LAA_LEO_CHARLES_GENTNER_1924",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_LEO_CHARLES_GENTNER_1924",
+      "sourceId": "S_LAA_LEO_GENTNER_VETERANS_BURIAL",
+      "url": "https://www.interment.net/united-states/oregon/veterans-burials/records.php?page=731"
+    },
+    {
+      "id": "I_LAA_LEO_CHARLES_GENTNER_1924",
+      "sourceId": "S_LAA_LEO_GENTNER_MSU_1950",
+      "url": "https://onthebanks.msu.edu/recordFiles/162-565-449/S201_1950.pdf#page=24"
+    },
+    {
+      "id": "I_LAA_JERRY_STEPHEN_GENTNER_1930",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_JERRY_STEPHEN_GENTNER_1930",
+      "sourceId": "S_LAA_GENTNER_SSDI_DATES",
+      "url": "https://www.ancientfaces.com/directory/person/atoz/12/656"
+    },
+    {
+      "id": "I_LAA_MICHAEL_GENTNER_1888",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_AGNES_STEIN_GENTNER_1894",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_AGNES_STEIN_GENTNER_1894",
+      "sourceId": "S_LAA_GENTNER_SSDI_DATES",
+      "url": "https://www.ancientfaces.com/directory/person/atoz/12/656"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916",
+      "sourceId": "S_LAA_GENTNER_RALPH_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-186908/43290879-Michigan-186908-0004.jpg"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916",
+      "sourceId": "S_LAA_RALPH_GENTNER_VETERANS_BURIAL",
+      "url": "https://www.interment.net/united-states/michigan/veterans-burials/transcription/643.php?page=301"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916",
+      "sourceId": "S_LAA_RALPH_RITA_GENTNER_DEATH_NOTICES",
+      "url": "https://obituariesonthenet.com/index.php?abc=G&pg=220778&st=MI"
+    },
+    {
+      "id": "I_LAA_RALPH_M_GENTNER_1916",
+      "sourceId": "S_LAA_RITA_GENTNER_SISTER_NOTICE",
+      "url": "https://www.martenson.com/obituaries?page=300"
+    },
+    {
+      "id": "I_LAA_RITA_GENTNER_1920",
+      "sourceId": "S_LAA_GENTNER_RALPH_1950",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-186908/43290879-Michigan-186908-0004.jpg"
+    },
+    {
+      "id": "I_LAA_RITA_GENTNER_1920",
+      "sourceId": "S_LAA_RALPH_RITA_GENTNER_DEATH_NOTICES",
+      "url": "https://obituariesonthenet.com/index.php?abc=G&pg=220778&st=MI"
+    },
+    {
+      "id": "I_LAA_RITA_GENTNER_1920",
+      "sourceId": "S_LAA_RITA_GENTNER_SISTER_NOTICE",
+      "url": "https://www.martenson.com/obituaries?page=300"
+    },
+    {
+      "id": "I_LAA_LEONARD_ANTHONY_GENTNER_1900",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_LEONARD_ANTHONY_GENTNER_1900",
+      "sourceId": "S_LAA_ROSE_ESSENMACHER_MOTHER_1953",
+      "url": "https://genealogytrails.com/mich/huron/obitE.html"
+    },
+    {
+      "id": "I_LAA_ROSE_MAGDELINE_ESSENMACHER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_CHILDREN_CITED_COMPILATION",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1025.html"
+    },
+    {
+      "id": "I_LAA_ROSE_MAGDELINE_ESSENMACHER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_SSDI_DATES",
+      "url": "https://www.ancientfaces.com/directory/person/atoz/12/656"
+    },
+    {
+      "id": "I_LAA_ROSE_MAGDELINE_ESSENMACHER_GENTNER",
+      "sourceId": "S_LAA_ROSE_ESSENMACHER_MOTHER_1953",
+      "url": "https://genealogytrails.com/mich/huron/obitE.html"
     }
   ],
   "historicalAliasEvidence": [

@@ -13565,6 +13565,77 @@
       ]
     },
     {
+      "id": "I_LAA_JUOZAS_SAKALAUSKAS_VIDGIRIAI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juozas /Sakalauskas/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_JUOZAS_MARIJONA_SAKALAUSKAS@",
+        "1 DEAT\n2 DATE BEF 18 JAN 1928\n2 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIJONA_SAUKSCIUTE_1869",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marijona /Šaukščiūtė/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_PETRAS_MAGDALENA_SAUKSCIUS@",
+        "1 FAMS @F_LAA_JUOZAS_MARIJONA_SAKALAUSKAS@",
+        "1 BIRT\n2 DATE ABT 1869\n2 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@",
+        "1 DEAT\n2 DATE 23 DEC 1928\n2 PLAC Vidgiriai, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@",
+        "1 BURI\n2 PLAC Keturvalakiai cemetery, Lithuania\n2 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931@",
+        "1 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@"
+      ]
+    },
+    {
+      "id": "I_LAA_PETRAS_SAUKSCIUS_MARIJONA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Petras /Šaukščius/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_PETRAS_MAGDALENA_SAUKSCIUS@",
+        "1 DEAT\n2 DATE BEF 23 DEC 1928\n2 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@"
+      ]
+    },
+    {
+      "id": "I_LAA_MAGDALENA_SAUKSCIUS_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena //",
+        "1 SEX F",
+        "1 FAMS @F_LAA_PETRAS_MAGDALENA_SAUKSCIUS@",
+        "1 DEAT\n2 DATE BEF 23 DEC 1928\n2 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTANAS_SAKALAUSKAS_1901",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antanas /Sakalauskas/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_JUOZAS_MARIJONA_SAKALAUSKAS@",
+        "1 BIRT\n2 DATE ABT 1901\n2 PLAC Vidgiriai, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -18167,6 +18238,31 @@
         "1 HUSB @I40538616201@",
         "1 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
         "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ]
+    },
+    {
+      "id": "F_LAA_JUOZAS_MARIJONA_SAKALAUSKAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JUOZAS_SAKALAUSKAS_VIDGIRIAI@",
+        "1 WIFE @I_LAA_MARIJONA_SAUKSCIUTE_1869@",
+        "1 CHIL @I_LAA_ANTANAS_SAKALAUSKAS_1901@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1928@",
+        "1 SOUR @S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931@"
+      ]
+    },
+    {
+      "id": "F_LAA_PETRAS_MAGDALENA_SAUKSCIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PETRAS_SAUKSCIUS_MARIJONA@",
+        "1 WIFE @I_LAA_MAGDALENA_SAUKSCIUS_WIFE@",
+        "1 CHIL @I_LAA_MARIJONA_SAUKSCIUTE_1869@",
+        "1 SOUR @S_LAA_SAKALAUSKIENE_DEATH_1928@"
       ]
     },
     {
@@ -25520,6 +25616,36 @@
       "add": [
         "1 TITL Poitiers Saint-Porchaire parish baptism, 12 Apr 1651, Pierre Chebrac son of Pierre and Fleurence Lamoureux; original locator 4db5f11103bb89c836d7d9fd0013d67a, cited parish extraction (scan uninspected)",
         "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&p=pierre"
+      ]
+    },
+    {
+      "id": "S_LAA_SAKALAUSKAS_KETURVALAKIAI_1928",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keturvalakiai marriage register LVIA/1722/1/3 folio 52, act 5, 18 Jan 1928 (indexed transcription, original not inspected)",
+        "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB+&title=Sakalauskas"
+      ]
+    },
+    {
+      "id": "S_LAA_SAKALAUSKAS_KETURVALAKIAI_1931",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keturvalakiai marriage register LVIA/1722/1/3 folio 88, act 24, 13 Oct 1931, Antanas Sakalauskas, recorded parents and origin (indexed transcription)",
+        "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB+&title=Vy%C5%A1niauskas"
+      ]
+    },
+    {
+      "id": "S_LAA_SAKALAUSKIENE_DEATH_1928",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keturvalakiai death register LVIA/1722/1/4 folio 85, 1929 act 1, Marijona Sakalauskienė died 23 Dec 1928 (indexed transcription)",
+        "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB&title=Jakubynas"
       ]
     },
     {

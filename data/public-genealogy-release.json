@@ -19287,10 +19287,12 @@
       "add": [
         "1 NAME Albert /Mausolf/",
         "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1880\n2 PLAC Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ALBERT_JOSEPHINE_CENSUS_1950@",
         "1 DEAT\n2 DATE BEF 26 MAR 2011\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
         "1 FAMS @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
         "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
-        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_ALBERT_JOSEPHINE_CENSUS_1950@"
       ]
     },
     {
@@ -19306,7 +19308,8 @@
         "1 FAMS @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
         "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
         "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
-        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@"
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 SOUR @S_LAA_MAUSOLF_ALBERT_JOSEPHINE_CENSUS_1950@"
       ]
     },
     {
@@ -19315,14 +19318,16 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Jerome /Mausolf/",
+        "1 NAME Jerome A. /Mausolf/",
         "1 SEX M",
         "1 DEAT\n2 DATE 2 FEB 2007\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
         "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
         "1 FAMS @F_LAA_JEROME_MAUSOLF_ALICE_SUSALLA@",
         "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
         "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
-        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 BIRT\n2 DATE ABT 1927\n2 PLAC Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_JEROME_CENSUS_1950@",
+        "1 SOUR @S_LAA_MAUSOLF_JEROME_CENSUS_1950@"
       ]
     },
     {
@@ -19338,7 +19343,8 @@
         "1 FAMC @F_LAA_HENRY_SUSALLA_STELLA_ULFIG@",
         "1 FAMS @F_LAA_JEROME_MAUSOLF_ALICE_SUSALLA@",
         "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
-        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@"
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_JEROME_CENSUS_1950@"
       ]
     },
     {
@@ -19384,7 +19390,8 @@
         "1 FAMS @F_LAA_ROBERT_MAUSOLF_BETTY_MESSING@",
         "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
         "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
-        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@"
+        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@",
+        "1 SOUR @S_LAA_MAUSOLF_JEROME_CENSUS_1950@"
       ]
     },
     {
@@ -19555,7 +19562,8 @@
         "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
         "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
         "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
-        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_JEROME_CENSUS_1950@"
       ]
     },
     {
@@ -19656,7 +19664,252 @@
         "1 FAMS @F1667@",
         "1 BIRT\n2 DATE ABT 1630\n2 PLAC Bagneux, Aisne, France\n2 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
         "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@",
-        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@"
+        "1 SOUR @S_LAA_MEZERAY_GAREMAN_GFAN205@",
+        "1 DEAT\n2 DATE BET 1681 AND 10 APR 1688\n2 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@",
+        "1 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@"
+      ]
+    },
+    {
+      "id": "I352114903840",
+      "kind": "INDI",
+      "before": "17441b75dda0385a5c015cc24283c155884f87ae917774ba3acc7ff74b747d7d",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 10 JUN 1653\n2 SOUR @S_LAA_GAREMAN_JESUIT_JOURNAL_1653@",
+        "1 SOUR @S_LAA_GAREMAN_JESUIT_JOURNAL_1653@",
+        "1 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@"
+      ]
+    },
+    {
+      "id": "I352114903842",
+      "kind": "INDI",
+      "before": "c6d376cd4902314ef58ba36738adcf337bdbb040d23bb19720107185b4d60000",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 29 JAN 1652\n2 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@",
+        "1 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@",
+        "1 SOUR @S_LAA_CHARLOT_MARGUERITE_MARRIAGE_1652@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_GAREMAN_1639",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gareman/",
+        "1 SEX F",
+        "1 FAMC @F1669@",
+        "1 FAMS @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BAPM\n2 DATE 10 DEC 1639\n2 PLAC Notre-Dame de Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@",
+        "1 DEAT\n2 DATE 20 SEP 1699\n2 PLAC Hôtel-Dieu, Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@"
+      ]
+    },
+    {
+      "id": "I_LAA_MATHURIN_TRU_MERPINS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurin /Tru/",
+        "1 SEX M",
+        "1 NAME Mathurin /Trut/",
+        "1 FAMS @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE ABT 1625\n2 PLAC Merpins, Charente, France\n2 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@"
+      ]
+    },
+    {
+      "id": "I_LAA_CHARLES_GAREMAN_1643",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Gareman/",
+        "1 SEX M",
+        "1 FAMC @F1669@",
+        "1 FAMS @F_LAA_CHARLES_GAREMAN_MARIE_GONNENTENRE@",
+        "1 BAPM\n2 DATE 27 MAR 1643\n2 PLAC Trois-Rivières, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 SOUR @S_LAA_GAREMAN_JESUIT_JOURNAL_1653@",
+        "1 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_GONNENTENRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gonnentenre/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_CHARLES_GAREMAN_MARIE_GONNENTENRE@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@"
+      ]
+    },
+    {
+      "id": "I_LAA_LOUISE_GAREMAN_1677",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Gareman/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_CHARLES_GAREMAN_MARIE_GONNENTENRE@",
+        "1 BAPM\n2 DATE 14 JUN 1677\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 DEAT\n2 DATE 6 SEP 1683\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 BURI\n2 DATE 7 SEP 1683\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@",
+        "1 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_ELISABETH_1655",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 27 SEP 1655\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 28 SEP 1655\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 29 SEP 1655\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_URSULE_1658",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 2 FEB 1658\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 22 APR 1658\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 4 DEC 1710\n2 PLAC Saint-Antoine-de-Tilly, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_GENEVIEVE_1663",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE ABT 1663\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT\n2 DATE 17 OCT 1703\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 18 OCT 1703\n2 PLAC La Pérade, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_ANNE_1664",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 19 AUG 1664\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 20 AUG 1664\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT\n2 DATE 16 JAN 1743\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 17 JAN 1743\n2 PLAC L'Ancienne-Lorette, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_CLAIRE_FRANCOISE_1667",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire Françoise /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 14 MAY 1667\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 15 MAY 1667\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT\n2 DATE 24 JAN 1744\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 25 JAN 1744\n2 PLAC Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_MARIE_GENEVIEVE_1669",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 15 SEP 1669\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 17 SEP 1669\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 NAME Marie /Trut/",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_CATHERINE_1672",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 29 FEB 1672\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 29 FEB 1672\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT\n2 DATE 13 AUG 1739\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 14 AUG 1739\n2 PLAC Hôtel-Dieu, Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_MATHURIN_1677",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurin /Trut/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE ABT 1677\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT Y\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
+      ]
+    },
+    {
+      "id": "I_LAA_TRUT_MARGUERITE_1677",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Trut/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN@",
+        "1 BIRT\n2 DATE 8 DEC 1677\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BAPM\n2 DATE 9 DEC 1677\n2 PLAC Sillery, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 DEAT\n2 DATE 16 DEC 1708\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 BURI\n2 DATE 17 DEC 1708\n2 PLAC Sainte-Foy, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@"
       ]
     },
     {
@@ -26081,7 +26334,45 @@
       "add": [
         "1 CHIL @I352061115130@",
         "1 CHIL @I_LAA_NICOLE_MADELEINE_GAREMAN_1630@",
-        "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@"
+        "1 SOUR @S_LAA_GAREMAN_SISTERS_GFAN51@",
+        "1 CHIL @I_LAA_MARGUERITE_GAREMAN_1639@",
+        "1 CHIL @I_LAA_CHARLES_GAREMAN_1643@",
+        "1 SOUR @S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH@"
+      ]
+    },
+    {
+      "id": "F_LAA_CHARLES_GAREMAN_MARIE_GONNENTENRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CHARLES_GAREMAN_1643@",
+        "1 WIFE @I_LAA_MARIE_GONNENTENRE@",
+        "1 CHIL @I_LAA_LOUISE_GAREMAN_1677@",
+        "1 SOUR @S_LAA_GAREMAN_GONNENTENRE_GFAN215545@"
+      ]
+    },
+    {
+      "id": "F_LAA_MATHURIN_TRU_MARGUERITE_GAREMAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MATHURIN_TRU_MERPINS@",
+        "1 WIFE @I_LAA_MARGUERITE_GAREMAN_1639@",
+        "1 CHIL @I_LAA_TRUT_ELISABETH_1655@",
+        "1 CHIL @I_LAA_TRUT_URSULE_1658@",
+        "1 CHIL @I_LAA_TRUT_GENEVIEVE_1663@",
+        "1 CHIL @I_LAA_TRUT_ANNE_1664@",
+        "1 CHIL @I_LAA_TRUT_CLAIRE_FRANCOISE_1667@",
+        "1 CHIL @I_LAA_TRUT_MARIE_GENEVIEVE_1669@",
+        "1 CHIL @I_LAA_TRUT_CATHERINE_1672@",
+        "1 CHIL @I_LAA_TRUT_MATHURIN_1677@",
+        "1 CHIL @I_LAA_TRUT_MARGUERITE_1677@",
+        "1 MARR\n2 DATE 29 JAN 1652\n2 PLAC Notre-Dame de Québec, Nouvelle-France\n2 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_GFAN327@",
+        "1 SOUR @S_LAA_GAREMAN_TRU_REGISTER_LOCATORS@",
+        "1 SOUR @S_LAA_CHARLOT_MARGUERITE_MARRIAGE_1652@"
       ]
     },
     {
@@ -36742,6 +37033,16 @@
       ]
     },
     {
+      "id": "S_LAA_MAUSOLF_ALBERT_JOSEPHINE_CENSUS_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1950 U.S. Census NARA schedule2428937 ED32-46 Sherman Township Huron Michigan, written sheet20 April18, dwelling149 lines9–10, Albert Mausolf head70 Michigan born retired; wife Josephine62 Michigan born. Root visually inspected. Household consistent with St Anthony cemetery Albert1880–1962 and Josephine1887–1967, distinct Albert1879–1952 in Our Lady cemetery not presumed.",
+        "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-015650/43290879-Michigan-015650-0021.jpg"
+      ]
+    },
+    {
       "id": "S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY",
       "kind": "SOUR",
       "before": null,
@@ -36760,6 +37061,16 @@
         "1 TITL Ramsey Funeral Home obituary Alice M Mausolf born12Nov1927 Detroit died2Sep2026; parents Henry and Stella Ulfig Susalla; mJerome Mausolf26Jun1948, spouse died2Feb2007. Explicitly six children together, names six adult surviving children. Sister Nancy Messing and brother-in-law Melvin Messing deceased. Labeled portrait.",
         "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2026-09-02&firstname=Alice&lastname=Mausolf",
         "1 _PHOTO @I_LAA_ALICE_M_SUSALLA_MAUSOLF_1927@"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_JEROME_CENSUS_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1950 U.S. Census NARA schedule2428642 ED32-38 Sand Beach Township Huron Michigan, written sheet17 Apr17 dwelling161 lines11–15, Jerome A Mausolf23 farmer, wife Alice M22, brothers Robert J21 and Marcus B19 farmers, adults Michigan-born; root visually inspected. No living child details transcribed here.",
+        "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-015642/43290879-Michigan-015642-0020.jpg"
       ]
     },
     {
@@ -36861,6 +37172,66 @@
       "add": [
         "1 TITL GFAN family 4999, PRDH-RAB and Parchemin: Charles, son of Francois Boucher and Florence Gareman, born 4 April and baptized 7 April 1658 at Quebec, buried 10 August 1728 at Berthierville. His 7 May 1685 Sorel event is his marriage to Marguerite Agnes Pelletier, not a birth. His son Pierre, born 1695, is the documented Boucher who subsequently married Marie Dorothee Chretien (different generation).",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_CHARLOT_BOUNDS_PRDH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN TRI0173, citing Jetté and PRDH-RAB: Pierre death after 10 June 1653, Madeleine death before 29 January 1652; four documented children. No exact death place/date established. The older parental links and conflicting marriage date remain unchanged pending separate investigation.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0173.php"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_JESUIT_JOURNAL_1653",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Journal of the Jesuit Fathers for 1653, edited and translated in The Jesuit Relations and Allied Documents, vol.38 pp.172–175, June 10 entry: Pierre Garman called Le Picard and his son Charles were removed alive at Cap-Rouge. The journal reports the son as eight though the recorded baptism in 1643 gives ten; not a death record. Consulted published transcription.",
+        "1 WWW https://moses.creighton.edu/kripke/jesuitrelations/relations_38.html"
+      ]
+    },
+    {
+      "id": "S_LAA_CHARLOT_MARGUERITE_MARRIAGE_1652",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Le Bercail vol.29 no.3 (2020), p.12, states that the 29 January 1652 Notre-Dame de Québec marriage of Mathurin Trut and Marguerite Gareman records Madeleine Charlot as deceased. Original register locator vol.1 folio116 recto, not independently viewed.",
+        "1 WWW https://centrearchivesregionthetford.ca/storage/2022/06/bercailvol29no3.pdf#page=12"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_TRU_REGISTER_LOCATORS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marguerite Gareman profile cites Notre-Dame de Québec baptism 10 December 1639, page left fifth act m63855 and marriage 29 January 1652 folio116 recto m81038; Mathurin birthplace Merpins and birth approximately 1625; source reports known alive at Hôtel-Dieu 17 February 1693, death unspecified.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gareman_Marguerite&pid=20039"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_TRU_GFAN327",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 327 citing PRDH-RAB: Marguerite baptized 10 December 1639 Québec; married Mathurin Tru 29 January 1652 Québec; died 20 September 1699 Hôtel-Dieu Québec; lists nine children and their birth, baptism and burial evidence as available. Original records not inspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=327"
+      ]
+    },
+    {
+      "id": "S_LAA_GAREMAN_GONNENTENRE_GFAN215545",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN family 215545 citing PRDH-RAB: Charles Garman baptized 27 March 1643 Trois-Rivières, son of Pierre and Madeleine, union without recorded marriage with Marie Gonnentenre; daughter Louise baptized 14 June 1677 Québec, died 6 September and buried 7 September 1683 Québec. Original registers not inspected; no exact birth/death for parents or marriage date evidenced.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=215545"
       ]
     },
     {

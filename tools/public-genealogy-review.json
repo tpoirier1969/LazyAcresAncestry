@@ -11520,7 +11520,8 @@
       "id": "I350001289762",
       "take": [
         "SOUR @S_LAA_NIXON_1900_OSCEOLA_6B@",
-        "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@"
+        "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@",
+        "SOUR @S_LAA_NIKUNEN_WEDDING_PHOTO_1912@"
       ]
     },
     {
@@ -11528,8 +11529,102 @@
       "take": [
         "SOUR @S_LAA_NIXON_1900_OSCEOLA_6B@",
         "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@",
-        "SOUR @S_LAA_NIKUNEN_GFWC_SD@"
+        "SOUR @S_LAA_NIKUNEN_GFWC_SD@",
+        "SOUR @S_LAA_NIKUNEN_WEDDING_PHOTO_1912@",
+        "SOUR @S_LAA_NIKUNEN_FAMILY_PHOTO_1946@",
+        "DEAT"
+      ],
+      "drop": [
+        "DEAT"
       ]
+    },
+    {
+      "id": "I350001374707",
+      "take": [
+        "SOUR @S_LAA_NIKUNEN_WEDDING_PHOTO_1912@"
+      ]
+    },
+    {
+      "id": "I350001374779",
+      "take": [
+        "SOUR @S_LAA_NIKUNEN_WEDDING_PHOTO_1912@",
+        "SOUR @S_LAA_NIKUNEN_FAMILY_PHOTO_1946@",
+        "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@",
+        "BIRT",
+        "DEAT"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350001374780",
+      "take": [
+        "SOUR @S_LAA_NIKUNEN_FAMILY_PHOTO_1946@",
+        "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@"
+      ]
+    },
+    {
+      "id": "I350001374781",
+      "take": [
+        "SOUR @S_LAA_NIKUNEN_FAMILY_PHOTO_1946@",
+        "SOUR @S_LAA_NIKUNEN_OSCAR_TOHOLAMPI@",
+        "DEAT"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350001374708",
+      "take": [
+        "NAME Erland A. /Nixon/",
+        "BURI",
+        "SOUR @S_LAA_ERLAND_NIXON_WWII_NARA@",
+        "SOUR @S_LAA_ERLAND_NIXON_ABMC_BURIAL@",
+        "SOUR @S_LAA_ERLAND_NIXON_PORTLAND_HONOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALPHONSE_A_DYSARZ_ABT1903",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_ALPHONSE_DYSARZ_SSDI@",
+        "SOUR @S_LAA_YAGLEY_DYSARZ_CHILDREN@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_ROBERT_A_DYSARZ_1898"
+    },
+    {
+      "id": "I_LAA_SALOMEA_DYSARZ_1900"
+    },
+    {
+      "id": "I_LAA_JOHANN_DYSARZ_WYSIN_1861",
+      "take": [
+        "SOUR @S_LAA_YAGLEY_DYSARZ_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_EMELIA_GRUCZA_DYSARZ",
+      "take": [
+        "SOUR @S_LAA_YAGLEY_DYSARZ_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_AUGUST_JAN_DYSARZ_18840204",
+      "take": [
+        "SOUR @S_LAA_YAGLEY_DYSARZ_CHILDREN@",
+        "SOUR @S_LAA_MT_ELLIOTT_AUGUST_FAMILY_LOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_INFANT_DYSARZ_1897"
     }
   ],
   "families": [
@@ -15011,7 +15106,13 @@
       "id": "F_LAA_JOHANN_DYSARZ_EMELIA_GRUCZA",
       "take": [
         "CHIL @I_LAA_ANNA_R_DYSARZ_1895@",
-        "SOUR @S_LAA_WINTER_ANNA_CARD@"
+        "SOUR @S_LAA_WINTER_ANNA_CARD@",
+        "CHIL @I_LAA_ROBERT_A_DYSARZ_1898@",
+        "CHIL @I_LAA_SALOMEA_DYSARZ_1900@",
+        "SOUR @S_LAA_YAGLEY_DYSARZ_CHILDREN@",
+        "SOUR @S_LAA_MT_ELLIOTT_AUGUST_FAMILY_LOT@",
+        "CHIL @I_LAA_JOSEPH_INFANT_DYSARZ_1897@",
+        "SOUR @S_LAA_MT_ELLIOTT_JOSEPH_INFANT_DYSARZ@"
       ]
     },
     {
@@ -15051,6 +15152,12 @@
       ],
       "drop": [
         "HUSB @I40538615166@"
+      ]
+    },
+    {
+      "id": "F1091",
+      "take": [
+        "MARR"
       ]
     }
   ],
@@ -25771,6 +25878,146 @@
       "id": "I350001289763",
       "sourceId": "S_LAA_NIKUNEN_GFWC_SD",
       "url": "https://history.sd.gov/archives/gfwc_married.aspx"
+    },
+    {
+      "id": "I350001289762",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/c/c4/August_Emil_ja_Aina_Nixon_sek%C3%A4_Hilja_ja_Oscar_Nikunen._Todenn%C3%A4k%C3%B6isesti_h%C3%A4%C3%A4kuva_vuodelta_1912.jpg"
+    },
+    {
+      "id": "I350001374707",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/c/c4/August_Emil_ja_Aina_Nixon_sek%C3%A4_Hilja_ja_Oscar_Nikunen._Todenn%C3%A4k%C3%B6isesti_h%C3%A4%C3%A4kuva_vuodelta_1912.jpg"
+    },
+    {
+      "id": "I350001289763",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/c/c4/August_Emil_ja_Aina_Nixon_sek%C3%A4_Hilja_ja_Oscar_Nikunen._Todenn%C3%A4k%C3%B6isesti_h%C3%A4%C3%A4kuva_vuodelta_1912.jpg"
+    },
+    {
+      "id": "I350001374779",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/c/c4/August_Emil_ja_Aina_Nixon_sek%C3%A4_Hilja_ja_Oscar_Nikunen._Todenn%C3%A4k%C3%B6isesti_h%C3%A4%C3%A4kuva_vuodelta_1912.jpg"
+    },
+    {
+      "id": "I350001374779",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/f/f4/Oscar_Nikunen_vaimo_Hiljan_ja_lastensa_Signen_ja_Einon_kanssa_1946.jpg"
+    },
+    {
+      "id": "I350001289763",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/f/f4/Oscar_Nikunen_vaimo_Hiljan_ja_lastensa_Signen_ja_Einon_kanssa_1946.jpg"
+    },
+    {
+      "id": "I350001374780",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/f/f4/Oscar_Nikunen_vaimo_Hiljan_ja_lastensa_Signen_ja_Einon_kanssa_1946.jpg"
+    },
+    {
+      "id": "I350001374781",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/images/f/f4/Oscar_Nikunen_vaimo_Hiljan_ja_lastensa_Signen_ja_Einon_kanssa_1946.jpg"
+    },
+    {
+      "id": "I350001374779",
+      "sourceId": "S_LAA_NIKUNEN_OSCAR_TOHOLAMPI",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/Nikunen%2C_Juho_Oskari_Sefaniaanpoika"
+    },
+    {
+      "id": "I350001374781",
+      "sourceId": "S_LAA_NIKUNEN_OSCAR_TOHOLAMPI",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/Nikunen%2C_Juho_Oskari_Sefaniaanpoika"
+    },
+    {
+      "id": "I350001374780",
+      "sourceId": "S_LAA_NIKUNEN_OSCAR_TOHOLAMPI",
+      "url": "https://siirtolaisuusarkisto.toholampi.fi/Nikunen%2C_Juho_Oskari_Sefaniaanpoika"
+    },
+    {
+      "id": "I350001374708",
+      "sourceId": "S_LAA_ERLAND_NIXON_WWII_NARA",
+      "url": "https://nara-media-001.s3.amazonaws.com/arcmedia/media/images/29/17/29-1615a.gif"
+    },
+    {
+      "id": "I350001374708",
+      "sourceId": "S_LAA_ERLAND_NIXON_ABMC_BURIAL",
+      "url": "https://www.interment.net/data/philippines/manila-american/surnames-n.html"
+    },
+    {
+      "id": "I350001374708",
+      "sourceId": "S_LAA_ERLAND_NIXON_PORTLAND_HONOR",
+      "url": "https://www.portland.gov/veteransmemorial/memorialhonorroll"
+    },
+    {
+      "id": "I_LAA_ALPHONSE_A_DYSARZ_ABT1903",
+      "sourceId": "S_LAA_ALPHONSE_DYSARZ_SSDI",
+      "url": "https://www.ancientfaces.com/person/alphonse-a-dysarz-birth-1903-death-1990/54163613"
+    },
+    {
+      "id": "I_LAA_ALPHONSE_A_DYSARZ_ABT1903",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_ROBERT_A_DYSARZ_1898",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_ROBERT_A_DYSARZ_1898",
+      "sourceId": "S_LAA_MT_ELLIOTT_ROBERT_DYSARZ",
+      "url": "https://mtelliott.cemsites.com/grave/ROBERT-A-DYSARZ-21773412/"
+    },
+    {
+      "id": "I_LAA_ROBERT_A_DYSARZ_1898",
+      "sourceId": "S_LAA_MT_ELLIOTT_AUGUST_FAMILY_LOT",
+      "url": "https://mtelliott.cemsites.com/grave/August-Dysarz-22004903/"
+    },
+    {
+      "id": "I_LAA_SALOMEA_DYSARZ_1900",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_SALOMEA_DYSARZ_1900",
+      "sourceId": "S_LAA_MT_ELLIOTT_SALOMEA_DYSARZ",
+      "url": "https://mtelliott.cemsites.com/grave/Salomea-Dysarz-22004907/"
+    },
+    {
+      "id": "I_LAA_SALOMEA_DYSARZ_1900",
+      "sourceId": "S_LAA_MT_ELLIOTT_AUGUST_FAMILY_LOT",
+      "url": "https://mtelliott.cemsites.com/grave/August-Dysarz-22004903/"
+    },
+    {
+      "id": "I_LAA_JOHANN_DYSARZ_WYSIN_1861",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_EMELIA_GRUCZA_DYSARZ",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_AUGUST_JAN_DYSARZ_18840204",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_AUGUST_JAN_DYSARZ_18840204",
+      "sourceId": "S_LAA_MT_ELLIOTT_AUGUST_FAMILY_LOT",
+      "url": "https://mtelliott.cemsites.com/grave/August-Dysarz-22004903/"
+    },
+    {
+      "id": "I_LAA_JOSEPH_INFANT_DYSARZ_1897",
+      "sourceId": "S_LAA_YAGLEY_DYSARZ_CHILDREN",
+      "url": "https://robertyagley.com/Project-Brz-Dys/dr9/dr01/dr01_001.htm"
+    },
+    {
+      "id": "I_LAA_JOSEPH_INFANT_DYSARZ_1897",
+      "sourceId": "S_LAA_MT_ELLIOTT_JOSEPH_INFANT_DYSARZ",
+      "url": "https://mtelliott.cemsites.com/grave/Joseph-Dysarz-22004878/"
     }
   ],
   "historicalAliasEvidence": [
@@ -25863,6 +26110,38 @@
     {
       "id": "I_LAA_VIRGINIA_M_SWORT_1925",
       "sourceId": "S_LAA_WINTER_VIRGINIA_OBIT"
+    },
+    {
+      "id": "I350001289762",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912"
+    },
+    {
+      "id": "I350001374707",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912"
+    },
+    {
+      "id": "I350001289763",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912"
+    },
+    {
+      "id": "I350001374779",
+      "sourceId": "S_LAA_NIKUNEN_WEDDING_PHOTO_1912"
+    },
+    {
+      "id": "I350001374779",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946"
+    },
+    {
+      "id": "I350001289763",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946"
+    },
+    {
+      "id": "I350001374780",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946"
+    },
+    {
+      "id": "I350001374781",
+      "sourceId": "S_LAA_NIKUNEN_FAMILY_PHOTO_1946"
     }
   ],
   "aliasMedia": [

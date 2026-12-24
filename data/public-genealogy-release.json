@@ -2468,7 +2468,9 @@
       "add": [
         "1 FAMS @F_LAA_COULOMBE_LEBLANC_1716@",
         "1 SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
-        "1 SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+        "1 SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
       ]
     },
     {
@@ -15281,6 +15283,19 @@
       ]
     },
     {
+      "id": "I350025057874",
+      "kind": "INDI",
+      "before": "b3a0071c96d1632ff60833d24cdcba09f44d367b9aefaf1597363b8c2f6664a5",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 20 APR 1716\n2 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -16267,11 +16282,15 @@
       "before": "87bf85121cc567c0a2012e634ea6e3838259022b575bd5e6df036b2f5eb16e31",
       "drop": [
         "1 CHIL @I350025058934@",
+        "1 CHIL @I350025057886@",
         "1 CHIL @I350025057885@",
         "1 CHIL @I350025262568@",
+        "1 CHIL @I350025057884@",
         "1 CHIL @I350025057881@",
         "1 CHIL @I350025057880@",
+        "1 CHIL @I350025057883@",
         "1 CHIL @I350025057882@",
+        "1 CHIL @I350025057887@",
         "1 CHIL @I350025057888@",
         "1 MARR"
       ],
@@ -16280,7 +16299,9 @@
         "1 SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
         "1 SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
         "1 SOUR @S_LAA_COULOMBE_BIRTH_1733@",
-        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
       ]
     },
     {
@@ -21887,6 +21908,26 @@
       "add": [
         "1 TITL Jean Coulombe and Marie Jeanne Leblanc household, distinct from first marriage",
         "1 WWW https://greenerpasture.com/Ancestors/Details/25239"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_BALAN_1716_WIDOWER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original St-Michel-de-Bellechasse marriage register, 20 Apr 1716: Jean Colombe widower of Jeanne Balan and Marie Leblanc, widow of Jean Bissonnet; original reproduced image visually inspected. First wife died before this marriage, not 24 Apr 1716.",
+        "1 WWW https://clairgen.blogspot.com/2024/08/la-genealogie-de-bruce-coulombe-epoux.html"
+      ]
+    },
+    {
+      "id": "S_LAA_COULOMBE_BALAN_COMPLETE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines, source-cited four-child reconstruction, explicitly distinguishes children of Jean Coulombe and Jeanne Balan from the three children of his later wife Marie-Jeanne Leblanc. Original Quebec baptisms support established children.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Jeanne&lng=en&pid=20426"
       ]
     },
     {
@@ -30228,6 +30269,38 @@
       "id": "I350009872193",
       "kind": "INDI",
       "before": "5edf884843a6106bfb6130138580cb48b468cf0d8a1bbc3d5783647a5336987e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025057886",
+      "kind": "INDI",
+      "before": "7c6b523e93885af69c8607687cd2e6bb078da3b66a226fec8662de019d608047",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025057884",
+      "kind": "INDI",
+      "before": "5dba87809d29a3797f16adb6f4e5928bd03bf9f54db90d7a67c372ca4687c145",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025057883",
+      "kind": "INDI",
+      "before": "75e3f0d597e7712451c27358dbad53c3a4e370ce4656bd87765426619664f9f8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025057887",
+      "kind": "INDI",
+      "before": "d096f4964332abeb6b00103810a8ccf8e90dbca2a23affbbb05b39eefd1cc05a",
       "drop": [],
       "add": [],
       "retire": true

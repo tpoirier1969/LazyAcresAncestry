@@ -1482,7 +1482,9 @@
       "take": [
         "FAMS @F_LAA_COULOMBE_LEBLANC_1716@",
         "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
-        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@"
+        "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
+        "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
       ],
       "drop": []
     },
@@ -11127,6 +11129,17 @@
     },
     {
       "id": "I_LAA_STELLA_V_SOBIESKI_1919"
+    },
+    {
+      "id": "I350025057874",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     }
   ],
   "families": [
@@ -11713,7 +11726,9 @@
         "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
         "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
         "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
-        "SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+        "SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
+        "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
+        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
       ],
       "drop": [
         "MARR",
@@ -11723,7 +11738,11 @@
         "CHIL @I350025057882@",
         "CHIL @I350025057885@",
         "CHIL @I350025262568@",
-        "CHIL @I350025058934@"
+        "CHIL @I350025058934@",
+        "CHIL @I350025057886@",
+        "CHIL @I350025057884@",
+        "CHIL @I350025057883@",
+        "CHIL @I350025057887@"
       ]
     },
     {
@@ -14697,7 +14716,11 @@
     "I40538615210",
     "I40569435448",
     "I40576142737",
-    "I350009872193"
+    "I350009872193",
+    "I350025057886",
+    "I350025057884",
+    "I350025057883",
+    "I350025057887"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -24411,6 +24434,26 @@
       "id": "I_LAA_STELLA_V_SOBIESKI_1919",
       "sourceId": "S_LAA_DYSARZ_STELLA_FS_MARR",
       "url": "https://ancestors.familysearch.org/en/MP1N-GT5/stella-v.-sobieski-1919-1984"
+    },
+    {
+      "id": "I350025057874",
+      "sourceId": "S_LAA_COULOMBE_BALAN_1716_WIDOWER",
+      "url": "https://clairgen.blogspot.com/2024/08/la-genealogie-de-bruce-coulombe-epoux.html"
+    },
+    {
+      "id": "I350025057874",
+      "sourceId": "S_LAA_COULOMBE_BALAN_COMPLETE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Jeanne&lng=en&pid=20426"
+    },
+    {
+      "id": "I350025057873",
+      "sourceId": "S_LAA_COULOMBE_BALAN_1716_WIDOWER",
+      "url": "https://clairgen.blogspot.com/2024/08/la-genealogie-de-bruce-coulombe-epoux.html"
+    },
+    {
+      "id": "I350025057873",
+      "sourceId": "S_LAA_COULOMBE_BALAN_COMPLETE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Jeanne&lng=en&pid=20426"
     }
   ],
   "historicalAliasEvidence": [

@@ -17558,6 +17558,149 @@
       ]
     },
     {
+      "id": "I40538615150",
+      "kind": "INDI",
+      "before": "0c5006133b4b0c3257f58dc985ac4b283b7e597442c640af833fad4cf2457623",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1697\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_1698_PORT_ROYAL@",
+        "1 DEAT\n2 DATE AFT 7 JUL 1763\n2 SOUR @S_LAA_CLAUDE_BROSSARD_MARYLAND_1763@",
+        "1 FAMS @F_LAA_CLAUDE_BROUSSARD_ANNE_BABIN@",
+        "1 FAMS @F_LAA_CLAUDE_BROUSSARD_MARIE_DUGAS@",
+        "1 SOUR @S_LAA_BROSSARD_1698_PORT_ROYAL@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARYLAND_1763@"
+      ]
+    },
+    {
+      "id": "I40538615146",
+      "kind": "INDI",
+      "before": "b156f1442988e5b59a511914ce70b8fcb44b0303772575582c015a13a99f12be",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1699\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_1700_PORT_ROYAL@",
+        "1 DEAT\n2 DATE BEF 18 SEP 1765\n2 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@",
+        "1 BURI\n2 DATE 18 SEP 1765\n2 PLAC St Martinville, Louisiana\n2 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@",
+        "1 FAMS @F_LAA_ALEXANDRE_BROUSSARD_MARGUERITE_THIBODEAU@",
+        "1 SOUR @S_LAA_BROSSARD_1700_PORT_ROYAL@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARRIAGE_1724@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@",
+        "1 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNE_BABIN_CLAUDE_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Babin/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 18 NOV 1754\n2 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
+        "1 FAMS @F_LAA_CLAUDE_BROUSSARD_ANNE_BABIN@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_DUGAS_CLAUDE_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Dugas/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 7 JUL 1763\n2 SOUR @S_LAA_CLAUDE_BROSSARD_MARYLAND_1763@",
+        "1 FAMS @F_LAA_CLAUDE_BROUSSARD_MARIE_DUGAS@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARYLAND_1763@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_THIBODEAU_ALEXANDRE_BROSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Thibodeau/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 4 SEP 1765\n2 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@",
+        "1 BURI\n2 DATE 5 SEP 1765\n2 PLAC St Martinville, Louisiana\n2 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@",
+        "1 FAMS @F_LAA_ALEXANDRE_BROUSSARD_MARGUERITE_THIBODEAU@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARRIAGE_1724@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@",
+        "1 SOUR @S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEAN_BAPTISTE_BROUSSARD_1727",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1727\n2 PLAC Grand Pré, Acadia\n2 SOUR @S_LAA_JEAN_BAPTISTE_BROSSARD_1727_1759@",
+        "1 DEAT\n2 DATE 26 FEB 1759\n2 PLAC Saint-Malo, France\n2 SOUR @S_LAA_JEAN_BAPTISTE_BROSSARD_1727_1759@",
+        "1 FAMC @F_LAA_CLAUDE_BROUSSARD_ANNE_BABIN@",
+        "1 FAMS @F_LAA_JEAN_BROUSSARD_OSITE_LANDRY_1747@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@",
+        "1 SOUR @S_LAA_JEAN_BAPTISTE_BROSSARD_1727_1759@"
+      ]
+    },
+    {
+      "id": "I_LAA_OSITE_LANDRY_SPOUSE_JEAN_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Osite /Landry/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_JEAN_BROUSSARD_OSITE_LANDRY_1747@",
+        "1 DEAT Y",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPH_GREGOIRE_BROSSARD_1725",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Gregoire /Brossard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 APR 1725\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@",
+        "1 BAPM\n2 DATE 3 APR 1725\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@",
+        "1 FAMC @F_LAA_ALEXANDRE_BROUSSARD_MARGUERITE_THIBODEAU@",
+        "1 DEAT Y",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_BROSSARD_1726",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Brossard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAR 1726\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@",
+        "1 BAPM\n2 DATE 17 APR 1726\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@",
+        "1 FAMC @F_LAA_ALEXANDRE_BROUSSARD_MARGUERITE_THIBODEAU@",
+        "1 DEAT Y",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -23274,6 +23417,57 @@
         "1 WIFE @I_LAA_ROSE_MAGDELINE_ESSENMACHER_GENTNER@",
         "1 MARR\n2 DATE 24 AUG 1921\n2 PLAC Helena, Huron County, Michigan\n2 SOUR @S_LAA_GENTNER_CHILDREN_CITED_COMPILATION@",
         "1 SOUR @S_LAA_ROSE_ESSENMACHER_MOTHER_1953@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLAUDE_BROUSSARD_ANNE_BABIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615150@",
+        "1 WIFE @I_LAA_ANNE_BABIN_CLAUDE_BROUSSARD@",
+        "1 CHIL @I_LAA_JEAN_BAPTISTE_BROUSSARD_1727@",
+        "1 MARR\n2 DATE 24 OCT 1718\n2 PLAC Grand Pré, Acadia\n2 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLAUDE_BROUSSARD_MARIE_DUGAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615150@",
+        "1 WIFE @I_LAA_MARIE_DUGAS_CLAUDE_BROUSSARD@",
+        "1 MARR\n2 DATE 18 NOV 1754\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARYLAND_1763@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALEXANDRE_BROUSSARD_MARGUERITE_THIBODEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615146@",
+        "1 WIFE @I_LAA_MARGUERITE_THIBODEAU_ALEXANDRE_BROSSARD@",
+        "1 CHIL @I_LAA_JOSEPH_GREGOIRE_BROSSARD_1725@",
+        "1 CHIL @I_LAA_MARGUERITE_BROSSARD_1726@",
+        "1 MARR\n2 DATE 7 FEB 1724\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARRIAGE_1724@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725@",
+        "1 SOUR @S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEAN_BROUSSARD_OSITE_LANDRY_1747",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEAN_BAPTISTE_BROUSSARD_1727@",
+        "1 WIFE @I_LAA_OSITE_LANDRY_SPOUSE_JEAN_BROUSSARD@",
+        "1 MARR\n2 DATE 4 JUL 1747\n2 PLAC Grand Pré, Acadia\n2 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@"
       ]
     },
     {
@@ -33091,6 +33285,106 @@
       "add": [
         "1 TITL Martenson Funeral Homes index, Mary Jane Roberts death notice Dec25 2017 explicitly names deceased sister Rita and her late husband Ralph Gentner.",
         "1 WWW https://www.martenson.com/obituaries?page=300"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_1698_PORT_ROYAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian Ancestral Home transcription of the 1698 Port Royal census, François Brossard age45, Catherine Richard35, children Madeleine18, Pierre15, Marie13, Catherine7, Elisabeth5, François3 and Claude one-half year. Original scan not inspected. Supports approximately 1697–98 rather than 1665.",
+        "1 WWW https://www.acadian-home.org/census1698.html"
+      ]
+    },
+    {
+      "id": "S_LAA_CLAUDE_BROSSARD_MARYLAND_1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Transcription of dated original list of Acadian exiles in Maryland, page444, Upper Marlborough, 7 July1763: Claude Broussard and Marie Broussard his wife, household of two. Death date and place unknown. No evidence for inherited 18 Sep1765 Tennessee; same date appears on brother Alexandre as burial, not Claude. Original facsimile site unavailable.",
+        "1 WWW https://acadian-home.org/1763-Census-Maryland.html"
+      ]
+    },
+    {
+      "id": "S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grand-Pré parish marriage repertoire RGP-2,258, PDF page7: 24 Oct1718 Claude Broussard, son François Broussard/Catherine Richard, married Anne Babin, daughter Vincent Babin/Anne Theriot. Named parish source, original image not inspected. Table also lists their son Jean Broussard marrying Osite Landry on 4 Jul1747, RGP-3,86.",
+        "1 WWW https://www.genealogieroy.ca/Livres/GrandPreRGPmariagesfr.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives official parish index RG1 vol26a p515, St-Jean-Baptiste Annapolis Royal, 18 Nov1754: Claude Broussard widower of Anne Babin married Marie Dugas widow of Abraham Bourg. No exact first wife death day inferred.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3528&Language=French"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_1700_PORT_ROYAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian Ancestral Home transcription of ca1699/1700 Port Royal census, Jean Brossard age46 and Catherine Richard36, including Alexandre age1. LAC reel C-2572 images151–173; original not inspected. Supports birth about1699 rather than1703.",
+        "1 WWW https://www.acadian-home.org/census1700.html"
+      ]
+    },
+    {
+      "id": "S_LAA_ALEXANDRE_BROUSSARD_BURIAL_1765",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited St Martin church register vol1 p12 and funeral register vol1 #21, Alexandre Broussard burial 18 Sep1765, recorded Sep22; wife Marguerite burial 5 Sep1765 recorded Sep7, widow in one transcription. Exact date of death unknown; distinction between burial and death. Original register not inspected; cited extracts in Acadian Project biography.",
+        "1 WWW https://www.wikitree.com/wiki/Broussard-58"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_ALEXANDRE_MARRIAGE_1724",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives official parish index RG1 vol26 p335: 7 Feb1724 Alexandre Brossard son of deceased François Brossard and Catherine Richard, married Margueritte Thibaudault daughter of Michel Thibaudault and Agnes Dugas. Original index reviewed.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1376"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_ALEXANDRE_JOSEPH_GREGOIRE_1725",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives St Jean Baptiste Annapolis Royal RG1 v26 p211: Joseph Gregoire, born 1 Apr1725 baptized 3 Apr, parents Alexandre Brossard and Marguerite Tibaudeau. Godfather Joseph son of late François Brossard. Official record index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1025"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_ALEXANDRE_MARGUERITE_1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p234: Marguerite Brossard born 15 Mar1726 baptized 17 Apr, parents Alexandre Brossard and Marguerite Tibaudeau. Official record index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1088"
+      ]
+    },
+    {
+      "id": "S_LAA_JEAN_BAPTISTE_BROSSARD_1727_1759",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Louisiana University archival collection 544, Broussard Narrative Report p6, identifies Jean Baptiste born1727, child Claude and Anne Babin, married Anne Ozite Landry 4 Jul1747, died 26 Feb1759 St Malo. Compiled report; original exact death not inspected. Marriage independently indexed RGP-3,86.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=6"
       ]
     },
     {

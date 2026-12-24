@@ -16128,6 +16128,102 @@
       ]
     },
     {
+      "id": "I_LAA_BENIGNO_BUCCO_1883",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Benigno /Bucco/",
+        "1 SEX M",
+        "1 FAMC @F715@",
+        "1 BIRT\n2 DATE 20 AUG 1883\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@",
+        "1 SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@"
+      ]
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Domenico /Bucco/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE BEF 3 FEB 1878\n2 SOUR @S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIA_PALLEVA_BUCCO_MOTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Palleva/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE BEF 3 FEB 1878\n2 SOUR @S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST@"
+      ]
+    },
+    {
+      "id": "I_LAA_ROMANO_BUCCO_1878",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Romano /Bucco/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE 3 FEB 1878\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_ROMANO_BUCCO_1878@",
+        "1 SOUR @S_LAA_ASUD_ROMANO_BUCCO_1878@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTONIO_BUCCO_1885",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonio /Bucco/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE 20 MAR 1885\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1885@",
+        "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1885@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELO_BUCCO_1887",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelo /Bucco/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE 24 AUG 1887\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_ANGELO_BUCCO_1887@",
+        "1 SOUR @S_LAA_ASUD_ANGELO_BUCCO_1887@"
+      ]
+    },
+    {
+      "id": "I352093461907",
+      "kind": "INDI",
+      "before": "c96336a23aac036c258bcfd71712ea2bd04714859a165d23ae66791074d37d1d",
+      "drop": [
+        "1 FAMC @F715@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "1 BIRT\n2 DATE 28 OCT 1880\n2 PLAC Andreis, Pordenone, Friuli-Venezia Giulia, Italy\n2 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -19382,12 +19478,15 @@
       "kind": "FAM",
       "before": "b74e5bd8be6e17a3fc71ae9bed989cb3f36aae432ff5ec1a0a824ef8592dc8b5",
       "drop": [
-        "1 CHIL @I352093458973@"
+        "1 CHIL @I352093458973@",
+        "1 CHIL @I352093461907@"
       ],
       "add": [
         "1 SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "1 SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
-        "1 CHIL @I_LAA_LUIGI_BUCCO_1879@"
+        "1 CHIL @I_LAA_LUIGI_BUCCO_1879@",
+        "1 CHIL @I_LAA_BENIGNO_BUCCO_1883@",
+        "1 SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@"
       ]
     },
     {
@@ -21488,6 +21587,23 @@
         "1 SOUR @S_LAA_DYSARZ_MARTA_CARD@",
         "1 SOUR @S_LAA_DYSARZ_IRENE_CARD@",
         "1 SOUR @S_LAA_DYSARZ_KLEMENCE_CARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER@",
+        "1 WIFE @I_LAA_MARIA_PALLEVA_BUCCO_MOTHER@",
+        "1 CHIL @I_LAA_ROMANO_BUCCO_1878@",
+        "1 CHIL @I352093461907@",
+        "1 CHIL @I_LAA_ANTONIO_BUCCO_1885@",
+        "1 CHIL @I_LAA_ANGELO_BUCCO_1887@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "1 SOUR @S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST@",
+        "1 SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
       ]
     },
     {
@@ -30494,6 +30610,76 @@
       "add": [
         "1 TITL United States Patent 3,520,550, issued 14 Jul 1970, Klemence E. Dysarz and Alex Rhodes, assigned to Ford Motor Co. Energy-absorbing structure for a motor vehicle. Original patent p.3.",
         "1 WWW https://patentimages.storage.googleapis.com/bd/2d/9d/f50bdc616a33e2/US3520550.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_BENIGNO_BUCCO_1883",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli In Prin, Maniago levy extraction IT/ASUD/LEVA/1883/E.335/MNG/L-100: Benigno Bucco, born 20 Aug 1883 Andreis, parents Giovanni Battista Bucco and Caterina Stella. Official source explicitly names parents; not assigned an unverified death or later life.",
+        "1 WWW https://friulinprin.cultura.gov.it/person/199258"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Udine archive surname/place list for Bucco, Andreis. Same parents Domenico Bucco and Maria Palleva recorded for Romano (3 Feb 1878; IT/ASUD/LEVA/1878/E.262/MNG/P-193), Antonio (20 Mar 1885; IT/ASUD/LEVA/1885/E.376/MNG/P-230), Angelo (24 Aug 1887; IT/ASUD/LEVA/1887/E.419/MNG/P-315). Separate Antonio born 1882 has documented different parents.",
+        "1 WWW https://friulinprin.cultura.gov.it/list-page?surname=Bucco&place=Andreis"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_EMILIO_BUCCO_1880",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archivio di Stato di Udine, Friuli In Prin levy entry IT/ASUD/LEVA/1880/E.273/MNG/L-232: Emilio Bucco, born 28 Oct 1880 Andreis, parents Domenico Bucco and Maria Palleva, occupation mason. Father independently named on 1909 NARA manifest. Other Emilio born 21 Dec 1880 to Giovanni Maria and Stella Giacoma is distinct.",
+        "1 WWW https://friulinprin.cultura.gov.it/person/200214"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_EMILIO_1909_MANIFEST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NARA T715 roll 1385, Chicago, New York 7 Dec 1909, list 5, p149 line13 and continuation: Emilio Bucco age 29, married miner from Andreis, father Domenico at Andreis and contact brother Antonio in Princeton MI. Father matches official Friuli 1880 levy; brother statement does not establish relationship to Antonio 1882 because parent records differ.",
+        "1 WWW https://archive.org/download/passengercrewlis1385unit/page/n292.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_ROMANO_BUCCO_1878",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Friuli In Prin levy detail IT/ASUD/LEVA/1878/E.262/MNG/L-193; Romano Bucco born 3 Feb 1878 Andreis, son Domenico Bucco and Maria Palleva.",
+        "1 WWW https://friulinprin.cultura.gov.it/person/199106"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_ANTONIO_BUCCO_1885",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Friuli In Prin levy detail IT/ASUD/LEVA/1885/E.376/MNG/L-230; Antonio Bucco born 20 Mar 1885 Andreis, son Domenico Bucco and Maria Palleva; distinct from Antonio 1882, documented son Giovanni Battista and Caterina Stella.",
+        "1 WWW https://friulinprin.cultura.gov.it/person/238847"
+      ]
+    },
+    {
+      "id": "S_LAA_ASUD_ANGELO_BUCCO_1887",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Friuli In Prin levy detail IT/ASUD/LEVA/1887/E.419/MNG/L-315; Angelo Bucco born 24 Aug 1887 Andreis, son Domenico Bucco and Maria Palleva.",
+        "1 WWW https://friulinprin.cultura.gov.it/person/239772"
       ]
     },
     {

@@ -11387,6 +11387,37 @@
     },
     {
       "id": "I_LAA_JEAN_ELIZABETH_MYERS_1921"
+    },
+    {
+      "id": "I_LAA_BENIGNO_BUCCO_1883"
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER"
+    },
+    {
+      "id": "I_LAA_MARIA_PALLEVA_BUCCO_MOTHER"
+    },
+    {
+      "id": "I_LAA_ROMANO_BUCCO_1878"
+    },
+    {
+      "id": "I_LAA_ANTONIO_BUCCO_1885"
+    },
+    {
+      "id": "I_LAA_ANGELO_BUCCO_1887"
+    },
+    {
+      "id": "I352093461907",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA@",
+        "SOUR @S_LAA_ASUD_EMILIO_BUCCO_1880@",
+        "SOUR @S_LAA_ASUD_EMILIO_1909_MANIFEST@"
+      ],
+      "drop": [
+        "BIRT",
+        "FAMC @F715@"
+      ]
     }
   ],
   "families": [
@@ -13729,12 +13760,15 @@
     {
       "id": "F715",
       "drop": [
-        "CHIL @I352093458973@"
+        "CHIL @I352093458973@",
+        "CHIL @I352093461907@"
       ],
       "take": [
         "SOUR @S_LAA_ASUD_ANTONIO_BUCCO_1882@",
         "SOUR @S_LAA_ASUD_LUIGI_BUCCO_1879@",
-        "CHIL @I_LAA_LUIGI_BUCCO_1879@"
+        "CHIL @I_LAA_LUIGI_BUCCO_1879@",
+        "CHIL @I_LAA_BENIGNO_BUCCO_1883@",
+        "SOUR @S_LAA_ASUD_BENIGNO_BUCCO_1883@"
       ]
     },
     {
@@ -14893,6 +14927,9 @@
         "SOUR @S_LAA_DYSARZ_IRENE_CARD@",
         "SOUR @S_LAA_DYSARZ_KLEMENCE_CARD@"
       ]
+    },
+    {
+      "id": "F_LAA_DOMENICO_BUCCO_MARIA_PALLEVA"
     }
   ],
   "retire": [
@@ -25412,6 +25449,61 @@
       "id": "I_LAA_WINCENTY_DROPIK_18741202",
       "sourceId": "S_LAA_DROPIK_1927_LAND_PLAN",
       "url": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/2639487"
+    },
+    {
+      "id": "I_LAA_BENIGNO_BUCCO_1883",
+      "sourceId": "S_LAA_ASUD_BENIGNO_BUCCO_1883",
+      "url": "https://friulinprin.cultura.gov.it/person/199258"
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER",
+      "sourceId": "S_LAA_ASUD_EMILIO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/person/200214"
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER",
+      "sourceId": "S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST",
+      "url": "https://friulinprin.cultura.gov.it/list-page?surname=Bucco&place=Andreis"
+    },
+    {
+      "id": "I_LAA_DOMENICO_BUCCO_PALLEVA_FATHER",
+      "sourceId": "S_LAA_ASUD_EMILIO_1909_MANIFEST",
+      "url": "https://archive.org/download/passengercrewlis1385unit/page/n292.jpg"
+    },
+    {
+      "id": "I_LAA_MARIA_PALLEVA_BUCCO_MOTHER",
+      "sourceId": "S_LAA_ASUD_EMILIO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/person/200214"
+    },
+    {
+      "id": "I_LAA_MARIA_PALLEVA_BUCCO_MOTHER",
+      "sourceId": "S_LAA_ASUD_BUCCO_ANDREIS_LEVY_LIST",
+      "url": "https://friulinprin.cultura.gov.it/list-page?surname=Bucco&place=Andreis"
+    },
+    {
+      "id": "I_LAA_ROMANO_BUCCO_1878",
+      "sourceId": "S_LAA_ASUD_ROMANO_BUCCO_1878",
+      "url": "https://friulinprin.cultura.gov.it/person/199106"
+    },
+    {
+      "id": "I_LAA_ANTONIO_BUCCO_1885",
+      "sourceId": "S_LAA_ASUD_ANTONIO_BUCCO_1885",
+      "url": "https://friulinprin.cultura.gov.it/person/238847"
+    },
+    {
+      "id": "I_LAA_ANGELO_BUCCO_1887",
+      "sourceId": "S_LAA_ASUD_ANGELO_BUCCO_1887",
+      "url": "https://friulinprin.cultura.gov.it/person/239772"
+    },
+    {
+      "id": "I352093461907",
+      "sourceId": "S_LAA_ASUD_EMILIO_BUCCO_1880",
+      "url": "https://friulinprin.cultura.gov.it/person/200214"
+    },
+    {
+      "id": "I352093461907",
+      "sourceId": "S_LAA_ASUD_EMILIO_1909_MANIFEST",
+      "url": "https://archive.org/download/passengercrewlis1385unit/page/n292.jpg"
     }
   ],
   "historicalAliasEvidence": [

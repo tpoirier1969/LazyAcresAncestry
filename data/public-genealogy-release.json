@@ -19085,7 +19085,10 @@
         "1 SOUR @S_LAA_JEROME_HOLDWICK_1950_CENSUS@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_STELLA_CEMETERY@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_HAROLD_2010_OBIT@",
-        "1 SOUR @S_LAA_JEROME_HOLDWICK_EDWARD_2020_OBIT@"
+        "1 SOUR @S_LAA_JEROME_HOLDWICK_EDWARD_2020_OBIT@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
       ]
     },
     {
@@ -19101,7 +19104,9 @@
         "1 FAMC @F_LAA_JEROME_HOLDWICK_STELLA_MAUSOLF@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_1950_CENSUS@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_RICHARD_2017_OBIT@",
-        "1 SOUR @S_LAA_JEROME_HOLDWICK_WILLIAM_2024_OBIT@"
+        "1 SOUR @S_LAA_JEROME_HOLDWICK_WILLIAM_2024_OBIT@",
+        "1 FAMS @F_LAA_RICHARD_HOLDWICK_CHILDREN@",
+        "1 SOUR @S_LAA_JEROME_HOLDWICK_RICHARD_FULL_2017_OBIT@"
       ]
     },
     {
@@ -19255,6 +19260,326 @@
         "1 BIRT\n2 DATE 1948\n2 SOUR @S_LAA_JEROME_HOLDWICK_MARYANN_2023_OBIT@",
         "1 DEAT\n2 DATE 25 SEP 2023\n2 SOUR @S_LAA_JEROME_HOLDWICK_MARYANN_2023_OBIT@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_MARYANN_2023_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_STEPHEN_MICHAEL_HOLDWICK_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stephen Michael /Holdwick/",
+        "1 SEX M",
+        "1 DEAT Y",
+        "1 FAMC @F_LAA_RICHARD_HOLDWICK_CHILDREN@",
+        "1 SOUR @S_LAA_JEROME_HOLDWICK_RICHARD_FULL_2017_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBERT_MAUSOLF_1880",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albert /Mausolf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 MAR 2011\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 FAMS @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_ROGGENBUCK_MAUSOLF_1887",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephine /Roggenbuck/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1887\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 DEAT\n2 DATE 1967\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 FAMS @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEROME_MAUSOLF_SON_ALBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jerome /Mausolf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 2 FEB 2007\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 FAMS @F_LAA_JEROME_MAUSOLF_ALICE_SUSALLA@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALICE_M_SUSALLA_MAUSOLF_1927",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alice M. /Susalla/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 NOV 1927\n2 PLAC Detroit, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 DEAT\n2 DATE 2 SEP 2026\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 FAMC @F_LAA_HENRY_SUSALLA_STELLA_ULFIG@",
+        "1 FAMS @F_LAA_JEROME_MAUSOLF_ALICE_SUSALLA@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANGELINE_C_MAUSOLF_1921",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angeline C. /Mausolf/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 DEC 1921\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 DEAT\n2 DATE 8 MAR 2015\n2 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 FAMS @F_LAA_DANIEL_SHAW_ANGELINE_MAUSOLF@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_DANIEL_SHAW_SPOUSE_ANGELINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Daniel /Shaw/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 17 AUG 2000\n2 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 FAMS @F_LAA_DANIEL_SHAW_ANGELINE_MAUSOLF@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@"
+      ]
+    },
+    {
+      "id": "I_LAA_ROBERT_J_MAUSOLF_1929",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert J. /Mausolf/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 JAN 1929\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 DEAT\n2 DATE 26 MAR 2011\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 FAMS @F_LAA_ROBERT_MAUSOLF_BETTY_MESSING@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@"
+      ]
+    },
+    {
+      "id": "I_LAA_BETTY_M_MESSING_MAUSOLF_1935",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Betty M. /Messing/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 MAY 1935\n2 SOUR @S_LAA_MAUSOLF_BETTY_2021@",
+        "1 DEAT\n2 DATE 30 JAN 2021\n2 SOUR @S_LAA_MAUSOLF_BETTY_2021@",
+        "1 FAMS @F_LAA_ROBERT_MAUSOLF_BETTY_MESSING@",
+        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_KAREN_ROSE_MAUSOLF_1959",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karen Rose /Mausolf/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 JAN 1959\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_KAREN_2020@",
+        "1 DEAT\n2 DATE 5 MAR 2020\n2 SOUR @S_LAA_MAUSOLF_KAREN_2020@",
+        "1 FAMC @F_LAA_ROBERT_MAUSOLF_BETTY_MESSING@",
+        "1 SOUR @S_LAA_MAUSOLF_KAREN_2020@",
+        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_JULIE_BETH_MAUSOLF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julie Beth /Mausolf/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 26 MAR 2011\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 FAMC @F_LAA_ROBERT_MAUSOLF_BETTY_MESSING@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 SOUR @S_LAA_MAUSOLF_BETTY_2021@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRY_SUSALLA_SPOUSE_STELLA_ULFIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henry /Susalla/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 10 JAN 1999\n2 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 FAMS @F_LAA_HENRY_SUSALLA_STELLA_ULFIG@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
+      ]
+    },
+    {
+      "id": "I_LAA_STELLA_ULFIG_SUSALLA_1910",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stella /Ulfig/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 SEP 1910\n2 PLAC Sigel Township, Huron, Michigan, USA\n2 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 DEAT\n2 DATE 3 AUG 2003\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 FAMS @F_LAA_HENRY_SUSALLA_STELLA_ULFIG@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
+      ]
+    },
+    {
+      "id": "I_LAA_NANCY_T_SUSALLA_MESSING_1937",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nancy T. /Susalla/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAR 1937\n2 SOUR @S_LAA_SUSALLA_MESSING_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE BEF 2 SEP 2026\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 FAMC @F_LAA_HENRY_SUSALLA_STELLA_ULFIG@",
+        "1 FAMS @F_LAA_MELVIN_MESSING_NANCY_SUSALLA@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 SOUR @S_LAA_SUSALLA_MESSING_RUTH_CEMETERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_MELVIN_J_MESSING_1932",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Melvin J. /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 DEC 1932\n2 SOUR @S_LAA_SUSALLA_MESSING_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE 8 MAR 1999\n2 SOUR @S_LAA_SUSALLA_MESSING_RUTH_CEMETERY@",
+        "1 FAMS @F_LAA_MELVIN_MESSING_NANCY_SUSALLA@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@",
+        "1 SOUR @S_LAA_SUSALLA_MESSING_RUTH_CEMETERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARRY_A_MAUSOLF_1913",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Harry A. /Mausolf/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 APR 1913\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 DEAT\n2 DATE 13 JAN 1987\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLARENCE_J_MAUSOLF_1915",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clarence J. /Mausolf/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 OCT 1915\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 DEAT\n2 DATE 9 SEP 1986\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_EDNA_B_MAUSOLF_1918",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edna B. /Mausolf/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1918\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 DEAT\n2 DATE 1918\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARCUS_B_MAUSOLF_1930",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marcus B. /Mausolf/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 NOV 1930\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 DEAT\n2 DATE 5 OCT 1968\n2 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_LAWRENCE_MAUSOLF_SON_ALBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lawrence /Mausolf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 MAR 2011\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "I_LAA_EDWARD_MAUSOLF_SON_ALBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward /Mausolf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 MAR 2011\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@",
+        "1 FAMC @F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
       ]
     },
     {
@@ -25522,6 +25847,99 @@
         "1 SOUR @S_LAA_JEROME_HOLDWICK_1950_CENSUS@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_WILLIAM_2024_OBIT@",
         "1 SOUR @S_LAA_JEROME_HOLDWICK_BRIAN_2005_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_RICHARD_HOLDWICK_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RICHARD_J_HOLDWICK_1934@",
+        "1 CHIL @I_LAA_STEPHEN_MICHAEL_HOLDWICK_INFANT@",
+        "1 SOUR @S_LAA_JEROME_HOLDWICK_RICHARD_FULL_2017_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALBERT_MAUSOLF_JOSEPHINE_ROGGENBUCK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALBERT_MAUSOLF_1880@",
+        "1 WIFE @I_LAA_JOSEPHINE_ROGGENBUCK_MAUSOLF_1887@",
+        "1 CHIL @I_LAA_STELLA_B_MAUSOLF_HOLDWICK_1911@",
+        "1 CHIL @I_LAA_JEROME_MAUSOLF_SON_ALBERT@",
+        "1 CHIL @I_LAA_ANGELINE_C_MAUSOLF_1921@",
+        "1 CHIL @I_LAA_ROBERT_J_MAUSOLF_1929@",
+        "1 CHIL @I_LAA_HARRY_A_MAUSOLF_1913@",
+        "1 CHIL @I_LAA_CLARENCE_J_MAUSOLF_1915@",
+        "1 CHIL @I_LAA_EDNA_B_MAUSOLF_1918@",
+        "1 CHIL @I_LAA_MARCUS_B_MAUSOLF_1930@",
+        "1 CHIL @I_LAA_LAWRENCE_MAUSOLF_SON_ALBERT@",
+        "1 CHIL @I_LAA_EDWARD_MAUSOLF_SON_ALBERT@",
+        "1 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@",
+        "1 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "F_LAA_JEROME_MAUSOLF_ALICE_SUSALLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_JEROME_MAUSOLF_SON_ALBERT@",
+        "1 WIFE @I_LAA_ALICE_M_SUSALLA_MAUSOLF_1927@",
+        "1 MARR\n2 DATE 26 JUN 1948\n2 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
+      ]
+    },
+    {
+      "id": "F_LAA_DANIEL_SHAW_ANGELINE_MAUSOLF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DANIEL_SHAW_SPOUSE_ANGELINE@",
+        "1 WIFE @I_LAA_ANGELINE_C_MAUSOLF_1921@",
+        "1 MARR\n2 DATE 7 SEP 1946\n2 SOUR @S_LAA_MAUSOLF_ANGELINE_SHAW_2015@"
+      ]
+    },
+    {
+      "id": "F_LAA_ROBERT_MAUSOLF_BETTY_MESSING",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ROBERT_J_MAUSOLF_1929@",
+        "1 WIFE @I_LAA_BETTY_M_MESSING_MAUSOLF_1935@",
+        "1 CHIL @I_LAA_KAREN_ROSE_MAUSOLF_1959@",
+        "1 CHIL @I_LAA_JULIE_BETH_MAUSOLF@",
+        "1 MARR\n2 DATE 16 MAY 1953\n2 PLAC Sts Peter and Paul Catholic Church, Ruth, Michigan, USA\n2 SOUR @S_LAA_MAUSOLF_ROBERT_2011@"
+      ]
+    },
+    {
+      "id": "F_LAA_HENRY_SUSALLA_STELLA_ULFIG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HENRY_SUSALLA_SPOUSE_STELLA_ULFIG@",
+        "1 WIFE @I_LAA_STELLA_ULFIG_SUSALLA_1910@",
+        "1 CHIL @I_LAA_ALICE_M_SUSALLA_MAUSOLF_1927@",
+        "1 CHIL @I_LAA_NANCY_T_SUSALLA_MESSING_1937@",
+        "1 MARR\n2 DATE 8 NOV 1926\n2 PLAC St Mary Catholic Church, Parisville, Michigan, USA\n2 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@"
+      ]
+    },
+    {
+      "id": "F_LAA_MELVIN_MESSING_NANCY_SUSALLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MELVIN_J_MESSING_1932@",
+        "1 WIFE @I_LAA_NANCY_T_SUSALLA_MESSING_1937@",
+        "1 SOUR @S_LAA_SUSALLA_STELLA_ULFIG_2003@",
+        "1 SOUR @S_LAA_MAUSOLF_ALICE_2026@"
       ]
     },
     {
@@ -36068,6 +36486,26 @@
       ]
     },
     {
+      "id": "S_LAA_MAUSOLF_ANGELINE_SHAW_2015",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Snow Funeral Home obituary Angeline C Shaw b14Dec1921 Harbor Beach d8Mar2015; parents Albert and Josephine Roggenbuck Mausolf; spouse Daniel Shaw m7Sep1946 d17Aug2000; names all nine deceased siblings including Stella Holdwick.",
+        "1 WWW https://obits.mlive.com/us/obituaries/saginaw/name/angeline-shaw-obituary?id=17760584"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_ROBERT_2011",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune Apr2 2011 obituary Robert J Mausolf b30Jan1929 Harbor Beach d26Mar2011; parents Albert/Josephine Roggenbuck; married Betty Messing16May1953 Ruth; multiple siblings and children identified.",
+        "1 WWW https://www.michigansthumb.com/news/article/Obituaries-for-Saturday-April-2-2011-7290412.php"
+      ]
+    },
+    {
       "id": "S_LAA_JEROME_HOLDWICK_RICHARD_2017_OBIT",
       "kind": "SOUR",
       "before": null,
@@ -36086,6 +36524,17 @@
         "1 TITL Ramsey Funeral Home obituary via Thumbnet, William J Holdwick b6Sep1941 d23Jul2024; parents Jerome/Stella Mausolf; mAudrey Roggenbuck24May1969; two years U.S. Army artillery including Vietnam, combat not established; daughter Emily predeceased; identifies seven predeceased siblings. Labeled portrait.",
         "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2024-07-23&firstname=William&lastname=Holdwick",
         "1 _PHOTO @I_LAA_WILLIAM_J_HOLDWICK_1941@"
+      ]
+    },
+    {
+      "id": "S_LAA_JEROME_HOLDWICK_RICHARD_FULL_2017_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home full obituary via Thumbnet, Richard J Holdwick b2Nov1934 d23Feb2017, mRosalia Terbrack29Aug1964 Sts Peter and Paul Ruth; four surviving children and infant son Stephen Michael predeceased; U.S. Army overseas1957–1959, combat unverified. Labeled portrait.",
+        "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2017-02-23&firstname=Richard&lastname=Holdwick",
+        "1 _PHOTO @I_LAA_RICHARD_J_HOLDWICK_1934@"
       ]
     },
     {
@@ -36128,6 +36577,68 @@
       "add": [
         "1 TITL Huron Daily Tribune Dec16 2005 Brian T Holdwick b17Nov1956 Harbor Beach d13Dec2005 Flint, parents Jerome/Stella Mausolf, siblings named.",
         "1 WWW https://www.michigansthumb.com/news/article/Obituaries-for-Friday-December-16-2005-7311628.php"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_ST_ANTHONY_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St Anthony Catholic Cemetery Helena transcription lists Albert1880–1962, Josephine1887–1967, Harry A26Apr1913–13Jan1987, Clarence J9Oct1915–9Sep1986 WWII, Edna B1918–1918, Marcus B23Nov1930–5Oct1968 Korean service. Association of these names to named family is supported by sibling obituaries; original stones not inspected.",
+        "1 WWW https://www.migenweb.org/huron/research/St_Anthony_Catholic.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_ALICE_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ramsey Funeral Home obituary Alice M Mausolf born12Nov1927 Detroit died2Sep2026; parents Henry and Stella Ulfig Susalla; mJerome Mausolf26Jun1948, spouse died2Feb2007. Explicitly six children together, names six adult surviving children. Sister Nancy Messing and brother-in-law Melvin Messing deceased. Labeled portrait.",
+        "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2026-09-02&firstname=Alice&lastname=Mausolf",
+        "1 _PHOTO @I_LAA_ALICE_M_SUSALLA_MAUSOLF_1927@"
+      ]
+    },
+    {
+      "id": "S_LAA_SUSALLA_STELLA_ULFIG_2003",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune Aug4 2003 obituary Stella Susalla b6Sep1910 Sigel Township d3Aug2003 Harbor Beach; parents Michael and Josephine Puvalowski Ulfig; mHenry Susalla8Nov1926 St Mary Parisville, spouse d10Jan1999; daughters Alice Mausolf and Nancy Messing named; son-in-law Melvin deceased.",
+        "1 WWW https://www.michigansthumb.com/news/article/Monday-8-4-03-Obituaries-7337369.php"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_BETTY_2021",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ramsey Funeral Home obituary Betty M Mausolf b4May1935 d30Jan2021, parents Andrew and Genevieve Terbrack Messing, mRobert Mausolf16May1953 Ruth; daughters Julie and Karen deceased. Labeled portrait.",
+        "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/betty-mausolf-obituary?id=7343439",
+        "1 _PHOTO @I_LAA_BETTY_M_MESSING_MAUSOLF_1935@"
+      ]
+    },
+    {
+      "id": "S_LAA_MAUSOLF_KAREN_2020",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Zinger-Smigielski Funeral Home 2020 obituary Karen Rose Mausolf b12Jan1959 Harbor Beach d5Mar2020; parents Betty Messing and Robert J Mausolf.",
+        "1 WWW https://www.smigielskifuneralhomes.com/obituaries?page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_SUSALLA_MESSING_RUTH_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sts Peter and Paul Ruth cemetery transcription Section B Nancy T Susalla Messing born9Mar1937; Melvin J Messing15Dec1932–8Mar1999. Nancy death before 2Sep2026 confirmed by sister Alice obituary.",
+        "1 WWW https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
       ]
     },
     {

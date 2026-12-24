@@ -11921,13 +11921,19 @@
       "kind": "INDI",
       "before": "9c88c878516abd4e0000101504e6c3d28ada5d9551743cf673952deb55ec69f3",
       "drop": [
+        "1 BIRT",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 21 NOV 1731\n2 SOUR @S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND@",
         "1 SOUR @S_LAA_LANDRY_F21_PM@",
         "1 SOUR @S_LAA_LANDRY_F21_P@",
-        "1 SOUR @S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND@"
+        "1 SOUR @S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND@",
+        "1 BIRT\n2 DATE ABT 1681\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_MADELEINE_BROUSSARD_1714@",
+        "1 SOUR @S_LAA_MADELEINE_BROUSSARD_1704@",
+        "1 SOUR @S_LAA_MADELEINE_BROUSSARD_CITED_BIRTHS@",
+        "1 SOUR @S_LAA_MADELEINE_BROUSSARD_1714@",
+        "1 NAME Madeleine /Broussard/\n2 GIVN Madeleine\n2 SURN Broussard"
       ]
     },
     {
@@ -12906,7 +12912,9 @@
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1663\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
       ]
     },
     {
@@ -17084,11 +17092,14 @@
       "add": [
         "1 NAME Franz Xaver /Gentner/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1841\n2 SOUR @S_LAA_WIESENTAL_GENTNER_FAMILY_416@",
-        "1 DEAT\n2 DATE 1893\n2 SOUR @S_LAA_WIESENTAL_GENTNER_FAMILY_416@",
         "1 FAMC @F_LAA_ANDREAS_GENTNER_MARIA_VOGEL@",
         "1 SOUR @S_LAA_WIESENTAL_GENTNER_FAMILY_416@",
-        "1 SOUR @S_LAA_WIESENTAL_FAMILY_SOURCE_INDEX@"
+        "1 SOUR @S_LAA_WIESENTAL_FAMILY_SOURCE_INDEX@",
+        "1 BIRT\n2 DATE 3 DEC 1841\n2 PLAC Wiesental, Baden, Germany\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE 13 OCT 1893\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 FAMS @F_LAA_FRANZ_XAVER_GENTNER_THERESIA_SALZLER@",
+        "1 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@"
       ]
     },
     {
@@ -18012,6 +18023,327 @@
         "1 DEAT\n2 DATE 21 AUG 2025\n2 PLAC Grosse Ile, Wayne, Michigan, USA\n2 SOUR @S_LAA_BAXTER_DAVID_WILLIAM_OBIT@",
         "1 FAMC @F_LAA_PAUL_BAXTER_VIOLA_GENTNER@",
         "1 SOUR @S_LAA_BAXTER_DAVID_WILLIAM_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_THERESIA_SALZLER_1843",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theresia /Sälzler/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 APR 1843\n2 PLAC Wiesental, Baden, Germany\n2 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "1 DEAT\n2 DATE 12 DEC 1923\n2 PLAC Sherman Township, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "1 FAMS @F_LAA_FRANZ_XAVER_GENTNER_THERESIA_SALZLER@",
+        "1 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alois /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE OCT 1867\n2 PLAC Wiesental, Baden, Germany\n2 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 DEAT\n2 DATE 17 JUL 1950\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 FAMC @F_LAA_FRANZ_XAVER_GENTNER_THERESIA_SALZLER@",
+        "1 FAMS @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Lautner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1871\n2 PLAC Germany\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 30 MAR 1947\n2 PLAC Van Dyke, Michigan, USA\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMS @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Leo /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 NOV 1903\n2 PLAC Sherman Township, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 31 DEC 1953\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 FAMS @F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_WIPPING_GENTNER_1905",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephine /Wipping/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1905\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE 1992\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 FAMS @F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roman /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 SEP 1905\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE 28 DEC 1993\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_GEORGE_GENTNER_1907",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 DEC 1907\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 20 JUN 1999\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ROSE_GENTNER_1910",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 NOV 1910\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 9 FEB 1986\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLARA_E_GENTNER_1913",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clara E. /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1913\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 1991\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_THERESA_GENTNER_1897",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theresa /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 MAR 1897\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 27 MAR 1985\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_CECELIA_F_GENTNER_1898",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cecelia F. /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 OCT 1898\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 4 JUL 1968\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_PHILLIP_GENTNER_1902",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Phillip /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 APR 1902\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 15 APR 1903\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_GENTNER_1906",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walter /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1906\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 DEAT\n2 DATE 1906\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_GRACE_MARIE_GENTNER_1930",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grace Marie /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 NOV 1930\n2 PLAC Ruth, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 DEAT\n2 DATE 1 AUG 2020\n2 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 FAMC @F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING@",
+        "1 FAMS @F_LAA_HILARY_SUSALLA_GRACE_GENTNER@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 SOUR @S_LAA_SUSALLA_HILARY_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_HILARY_SIMON_SUSALLA_1929",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilary Simon /Susalla/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 JUL 1929\n2 PLAC Parisville, Huron, Michigan, USA\n2 SOUR @S_LAA_SUSALLA_HILARY_OBIT@",
+        "1 DEAT\n2 DATE 21 JUN 2022\n2 SOUR @S_LAA_SUSALLA_HILARY_OBIT@",
+        "1 FAMS @F_LAA_HILARY_SUSALLA_GRACE_GENTNER@",
+        "1 SOUR @S_LAA_SUSALLA_HILARY_OBIT@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_AUDREY_A_GENTNER_1934",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Audrey A. /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 APR 1934\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 DEAT\n2 DATE 24 JUN 1972\n2 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 FAMC @F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING@",
+        "1 FAMS @F_LAA_ALVIN_BOOMS_AUDREY_GENTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALVIN_BOOMS_1930",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alvin /Booms/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 NOV 1930\n2 PLAC Harbor Beach, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@",
+        "1 DEAT\n2 DATE 7 JAN 2022\n2 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@",
+        "1 FAMS @F_LAA_ALVIN_BOOMS_AUDREY_GENTNER@",
+        "1 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_BRIAN_SUSALLA_INFANT_GRACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brian /Susalla/",
+        "1 SEX M",
+        "1 DEAT Y",
+        "1 FAMC @F_LAA_HILARY_SUSALLA_GRACE_GENTNER@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 SOUR @S_LAA_SUSALLA_HILARY_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_KAREN_MARIE_TENBUSCH_1944",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karen Marie /Tenbusch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 APR 1944\n2 PLAC Minden City, Michigan, USA\n2 SOUR @S_LAA_GENTNER_KAREN_OBIT@",
+        "1 DEAT\n2 DATE 2 NOV 2021\n2 SOUR @S_LAA_GENTNER_KAREN_OBIT@",
+        "1 SOUR @S_LAA_GENTNER_KAREN_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_RICHARD_BORNAIS_SPOUSE_MARILYN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /Bornais/",
+        "1 SEX M",
+        "1 DEAT Y",
+        "1 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@",
+        "1 SOUR @S_LAA_GENTNER_KAREN_OBIT@"
+      ]
+    },
+    {
+      "id": "I40538615155",
+      "kind": "INDI",
+      "before": "c9b5369f76157ab4e448fe24a5448682943b2e9833db8164084396b57aadcdad",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
       ]
     },
     {
@@ -23807,7 +24139,6 @@
       "add": [
         "1 CHIL @I40538615894@",
         "1 CHIL @I40538615159@",
-        "1 CHIL @I40538615158@",
         "1 CHIL @I40538615161@",
         "1 CHIL @I40538615148@",
         "1 CHIL @I40538615152@",
@@ -23817,7 +24148,8 @@
         "1 CHIL @I40538615157@",
         "1 CHIL @I40538615146@",
         "1 CHIL @I40538615154@",
-        "1 CHIL @I40538615160@"
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "1 SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
       ]
     },
     {
@@ -23902,6 +24234,77 @@
         "1 WIFE @I_LAA_VIOLA_GENTNER_BAXTER_1908@",
         "1 CHIL @I_LAA_DAVID_WILLIAM_BAXTER_1935@",
         "1 SOUR @S_LAA_BAXTER_DAVID_WILLIAM_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_FRANZ_XAVER_GENTNER_THERESIA_SALZLER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FRANZ_XAVER_GENTNER_1841@",
+        "1 WIFE @I_LAA_THERESIA_SALZLER_1843@",
+        "1 CHIL @I_LAA_ALOIS_GENTNER_1867@",
+        "1 MARR\n2 DATE 30 NOV 1865\n2 PLAC Wiesental, Baden, Germany\n2 SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALOIS_GENTNER_ANNA_LAUTNER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALOIS_GENTNER_1867@",
+        "1 WIFE @I_LAA_ANNA_LAUTNER_GENTNER@",
+        "1 CHIL @I_LAA_LEO_GENTNER_1903@",
+        "1 CHIL @I_LAA_ROMAN_GENTNER_1905@",
+        "1 CHIL @I_LAA_GEORGE_GENTNER_1907@",
+        "1 CHIL @I_LAA_MARIE_ROSE_GENTNER_1910@",
+        "1 CHIL @I_LAA_CLARA_E_GENTNER_1913@",
+        "1 CHIL @I_LAA_THERESA_GENTNER_1897@",
+        "1 CHIL @I_LAA_CECELIA_F_GENTNER_1898@",
+        "1 CHIL @I_LAA_PHILLIP_GENTNER_1902@",
+        "1 CHIL @I_LAA_WALTER_GENTNER_1906@",
+        "1 MARR\n2 DATE 6 OCT 1896\n2 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@"
+      ]
+    },
+    {
+      "id": "F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_LEO_GENTNER_1903@",
+        "1 WIFE @I_LAA_JOSEPHINE_WIPPING_GENTNER_1905@",
+        "1 CHIL @I_LAA_GRACE_MARIE_GENTNER_1930@",
+        "1 CHIL @I_LAA_AUDREY_A_GENTNER_1934@",
+        "1 MARR\n2 DATE 1928\n2 PLAC Michigan, USA\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 SOUR @S_LAA_GENTNER_GRACE_SUSALLA_OBIT@",
+        "1 SOUR @S_LAA_GENTNER_KAREN_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_HILARY_SUSALLA_GRACE_GENTNER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HILARY_SIMON_SUSALLA_1929@",
+        "1 WIFE @I_LAA_GRACE_MARIE_GENTNER_1930@",
+        "1 CHIL @I_LAA_BRIAN_SUSALLA_INFANT_GRACE@",
+        "1 MARR\n2 DATE 21 OCT 1950\n2 PLAC Sts Peter and Paul Catholic Church, Ruth, Michigan, USA\n2 SOUR @S_LAA_SUSALLA_HILARY_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALVIN_BOOMS_AUDREY_GENTNER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALVIN_BOOMS_1930@",
+        "1 WIFE @I_LAA_AUDREY_A_GENTNER_1934@",
+        "1 MARR\n2 DATE 11 MAY 1968\n2 PLAC Ruth, Huron, Michigan, USA\n2 SOUR @S_LAA_GENTNER_ALVIN_BOOMS_OBIT@"
       ]
     },
     {
@@ -30798,6 +31201,36 @@
       ]
     },
     {
+      "id": "S_LAA_MADELEINE_BROUSSARD_1714",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian Census Transcript with Corrections, Library and Archives Canada C-2572 image248, Pierre Landry34 and Madeleine Broussard33, three sons and two daughters, Pisiguit. Supports approx1681. Original census image not inspected.",
+        "1 WWW https://www.wikitree.com/wiki/Space%3A1714_Acadian_Census_Transcript"
+      ]
+    },
+    {
+      "id": "S_LAA_MADELEINE_BROUSSARD_1704",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p269: 7 Jan1704 Pierre Landry and Magdelaine Broussard, daughter François Broussard and Catherine Richard. Original index. One historical daughter identified by 1686/1698/1701 census and dated 1714 household, not two near-identical daughters.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1190"
+      ]
+    },
+    {
+      "id": "S_LAA_MADELEINE_BROUSSARD_CITED_BIRTHS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL WeRelate source-specific summary of Stephen White DGFA p285 and Bona Arsenault Histoire et Généalogie: both approximately1681 and 1683 identify the same Madeleine daughter of François and Catherine, wife of Pierre Landry. Exact birth and death day unknown; deceased by son’s 21 Nov1731 marriage.",
+        "1 WWW https://www.werelate.org/wiki/Person%3AMarie_Broussard_%282%29"
+      ]
+    },
+    {
       "id": "S_LAA_PERHO_F711_A",
       "kind": "SOUR",
       "before": null,
@@ -31135,6 +31568,26 @@
       "add": [
         "1 TITL Nova Scotia Archives RG1 v26 marriage 25 February 1707 Michel Richard son of Michel and Jeanne Babin, Agnes Bourgeois daughter of Germain and Madeleine Dugas",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1221"
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_CHILDREN_PARISH_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives St-Jean-Baptiste surname group index includes Brossar/Brossard/Broussard. Full surname results reviewed, no Noël in surviving records; 1705 Jean Baptist baptism separately documented. Absence is not proof of nonexistence, but no positive source establishes Noël as child.",
+        "1 WWW https://archives.novascotia.ca/acadian/results/?Search=Brossard&fieldSelect=surname&Language="
+      ]
+    },
+    {
+      "id": "S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene family reconstruction #37791 cites specific censuses and parish registers with twelve named children, no Noël. Unsupported inherited tree-only profile retained in immutable archive and correction ledger, not active master.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=037791"
       ]
     },
     {
@@ -33512,6 +33965,26 @@
       ]
     },
     {
+      "id": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sts Peter and Paul Ruth cemetery transcription, listed dates for Frank Gentner, Alois and Anna, Leo and Josephine, Roman, Audrey A Booms; not original stones.",
+        "1 WWW https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_FRANZ_XAVER_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family compilation, Franz Xaver Gentner profile 783, marriage 30 Nov1865 Wiesental, citing source 534 p331 family book vol2 LDS film1053848; original not inspected. Mother Theresa and son Alois confirmed together in original 1920 census.",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/783.html"
+      ]
+    },
+    {
       "id": "S_LAA_WIESENTAL_GENTNER_SIBLINGS_416",
       "kind": "SOUR",
       "before": null,
@@ -33980,6 +34453,79 @@
       "add": [
         "1 TITL Michigan Memorial Funeral Home obituary David William Baxter 26 May1935 Detroit–21 Aug2025 Grosse Ile. Explicit parents Paul and Viola Baxter deceased; truck driver and Naval Reserves eight years. Condolence by Bill and Marge Gentner corroborates the family connection; no claim of combat.",
         "1 WWW https://mimemorial.com/obituaries/B/David%20William%20Baxter"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1920 U.S. census, Michigan Huron County Sherman Township, 23–24 Jan 1920, sheet5B, dwelling/family95, lines58–65; Alois Gentner52 Baden, wife Anna48 Bavaria, Leo16, Roman14, George12, Mary9, Clara6 born Michigan, widowed mother Theresa76 born Baden. NARA T625 roll770 image608 visually inspected.",
+        "1 WWW https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family compilation, Alois #10402, lists wife Anna Lautner and children; 1920 census independently verifies five children and mother Theresa. Family marriage source #1992 email Mary Adams; original email not inspected.",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_ANNA_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family compilation, Anna Lautner #10410 reciprocal household information; birth year differs from cemetery, use approximate.",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry M Malburg Funeral Home obituary Grace Marie Susalla, 5 Nov1930 Ruth–1 Aug2020; parents Leo and Josephine Wipping, married Hilary Susalla 21 Oct1950 at Ruth, seven surviving children, infant son Brian predeceased; sister Audrey Booms predeceased. Labeled portrait.",
+        "1 WWW https://www.henrymmalburg.com/obituaries/grace-marie-susalla",
+        "1 _PHOTO @I_LAA_GRACE_MARIE_GENTNER_1930@"
+      ]
+    },
+    {
+      "id": "S_LAA_SUSALLA_HILARY_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry M Malburg Funeral Home obituary Hilary Simon Susalla, 18 Jul1929 Parisville–21 Jun2022, parents Leo and Julia Kubacki; marriage Grace Marie Gentner 21 Oct1950 Ruth; seven surviving children, infant son Brian predeceased. Labeled portrait.",
+        "1 WWW https://www.henrymmalburg.com/obituaries/hilary-s-susalla",
+        "1 _PHOTO @I_LAA_HILARY_SIMON_SUSALLA_1929@"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_ALVIN_BOOMS_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Zinger-Smigielski Funeral Home obituary Alvin Booms, 11 Nov1930 Harbor Beach–7 Jan2022; married Audrey Gentner 11 May1968 Ruth, approximately four years before her death; two daughters; names Gentner siblings or siblings-in-law. Labeled portrait subject per public obituary.",
+        "1 WWW https://www.smigielskifuneralhomes.com/obituaries/alvin-booms",
+        "1 _PHOTO @I_LAA_ALVIN_BOOMS_1930@"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_KAREN_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thumbnet obituary Karen Marie Gentner, 6 Apr1944 Minden City–2 Nov2021; parents Alphonse and Beatrice Tenbusch, married Dennis Gentner 23 Feb1963; son Douglas; in-laws Leo and Josephine Gentner; deceased sisters-in-law Grace and Audrey, deceased brother-in-law Richard Bornais.",
+        "1 WWW https://thumbnet.net/obits/results.php?page=5&year=2021"
       ]
     },
     {
@@ -35604,6 +36150,22 @@
       "retire": true
     },
     {
+      "id": "I40538615158",
+      "kind": "INDI",
+      "before": "9172c282d299aeabae742b0b7cae8a40e043774a4594187f6982c41dd861aef4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615160",
+      "kind": "INDI",
+      "before": "2cd494f9f77904d6b3c7565d7d8da700da5af4ab70cc091c73bd90b2e98c87a0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -35884,6 +36446,10 @@
     [
       "I40538615145",
       "I40538615161"
+    ],
+    [
+      "I40538615158",
+      "I40538615894"
     ]
   ],
   "aliasHistoricalYears": [
@@ -35921,6 +36487,11 @@
       "I40538615145",
       "I40538615161",
       1709
+    ],
+    [
+      "I40538615158",
+      "I40538615894",
+      1683
     ]
   ]
 }

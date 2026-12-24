@@ -117,7 +117,14 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683]]);
+assert(!after.individuals.has('I40538615158'));
+assert(!after.individuals.has('I40538615160'));
+assert.equal(after.individuals.get('I40538615894').birth.date,'ABT 1681');
+assert(after.families.get('F645').children.includes('I40538615894'));
+assert(!after.families.get('F645').children.includes('I40538615158'));
+assert(!after.families.get('F645').children.includes('I40538615160'));
+
 assert(!after.individuals.has('I40538615145'));
 assert.equal(after.individuals.get('I40538615161').birth.date,'ABT 1683');
 assert.equal(after.individuals.get('I40538615161').death.date,'BEF 1746');
@@ -294,3 +301,4 @@ try {
   assert.equal((await loadFamily()).families.find(f=>f.id==='F226').husb,updatedId);
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}
 console.log('Released genealogy is verified against the archived baseline, isolates reviewed historical people, and preserves the old site on mismatch.');
+

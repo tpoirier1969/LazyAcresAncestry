@@ -9225,13 +9225,18 @@
     {
       "id": "I40538615894",
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BIRT"
       ],
       "take": [
         "SOUR @S_LAA_LANDRY_F21_PM@",
         "SOUR @S_LAA_LANDRY_F21_P@",
         "DEAT",
-        "SOUR @S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND@"
+        "SOUR @S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND@",
+        "BIRT",
+        "SOUR @S_LAA_MADELEINE_BROUSSARD_1704@",
+        "SOUR @S_LAA_MADELEINE_BROUSSARD_CITED_BIRTHS@",
+        "SOUR @S_LAA_MADELEINE_BROUSSARD_1714@"
       ]
     },
     {
@@ -9900,7 +9905,9 @@
       ],
       "take": [
         "BIRT",
-        "SOUR @S_LAA_RICHARD_BLANC_R1@"
+        "SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
       ]
     },
     {
@@ -11790,7 +11797,18 @@
       "id": "I_LAA_KONRAD_GENTNER_1840"
     },
     {
-      "id": "I_LAA_FRANZ_XAVER_GENTNER_1841"
+      "id": "I_LAA_FRANZ_XAVER_GENTNER_1841",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "FAMS",
+        "SOUR @S_LAA_GENTNER_FRANZ_XAVER_FAMILY@",
+        "SOUR @S_LAA_GENTNER_ALOIS_RUTH_CEMETERY@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_MAGDALENA_GENTNER_1845"
@@ -12036,6 +12054,73 @@
     },
     {
       "id": "I_LAA_DAVID_WILLIAM_BAXTER_1935"
+    },
+    {
+      "id": "I_LAA_THERESIA_SALZLER_1843"
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867"
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903"
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_WIPPING_GENTNER_1905"
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905"
+    },
+    {
+      "id": "I_LAA_GEORGE_GENTNER_1907"
+    },
+    {
+      "id": "I_LAA_MARIE_ROSE_GENTNER_1910"
+    },
+    {
+      "id": "I_LAA_CLARA_E_GENTNER_1913"
+    },
+    {
+      "id": "I_LAA_THERESA_GENTNER_1897"
+    },
+    {
+      "id": "I_LAA_CECELIA_F_GENTNER_1898"
+    },
+    {
+      "id": "I_LAA_PHILLIP_GENTNER_1902"
+    },
+    {
+      "id": "I_LAA_WALTER_GENTNER_1906"
+    },
+    {
+      "id": "I_LAA_GRACE_MARIE_GENTNER_1930"
+    },
+    {
+      "id": "I_LAA_HILARY_SIMON_SUSALLA_1929"
+    },
+    {
+      "id": "I_LAA_AUDREY_A_GENTNER_1934"
+    },
+    {
+      "id": "I_LAA_ALVIN_BOOMS_1930"
+    },
+    {
+      "id": "I_LAA_BRIAN_SUSALLA_INFANT_GRACE"
+    },
+    {
+      "id": "I_LAA_KAREN_MARIE_TENBUSCH_1944"
+    },
+    {
+      "id": "I_LAA_RICHARD_BORNAIS_SPOUSE_MARILYN"
+    },
+    {
+      "id": "I40538615155",
+      "take": [
+        "SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
+      ]
     }
   ],
   "families": [
@@ -15677,7 +15762,9 @@
     {
       "id": "F645",
       "take": [
-        "CHIL"
+        "CHIL",
+        "SOUR @S_LAA_BROSSARD_CHILDREN_PARISH_INDEX@",
+        "SOUR @S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY@"
       ],
       "drop": [
         "CHIL"
@@ -15706,6 +15793,21 @@
     },
     {
       "id": "F_LAA_PAUL_BAXTER_VIOLA_GENTNER"
+    },
+    {
+      "id": "F_LAA_FRANZ_XAVER_GENTNER_THERESIA_SALZLER"
+    },
+    {
+      "id": "F_LAA_ALOIS_GENTNER_ANNA_LAUTNER"
+    },
+    {
+      "id": "F_LAA_LEO_GENTNER_JOSEPHINE_WIPPING"
+    },
+    {
+      "id": "F_LAA_HILARY_SUSALLA_GRACE_GENTNER"
+    },
+    {
+      "id": "F_LAA_ALVIN_BOOMS_AUDREY_GENTNER"
     }
   ],
   "retire": [
@@ -15887,7 +15989,9 @@
     "I40538616923",
     "I352477460271",
     "F766",
-    "I40538615145"
+    "I40538615145",
+    "I40538615158",
+    "I40538615160"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -15930,7 +16034,8 @@
     "I40538616698",
     "I350178296879",
     "I350178296867",
-    "I40538615145"
+    "I40538615145",
+    "I40538615158"
   ],
   "retainAliasRecords": [
     {
@@ -27737,6 +27842,306 @@
       "id": "I_LAA_DAVID_WILLIAM_BAXTER_1935",
       "sourceId": "S_LAA_BAXTER_DAVID_WILLIAM_OBIT",
       "url": "https://mimemorial.com/obituaries/B/David%20William%20Baxter"
+    },
+    {
+      "id": "I_LAA_FRANZ_XAVER_GENTNER_1841",
+      "sourceId": "S_LAA_GENTNER_FRANZ_XAVER_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/783.html"
+    },
+    {
+      "id": "I_LAA_FRANZ_XAVER_GENTNER_1841",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_THERESIA_SALZLER_1843",
+      "sourceId": "S_LAA_GENTNER_FRANZ_XAVER_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/783.html"
+    },
+    {
+      "id": "I_LAA_THERESIA_SALZLER_1843",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867",
+      "sourceId": "S_LAA_GENTNER_FRANZ_XAVER_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/783.html"
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_ALOIS_GENTNER_1867",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_ANNA_LAUTNER_GENTNER",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_LEO_GENTNER_1903",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_WIPPING_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_JOSEPHINE_WIPPING_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ROMAN_GENTNER_1905",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_GEORGE_GENTNER_1907",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_GEORGE_GENTNER_1907",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_GEORGE_GENTNER_1907",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_MARIE_ROSE_GENTNER_1910",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_MARIE_ROSE_GENTNER_1910",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_MARIE_ROSE_GENTNER_1910",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_CLARA_E_GENTNER_1913",
+      "sourceId": "S_LAA_GENTNER_ALOIS_CENSUS_1920",
+      "url": "https://archive.org/details/14thcensusofpopu770unit/page/n608/mode/1up"
+    },
+    {
+      "id": "I_LAA_CLARA_E_GENTNER_1913",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_CLARA_E_GENTNER_1913",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_THERESA_GENTNER_1897",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_THERESA_GENTNER_1897",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_CECELIA_F_GENTNER_1898",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_CECELIA_F_GENTNER_1898",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_PHILLIP_GENTNER_1902",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_PHILLIP_GENTNER_1902",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_WALTER_GENTNER_1906",
+      "sourceId": "S_LAA_GENTNER_ALOIS_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1040.html"
+    },
+    {
+      "id": "I_LAA_WALTER_GENTNER_1906",
+      "sourceId": "S_LAA_GENTNER_ANNA_FAMILY",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+    },
+    {
+      "id": "I_LAA_GRACE_MARIE_GENTNER_1930",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_GRACE_MARIE_GENTNER_1930",
+      "sourceId": "S_LAA_SUSALLA_HILARY_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/hilary-s-susalla"
+    },
+    {
+      "id": "I_LAA_HILARY_SIMON_SUSALLA_1929",
+      "sourceId": "S_LAA_SUSALLA_HILARY_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/hilary-s-susalla"
+    },
+    {
+      "id": "I_LAA_HILARY_SIMON_SUSALLA_1929",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_AUDREY_A_GENTNER_1934",
+      "sourceId": "S_LAA_GENTNER_ALOIS_RUTH_CEMETERY",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_AUDREY_A_GENTNER_1934",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_AUDREY_A_GENTNER_1934",
+      "sourceId": "S_LAA_GENTNER_ALVIN_BOOMS_OBIT",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/alvin-booms"
+    },
+    {
+      "id": "I_LAA_ALVIN_BOOMS_1930",
+      "sourceId": "S_LAA_GENTNER_ALVIN_BOOMS_OBIT",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/alvin-booms"
+    },
+    {
+      "id": "I_LAA_BRIAN_SUSALLA_INFANT_GRACE",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/grace-marie-susalla"
+    },
+    {
+      "id": "I_LAA_BRIAN_SUSALLA_INFANT_GRACE",
+      "sourceId": "S_LAA_SUSALLA_HILARY_OBIT",
+      "url": "https://www.henrymmalburg.com/obituaries/hilary-s-susalla"
+    },
+    {
+      "id": "I_LAA_KAREN_MARIE_TENBUSCH_1944",
+      "sourceId": "S_LAA_GENTNER_KAREN_OBIT",
+      "url": "https://thumbnet.net/obits/results.php?page=5&year=2021"
+    },
+    {
+      "id": "I_LAA_RICHARD_BORNAIS_SPOUSE_MARILYN",
+      "sourceId": "S_LAA_GENTNER_ALVIN_BOOMS_OBIT",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/alvin-booms"
+    },
+    {
+      "id": "I_LAA_RICHARD_BORNAIS_SPOUSE_MARILYN",
+      "sourceId": "S_LAA_GENTNER_KAREN_OBIT",
+      "url": "https://thumbnet.net/obits/results.php?page=5&year=2021"
+    },
+    {
+      "id": "I40538615894",
+      "sourceId": "S_LAA_MADELEINE_BROUSSARD_1704",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1190"
+    },
+    {
+      "id": "I40538615894",
+      "sourceId": "S_LAA_MADELEINE_BROUSSARD_CITED_BIRTHS",
+      "url": "https://www.werelate.org/wiki/Person%3AMarie_Broussard_%282%29"
+    },
+    {
+      "id": "I40538615894",
+      "sourceId": "S_LAA_MADELEINE_BROUSSARD_1714",
+      "url": "https://www.wikitree.com/wiki/Space%3A1714_Acadian_Census_Transcript"
+    },
+    {
+      "id": "I40538615155",
+      "sourceId": "S_LAA_BROSSARD_CHILDREN_PARISH_INDEX",
+      "url": "https://archives.novascotia.ca/acadian/results/?Search=Brossard&fieldSelect=surname&Language="
+    },
+    {
+      "id": "I40538615155",
+      "sourceId": "S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=037791"
+    },
+    {
+      "id": "I40538616675",
+      "sourceId": "S_LAA_BROSSARD_CHILDREN_PARISH_INDEX",
+      "url": "https://archives.novascotia.ca/acadian/results/?Search=Brossard&fieldSelect=surname&Language="
+    },
+    {
+      "id": "I40538616675",
+      "sourceId": "S_LAA_BROSSARD_CHILDREN_REGISTER_SUMMARY",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=037791"
     }
   ],
   "historicalAliasEvidence": [
@@ -27781,6 +28186,12 @@
       "to": "I40538615161",
       "year": 1709,
       "sourceId": "S_LAA_PIERRE_BROSSARD_MARRIAGE_1709"
+    },
+    {
+      "from": "I40538615158",
+      "to": "I40538615894",
+      "year": 1683,
+      "sourceId": "S_LAA_MADELEINE_BROUSSARD_CITED_BIRTHS"
     }
   ],
   "publicPhotoSubjects": [
@@ -27883,6 +28294,18 @@
     {
       "id": "I_LAA_WILLIAM_ROBERT_GENTNER_1937",
       "sourceId": "S_LAA_GENTNER_WILLIAM_ROBERT_OBIT"
+    },
+    {
+      "id": "I_LAA_GRACE_MARIE_GENTNER_1930",
+      "sourceId": "S_LAA_GENTNER_GRACE_SUSALLA_OBIT"
+    },
+    {
+      "id": "I_LAA_HILARY_SIMON_SUSALLA_1929",
+      "sourceId": "S_LAA_SUSALLA_HILARY_OBIT"
+    },
+    {
+      "id": "I_LAA_ALVIN_BOOMS_1930",
+      "sourceId": "S_LAA_GENTNER_ALVIN_BOOMS_OBIT"
     }
   ],
   "aliasMedia": [

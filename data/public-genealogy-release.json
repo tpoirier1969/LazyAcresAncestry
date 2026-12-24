@@ -11269,6 +11269,63 @@
       ]
     },
     {
+      "id": "I352496894407",
+      "kind": "INDI",
+      "before": "20a84035c1accdd9697bf0d8eff7ff9d8da837cdd6e4f097367d02abbf82ba24",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_JOHN_HALMI_HELEN_KRALIK@",
+        "1 SOUR @S_LAA_HALMI_PALMERTON_1950@"
+      ]
+    },
+    {
+      "id": "I_LAA_HELEN_KRALIK_HALMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helen /Kralik/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1918\n2 PLAC Pennsylvania, USA",
+        "1 DEAT\n2 DATE BEF 14 NOV 2021",
+        "1 FAMS @F_LAA_JOHN_HALMI_HELEN_KRALIK@",
+        "1 SOUR @S_LAA_HALMI_PALMERTON_1950@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANNETTE_L_HALMI_WARGO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Annette L. /Halmi/",
+        "1 SEX F",
+        "1 NAME Annette L. /Wargo/",
+        "1 BIRT\n2 DATE 22 JUN 1938\n2 PLAC Palmerton, Carbon, Pennsylvania, USA",
+        "1 DEAT\n2 DATE 14 NOV 2021",
+        "1 FAMC @F_LAA_JOHN_HALMI_HELEN_KRALIK@",
+        "1 FAMS @F_LAA_GEORGE_WARGO_ANNETTE_HALMI@",
+        "1 SOUR @S_LAA_HALMI_PALMERTON_1950@",
+        "1 SOUR @S_LAA_WARGO_ANNETTE_CEMETERY@",
+        "1 SOUR @S_LAA_WARGO_ANNETTE_PORTRAIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_GEORGE_THOMAS_WARGO_1939",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George Thomas /Wargo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAR 1939",
+        "1 DEAT\n2 DATE 22 DEC 2010",
+        "1 FAMS @F_LAA_GEORGE_WARGO_ANNETTE_HALMI@",
+        "1 SOUR @S_LAA_WARGO_GEORGE_CEMETERY@",
+        "1 SOUR @S_LAA_WARGO_ANNETTE_CEMETERY@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -15093,6 +15150,29 @@
       "add": [
         "1 CHIL @I352507428074@",
         "1 SOUR @S_LAA_OZARK_DETROIT_NARA_1950@"
+      ]
+    },
+    {
+      "id": "F_LAA_JOHN_HALMI_HELEN_KRALIK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352496894407@",
+        "1 WIFE @I_LAA_HELEN_KRALIK_HALMI@",
+        "1 CHIL @I_LAA_ANNETTE_L_HALMI_WARGO@",
+        "1 SOUR @S_LAA_HALMI_PALMERTON_1950@"
+      ]
+    },
+    {
+      "id": "F_LAA_GEORGE_WARGO_ANNETTE_HALMI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GEORGE_THOMAS_WARGO_1939@",
+        "1 WIFE @I_LAA_ANNETTE_L_HALMI_WARGO@",
+        "1 SOUR @S_LAA_WARGO_ANNETTE_CEMETERY@"
       ]
     },
     {
@@ -21291,6 +21371,47 @@
       "add": [
         "1 TITL United States 1950 Census, Detroit, Wayne County, Michigan, ED 85-2171, sheet 1",
         "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-137390/43290879-Michigan-137390-0002.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_HALMI_PALMERTON_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1950 United States census, Palmerton borough, Pennsylvania ED 13-70, sheet 1",
+        "1 WWW https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Pennsylvania/43290879-Pennsylvania-195471/43290879-Pennsylvania-195471-0002.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_WARGO_ANNETTE_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annette L. Halmi Wargo, Sacred Heart New Cemetery, Palmerton (cemetery index)",
+        "1 WWW https://peoplelegacy.com/annette_l__halmi_wargo-7w7T4L1"
+      ]
+    },
+    {
+      "id": "S_LAA_WARGO_ANNETTE_PORTRAIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annette L. Wargo — labeled funeral-home portrait",
+        "1 WWW https://cdn.tukioswebsites.com/a6b3fcb5-603a-407c-a496-eb459b624fa6/md",
+        "1 _PHOTO @I_LAA_ANNETTE_L_HALMI_WARGO@"
+      ]
+    },
+    {
+      "id": "S_LAA_WARGO_GEORGE_CEMETERY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL George Thomas Wargo, Sacred Heart New Cemetery, Palmerton (cemetery index)",
+        "1 WWW https://peoplelegacy.com/george_thomas_wargo-6m466X"
       ]
     },
     {

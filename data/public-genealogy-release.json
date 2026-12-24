@@ -1488,21 +1488,6 @@
       ]
     },
     {
-      "id": "I350154896253",
-      "kind": "INDI",
-      "before": "0426cc87779f55c40d625254e46dc4de6dabb825ae2138239710357c27a38023",
-      "drop": [
-        "1 BIRT",
-        "1 DEAT"
-      ],
-      "add": [
-        "1 BIRT\n2 DATE ABT 1742",
-        "1 DEAT\n2 DATE 7 MAY 1825\n2 PLAC Berthier-en-Haut, Québec, Canada",
-        "1 BURI\n2 DATE 9 MAY 1825\n2 PLAC Berthier-en-Haut, Québec, Canada",
-        "1 SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@"
-      ]
-    },
-    {
       "id": "I352090809466",
       "kind": "INDI",
       "before": "e89c293a9eb2ba98d419e86550c6b2a36f1026c7a24a5c28d05ba23c1d737859",
@@ -1514,7 +1499,10 @@
         "1 BIRT\n2 DATE ABT 1742",
         "1 DEAT\n2 DATE 7 MAY 1825\n2 PLAC Berthier-en-Haut, Québec, Canada",
         "1 BURI\n2 DATE 9 MAY 1825\n2 PLAC Berthier-en-Haut, Québec, Canada",
-        "1 SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@"
+        "1 SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 FAMS @F_LAA_GLADU_ANTOINE_RONDEAU@",
+        "1 NAME Antoine /Boucher/\n2 GIVN Antoine\n2 SURN Boucher"
       ]
     },
     {
@@ -1721,20 +1709,11 @@
       "add": [
         "1 DEAT\n2 DATE 1 APR 1792\n2 PLAC Sainte-Geneviève-de-Berthier, Quebec, Canada",
         "1 SOUR @S_LAA_GLADU_BERTHIER_DEATH_1792@",
-        "1 SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@"
-      ]
-    },
-    {
-      "id": "I350154896241",
-      "kind": "INDI",
-      "before": "ebf6c7d416919491792d7c2b36bf192147b2ab8cc93ae6e55cff68265ec23a51",
-      "drop": [
-        "1 DEAT"
-      ],
-      "add": [
-        "1 DEAT\n2 DATE 1 APR 1792\n2 PLAC Sainte-Geneviève-de-Berthier, Quebec, Canada",
-        "1 SOUR @S_LAA_GLADU_BERTHIER_DEATH_1792@",
-        "1 SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@"
+        "1 SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "1 FAMS @F_LAA_GLADU_GLADU_MARANDA@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_D@",
+        "1 NAME Marie Catherine /Gladu/\n2 GIVN Marie Catherine\n2 SURN Gladu"
       ]
     },
     {
@@ -12346,6 +12325,286 @@
       ]
     },
     {
+      "id": "I40538615120",
+      "kind": "INDI",
+      "before": "e54faa1c5eccfe555a5bc40ee8b719510125f64fea3f48141b58ca5e45648517",
+      "drop": [
+        "1 FAMS @F2780@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "1 BURI\n2 DATE 11 JAN 1761\n2 PLAC Berthierville, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_F@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_F@",
+        "1 NAME Jean Baptiste /Boucher/\n2 GIVN Jean Baptiste\n2 SURN Boucher"
+      ]
+    },
+    {
+      "id": "I352090809469",
+      "kind": "INDI",
+      "before": "7f36aed077faa7ad32f16c612e6ca5939cc8f07c3f38204fc7197b70e54fe3b8",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 BIRT\n2 DATE ABT 1740\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 DEAT\n2 DATE 25 FEB 1826\n2 PLAC Saint-Germain, Rimouski, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 BURI\n2 DATE 28 FEB 1826\n2 PLAC Saint-Germain, Rimouski, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 FAMS @F_LAA_GLADU_CHARLES_ROCHELEAU@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 FAMS @F_LAA_GLADU_CHARLES_MASSE@",
+        "1 NAME Charles Boucher /Barbel/\n2 GIVN Charles Boucher\n2 SURN Barbel"
+      ]
+    },
+    {
+      "id": "I352090809459",
+      "kind": "INDI",
+      "before": "b89d4c4e61e90ddd869e5769ca5309ae1f6fadb9a07640151aeefa84260b532a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 BIRT\n2 DATE ABT 1743\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 DEAT\n2 DATE 7 AUG 1819\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 BURI\n2 DATE 9 AUG 1819\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 FAMS @F_LAA_GLADU_FRANCOIS_GIROUX@"
+      ]
+    },
+    {
+      "id": "I350154896245",
+      "kind": "INDI",
+      "before": "8794aee6262d43c5275ea372fafb1edd5c1c0be4916705733ebcadd26a2f8adb",
+      "drop": [
+        "1 FAMC @F1973@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2372@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 BIRT\n2 DATE 2 FEB 1752\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 BAPM\n2 DATE 6 FEB 1752\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 DEAT\n2 DATE 28 APR 1838\n2 PLAC Vincennes, Knox County, Indiana, USA\n2 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 FAMS @F_LAA_GLADU_VITAL_CARDINAL@"
+      ]
+    },
+    {
+      "id": "I352090809460",
+      "kind": "INDI",
+      "before": "2a38b20b8b01b82b548896f61c456565e35955fcc40952b8439644680399d7c3",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 BIRT\n2 DATE 3 JUL 1757\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 BAPM\n2 DATE 3 JUL 1757\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 DEAT\n2 DATE 10 AUG 1816\n2 PLAC Sainte-Thérèse, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 FAMS @F_LAA_GLADU_ALEXIS_TELLIER@",
+        "1 FAMS @F_LAA_GLADU_ALEXIS_OUELLET@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_O@"
+      ]
+    },
+    {
+      "id": "I350024925067",
+      "kind": "INDI",
+      "before": "a4b9b61610d08e368ede939ce99cb3c24548a3e0dfb3ce37fc8a3fa18a7c3694",
+      "drop": [
+        "1 FAMC @F1973@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2372@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "1 BIRT\n2 DATE ABT 1749\n2 SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "1 DEAT\n2 DATE 23 JUN 1828\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "1 BURI\n2 DATE 25 JUN 1828\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "1 NAME Marie Boucher /Barbel/\n2 GIVN Marie Boucher\n2 SURN Barbel"
+      ]
+    },
+    {
+      "id": "I350024925065",
+      "kind": "INDI",
+      "before": "64fa3e3251e39f3476c771952426db02ff36fc940c04593720f0a029d7f43c84",
+      "drop": [
+        "1 FAMS @F191@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_GLADU_BOUCHER_M@"
+      ]
+    },
+    {
+      "id": "I350154896243",
+      "kind": "INDI",
+      "before": "d863d1831c0fc733c6c7b4baba18e5408499b3dc5e5a3c55176332aee6ee96f8",
+      "drop": [
+        "1 FAMC @F1973@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2372@",
+        "1 BIRT\n2 DATE 12 OCT 1738\n2 PLAC Île Dupas, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 BAPM\n2 DATE 14 OCT 1738\n2 PLAC Île Dupas, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 DEAT\n2 DATE 29 SEP 1819\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 BURI\n2 DATE 1 OCT 1819\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 FAMS @F_LAA_GLADU_JB_URSULE@"
+      ]
+    },
+    {
+      "id": "I350154896248",
+      "kind": "INDI",
+      "before": "fb5a34ebbbd90888423ecaf2afd3471a9522ecde9c782e83e76eda2f81e0796c",
+      "drop": [
+        "1 FAMC @F1973@"
+      ],
+      "add": [
+        "1 FAMC @F2372@"
+      ]
+    },
+    {
+      "id": "I350025057705",
+      "kind": "INDI",
+      "before": "db8510f44fdd4cba97f7ec2c4d338ab751e28b84a1335094eb90962cb4905fff",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 8 MAR 1819\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 BURI\n2 DATE 9 MAR 1819\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 FAMS @F_LAA_GLADU_JB_URSULE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_ROCHELEAU_1761",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josephe /Rocheleau/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_CHARLES_ROCHELEAU@",
+        "1 BIRT\n2 DATE 27 FEB 1761\n2 PLAC Sainte-Anne-de-la-Pérade, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 BAPM\n2 DATE 28 FEB 1761\n2 PLAC Sainte-Anne-de-la-Pérade, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 DEAT\n2 DATE 7 APR 1782\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 BURI\n2 DATE 8 APR 1782\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_CR@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_MASSE_1756",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Massé/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_CHARLES_MASSE@",
+        "1 BIRT\n2 DATE 11 JUN 1756\n2 PLAC Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 BAPM\n2 DATE 12 JUN 1756\n2 PLAC Notre-Dame, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 DEAT\n2 DATE 8 NOV 1837\n2 PLAC Rimouski, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 BURI\n2 DATE 10 NOV 1837\n2 PLAC Rimouski, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_THERESE_RONDEAU_1749",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Thérèse /Rondeau/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_ANTOINE_RONDEAU@",
+        "1 BIRT\n2 DATE 23 NOV 1749\n2 PLAC Contrecoeur, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 BAPM\n2 DATE 23 NOV 1749\n2 PLAC Contrecoeur, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 DEAT\n2 DATE 26 APR 1805\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 BURI\n2 DATE 28 APR 1805\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_GIROUX_1753",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Giroux/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_FRANCOIS_GIROUX@",
+        "1 BIRT\n2 DATE 10 APR 1753\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 BAPM\n2 DATE 11 APR 1753\n2 PLAC Beauport, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 DEAT\n2 DATE 7 AUG 1819\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 BURI\n2 DATE 9 AUG 1819\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_SUZANNA_CARDINAL_1765",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Joseph-Suzanna /Cardinal/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_VITAL_CARDINAL@",
+        "1 BIRT\n2 DATE ABT 1765\n2 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_V@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_TELLIER_1752",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Tellier/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_ALEXIS_TELLIER@",
+        "1 BIRT\n2 DATE 4 MAY 1752\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 BAPM\n2 DATE 4 MAY 1752\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 DEAT\n2 DATE 8 AUG 1832\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 BURI\n2 DATE 9 AUG 1832\n2 PLAC Sainte-Élisabeth, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_AL@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_OUELLET_1769",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Ouellet/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GLADU_ALEXIS_OUELLET@",
+        "1 BIRT\n2 DATE ABT 1769\n2 SOUR @S_LAA_GLADU_BOUCHER_O@",
+        "1 DEAT\n2 DATE 17 SEP 1824\n2 PLAC Sainte-Thérèse, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_O@",
+        "1 BURI\n2 DATE 19 SEP 1824\n2 PLAC Sainte-Thérèse, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_O@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_O@"
+      ]
+    },
+    {
+      "id": "I_LAA_DOMINIQUE_MARANDA_1717",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dominique /Maranda/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_GLADU_GLADU_MARANDA@",
+        "1 BIRT\n2 DATE 19 FEB 1717\n2 PLAC Villiers-les-Luxeuil, France\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
+        "1 DEAT\n2 DATE 8 FEB 1801\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -16517,6 +16776,149 @@
       ]
     },
     {
+      "id": "F2446",
+      "kind": "FAM",
+      "before": "1a6773d9d91edec3c62ce2f5e7a68d38bcaa7a6e420bc5fc008d278c72a68e59",
+      "drop": [
+        "1 CHIL @I350154896240@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F2372",
+      "kind": "FAM",
+      "before": "a6041322bb485f362f4a527a020cc0d7e632e08a29f52bccbc695f676060f9bb",
+      "drop": [
+        "1 CHIL @I350024926413@",
+        "1 CHIL @I352090809469@",
+        "1 CHIL @I352090809466@",
+        "1 CHIL @I352090809459@",
+        "1 CHIL @I352090809463@",
+        "1 CHIL @I352090809460@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I350154896243@",
+        "1 CHIL @I352090809469@",
+        "1 CHIL @I352090809466@",
+        "1 CHIL @I352090809459@",
+        "1 CHIL @I350024925067@",
+        "1 CHIL @I350154896245@",
+        "1 CHIL @I352090809460@",
+        "1 CHIL @I350154896248@",
+        "1 MARR\n2 DATE ABT 29 NOV 1737\n2 PLAC Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_F@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_JB_URSULE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350154896243@",
+        "1 WIFE @I350025057705@",
+        "1 MARR\n2 DATE 16 MAY 1768\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_J@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_CHARLES_ROCHELEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809469@",
+        "1 WIFE @I_LAA_MARIE_JOSEPHE_ROCHELEAU_1761@",
+        "1 MARR\n2 DATE 14 MAY 1781\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_CR@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_CHARLES_MASSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809469@",
+        "1 WIFE @I_LAA_MARIE_ANNE_MASSE_1756@",
+        "1 MARR\n2 DATE 6 OCT 1783\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_C@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_ANTOINE_RONDEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809466@",
+        "1 WIFE @I_LAA_MARIE_THERESE_RONDEAU_1749@",
+        "1 MARR\n2 DATE 10 NOV 1766\n2 PLAC Lanoraie, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_A@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_FRANCOIS_GIROUX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809459@",
+        "1 WIFE @I_LAA_MARIE_LOUISE_GIROUX_1753@",
+        "1 MARR\n2 DATE 27 JUL 1772\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_FR@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_VITAL_CARDINAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350154896245@",
+        "1 WIFE @I_LAA_SUZANNA_CARDINAL_1765@",
+        "1 MARR\n2 DATE 2 MAY 1785\n2 PLAC Vincennes, Knox County, Indiana, USA\n2 SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_V@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_ALEXIS_TELLIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809460@",
+        "1 WIFE @I_LAA_MADELEINE_TELLIER_1752@",
+        "1 MARR\n2 DATE 30 JAN 1775\n2 PLAC Saint-Cuthbert, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_AL@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_ALEXIS_OUELLET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352090809460@",
+        "1 WIFE @I_LAA_MARIE_LOUISE_OUELLET_1769@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_O@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_GLADU_MARANDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DOMINIQUE_MARANDA_1717@",
+        "1 WIFE @I40538615499@",
+        "1 MARR\n2 DATE 27 NOV 1775\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_GLADU_BOUCHER_D@",
+        "1 SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -17441,6 +17843,16 @@
       ]
     },
     {
+      "id": "S_LAA_GLADU_BOUCHER_A",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Antoine Boucher, Lanoraie marriage 10 November 1766, Berthier burial 9 May 1825",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1110083"
+      ]
+    },
+    {
       "id": "S_LAA_TRAHAN_BENOIT_CENSUS_1693",
       "kind": "SOUR",
       "before": null,
@@ -17557,6 +17969,26 @@
       "drop": [],
       "add": [
         "1 TITL Marie-Catherine Gladu: 1775 remarriage and 1792 death chronology, NosOrigines compilation",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_P",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Jean-Baptiste Boucher and Marie-Catherine Gladu, marriage contract 29 November 1737 and child list",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Jean-Baptiste&pid=84497"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Catherine Gladu remarriage to Dominique Maranda, 27 November 1775, Berthier",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
       ]
     },
@@ -23289,6 +23721,96 @@
       ]
     },
     {
+      "id": "S_LAA_GLADU_BOUCHER_F",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGène family 4999, dated parish burial and contract references",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_C",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Charles Boucher Barbel, death 25 February 1826 and two marriages",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=8894"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_CR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Charles Boucher and Marie-Josephe Rocheleau, marriage 14 May 1781",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=8893&pid=8894"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_FR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: François Boucher and Marie-Louise Giroux, cited PRDH and Sainte-Élisabeth death/burial",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=106048"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_V",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Vital Boucher and Marie-Joseph-Suzanna Cardinal, parish baptism and Vincennes marriage",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Vital&pid=349785"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_AL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Alexis Boucher and Madeleine Tellier, cited Berthier and Saint-Cuthbert registers",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Tellier_Madeleine&pid=349790"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_O",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Alexis Boucher and Marie-Louise Ouellet, 1813 donation, not married",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2211607&pid=349789"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Marie Boucher and Pierre-Ignace Coulombe, parish marriage and burial",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=997436"
+      ]
+    },
+    {
+      "id": "S_LAA_GLADU_BOUCHER_J",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines: Jean-Baptiste Boucher II and Ursule Coulombe, baptism 14 October 1738 and parish burials",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1011851"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -24566,6 +25088,110 @@
       "retire": true
     },
     {
+      "id": "I350154896240",
+      "kind": "INDI",
+      "before": "efea2b41a6143a87e5c93c9d33d397f5216c1476eb07b6fba0ad9fe365abad6c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896241",
+      "kind": "INDI",
+      "before": "ebf6c7d416919491792d7c2b36bf192147b2ab8cc93ae6e55cff68265ec23a51",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896251",
+      "kind": "INDI",
+      "before": "0bbd798ba7d255a9397026802322e015e482cb0f46f357b299150b2b6f11a070",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896253",
+      "kind": "INDI",
+      "before": "0426cc87779f55c40d625254e46dc4de6dabb825ae2138239710357c27a38023",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896247",
+      "kind": "INDI",
+      "before": "100843674bdcdb08e88ca196522373cc783e1a199e645a0ede6e2ab39a8e708f",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352090809463",
+      "kind": "INDI",
+      "before": "5e1df0c8acd3b0a9f77653e97694cc169f2de515bfaaab77f4ef6f4c4769d5a3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896242",
+      "kind": "INDI",
+      "before": "9344a4d132c8bd95b0dcf38e7ab58ad872f67a9ae91b6537eb5c7d2248010d37",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350154896254",
+      "kind": "INDI",
+      "before": "cba293e8df26bc38006b7ae30d71bf42dcc65f941b7dcf0606d356b97e507b9d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1973",
+      "kind": "FAM",
+      "before": "b5835f3c0d3f84381fc25995f581ef5f7a8f674974c61ccd961ac96a430bc2dd",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F191",
+      "kind": "FAM",
+      "before": "c48ed75b92257c37c4047465a02e0df39fb968afb113d00720b514ff550b2a5e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350024926413",
+      "kind": "INDI",
+      "before": "ff6acec501910f719ba4e2a05498d54e1b4e9922fc11ffdd0996cec5749a8cf7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2780",
+      "kind": "FAM",
+      "before": "93d30d8070f62b617626965396c884708f6f1b2432216e8f5c0b99a0e17f1ac3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352090809470",
+      "kind": "INDI",
+      "before": "8eac3189fa086a52f1d208fea6bc8e252be78cb55b118e65e45555278c4b58bf",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -24758,6 +25384,38 @@
     [
       "I352507428082",
       "I352503897777"
+    ],
+    [
+      "I350154896240",
+      "I40538615120"
+    ],
+    [
+      "I350154896241",
+      "I40538615499"
+    ],
+    [
+      "I350154896251",
+      "I352090809469"
+    ],
+    [
+      "I350154896253",
+      "I352090809466"
+    ],
+    [
+      "I350154896247",
+      "I352090809459"
+    ],
+    [
+      "I352090809463",
+      "I350154896245"
+    ],
+    [
+      "I350154896242",
+      "I352090809460"
+    ],
+    [
+      "I350154896254",
+      "I350024925067"
     ]
   ],
   "aliasHistoricalYears": [

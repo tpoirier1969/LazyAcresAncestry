@@ -862,20 +862,6 @@
       ]
     },
     {
-      "id": "I350154896253",
-      "drop": [
-        "BIRT",
-        "DEAT",
-        "BURI"
-      ],
-      "take": [
-        "BIRT",
-        "DEAT",
-        "BURI",
-        "SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@"
-      ]
-    },
-    {
       "id": "I352090809466",
       "drop": [
         "BIRT",
@@ -886,7 +872,9 @@
         "BIRT",
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@"
+        "SOUR @S_LAA_BERTHIER_BOUCHER_BURIAL_1825@",
+        "SOUR @S_LAA_GLADU_BOUCHER_A@",
+        "FAMS @F_LAA_GLADU_ANTOINE_RONDEAU@"
       ]
     },
     {
@@ -1021,18 +1009,10 @@
       "take": [
         "DEAT",
         "SOUR @S_LAA_GLADU_BERTHIER_DEATH_1792@",
-        "SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@"
-      ]
-    },
-    {
-      "id": "I350154896241",
-      "drop": [
-        "DEAT"
-      ],
-      "take": [
-        "DEAT",
-        "SOUR @S_LAA_GLADU_BERTHIER_DEATH_1792@",
-        "SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@"
+        "SOUR @S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT@",
+        "SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "FAMS @F_LAA_GLADU_GLADU_MARANDA@",
+        "SOUR @S_LAA_GLADU_BOUCHER_D@"
       ]
     },
     {
@@ -9475,6 +9455,198 @@
       "take": [
         "SOUR @S_LAA_JOSEPH_VICTOR_1950_SERVICE@"
       ]
+    },
+    {
+      "id": "I40538615120",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "SOUR @S_LAA_GLADU_BOUCHER_F@",
+        "BURI"
+      ],
+      "drop": [
+        "FAMS @F2780@",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I352090809469",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_C@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "FAMS @F_LAA_GLADU_CHARLES_ROCHELEAU@",
+        "SOUR @S_LAA_GLADU_BOUCHER_CR@",
+        "FAMS @F_LAA_GLADU_CHARLES_MASSE@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I352090809459",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_FR@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "FAMS @F_LAA_GLADU_FRANCOIS_GIROUX@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350154896245",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_V@",
+        "FAMC @F2372@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "FAMS @F_LAA_GLADU_VITAL_CARDINAL@"
+      ],
+      "drop": [
+        "FAMC @F1973@",
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352090809460",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_AL@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "FAMS @F_LAA_GLADU_ALEXIS_TELLIER@",
+        "FAMS @F_LAA_GLADU_ALEXIS_OUELLET@",
+        "SOUR @S_LAA_GLADU_BOUCHER_O@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350024925067",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_M@",
+        "FAMC @F2372@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "drop": [
+        "FAMC @F1973@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350024925065",
+      "drop": [
+        "FAMS @F191@"
+      ],
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_M@"
+      ]
+    },
+    {
+      "id": "I350154896243",
+      "drop": [
+        "FAMC @F1973@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "FAMC @F2372@",
+        "SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "FAMS @F_LAA_GLADU_JB_URSULE@"
+      ]
+    },
+    {
+      "id": "I350154896248",
+      "drop": [
+        "FAMC @F1973@"
+      ],
+      "take": [
+        "FAMC @F2372@"
+      ]
+    },
+    {
+      "id": "I350025057705",
+      "drop": [
+        "DEAT",
+        "BURI"
+      ],
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_GLADU_BOUCHER_J@",
+        "FAMS @F_LAA_GLADU_JB_URSULE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_ROCHELEAU_1761",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_CR@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_MASSE_1756",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_THERESE_RONDEAU_1749",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_A@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_GIROUX_1753",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_SUZANNA_CARDINAL_1765",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_V@"
+      ]
+    },
+    {
+      "id": "I_LAA_MADELEINE_TELLIER_1752",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_AL@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_OUELLET_1769",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_O@"
+      ]
+    },
+    {
+      "id": "I_LAA_DOMINIQUE_MARANDA_1717",
+      "take": [
+        "SOUR @S_LAA_GLADU_BOUCHER_D@"
+      ]
     }
   ],
   "families": [
@@ -12457,6 +12629,52 @@
     },
     {
       "id": "F_LAA_PIERRE_BOUCARD_BOURASSA"
+    },
+    {
+      "id": "F2446",
+      "drop": [
+        "CHIL @I350154896240@"
+      ]
+    },
+    {
+      "id": "F2372",
+      "drop": [
+        "CHIL",
+        "MARR"
+      ],
+      "take": [
+        "CHIL",
+        "MARR",
+        "SOUR @S_LAA_GLADU_BOUCHER_P@",
+        "SOUR @S_LAA_GLADU_BOUCHER_F@"
+      ]
+    },
+    {
+      "id": "F_LAA_GLADU_JB_URSULE"
+    },
+    {
+      "id": "F_LAA_GLADU_CHARLES_ROCHELEAU"
+    },
+    {
+      "id": "F_LAA_GLADU_CHARLES_MASSE"
+    },
+    {
+      "id": "F_LAA_GLADU_ANTOINE_RONDEAU"
+    },
+    {
+      "id": "F_LAA_GLADU_FRANCOIS_GIROUX"
+    },
+    {
+      "id": "F_LAA_GLADU_VITAL_CARDINAL"
+    },
+    {
+      "id": "F_LAA_GLADU_ALEXIS_TELLIER"
+    },
+    {
+      "id": "F_LAA_GLADU_ALEXIS_OUELLET"
+    },
+    {
+      "id": "F_LAA_GLADU_GLADU_MARANDA"
     }
   ],
   "retire": [
@@ -12595,7 +12813,20 @@
     "I352507428082",
     "I352467408932",
     "F639",
-    "I350187505620"
+    "I350187505620",
+    "I350154896240",
+    "I350154896241",
+    "I350154896251",
+    "I350154896253",
+    "I350154896247",
+    "I352090809463",
+    "I350154896242",
+    "I350154896254",
+    "F1973",
+    "F191",
+    "I350024926413",
+    "F2780",
+    "I352090809470"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -12625,7 +12856,15 @@
     "I352459959604",
     "I352133975510",
     "I40571690184",
-    "I352507428082"
+    "I352507428082",
+    "I350154896240",
+    "I350154896241",
+    "I350154896251",
+    "I350154896253",
+    "I350154896247",
+    "I352090809463",
+    "I350154896242",
+    "I350154896254"
   ],
   "retainAliasRecords": [
     {
@@ -12915,16 +13154,6 @@
     },
     {
       "id": "I40538615499",
-      "sourceId": "S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT",
-      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
-    },
-    {
-      "id": "I350154896241",
-      "sourceId": "S_LAA_GLADU_BERTHIER_DEATH_1792",
-      "url": "https://www.genealogiequebec.com/en/genealogy/gladu/marie-catherine"
-    },
-    {
-      "id": "I350154896241",
       "sourceId": "S_LAA_GLADU_REMARRIAGE_DEATH_ABSTRACT",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
     },
@@ -20557,6 +20786,121 @@
       "id": "I352464367000",
       "sourceId": "S_LAA_JOSEPH_VICTOR_1950_SERVICE",
       "url": "https://nara-1950-census.s3.us-east-2.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-126404/43290879-Michigan-126404-0025.jpg"
+    },
+    {
+      "id": "I40538615120",
+      "sourceId": "S_LAA_GLADU_BOUCHER_P",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Jean-Baptiste&pid=84497"
+    },
+    {
+      "id": "I40538615499",
+      "sourceId": "S_LAA_GLADU_BOUCHER_P",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Jean-Baptiste&pid=84497"
+    },
+    {
+      "id": "I352090809469",
+      "sourceId": "S_LAA_GLADU_BOUCHER_C",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=8894"
+    },
+    {
+      "id": "I352090809466",
+      "sourceId": "S_LAA_GLADU_BOUCHER_A",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1110083"
+    },
+    {
+      "id": "I352090809459",
+      "sourceId": "S_LAA_GLADU_BOUCHER_FR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=106048"
+    },
+    {
+      "id": "I350154896245",
+      "sourceId": "S_LAA_GLADU_BOUCHER_V",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Vital&pid=349785"
+    },
+    {
+      "id": "I352090809460",
+      "sourceId": "S_LAA_GLADU_BOUCHER_AL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Tellier_Madeleine&pid=349790"
+    },
+    {
+      "id": "I350024925067",
+      "sourceId": "S_LAA_GLADU_BOUCHER_M",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=997436"
+    },
+    {
+      "id": "I350024925065",
+      "sourceId": "S_LAA_GLADU_BOUCHER_M",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=997436"
+    },
+    {
+      "id": "I40538615120",
+      "sourceId": "S_LAA_GLADU_BOUCHER_F",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+    },
+    {
+      "id": "I350154896243",
+      "sourceId": "S_LAA_GLADU_BOUCHER_J",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1011851"
+    },
+    {
+      "id": "I350025057705",
+      "sourceId": "S_LAA_GLADU_BOUCHER_J",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1011851"
+    },
+    {
+      "id": "I_LAA_MARIE_JOSEPHE_ROCHELEAU_1761",
+      "sourceId": "S_LAA_GLADU_BOUCHER_CR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=8893&pid=8894"
+    },
+    {
+      "id": "I352090809469",
+      "sourceId": "S_LAA_GLADU_BOUCHER_CR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=8893&pid=8894"
+    },
+    {
+      "id": "I_LAA_MARIE_ANNE_MASSE_1756",
+      "sourceId": "S_LAA_GLADU_BOUCHER_C",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=8894"
+    },
+    {
+      "id": "I_LAA_MARIE_THERESE_RONDEAU_1749",
+      "sourceId": "S_LAA_GLADU_BOUCHER_A",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1110083"
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_GIROUX_1753",
+      "sourceId": "S_LAA_GLADU_BOUCHER_FR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=106048"
+    },
+    {
+      "id": "I_LAA_SUZANNA_CARDINAL_1765",
+      "sourceId": "S_LAA_GLADU_BOUCHER_V",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Vital&pid=349785"
+    },
+    {
+      "id": "I_LAA_MADELEINE_TELLIER_1752",
+      "sourceId": "S_LAA_GLADU_BOUCHER_AL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Tellier_Madeleine&pid=349790"
+    },
+    {
+      "id": "I_LAA_MARIE_LOUISE_OUELLET_1769",
+      "sourceId": "S_LAA_GLADU_BOUCHER_O",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2211607&pid=349789"
+    },
+    {
+      "id": "I352090809460",
+      "sourceId": "S_LAA_GLADU_BOUCHER_O",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=2211607&pid=349789"
+    },
+    {
+      "id": "I_LAA_DOMINIQUE_MARANDA_1717",
+      "sourceId": "S_LAA_GLADU_BOUCHER_D",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
+    },
+    {
+      "id": "I40538615499",
+      "sourceId": "S_LAA_GLADU_BOUCHER_D",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=84500&pid=84498"
     }
   ],
   "historicalAliasEvidence": [

@@ -9194,6 +9194,136 @@
       "id": "I_LAA_JACQUES_LEBLANC_CATHERINE_BENONI",
       "drop": [],
       "take": []
+    },
+    {
+      "id": "I352256223205",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_PERHO_F711_A@",
+        "SOUR @S_LAA_PERHO_F711_B@",
+        "SOUR @S_LAA_PERHO_F711_D@"
+      ]
+    },
+    {
+      "id": "I352043912660",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_A@",
+        "SOUR @S_LAA_PERHO_F711_B@",
+        "SOUR @S_LAA_PERHO_F711_D@"
+      ]
+    },
+    {
+      "id": "I352256231256",
+      "drop": [
+        "FAMS @F638@",
+        "FAMS @F639@"
+      ],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_A@"
+      ]
+    },
+    {
+      "id": "I352256222312",
+      "drop": [],
+      "take": [
+        "FAMS @F638@",
+        "SOUR @S_LAA_PERHO_F711_D@",
+        "SOUR @S_LAA_PERHO_F711_E@",
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I352467408776",
+      "drop": [],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I352256222315",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_PERHO_F711_B@",
+        "SOUR @S_LAA_PERHO_F711_C@"
+      ]
+    },
+    {
+      "id": "I352256222311",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_PERHO_F711_B@",
+        "SOUR @S_LAA_PERHO_F711_D@"
+      ]
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_ANNA_SOFIA",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_MAJA_LISA",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_KAISA",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_GRETA",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I352467408670",
+      "drop": [],
+      "take": [
+        "FAMC @F_LAA_ERIK_KUUSJARVI_ANDERS_MARIA@",
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANDERS_ERIKSSON_KUUSJARVI_1811",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIA_MATTSDOTTER_KUUSJARVI_1811",
+      "drop": [],
+      "take": [
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
     }
   ],
   "families": [
@@ -12111,6 +12241,35 @@
       "id": "F_LAA_JB_LABBE_MARIE_JOSEPHE_LEBLANC",
       "drop": [],
       "take": []
+    },
+    {
+      "id": "F711",
+      "drop": [
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_PERHO_F711_A@",
+        "SOUR @S_LAA_PERHO_F711_B@",
+        "SOUR @S_LAA_PERHO_F711_D@"
+      ]
+    },
+    {
+      "id": "F638",
+      "drop": [
+        "WIFE @I352256231256@"
+      ],
+      "take": [
+        "WIFE @I352256222312@",
+        "MARR",
+        "SOUR @S_LAA_PERHO_F711_F@",
+        "SOUR @S_LAA_PERHO_F711_G@"
+      ]
+    },
+    {
+      "id": "F_LAA_ERIK_KUUSJARVI_ANDERS_MARIA",
+      "drop": [],
+      "take": []
     }
   ],
   "retire": [
@@ -12246,7 +12405,9 @@
     "F1619",
     "I40571690184",
     "I352503897779",
-    "I352507428082"
+    "I352507428082",
+    "I352467408932",
+    "F639"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -19908,6 +20069,161 @@
       "id": "I_LAA_JACQUES_LEBLANC_CATHERINE_BENONI",
       "sourceId": "S_LAA_LANDRY_F21_BRAINTREE_1757",
       "url": "https://www.mwlandry.ca/acadiens_en_exil_13colonies.htm"
+    },
+    {
+      "id": "I352256223205",
+      "sourceId": "S_LAA_PERHO_F711_A",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1842-1849_uk530/58.htm"
+    },
+    {
+      "id": "I352256223205",
+      "sourceId": "S_LAA_PERHO_F711_B",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/172.htm"
+    },
+    {
+      "id": "I352256223205",
+      "sourceId": "S_LAA_PERHO_F711_D",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/441.htm"
+    },
+    {
+      "id": "I352043912660",
+      "sourceId": "S_LAA_PERHO_F711_A",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1842-1849_uk530/58.htm"
+    },
+    {
+      "id": "I352043912660",
+      "sourceId": "S_LAA_PERHO_F711_B",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/172.htm"
+    },
+    {
+      "id": "I352043912660",
+      "sourceId": "S_LAA_PERHO_F711_D",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/441.htm"
+    },
+    {
+      "id": "I352256231256",
+      "sourceId": "S_LAA_PERHO_F711_A",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1842-1849_uk530/58.htm"
+    },
+    {
+      "id": "I352256222312",
+      "sourceId": "S_LAA_PERHO_F711_D",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/441.htm"
+    },
+    {
+      "id": "I352256222312",
+      "sourceId": "S_LAA_PERHO_F711_E",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/442.htm"
+    },
+    {
+      "id": "I352256222312",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I352256222312",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I352467408776",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I352467408776",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I352256222315",
+      "sourceId": "S_LAA_PERHO_F711_B",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/172.htm"
+    },
+    {
+      "id": "I352256222315",
+      "sourceId": "S_LAA_PERHO_F711_C",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/173.htm"
+    },
+    {
+      "id": "I352256222311",
+      "sourceId": "S_LAA_PERHO_F711_B",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1850-1857_uk530/172.htm"
+    },
+    {
+      "id": "I352256222311",
+      "sourceId": "S_LAA_PERHO_F711_D",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/441.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_ANNA_SOFIA",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_ANNA_SOFIA",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_MAJA_LISA",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_MAJA_LISA",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_KAISA",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_KAISA",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_GRETA",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_KUUSJARVI_GRETA",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I352467408670",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I352467408670",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I_LAA_ANDERS_ERIKSSON_KUUSJARVI_1811",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_ANDERS_ERIKSSON_KUUSJARVI_1811",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
+    },
+    {
+      "id": "I_LAA_MARIA_MATTSDOTTER_KUUSJARVI_1811",
+      "sourceId": "S_LAA_PERHO_F711_F",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/251.htm"
+    },
+    {
+      "id": "I_LAA_MARIA_MATTSDOTTER_KUUSJARVI_1811",
+      "sourceId": "S_LAA_PERHO_F711_G",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1857-1867_uk530/252.htm"
     }
   ],
   "historicalAliasEvidence": [

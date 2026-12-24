@@ -1409,7 +1409,8 @@
       "id": "I350186050612",
       "take": [
         "DEAT",
-        "SOUR @S_LAA_NSA_POIRIER_BRUN_1726@"
+        "SOUR @S_LAA_NSA_POIRIER_BRUN_1726@",
+        "SOUR @S_LAA_POIRIER_BRUN_MARR_1726@"
       ],
       "drop": [
         "DEAT"
@@ -11100,7 +11101,16 @@
       "id": "I_LAA_MARION_DOROTHY_MOROWJUSK_1910"
     },
     {
-      "id": "I_LAA_RAYMOND_E_DYSARZ_1926"
+      "id": "I_LAA_RAYMOND_E_DYSARZ_1926",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_WAYNE_S_DYSARZ_1950"
@@ -11199,6 +11209,82 @@
     },
     {
       "id": "I_LAA_AUGUST_BALACHOWSKI_1893"
+    },
+    {
+      "id": "I40538616511",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615163",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_BRUN_BAPT_1704@",
+        "SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I350186050565",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "FAMS",
+        "SOUR @S_LAA_GREGOIRE_POIRIER_PRDH@",
+        "SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "SOUR @S_LAA_POIRIER_BRUN_BONA@",
+        "SOUR @S_LAA_POIRIER_BRUN_MARR_1726@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I40538616499",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "SOUR @S_LAA_POIRIER_BRUN_BONA@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_GUENETTE_1732"
+    },
+    {
+      "id": "I_LAA_MARIE_GENEVIEVE_POIRIER_1761"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_POIRIER_1763_GREGOIRE"
+    },
+    {
+      "id": "I_LAA_FRANCOIS_POIRIER_1765_GREGOIRE"
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_POIRIER_1767_GREGOIRE"
+    },
+    {
+      "id": "I_LAA_PIERRE_POIRIER_1768_GREGOIRE"
+    },
+    {
+      "id": "I_LAA_APOLLONIE_POIRIER_1771"
     }
   ],
   "families": [
@@ -11751,9 +11837,15 @@
     },
     {
       "id": "F626",
-      "take": [],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ],
       "drop": [
-        "CHIL @I350186050601@"
+        "CHIL @I350186050601@",
+        "MARR",
+        "CHIL @I350186050586@"
       ]
     },
     {
@@ -11761,7 +11853,9 @@
       "take": [
         "CHIL @I350186050601@"
       ],
-      "drop": []
+      "drop": [
+        "CHIL @I350186050625@"
+      ]
     },
     {
       "id": "F_LAA_HACHE_RASSICOT_1729"
@@ -14625,6 +14719,16 @@
     },
     {
       "id": "F_LAA_MICHAEL_BALACHOWSKI_ANNA_DYSARZ"
+    },
+    {
+      "id": "F621",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@"
+      ]
+    },
+    {
+      "id": "F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE"
     }
   ],
   "retire": [
@@ -14799,7 +14903,9 @@
     "I350025057886",
     "I350025057884",
     "I350025057883",
-    "I350025057887"
+    "I350025057887",
+    "I350186050625",
+    "I350186050586"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -24773,6 +24879,111 @@
       "id": "I_LAA_AUGUST_BALACHOWSKI_1893",
       "sourceId": "S_LAA_BALACHOWSKI_DYSARZ_FAMILY",
       "url": "https://robertyagley.com/Project-Brz-Dys/wc05/wc05_137.htm"
+    },
+    {
+      "id": "I40538616511",
+      "sourceId": "S_LAA_POIRIER_BRUN_MARR_1726",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1125&Language=French"
+    },
+    {
+      "id": "I40538616511",
+      "sourceId": "S_LAA_POIRIER_BRUN_RECONSTRUCTION",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Brun_Marie-Josephe&pid=187477"
+    },
+    {
+      "id": "I40538615163",
+      "sourceId": "S_LAA_BRUN_BAPT_1704",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=72"
+    },
+    {
+      "id": "I40538615163",
+      "sourceId": "S_LAA_POIRIER_BRUN_MARR_1726",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1125&Language=French"
+    },
+    {
+      "id": "I40538615163",
+      "sourceId": "S_LAA_POIRIER_BRUN_RECONSTRUCTION",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Brun_Marie-Josephe&pid=187477"
+    },
+    {
+      "id": "I350186050612",
+      "sourceId": "S_LAA_POIRIER_BRUN_MARR_1726",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1125&Language=French"
+    },
+    {
+      "id": "I350186050565",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_PRDH",
+      "url": "https://www.genealogiequebec.com/fr/noms-familles/poirier"
+    },
+    {
+      "id": "I350186050565",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I350186050565",
+      "sourceId": "S_LAA_POIRIER_BRUN_BONA",
+      "url": "https://gw.geneanet.org/ecnarfal?lang=fr&n=poirier&oc=2&p=michel"
+    },
+    {
+      "id": "I350186050565",
+      "sourceId": "S_LAA_POIRIER_BRUN_MARR_1726",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1125&Language=French"
+    },
+    {
+      "id": "I40538616499",
+      "sourceId": "S_LAA_POIRIER_TOUSIGNANT_BMS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marie-Josephte&pid=318339"
+    },
+    {
+      "id": "I40538616499",
+      "sourceId": "S_LAA_POIRIER_BRUN_BONA",
+      "url": "https://gw.geneanet.org/ecnarfal?lang=fr&n=poirier&oc=2&p=michel"
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_GUENETTE_1732",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_GUENETTE_1732",
+      "sourceId": "S_LAA_GUENETTE_GENEVIEVE_BMS",
+      "url": "https://gw.geneanet.org/gencaretal?lang=en&n=guenet&p=genevieve"
+    },
+    {
+      "id": "I_LAA_MARIE_GENEVIEVE_POIRIER_1761",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_MARGUERITE_POIRIER_1763_GREGOIRE",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_FRANCOIS_POIRIER_1765_GREGOIRE",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_POIRIER_1767_GREGOIRE",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_PIERRE_POIRIER_1768_GREGOIRE",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_APOLLONIE_POIRIER_1771",
+      "sourceId": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+    },
+    {
+      "id": "I_LAA_RAYMOND_E_DYSARZ_1926",
+      "sourceId": "S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE",
+      "url": "https://archives.starbulletin.com/2004/01/31/news/obits.html"
     }
   ],
   "historicalAliasEvidence": [

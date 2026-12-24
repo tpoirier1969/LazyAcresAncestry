@@ -2286,7 +2286,8 @@
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 23 JUL 1726",
-        "1 SOUR @S_LAA_NSA_POIRIER_BRUN_1726@"
+        "1 SOUR @S_LAA_NSA_POIRIER_BRUN_1726@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@"
       ]
     },
     {
@@ -15201,13 +15202,14 @@
         "1 SEX M",
         "1 FAMC @F_LAA_EDWARD_DYSARZ_MARION_MOROWJUSK@",
         "1 FAMS @F_LAA_RAYMOND_DYSARZ_CHILDREN@",
-        "1 BIRT\n2 DATE 9 OCT 1926\n2 SOUR @S_LAA_DYSARZ_RAYMOND_CEM@",
-        "1 DEAT\n2 DATE 16 JAN 2004\n2 SOUR @S_LAA_DYSARZ_RAYMOND_CEM@",
         "1 BURI\n2 PLAC Hawaii State Veterans Cemetery, Kaneohe, Hawaii, USA\n2 SOUR @S_LAA_DYSARZ_RAYMOND_CEM@",
         "1 SOUR @S_LAA_DYSARZ_RAYMOND_OBIT@",
         "1 SOUR @S_LAA_DYSARZ_RAYMOND_OBIT2@",
         "1 SOUR @S_LAA_DYSARZ_RAYMOND_CEM@",
-        "1 SOUR @S_LAA_DYSARZ_RAYMOND_ARMY@"
+        "1 SOUR @S_LAA_DYSARZ_RAYMOND_ARMY@",
+        "1 BIRT\n2 DATE 9 OCT 1926\n2 PLAC Detroit, Wayne, Michigan, USA\n2 SOUR @S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE@",
+        "1 DEAT\n2 DATE 16 JAN 2004\n2 PLAC St. Francis-West Hospice, Hawaii, USA\n2 SOUR @S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE@",
+        "1 SOUR @S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE@"
       ]
     },
     {
@@ -15561,6 +15563,170 @@
         "1 SOUR @S_LAA_WYSIN_WINTER_CHURCH_EXTRACTIONS@",
         "1 SOUR @S_LAA_BALACHOWSKI_DYSARZ_FAMILY@",
         "1 SOUR @S_LAA_AUGUST_BALACHOWSKI_1893_EXTRACTION@"
+      ]
+    },
+    {
+      "id": "I40538616511",
+      "kind": "INDI",
+      "before": "88388415e0d0977ffffb2fbdaf403d167e7356c610a2f81718d3db4f5321235a",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 1752\n2 SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ]
+    },
+    {
+      "id": "I40538615163",
+      "kind": "INDI",
+      "before": "3c9aa0ea421692775710441c60f83d95af593145974388fb6e79c526367e201c",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 29 DEC 1704\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BRUN_BAPT_1704@",
+        "1 BAPM\n2 DATE 30 DEC 1704\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_BRUN_BAPT_1704@",
+        "1 BURI\n2 DATE 4 NOV 1757\n2 PLAC Quebec, New France\n2 SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@",
+        "1 SOUR @S_LAA_BRUN_BAPT_1704@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ]
+    },
+    {
+      "id": "I350186050565",
+      "kind": "INDI",
+      "before": "92745a5d9d63d5c77510071b07118c93a2ea2f539ed27cb2841712b0a8f0ed46",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1732\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_GREGOIRE_POIRIER_PRDH@",
+        "1 DEAT\n2 DATE 29 JUL 1796\n2 PLAC Saint-Charles, Bellechasse, Quebec\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 BURI\n2 DATE 30 JUL 1796\n2 PLAC Saint-Charles, Bellechasse, Quebec\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 FAMS @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_PRDH@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_BONA@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@"
+      ]
+    },
+    {
+      "id": "I40538616499",
+      "kind": "INDI",
+      "before": "b32a63cc79a0d907f2ef279b4852f8716962b194b872ebf96d7c26c5dcfd485a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1738\n2 PLAC Ste-Anne, Beaubassin, Acadia\n2 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "1 DEAT\n2 DATE 15 AUG 1814\n2 PLAC Lotbiniere, Quebec, Canada\n2 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "1 BURI\n2 DATE 17 AUG 1814\n2 PLAC Lotbiniere, Quebec, Canada\n2 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "1 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_BONA@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_GUENETTE_1732",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Guenette/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 4 APR 1732\n2 PLAC Beaumont, Quebec, New France\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 17 FEB 1791\n2 PLAC Saint-Charles, Bellechasse, Quebec\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 BAPM\n2 DATE 6 APR 1732\n2 PLAC Beaumont, Quebec, New France\n2 SOUR @S_LAA_GUENETTE_GENEVIEVE_BMS@",
+        "1 BURI\n2 DATE 18 FEB 1791\n2 PLAC Saint-Charles, Bellechasse, Quebec\n2 SOUR @S_LAA_GUENETTE_GENEVIEVE_BMS@",
+        "1 SOUR @S_LAA_GUENETTE_GENEVIEVE_BMS@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_GENEVIEVE_POIRIER_1761",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Geneviève /Poirier/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 15 MAR 1761\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 9 JAN 1763\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARGUERITE_POIRIER_1763_GREGOIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Poirier/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 1763\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 19 AUG 1805\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCOIS_POIRIER_1765_GREGOIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Poirier/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 19 MAY 1765\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 30 MAR 1845\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEVIEVE_POIRIER_1767_GREGOIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 18 MAY 1767\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 27 MAY 1767\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_POIRIER_1768_GREGOIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Poirier/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 13 SEP 1768\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 20 APR 1770\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_APOLLONIE_POIRIER_1771",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Apollonie /Poirier/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE@",
+        "1 BIRT\n2 DATE 13 DEC 1771\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 DEAT\n2 DATE 18 MAR 1773\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
       ]
     },
     {
@@ -16463,15 +16629,23 @@
       "kind": "FAM",
       "before": "3c5344ee14a2b86ae49b0c7d9631c5ea0ba5a443755df627b49036fe502c3204",
       "drop": [
-        "1 CHIL @I350186050601@"
+        "1 CHIL @I350186050601@",
+        "1 CHIL @I350186050586@",
+        "1 MARR"
       ],
-      "add": []
+      "add": [
+        "1 MARR\n2 DATE 23 JUL 1726\n2 PLAC Annapolis Royal, Acadia\n2 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_MARR_1726@",
+        "1 SOUR @S_LAA_POIRIER_BRUN_RECONSTRUCTION@"
+      ]
     },
     {
       "id": "F627",
       "kind": "FAM",
       "before": "c28dcfff426ca06eea5d90c7dfa82db5171345317a389bb1f185f6bfe43cb312",
-      "drop": [],
+      "drop": [
+        "1 CHIL @I350186050625@"
+      ],
       "add": [
         "1 CHIL @I350186050601@"
       ]
@@ -20737,6 +20911,35 @@
       ]
     },
     {
+      "id": "F621",
+      "kind": "FAM",
+      "before": "a3b8b05483560c809de6a44cf390a2df4b7f95bab64d0f52b4d3ab707e7e26d5",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 30 JUN 1767\n2 PLAC Lotbiniere, Quebec, Canada\n2 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@",
+        "1 SOUR @S_LAA_POIRIER_TOUSIGNANT_BMS@"
+      ]
+    },
+    {
+      "id": "F_LAA_GREGOIRE_POIRIER_GENEVIEVE_GUENETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350186050565@",
+        "1 WIFE @I_LAA_GENEVIEVE_GUENETTE_1732@",
+        "1 CHIL @I_LAA_MARIE_GENEVIEVE_POIRIER_1761@",
+        "1 CHIL @I_LAA_MARGUERITE_POIRIER_1763_GREGOIRE@",
+        "1 CHIL @I_LAA_FRANCOIS_POIRIER_1765_GREGOIRE@",
+        "1 CHIL @I_LAA_GENEVIEVE_POIRIER_1767_GREGOIRE@",
+        "1 CHIL @I_LAA_PIERRE_POIRIER_1768_GREGOIRE@",
+        "1 CHIL @I_LAA_APOLLONIE_POIRIER_1771@",
+        "1 MARR\n2 DATE 8 JAN 1759\n2 PLAC Saint-Charles, Bellechasse, Quebec\n2 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_PRDH@",
+        "1 SOUR @S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -22139,6 +22342,16 @@
       "add": [
         "1 TITL Beaubassin marriage: Michel Poirier and Marie-Joseph Brun, 23 July 1726",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1125"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_BRUN_MARR_1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p244, actual St Jean-Baptiste Annapolis Royal 23 Jul1726 marriage; Michel Poirier age26, resident Beaubassin, widower of Francoise Arsenaut, parents Michel and Magdelaine Bourgeois; bride Marie Joseph Brun age21 daughter of late Abraham Brun and Anne Pellerin.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1125&Language=French"
       ]
     },
     {
@@ -29022,6 +29235,16 @@
       ]
     },
     {
+      "id": "S_LAA_RAYMOND_DYSARZ_BIRTH_DEATH_NOTICE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Honolulu Star-Bulletin 31 Jan2004, Raymond E. Dysarz born Detroit, died St. Francis-West Hospice, residence Waipahu; obituary also identifies retired CSM.",
+        "1 WWW https://archives.starbulletin.com/2004/01/31/news/obits.html"
+      ]
+    },
+    {
       "id": "S_LAA_DYSARZ_WAYNE_ARMY",
       "kind": "SOUR",
       "before": null,
@@ -29279,6 +29502,76 @@
       "add": [
         "1 TITL Wysin church-record extraction person card: August Balachowski, parents Michael Balachowski and Anna Dysarz. Dates from cited compilation, not original image.",
         "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_127.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_BRUN_RECONSTRUCTION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines source-cited family reconstruction; Stephen White death bound before1752; widow Marie Brun death3 Nov1757 burial4 Nov Quebec; distinguishes children of first and second unions.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Brun_Marie-Josephe&pid=187477"
+      ]
+    },
+    {
+      "id": "S_LAA_BRUN_BAPT_1704",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p25, St Jean-Baptiste Annapolis Royal; Marie Joseph Brun born29 Dec1704/bapt30 Dec, father Abraham Brun, mother Marie Pelerin (marriage lists Anne; existing relationship preserved).",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=72"
+      ]
+    },
+    {
+      "id": "S_LAA_GREGOIRE_POIRIER_PRDH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie Québec PRDH surname reference: Grégoire Poirier born ca1732 Ste-Anne Beaubassin, marriage Geneviève Guenet8 Jan1759 St-Charles Bellechasse, death29 Jul1796, seven children.",
+        "1 WWW https://www.genealogiequebec.com/fr/noms-familles/poirier"
+      ]
+    },
+    {
+      "id": "S_LAA_GREGOIRE_POIRIER_GUENETTE_REGISTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines family card cites marriage and burial registers; death29 July1796 burial30 July at St-Charles; age around70 implies ca1726–27, conflicting other estimates. Lists six named children; exact date and seventh child not inferred.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Gregoire&pid=1069249"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_BRUN_BONA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bona Arsenault Histoire et généalogie des Acadiens v3 p1033 cited by Roger Lafrance; Grégoire ca1735 and Marie-Josephe1738 among children of Michel and second wife Marie-Josephe Brun.",
+        "1 WWW https://gw.geneanet.org/ecnarfal?lang=fr&n=poirier&oc=2&p=michel"
+      ]
+    },
+    {
+      "id": "S_LAA_POIRIER_TOUSIGNANT_BMS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-cited Notre-Dame/Quebec marriage burial record family reconstruction: Marie Josephte born ca1738 Beaubassin, parents Michel Poirier and Marie Joseph Brun; married Joseph Tousignant 30 Jun1767 Lotbiniere; died15 Aug1814 buried17 Aug at Lotbinière.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Marie-Josephte&pid=318339"
+      ]
+    },
+    {
+      "id": "S_LAA_GUENETTE_GENEVIEVE_BMS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited parish/dictionary family card: Geneviève Guénet born4 Apr1732 bapt6 Apr Beaumont; died17 Feb1791 buried18 Feb St-Charles, husband Gregoire.",
+        "1 WWW https://gw.geneanet.org/gencaretal?lang=en&n=guenet&p=genevieve"
       ]
     },
     {
@@ -30847,6 +31140,22 @@
       "retire": true
     },
     {
+      "id": "I350186050625",
+      "kind": "INDI",
+      "before": "2f3003ae12034962b2e0cf16d7d2b90c8499a866fbef00d6f00540e28ddc6f53",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350186050586",
+      "kind": "INDI",
+      "before": "175973df658aebf5f9cac80d7ee2cb7fbcd4187e4f17aa2c76dbc9679967c941",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -31115,6 +31424,14 @@
     [
       "I40569435448",
       "I40538615303"
+    ],
+    [
+      "I350186050625",
+      "I350186050565"
+    ],
+    [
+      "I350186050586",
+      "I40538616499"
     ]
   ],
   "aliasHistoricalYears": [

@@ -3494,7 +3494,9 @@
         "SOUR @S_LAA_OZALAS_NARA_1920_42B@",
         "EVEN",
         "SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
-        "BAPM"
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_OZALAS_JOHN_CEMETERY@"
       ]
     },
     {
@@ -3502,7 +3504,9 @@
       "drop": [],
       "take": [
         "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
-        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
+        "BURI",
+        "SOUR @S_LAA_OZALAS_CAROLYN_CEMETERY@"
       ]
     },
     {
@@ -3546,7 +3550,10 @@
         "DEAT",
         "OCCU Business owner",
         "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
-        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
+        "BURI",
+        "SOUR @S_LAA_OZALAS_CHARLES_CEMETERY@",
+        "SOUR @S_LAA_OZALAS_CHARLES_LAFAYETTE_2022@"
       ]
     },
     {
@@ -3646,7 +3653,9 @@
         "DEAT",
         "BURI",
         "OCCU",
-        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
+        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@",
+        "NAME Pauline /Nako/",
+        "SOUR @S_LAA_NAKO_1950_ST_LOUIS@"
       ]
     },
     {
@@ -3662,7 +3671,8 @@
         "NAME",
         "OCCU",
         "EVEN",
-        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@"
+        "SOUR @S_LAA_NAKO_DANDY_1957_HISTORY@",
+        "SOUR @S_LAA_NAKO_1950_ST_LOUIS@"
       ]
     },
     {
@@ -8800,6 +8810,28 @@
       "id": "I_LAA_GEORGE_THOMAS_WARGO_1939",
       "drop": [],
       "take": []
+    },
+    {
+      "id": "I352496894403",
+      "drop": [],
+      "take": [
+        "NAME A. Frank /Halmi/",
+        "FAMS @F_LAA_A_FRANK_HALMI_MARY_ROSE_MANUEL@",
+        "BURI",
+        "SOUR @S_LAA_HALMI_FRANK_CEMETERY@",
+        "SOUR @S_LAA_HALMI_MARIE_CEMETERY@",
+        "SOUR @S_LAA_HALMI_FRANK_CHESTNUT_RIDGE_1978@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARY_ROSE_MANUEL_HALMI_1928",
+      "drop": [],
+      "take": []
+    },
+    {
+      "id": "I_LAA_MARIE_A_HALMI_1964",
+      "drop": [],
+      "take": []
     }
   ],
   "families": [
@@ -11621,6 +11653,11 @@
     },
     {
       "id": "F_LAA_GEORGE_WARGO_ANNETTE_HALMI",
+      "drop": [],
+      "take": []
+    },
+    {
+      "id": "F_LAA_A_FRANK_HALMI_MARY_ROSE_MANUEL",
       "drop": [],
       "take": []
     }
@@ -18925,6 +18962,71 @@
       "id": "I_LAA_ANNETTE_L_HALMI_WARGO",
       "sourceId": "S_LAA_WARGO_ANNETTE_PORTRAIT",
       "url": "https://cdn.tukioswebsites.com/a6b3fcb5-603a-407c-a496-eb459b624fa6/md"
+    },
+    {
+      "id": "I_LAA_CHARLES_SAMUELS_OZALAS_1939",
+      "sourceId": "S_LAA_OZALAS_CHARLES_CEMETERY",
+      "url": "https://peoplelegacy.com/charles_samuels_ozalas-313h0Q1"
+    },
+    {
+      "id": "I352506964132",
+      "sourceId": "S_LAA_OZALAS_JOHN_CEMETERY",
+      "url": "https://peoplelegacy.com/john_ozalas-2N776X"
+    },
+    {
+      "id": "I352478736438",
+      "sourceId": "S_LAA_OZALAS_CAROLYN_CEMETERY",
+      "url": "https://peoplelegacy.com/carolyn_halmi_ozalas-79086X"
+    },
+    {
+      "id": "I_LAA_CHARLES_SAMUELS_OZALAS_1939",
+      "sourceId": "S_LAA_OZALAS_CHARLES_LAFAYETTE_2022",
+      "url": "https://leopardlink.lafayette.edu/s/1699/images/gid2/editor_documents/classnotes_pdfs/fall2022-class_notes_full-2.pdf?cc=1&gid=2&pgid=61#page=6"
+    },
+    {
+      "id": "I352496894286",
+      "sourceId": "S_LAA_NAKO_1950_ST_LOUIS",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-178598/43290879-Michigan-178598-0014.jpg"
+    },
+    {
+      "id": "I352478736037",
+      "sourceId": "S_LAA_NAKO_1950_ST_LOUIS",
+      "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Michigan/43290879-Michigan-178598/43290879-Michigan-178598-0014.jpg"
+    },
+    {
+      "id": "I352496894403",
+      "sourceId": "S_LAA_HALMI_FRANK_CEMETERY",
+      "url": "https://peoplelegacy.com/a_frank_halmi-4Y5.491"
+    },
+    {
+      "id": "I352496894403",
+      "sourceId": "S_LAA_HALMI_MARIE_CEMETERY",
+      "url": "https://peoplelegacy.com/marie_a__halmi-2s0Y5M1"
+    },
+    {
+      "id": "I352496894403",
+      "sourceId": "S_LAA_HALMI_FRANK_CHESTNUT_RIDGE_1978",
+      "url": "https://www.stb.gov/wp-content/uploads/R-1/CHESTNUT%20RIDGE%20RY.%20CO_1978.pdf#page=6"
+    },
+    {
+      "id": "I_LAA_MARY_ROSE_MANUEL_HALMI_1928",
+      "sourceId": "S_LAA_HALMI_MARY_ROSE_CEMETERY",
+      "url": "https://peoplelegacy.com/mary_rose_manuel_halmi-2c6.491"
+    },
+    {
+      "id": "I_LAA_MARY_ROSE_MANUEL_HALMI_1928",
+      "sourceId": "S_LAA_HALMI_FRANK_CEMETERY",
+      "url": "https://peoplelegacy.com/a_frank_halmi-4Y5.491"
+    },
+    {
+      "id": "I_LAA_MARY_ROSE_MANUEL_HALMI_1928",
+      "sourceId": "S_LAA_HALMI_MARIE_CEMETERY",
+      "url": "https://peoplelegacy.com/marie_a__halmi-2s0Y5M1"
+    },
+    {
+      "id": "I_LAA_MARIE_A_HALMI_1964",
+      "sourceId": "S_LAA_HALMI_MARIE_CEMETERY",
+      "url": "https://peoplelegacy.com/marie_a__halmi-2s0Y5M1"
     }
   ],
   "historicalAliasEvidence": [

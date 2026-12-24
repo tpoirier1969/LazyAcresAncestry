@@ -1096,10 +1096,16 @@
       "kind": "INDI",
       "before": "48e008264656f88523e5aff576a13a745b9cc7001c59481832fd02751f83d524",
       "drop": [
-        "1 FAMC @F640@"
+        "1 FAMC @F640@",
+        "1 DEAT",
+        "1 BURI"
       ],
       "add": [
         "1 FAMC @F_LAA_VINCENT_CHAUMORET@",
+        "1 DEAT\n2 DATE BEF 30 JAN 1650\n2 PLAC France\n2 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "1 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHAUMORET_2007@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
@@ -13412,6 +13418,153 @@
       ]
     },
     {
+      "id": "I40538615222",
+      "kind": "INDI",
+      "before": "092ca184de47ad1e1514fb4519b805d2f5db515a718b366c7898a767e7d88dd4",
+      "drop": [
+        "1 DEAT",
+        "1 BURI"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 30 JAN 1650 AND 15 JAN 1662\n2 PLAC France\n2 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_CHEBRAT_DGFA_1650@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
+      ]
+    },
+    {
+      "id": "I40538615226",
+      "kind": "INDI",
+      "before": "5d0aa4cb9494a1219f33bef38f1c424a97fe15bf6fed9cd40dd5aeb6baf7477b",
+      "drop": [
+        "1 BIRT",
+        "1 BAPM",
+        "1 DEAT Y",
+        "1 BURI"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1627\n2 SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "1 BAPM\n2 DATE 5 FEB 1627\n2 PLAC La Chaussée, Vienne, France\n2 SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "1 DEAT\n2 DATE AFT 1678\n2 PLAC Acadia\n2 SOUR @S_LAA_JEANNE_CHEBRAT_1678_CENSUS@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "1 SOUR @S_LAA_JEANNE_CHEBRAT_1678_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615231",
+      "kind": "INDI",
+      "before": "da5047ff7bc436d4316dfacffdb4e4b749c2caccc7aa6b8c8bd626bda85f3204",
+      "drop": [
+        "1 SEX M",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SEX F",
+        "1 BIRT\n2 PLAC Bourg de Guesnes, Dercé parish, Vienne, France\n2 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 DEAT\n2 DATE 14 MAY 1682\n2 PLAC Poitiers, Vienne, France\n2 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 BURI\n2 DATE 15 MAY 1682\n2 PLAC Saint-Hilaire-de-la-Celle, Poitiers, Vienne, France\n2 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ]
+    },
+    {
+      "id": "I40538616201",
+      "kind": "INDI",
+      "before": "6c38c69dab48ea58b5b168cfc02ebbc05fd4b66e69e3fe39beea6cf5de728cd6",
+      "drop": [
+        "1 SEX F",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1629\n2 PLAC Quinçay, Vienne, France\n2 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 BAPM\n2 DATE 2 SEP 1629\n2 PLAC Saint-Antoine et Saint-Eusipe, Quinçay, Vienne, France\n2 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 DEAT\n2 DATE BEF 15 MAY 1682\n2 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_MARRIAGE_1657@",
+        "1 FAMC @F_LAA_MICHARDIERE_VERITE@",
+        "1 FAMS @F_LAA_RENE_MICHARDIERE_BRAULT_1657@"
+      ]
+    },
+    {
+      "id": "I40538615232",
+      "kind": "INDI",
+      "before": "00851ca39a1d1bbc7a5ca1e71512e28defe9601b511dea5a7b7fe00f38749da6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_CONTRACT_1650@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_1651@"
+      ]
+    },
+    {
+      "id": "I40538615893",
+      "kind": "INDI",
+      "before": "bb95b20176d9f81a40bc5654b78c15bb855b863e40972b9eefe661a848b9cffb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_CONTRACT_1650@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_1651@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_CHEBRAT_1651",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Chebrat/",
+        "1 SEX M",
+        "1 FAMC @F23@",
+        "1 BIRT\n2 DATE 12 APR 1651\n2 PLAC Poitiers, Vienne, France\n2 SOUR @S_LAA_PIERRE_CHEBRAT_1651@",
+        "1 BAPM\n2 DATE 12 APR 1651\n2 PLAC Saint-Porchaire, Poitiers, Vienne, France\n2 SOUR @S_LAA_PIERRE_CHEBRAT_1651@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_1651@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_MICHARDIERE_SENIOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Michardière/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_MICHARDIERE_VERITE@",
+        "1 DEAT\n2 DATE BEF 15 JAN 1662\n2 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@"
+      ]
+    },
+    {
+      "id": "I_LAA_BARTHELEMIE_DE_VERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barthélémie /de Vérité/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_MICHARDIERE_VERITE@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_BRAULT_1657",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Brault/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RENE_MICHARDIERE_BRAULT_1657@",
+        "1 DEAT\n2 DATE BEF 15 JAN 1662\n2 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_MARRIAGE_1657@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -17967,6 +18120,56 @@
       ]
     },
     {
+      "id": "F_LAA_MICHARDIERE_VERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_MICHARDIERE_SENIOR@",
+        "1 WIFE @I_LAA_BARTHELEMIE_DE_VERITE@",
+        "1 CHIL @I40538616201@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_MICHARDIERE_BRAULT_1657",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616201@",
+        "1 WIFE @I_LAA_JEANNE_BRAULT_1657@",
+        "1 MARR\n2 DATE 20 NOV 1657\n2 PLAC Sainte-Opportune, Poitiers, Vienne, France\n2 SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "1 SOUR @S_LAA_RENE_MICHARDIERE_MARRIAGE_1657@"
+      ]
+    },
+    {
+      "id": "F23",
+      "kind": "FAM",
+      "before": "46c07bc1a1ba84b886e1f832553f61864cc38f1b1ad3b8160b0d493e5a663e01",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_PIERRE_CHEBRAT_1651@",
+        "1 SOUR @S_LAA_PIERRE_CHEBRAT_1651@",
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ]
+    },
+    {
+      "id": "F409",
+      "kind": "FAM",
+      "before": "8c93cc129b98548f66fd69a93b7c71bd062d6f7f73e1b1477f1976a6974b1677",
+      "drop": [
+        "1 HUSB @I40538615231@",
+        "1 WIFE @I40538616201@"
+      ],
+      "add": [
+        "1 WIFE @I40538615231@",
+        "1 HUSB @I40538616201@",
+        "1 SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "1 SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -18027,15 +18230,6 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_TANGUAY_LACHENAIE_LECLERC_1783@"
-      ]
-    },
-    {
-      "id": "I40538615222",
-      "kind": "INDI",
-      "before": "092ca184de47ad1e1514fb4519b805d2f5db515a718b366c7898a767e7d88dd4",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
     },
     {
@@ -18628,6 +18822,36 @@
       "drop": [],
       "add": [
         "1 WWW https://digihakemisto.net/aineisto/1045695837"
+      ]
+    },
+    {
+      "id": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, DGFA p.338; cited notarial contracts Poyriet and Maxias, 30 Jan 1650 (Vienne 4 E 26 128), Porcheron and Maxias, 15 Jan 1662 (4 E 26 140)",
+        "1 WWW https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+      ]
+    },
+    {
+      "id": "S_LAA_CHEBRAT_GFAN_86222",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 86222, Chebrat and Chaumoret; published family reconstruction citing Cercle Généalogique Poitevin, DGFA and Massignon",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=086222"
+      ]
+    },
+    {
+      "id": "S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poitiers notarial contract no.11485, Hélie Maxias, 15 Jan 1662, transcribed by F. Hovaere; Philippe death and burial in Saint-Hilaire-de-la-Celle register 14–15 May 1682, as cited by Roselyne Germe Leblanc (original scans not inspected)",
+        "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=philippe"
       ]
     },
     {
@@ -25236,6 +25460,66 @@
       "add": [
         "1 TITL Same Alvitas act 14 groom details, surname search",
         "1 WWW https://eurite.lt/?F6=Alvito+RKB&title=Jie%C5%A1mantas"
+      ]
+    },
+    {
+      "id": "S_LAA_CHEBRAT_DGFA_1650",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL DGFA p.338, Antoine Chebrat, merchant miller living at La Chaussée in 1650, as cited by Roselyne Germe Leblanc",
+        "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=antoine"
+      ]
+    },
+    {
+      "id": "S_LAA_JEANNE_CHEBRAT_1678_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian 1678 enumeration, widow Gougeon, discussed in Roberta Estes, Jeanne Chebrat 2026; precise French identity and death unproven",
+        "1 WWW https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_MICHARDIERE_1629_1662",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cercle Généalogique Poitevin parish extraction Quinçay Saint-Antoine et Saint-Eusipe 2 Sep 1629; Berthonneau contract no.774 28 Oct 1657; Sainte-Opportune marriage 20 Nov 1657; Maxias contract no.11485 15 Jan 1662 (cited transcriptions)",
+        "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=michardiere&p=rene"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_MICHARDIERE_MARRIAGE_1657",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vienne archives Poitiers parish marriage register 1570–1663, date 20 Nov 1657, image locator page 14/70 (source cited, scan not inspected)",
+        "1 WWW https://archives-deux-sevres-vienne.fr/ark:/28387/vtac41591decd2b0221/daogrp/0/43"
+      ]
+    },
+    {
+      "id": "S_LAA_PIERRE_CHEBRAT_CONTRACT_1650",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL DGFA p.338, marriage contract 30 Jan 1650, Poitiers Poyriet and Maxias, Pierre Chebrat and Florence Lamoureux; original contract cited, scan not inspected",
+        "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=pierre"
+      ]
+    },
+    {
+      "id": "S_LAA_PIERRE_CHEBRAT_1651",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poitiers Saint-Porchaire parish baptism, 12 Apr 1651, Pierre Chebrac son of Pierre and Fleurence Lamoureux; original locator 4db5f11103bb89c836d7d9fd0013d67a, cited parish extraction (scan uninspected)",
+        "1 WWW https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&p=pierre"
       ]
     },
     {

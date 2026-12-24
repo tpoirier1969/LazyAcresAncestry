@@ -662,10 +662,17 @@
     {
       "id": "I40538615240",
       "drop": [
-        "FAMC @F640@"
+        "FAMC @F640@",
+        "DEAT",
+        "BURI"
       ],
       "take": [
-        "FAMC @F_LAA_VINCENT_CHAUMORET@"
+        "FAMC @F_LAA_VINCENT_CHAUMORET@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@"
       ]
     },
     {
@@ -10169,6 +10176,102 @@
         "SOUR @S_LAA_ALVITAS_ADELE_JIESMANTAS_1925@",
         "SOUR @S_LAA_ALVITAS_JIESMANTAS_GROOM_1925@"
       ]
+    },
+    {
+      "id": "I40538615222",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "SOUR @S_LAA_CHEBRAT_DGFA_1650@",
+        "SOUR @S_LAA_CHEBRAT_GFAN_86222@"
+      ],
+      "drop": [
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538615226",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_CHEBRAT_GFAN_86222@",
+        "SOUR @S_LAA_JEANNE_CHEBRAT_1678_CENSUS@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538615231",
+      "take": [
+        "SEX",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ],
+      "drop": [
+        "SEX",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538616201",
+      "take": [
+        "SEX",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "SOUR @S_LAA_RENE_MICHARDIERE_1629_1662@",
+        "SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "SOUR @S_LAA_RENE_MICHARDIERE_MARRIAGE_1657@",
+        "FAMC @F_LAA_MICHARDIERE_VERITE@",
+        "FAMS @F_LAA_RENE_MICHARDIERE_BRAULT_1657@"
+      ],
+      "drop": [
+        "SEX",
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615232",
+      "take": [
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "SOUR @S_LAA_PIERRE_CHEBRAT_CONTRACT_1650@",
+        "SOUR @S_LAA_PIERRE_CHEBRAT_1651@"
+      ]
+    },
+    {
+      "id": "I40538615893",
+      "take": [
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@",
+        "SOUR @S_LAA_PIERRE_CHEBRAT_CONTRACT_1650@",
+        "SOUR @S_LAA_PIERRE_CHEBRAT_1651@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_CHEBRAT_1651"
+    },
+    {
+      "id": "I_LAA_RENE_MICHARDIERE_SENIOR"
+    },
+    {
+      "id": "I_LAA_BARTHELEMIE_DE_VERITE"
+    },
+    {
+      "id": "I_LAA_JEANNE_BRAULT_1657"
     }
   ],
   "families": [
@@ -13323,6 +13426,33 @@
     },
     {
       "id": "F_LAA_JIESMANTAS_ZAKELYTE_1925"
+    },
+    {
+      "id": "F_LAA_MICHARDIERE_VERITE"
+    },
+    {
+      "id": "F_LAA_RENE_MICHARDIERE_BRAULT_1657"
+    },
+    {
+      "id": "F23",
+      "take": [
+        "CHIL @I_LAA_PIERRE_CHEBRAT_1651@",
+        "SOUR @S_LAA_PIERRE_CHEBRAT_1651@",
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ]
+    },
+    {
+      "id": "F409",
+      "take": [
+        "HUSB",
+        "WIFE",
+        "SOUR @S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662@",
+        "SOUR @S_LAA_NOTARIAL_CHEBRAT_1650_1662@"
+      ],
+      "drop": [
+        "HUSB",
+        "WIFE"
+      ]
     }
   ],
   "retire": [
@@ -22068,6 +22198,126 @@
       "id": "I_LAA_BRONISLAVAS_JIESMANTAS_1900",
       "sourceId": "S_LAA_ALVITAS_JIESMANTAS_GROOM_1925",
       "url": "https://eurite.lt/?F6=Alvito+RKB&title=Jie%C5%A1mantas"
+    },
+    {
+      "id": "I40538615222",
+      "sourceId": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538615222",
+      "sourceId": "S_LAA_CHEBRAT_DGFA_1650",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=antoine"
+    },
+    {
+      "id": "I40538615222",
+      "sourceId": "S_LAA_CHEBRAT_GFAN_86222",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=086222"
+    },
+    {
+      "id": "I40538615240",
+      "sourceId": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538615240",
+      "sourceId": "S_LAA_CHEBRAT_GFAN_86222",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=086222"
+    },
+    {
+      "id": "I40538615240",
+      "sourceId": "S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=philippe"
+    },
+    {
+      "id": "I40538615226",
+      "sourceId": "S_LAA_CHEBRAT_GFAN_86222",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=086222"
+    },
+    {
+      "id": "I40538615226",
+      "sourceId": "S_LAA_JEANNE_CHEBRAT_1678_CENSUS",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538615231",
+      "sourceId": "S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=philippe"
+    },
+    {
+      "id": "I40538615231",
+      "sourceId": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538616201",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_1629_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=michardiere&p=rene"
+    },
+    {
+      "id": "I40538616201",
+      "sourceId": "S_LAA_PHILIPPE_CHEBRAT_CONTRACT_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=philippe"
+    },
+    {
+      "id": "I40538616201",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_MARRIAGE_1657",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac41591decd2b0221/daogrp/0/43"
+    },
+    {
+      "id": "I40538615232",
+      "sourceId": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538615232",
+      "sourceId": "S_LAA_PIERRE_CHEBRAT_CONTRACT_1650",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=pierre"
+    },
+    {
+      "id": "I40538615232",
+      "sourceId": "S_LAA_PIERRE_CHEBRAT_1651",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&p=pierre"
+    },
+    {
+      "id": "I40538615893",
+      "sourceId": "S_LAA_NOTARIAL_CHEBRAT_1650_1662",
+      "url": "https://dna-explained.com/2026/11/07/jeanne-chebrat-1627-1678-1686-the-millers-daughter-52-ancestors-489/"
+    },
+    {
+      "id": "I40538615893",
+      "sourceId": "S_LAA_PIERRE_CHEBRAT_CONTRACT_1650",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&oc=2&p=pierre"
+    },
+    {
+      "id": "I40538615893",
+      "sourceId": "S_LAA_PIERRE_CHEBRAT_1651",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&p=pierre"
+    },
+    {
+      "id": "I_LAA_PIERRE_CHEBRAT_1651",
+      "sourceId": "S_LAA_PIERRE_CHEBRAT_1651",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=chebrat&p=pierre"
+    },
+    {
+      "id": "I_LAA_RENE_MICHARDIERE_SENIOR",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_1629_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=michardiere&p=rene"
+    },
+    {
+      "id": "I_LAA_BARTHELEMIE_DE_VERITE",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_1629_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=michardiere&p=rene"
+    },
+    {
+      "id": "I_LAA_JEANNE_BRAULT_1657",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_1629_1662",
+      "url": "https://gw.geneanet.org/mainepoitou?lang=en&n=michardiere&p=rene"
+    },
+    {
+      "id": "I_LAA_JEANNE_BRAULT_1657",
+      "sourceId": "S_LAA_RENE_MICHARDIERE_MARRIAGE_1657",
+      "url": "https://archives-deux-sevres-vienne.fr/ark:/28387/vtac41591decd2b0221/daogrp/0/43"
     }
   ],
   "historicalAliasEvidence": [

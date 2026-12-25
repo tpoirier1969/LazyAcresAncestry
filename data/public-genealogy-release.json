@@ -3234,6 +3234,7 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_NICOLAS_HEBERT_MARIE_AUVRY_1584@",
+        "1 SOUR @S_LAA_NICOLAS_HEBERT_CITED_BAPTISM@",
         "1 SOUR @S_LAA_HEBERT_JURGENS_PARIS_FAMILY@",
         "1 SOUR @S_LAA_HEBERT_1954_FAMILY@"
       ]
@@ -21809,7 +21810,13 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_FOREST_EMELIE_TELLIER@",
-        "1 SOUR @S_LAA_TELLIER_NEXT_EMELIE@"
+        "1 SOUR @S_LAA_TELLIER_NEXT_EMELIE@",
+        "1 FAMS @F_LAA_FOREST_MYER_1846@",
+        "1 FAMS @F_LAA_FOREST_PAYET_1851@",
+        "1 FAMS @F_LAA_FOREST_BOULARD_1853@",
+        "1 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 SOUR @S_LAA_FOREST_BOULARD_1853@"
       ]
     },
     {
@@ -21894,6 +21901,185 @@
         "1 DEAT\n2 DATE 8 APR 2014\n2 SOUR @S_LAA_JEAN_KRANZ_2014@",
         "1 SOUR @S_LAA_JEAN_KRANZ_2014@",
         "1 SOUR @S_LAA_WAYNE_KRANZ_2025@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_CATHERINE_MYER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Catherine /Myer/",
+        "1 SEX F",
+        "1 NAME Marie-Catherine /Maillé/",
+        "1 BIRT\n2 DATE ABT 1804\n2 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 DEAT\n2 DATE 28 MAY 1849\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 BURI\n2 DATE 30 MAY 1849\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 FAMS @F_LAA_FOREST_MYER_1846@",
+        "1 SOUR @S_LAA_FOREST_IMBLEAU_1865@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_ANGELIQUE_PAYET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Payet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 DEC 1796\n2 PLAC St-Pierre-du-Portage, L’Assomption, Québec, Canada\n2 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 BAPM\n2 DATE 2 DEC 1796\n2 PLAC St-Pierre-du-Portage, L’Assomption, Québec, Canada\n2 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 DEAT\n2 DATE 22 APR 1853\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 BURI\n2 DATE 24 APR 1853\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 FAMS @F_LAA_FOREST_PAYET_1851@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_JULIE_BOULARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julie /Boulard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 OCT 1816\n2 PLAC Repentigny, Québec, Canada\n2 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 BAPM\n2 DATE 7 OCT 1816\n2 PLAC Repentigny, Québec, Canada\n2 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 DEAT\n2 DATE 10 JAN 1886\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 BURI\n2 DATE 13 JAN 1886\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 FAMS @F_LAA_FOREST_BOULARD_1853@",
+        "1 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 SOUR @S_LAA_FOREST_FROMENT_1876@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_MATHILDE_1847",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 AUG 1847\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_IMBLEAU_1865@",
+        "1 SOUR @S_LAA_FOREST_IMBLEAU_1865@",
+        "1 FAMC @F_LAA_FOREST_MYER_1846@",
+        "1 FAMS @F_LAA_FOREST_IMBLEAU_MATHILDE_1865@",
+        "1 SOUR @S_LAA_FOREST_MYER_1846@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_AGNES_1854",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1854\n2 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 FAMC @F_LAA_FOREST_BOULARD_1853@",
+        "1 FAMS @F_LAA_FOREST_CHARLAND_AGNES_1874@",
+        "1 SOUR @S_LAA_FOREST_BOULARD_1853@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_ALPHONSINE_1856",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphonsine-Rose-Alba /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1856\n2 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 FAMC @F_LAA_FOREST_BOULARD_1853@",
+        "1 FAMS @F_LAA_FOREST_FROMENT_ALPHONSINE_1876@",
+        "1 SOUR @S_LAA_FOREST_BOULARD_1853@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_CHARLES_IMBLEAU_1845",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Imbleau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1845\n2 SOUR @S_LAA_FOREST_IMBLEAU_1865@",
+        "1 SOUR @S_LAA_FOREST_IMBLEAU_1865@",
+        "1 FAMS @F_LAA_FOREST_IMBLEAU_MATHILDE_1865@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_AVILA_CHARLAND_1849",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Avila /Charland/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1849\n2 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 FAMS @F_LAA_FOREST_CHARLAND_AGNES_1874@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_GASPARD_FROMENT_1849",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaspard /Froment/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 SEP 1849\n2 PLAC St-Jacques-de-l’Achigan, Québec, Canada\n2 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 BAPM\n2 DATE 10 SEP 1849\n2 PLAC St-Jacques-de-l’Achigan, Québec, Canada\n2 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 FAMS @F_LAA_FOREST_FROMENT_ALPHONSINE_1876@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEONARD_RUSSELL_1941",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Russell Henry /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 MAR 1941\n2 SOUR @S_LAA_RUSSELL_MESSING_2022@",
+        "1 DEAT\n2 DATE 28 DEC 2022\n2 SOUR @S_LAA_RUSSELL_MESSING_2022@",
+        "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
+        "1 SOUR @S_LAA_RUSSELL_MESSING_2022@",
+        "1 FAMC @F_LAA_MESSING_SIB_LEONARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEONARD_BRUCE_1950",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bruce Anthony /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 MAR 1950\n2 SOUR @S_LAA_BRUCE_MESSING_2025@",
+        "1 DEAT\n2 DATE 26 APR 2025\n2 SOUR @S_LAA_BRUCE_MESSING_2025@",
+        "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
+        "1 SOUR @S_LAA_BRUCE_MESSING_2025@",
+        "1 FAMC @F_LAA_MESSING_SIB_LEONARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEONARD_MESSING_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Leonard /Messing/ Jr.",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 31 MAY 2009\n2 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
+        "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
+        "1 FAMC @F_LAA_MESSING_SIB_LEONARD@"
       ]
     },
     {
@@ -23141,6 +23327,7 @@
       "kind": "FAM",
       "before": "117f5386226b10d152dfd3c72e5c332a6da6706b718e6a2c3fa01f93a8f7eb43",
       "drop": [
+        "1 CHIL @I48571036756@",
         "1 CHIL @I48571036758@"
       ],
       "add": []
@@ -28641,7 +28828,12 @@
         "1 WIFE @I_LAA_MESSING_SIB_LEONARD_SPOUSE@",
         "1 MARR\n2 DATE 22 JUN 1935\n2 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
         "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@"
+        "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
+        "1 CHIL @I_LAA_LEONARD_RUSSELL_1941@",
+        "1 CHIL @I_LAA_LEONARD_BRUCE_1950@",
+        "1 CHIL @I_LAA_LEONARD_MESSING_JR@",
+        "1 SOUR @S_LAA_BRUCE_MESSING_2025@",
+        "1 SOUR @S_LAA_RUSSELL_MESSING_2022@"
       ]
     },
     {
@@ -29069,6 +29261,81 @@
         "1 HUSB @I_LAA_RITA_KRANZ_SPOUSE_ALVIN@",
         "1 WIFE @I_LAA_KRANZ_RITA@",
         "1 SOUR @S_LAA_WAYNE_KRANZ_2025@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_MYER_1846",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570944557@",
+        "1 WIFE @I_LAA_FOREST_CATHERINE_MYER@",
+        "1 CHIL @I_LAA_FOREST_MATHILDE_1847@",
+        "1 MARR\n2 DATE 20 JUL 1846\n2 PLAC St-Pierre-du-Portage, L’Assomption, Québec, Canada\n2 SOUR @S_LAA_FOREST_MYER_1846@",
+        "1 SOUR @S_LAA_FOREST_MYER_1846@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_PAYET_1851",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570944557@",
+        "1 WIFE @I_LAA_FOREST_ANGELIQUE_PAYET@",
+        "1 MARR\n2 DATE 27 JAN 1851\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_PAYET_1851@",
+        "1 SOUR @S_LAA_FOREST_PAYET_1851@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_BOULARD_1853",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570944557@",
+        "1 WIFE @I_LAA_FOREST_JULIE_BOULARD@",
+        "1 CHIL @I_LAA_FOREST_AGNES_1854@",
+        "1 CHIL @I_LAA_FOREST_ALPHONSINE_1856@",
+        "1 MARR\n2 DATE 8 AUG 1853\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_BOULARD_1853@",
+        "1 SOUR @S_LAA_FOREST_BOULARD_1853@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_IMBLEAU_MATHILDE_1865",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_CHARLES_IMBLEAU_1845@",
+        "1 WIFE @I_LAA_FOREST_MATHILDE_1847@",
+        "1 MARR\n2 DATE 9 JAN 1865\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_IMBLEAU_1865@",
+        "1 SOUR @S_LAA_FOREST_IMBLEAU_1865@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_CHARLAND_AGNES_1874",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_AVILA_CHARLAND_1849@",
+        "1 WIFE @I_LAA_FOREST_AGNES_1854@",
+        "1 MARR\n2 DATE 8 JUN 1874\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_CHARLAND_1874@",
+        "1 SOUR @S_LAA_FOREST_CHARLAND_1874@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_FROMENT_ALPHONSINE_1876",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_GASPARD_FROMENT_1849@",
+        "1 WIFE @I_LAA_FOREST_ALPHONSINE_1856@",
+        "1 MARR\n2 DATE 5 JUN 1876\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_FROMENT_1876@",
+        "1 SOUR @S_LAA_FOREST_FROMENT_1876@"
       ]
     },
     {
@@ -30944,6 +31211,16 @@
       "add": [
         "1 TITL Madeleine Jurgens, Recherches sur Louis Hébert et sa famille, MSGCF VIII (1957), p. 136, with Paris notarial abstracts",
         "1 WWW https://www.lemarois.com/jlm/data/potpourri.html"
+      ]
+    },
+    {
+      "id": "S_LAA_NICOLAS_HEBERT_CITED_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout heritage compilation, citing PRDH, René Jetté p561 and Dictionary of Canadian Biography v1 p367, identifies Nicolas Hébert, spouse Jacqueline Pajot and son Louis, alternate birth about1547/baptism24Oct1547. Original baptism not inspected.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I1265&tree=godbout"
       ]
     },
     {
@@ -40654,6 +40931,88 @@
       ]
     },
     {
+      "id": "S_LAA_FOREST_MYER_1846",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Marie-Catherine Myer, 1846 marriage St-Pierre-du-Portage; burial 30 May 1849 St-Paul de Joliette, m33732 #2",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1425649"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_IMBLEAU_1865",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Charles Imbleau and Mathilde Forest, 1865 marriage and children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1647289"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_PAYET_1851",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Angélique Payet, 1796 baptism; 1851 marriage; 1853 St-Paul burial",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1547807"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_BOULARD_1853",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Julie Boulard, 1816 Repentigny baptism, 1853 marriage St-Paul, 1886 burial St-Charles-Borromée",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1519756"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_CHARLAND_1874",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Agnès Forest marriage Avila Charland 8 June 1874 St-Charles-Borromée, identifying parents Joseph Forest and Julie Boulard",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1518950"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_FROMENT_1876",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Alphonsine-Rose-Alba Forest 5 June 1876 marriage Gaspard Froment, St-Charles-Borromée",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2139951"
+      ]
+    },
+    {
+      "id": "S_LAA_RUSSELL_MESSING_2022",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ball and Dodd Funeral Home obituary Russell Henry Messing, 1941–2022; parents, siblings, family, Navy and information technology career.",
+        "1 WWW https://www.dignitymemorial.com/obituaries/spokane-wa/russell-messing-11084494",
+        "1 _PHOTO @I_LAA_LEONARD_RUSSELL_1941@"
+      ]
+    },
+    {
+      "id": "S_LAA_BRUCE_MESSING_2025",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sossoman Funeral Home obituary Bruce Anthony Messing, 1950–2025; parents, siblings, twin and family.",
+        "1 WWW https://www.sossomanfh.com/obituaries/bruce-anthony-messing/",
+        "1 _PHOTO @I_LAA_LEONARD_BRUCE_1950@"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -42423,6 +42782,14 @@
       "retire": true
     },
     {
+      "id": "I48571036756",
+      "kind": "INDI",
+      "before": "f35efca55f8e54e1fe665f3ea53d694607c51a838d3167cc6d7e50fe43c81b47",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -42711,6 +43078,10 @@
     [
       "I352011025989",
       "I352010851229"
+    ],
+    [
+      "I48571036756",
+      "I48571018149"
     ]
   ],
   "aliasHistoricalYears": [
@@ -42758,6 +43129,11 @@
       "I352011025989",
       "I352010851229",
       1766
+    ],
+    [
+      "I48571036756",
+      "I48571018149",
+      1547
     ]
   ]
 }

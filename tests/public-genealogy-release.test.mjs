@@ -135,7 +135,12 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547]]);
+assert(!after.individuals.has('I48571036756'));
+assert(!after.families.get('F1371').children.includes('I48571036756'));
+assert(after.families.get('F1371').children.includes('I48571019433'));
+assert(after.individuals.get('I48571018149').fams.includes('F835'));
+for(const f of ['F_LAA_FOREST_MYER_1846','F_LAA_FOREST_PAYET_1851','F_LAA_FOREST_BOULARD_1853']) {assert.equal(after.families.get(f).husb,'I48570944557');assert(after.individuals.get('I48570944557').fams.includes(f));}
 assert(!after.individuals.has('I352011025989'));
 assert(!after.families.has('F1009'));
 assert.equal(after.families.get('F1007').wife,'I352010851230');

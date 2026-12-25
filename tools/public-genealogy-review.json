@@ -13461,7 +13461,9 @@
       ],
       "take": [
         "BIRT",
-        "SOUR @S_LAA_FOREST_ISAIE_NOS@"
+        "SOUR @S_LAA_FOREST_ISAIE_NOS@",
+        "FAMS @F_LAA_FOREST_ISAIE_HAYET@",
+        "FAMS @F_LAA_FOREST_ISAIE_BEAUGRAND@"
       ]
     },
     {
@@ -13514,6 +13516,127 @@
     },
     {
       "id": "I_LAA_LEONARD_MESSING_JR"
+    },
+    {
+      "id": "I_LAA_FOREST_SOPHIE_BEAUGRAND"
+    },
+    {
+      "id": "I_LAA_FOREST_EUSTRASIE_1838"
+    },
+    {
+      "id": "I_LAA_FOREST_HERMELINE_1840"
+    },
+    {
+      "id": "I_LAA_FOREST_URGEL_1842"
+    },
+    {
+      "id": "I_LAA_FOREST_EUCLIDE_1849"
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_PELLETIER_1835"
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_RATELLE_1835"
+    },
+    {
+      "id": "I_LAA_FOREST_ELISA_MOUSSEAU_1852"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_BORDELEAU_1854"
+    },
+    {
+      "id": "I_LAA_FOREST_ERNESTINE_1854"
+    },
+    {
+      "id": "I_LAA_FOREST_EDOUARD_RATELLE_1852"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862"
+    },
+    {
+      "id": "I_LAA_FOREST_FRANCOIS_CHEVALIER_1851"
+    },
+    {
+      "id": "I_LAA_FOREST_JOSEPH_BELISLE_1860"
+    },
+    {
+      "id": "I_LAA_FOREST_ODILON_VIGNEAULT_1857"
+    },
+    {
+      "id": "I_LAA_FOREST_OMER_RATELLE_1875"
+    },
+    {
+      "id": "I350043688863",
+      "take": [
+        "FAMS @F_LAA_FOREST_ISAIE_HAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_FABIAN_1925"
+    },
+    {
+      "id": "I_LAA_CLOR_GABRIEL_1928"
+    },
+    {
+      "id": "I_LAA_CLOR_MARIE_1929"
+    },
+    {
+      "id": "I_LAA_CLOR_REGINA_1931"
+    },
+    {
+      "id": "I_LAA_CLOR_BENJAMIN_1933"
+    },
+    {
+      "id": "I_LAA_CLOR_GERALD_1935"
+    },
+    {
+      "id": "I_LAA_CLOR_PATRICIA_1943"
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_SR"
+    },
+    {
+      "id": "I_LAA_CLOR_LAURA_1931"
+    },
+    {
+      "id": "I_LAA_CLOR_ROSE_POHL"
+    },
+    {
+      "id": "I_LAA_CLOR_LAWRENCE_KLEE"
+    },
+    {
+      "id": "I_LAA_CLOR_LAVERNE_1926"
+    },
+    {
+      "id": "I_LAA_CLOR_PRISCILLA_1938"
+    },
+    {
+      "id": "I_LAA_CLOR_MATTHEW_1964"
+    },
+    {
+      "id": "I_LAA_CLOR_NORA_1928"
+    },
+    {
+      "id": "I_LAA_CLOR_GEORGE_1955"
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_JR"
+    },
+    {
+      "id": "I_LAA_CLOR_JOHN_SON"
+    },
+    {
+      "id": "I350023787469",
+      "drop": [
+        "NAME",
+        "BIRT"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "SOUR @S_LAA_AYET_JOSEPH_NOS@",
+        "SOUR @S_LAA_AYET_JOSEPH_SGQ@"
+      ]
     }
   ],
   "families": [
@@ -17647,6 +17770,54 @@
     },
     {
       "id": "F_LAA_FOREST_FROMENT_ALPHONSINE_1876"
+    },
+    {
+      "id": "F_LAA_FOREST_ERNESTINE_RATELLE"
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_CHEVALIER"
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_BELISLE"
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_VIGNEAULT"
+    },
+    {
+      "id": "F_LAA_FOREST_ISAIE_HAYET"
+    },
+    {
+      "id": "F_LAA_FOREST_ISAIE_BEAUGRAND"
+    },
+    {
+      "id": "F_LAA_FOREST_EUSTRASIE_PELLETIER"
+    },
+    {
+      "id": "F_LAA_FOREST_HERMELINE_RATELLE"
+    },
+    {
+      "id": "F_LAA_FOREST_URGEL_MOUSSEAU"
+    },
+    {
+      "id": "F_LAA_FOREST_EUCLIDE_BORDELEAU"
+    },
+    {
+      "id": "F_LAA_CLOR_FABIAN_LAURA"
+    },
+    {
+      "id": "F_LAA_CLOR_MARIE_LAWRENCE"
+    },
+    {
+      "id": "F_LAA_CLOR_REGINA_LAVERNE"
+    },
+    {
+      "id": "F_LAA_CLOR_GERALD_PRISCILLA"
+    },
+    {
+      "id": "F_LAA_CLOR_LUKE_NORA"
+    },
+    {
+      "id": "F_LAA_CLOR_GERALD_MATTHEW"
     }
   ],
   "retire": [
@@ -32482,6 +32653,326 @@
       "id": "I_LAA_LEONARD_BRUCE_1950",
       "sourceId": "S_LAA_BRUCE_MESSING_2025",
       "url": "https://www.sossomanfh.com/obituaries/bruce-anthony-messing/"
+    },
+    {
+      "id": "I_LAA_FOREST_SOPHIE_BEAUGRAND",
+      "sourceId": "S_LAA_FOREST_ISAIE_BEAUGRAND_1888",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488686"
+    },
+    {
+      "id": "I_LAA_FOREST_EUSTRASIE_1838",
+      "sourceId": "S_LAA_FOREST_STRASILE_1838",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2203697"
+    },
+    {
+      "id": "I_LAA_FOREST_HERMELINE_1840",
+      "sourceId": "S_LAA_FOREST_HERMELINE_1840",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1959542"
+    },
+    {
+      "id": "I_LAA_FOREST_URGEL_1842",
+      "sourceId": "S_LAA_FOREST_URGEL_1842",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488518"
+    },
+    {
+      "id": "I_LAA_FOREST_EUCLIDE_1849",
+      "sourceId": "S_LAA_FOREST_EUCLIDE_1849",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1948736"
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_PELLETIER_1835",
+      "sourceId": "S_LAA_FOREST_STRASILE_1838",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2203697"
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_RATELLE_1835",
+      "sourceId": "S_LAA_FOREST_HERMELINE_1840",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1959542"
+    },
+    {
+      "id": "I_LAA_FOREST_ELISA_MOUSSEAU_1852",
+      "sourceId": "S_LAA_FOREST_URGEL_1842",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488518"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_BORDELEAU_1854",
+      "sourceId": "S_LAA_FOREST_EUCLIDE_1849",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1948736"
+    },
+    {
+      "id": "I_LAA_FOREST_ERNESTINE_1854",
+      "sourceId": "S_LAA_FOREST_ERNESTINE_1854",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087066"
+    },
+    {
+      "id": "I_LAA_FOREST_EDOUARD_RATELLE_1852",
+      "sourceId": "S_LAA_FOREST_ERNESTINE_1854",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087066"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862",
+      "sourceId": "S_LAA_FOREST_EMMA_CHEVALIER_1888",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=552839&pid=552822"
+    },
+    {
+      "id": "I_LAA_FOREST_FRANCOIS_CHEVALIER_1851",
+      "sourceId": "S_LAA_FOREST_EMMA_CHEVALIER_1888",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=552839&pid=552822"
+    },
+    {
+      "id": "I_LAA_FOREST_JOSEPH_BELISLE_1860",
+      "sourceId": "S_LAA_FOREST_EMMA_BELISLE_1916",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552845"
+    },
+    {
+      "id": "I_LAA_FOREST_ODILON_VIGNEAULT_1857",
+      "sourceId": "S_LAA_FOREST_EMMA_VIGNEAULT_1932",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552787"
+    },
+    {
+      "id": "I_LAA_FOREST_OMER_RATELLE_1875",
+      "sourceId": "S_LAA_FOREST_OMER_RATELLE_1875",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087036"
+    },
+    {
+      "id": "I_LAA_FOREST_ERNESTINE_1854",
+      "sourceId": "S_LAA_FOREST_ERNESTINE_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/edouard_ratelle"
+    },
+    {
+      "id": "I_LAA_FOREST_EDOUARD_RATELLE_1852",
+      "sourceId": "S_LAA_FOREST_ERNESTINE_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/edouard_ratelle"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862",
+      "sourceId": "S_LAA_FOREST_EMMA_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/emma_forest"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862",
+      "sourceId": "S_LAA_FOREST_EMMA_BELISLE_1916",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552845"
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862",
+      "sourceId": "S_LAA_FOREST_EMMA_VIGNEAULT_1932",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552787"
+    },
+    {
+      "id": "I_LAA_FOREST_FRANCOIS_CHEVALIER_1851",
+      "sourceId": "S_LAA_FOREST_EMMA_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/emma_forest"
+    },
+    {
+      "id": "I_LAA_FOREST_JOSEPH_BELISLE_1860",
+      "sourceId": "S_LAA_FOREST_EMMA_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/emma_forest"
+    },
+    {
+      "id": "I_LAA_FOREST_ODILON_VIGNEAULT_1857",
+      "sourceId": "S_LAA_FOREST_EMMA_MESAI_EUX",
+      "url": "https://www.mesaieux.com/genealogie/emma_forest"
+    },
+    {
+      "id": "I48570944560",
+      "sourceId": "S_LAA_FOREST_ISAIE_HAYET_1837",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488657"
+    },
+    {
+      "id": "I48570944560",
+      "sourceId": "S_LAA_FOREST_ISAIE_BEAUGRAND_1888",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488686"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_ISAIE_HAYET_1837",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488657"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_STRASILE_1838",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2203697"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_HERMELINE_1840",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1959542"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_URGEL_1842",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488518"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_EUCLIDE_1849",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1948736"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_ERNESTINE_1854",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087066"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_EMMA_CHEVALIER_1888",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=552839&pid=552822"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_EMMA_BELISLE_1916",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552845"
+    },
+    {
+      "id": "I350043688863",
+      "sourceId": "S_LAA_FOREST_EMMA_VIGNEAULT_1932",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552787"
+    },
+    {
+      "id": "I_LAA_CLOR_FABIAN_1925",
+      "sourceId": "S_LAA_CLOR_FABIAN_2015",
+      "url": "https://www.michigansthumb.com/news/article/Fabian-Clor-7269015.php"
+    },
+    {
+      "id": "I_LAA_CLOR_GABRIEL_1928",
+      "sourceId": "S_LAA_CLOR_GABRIEL_1998",
+      "url": "https://www.migenweb.org/huron/research/A_M_obit.htm"
+    },
+    {
+      "id": "I_LAA_CLOR_MARIE_1929",
+      "sourceId": "S_LAA_CLOR_MARIE_2022",
+      "url": "https://www.smigielskifuneralhomes.com/obituaries/marie-klee"
+    },
+    {
+      "id": "I_LAA_CLOR_REGINA_1931",
+      "sourceId": "S_LAA_CLOR_REGINA_2021",
+      "url": "https://thumbnet.net/obits/results.php?page=2&year=2021"
+    },
+    {
+      "id": "I_LAA_CLOR_BENJAMIN_1933",
+      "sourceId": "S_LAA_CLOR_BENJAMIN_VA",
+      "url": "https://www.interment.net/united-states/michigan/veterans-burials/records.php?page=320"
+    },
+    {
+      "id": "I_LAA_CLOR_GERALD_1935",
+      "sourceId": "S_LAA_CLOR_GERALD_2022",
+      "url": "https://thumbnet.net/obits/results.php?page=15&year=2022"
+    },
+    {
+      "id": "I_LAA_CLOR_PATRICIA_1943",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_SR",
+      "sourceId": "S_LAA_CLOR_NORA_2018",
+      "url": "https://thumbnet.net/obits/results.php?page=14&year=2018"
+    },
+    {
+      "id": "I_LAA_CLOR_FABIAN_1925",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_GABRIEL_1928",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_MARIE_1929",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_REGINA_1931",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_BENJAMIN_1933",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_GERALD_1935",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_SR",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_CLARA",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_CLARA_SPOUSE",
+      "sourceId": "S_LAA_CLOR_PATRICIA_2024",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+    },
+    {
+      "id": "I_LAA_CLOR_LAURA_1931",
+      "sourceId": "S_LAA_CLOR_GERALD_2022",
+      "url": "https://thumbnet.net/obits/results.php?page=15&year=2022"
+    },
+    {
+      "id": "I_LAA_CLOR_ROSE_POHL",
+      "sourceId": "S_LAA_CLOR_FABIAN_2015",
+      "url": "https://www.michigansthumb.com/news/article/Fabian-Clor-7269015.php"
+    },
+    {
+      "id": "I_LAA_CLOR_LAWRENCE_KLEE",
+      "sourceId": "S_LAA_CLOR_LAWRENCE_2007",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/lawrence-klee-obituary?id=25432307"
+    },
+    {
+      "id": "I_LAA_CLOR_LAVERNE_1926",
+      "sourceId": "S_LAA_CLOR_LAVERNE_2017",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/laverne-hanselman-obituary?id=15610597"
+    },
+    {
+      "id": "I_LAA_CLOR_PRISCILLA_1938",
+      "sourceId": "S_LAA_CLOR_GERALD_2022",
+      "url": "https://thumbnet.net/obits/results.php?page=15&year=2022"
+    },
+    {
+      "id": "I_LAA_CLOR_MATTHEW_1964",
+      "sourceId": "S_LAA_CLOR_MATTHEW_2026",
+      "url": "https://www.sharpfuneralhomes.com/obituaries/matthew-clor"
+    },
+    {
+      "id": "I_LAA_CLOR_NORA_1928",
+      "sourceId": "S_LAA_CLOR_NORA_2018",
+      "url": "https://thumbnet.net/obits/results.php?page=14&year=2018"
+    },
+    {
+      "id": "I_LAA_CLOR_GEORGE_1955",
+      "sourceId": "S_LAA_CLOR_GEORGE_2014",
+      "url": "https://thumbnet.net/obits/results.php?page=7&year=2014"
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_JR",
+      "sourceId": "S_LAA_CLOR_GEORGE_2014",
+      "url": "https://thumbnet.net/obits/results.php?page=7&year=2014"
+    },
+    {
+      "id": "I_LAA_CLOR_JOHN_SON",
+      "sourceId": "S_LAA_CLOR_GEORGE_2014",
+      "url": "https://thumbnet.net/obits/results.php?page=7&year=2014"
+    },
+    {
+      "id": "I350023787469",
+      "sourceId": "S_LAA_AYET_JOSEPH_NOS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488737"
+    },
+    {
+      "id": "I350023787469",
+      "sourceId": "S_LAA_AYET_JOSEPH_SGQ",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V17-N06.pdf#page=39"
     }
   ],
   "historicalAliasEvidence": [
@@ -32710,6 +33201,18 @@
     {
       "id": "I_LAA_LEONARD_BRUCE_1950",
       "sourceId": "S_LAA_BRUCE_MESSING_2025"
+    },
+    {
+      "id": "I_LAA_CLOR_FABIAN_1925",
+      "sourceId": "S_LAA_CLOR_FABIAN_2015"
+    },
+    {
+      "id": "I_LAA_CLOR_MARIE_1929",
+      "sourceId": "S_LAA_CLOR_MARIE_2022"
+    },
+    {
+      "id": "I_LAA_CLOR_GERALD_1935",
+      "sourceId": "S_LAA_CLOR_GERALD_2022"
     }
   ],
   "aliasMedia": [

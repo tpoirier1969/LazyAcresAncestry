@@ -20638,7 +20638,8 @@
         "1 FAMC @F_LAA_HENRY_MESSING_HELEN_TENBUSCH@",
         "1 FAMS @F_LAA_MESSING_SIB_CLARA@",
         "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
       ]
     },
     {
@@ -20651,7 +20652,8 @@
         "1 SEX M",
         "1 FAMS @F_LAA_MESSING_SIB_CLARA@",
         "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
       ]
     },
     {
@@ -21828,7 +21830,11 @@
       ],
       "add": [
         "1 BIRT\n2 DATE 2 MAY 1817\n2 PLAC Saint-Paul-de-Lavaltrie, Québec, Canada\n2 SOUR @S_LAA_FOREST_ISAIE_NOS@",
-        "1 SOUR @S_LAA_FOREST_ISAIE_NOS@"
+        "1 SOUR @S_LAA_FOREST_ISAIE_NOS@",
+        "1 FAMS @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 FAMS @F_LAA_FOREST_ISAIE_BEAUGRAND@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_HAYET_1837@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@"
       ]
     },
     {
@@ -22080,6 +22086,544 @@
         "1 DEAT\n2 DATE BEF 31 MAY 2009\n2 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
         "1 SOUR @S_LAA_MESSING_SIBLING_OBITS_2001_2009@",
         "1 FAMC @F_LAA_MESSING_SIB_LEONARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_SOPHIE_BEAUGRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sophie /Beaugrand/",
+        "1 SEX F",
+        "1 NAME Sophie /Champagne/",
+        "1 BIRT\n2 DATE 6 MAY 1836\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@",
+        "1 DEAT\n2 DATE 15 FEB 1905\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@",
+        "1 FAMS @F_LAA_FOREST_ISAIE_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_EUSTRASIE_1838",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustrasie /Forest/",
+        "1 SEX F",
+        "1 NAME Strasile /Forest/",
+        "1 BIRT\n2 DATE 29 OCT 1838\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 BAPM\n2 DATE 30 OCT 1838\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 DEAT\n2 DATE 4 MAY 1907\n2 PLAC Sacré-Cœur, Montréal, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 BURI\n2 DATE 7 MAY 1907\n2 PLAC Notre-Dame-des-Neiges, Montréal, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 FAMS @F_LAA_FOREST_EUSTRASIE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_HERMELINE_1840",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermeline /Forest/",
+        "1 SEX F",
+        "1 NAME Armeline /Forest/",
+        "1 BIRT\n2 DATE ABT 1840\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 DEAT\n2 DATE 19 NOV 1878\n2 PLAC St-Joseph-de-Lanoraie, Québec, Canada\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 BURI\n2 DATE 21 NOV 1878\n2 PLAC St-Joseph-de-Lanoraie, Québec, Canada\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 FAMS @F_LAA_FOREST_HERMELINE_RATELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_URGEL_1842",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Janvier Urgel /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 SEP 1842\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 DEAT\n2 DATE 3 SEP 1930\n2 PLAC Rawdon, Québec, Canada\n2 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 FAMS @F_LAA_FOREST_URGEL_MOUSSEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_EUCLIDE_1849",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euclide /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1849\n2 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 FAMS @F_LAA_FOREST_EUCLIDE_BORDELEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_PELLETIER_1835",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léon /Pelletier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 FEB 1835\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 BAPM\n2 DATE 22 FEB 1835\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 DEAT\n2 DATE 30 MAY 1901\n2 PLAC Sacré-Cœur, Montréal, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 FAMS @F_LAA_FOREST_EUSTRASIE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_LEON_RATELLE_1835",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léon /Ratelle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 NOV 1835\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 BAPM\n2 DATE 11 NOV 1835\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 FAMS @F_LAA_FOREST_HERMELINE_RATELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_ELISA_MOUSSEAU_1852",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise Elisa /Mousseau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 DEC 1852\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 DEAT\n2 DATE 22 NOV 1932\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 FAMS @F_LAA_FOREST_URGEL_MOUSSEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_BORDELEAU_1854",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma /Bordeleau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1854\n2 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 FAMS @F_LAA_FOREST_EUCLIDE_BORDELEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_ERNESTINE_1854",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ernestine /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1854\n2 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_MESAI_EUX@",
+        "1 FAMS @F_LAA_FOREST_ERNESTINE_RATELLE@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_EDOUARD_RATELLE_1852",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Édouard /Ratelle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1852\n2 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_MESAI_EUX@",
+        "1 FAMS @F_LAA_FOREST_ERNESTINE_RATELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_EMMA_1862",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 JUL 1862\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 DEAT\n2 DATE 4 NOV 1948\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_MESAI_EUX@",
+        "1 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@",
+        "1 FAMS @F_LAA_FOREST_EMMA_CHEVALIER@",
+        "1 FAMS @F_LAA_FOREST_EMMA_BELISLE@",
+        "1 FAMS @F_LAA_FOREST_EMMA_VIGNEAULT@",
+        "1 FAMC @F_LAA_FOREST_ISAIE_HAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_FRANCOIS_CHEVALIER_1851",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Chevalier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 SEP 1851\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 DEAT\n2 DATE 8 JAN 1901\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_MESAI_EUX@",
+        "1 FAMS @F_LAA_FOREST_EMMA_CHEVALIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_JOSEPH_BELISLE_1860",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Bélisle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 MAR 1860\n2 PLAC St-Alphonse-de-Rodriguez, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 DEAT\n2 DATE 12 AUG 1922\n2 PLAC Rawdon, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 SOUR @S_LAA_FOREST_EMMA_MESAI_EUX@",
+        "1 FAMS @F_LAA_FOREST_EMMA_BELISLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_ODILON_VIGNEAULT_1857",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Odilon-Bourgeois /Vigneault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 JUN 1857\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@",
+        "1 DEAT\n2 DATE 25 JAN 1939\n2 PLAC Cathédrale de Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@",
+        "1 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@",
+        "1 SOUR @S_LAA_FOREST_EMMA_MESAI_EUX@",
+        "1 FAMS @F_LAA_FOREST_EMMA_VIGNEAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_FOREST_OMER_RATELLE_1875",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Omer /Ratelle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1875\n2 SOUR @S_LAA_FOREST_OMER_RATELLE_1875@",
+        "1 DEAT\n2 DATE 21 APR 1957\n2 PLAC Sacré-Coeur-de-Jésus, Crabtree, Québec, Canada\n2 SOUR @S_LAA_FOREST_OMER_RATELLE_1875@",
+        "1 BURI\n2 DATE 24 APR 1957\n2 PLAC Crabtree, Québec, Canada\n2 SOUR @S_LAA_FOREST_OMER_RATELLE_1875@",
+        "1 SOUR @S_LAA_FOREST_OMER_RATELLE_1875@",
+        "1 FAMC @F_LAA_FOREST_ERNESTINE_RATELLE@"
+      ]
+    },
+    {
+      "id": "I350043688863",
+      "kind": "INDI",
+      "before": "b2121f526a4636764bef96ad005d0e348ca0835225fc884595a88b83ab3df671",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_FOREST_ISAIE_HAYET@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_HAYET_1837@",
+        "1 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_FABIAN_1925",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fabian J /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JAN 1925\n2 PLAC Sherman Township, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 DEAT\n2 DATE 19 OCT 2015\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_FABIAN_LAURA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_GABRIEL_1928",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel Benedict /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 MAR 1928\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GABRIEL_1998@",
+        "1 DEAT\n2 DATE 8 DEC 1998\n2 PLAC Caseville, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GABRIEL_1998@",
+        "1 SOUR @S_LAA_CLOR_GABRIEL_1998@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_MARIE_1929",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie A /Clor/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 OCT 1929\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_MARIE_2022@",
+        "1 DEAT\n2 DATE 15 JAN 2022\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_MARIE_2022@",
+        "1 SOUR @S_LAA_CLOR_MARIE_2022@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_MARIE_LAWRENCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_REGINA_1931",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Regina /Clor/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUN 1931\n2 SOUR @S_LAA_CLOR_REGINA_2021@",
+        "1 DEAT\n2 DATE 11 DEC 2021\n2 SOUR @S_LAA_CLOR_REGINA_2021@",
+        "1 SOUR @S_LAA_CLOR_REGINA_2021@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_REGINA_LAVERNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_BENJAMIN_1933",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Benjamin J /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAR 1933\n2 SOUR @S_LAA_CLOR_BENJAMIN_VA@",
+        "1 DEAT\n2 DATE 4 SEP 2013\n2 SOUR @S_LAA_CLOR_BENJAMIN_VA@",
+        "1 SOUR @S_LAA_CLOR_BENJAMIN_VA@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_GERALD_1935",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerald Anthony /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 MAR 1935\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 DEAT\n2 DATE 4 FEB 2022\n2 PLAC Pigeon, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_GERALD_PRISCILLA@",
+        "1 FAMS @F_LAA_CLOR_GERALD_MATTHEW@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_PATRICIA_1943",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Patricia /Clor/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 APR 1943\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 DEAT\n2 DATE 9 JUL 2024\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luke John /Clor/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 27 APR 2018\n2 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_LUKE_NORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_LAURA_1931",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laura Jane /Geiger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 APR 1931\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 DEAT\n2 DATE 31 JAN 2022\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 FAMS @F_LAA_CLOR_FABIAN_LAURA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_ROSE_POHL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose /Clor/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 19 OCT 2015\n2 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 FAMC @F_LAA_CLOR_FABIAN_LAURA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_LAWRENCE_KLEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lawrence J /Klee/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 MAR 1921\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_LAWRENCE_2007@",
+        "1 DEAT\n2 DATE 20 JUL 2007\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_LAWRENCE_2007@",
+        "1 SOUR @S_LAA_CLOR_LAWRENCE_2007@",
+        "1 FAMS @F_LAA_CLOR_MARIE_LAWRENCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_LAVERNE_1926",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME LaVerne /Hanselman/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 OCT 1926\n2 PLAC Palms, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_LAVERNE_2017@",
+        "1 DEAT\n2 DATE 25 MAY 2017\n2 PLAC Ruth, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_LAVERNE_2017@",
+        "1 SOUR @S_LAA_CLOR_LAVERNE_2017@",
+        "1 FAMS @F_LAA_CLOR_REGINA_LAVERNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_PRISCILLA_1938",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Priscilla May /Baksa/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 9 NOV 2012\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 FAMS @F_LAA_CLOR_GERALD_PRISCILLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_MATTHEW_1964",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matthew Gerald /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 SEP 1964\n2 SOUR @S_LAA_CLOR_MATTHEW_2026@",
+        "1 DEAT\n2 DATE 18 SEP 2026\n2 SOUR @S_LAA_CLOR_MATTHEW_2026@",
+        "1 SOUR @S_LAA_CLOR_MATTHEW_2026@",
+        "1 FAMC @F_LAA_CLOR_GERALD_MATTHEW@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_NORA_1928",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nora Elizabeth /Smith/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 AUG 1928\n2 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 DEAT\n2 DATE 27 APR 2018\n2 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 FAMS @F_LAA_CLOR_LUKE_NORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_GEORGE_1955",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George Howard /Clor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1955\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 DEAT\n2 DATE 23 SEP 2014\n2 PLAC Walnut Creek, California, USA\n2 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 FAMC @F_LAA_CLOR_LUKE_NORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_LUKE_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luke /Clor/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 23 SEP 2014\n2 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 FAMC @F_LAA_CLOR_LUKE_NORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_JOHN_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John /Clor/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 23 SEP 2014\n2 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 SOUR @S_LAA_CLOR_GEORGE_2014@",
+        "1 FAMC @F_LAA_CLOR_LUKE_NORA@"
+      ]
+    },
+    {
+      "id": "I350023787469",
+      "kind": "INDI",
+      "before": "021d5e5359288bd783e48e5b70fbef4a1b095607f6d1d5a5c61e03a6da3d315b",
+      "drop": [
+        "1 NAME Jean Baptiste /Ayet Malo/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Joseph /Ayet-Malo/\n2 GIVN Joseph\n2 SURN Ayet-Malo",
+        "1 NAME Joseph /Hayet/",
+        "1 BIRT\n2 DATE 16 AUG 1791\n2 SOUR @S_LAA_AYET_JOSEPH_NOS@\n2 PLAC St-Paul de Joliette, Québec, Canada",
+        "1 SOUR @S_LAA_AYET_JOSEPH_NOS@",
+        "1 SOUR @S_LAA_AYET_JOSEPH_SGQ@"
       ]
     },
     {
@@ -28774,7 +29318,16 @@
       "add": [
         "1 HUSB @I_LAA_MESSING_SIB_CLARA_SPOUSE@",
         "1 WIFE @I_LAA_MESSING_SIB_CLARA@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 CHIL @I_LAA_CLOR_FABIAN_1925@",
+        "1 CHIL @I_LAA_CLOR_GABRIEL_1928@",
+        "1 CHIL @I_LAA_CLOR_MARIE_1929@",
+        "1 CHIL @I_LAA_CLOR_REGINA_1931@",
+        "1 CHIL @I_LAA_CLOR_BENJAMIN_1933@",
+        "1 CHIL @I_LAA_CLOR_GERALD_1935@",
+        "1 CHIL @I_LAA_CLOR_PATRICIA_1943@",
+        "1 CHIL @I_LAA_CLOR_LUKE_SR@",
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
       ]
     },
     {
@@ -29336,6 +29889,208 @@
         "1 WIFE @I_LAA_FOREST_ALPHONSINE_1856@",
         "1 MARR\n2 DATE 5 JUN 1876\n2 PLAC St-Charles-Borromée, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_FROMENT_1876@",
         "1 SOUR @S_LAA_FOREST_FROMENT_1876@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_ERNESTINE_RATELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_EDOUARD_RATELLE_1852@",
+        "1 WIFE @I_LAA_FOREST_ERNESTINE_1854@",
+        "1 CHIL @I_LAA_FOREST_OMER_RATELLE_1875@",
+        "1 MARR\n2 DATE 16 FEB 1874\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_ERNESTINE_1854@",
+        "1 SOUR @S_LAA_FOREST_ERNESTINE_1854@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_CHEVALIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_FRANCOIS_CHEVALIER_1851@",
+        "1 WIFE @I_LAA_FOREST_EMMA_1862@",
+        "1 MARR\n2 DATE 26 JUN 1888\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@",
+        "1 SOUR @S_LAA_FOREST_EMMA_CHEVALIER_1888@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_BELISLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_JOSEPH_BELISLE_1860@",
+        "1 WIFE @I_LAA_FOREST_EMMA_1862@",
+        "1 MARR\n2 DATE 1 FEB 1916\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@",
+        "1 SOUR @S_LAA_FOREST_EMMA_BELISLE_1916@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_EMMA_VIGNEAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_ODILON_VIGNEAULT_1857@",
+        "1 WIFE @I_LAA_FOREST_EMMA_1862@",
+        "1 MARR\n2 DATE 26 OCT 1932\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@",
+        "1 SOUR @S_LAA_FOREST_EMMA_VIGNEAULT_1932@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_ISAIE_HAYET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570944560@",
+        "1 WIFE @I350043688863@",
+        "1 CHIL @I_LAA_FOREST_EUSTRASIE_1838@",
+        "1 CHIL @I_LAA_FOREST_HERMELINE_1840@",
+        "1 CHIL @I_LAA_FOREST_URGEL_1842@",
+        "1 CHIL @I_LAA_FOREST_EUCLIDE_1849@",
+        "1 CHIL @I_LAA_FOREST_ERNESTINE_1854@",
+        "1 CHIL @I_LAA_FOREST_EMMA_1862@",
+        "1 MARR\n2 DATE 2 OCT 1837\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_ISAIE_HAYET_1837@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_HAYET_1837@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_ISAIE_BEAUGRAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570944560@",
+        "1 WIFE @I_LAA_FOREST_SOPHIE_BEAUGRAND@",
+        "1 MARR\n2 DATE 1 JUN 1888\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@",
+        "1 SOUR @S_LAA_FOREST_ISAIE_BEAUGRAND_1888@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_EUSTRASIE_PELLETIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_LEON_PELLETIER_1835@",
+        "1 WIFE @I_LAA_FOREST_EUSTRASIE_1838@",
+        "1 MARR\n2 DATE 4 AUG 1857\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_STRASILE_1838@",
+        "1 SOUR @S_LAA_FOREST_STRASILE_1838@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_HERMELINE_RATELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_LEON_RATELLE_1835@",
+        "1 WIFE @I_LAA_FOREST_HERMELINE_1840@",
+        "1 MARR\n2 DATE 1 APR 1856\n2 PLAC St-Ambroise-de-Kildare, Joliette, Québec, Canada\n2 SOUR @S_LAA_FOREST_HERMELINE_1840@",
+        "1 SOUR @S_LAA_FOREST_HERMELINE_1840@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_URGEL_MOUSSEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_URGEL_1842@",
+        "1 WIFE @I_LAA_FOREST_ELISA_MOUSSEAU_1852@",
+        "1 MARR\n2 DATE 16 AUG 1869\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_FOREST_URGEL_1842@",
+        "1 SOUR @S_LAA_FOREST_URGEL_1842@"
+      ]
+    },
+    {
+      "id": "F_LAA_FOREST_EUCLIDE_BORDELEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_FOREST_EUCLIDE_1849@",
+        "1 WIFE @I_LAA_FOREST_EMMA_BORDELEAU_1854@",
+        "1 MARR\n2 DATE 28 JUL 1874\n2 PLAC St-Patrice de Rawdon, Montcalm, Québec, Canada\n2 SOUR @S_LAA_FOREST_EUCLIDE_1849@",
+        "1 SOUR @S_LAA_FOREST_EUCLIDE_1849@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_FABIAN_LAURA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_FABIAN_1925@",
+        "1 WIFE @I_LAA_CLOR_LAURA_1931@",
+        "1 CHIL @I_LAA_CLOR_ROSE_POHL@",
+        "1 MARR\n2 DATE 1 OCT 1949\n2 PLAC Ruth, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_FABIAN_2015@",
+        "1 SOUR @S_LAA_CLOR_FABIAN_2015@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_MARIE_LAWRENCE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_LAWRENCE_KLEE@",
+        "1 WIFE @I_LAA_CLOR_MARIE_1929@",
+        "1 MARR\n2 DATE 30 APR 1949\n2 PLAC Forestville, Michigan, USA\n2 SOUR @S_LAA_CLOR_MARIE_2022@",
+        "1 SOUR @S_LAA_CLOR_MARIE_2022@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_REGINA_LAVERNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_LAVERNE_1926@",
+        "1 WIFE @I_LAA_CLOR_REGINA_1931@",
+        "1 MARR\n2 DATE 8 NOV 1952\n2 PLAC Forestville, Michigan, USA\n2 SOUR @S_LAA_CLOR_REGINA_2021@",
+        "1 SOUR @S_LAA_CLOR_REGINA_2021@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_GERALD_PRISCILLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_GERALD_1935@",
+        "1 WIFE @I_LAA_CLOR_PRISCILLA_1938@",
+        "1 MARR\n2 DATE 29 JUN 1963\n2 PLAC Flint, Michigan, USA\n2 SOUR @S_LAA_CLOR_GERALD_2022@",
+        "1 SOUR @S_LAA_CLOR_GERALD_2022@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_LUKE_NORA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_LUKE_SR@",
+        "1 WIFE @I_LAA_CLOR_NORA_1928@",
+        "1 CHIL @I_LAA_CLOR_GEORGE_1955@",
+        "1 CHIL @I_LAA_CLOR_LUKE_JR@",
+        "1 CHIL @I_LAA_CLOR_JOHN_SON@",
+        "1 MARR\n2 DATE 22 MAR 1947\n2 PLAC Ruth, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_NORA_2018@",
+        "1 SOUR @S_LAA_CLOR_NORA_2018@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_GERALD_MATTHEW",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_GERALD_1935@",
+        "1 CHIL @I_LAA_CLOR_MATTHEW_1964@",
+        "1 SOUR @S_LAA_CLOR_MATTHEW_2026@"
       ]
     },
     {
@@ -40509,6 +41264,16 @@
       ]
     },
     {
+      "id": "S_LAA_CLOR_PATRICIA_2024",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Patricia Clor obituary, 9 July 2024; parents and siblings",
+        "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/patricia-clor-obituary?id=55558282"
+      ]
+    },
+    {
       "id": "S_LAA_MESSING_MAGDALAIN_KRANZ_2004",
       "kind": "SOUR",
       "before": null,
@@ -41013,6 +41778,259 @@
       ]
     },
     {
+      "id": "S_LAA_FOREST_ISAIE_BEAUGRAND_1888",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Sophie Beaugrand married Isaie Forest 1 June 1888 at St-Ambroise",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488686"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_STRASILE_1838",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Eustrasie Forest baptism 30 Oct 1838; marriage 4 Aug 1857; Leon Pelletier baptism FamilySearch Rg Saint-Sulpice 1785-1836 p655",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2203697"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_HERMELINE_1840",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Hermeline Forest marriage St-Ambroise M-3 1 Apr 1856; Leon Ratelle baptism Berthierville B-215; Lanoraie burial 21 Nov 1878",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1959542"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_URGEL_1842",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Janvier Urgel Forest and Marie-Louise Elisa Mousseau; St-Ambroise Rawdon and Ste-Geneviève registers",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488518"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_EUCLIDE_1849",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Euclide Forest marriage Emma Bordeleau FamilySearch act Rawdon 28 Jul 1874",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1948736"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_ERNESTINE_1854",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Ernestine Forest and Edouard Ratelle marriage 16 February 1874, repertoire St-Ambroise-de-Kildare 1832–1992",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087066"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_ERNESTINE_MESAI_EUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil records index: Edouard Ratel and Ernestine Forest married 1874 St-Ambroise-de-Kildare",
+        "1 WWW https://www.mesaieux.com/genealogie/edouard_ratelle"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_EMMA_CHEVALIER_1888",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Emma Forest and Francois Chevalier: marriage 26 June 1888 St-Ambroise, dates and parents; names corroborated by Mesaieux vital index",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=552839&pid=552822"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_EMMA_MESAI_EUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil records index: Emma Forest 1888 Chevalier, 1916 Belisle and 1932 Vigneault marriages, St-Ambroise-de-Kildare",
+        "1 WWW https://www.mesaieux.com/genealogie/emma_forest"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_EMMA_BELISLE_1916",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Emma Forest and Joseph Belisle marriage 1 February 1916 St-Ambroise; birth death and occupation details",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552845"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_EMMA_VIGNEAULT_1932",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Emma Forest and Odilon-Bourgeois Vigneault marriage 26 October 1932 St-Ambroise; birth and death dates",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=552787"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_OMER_RATELLE_1875",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Omer Ratelle son of Edouard and Ernestine, burial 24 April 1957 from Sacré-Coeur-de-Jésus Crabtree Mills parish repertoire; occupation dairy and lumber merchant",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2087036"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_FABIAN_2015",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fabian Clor obituary, Huron Daily Tribune, 2015",
+        "1 WWW https://www.michigansthumb.com/news/article/Fabian-Clor-7269015.php",
+        "1 _PHOTO @I_LAA_CLOR_FABIAN_1925@"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_GABRIEL_1998",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gabriel Benedict Clor obituary transcript, Huron County MIGenWeb",
+        "1 WWW https://www.migenweb.org/huron/research/A_M_obit.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_MARIE_2022",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie Klee funeral home obituary, 2022",
+        "1 WWW https://www.smigielskifuneralhomes.com/obituaries/marie-klee",
+        "1 _PHOTO @I_LAA_CLOR_MARIE_1929@"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_REGINA_2021",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Regina Hanselman obituary, Thumbnet 2021",
+        "1 WWW https://thumbnet.net/obits/results.php?page=2&year=2021"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_BENJAMIN_VA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL VA burial listing, Benjamin J. Clor, Army corporal",
+        "1 WWW https://www.interment.net/united-states/michigan/veterans-burials/records.php?page=320"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_GERALD_2022",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gerald Clor and Laura Clor obituaries, Thumbnet 2022",
+        "1 WWW https://thumbnet.net/obits/results.php?page=15&year=2022",
+        "1 _PHOTO @I_LAA_CLOR_GERALD_1935@"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_NORA_2018",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nora Clor obituary, Thumbnet 2018",
+        "1 WWW https://thumbnet.net/obits/results.php?page=14&year=2018"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_LAWRENCE_2007",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lawrence J Klee obituary, Huron Daily Tribune",
+        "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/lawrence-klee-obituary?id=25432307"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_LAVERNE_2017",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LaVerne Hanselman obituary, Huron Daily Tribune",
+        "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/laverne-hanselman-obituary?id=15610597"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_MATTHEW_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Matthew Gerald Clor funeral home obituary, 2026",
+        "1 WWW https://www.sharpfuneralhomes.com/obituaries/matthew-clor"
+      ]
+    },
+    {
+      "id": "S_LAA_CLOR_GEORGE_2014",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL George Howard Clor obituary, Thumbnet 2014",
+        "1 WWW https://thumbnet.net/obits/results.php?page=7&year=2014"
+      ]
+    },
+    {
+      "id": "S_LAA_AYET_JOSEPH_NOS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines cited genealogy for Joseph Hayet-Malo, 1791–1857, marriage 1818.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488737"
+      ]
+    },
+    {
+      "id": "S_LAA_AYET_JOSEPH_SGQ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique canadienne-française, L’Ancêtre vol. 17 no. 6 p. 238 response 1800, marriage 30 Mar 1818 Joseph Ayet-Malo and Marie Anne Madeleine Gravel, named parents.",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V17-N06.pdf#page=39"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -41110,6 +42128,16 @@
       "add": [
         "1 TITL FrancoGene GFAN family 4535, Nicolas Housseau and Marguerite Bolduc marriage before 1658, from Troyes. Exact date unverified.",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4535"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_ISAIE_HAYET_1837",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited compilation: Isaie Forest and Rose Hayet marriage 2 Oct 1837 St-Paul; child list and death dates",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488657"
       ]
     },
     {

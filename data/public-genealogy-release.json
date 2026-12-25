@@ -30414,7 +30414,8 @@
         "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
         "1 SOUR @S_LAA_DU6_CECILE@",
         "1 SOUR @S_LAA_DU6_CECILE_EXILE@",
-        "1 FAMS @F_LAA_DU6_CECILE_JAC@"
+        "1 FAMS @F_LAA_DU6_CECILE_JAC@",
+        "1 BURI\n2 DATE 28 FEB 1780\n2 PLAC Saint-Martin, Chantenay, France\n2 SOUR @S_LAA_DU8_CECILE@"
       ]
     },
     {
@@ -31408,7 +31409,8 @@
         "1 BIRT\n2 DATE ABT 1717",
         "1 SOUR @S_LAA_DU6_CECILE@",
         "1 FAMC @F_LAA_DU6_CECILE_JAC@",
-        "1 FAMS @F_LAA_DU6_HEL@"
+        "1 FAMS @F_LAA_DU6_HEL@",
+        "1 BAPM\n2 DATE 24 NOV 1717\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@"
       ]
     },
     {
@@ -31444,7 +31446,8 @@
         "1 FAMS @F_LAA_DU6_JJ1@",
         "1 FAMS @F_LAA_DU6_JJ2@",
         "1 SOUR @S_LAA_DU7_LEBLANC@",
-        "1 DEAT\n2 DATE NOV 1781\n2 PLAC Chantenay, Loire-Atlantique, France\n2 SOUR @S_LAA_DU7_LEBLANC@"
+        "1 DEAT\n2 DATE NOV 1781\n2 PLAC Chantenay, Loire-Atlantique, France\n2 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 BAPM\n2 DATE 22 JAN 1723\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@"
       ]
     },
     {
@@ -31458,7 +31461,8 @@
         "1 BIRT\n2 DATE BEF 1748",
         "1 SOUR @S_LAA_DU6_CECILE@",
         "1 FAMC @F_LAA_DU6_CECILE_JAC@",
-        "1 FAMS @F_LAA_DU6_MAD@"
+        "1 FAMS @F_LAA_DU6_MAD@",
+        "1 BAPM\n2 DATE 17 DEC 1720\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@"
       ]
     },
     {
@@ -32237,7 +32241,9 @@
         "1 BIRT\n2 DATE 14 MAR 1768\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_LEBLANC@",
         "1 SOUR @S_LAA_DU7_LEBLANC@",
         "1 SOUR @S_LAA_DU7_BERGERE@",
-        "1 FAMC @F_LAA_DU6_JJ2@"
+        "1 FAMC @F_LAA_DU6_JJ2@",
+        "1 BURI\n2 DATE 22 APR 1820\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JB@",
+        "1 FAMS @F_LAA_DU8_JB_MB@"
       ]
     },
     {
@@ -32251,7 +32257,10 @@
         "1 BIRT\n2 DATE 6 MAR 1770\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_LEBLANC@",
         "1 SOUR @S_LAA_DU7_LEBLANC@",
         "1 SOUR @S_LAA_DU7_BERGERE@",
-        "1 FAMC @F_LAA_DU6_JJ2@"
+        "1 FAMC @F_LAA_DU6_JJ2@",
+        "1 DEAT\n2 DATE 8 AUG 1844\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MG@",
+        "1 BURI\n2 DATE 8 AUG 1844\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_MG@",
+        "1 FAMS @F_LAA_DU8_MG_PV@"
       ]
     },
     {
@@ -32290,6 +32299,515 @@
       "add": [
         "1 FAMC @F_LAA_CARMELA_BORG_CHILDREN@",
         "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+      ]
+    },
+    {
+      "id": "I350133339348",
+      "kind": "INDI",
+      "before": "cc6fd6c72f380de2b3a3a7fd3eff00b9a145a08b76af6a4029ea92aeca0ec7bb",
+      "drop": [
+        "1 NAME Philibert II /De Mottin/",
+        "1 NAME Philibert II \"the Handsome\" /de Savoie/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Philibert /de Mottin/\n2 GIVN Philibert\n2 SURN de Mottin",
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129143@",
+        "1 SOUR @S_LAA_SAVOY_CESR_PHILIBERT@"
+      ]
+    },
+    {
+      "id": "I350133339208",
+      "kind": "INDI",
+      "before": "3c29fde90b307d55132b3196c6152d0a056dca83a131a6d1b9263a13bcd7b876",
+      "drop": [
+        "1 NAME Jean Seigneur /De Mottin/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Jean /de Motin/\n2 GIVN Jean\n2 SURN de Motin",
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129139@"
+      ]
+    },
+    {
+      "id": "I350133339413",
+      "kind": "INDI",
+      "before": "95f67dde3a381f0b34541b2f3df5295cddb369730b881b852abf48f077c5bfeb",
+      "drop": [
+        "1 FAMC @F1829@",
+        "1 FAMS @F206@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129147@"
+      ]
+    },
+    {
+      "id": "I350133339459",
+      "kind": "INDI",
+      "before": "bbf02e26e67ffb4841377fe20d9902378d157bdb46d9fd2d7cc905ab372013eb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129147@"
+      ]
+    },
+    {
+      "id": "I350133339368",
+      "kind": "INDI",
+      "before": "714bbbce32c7050fa6905057596661122b3d677cc36087aae9d05844b23f62c2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129143@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_FRAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_CECILE@",
+        "1 BAPM\n2 DATE 3 MAR 1726\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_JOS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_CECILE@",
+        "1 BAPM\n2 DATE 11 DEC 1729\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_DOM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dominique /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_CECILE@",
+        "1 BAPM\n2 DATE 29 OCT 1731\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_CAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Casimir /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_CECILE@",
+        "1 BAPM\n2 DATE 3 MAR 1734\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_DU8_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_CRESP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Crespin /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_CRESP@",
+        "1 BIRT\n2 DATE ABT 1751\n2 PLAC Acadia\n2 SOUR @S_LAA_DU8_CRESP@",
+        "1 FAMC @F_LAA_DU6_JJ1@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_CLAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_CLAIRE@",
+        "1 BIRT\n2 DATE ABT 1753\n2 PLAC Acadia\n2 SOUR @S_LAA_DU8_CLAIRE@",
+        "1 FAMC @F_LAA_DU6_JJ1@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_MM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_MM@",
+        "1 BIRT\n2 DATE 16 FEB 1767\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU8_MM@",
+        "1 BAPM\n2 DATE 16 FEB 1767\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU8_MM@",
+        "1 BURI\n2 DATE 6 AUG 1767\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU8_MM@",
+        "1 FAMC @F_LAA_DU6_JJ2@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_ANG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique Cécile /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_ANG@",
+        "1 BIRT\n2 DATE 12 FEB 1772\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU8_ANG@",
+        "1 BAPM\n2 DATE 12 FEB 1772\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU8_ANG@",
+        "1 BURI\n2 DATE 28 JAN 1779\n2 PLAC Chantenay, France\n2 SOUR @S_LAA_DU8_ANG@",
+        "1 FAMC @F_LAA_DU6_JJ2@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_JJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Jacques /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_JJ@",
+        "1 BAPM\n2 DATE 27 JUN 1776\n2 PLAC Chantenay, France\n2 SOUR @S_LAA_DU8_JJ@",
+        "1 BURI\n2 DATE 21 JAN 1779\n2 PLAC Chantenay, France\n2 SOUR @S_LAA_DU8_JJ@",
+        "1 FAMC @F_LAA_DU6_JJ2@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_MB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Boudrot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_MB@",
+        "1 BAPM\n2 DATE 5 DEC 1775\n2 PLAC Cabahannocer, Louisiana\n2 SOUR @S_LAA_DU8_MB@",
+        "1 BURI\n2 DATE 29 MAY 1853\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MB@",
+        "1 DEAT\n2 DATE 28 MAY 1853\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MB@",
+        "1 FAMS @F_LAA_DU8_JB_MB@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_MAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_MAR@",
+        "1 BIRT\n2 DATE 22 OCT 1795\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MAR@",
+        "1 BAPM\n2 DATE 4 SEP 1796\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MAR@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_ANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Antonia /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_ANT@",
+        "1 BIRT\n2 DATE 29 JAN 1799\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ANT@",
+        "1 BAPM\n2 DATE 24 MAR 1799\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ANT@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_CEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célestine /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_CEL@",
+        "1 BIRT\n2 DATE 29 SEP 1800\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_CEL@",
+        "1 BAPM\n2 DATE 31 MAY 1801\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_CEL@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_LUC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste Lucien /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_LUC@",
+        "1 BIRT\n2 DATE 24 JUL 1802\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_LUC@",
+        "1 BAPM\n2 DATE 29 MAY 1803\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_LUC@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_BAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Basilique /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_BAS@",
+        "1 BIRT\n2 DATE 11 AUG 1805\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_BAS@",
+        "1 BAPM\n2 DATE 28 JAN 1806\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_BAS@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_JC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Casimir /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_JC@",
+        "1 BIRT\n2 DATE 6 JUL 1807\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JC@",
+        "1 BAPM\n2 DATE 3 OCT 1808\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JC@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_EUG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Eugène /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_EUG@",
+        "1 BIRT\n2 DATE 29 DEC 1810\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_EUG@",
+        "1 BAPM\n2 DATE 8 DEC 1811\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_EUG@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_JAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Jacques /LeBlanc/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_JAC@",
+        "1 BIRT\n2 DATE 13 DEC 1812\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JAC@",
+        "1 BAPM\n2 DATE 5 MAY 1813\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JAC@",
+        "1 FAMC @F_LAA_DU8_JB_MB@",
+        "1 SOUR @S_LAA_DU8_AAH@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_INF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /LeBlanc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_INF@",
+        "1 BIRT\n2 DATE SEP 1814\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_INF@",
+        "1 BURI\n2 DATE 19 SEP 1814\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_INF@",
+        "1 FAMC @F_LAA_DU8_JB_MB@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_PV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Victorin /Bourgeois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_PV@",
+        "1 BIRT\n2 DATE ABT 1769\n2 PLAC Louisiana\n2 SOUR @S_LAA_DU8_PV@",
+        "1 BURI\n2 DATE 21 JUN 1825\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_PV@",
+        "1 FAMS @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_PMS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Marie Simon /Bourgeois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_PMS@",
+        "1 BIRT\n2 DATE 19 APR 1796\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_PMS@",
+        "1 BAPM\n2 DATE 10 JUN 1796\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_PMS@",
+        "1 BURI\n2 DATE 20 AUG 1822\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_PMS@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_ALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Aloysia Nathalie /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_ALO@",
+        "1 BIRT\n2 DATE 15 AUG 1798\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ALO@",
+        "1 BAPM\n2 DATE 25 MAR 1799\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ALO@",
+        "1 BURI\n2 DATE 18 SEP 1839\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_ALO@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_DRA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Drausin /Bourgeois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_DRA@",
+        "1 BIRT\n2 DATE 11 JAN 1800\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_DRA@",
+        "1 BAPM\n2 DATE 4 DEC 1800\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_DRA@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_ADE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Adélaïde /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_ADE@",
+        "1 BIRT\n2 DATE 11 OCT 1801\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ADE@",
+        "1 BAPM\n2 DATE 29 NOV 1802\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ADE@",
+        "1 BURI\n2 DATE 14 AUG 1807\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ADE@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_LEO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Céleste Léonise /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_LEO@",
+        "1 BIRT\n2 DATE ABT JUN 1803\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_LEO@",
+        "1 BAPM\n2 DATE 13 DEC 1803\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_LEO@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_ELI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elizabeth /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_ELI@",
+        "1 BIRT\n2 DATE 14 SEP 1805\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ELI@",
+        "1 BAPM\n2 DATE 11 NOV 1806\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_ELI@",
+        "1 BURI\n2 DATE 18 JAN 1839\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_ELI@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_CLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Claire /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_DU8_CLA@",
+        "1 BIRT\n2 DATE 3 AUG 1807\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_CLA@",
+        "1 BAPM\n2 DATE 10 OCT 1809\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_CLA@",
+        "1 BURI\n2 DATE 28 AUG 1864\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_DU8_CLA@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU8_MLU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Lucien /Bourgeois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_DU8_MLU@",
+        "1 BIRT\n2 DATE 27 MAY 1809\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MLU@",
+        "1 BAPM\n2 DATE 10 OCT 1809\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MLU@",
+        "1 FAMC @F_LAA_DU8_MG_PV@"
+      ]
+    },
+    {
+      "id": "I350133442853",
+      "kind": "INDI",
+      "before": "c9bf4fc858d881b5c32fe435c5e996cfe6d9de4cab2036688d1266fec4dcbdec",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MONTHELON_GFAN_129146@"
+      ]
+    },
+    {
+      "id": "I350133442854",
+      "kind": "INDI",
+      "before": "5eb90dd2c6deb8a9e8f6c24c6e38d0afb5cb009be19bf4660f14faa5792d8218",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_MONTHELON_GFAN_129146@"
+      ]
+    },
+    {
+      "id": "I350133441831",
+      "kind": "INDI",
+      "before": "c4573d0d660601c0c40bf55ff744f34dab161932dec98d2c1358825cecd5421f",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_CHANTEPINOT_GFAN_129142@"
+      ]
+    },
+    {
+      "id": "I352435524214",
+      "kind": "INDI",
+      "before": "6cf9600910092c682dd862c2813d04858bdac409755331ea10fc850732adbbde",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_DIANA_SCHAFFER_OBITUARY_2025@"
       ]
     },
     {
@@ -42353,7 +42871,11 @@
         "1 CHIL @I_LAA_DU6_HEL@",
         "1 CHIL @I_LAA_DU6_MARG@",
         "1 CHIL @I_LAA_DU6_JJ@",
-        "1 CHIL @I_LAA_DU6_MAD@"
+        "1 CHIL @I_LAA_DU6_MAD@",
+        "1 CHIL @I_LAA_DU8_FRAN@",
+        "1 CHIL @I_LAA_DU8_JOS@",
+        "1 CHIL @I_LAA_DU8_DOM@",
+        "1 CHIL @I_LAA_DU8_CAS@"
       ]
     },
     {
@@ -42415,7 +42937,9 @@
         "1 HUSB @I_LAA_DU6_JJ@",
         "1 WIFE @I_LAA_DU6_URS@",
         "1 MARR\n2 DATE ABT 1751\n2 PLAC Acadia",
-        "1 SOUR @S_LAA_DU6_CECILE@"
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 CHIL @I_LAA_DU8_CRESP@",
+        "1 CHIL @I_LAA_DU8_CLAIRE@"
       ]
     },
     {
@@ -42429,7 +42953,10 @@
         "1 MARR\n2 DATE 4 FEB 1766\n2 PLAC Saint-Servan, France",
         "1 SOUR @S_LAA_DU6_CECILE@",
         "1 CHIL @I_LAA_DU7_JJ_JB@",
-        "1 CHIL @I_LAA_DU7_JJ_MG@"
+        "1 CHIL @I_LAA_DU7_JJ_MG@",
+        "1 CHIL @I_LAA_DU8_MM@",
+        "1 CHIL @I_LAA_DU8_ANG@",
+        "1 CHIL @I_LAA_DU8_JJ@"
       ]
     },
     {
@@ -42669,6 +43196,105 @@
         "1 WIFE @I_LAA_CARMELA_CAUCHI_BORG@",
         "1 CHIL @I352464670369@",
         "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+      ]
+    },
+    {
+      "id": "F131",
+      "kind": "FAM",
+      "before": "004a86c38fa891a9710a754d0cdbd48e25d934fe6eb4faa041e6aae682faf875",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1460\n2 PLAC France",
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129147@"
+      ]
+    },
+    {
+      "id": "F265",
+      "kind": "FAM",
+      "before": "010d206410bb50e5fdf8172cfcdfd9e831b6abd9ee8a92d09104951b3f8bb68d",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1490\n2 PLAC France",
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129143@"
+      ]
+    },
+    {
+      "id": "F363",
+      "kind": "FAM",
+      "before": "1815246b2417fc09e4aa33ab6c8b7e2737c4fb5e1f67b1b9069028acf3969f69",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE ABT 1530\n2 PLAC France",
+        "1 SOUR @S_LAA_MOTTIN_GFAN_129139@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU8_JB_MB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_JJ_JB@",
+        "1 WIFE @I_LAA_DU8_MB@",
+        "1 SOUR @S_LAA_DU8_JB@",
+        "1 MARR\n2 DATE 19 JAN 1795\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_JB@",
+        "1 CHIL @I_LAA_DU8_MAR@",
+        "1 CHIL @I_LAA_DU8_ANT@",
+        "1 CHIL @I_LAA_DU8_CEL@",
+        "1 CHIL @I_LAA_DU8_LUC@",
+        "1 CHIL @I_LAA_DU8_BAS@",
+        "1 CHIL @I_LAA_DU8_JC@",
+        "1 CHIL @I_LAA_DU8_EUG@",
+        "1 CHIL @I_LAA_DU8_JAC@",
+        "1 CHIL @I_LAA_DU8_INF@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU8_MG_PV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU8_PV@",
+        "1 WIFE @I_LAA_DU7_JJ_MG@",
+        "1 SOUR @S_LAA_DU8_MG@",
+        "1 MARR\n2 DATE 26 APR 1795\n2 PLAC St. James, Louisiana\n2 SOUR @S_LAA_DU8_MG@",
+        "1 CHIL @I_LAA_DU8_PMS@",
+        "1 CHIL @I_LAA_DU8_ALO@",
+        "1 CHIL @I_LAA_DU8_DRA@",
+        "1 CHIL @I_LAA_DU8_ADE@",
+        "1 CHIL @I_LAA_DU8_LEO@",
+        "1 CHIL @I_LAA_DU8_ELI@",
+        "1 CHIL @I_LAA_DU8_CLA@",
+        "1 CHIL @I_LAA_DU8_MLU@"
+      ]
+    },
+    {
+      "id": "F2362",
+      "kind": "FAM",
+      "before": "f2b78a198abbfa9dff24e1f4c0a34167fe7c5021a6107c750bef414463b95afa",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1490\n2 PLAC France",
+        "1 SOUR @S_LAA_MONTHELON_GFAN_129146@"
+      ]
+    },
+    {
+      "id": "F1670",
+      "kind": "FAM",
+      "before": "df3e7dac419bf9d05ee99291def514e537a8717c6eee8a23ccf4d64c556fdf39",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1530\n2 PLAC France",
+        "1 SOUR @S_LAA_CHANTEPINOT_GFAN_129142@"
       ]
     },
     {
@@ -56593,6 +57219,16 @@
       ]
     },
     {
+      "id": "S_LAA_DU8_CECILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Charles-des-Mines registers SGA-2 pp. 4, 22, 37, 65, 95, 113, 133, 155; Cécile Dupuis burial BMS-3E250/8 image 15/76; 1752 La Roque census; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://mymanymothers.com/2022/03/cecile-dupuis-leblanc/"
+      ]
+    },
+    {
       "id": "S_LAA_DU5_ANTOINE",
       "kind": "SOUR",
       "before": null,
@@ -56713,6 +57349,26 @@
       ]
     },
     {
+      "id": "S_LAA_DU8_JB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-James marriage SJA-2,28; burial SJA-4,47a; 1785 ship La Bergere household 46; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=14&p=jean+baptiste"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_MG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage SJA-2,30-31, burial SMI-4,175; Robichaux Saint-Malo p.568 family 641; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=1&p=marie+genevieve"
+      ]
+    },
+    {
       "id": "S_LAA_CARMELA_BORG_OBIT_1998",
       "kind": "SOUR",
       "before": null,
@@ -56730,6 +57386,325 @@
       "add": [
         "1 TITL Macomb Daily obituary of Rose Szwejk, October 2016; confirms birth surname Cauchi of sister Carmela Borg",
         "1 WWW https://www.legacy.com/us/obituaries/macombdaily/name/rose-szwejk-obituary?id=11911865"
+      ]
+    },
+    {
+      "id": "S_LAA_MOTTIN_GFAN_129143",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129143, citing Couillard-Després, Charles de Saint-Étienne de la Tour et son temps (1930); pedigree provisional, original archive not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129143"
+      ]
+    },
+    {
+      "id": "S_LAA_SAVOY_CESR_PHILIBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL CESR RicercarDataLab: Philibert II de Savoie, 1480–1504, Duke of Savoy; distinct from seigneur de Corcelles",
+        "1 WWW https://ricercardatalab.cesr.univ-tours.fr/en/people/476/"
+      ]
+    },
+    {
+      "id": "S_LAA_MOTTIN_GFAN_129139",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129139, citing Couillard-Després (1930), Motin–Terroux, original archive not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129139"
+      ]
+    },
+    {
+      "id": "S_LAA_MOTTIN_GFAN_129147",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129147, citing Couillard-Després (1930), Mottin–Buenc; pedigree provisional, original archive not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129147"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_CRESP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux Saint-Malo p.568 family 641; Rieder La Rochette Papers pp.87,92; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=crespin"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_AAH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian Ancestral Home Daniel LeBlanc reconstruction families 81 and 130; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://www.acadian-home.org/genealogy-daniel-leblanc1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_CLAIRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux Saint-Malo p.568 family 641; Rieder La Rochette Papers pp.87,92; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=4&p=claire"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_MM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux Saint-Malo p.568 family 641; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=26&p=marie+madeleine"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_ANG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux Saint-Malo p.568 family 641; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=angelique+cecile"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_JJ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux Acadian Exiles in Nantes p.116 family 213; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=3&p=jean+jacques"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_MB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-James baptism Diocese Baton Rouge vol.2 p.117, marriage SJA-2,28 and burial SJA-4,83; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=boudrot&oc=15&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_MAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,142; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=39&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_ANT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,179; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=marie+antonia"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_CEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,216; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=1&p=celestine"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_LUC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,261; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=jean+baptiste+lucien"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_BAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,298; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=marguerite+basilique"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_JC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,334; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=joseph+casimir"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_EUG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,355; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&p=simon+eugene"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_JAC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,365; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=5&p=jean+jacques"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_INF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records vol.3 p.527 SJA-4,38a; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=le+blanc&oc=5&p=x"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_PV",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage SJA-2,30-31; burial SMI-4,63; Cabahannocer 1777 census; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=pierre+victorin"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_PMS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,138; SJA-4,51; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=pierre+marie+simon"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_ALO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,179; SMI-4,140; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+aloysia+nathalie"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_DRA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,208; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=maria+drausin"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_ADE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records Diocese Baton Rouge vol.2 p.134; SJA-4,30; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+adelaide"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_LEO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records Diocese Baton Rouge vol.2 p.136; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+celeste+leonise"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_ELI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SJA-3,311; SMI-4,136; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+elizabeth"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_CLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SMI-3,2; SMI-22,7; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+claire"
+      ]
+    },
+    {
+      "id": "S_LAA_DU8_MLU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diocese of Baton Rouge Catholic Church Records SMI-3,2; cited transcription or register-linked compilation, original image uninspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=bourgeois&p=marie+lucien"
+      ]
+    },
+    {
+      "id": "S_LAA_MONTHELON_GFAN_129146",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129146, citing Couillard-Després (1930), Monthelon–Moissan; provisional pedigree, original archive not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129146"
+      ]
+    },
+    {
+      "id": "S_LAA_CHANTEPINOT_GFAN_129142",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129142, citing Couillard-Després (1930), Chantepinot–Monthelon; provisional pedigree, original archive not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129142"
+      ]
+    },
+    {
+      "id": "S_LAA_DIANA_SCHAFFER_OBITUARY_2025",
+      "kind": "SOUR",
+      "before": "a0c5123500772f007db80916232083c9000e207e466521e5836e65f2d98ad9cb",
+      "drop": [],
+      "add": [
+        "1 WWW https://www.uppermichiganssource.com/2025/10/30/diana-t-schaffer-ishpeming-mi-july-29-1939-october-28-2025/"
       ]
     },
     {
@@ -58796,6 +59771,46 @@
       "retire": true
     },
     {
+      "id": "I350133442165",
+      "kind": "INDI",
+      "before": "0c736624aff292d06e7928a4a7fa431d5b0316b2390151d516f36f822ac9df6e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350133442167",
+      "kind": "INDI",
+      "before": "ec5a20b88ce75aefcc101c3ac42d8fb5208aea241e6490e4bd8103fa22037dcd",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350133442169",
+      "kind": "INDI",
+      "before": "effbf76436e31c765cf7e8ce48508c4b00a6704ed31c28dd1be39cc85230984a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1829",
+      "kind": "FAM",
+      "before": "0e251d0d7421afc2435ceb18218438595c7c375738ae262d551726a74120f1a1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F206",
+      "kind": "FAM",
+      "before": "54eaddb32a89c4affce1b60794b2cd02176f3bc2e0b35203cc4cc79a70e33ac6",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -59096,6 +60111,18 @@
     [
       "I350133272771",
       "I350039331153"
+    ],
+    [
+      "I350133442165",
+      "I350133339413"
+    ],
+    [
+      "I350133442167",
+      "I350133339459"
+    ],
+    [
+      "I350133442169",
+      "I350133339368"
     ]
   ],
   "aliasHistoricalYears": [
@@ -59153,6 +60180,21 @@
       "I48570991453",
       "I48570991452",
       1741
+    ],
+    [
+      "I350133442165",
+      "I350133339413",
+      1460
+    ],
+    [
+      "I350133442167",
+      "I350133339459",
+      1460
+    ],
+    [
+      "I350133442169",
+      "I350133339368",
+      1490
     ]
   ]
 }

@@ -14184,14 +14184,30 @@
     {
       "id": "I_LAA_F28_LEBLANC_MC",
       "take": [
-        "SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+        "SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "BIRT",
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "DEAT"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
       ]
     },
     {
       "id": "I40538616684",
       "take": [
         "FAMS @F_LAA_F28_LEBLANC_MC@",
-        "SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+        "SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "BIRT",
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "BAPM",
+        "DEAT"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT"
       ]
     },
     {
@@ -14235,6 +14251,344 @@
       "take": [
         "SOUR @S_LAA_F28_WHITE@"
       ]
+    },
+    {
+      "id": "I48570991452",
+      "take": [
+        "DEAT",
+        "NAME",
+        "FAMS @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIN",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_PIERRE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_ELISABETH"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_LOUISE"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_MOORE_ANGELIQUE@",
+        "FAMS @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_CHARLES"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_BAPTISTE"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_BRIGITTE"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_FLORIAN"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ROSE_DUROCHER",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_PIERRE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_1796"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_STANISLAS_MOORE",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_MOORE_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_MOORE"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE_GOULET",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_GOULET"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE_GOULET"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_NOEL",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE_NOEL"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_EDOUARD_NOEL"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_LEROUX",
+      "take": [
+        "FAMS @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_1814"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_HENRIETTE_1816"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_EDOUARD"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_DELPHINE"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JULIE_CAROLINE"
+    },
+    {
+      "id": "I40538616686",
+      "drop": [
+        "FAMC @F28@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "DEAT",
+        "SOUR @S_LAA_IGNACE_JOSEPH1743READ@",
+        "SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@",
+        "FAMS @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_MARG",
+      "take": [
+        "SOUR @S_LAA_IGNACE_MARGUERITE1735@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@",
+        "BAPM"
+      ],
+      "drop": [
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_ANTOINE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_SIMON",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_FRANCOISE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_BLANCHE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@",
+        "FAMS @F_LAA_IGNACE_BLANCHE_DOUCET@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_DOUCET",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMS @F_LAA_IGNACE_BLANCHE_DOUCET@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JOSEPH",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JEAN",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_SEN",
+      "take": [
+        "SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
+        "FAMS @F_LAA_IGNACE_PIERRE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MADELEINE_GIROUARD",
+      "take": [
+        "SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F2890@",
+        "FAMS @F_LAA_IGNACE_PIERRE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_1713",
+      "take": [
+        "SOUR @S_LAA_IGNACE_PIERRE@",
+        "FAMC @F_LAA_IGNACE_PIERRE_GIROUARD@",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMS @F_LAA_IGNACE_PIERRE_MARIE@",
+        "FAMS @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ],
+      "drop": [
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MARIE_JOSEPHE_LEBLANC",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMS @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_MARIE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_JEAN",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_CATHERINE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_BRIGITTE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_SIMON",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_FRANCOISE_DAIGRE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMS @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_ANSELME",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_SIMON_LOUIS",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MARGUERITE_1744",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "FAMS @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_JEAN_CHARLES1766",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "FAMC @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_BASILE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_BASILE@",
+        "FAMC @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_MARVIN"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_DELORES"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_LLOYD"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_RUSSELL"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_ANN"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_JOHN_DRELICH"
     }
   ],
   "families": [
@@ -14412,7 +14766,8 @@
         "CHIL @I48574027859@",
         "SOUR",
         "CHIL @I_LAA_MARGUERITE_GIROUARD_DOUCET_1682@",
-        "SOUR @S_LAA_GIROUARD_GAUTROT_1693_LAC@"
+        "SOUR @S_LAA_GIROUARD_GAUTROT_1693_LAC@",
+        "CHIL @I_LAA_IGNACE_MADELEINE_GIROUARD@"
       ]
     },
     {
@@ -16049,7 +16404,8 @@
         "HUSB @I40538616712@",
         "WIFE @I_LAA_MADELEINE_LANDRY_1656@",
         "MARR",
-        "SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+        "SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "CHIL @I_LAA_IGNACE_PIERRE_SEN@"
       ]
     },
     {
@@ -18528,7 +18884,8 @@
         "MARR"
       ],
       "drop": [
-        "MARR"
+        "MARR",
+        "CHIL @I48570991453@"
       ]
     },
     {
@@ -18557,7 +18914,8 @@
       "id": "F28",
       "drop": [
         "MARR",
-        "CHIL @I40538616696@"
+        "CHIL @I40538616696@",
+        "CHIL @I40538616686@"
       ],
       "take": [
         "MARR",
@@ -18587,7 +18945,16 @@
       "id": "F_LAA_F28_DUGAS_J"
     },
     {
-      "id": "F_LAA_F28_LEBLANC_MC"
+      "id": "F_LAA_F28_LEBLANC_MC",
+      "take": [
+        "CHIL @I_LAA_IGNACE_1712_MARG@",
+        "CHIL @I_LAA_IGNACE_1712_ANTOINE@",
+        "CHIL @I_LAA_IGNACE_1712_SIMON@",
+        "CHIL @I_LAA_IGNACE_1712_FRANCOISE@",
+        "CHIL @I_LAA_IGNACE_1712_BLANCHE@",
+        "CHIL @I_LAA_IGNACE_1712_JOSEPH@",
+        "CHIL @I_LAA_IGNACE_1712_JEAN@"
+      ]
     },
     {
       "id": "F_LAA_F28_DUGAS_JO"
@@ -18609,6 +18976,74 @@
     },
     {
       "id": "F_LAA_F28_LEBLANC_M"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_MARIN_ELISABETH"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_PIERRE_ROSE"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_MOORE_ANGELIQUE"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_GOULET_ANGELIQUE"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_NOEL_VERONIQUE"
+    },
+    {
+      "id": "F_LAA_GOURDEAU_JOSEPH_GENEVIEVE"
+    },
+    {
+      "id": "F_LAA_IGNACE_BLANCHE_DOUCET",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_GIROUARD",
+      "take": [
+        "SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "CHIL @I_LAA_IGNACE_PIERRE_1713@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_MARIE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "CHIL @I40538616686@",
+        "CHIL @I_LAA_IGNACE_1740_MARIE@",
+        "CHIL @I_LAA_IGNACE_1740_JEAN@",
+        "CHIL @I_LAA_IGNACE_1740_CATHERINE@",
+        "CHIL @I_LAA_IGNACE_1740_BRIGITTE@",
+        "CHIL @I_LAA_IGNACE_1740_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_DAIGRE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_DECL@",
+        "CHIL @I_LAA_IGNACE_ANSELME@",
+        "CHIL @I_LAA_IGNACE_SIMON_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_JOSEPH1743_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "CHIL @I_LAA_IGNACE_JEAN_CHARLES1766@",
+        "CHIL @I_LAA_IGNACE_BASILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_BOUCHARD"
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_LLOYD"
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_ANN_DRELICH"
     }
   ],
   "retire": [
@@ -18807,7 +19242,8 @@
     "F2985",
     "I352011025989",
     "F1009",
-    "I48571036756"
+    "I48571036756",
+    "I48570991453"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -18852,7 +19288,8 @@
     "I350178296867",
     "I40538615145",
     "I40538615158",
-    "I352011025989"
+    "I352011025989",
+    "I48570991453"
   ],
   "retainAliasRecords": [
     {
@@ -34514,6 +34951,411 @@
       "id": "I_LAA_F28_LEBLANC_M",
       "sourceId": "S_LAA_F28_WHITE",
       "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115900"
+    },
+    {
+      "id": "I48570991452",
+      "sourceId": "S_LAA_GOURDEAU_PARENTS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=112760"
+    },
+    {
+      "id": "I48570991452",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I48570991452",
+      "sourceId": "S_LAA_GOURDEAU_REHAB",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-92F1?i=515"
+    },
+    {
+      "id": "I48570991452",
+      "sourceId": "S_LAA_GOURDEAU_ELISABETH_DEATH",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S98K-X?i=93"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIN",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIN",
+      "sourceId": "S_LAA_GOURDEAU_REHAB",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-92F1?i=515"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE",
+      "sourceId": "S_LAA_GOURDEAU_PIERRE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1409628"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_ELISABETH",
+      "sourceId": "S_LAA_GOURDEAU_COLLATERAL",
+      "url": "https://eleonoredegrandmaison.ca/fr/n51.htm"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_ELISABETH",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_LOUISE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE",
+      "sourceId": "S_LAA_GOURDEAU_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1416968"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_CHARLES",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_BAPTISTE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_BRIGITTE",
+      "sourceId": "S_LAA_GOURDEAU_COLLATERAL",
+      "url": "https://eleonoredegrandmaison.ca/fr/n51.htm"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_BRIGITTE",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_FLORIAN",
+      "sourceId": "S_LAA_GOURDEAU_COLLATERAL",
+      "url": "https://eleonoredegrandmaison.ca/fr/n51.htm"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_FLORIAN",
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ROSE_DUROCHER",
+      "sourceId": "S_LAA_GOURDEAU_PIERRE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1409628"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_1796",
+      "sourceId": "S_LAA_GOURDEAU_PIERRE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1409628"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_STANISLAS_MOORE",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_MOORE",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE_GOULET",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_GOULET",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE_GOULET",
+      "sourceId": "S_LAA_GOURDEAU_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_NOEL",
+      "sourceId": "S_LAA_GOURDEAU_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1416968"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE_NOEL",
+      "sourceId": "S_LAA_GOURDEAU_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1416968"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_EDOUARD_NOEL",
+      "sourceId": "S_LAA_GOURDEAU_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1416968"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_LEROUX",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_1814",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_HENRIETTE_1816",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_EDOUARD",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_DELPHINE",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JULIE_CAROLINE",
+      "sourceId": "S_LAA_GOURDEAU_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+    },
+    {
+      "id": "I40538616684",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I40538616686",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I40538616686",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1743READ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=1&p=joseph+ignace"
+    },
+    {
+      "id": "I40538616686",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1743",
+      "url": "https://recherche.archives.finistere.fr/viewer/series/medias/collections/EDEPOT/1373EDEPOT/1373EDEPOT_011/?img=FRAD029_1MIEC182_12_0456.jpg"
+    },
+    {
+      "id": "I_LAA_F28_LEBLANC_MC",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_MARG",
+      "sourceId": "S_LAA_IGNACE_MARGUERITE1735",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=6&p=marguerite"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_ANTOINE",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_SIMON",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_FRANCOISE",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_BLANCHE",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_DOUCET",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JOSEPH",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JEAN",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1712",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_SEN",
+      "sourceId": "S_LAA_IGNACE_PARENTS1712",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1278"
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_SEN",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_MADELEINE_GIROUARD",
+      "sourceId": "S_LAA_IGNACE_PARENTS1712",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1278"
+    },
+    {
+      "id": "I_LAA_IGNACE_MADELEINE_GIROUARD",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_1713",
+      "sourceId": "S_LAA_IGNACE_PIERRE",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=1&p=pierre"
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_1713",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_MARIE_JOSEPHE_LEBLANC",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_MARIE",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_JEAN",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_CATHERINE",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_BRIGITTE",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_SIMON",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_FRANCOISE_DAIGRE",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_ANSELME",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_SIMON_LOUIS",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_MARGUERITE_1744",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_MARGUERITE_1744",
+      "sourceId": "S_LAA_IGNACE_JOSEPH1743",
+      "url": "https://recherche.archives.finistere.fr/viewer/series/medias/collections/EDEPOT/1373EDEPOT/1373EDEPOT_011/?img=FRAD029_1MIEC182_12_0456.jpg"
+    },
+    {
+      "id": "I_LAA_IGNACE_JEAN_CHARLES1766",
+      "sourceId": "S_LAA_IGNACE_DECL",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_IGNACE_BASILE",
+      "sourceId": "S_LAA_IGNACE_BASILE",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=richard&p=basile+marie"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_WALTER",
+      "sourceId": "S_LAA_WALTER_MESSING_CEM",
+      "url": "https://www.migenweb.org/huron/research/St_Columbkille2.htm"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_WALTER_SPOUSE",
+      "sourceId": "S_LAA_WALTER_MESSING_MARVIN",
+      "url": "https://www.macalpinefuneralhome.com/obituaries/marvin-messing-2025"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_WALTER_SPOUSE",
+      "sourceId": "S_LAA_WALTER_MESSING_CEM",
+      "url": "https://www.migenweb.org/huron/research/St_Columbkille2.htm"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_MARVIN",
+      "sourceId": "S_LAA_WALTER_MESSING_MARVIN",
+      "url": "https://www.macalpinefuneralhome.com/obituaries/marvin-messing-2025"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_DELORES",
+      "sourceId": "S_LAA_WALTER_MESSING_DELORES",
+      "url": "https://thumbnet.net/obits/results.php?page=9&year=2016"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_LLOYD",
+      "sourceId": "S_LAA_WALTER_MESSING_LLOYD",
+      "url": "https://thumbnet.net/obits/results.php?page=5&year=2020"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_RUSSELL",
+      "sourceId": "S_LAA_WALTER_MESSING_RUSSELL",
+      "url": "https://thumbnet.net/obits/results.php?page=17&year=2016"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_RUSSELL",
+      "sourceId": "S_LAA_WALTER_MESSING_DELORES",
+      "url": "https://thumbnet.net/obits/results.php?page=9&year=2016"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_ANN",
+      "sourceId": "S_LAA_WALTER_MESSING_ANN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2023"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_JOHN_DRELICH",
+      "sourceId": "S_LAA_WALTER_MESSING_ANN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2023"
     }
   ],
   "historicalAliasEvidence": [
@@ -34576,6 +35418,12 @@
       "to": "I48571018149",
       "year": 1547,
       "sourceId": "S_LAA_NICOLAS_HEBERT_CITED_BAPTISM"
+    },
+    {
+      "from": "I48570991453",
+      "to": "I48570991452",
+      "year": 1741,
+      "sourceId": "S_LAA_GOURDEAU_HOUSEHOLD"
     }
   ],
   "publicPhotoSubjects": [
@@ -34790,6 +35638,26 @@
     {
       "id": "I_LAA_LAWRENCE_MESSING_LORRAINE_1941",
       "sourceId": "S_LAA_LAWRENCE_MESSING_LORRAINE_2025"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_MARVIN",
+      "sourceId": "S_LAA_WALTER_MESSING_MARVIN"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_DELORES",
+      "sourceId": "S_LAA_WALTER_MESSING_DELORES"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_LLOYD",
+      "sourceId": "S_LAA_WALTER_MESSING_LLOYD"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_RUSSELL",
+      "sourceId": "S_LAA_WALTER_MESSING_RUSSELL"
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_ANN",
+      "sourceId": "S_LAA_WALTER_MESSING_ANN"
     }
   ],
   "aliasMedia": [

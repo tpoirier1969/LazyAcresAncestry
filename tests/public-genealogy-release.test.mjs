@@ -124,7 +124,16 @@ assert(updatedLeBlanc.rawLines.includes('1 SOUR @S_LAA_RICHARD_BLANC_LG@'));
 assert.equal(after.individuals.get('I48570997602').sex,'F');
 assert(!after.individuals.get('I48571011639').rawLines.some(l=>l.startsWith('1 DEAT')));
 assert.equal(after.families.get('F2890').husb,'I48574027858');
-assert.deepEqual(after.families.get('F2890').children,[...before.families.get('F2890').children,'I48574027859','I_LAA_MARGUERITE_GIROUARD_DOUCET_1682']);
+assert.deepEqual(after.families.get('F2890').children,[...before.families.get('F2890').children,'I48574027859','I_LAA_MARGUERITE_GIROUARD_DOUCET_1682','I_LAA_IGNACE_MADELEINE_GIROUARD']);
+// The 1712 Port-Royal marriage and 1767 Belle-Île declaration establish the distinct Richard family.
+assert(!after.families.get('F28').children.includes('I40538616686'));
+assert(after.families.get('F_LAA_IGNACE_PIERRE_MARIE').children.includes('I40538616686'));
+assert.equal(after.individuals.get('I40538616686').birth.date,'17 FEB 1743');
+assert.equal(after.individuals.get('I40538616684').birth.date,'7 FEB 1712');
+// Confirm the duplicate Forest profile is retired, with one historical identity and ten documented children.
+assert(!after.individuals.has('I48570991453'));
+assert(patch.aliases.some(([a,b])=>a==='I48570991453'&&b==='I48570991452'));
+assert.equal(after.families.get('F_LAA_GOURDEAU_MARIN_ELISABETH').children.length,10);
 // The Abraham Poirier chronology audit preserves the person, corrects his parents, and reconnects the collateral branch.
 assert.deepEqual(after.families.get('F489').children,before.families.get('F489').children.filter(id=>id!=='I48572891922'));
 assert.deepEqual(after.families.get('F_LAA_FRANCOIS_POIRIER_MARGUERITE_DOUCET').children,['I48572891922']);
@@ -164,7 +173,7 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741]]);
 assert(!after.individuals.has('I48571036756'));
 assert(!after.families.get('F1371').children.includes('I48571036756'));
 assert(after.families.get('F1371').children.includes('I48571019433'));

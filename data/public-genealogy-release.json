@@ -20703,8 +20703,10 @@
         "1 SEX M",
         "1 FAMC @F_LAA_HENRY_MESSING_HELEN_TENBUSCH@",
         "1 FAMS @F_LAA_MESSING_SIB_WALTER@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 BIRT\n2 DATE 1909\n2 SOUR @S_LAA_WALTER_MESSING_CEM@",
+        "1 DEAT\n2 DATE 1973\n2 SOUR @S_LAA_WALTER_MESSING_CEM@",
+        "1 SOUR @S_LAA_WALTER_MESSING_CEM@"
       ]
     },
     {
@@ -20713,11 +20715,14 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Dorothy /Messing/",
         "1 SEX F",
         "1 FAMS @F_LAA_MESSING_SIB_WALTER@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 NAME Dorothy /Buhl/",
+        "1 BIRT\n2 DATE 1913\n2 SOUR @S_LAA_WALTER_MESSING_CEM@",
+        "1 DEAT\n2 DATE 26 MAR 1989\n2 SOUR @S_LAA_WALTER_MESSING_CEM@",
+        "1 SOUR @S_LAA_WALTER_MESSING_CEM@",
+        "1 SOUR @S_LAA_WALTER_MESSING_MARVIN@"
       ]
     },
     {
@@ -24010,17 +24015,27 @@
         "1 NAME Marguerite-Charlotte /LeBlanc/\n2 GIVN Marguerite-Charlotte\n2 SURN LeBlanc",
         "1 SEX F",
         "1 FAMS @F_LAA_F28_LEBLANC_MC@",
-        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 BIRT\n2 DATE ABT 1716\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 DEAT\n2 DATE BEF 16 MAY 1763\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@"
       ]
     },
     {
       "id": "I40538616684",
       "kind": "INDI",
       "before": "736c77a2aeb160f30c015c0b4fe0e7138329faa5c4b6a3f26b87e1f7cd11d46d",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
         "1 FAMS @F_LAA_F28_LEBLANC_MC@",
-        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 BIRT\n2 DATE 7 FEB 1712\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 BAPM\n2 DATE 8 FEB 1712\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 DEAT\n2 DATE ABT 1766\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@"
       ]
     },
     {
@@ -24105,6 +24120,831 @@
         "1 SEX F",
         "1 FAMS @F_LAA_F28_LEBLANC_M@",
         "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I48570991452",
+      "kind": "INDI",
+      "before": "7b60309f820faec98fcffbfc40e4a5a74e13b5f2469ad2b17eff21592611fee5",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Elisabeth /Forest/\n2 GIVN Elisabeth\n2 SURN Forest",
+        "1 NAME Marie Elizabeth /Forest/\n2 GIVN Marie Elizabeth\n2 SURN Forest",
+        "1 DEAT\n2 DATE 29 APR 1836\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMS @F_LAA_GOURDEAU_MARIN_ELISABETH@",
+        "1 SOUR @S_LAA_GOURDEAU_PARENTS@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_REHAB@",
+        "1 SOUR @S_LAA_GOURDEAU_ELISABETH_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marin /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1732\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 DEAT\n2 DATE 24 JUL 1804\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_REHAB@",
+        "1 FAMS @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 SEP 1763\n2 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 BAPM\n2 DATE 3 NOV 1767\n2 PLAC Deschambault, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@",
+        "1 FAMS @F_LAA_GOURDEAU_PIERRE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elisabeth /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1766\n2 PLAC New England\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 DEAT\n2 DATE 2 JAN 1770\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 JUL 1769\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 DEAT\n2 DATE 13 APR 1786\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Angélique /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 FEB 1771\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 DEAT\n2 DATE 10 SEP 1844\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 BURI\n2 DATE 12 SEP 1844\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@",
+        "1 FAMS @F_LAA_GOURDEAU_MOORE_ANGELIQUE@",
+        "1 FAMS @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Véronique /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 DEC 1772\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 DEAT\n2 DATE 9 MAY 1834\n2 PLAC St-Roch-de-Québec, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 BURI\n2 DATE 11 MAY 1834\n2 PLAC St-Roch-de-Québec, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@",
+        "1 FAMS @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 NOV 1775\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 22 SEP 1842\n2 PLAC St-Polycarpe, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@",
+        "1 FAMS @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 FEB 1778\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 DEAT\n2 DATE 16 MAR 1784\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_BAPTISTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 FEB 1780\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 DEAT\n2 DATE 6 JUN 1784\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_BRIGITTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brigitte /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAY 1782\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 DEAT\n2 DATE 5 SEP 1782\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 BURI\n2 DATE 7 SEP 1782\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_FLORIAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florian /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 MAR 1785\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 DEAT\n2 DATE 15 SEP 1788\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 BURI\n2 DATE 16 SEP 1788\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_COLLATERAL@",
+        "1 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@",
+        "1 FAMC @F_LAA_GOURDEAU_MARIN_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ROSE_DUROCHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose /Durocher/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 MAY 1779\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 DEAT\n2 DATE 3 FEB 1845\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 FAMS @F_LAA_GOURDEAU_PIERRE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_1796",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elisabeth /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 OCT 1796\n2 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 SOUR @S_LAA_GOURDEAU_PIERRE@",
+        "1 FAMC @F_LAA_GOURDEAU_PIERRE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_STANISLAS_MOORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislas /Moore/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 FAMS @F_LAA_GOURDEAU_MOORE_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_MOORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Moore/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 JUL 1797\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 DEAT\n2 DATE 30 JAN 1818\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 FAMC @F_LAA_GOURDEAU_MOORE_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_PIERRE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 SEP 1772\n2 PLAC St-Charles, Bellechasse, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 DEAT\n2 DATE 10 AUG 1846\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 FAMS @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_MARIE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 NOV 1800\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 DEAT\n2 DATE 28 MAR 1884\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 FAMC @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_ANGELIQUE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUL 1811\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 DEAT\n2 DATE 22 APR 1882\n2 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 SOUR @S_LAA_GOURDEAU_MARIE@",
+        "1 FAMC @F_LAA_GOURDEAU_GOULET_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_NOEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Noël/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 JUN 1770\n2 PLAC Notre-Dame, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 FAMS @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_VERONIQUE_NOEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Véronique /Noël/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1794\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 FAMC @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JEAN_EDOUARD_NOEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Édouard /Noël/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1797\n2 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 SOUR @S_LAA_GOURDEAU_NOEL@",
+        "1 FAMC @F_LAA_GOURDEAU_NOEL_VERONIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_LEROUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Leroux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 FEB 1796\n2 PLAC Les Cèdres, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 18 MAR 1860\n2 PLAC St-Zotique, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMS @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_GENEVIEVE_1814",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 DEC 1814\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 14 FEB 1837\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMC @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_HENRIETTE_1816",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henriette /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 SEP 1816\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 12 AUG 1875\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMC @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JOSEPH_EDOUARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Édouard /Gourdeau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 AUG 1822\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 24 FEB 1875\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMC @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_DELPHINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Delphine /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 APR 1824\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMC @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_GOURDEAU_JULIE_CAROLINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julie Caroline /Gourdeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 OCT 1829\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 DEAT\n2 DATE 3 NOV 1888\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 SOUR @S_LAA_GOURDEAU_JOSEPH@",
+        "1 FAMC @F_LAA_GOURDEAU_JOSEPH_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I40538616686",
+      "kind": "INDI",
+      "before": "02a71a04e57911bbf3f0c886e3394f136822811256ea8990f7dc3848db7c4baf",
+      "drop": [
+        "1 FAMC @F28@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 17 FEB 1743\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 DEAT\n2 DATE 1815\n2 SOUR @S_LAA_IGNACE_JOSEPH1743READ@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1743READ@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@",
+        "1 FAMS @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 DEC 1735\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_MARGUERITE1735@",
+        "1 SOUR @S_LAA_IGNACE_MARGUERITE1735@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@",
+        "1 BAPM\n2 DATE 13 DEC 1735\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_MARGUERITE1735@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine Etienne /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1738\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1740\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_FRANCOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1743\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_BLANCHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Blanche /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE FEB 1746\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@",
+        "1 FAMS @F_LAA_IGNACE_BLANCHE_DOUCET@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_DOUCET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Doucet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMS @F_LAA_IGNACE_BLANCHE_DOUCET@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1748\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1712_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Charles /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1750\n2 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1712@",
+        "1 FAMC @F_LAA_F28_LEBLANC_MC@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_SEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Richard/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 20 JAN 1744\n2 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_RENE_RICHARD_MADELEINE_LANDRY@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MADELEINE_GIROUARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdelaine /Girouard/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1752\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F2890@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_PIERRE_1713",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 OCT 1713\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_PIERRE@",
+        "1 DEAT\n2 DATE NOV 1794\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_IGNACE_PIERRE@",
+        "1 SOUR @S_LAA_IGNACE_PIERRE@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_GIROUARD@",
+        "1 BAPM\n2 DATE 13 OCT 1713\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_PIERRE@",
+        "1 BURI\n2 DATE 12 NOV 1794\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_IGNACE_PIERRE@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_MARIE@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MARIE_JOSEPHE_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephe /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1715\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 DEAT\n2 DATE 12 APR 1761\n2 PLAC Liverpool, England\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 AUG 1741\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Charles /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE MAR 1745\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE FEB 1747\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_BRIGITTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brigitte /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAR 1749\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_1740_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 JAN 1752\n2 PLAC Pisiquit, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_FRANCOISE_DAIGRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Daigre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE MAR 1730\n2 PLAC Rivière aux Canards, Acadie\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMS @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_ANSELME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anselme /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 FEB 1765\n2 PLAC Morlaix, Finistère, France\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_SIMON_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Joseph Louis /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 NOV 1766\n2 PLAC Belle-Île-en-Mer, Morbihan, France\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_PIERRE_DAIGRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_MARGUERITE_1744",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 FEB 1744\n2 PLAC Rivière aux Canards, Acadie\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "1 FAMS @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_JEAN_CHARLES1766",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Charles /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE JAN 1766\n2 PLAC Belle-Île-en-Mer, Morbihan, France\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 FAMC @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_IGNACE_BASILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile Marie /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 APR 1767\n2 PLAC Belle-Île-en-Mer, Morbihan, France\n2 SOUR @S_LAA_IGNACE_BASILE@",
+        "1 DEAT\n2 DATE 1845\n2 PLAC Lafourche, Louisiana\n2 SOUR @S_LAA_IGNACE_BASILE@",
+        "1 SOUR @S_LAA_IGNACE_BASILE@",
+        "1 FAMC @F_LAA_IGNACE_JOSEPH1743_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_MARVIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marvin /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 AUG 1938\n2 PLAC Ruth, Michigan, USA\n2 SOUR @S_LAA_WALTER_MESSING_MARVIN@",
+        "1 DEAT\n2 DATE 14 DEC 2025\n2 PLAC Mesa, Arizona, USA\n2 SOUR @S_LAA_WALTER_MESSING_MARVIN@",
+        "1 SOUR @S_LAA_WALTER_MESSING_MARVIN@",
+        "1 FAMC @F_LAA_MESSING_SIB_WALTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_DELORES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Delores /Messing/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 JUN 1932\n2 PLAC Ubly, Michigan, USA\n2 SOUR @S_LAA_WALTER_MESSING_DELORES@",
+        "1 DEAT\n2 DATE 2 AUG 2016\n2 SOUR @S_LAA_WALTER_MESSING_DELORES@",
+        "1 SOUR @S_LAA_WALTER_MESSING_DELORES@",
+        "1 FAMC @F_LAA_MESSING_SIB_WALTER@",
+        "1 FAMS @F_LAA_WALTER_MESSING_BOUCHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_LLOYD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lloyd /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUL 1936\n2 SOUR @S_LAA_WALTER_MESSING_LLOYD@",
+        "1 DEAT\n2 DATE 10 NOV 2020\n2 PLAC Cass City, Michigan, USA\n2 SOUR @S_LAA_WALTER_MESSING_LLOYD@",
+        "1 SOUR @S_LAA_WALTER_MESSING_LLOYD@",
+        "1 FAMC @F_LAA_MESSING_SIB_WALTER@",
+        "1 FAMS @F_LAA_WALTER_MESSING_LLOYD@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_RUSSELL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Russell C. /Bouchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 JUL 1928\n2 PLAC Detroit, Michigan, USA\n2 SOUR @S_LAA_WALTER_MESSING_RUSSELL@",
+        "1 DEAT\n2 DATE 23 JAN 2016\n2 SOUR @S_LAA_WALTER_MESSING_RUSSELL@",
+        "1 SOUR @S_LAA_WALTER_MESSING_RUSSELL@",
+        "1 SOUR @S_LAA_WALTER_MESSING_DELORES@",
+        "1 FAMS @F_LAA_WALTER_MESSING_BOUCHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_ANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ann E. /Pluciennik/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 NOV 1936\n2 PLAC Poland\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 DEAT\n2 DATE 31 MAR 2023\n2 PLAC Cass City, Michigan, USA\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 FAMS @F_LAA_WALTER_MESSING_LLOYD@",
+        "1 FAMS @F_LAA_WALTER_MESSING_ANN_DRELICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_WALTER_MESSING_JOHN_DRELICH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John /Drelich/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1965\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 FAMS @F_LAA_WALTER_MESSING_ANN_DRELICH@"
       ]
     },
     {
@@ -24381,7 +25221,8 @@
         "1 SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@",
         "1 SOUR @S_LAA_ANNAPOLIS_FRANCOIS_GIROUARD_MARRIAGE_1708@",
         "1 CHIL @I_LAA_MARGUERITE_GIROUARD_DOUCET_1682@",
-        "1 SOUR @S_LAA_GIROUARD_GAUTROT_1693_LAC@"
+        "1 SOUR @S_LAA_GIROUARD_GAUTROT_1693_LAC@",
+        "1 CHIL @I_LAA_IGNACE_MADELEINE_GIROUARD@"
       ]
     },
     {
@@ -26748,7 +27589,8 @@
         "1 HUSB @I40538616712@",
         "1 WIFE @I_LAA_MADELEINE_LANDRY_1656@",
         "1 MARR\n2 DATE ABT 1679\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
-        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@"
+        "1 SOUR @S_LAA_RENE_RICHARD_MADELEINE_LANDRY_1686@",
+        "1 CHIL @I_LAA_IGNACE_PIERRE_SEN@"
       ]
     },
     {
@@ -30834,7 +31676,10 @@
       "add": [
         "1 HUSB @I_LAA_MESSING_SIB_WALTER@",
         "1 WIFE @I_LAA_MESSING_SIB_WALTER_SPOUSE@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 CHIL @I_LAA_WALTER_MESSING_MARVIN@",
+        "1 CHIL @I_LAA_WALTER_MESSING_DELORES@",
+        "1 CHIL @I_LAA_WALTER_MESSING_LLOYD@"
       ]
     },
     {
@@ -31896,6 +32741,7 @@
       "kind": "FAM",
       "before": "6a16f8187c4b7cbed2b6143eaedf2007e1f757dd8e6e823710e5f66d635903c2",
       "drop": [
+        "1 CHIL @I48570991453@",
         "1 MARR"
       ],
       "add": [
@@ -31958,6 +32804,7 @@
       "before": "a8eac6df3889bea1611e1fda16b9804835afffdbd51ee2b313cfbdb81323a8a9",
       "drop": [
         "1 CHIL @I40538616696@",
+        "1 CHIL @I40538616686@",
         "1 MARR"
       ],
       "add": [
@@ -32052,7 +32899,14 @@
       "add": [
         "1 HUSB @I40538616684@",
         "1 WIFE @I_LAA_F28_LEBLANC_MC@",
-        "1 MARR\n2 DATE 21 FEB 1735\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+        "1 MARR\n2 DATE 21 FEB 1735\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 CHIL @I_LAA_IGNACE_1712_MARG@",
+        "1 CHIL @I_LAA_IGNACE_1712_ANTOINE@",
+        "1 CHIL @I_LAA_IGNACE_1712_SIMON@",
+        "1 CHIL @I_LAA_IGNACE_1712_FRANCOISE@",
+        "1 CHIL @I_LAA_IGNACE_1712_BLANCHE@",
+        "1 CHIL @I_LAA_IGNACE_1712_JOSEPH@",
+        "1 CHIL @I_LAA_IGNACE_1712_JEAN@"
       ]
     },
     {
@@ -32130,6 +32984,200 @@
         "1 HUSB @I40538616705@",
         "1 WIFE @I_LAA_F28_LEBLANC_M@",
         "1 MARR\n2 DATE ABT 1740\n2 PLAC Acadie\n2 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_MARIN_ELISABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_MARIN@",
+        "1 WIFE @I48570991452@",
+        "1 CHIL @I_LAA_GOURDEAU_PIERRE@",
+        "1 CHIL @I_LAA_GOURDEAU_MARIE_ELISABETH@",
+        "1 CHIL @I_LAA_GOURDEAU_LOUISE@",
+        "1 CHIL @I_LAA_GOURDEAU_ANGELIQUE@",
+        "1 CHIL @I_LAA_GOURDEAU_VERONIQUE@",
+        "1 CHIL @I_LAA_GOURDEAU_JOSEPH@",
+        "1 CHIL @I_LAA_GOURDEAU_CHARLES@",
+        "1 CHIL @I_LAA_GOURDEAU_JEAN_BAPTISTE@",
+        "1 CHIL @I_LAA_GOURDEAU_BRIGITTE@",
+        "1 CHIL @I_LAA_GOURDEAU_FLORIAN@",
+        "1 MARR\n2 DATE 28 OCT 1761\n2 PLAC New England\n2 SOUR @S_LAA_GOURDEAU_HOUSEHOLD@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_PIERRE_ROSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_PIERRE@",
+        "1 WIFE @I_LAA_GOURDEAU_ROSE_DUROCHER@",
+        "1 CHIL @I_LAA_GOURDEAU_MARIE_1796@",
+        "1 MARR\n2 DATE 17 NOV 1795\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_PIERRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_MOORE_ANGELIQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_STANISLAS_MOORE@",
+        "1 WIFE @I_LAA_GOURDEAU_ANGELIQUE@",
+        "1 CHIL @I_LAA_GOURDEAU_JOSEPH_MOORE@",
+        "1 MARR\n2 DATE 8 NOV 1796\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_GOULET_ANGELIQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_PIERRE_GOULET@",
+        "1 WIFE @I_LAA_GOURDEAU_ANGELIQUE@",
+        "1 CHIL @I_LAA_GOURDEAU_MARIE_GOULET@",
+        "1 CHIL @I_LAA_GOURDEAU_ANGELIQUE_GOULET@",
+        "1 MARR\n2 DATE 10 FEB 1800\n2 PLAC St-Pierre, Île d'Orléans, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_MARIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_NOEL_VERONIQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_JOSEPH_NOEL@",
+        "1 WIFE @I_LAA_GOURDEAU_VERONIQUE@",
+        "1 CHIL @I_LAA_GOURDEAU_VERONIQUE_NOEL@",
+        "1 CHIL @I_LAA_GOURDEAU_JEAN_EDOUARD_NOEL@",
+        "1 MARR\n2 DATE 8 APR 1793\n2 PLAC Notre-Dame, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_NOEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_GOURDEAU_JOSEPH_GENEVIEVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GOURDEAU_JOSEPH@",
+        "1 WIFE @I_LAA_GOURDEAU_GENEVIEVE_LEROUX@",
+        "1 CHIL @I_LAA_GOURDEAU_GENEVIEVE_1814@",
+        "1 CHIL @I_LAA_GOURDEAU_HENRIETTE_1816@",
+        "1 CHIL @I_LAA_GOURDEAU_JOSEPH_EDOUARD@",
+        "1 CHIL @I_LAA_GOURDEAU_DELPHINE@",
+        "1 CHIL @I_LAA_GOURDEAU_JULIE_CAROLINE@",
+        "1 MARR\n2 DATE 21 FEB 1814\n2 PLAC Les Cèdres, Québec, Canada\n2 SOUR @S_LAA_GOURDEAU_JOSEPH@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_BLANCHE_DOUCET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_IGNACE_PIERRE_DOUCET@",
+        "1 WIFE @I_LAA_IGNACE_1712_BLANCHE@",
+        "1 MARR\n2 DATE 26 APR 1763\n2 PLAC Southampton, England\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_IGNACE_PIERRE_SEN@",
+        "1 WIFE @I_LAA_IGNACE_MADELEINE_GIROUARD@",
+        "1 MARR\n2 DATE 26 JAN 1712\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 SOUR @S_LAA_IGNACE_PARENTS1712@",
+        "1 CHIL @I_LAA_IGNACE_PIERRE_1713@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_IGNACE_PIERRE_1713@",
+        "1 WIFE @I_LAA_IGNACE_MARIE_JOSEPHE_LEBLANC@",
+        "1 MARR\n2 DATE 16 AUG 1740\n2 PLAC Grand-Pré, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 CHIL @I40538616686@",
+        "1 CHIL @I_LAA_IGNACE_1740_MARIE@",
+        "1 CHIL @I_LAA_IGNACE_1740_JEAN@",
+        "1 CHIL @I_LAA_IGNACE_1740_CATHERINE@",
+        "1 CHIL @I_LAA_IGNACE_1740_BRIGITTE@",
+        "1 CHIL @I_LAA_IGNACE_1740_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_PIERRE_DAIGRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_IGNACE_PIERRE_1713@",
+        "1 WIFE @I_LAA_IGNACE_FRANCOISE_DAIGRE@",
+        "1 MARR\n2 DATE 3 OCT 1763\n2 PLAC Morlaix, Finistère, France\n2 SOUR @S_LAA_IGNACE_DECL@",
+        "1 SOUR @S_LAA_IGNACE_DECL@",
+        "1 CHIL @I_LAA_IGNACE_ANSELME@",
+        "1 CHIL @I_LAA_IGNACE_SIMON_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_IGNACE_JOSEPH1743_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616686@",
+        "1 WIFE @I_LAA_IGNACE_MARGUERITE_1744@",
+        "1 MARR\n2 DATE 11 FEB 1765\n2 PLAC Morlaix, Finistère, France\n2 SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "1 SOUR @S_LAA_IGNACE_JOSEPH1743@",
+        "1 CHIL @I_LAA_IGNACE_JEAN_CHARLES1766@",
+        "1 CHIL @I_LAA_IGNACE_BASILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_BOUCHARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_WALTER_MESSING_RUSSELL@",
+        "1 WIFE @I_LAA_WALTER_MESSING_DELORES@",
+        "1 MARR\n2 DATE 1952\n2 SOUR @S_LAA_WALTER_MESSING_DELORES@",
+        "1 SOUR @S_LAA_WALTER_MESSING_DELORES@"
+      ]
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_LLOYD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_WALTER_MESSING_LLOYD@",
+        "1 WIFE @I_LAA_WALTER_MESSING_ANN@",
+        "1 MARR\n2 DATE 19 NOV 1966\n2 SOUR @S_LAA_WALTER_MESSING_LLOYD@",
+        "1 SOUR @S_LAA_WALTER_MESSING_LLOYD@"
+      ]
+    },
+    {
+      "id": "F_LAA_WALTER_MESSING_ANN_DRELICH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_WALTER_MESSING_JOHN_DRELICH@",
+        "1 WIFE @I_LAA_WALTER_MESSING_ANN@",
+        "1 MARR\n2 DATE 28 SEP 1957\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
+        "1 SOUR @S_LAA_WALTER_MESSING_ANN@"
       ]
     },
     {
@@ -43353,6 +44401,27 @@
       ]
     },
     {
+      "id": "S_LAA_WALTER_MESSING_CEM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St. Columbkille Catholic Cemetery transcribed register, Walter and Dorothy Messing",
+        "1 WWW https://www.migenweb.org/huron/research/St_Columbkille2.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_WALTER_MESSING_MARVIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MacAlpine Funeral Home obituary of Marvin Messing, death 14 December 2025",
+        "1 WWW https://www.macalpinefuneralhome.com/obituaries/marvin-messing-2025",
+        "1 _PHOTO @I_LAA_WALTER_MESSING_MARVIN@"
+      ]
+    },
+    {
       "id": "S_LAA_MESSING_MAGDALAIN_KRANZ_2004",
       "kind": "SOUR",
       "before": null,
@@ -44689,6 +45758,200 @@
       ]
     },
     {
+      "id": "S_LAA_IGNACE_JOSEPH1712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader citing White DGFA p1376, Catholic Church Records vol1a p172 SGA-1,23 and SGA-2,193, Arsenault 1965 p1282; original scans uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_HOUSEHOLD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 316786/316787; marriage 28 Oct 1761 New England, rehabilitation 30 Jun 1767 Notre-Dame Québec M-81038; children and burial records, original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=316786"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_REHAB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec Notre-Dame original marriage rehabilitation image locator, linked by register-cited NosOrigines; image not inspected",
+        "1 WWW https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-92F1?i=515"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1409628, Pierre Gourdeau conditional baptism 3 Nov 1767 and marriage register 17 Nov 1795 Montmagny",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1409628"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_COLLATERAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Éléonore de Grandmaison geneal. reconstruction, Gourdeau family; names and dates corroborated with NosOrigines; original scans uninspected",
+        "1 WWW https://eleonoredegrandmaison.ca/fr/n51.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_MARIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 108483, Marie-Angélique Gourdeau birth register m81038, burial m31692, marriage 8 Nov 1796 and 10 Feb 1800 M4",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=108483"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_NOEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1416968, Joseph Noël and Véronique Gourdeau, Notre-Dame Québec marriage register 8 Apr 1793 and named children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1416968"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_JOSEPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 250284, Joseph Gourdeau birth/baptism 18 Nov 1775, marriage 21 Feb 1814, five documented children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=250284"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_DECL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Casgrain 1767 Belle-Isle-en-Mer declarations, Pierre Richard p34; Charles LeBlanc statement; published original transcription, English translation verified",
+        "1 WWW https://www.acadian-home.org/declarations-BIM.html"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_JOSEPH1743READ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader, Richard/LeBlanc household, cited Arsenault pp1430 and Hebert Acadians in Exile pp286,382; death date 1815 derivative, not independently verified",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=1&p=joseph+ignace"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_JOSEPH1743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Morlaix marriage 11 Feb 1765, Archives Finistère 1373EDEPOT_011 image456; citation and transcription by Karen Theriot Reader, original image uninspected",
+        "1 WWW https://recherche.archives.finistere.fr/viewer/series/medias/collections/EDEPOT/1373EDEPOT/1373EDEPOT_011/?img=FRAD029_1MIEC182_12_0456.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_MARGUERITE1735",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Catholic Church Records vol1a p173 SGA-2,151, via Karen Theriot Reader cited transcription, original uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=6&p=marguerite"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_PARENTS1712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 v26 p302, marriage 26 Jan 1712, Pierre Richard and Magdelaine Girouard, archival transcription names parents",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1278"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader cited White DGFA p1387 and Diocese of Baton Rouge CCR v2 p627 burial SJA-4,4; original scan uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=1&p=pierre"
+      ]
+    },
+    {
+      "id": "S_LAA_IGNACE_BASILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader citing South Louisiana Records vol1 pp438,447; Lafourche marriage registers identify parents of Basile, born 3 Apr1767 from cited baptism; date of death conflicting, year1845 only",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=richard&p=basile+marie"
+      ]
+    },
+    {
+      "id": "S_LAA_WALTER_MESSING_DELORES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Delores Bouchard, reproduced by ThumbNet, August 2016",
+        "1 WWW https://thumbnet.net/obits/results.php?page=9&year=2016",
+        "1 _PHOTO @I_LAA_WALTER_MESSING_DELORES@"
+      ]
+    },
+    {
+      "id": "S_LAA_WALTER_MESSING_LLOYD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Lloyd Messing, November 2020",
+        "1 WWW https://thumbnet.net/obits/results.php?page=5&year=2020",
+        "1 _PHOTO @I_LAA_WALTER_MESSING_LLOYD@"
+      ]
+    },
+    {
+      "id": "S_LAA_WALTER_MESSING_RUSSELL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Russell Bouchard, January 2016; erroneous 2015 biography year corrected by wife obituary and dated funeral",
+        "1 WWW https://thumbnet.net/obits/results.php?page=17&year=2016",
+        "1 _PHOTO @I_LAA_WALTER_MESSING_RUSSELL@"
+      ]
+    },
+    {
+      "id": "S_LAA_WALTER_MESSING_ANN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Ann E. Messing, March 2023",
+        "1 WWW https://thumbnet.net/obits/results.php?page=12&year=2023",
+        "1 _PHOTO @I_LAA_WALTER_MESSING_ANN@"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -44905,6 +46168,26 @@
       "add": [
         "1 TITL 1930 Detroit census: Joseph Liepinaitis, excluded from James Samuels profile",
         "1 WWW https://archive.org/details/michigancensus00reel1051/page/n163/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_PARENTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 112760, François Forest and Jeanne Girouard; PRDH and Stephen White register-cited reconstruction",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=112760"
+      ]
+    },
+    {
+      "id": "S_LAA_GOURDEAU_ELISABETH_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Pierre Île d’Orléans burial image locator for Elisabeth Forest, linked by NosOrigines; image not inspected",
+        "1 WWW https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-S98K-X?i=93"
       ]
     },
     {
@@ -46476,6 +47759,14 @@
       "retire": true
     },
     {
+      "id": "I48570991453",
+      "kind": "INDI",
+      "before": "7355f73c01244bf1c05c21f65dcf74f0392ed440bc6d9743a093d4aead52180b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -46768,6 +48059,10 @@
     [
       "I48571036756",
       "I48571018149"
+    ],
+    [
+      "I48570991453",
+      "I48570991452"
     ]
   ],
   "aliasHistoricalYears": [
@@ -46820,6 +48115,11 @@
       "I48571036756",
       "I48571018149",
       1547
+    ],
+    [
+      "I48570991453",
+      "I48570991452",
+      1741
     ]
   ]
 }

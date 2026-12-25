@@ -12909,11 +12909,16 @@
       "kind": "INDI",
       "before": "edc139eb34af716d771940c9be668d000624019d904103ff5ea9f8bbd4a39a8b",
       "drop": [
-        "1 BIRT"
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1661\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 DEAT\n2 DATE AFT 7 JAN 1739\n2 SOUR @S_LAA_F28_DEATH_WITNESS1739@",
+        "1 SOUR @S_LAA_F28_CENSUS1686@",
+        "1 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_DEATH_WITNESS1739@"
       ]
     },
     {
@@ -20681,9 +20686,11 @@
         "1 NAME Roman William /Kirsch/",
         "1 SEX M",
         "1 FAMS @F_LAA_MESSING_SIB_HELEN@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
         "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_HELEN_KIRSCH_FS@"
+        "1 SOUR @S_LAA_MESSING_HELEN_KIRSCH_FS@",
+        "1 BIRT\n2 DATE 1902\n2 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH_CEM@",
+        "1 DEAT\n2 DATE 1968\n2 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH_CEM@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH_CEM@"
       ]
     },
     {
@@ -20862,13 +20869,14 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME John /Adler/",
         "1 SEX M",
         "1 FAMS @F_LAA_MESSING_SIB_ELEANOR@",
-        "1 BIRT\n2 DATE 1919\n2 SOUR @S_LAA_ADLER_JOHN_2006@",
-        "1 DEAT\n2 DATE 2006\n2 SOUR @S_LAA_ADLER_JOHN_2006@",
         "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_ADLER_JOHN_2006@"
+        "1 SOUR @S_LAA_ADLER_JOHN_2006@",
+        "1 NAME John Alfred /Adler/",
+        "1 BIRT\n2 DATE 29 SEP 1919\n2 PLAC Sherman Township, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_JOHN@",
+        "1 DEAT\n2 DATE 30 DEC 2006\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_JOHN@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_JOHN@"
       ]
     },
     {
@@ -20881,8 +20889,9 @@
         "1 SEX F",
         "1 FAMC @F_LAA_HENRY_MESSING_HELEN_TENBUSCH@",
         "1 FAMS @F_LAA_MESSING_SIB_IRENE@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 DEAT\n2 DATE 16 JUL 1977\n2 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@"
       ]
     },
     {
@@ -20891,11 +20900,13 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Walter /Samulski/",
         "1 SEX M",
         "1 FAMS @F_LAA_MESSING_SIB_IRENE@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 NAME Walter L. /Samulski/",
+        "1 BIRT\n2 DATE 11 JUL 1924\n2 PLAC Detroit, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 DEAT\n2 DATE 31 JAN 2001\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@"
       ]
     },
     {
@@ -23533,6 +23544,567 @@
         "1 DEAT\n2 DATE 20 SEP 2015\n2 SOUR @S_LAA_LAWRENCE_MESSING_MELVIN_2015@",
         "1 SOUR @S_LAA_LAWRENCE_MESSING_MELVIN_2015@",
         "1 FAMS @F_LAA_LAWRENCE_MESSING_LORRAINE_MELVIN@"
+      ]
+    },
+    {
+      "id": "I48570991434",
+      "kind": "INDI",
+      "before": "2be5bc014870872855e0f76d19b12fd46b3574c73885538573433121c5878173",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT",
+        "1 BURI"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1700\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_FOREST@",
+        "1 DEAT\n2 DATE 22 OCT 1777\n2 PLAC L'Assomption, Québec, Canada\n2 SOUR @S_LAA_F1369_FOREST@",
+        "1 BURI\n2 DATE 24 OCT 1777\n2 PLAC L'Assomption, Québec, Canada\n2 SOUR @S_LAA_F1369_FOREST@",
+        "1 SOUR @S_LAA_F1369_FOREST@"
+      ]
+    },
+    {
+      "id": "I48570991437",
+      "kind": "INDI",
+      "before": "65287a386e494059c1ee4a4786c0760e7d68c994653aefa379a4ab9168d3ebc5",
+      "drop": [
+        "1 FAMS @F1267@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 4 OCT 1767\n2 SOUR @S_LAA_F1369_JEANNE@",
+        "1 SOUR @S_LAA_F1369_JEANNE@"
+      ]
+    },
+    {
+      "id": "I48570961267",
+      "kind": "INDI",
+      "before": "126bd11fa1df7b17354a1f5691bdf3407373e79c3d706bfa2cad4a3488f4bc80",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 15 SEP 1739\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_SIMON@",
+        "1 SOUR @S_LAA_F1369_SIMON@"
+      ]
+    },
+    {
+      "id": "I_LAA_F1267_MARIE_JOSEPHE_GIROUARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephe /Girouard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1710\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_GIROUARD@",
+        "1 FAMS @F1267@",
+        "1 SOUR @S_LAA_F1369_GIROUARD@",
+        "1 SOUR @S_LAA_F1369_LANDRY1750@"
+      ]
+    },
+    {
+      "id": "I350039315713",
+      "kind": "INDI",
+      "before": "a6a491037ffe3ffc90e0fde3ca70f64e83cfdb8d113fa50757bf4f4b8f366d5d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 22 JAN 1710\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 BAPM\n2 DATE 6 APR 1710\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 BURI\n2 DATE 26 MAY 1751\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 FAMC @F_LAA_F1267_CHARLES_CATHERINE@",
+        "1 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 SOUR @S_LAA_F1369_LANDRY1750@"
+      ]
+    },
+    {
+      "id": "I_LAA_F1267_JEAN_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Le Blanc/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F1267_MARIE_JEAN@",
+        "1 SOUR @S_LAA_F1369_LANDRY1750@"
+      ]
+    },
+    {
+      "id": "I350039315714",
+      "kind": "INDI",
+      "before": "b47849e75b884c1327811908aab8fca914f02feb575fa4d0051c73f26c623795",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F1267_MARIE_JEAN@",
+        "1 SOUR @S_LAA_F1369_LANDRY1750@"
+      ]
+    },
+    {
+      "id": "I_LAA_F1267_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Modeste /Landry/",
+        "1 SEX F",
+        "1 FAMC @F1267@",
+        "1 BIRT\n2 DATE 28 OCT 1748\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_ANNE@",
+        "1 BAPM\n2 DATE 28 OCT 1748\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_ANNE@",
+        "1 SOUR @S_LAA_F1369_ANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F1267_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Landry/",
+        "1 SEX F",
+        "1 FAMC @F1267@",
+        "1 BIRT\n2 DATE 7 SEP 1740\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_MARG@",
+        "1 BAPM\n2 DATE 8 SEP 1740\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_MARG@",
+        "1 SOUR @S_LAA_F1369_MARG@"
+      ]
+    },
+    {
+      "id": "I40538615148",
+      "kind": "INDI",
+      "before": "7ea608d4e156042985f187a50cf5940bb9c3aee77c88fed7bc9cfb705a581c81",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F1267_CHARLES_CATHERINE@",
+        "1 SOUR @S_LAA_F1369_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_F1267_CHARLES_SENIOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Landry/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F1267_CHARLES_CATHERINE@",
+        "1 BIRT\n2 DATE ABT 1688\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 DEAT\n2 DATE 1727\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_PARENTS@",
+        "1 SOUR @S_LAA_F1369_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADLER_SAMULSKI_JUDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judy Ann /Samulski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 NOV 1945\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 DEAT\n2 DATE 6 FEB 2022\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 FAMC @F_LAA_MESSING_SIB_IRENE@",
+        "1 FAMS @F_LAA_ADLER_SAMULSKI_JUDY_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADLER_SAMULSKI_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles M. /Klee/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 APR 1940\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_CHARLES@",
+        "1 DEAT\n2 DATE 10 DEC 2014\n2 PLAC Bad Axe, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_CHARLES@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_CHARLES@",
+        "1 FAMS @F_LAA_ADLER_SAMULSKI_JUDY_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADLER_SAMULSKI_ROBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /Samulski/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1997\n2 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 FAMC @F_LAA_MESSING_SIB_IRENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ADLER_SAMULSKI_RAYMOND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raymond Charles /Kirsch/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1931\n2 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH@",
+        "1 DEAT\n2 DATE 1980\n2 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH_CEM@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_KIRSCH@",
+        "1 FAMC @F_LAA_MESSING_SIB_HELEN@"
+      ]
+    },
+    {
+      "id": "I40538615903",
+      "kind": "INDI",
+      "before": "ce39d41e3f46c5452c9de9229db3df28cc328ee9ba502300d14d87034299df47",
+      "drop": [
+        "1 NAME Marguerite /Landry/",
+        "1 NAME Marguerite /Page/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marguerite /Landry/\n2 GIVN Marguerite\n2 SURN Landry",
+        "1 BIRT\n2 DATE ABT 1673\n2 PLAC Port Royal, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 DEAT\n2 DATE AFT 1713\n2 SOUR @S_LAA_F28_CENSUS1714@",
+        "1 FAMC @F492@",
+        "1 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_CENSUS1714@",
+        "1 SOUR @S_LAA_F28_WHITE@",
+        "1 SOUR @S_LAA_F28_PAGE_QC@"
+      ]
+    },
+    {
+      "id": "I40538616713",
+      "kind": "INDI",
+      "before": "bc41d0054de5ba41d2a074950c09b42346945f2495b11be72eb4a307165c1b1c",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1689\n2 PLAC Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 FAMS @F_LAA_F28_BABIN@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I40538616680",
+      "kind": "INDI",
+      "before": "44b9046cc0032665125d0f22a160bc43aa92016579ed3819a055948b7afad8fd",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1691\n2 PLAC Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 FAMS @F_LAA_F28_DUGAS_J@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616690",
+      "kind": "INDI",
+      "before": "08ade6d998a7e4c64313a390b1232dd86ea6508efec3559e26f17a2ef33a60f8",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1694\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 SOUR @S_LAA_F28_WHITE@",
+        "1 FAMS @F_LAA_F28_DUGAS_JO@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 FAMS @F_LAA_F28_LATOUR@"
+      ]
+    },
+    {
+      "id": "I40538616709",
+      "kind": "INDI",
+      "before": "7bc945f31859544ce7f3c088749c675c6895a32c8c2927dac5f5e11a5476c9e9",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1704\n2 PLAC Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 DEAT\n2 DATE BEF 16 MAY 1763\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 SOUR @S_LAA_F28_PAGE_QC@",
+        "1 FAMS @F_LAA_F28_GRANGER_C@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616677",
+      "kind": "INDI",
+      "before": "2ba86d3dcd9fa8845fc1ba1773ee30847c9575e8125d0570379b5e1177da8b9a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 11 APR 1710\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 DEAT\n2 DATE AFT 1771\n2 SOUR @S_LAA_F28_CHARLES_SURVIVAL@",
+        "1 SOUR @S_LAA_F28_CHARLES_SURVIVAL@",
+        "1 FAMS @F_LAA_F28_GAUTROT@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 FAMS @F_LAA_F28_COMEAU@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I40538616705",
+      "kind": "INDI",
+      "before": "096bb8b1184598d6c1a08ed622cf73762376bb376b84a7e05b36b20c5a542c9a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 7 JUL 1763\n2 SOUR @S_LAA_F28_CHARLES_SURVIVAL@",
+        "1 SOUR @S_LAA_F28_CHARLES_SURVIVAL@",
+        "1 FAMS @F_LAA_F28_LEBLANC_M@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I40538616696",
+      "kind": "INDI",
+      "before": "40f41162ca84df38778931413a6128005e89849241cdced63eafb8f7d5b90824",
+      "drop": [
+        "1 FAMC @F28@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_PIERRE_RICHARD_FRANCOISE_MIVILLE@",
+        "1 BIRT\n2 DATE 10 AUG 1692\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_F28_MIVILLE_QC@",
+        "1 DEAT\n2 DATE 2 SEP 1767\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_F28_MIVILLE_QC@",
+        "1 SOUR @S_LAA_F28_MIVILLE_QC@"
+      ]
+    },
+    {
+      "id": "I_LAA_PIERRE_RICHARD_MIVILLE_1646",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Richard/\n2 GIVN Pierre\n2 SURN Richard",
+        "1 SEX M",
+        "1 FAMS @F_LAA_PIERRE_RICHARD_FRANCOISE_MIVILLE@",
+        "1 SOUR @S_LAA_F28_MIVILLE_UNION@"
+      ]
+    },
+    {
+      "id": "I40539171375",
+      "kind": "INDI",
+      "before": "7d2659a8d3704f6c0f5b2f2e6e0bb85a9f76d1d82218271e811b5cd4f2619d16",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_PIERRE_RICHARD_FRANCOISE_MIVILLE@",
+        "1 SOUR @S_LAA_F28_MIVILLE_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_DAIGRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /Daigre/\n2 GIVN Bernard\n2 SURN Daigre",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F28_DAIGRE@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616671",
+      "kind": "INDI",
+      "before": "9059ab8c2c168d2a1ffcc434365e6f5948d1b053b41c2882c485bb763ae8865c",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F28_DAIGRE@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_GRANGER_J",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Granger/\n2 GIVN Joseph\n2 SURN Granger",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F28_GRANGER_J@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616673",
+      "kind": "INDI",
+      "before": "9bcd582f750954967515d8118e9e771355f0b9e62e727abf29723124b969837c",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F28_GRANGER_J@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_GAUTROT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine Josephe /Gautrot/\n2 GIVN Catherine Josephe\n2 SURN Gautrot",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_GAUTROT@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_LEBLANC_A",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /LeBlanc/\n2 GIVN Anne\n2 SURN LeBlanc",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_LEBLANC_A@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616679",
+      "kind": "INDI",
+      "before": "86ab891889fa0fd24256edf01f2196a61fc36aeb9aa8ec2baa61683f59913f5b",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F28_LEBLANC_A@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@",
+        "1 FAMS @F_LAA_F28_GRANGER_A@",
+        "1 FAMS @F_LAA_F28_HEBERT_M@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_GRANGER_A",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Granger/\n2 GIVN Anne\n2 SURN Granger",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_GRANGER_A@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_DUGAS_J",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne Anne /Dugas/\n2 GIVN Jeanne Anne\n2 SURN Dugas",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_DUGAS_J@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_LEBLANC_MC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Charlotte /LeBlanc/\n2 GIVN Marguerite-Charlotte\n2 SURN LeBlanc",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_LEBLANC_MC@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I40538616684",
+      "kind": "INDI",
+      "before": "736c77a2aeb160f30c015c0b4fe0e7138329faa5c4b6a3f26b87e1f7cd11d46d",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F28_LEBLANC_MC@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_DUGAS_JO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Dugas/\n2 GIVN Joseph\n2 SURN Dugas",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F28_DUGAS_JO@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_GRANGER_C",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Granger/\n2 GIVN Cécile\n2 SURN Granger",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_GRANGER_C@",
+        "1 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_BABIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josette /Babin/\n2 GIVN Marie Josette\n2 SURN Babin",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_BABIN@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_LATOUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /de Saint-Étienne de La Tour/\n2 GIVN Charles\n2 SURN de Saint-Étienne de La Tour",
+        "1 SEX M",
+        "1 FAMS @F_LAA_F28_LATOUR@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_HEBERT_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Hébert/\n2 GIVN Marguerite\n2 SURN Hébert",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_HEBERT_M@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_COMEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Judith /Comeau/\n2 GIVN Anne Judith\n2 SURN Comeau",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_COMEAU@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F28_LEBLANC_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /LeBlanc/\n2 GIVN Madeleine\n2 SURN LeBlanc",
+        "1 SEX F",
+        "1 FAMS @F_LAA_F28_LEBLANC_M@",
+        "1 SOUR @S_LAA_F28_WHITE@"
       ]
     },
     {
@@ -27443,7 +28015,8 @@
         "1 CHIL @I_LAA_ANTOINE_LANDRY_1660@",
         "1 SOUR @S_LAA_LANDRY_F21_A86@",
         "1 SOUR @S_LAA_LANDRY_F21_J@",
-        "1 SOUR @S_LAA_LANDRY_F21_W17@"
+        "1 SOUR @S_LAA_LANDRY_F21_W17@",
+        "1 CHIL @I40538615903@"
       ]
     },
     {
@@ -30249,7 +30822,8 @@
         "1 WIFE @I_LAA_MESSING_SIB_HELEN@",
         "1 MARR\n2 DATE JUN 1930\n2 SOUR @S_LAA_MESSING_HELEN_KIRSCH_FS@",
         "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_HELEN_KIRSCH_FS@"
+        "1 SOUR @S_LAA_MESSING_HELEN_KIRSCH_FS@",
+        "1 CHIL @I_LAA_ADLER_SAMULSKI_RAYMOND@"
       ]
     },
     {
@@ -30349,7 +30923,10 @@
       "add": [
         "1 HUSB @I_LAA_MESSING_SIB_IRENE_SPOUSE@",
         "1 WIFE @I_LAA_MESSING_SIB_IRENE@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 MARR\n2 DATE 19 FEB 1944\n2 PLAC Ruth, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_WALTER@",
+        "1 CHIL @I_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 CHIL @I_LAA_ADLER_SAMULSKI_ROBERT@"
       ]
     },
     {
@@ -31312,6 +31889,247 @@
         "1 WIFE @I_LAA_LAWRENCE_MESSING_LORRAINE_1941@",
         "1 MARR\n2 DATE 8 APR 1961\n2 PLAC Saints Peter and Paul Catholic Church, Ruth, Michigan, USA\n2 SOUR @S_LAA_LAWRENCE_MESSING_LORRAINE_2025@",
         "1 SOUR @S_LAA_LAWRENCE_MESSING_LORRAINE_2025@"
+      ]
+    },
+    {
+      "id": "F1369",
+      "kind": "FAM",
+      "before": "6a16f8187c4b7cbed2b6143eaedf2007e1f757dd8e6e823710e5f66d635903c2",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 20 OCT 1727\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_FOREST@"
+      ]
+    },
+    {
+      "id": "F1267",
+      "kind": "FAM",
+      "before": "0f3dd40279bb9488a7730de52bc07e3632800720d1544b841e2c898261555e25",
+      "drop": [
+        "1 WIFE @I48570991437@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_F1267_MARIE_JOSEPHE_GIROUARD@",
+        "1 MARR\n2 DATE ABT 1728\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRYCOMP@",
+        "1 CHIL @I_LAA_F1267_ANNE@",
+        "1 CHIL @I_LAA_F1267_MARG@"
+      ]
+    },
+    {
+      "id": "F_LAA_F1267_MARIE_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F1267_JEAN_LEBLANC@",
+        "1 WIFE @I350039315714@",
+        "1 MARR\n2 DATE 19 JAN 1750\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_LANDRY1750@"
+      ]
+    },
+    {
+      "id": "F_LAA_F1267_CHARLES_CATHERINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F1267_CHARLES_SENIOR@",
+        "1 WIFE @I40538615148@",
+        "1 CHIL @I350039315713@",
+        "1 MARR\n2 DATE 29 OCT 1708\n2 PLAC Port-Royal, Acadie, Nova Scotia, Canada\n2 SOUR @S_LAA_F1369_PARENTS@"
+      ]
+    },
+    {
+      "id": "F_LAA_ADLER_SAMULSKI_JUDY_CHARLES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ADLER_SAMULSKI_CHARLES@",
+        "1 WIFE @I_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 MARR\n2 DATE 15 OCT 1966\n2 PLAC Harbor Beach, Huron County, Michigan, USA\n2 SOUR @S_LAA_ADLER_SAMULSKI_JUDY@",
+        "1 SOUR @S_LAA_ADLER_SAMULSKI_JUDY@"
+      ]
+    },
+    {
+      "id": "F28",
+      "kind": "FAM",
+      "before": "a8eac6df3889bea1611e1fda16b9804835afffdbd51ee2b313cfbdb81323a8a9",
+      "drop": [
+        "1 CHIL @I40538616696@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1687\n2 PLAC Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_CENSUS1693@",
+        "1 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_PIERRE_RICHARD_FRANCOISE_MIVILLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PIERRE_RICHARD_MIVILLE_1646@",
+        "1 WIFE @I40539171375@",
+        "1 CHIL @I40538616696@",
+        "1 MARR\n2 DATE 16 NOV 1680\n2 PLAC Cap-Saint-Ignace, Québec, Canada\n2 SOUR @S_LAA_F28_MIVILLE_UNION@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_DAIGRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F28_DAIGRE@",
+        "1 WIFE @I40538616671@",
+        "1 MARR\n2 DATE 22 OCT 1714\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_GRANGER_J",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F28_GRANGER_J@",
+        "1 WIFE @I40538616673@",
+        "1 MARR\n2 DATE 16 JAN 1719\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_GAUTROT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616677@",
+        "1 WIFE @I_LAA_F28_GAUTROT@",
+        "1 MARR\n2 DATE 18 AUG 1734\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_LEBLANC_A",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616679@",
+        "1 WIFE @I_LAA_F28_LEBLANC_A@",
+        "1 MARR\n2 DATE 26 JUN 1730\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_GRANGER_A",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616679@",
+        "1 WIFE @I_LAA_F28_GRANGER_A@",
+        "1 MARR\n2 DATE 17 JAN 1735\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_DUGAS_J",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616680@",
+        "1 WIFE @I_LAA_F28_DUGAS_J@",
+        "1 MARR\n2 DATE 15 JAN 1714\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_LEBLANC_MC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616684@",
+        "1 WIFE @I_LAA_F28_LEBLANC_MC@",
+        "1 MARR\n2 DATE 21 FEB 1735\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_DUGAS_JO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F28_DUGAS_JO@",
+        "1 WIFE @I40538616690@",
+        "1 MARR\n2 DATE 12 JAN 1711\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_GRANGER_C",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616709@",
+        "1 WIFE @I_LAA_F28_GRANGER_C@",
+        "1 MARR\n2 DATE 29 JUL 1726\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_GRANDPRE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_BABIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616713@",
+        "1 WIFE @I_LAA_F28_BABIN@",
+        "1 MARR\n2 DATE ABT 1711\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_LATOUR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F28_LATOUR@",
+        "1 WIFE @I40538616690@",
+        "1 MARR\n2 DATE 16 JAN 1736\n2 PLAC Louisbourg, Île Royale, Acadie\n2 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_HEBERT_M",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616679@",
+        "1 WIFE @I_LAA_F28_HEBERT_M@",
+        "1 MARR\n2 DATE ABT 1750\n2 PLAC Acadie\n2 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_COMEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616677@",
+        "1 WIFE @I_LAA_F28_COMEAU@",
+        "1 MARR\n2 DATE BEF 21 SEP 1757\n2 PLAC Acadie\n2 SOUR @S_LAA_F28_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F28_LEBLANC_M",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616705@",
+        "1 WIFE @I_LAA_F28_LEBLANC_M@",
+        "1 MARR\n2 DATE ABT 1740\n2 PLAC Acadie\n2 SOUR @S_LAA_F28_WHITE@"
       ]
     },
     {
@@ -38668,6 +39486,36 @@
       ]
     },
     {
+      "id": "S_LAA_F28_DEATH_WITNESS1739",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White DGFA pp.1373,1376; Grand-Pré St Charles register (Diocese of Baton Rouge 1999) p.123; citation as reproduced in Godbout genealogy",
+        "1 WWW https://mount-royal.ca/heritage/getperson.php?personID=I9320&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_CENSUS1686",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1686 Port-Royal census, C-2572 frame 18 page 17, original image inspected",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/18"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_CENSUS1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1693 Acadian census, Les Mines, C-2572 frame 85 page 82, original image inspected",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/85"
+      ]
+    },
+    {
       "id": "S_LAA_BROSSARD_CHILDREN_PARISH_INDEX",
       "kind": "SOUR",
       "before": null,
@@ -42495,6 +43343,16 @@
       ]
     },
     {
+      "id": "S_LAA_ADLER_SAMULSKI_KIRSCH_CEM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Our Lady of Lake Huron Catholic Cemetery, Roman, Helen and Raymond C. Kirsch entries",
+        "1 WWW https://www.migenweb.org/huron/research/Our_Lady_of_Lake_Huron.htm"
+      ]
+    },
+    {
       "id": "S_LAA_MESSING_MAGDALAIN_KRANZ_2004",
       "kind": "SOUR",
       "before": null,
@@ -42553,6 +43411,26 @@
       "add": [
         "1 TITL Huron Daily Tribune John Adler obituary 1919–2006, confirms wife Eleanor died16 June2002 and four children.",
         "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/john-adler-obituary?id=25730577"
+      ]
+    },
+    {
+      "id": "S_LAA_ADLER_SAMULSKI_JOHN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune, obituary of John Alfred Adler, 2 January 2007",
+        "1 WWW https://www.michigansthumb.com/news/article/Tuesday-1-2-07-Obituaries-7309648.php"
+      ]
+    },
+    {
+      "id": "S_LAA_ADLER_SAMULSKI_WALTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune, Walter L. Samulski obituary, 2 February 2001, reproduced by MIGenWeb",
+        "1 WWW https://www.migenweb.org/huron/research/N_Z_obits.htm"
       ]
     },
     {
@@ -43618,6 +44496,196 @@
       "add": [
         "1 TITL Melvin Wolschlager obituary, 20 September 2015",
         "1 WWW https://thumbnet.net/obits/results.php?page=6&year=2015"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_FOREST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout reconstruction of Francois Forest, citing Port-Royal parish registers, White DGFA pp 636 and 723 and PRDH; original scans uninspected",
+        "1 WWW https://mount-royal.ca/heritage/getperson.php?personID=I7618&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_JEANNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 112761 citing Stephen White and PRDH; exact death date unknown, before 4 October 1767",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=112761"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_SIMON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG 1 vol 26a p194, Simon Forest baptism 15 September 1739; archival transcription, original scan uninspected",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2369"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Canadian Genealogy family reconstruction citing Stephen White DGFA, Claude Girouard and Elisabeth Blanchard daughter Marie Josephe",
+        "1 WWW https://greenerpasture.com/Ancestors/Details/13992"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_LANDRY1750",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG 1 vol 26a p398, Jean Le Blanc and Marie Joseph Landry marriage 19 January 1750, names both parents; archival transcription",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3140"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_LANDRYCOMP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader reconstruction of Charles Landry, birth, baptism, burial and family; original scans uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=landry&oc=9&p=charles"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_ANNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG 1 vol 26a p367, Anne Modeste Landry b/bap 28 October 1748; archival transcription",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3036"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_MARG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG 1 vol 26a p204, Margueritte Landry b 7 Sep 1740 bap 8 Sep; archival transcription",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2442"
+      ]
+    },
+    {
+      "id": "S_LAA_F1369_PARENTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Broussard compiled genealogy, p5 Charles Landry son of Charles Landry and Catherine Broussard; original scans uninspected",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=5"
+      ]
+    },
+    {
+      "id": "S_LAA_ADLER_SAMULSKI_JUDY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Judy Ann Klee, died 6 February 2022, published by ThumbNet",
+        "1 WWW https://thumbnet.net/obits/results.php?page=15&year=2022"
+      ]
+    },
+    {
+      "id": "S_LAA_ADLER_SAMULSKI_CHARLES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kaufman Funeral Home obituary of Charles M. Klee, died 10 December 2014, published by ThumbNet",
+        "1 WWW https://thumbnet.net/obits/results.php?page=2&year=2014"
+      ]
+    },
+    {
+      "id": "S_LAA_ADLER_SAMULSKI_KIRSCH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Helen Frances Messing family profile, citing 1950 Sand Beach census; Raymond Charles Kirsch named; original image uninspected",
+        "1 WWW https://ancestors.familysearch.org/en/KZK5-YB2/helen-frances-messing-1907-1982"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie des Français d’Amérique du Nord no.115900; White DGFA pp.1376–1377, Godbout and Arsenault cited, 10 married children",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=115900"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_CENSUS1714",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1714 Acadian census, C-2572 frame 247 page 230, original image inspected",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/247"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_PAGE_QC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie Québec reconstruction no.60851, 17 November 1679 baptism L’Ange-Gardien and 16 November 1700 Neuville marriage; register citations, scans not inspected",
+        "1 WWW https://genealogie.quebec/stemma4web/info/60851"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_GRANDPRE_MARRIAGES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Amis de Grand-Pré, Saint-Charles-des-Mines parish marriage register index (RGP); index inspected, original marriage scans not inspected",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/RGPmarriages.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_CHARLES_SURVIVAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA-derived family reconstruction Pierre Richard and Marguerite Landry; Charles survives 1771",
+        "1 WWW https://www.werelate.org/wiki/Family%3APierre_Richard_and_Marguerite_Landry_%281%29"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_MIVILLE_QC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines no.6325, Marie-Françoise Richard, register-cited birth, burial and marriage; parents explicitly named in marriage",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Richard_Marie-Francoise&lng=en&pid=6325"
+      ]
+    },
+    {
+      "id": "S_LAA_F28_MIVILLE_UNION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines no.8908: Pierre Richard–Françoise Miville household; register-cited marriage and children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Richard_Pierre&pid=8908"
       ]
     },
     {

@@ -17645,7 +17645,10 @@
         "1 DEAT\n2 DATE BEF 18 NOV 1754\n2 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
         "1 FAMS @F_LAA_CLAUDE_BROUSSARD_ANNE_BABIN@",
         "1 SOUR @S_LAA_CLAUDE_BROSSARD_ANNE_BABIN_1718@",
-        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@"
+        "1 SOUR @S_LAA_CLAUDE_BROSSARD_MARIE_DUGAS_1754@",
+        "1 BIRT\n2 DATE ABT 1700\n2 SOUR @S_LAA_VINCENT_BABIN_ANNE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_ANNE@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@"
       ]
     },
     {
@@ -20127,7 +20130,8 @@
         "1 DEAT\n2 DATE 25 DEC 2002\n2 SOUR @S_LAA_INNES_GENEVIEVE_2002@",
         "1 SOUR @S_LAA_INNES_GENEVIEVE_2002@",
         "1 SOUR @S_LAA_MESSING_ANDREW_2007@",
-        "1 SOUR @S_LAA_ALVIN_MESSING_2008@"
+        "1 SOUR @S_LAA_ALVIN_MESSING_2008@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@"
       ]
     },
     {
@@ -25320,7 +25324,9 @@
         "1 NAME Vincent /Babin/",
         "1 SEX M",
         "1 FAMS @F_LAA_RENE_BABIN_PARENTS@",
-        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 BIRT\n2 DATE ABT 1666\n2 SOUR @S_LAA_VINCENT_BABIN_CENSUS@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_CENSUS@"
       ]
     },
     {
@@ -25332,7 +25338,9 @@
         "1 NAME Anne /Thériot/",
         "1 SEX F",
         "1 FAMS @F_LAA_RENE_BABIN_PARENTS@",
-        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 BIRT\n2 DATE ABT 1673\n2 SOUR @S_LAA_VINCENT_BABIN_CENSUS@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_CENSUS@"
       ]
     },
     {
@@ -27356,6 +27364,776 @@
         "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
         "1 FAMC @F27@",
         "1 FAMS @F_LAA_BIM_LANDRY_URSULE_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1689\n2 SOUR @S_LAA_VINCENT_BABIN_CENSUS@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_CENSUS@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 FAMS @F_LAA_VB_JEAN_BOURG@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1698\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 FAMS @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_FOREST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1697\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 DEAT\n2 DATE BEF 1756\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMS @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1718\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_BONAVENTURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bonaventure /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1720\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_CLAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1722\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1726\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1729\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_FOREST_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1738\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 FAMC @F_LAA_VB_MADELEINE_FOREST@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1694\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 DEAT\n2 DATE BEF 7 JUL 1763\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 FAMS @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1701\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMS @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_JOSEPH_DOM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Dominique /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1727\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1730\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1730\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1740\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_IGNACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1742\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_PIERRE_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1744\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_VB_PIERRE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_CECILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Cécile /Babin/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 12 APR 1747\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 FAMS @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_PAUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1727\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_FIRMIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Firmin /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE APR 1729\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_GEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Broussard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 NOV 1730\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Félicité /Broussard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1732\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_BROUSSARD_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Broussard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1733\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I40538615154",
+      "kind": "INDI",
+      "before": "8cda055e26978340c3bcb6a32df42a6b7ccf1ad62e295a073f14525ec5f78328",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_VB_CECILE_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_MARG_BOURG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bourg/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1701\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMS @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_HONORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Honoré /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1725\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1730\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Babin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Victor /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1734\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1743\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JEAN_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1743\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 FAMC @F_LAA_VB_JEAN_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1713\n2 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 FAMS @F_LAA_VB_JOSEPH_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1715\n2 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 FAMS @F_LAA_VB_ANTOINE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_JOSEPH_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Landry/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 FAMS @F_LAA_VB_JOSEPH_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_VB_ANTOINE_WIFE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Landry/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 FAMS @F_LAA_VB_ANTOINE_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_LAVERN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lavern G. /Terbrack/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 DEC 1913\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 DEAT\n2 DATE 15 JUL 1991\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMC @F_LAA_HENRY_TERBRACK_CHRISTINA_WOLSCHLEGER@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_LAVERN_SYLVIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_LAWRENCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lawrence A. /Terbrack/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1918\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 DEAT\n2 DATE AUG 1986\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMC @F_LAA_HENRY_TERBRACK_CHRISTINA_WOLSCHLEGER@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_LAWRENCE_PHOEBE@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_JAMES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME James /Terbrack/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 15 JUL 1991\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMC @F_LAA_HENRY_TERBRACK_CHRISTINA_WOLSCHLEGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_SYLVIA_KOSAL_TERBRACK_ABT1921",
+      "kind": "INDI",
+      "before": "bbb82cf78f34746f775cb61991e327de2041e6aa942b77e36f47874bc4d487fe",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_LAVERN_SYLVIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_PHOEBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Phoebe C. /Spitza/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1906\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 DEAT\n2 DATE 29 APR 2001\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_LAWRENCE_PHOEBE@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_PHOEBE_MICHAEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_DONNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Donna Marie /Terbrack/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 JUN 1943\n2 SOUR @S_LAA_HENRYTERBRACK_D@",
+        "1 DEAT\n2 DATE 2 MAR 2018\n2 SOUR @S_LAA_HENRYTERBRACK_D@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_D@",
+        "1 FAMC @F_LAA_HENRYTERBRACK_LAVERN_SYLVIA@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_P@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_MICHAEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michael /Kramer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE MAY 1950\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMS @F_LAA_HENRYTERBRACK_PHOEBE_MICHAEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_ROSEMARY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosemary /Kramer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 29 APR 2001\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMC @F_LAA_HENRYTERBRACK_PHOEBE_MICHAEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_HENRYTERBRACK_FRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fred /Kramer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 29 APR 2001\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 FAMC @F_LAA_HENRYTERBRACK_PHOEBE_MICHAEL@"
+      ]
+    },
+    {
+      "id": "I350057338625",
+      "kind": "INDI",
+      "before": "3b097b7031a645995916239dd183ab9438f0e8e1ba005a34e890cb65cd1eae2e",
+      "drop": [
+        "1 FAMC @F1082@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F1083@",
+        "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 DEAT\n2 DATE BET 1433 AND 1435\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 FAMS @F_LAA_ALBRET_JEAN_JEANNE@"
+      ]
+    },
+    {
+      "id": "I350039316541",
+      "kind": "INDI",
+      "before": "213d3b295a2144012310db33d7bd7f95b3a7818d81d43b6f70cbffa9f9895819",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 19 DEC 1409 AND 20 JAN 1410\n2 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 FAMS @F_LAA_ALBRET_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I350057338622",
+      "kind": "INDI",
+      "before": "685f5a2580c856520f0d109565c70f38bc9a54e9fdebfb595f8c248e24c9a483",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MEDLANDS_TREMOILLE_1398@"
+      ]
+    },
+    {
+      "id": "I352547688230",
+      "kind": "INDI",
+      "before": "685a92401818cc98cd6856dcaecf7b9afe957e52b04c34dcc16a1ca774c74f26",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /d’Albret/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 FAMC @F1083@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_JEAN_DALBRET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /d’Albret/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 FAMC @F1083@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_GUYOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guyot /de la Trémoille/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1390\n2 PLAC Paris, France\n2 SOUR @S_LAA_MEDLANDS_TREMOILLE_1398@",
+        "1 SOUR @S_LAA_MEDLANDS_TREMOILLE_1398@",
+        "1 FAMC @F1082@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_MARIE_TREMOILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de la Trémoille/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
+        "1 FAMC @F1082@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_JEAN_FOIX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Grailly/ Comte de Foix",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1382\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 DEAT\n2 DATE MAY 1436\n2 PLAC Mazères, France\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 FAMS @F_LAA_ALBRET_JEAN_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_GASTON_FOIX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaston /de Foix/ IV",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 FEB 1423\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 DEAT\n2 DATE 25 JUL 1472\n2 PLAC Roncevaux\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 FAMC @F_LAA_ALBRET_JEAN_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ALBRET_CHARLES_BERRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /de Berry/ Comte de Montpensier",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1362\n2 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 DEAT\n2 DATE 1382\n2 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 FAMS @F_LAA_ALBRET_CHARLES_MARIE@"
       ]
     },
     {
@@ -33929,7 +34707,11 @@
         "1 HUSB @I_LAA_HENRY_TERBRACK_FATHER_GENEVIEVE@",
         "1 WIFE @I_LAA_CHRISTINA_WOLSCHLEGER_MOTHER_GENEVIEVE@",
         "1 CHIL @I_LAA_GENEVIEVE_MARGARET_TERBRACK_1915@",
-        "1 SOUR @S_LAA_INNES_GENEVIEVE_2002@"
+        "1 SOUR @S_LAA_INNES_GENEVIEVE_2002@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_LAVERN@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_LAWRENCE@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_JAMES@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@"
       ]
     },
     {
@@ -35709,7 +36491,20 @@
         "1 HUSB @I_LAA_RENE_BABIN_VINCENT@",
         "1 WIFE @I_LAA_RENE_BABIN_ANNE@",
         "1 CHIL @I_LAA_F28_BABIN@",
-        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 MARR\n2 DATE ABT 1688\n2 PLAC Acadia\n2 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 CHIL @I_LAA_VB_JEAN@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_CENSUS@",
+        "1 CHIL @I_LAA_ANNE_BABIN_CLAUDE_BROUSSARD@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_ANNE@",
+        "1 CHIL @I_LAA_VB_MADELEINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 CHIL @I_LAA_VB_PIERRE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 CHIL @I_LAA_VB_CECILE@",
+        "1 CHIL @I_LAA_VB_JOSEPH@",
+        "1 CHIL @I_LAA_VB_ANTOINE@"
       ]
     },
     {
@@ -36238,6 +37033,196 @@
         "1 HUSB @I_LAA_BIM_LANDRY_JEAN_ABRAHAM@",
         "1 WIFE @I_LAA_BIM_LANDRY_URSULE@",
         "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_MADELEINE_FOREST",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VB_PIERRE_FOREST@",
+        "1 WIFE @I_LAA_VB_MADELEINE@",
+        "1 CHIL @I_LAA_VB_FOREST_ANTOINE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
+        "1 CHIL @I_LAA_VB_FOREST_BONAVENTURE@",
+        "1 CHIL @I_LAA_VB_FOREST_CLAIRE@",
+        "1 CHIL @I_LAA_VB_FOREST_SIMON@",
+        "1 CHIL @I_LAA_VB_FOREST_MARIE@",
+        "1 CHIL @I_LAA_VB_FOREST_ANNE@",
+        "1 CHIL @I_LAA_VB_FOREST_PIERRE@",
+        "1 MARR\n2 DATE 10 JAN 1718\n2 PLAC Grand Pré, Acadia\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_PIERRE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VB_PIERRE@",
+        "1 WIFE @I_LAA_VB_PIERRE_WIFE@",
+        "1 CHIL @I_LAA_VB_PIERRE_SON@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_PIERRE@",
+        "1 CHIL @I_LAA_VB_PIERRE_JOSEPH_DOM@",
+        "1 CHIL @I_LAA_VB_PIERRE_MARG@",
+        "1 CHIL @I_LAA_VB_PIERRE_JOSEPH@",
+        "1 CHIL @I_LAA_VB_PIERRE_JB@",
+        "1 CHIL @I_LAA_VB_PIERRE_IGNACE@",
+        "1 CHIL @I_LAA_VB_PIERRE_MARIE@",
+        "1 MARR\n2 DATE ABT 1723\n2 SOUR @S_LAA_VINCENT_BABIN_PIERRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_CECILE_BROUSSARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615154@",
+        "1 WIFE @I_LAA_VB_CECILE@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_PAUL@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_FIRMIN@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_GEN@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_JB@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_ANNE@",
+        "1 CHIL @I_LAA_VB_BROUSSARD_MARG@",
+        "1 MARR\n2 DATE ABT 1728\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_JEAN_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VB_JEAN@",
+        "1 WIFE @I_LAA_VB_MARG_BOURG@",
+        "1 CHIL @I_LAA_VB_JEAN_HONORE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_JEAN@",
+        "1 CHIL @I_LAA_VB_JEAN_MADELEINE@",
+        "1 CHIL @I_LAA_VB_JEAN_ANNE@",
+        "1 CHIL @I_LAA_VB_JEAN_CLAUDE@",
+        "1 CHIL @I_LAA_VB_JEAN_CHARLES@",
+        "1 CHIL @I_LAA_VB_JEAN_JOSEPH@",
+        "1 CHIL @I_LAA_VB_JEAN_MARIE@",
+        "1 MARR\n2 DATE ABT 1723\n2 SOUR @S_LAA_VINCENT_BABIN_JEAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_JOSEPH_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VB_JOSEPH@",
+        "1 WIFE @I_LAA_VB_JOSEPH_WIFE@",
+        "1 MARR\n2 DATE 1733\n2 PLAC Pisiguit, Acadia\n2 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_VB_ANTOINE_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_VB_ANTOINE@",
+        "1 WIFE @I_LAA_VB_ANTOINE_WIFE@",
+        "1 MARR\n2 DATE ABT 1741\n2 SOUR @S_LAA_VINCENT_BABIN_WHITE@",
+        "1 SOUR @S_LAA_VINCENT_BABIN_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_HENRYTERBRACK_LAWRENCE_PHOEBE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HENRYTERBRACK_LAWRENCE@",
+        "1 WIFE @I_LAA_HENRYTERBRACK_PHOEBE@",
+        "1 MARR\n2 DATE MAY 1957\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@"
+      ]
+    },
+    {
+      "id": "F_LAA_HENRYTERBRACK_LAVERN_SYLVIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HENRYTERBRACK_LAVERN@",
+        "1 WIFE @I_LAA_SYLVIA_KOSAL_TERBRACK_ABT1921@",
+        "1 MARR\n2 DATE 15 NOV 1941\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_DONNA@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@"
+      ]
+    },
+    {
+      "id": "F_LAA_HENRYTERBRACK_PHOEBE_MICHAEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HENRYTERBRACK_MICHAEL@",
+        "1 WIFE @I_LAA_HENRYTERBRACK_PHOEBE@",
+        "1 MARR\n2 DATE AUG 1924\n2 SOUR @S_LAA_HENRYTERBRACK_O@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_ROSEMARY@",
+        "1 CHIL @I_LAA_HENRYTERBRACK_FRED@",
+        "1 SOUR @S_LAA_HENRYTERBRACK_O@"
+      ]
+    },
+    {
+      "id": "F1082",
+      "kind": "FAM",
+      "before": "79cb9d6871f976136c39a34d79e8cb52aec9bd8663fb146aa32608eca5577242",
+      "drop": [
+        "1 CHIL @I350057338625@"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1382\n2 SOUR @S_LAA_MEDLANDS_TREMOILLE_1398@",
+        "1 SOUR @S_LAA_MEDLANDS_TREMOILLE_1398@",
+        "1 CHIL @I_LAA_ALBRET_GUYOT@",
+        "1 CHIL @I_LAA_ALBRET_MARIE_TREMOILLE@"
+      ]
+    },
+    {
+      "id": "F1083",
+      "kind": "FAM",
+      "before": "cc7e937c5a47b2c6cbf3c7406825e2c1ab2274f8ef4777079cd051f089db8e2e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I350057338625@",
+        "1 MARR\n2 DATE 29 JAN 1401\n2 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 CHIL @I_LAA_ALBRET_GUILLAUME@",
+        "1 CHIL @I_LAA_ALBRET_JEAN_DALBRET@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALBRET_JEAN_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALBRET_JEAN_FOIX@",
+        "1 WIFE @I350057338625@",
+        "1 MARR\n2 DATE 23 MAY 1422\n2 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 SOUR @S_LAA_MEDLANDS_FOIX_1422@",
+        "1 CHIL @I_LAA_ALBRET_GASTON_FOIX@"
+      ]
+    },
+    {
+      "id": "F_LAA_ALBRET_CHARLES_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ALBRET_CHARLES_BERRY@",
+        "1 WIFE @I350039316541@",
+        "1 MARR\n2 DATE ABT 1381\n2 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@",
+        "1 SOUR @S_LAA_MEDLANDS_SULLY_ALBRET@"
       ]
     },
     {
@@ -46388,6 +47373,16 @@
       ]
     },
     {
+      "id": "S_LAA_VINCENT_BABIN_ANNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Charles-des-Mines marriage SGA-2 p.258; Baton Rouge Catholic Church Records vol.1a pp.14–15,44; White DGFA p.60",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=babin&oc=1&p=anne"
+      ]
+    },
+    {
       "id": "S_LAA_JEAN_BAPTISTE_BROSSARD_1727_1759",
       "kind": "SOUR",
       "before": null,
@@ -47318,6 +48313,16 @@
       "add": [
         "1 TITL Kaufman Funeral Home, Helen Marie Ulfig obituary, 26 March 2024, header and biographical excerpt: birth and death, parents Xavier and Laura Trepkowski Alent. Steve’s 2002 obituary provides the marriage.",
         "1 WWW https://www.kaufmanfuneralhome.com/obituaries/Helen-Ulfig/"
+      ]
+    },
+    {
+      "id": "S_LAA_HENRYTERBRACK_O",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lavern G. Terbrack and Phoebe C. Terbrack newspaper obituary transcriptions",
+        "1 WWW https://www.migenweb.org/huron/research/TERBRACK_obits.htm"
       ]
     },
     {
@@ -49212,6 +50217,16 @@
       ]
     },
     {
+      "id": "S_LAA_VINCENT_BABIN_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1693 Acadian census, Les Mines, p.15 (C-2572, transcription)",
+        "1 WWW https://www.acadian-home.org/census1693.html"
+      ]
+    },
+    {
       "id": "S_LAA_RENE_BABIN_PIERRE",
       "kind": "SOUR",
       "before": null,
@@ -49534,6 +50549,117 @@
         "1 TITL Magdalene Stacer obituary, Huron Daily Tribune December 2023",
         "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/magdalene-stacer-obituary?id=53950431",
         "1 _PHOTO @I_LAA_ANTSTACER_MAGDALENE@"
+      ]
+    },
+    {
+      "id": "S_LAA_VINCENT_BABIN_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA household reconstruction (Karen Theriot Reader, Jean Babin)",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=babin&oc=2&p=jean"
+      ]
+    },
+    {
+      "id": "S_LAA_VINCENT_BABIN_MADELEINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St-Charles-des-Mines marriage SGA-2 p.262; Baton Rouge Catholic Church Records vol.1a pp.18,72; White DGFA p.60",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=babin&oc=1&p=madeleine"
+      ]
+    },
+    {
+      "id": "S_LAA_VINCENT_BABIN_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA household reconstruction (Karen Theriot Reader, Pierre Babin)",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=babin&oc=4&p=pierre"
+      ]
+    },
+    {
+      "id": "S_LAA_VINCENT_BABIN_BROUSSARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Broussard narrative collection page 8; Jean-Baptiste Broussard and Cécile Babin household",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_VINCENT_BABIN_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp.57–61; GFAN 85927 cites censuses, Baton Rouge parish registers and Belle-Île declarations",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=85927"
+      ]
+    },
+    {
+      "id": "S_LAA_HENRYTERBRACK_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donna Marie (Terbrack) Goniwicha funeral home obituary March 2, 2018",
+        "1 WWW https://www.adamspawpaw.com/obituaries/donna-goniwicha"
+      ]
+    },
+    {
+      "id": "S_LAA_HENRYTERBRACK_P",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thumbnet Donna Goniwicha obituary portrait",
+        "1 WWW https://thumbnet.net/obits/results.php?page=17&year=2018",
+        "1 _PHOTO @I_LAA_HENRYTERBRACK_DONNA@"
+      ]
+    },
+    {
+      "id": "S_LAA_COURROUX_ALBRET_TREMOILLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre Courroux, Albret contre La Trémoille, pp. 401, 404 (ADPA E 58)",
+        "1 WWW https://www.cairn.info/load_pdf.php?ID_ARTICLE=RMA_242_0397&download=1"
+      ]
+    },
+    {
+      "id": "S_LAA_MEDLANDS_FOIX_1422",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Foix, Chronicle of Esquerrier [513–514,603]",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/toulcofo.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MEDLANDS_TREMOILLE_1398",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Poitou, La Trémoille [227–234]",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/AQUITAINE%20NOBILITY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MEDLANDS_SULLY_ALBRET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Sully, charters [906–909] and Gascony Albret",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/cfragobs.htm"
       ]
     },
     {

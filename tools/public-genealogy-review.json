@@ -4,10 +4,12 @@
       "id": "I48571037648",
       "take": [
         "DEAT",
-        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BIRT"
       ]
     },
     {
@@ -1245,7 +1247,9 @@
         "BIRT"
       ],
       "take": [
-        "BIRT"
+        "BIRT",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_ISAAC_GAUDE@"
       ]
     },
     {
@@ -16286,10 +16290,23 @@
       "id": "I_LAA_DU6_HEL"
     },
     {
-      "id": "I_LAA_DU6_MARG"
+      "id": "I_LAA_DU6_MARG",
+      "take": [
+        "SOUR @S_LAA_DU7_TEMP_MARG@",
+        "SOUR @S_LAA_DU7_BONPAPA@",
+        "BIRT",
+        "BURI"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
-      "id": "I_LAA_DU6_JJ"
+      "id": "I_LAA_DU6_JJ",
+      "take": [
+        "SOUR @S_LAA_DU7_LEBLANC@",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_DU6_MAD"
@@ -16301,13 +16318,28 @@
       "id": "I_LAA_DU6_BRAULT"
     },
     {
-      "id": "I_LAA_DU6_TEMPLE"
+      "id": "I_LAA_DU6_TEMPLE",
+      "take": [
+        "SOUR @S_LAA_DU7_GFAN@",
+        "SOUR @S_LAA_DU7_BONPAPA@",
+        "SOUR @S_LAA_DU7_MAGDELAINE@",
+        "BAPM",
+        "BURI",
+        "OCCU",
+        "FAMC @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_DU6_URS"
     },
     {
-      "id": "I_LAA_DU6_NAT"
+      "id": "I_LAA_DU6_NAT",
+      "take": [
+        "SOUR @S_LAA_DU7_BERGERE@"
+      ]
     },
     {
       "id": "I_LAA_DU6_ANS"
@@ -16317,6 +16349,301 @@
     },
     {
       "id": "I_LAA_DU6_TETR"
+    },
+    {
+      "id": "I48571038076",
+      "drop": [
+        "FAMC @F2144@",
+        "BIRT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I48571038068",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "DEAT",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I48571038077",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_JEANNE_BEDEAU@"
+      ]
+    },
+    {
+      "id": "I48571018151",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "DEAT",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_JACQUELINE_CUEILLY@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_SON",
+      "take": [
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_GUILLAUME_BOISSIERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_SON",
+      "take": [
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "FAMS @F_LAA_PAJO_JEAN_SAMBIGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_MARGUERITE_BOISSIERE",
+      "take": [
+        "FAMS @F_LAA_PAJO_GUILLAUME_BOISSIERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_JEANNE",
+      "take": [
+        "FAMS @F_LAA_PAJO_JEANNE_COURTILLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_MARIE",
+      "take": [
+        "FAMS @F_LAA_PAJO_MARIE_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_NICOLAS_COURTILLER",
+      "take": [
+        "FAMS @F_LAA_PAJO_JEANNE_COURTILLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_HONORE_THOMAS",
+      "take": [
+        "FAMS @F_LAA_PAJO_MARIE_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_BARBE_MILLARDOT",
+      "take": [
+        "FAMS @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_GUILLAUME"
+    },
+    {
+      "id": "I_LAA_PAJO_H_BARBE",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_COURCELLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_LOUISE",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_AUBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_MARGUERITE",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_PILLART@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_THOMASSE",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_CAYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_NICOLAS"
+    },
+    {
+      "id": "I_LAA_PAJO_COURCELLES",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_COURCELLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_AUBERT",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_AUBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_PILLART",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_PILLART@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CAYN",
+      "take": [
+        "FAMS @F_LAA_PAJO_H_CAYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CATHERINE_GAUDE",
+      "take": [
+        "FAMS @F_LAA_PAJO_ISAAC_GAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_ISAAC_CATHERINE",
+      "take": [
+        "FAMS @F_LAA_PAJO_CATHERINE_LAMOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_ISAAC_CLAUDE",
+      "take": [
+        "FAMS @F_LAA_PAJO_CLAUDE_BIENCOURT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEHAN_LAMOTTE",
+      "take": [
+        "FAMS @F_LAA_PAJO_CATHERINE_LAMOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_BIENCOURT",
+      "take": [
+        "FAMS @F_LAA_PAJO_CLAUDE_BIENCOURT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_MATHIEU_BEDEAU",
+      "take": [
+        "FAMS @F_LAA_PAJO_JEANNE_BEDEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CATHERINE_SAMBIGES",
+      "take": [
+        "FAMS @F_LAA_PAJO_JEAN_SAMBIGES@",
+        "SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_GUILLAUME"
+    },
+    {
+      "id": "I_LAA_PAJO_LOUIS_CUEILLY",
+      "take": [
+        "FAMS @F_LAA_PAJO_JACQUELINE_CUEILLY@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_PIERRE_BROTHER",
+      "take": [
+        "SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_MATHIEU",
+      "take": [
+        "FAMS @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_GILLETTE",
+      "take": [
+        "FAMS @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_FRANCOIS_UNCLE"
+    },
+    {
+      "id": "I_LAA_DU7_JEAN"
+    },
+    {
+      "id": "I_LAA_DU7_CHARLES"
+    },
+    {
+      "id": "I_LAA_DU7_JACQUES"
+    },
+    {
+      "id": "I_LAA_DU7_SERVAN"
+    },
+    {
+      "id": "I_LAA_DU7_OLIVIER"
+    },
+    {
+      "id": "I_LAA_DU7_ANDRE"
+    },
+    {
+      "id": "I_LAA_DU7_ELIS"
+    },
+    {
+      "id": "I_LAA_DU7_MAG",
+      "take": [
+        "FAMS @F_LAA_DU7_MAG_JOACHIM@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_HYAC"
+    },
+    {
+      "id": "I_LAA_DU7_DOM"
+    },
+    {
+      "id": "I_LAA_DU7_FMA"
+    },
+    {
+      "id": "I_LAA_DU7_FJO"
+    },
+    {
+      "id": "I_LAA_DU7_JOACHIM",
+      "take": [
+        "FAMS @F_LAA_DU7_MAG_JOACHIM@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_BRAUD_DOM"
+    },
+    {
+      "id": "I_LAA_DU7_BRAUD_JF"
+    },
+    {
+      "id": "I_LAA_DU7_JJ_JB"
+    },
+    {
+      "id": "I_LAA_DU7_JJ_MG"
+    },
+    {
+      "id": "I_LAA_CARMELA_CAUCHI_BORG"
+    },
+    {
+      "id": "I_LAA_CARMELLO_BORG"
+    },
+    {
+      "id": "I352464670369",
+      "take": [
+        "FAMC @F_LAA_CARMELA_BORG_CHILDREN@",
+        "SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+      ]
     }
   ],
   "families": [
@@ -16842,10 +17169,14 @@
         "CHIL @I48571039077@",
         "CHIL @I48571038078@",
         "MARR",
-        "CHIL @I48571038079@"
+        "CHIL @I48571038079@",
+        "CHIL @I48571038075@",
+        "CHIL @I48571038076@"
       ],
       "take": [
-        "MARR"
+        "MARR",
+        "CHIL @I_LAA_PAJO_GUILLAUME_SON@",
+        "CHIL @I_LAA_PAJO_JEAN_SON@"
       ]
     },
     {
@@ -21251,7 +21582,8 @@
         "MARR"
       ],
       "take": [
-        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "CHIL @I_LAA_PAJO_PIERRE_BROTHER@"
       ]
     },
     {
@@ -21264,22 +21596,101 @@
       "id": "F_LAA_DU6_HEL"
     },
     {
-      "id": "F_LAA_DU6_MAR1"
+      "id": "F_LAA_DU6_MAR1",
+      "take": [
+        "CHIL @I_LAA_DU7_BRAUD_DOM@",
+        "CHIL @I_LAA_DU7_BRAUD_JF@"
+      ]
     },
     {
-      "id": "F_LAA_DU6_MAR2"
+      "id": "F_LAA_DU6_MAR2",
+      "take": [
+        "CHIL @I_LAA_DU7_JEAN@",
+        "CHIL @I_LAA_DU7_CHARLES@",
+        "CHIL @I_LAA_DU7_JACQUES@",
+        "CHIL @I_LAA_DU7_SERVAN@",
+        "CHIL @I_LAA_DU7_OLIVIER@",
+        "CHIL @I_LAA_DU7_ANDRE@",
+        "CHIL @I_LAA_DU7_ELIS@",
+        "CHIL @I_LAA_DU7_MAG@",
+        "CHIL @I_LAA_DU7_HYAC@",
+        "CHIL @I_LAA_DU7_DOM@",
+        "CHIL @I_LAA_DU7_FMA@",
+        "CHIL @I_LAA_DU7_FJO@"
+      ]
     },
     {
       "id": "F_LAA_DU6_JJ1"
     },
     {
-      "id": "F_LAA_DU6_JJ2"
+      "id": "F_LAA_DU6_JJ2",
+      "take": [
+        "CHIL @I_LAA_DU7_JJ_JB@",
+        "CHIL @I_LAA_DU7_JJ_MG@"
+      ]
     },
     {
       "id": "F_LAA_DU6_MAD"
     },
     {
       "id": "F_LAA_DU6_CHAR_JEAN"
+    },
+    {
+      "id": "F_LAA_PAJO_GUILLAUME_BOISSIERE"
+    },
+    {
+      "id": "F_LAA_PAJO_JEANNE_COURTILLER"
+    },
+    {
+      "id": "F_LAA_PAJO_MARIE_THOMAS"
+    },
+    {
+      "id": "F_LAA_PAJO_HUGUES_MILLARDOT"
+    },
+    {
+      "id": "F_LAA_PAJO_H_COURCELLES"
+    },
+    {
+      "id": "F_LAA_PAJO_H_AUBERT"
+    },
+    {
+      "id": "F_LAA_PAJO_H_PILLART"
+    },
+    {
+      "id": "F_LAA_PAJO_H_CAYN"
+    },
+    {
+      "id": "F_LAA_PAJO_ISAAC_GAUDE"
+    },
+    {
+      "id": "F_LAA_PAJO_CATHERINE_LAMOTTE"
+    },
+    {
+      "id": "F_LAA_PAJO_CLAUDE_BIENCOURT"
+    },
+    {
+      "id": "F_LAA_PAJO_JEANNE_BEDEAU"
+    },
+    {
+      "id": "F_LAA_PAJO_JEAN_SAMBIGES"
+    },
+    {
+      "id": "F_LAA_PAJO_JACQUELINE_CUEILLY"
+    },
+    {
+      "id": "F_LAA_DU7_MATHIEU_GILLETTE",
+      "take": [
+        "CHIL @I_LAA_DU7_FRANCOIS_UNCLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU7_MAG_JOACHIM"
+    },
+    {
+      "id": "F_LAA_CARMELLA_CARMELLO_BORG"
+    },
+    {
+      "id": "F_LAA_CARMELA_BORG_CHILDREN"
     }
   ],
   "retire": [
@@ -21509,7 +21920,8 @@
     "I48571039049",
     "I352459955366",
     "F1431",
-    "F2937"
+    "F2937",
+    "I48571038075"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -40753,6 +41165,76 @@
       "id": "I_LAA_DU6_TETR",
       "sourceId": "S_LAA_DU6_CHARLES",
       "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45368"
+    },
+    {
+      "id": "I48571038076",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I48571038068",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I48571038077",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I48571018151",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I48571038068",
+      "sourceId": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "url": "https://www.famillesparisiennes.org/patro/paj.html"
+    },
+    {
+      "id": "I48571038077",
+      "sourceId": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "url": "https://www.famillesparisiennes.org/patro/paj.html"
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_SON",
+      "sourceId": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "url": "https://www.famillesparisiennes.org/patro/paj.html"
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_SON",
+      "sourceId": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "url": "https://www.famillesparisiennes.org/patro/paj.html"
+    },
+    {
+      "id": "I_LAA_PAJO_CATHERINE_SAMBIGES",
+      "sourceId": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "url": "https://www.famillesparisiennes.org/patro/paj.html"
+    },
+    {
+      "id": "I_LAA_PAJO_PIERRE_BROTHER",
+      "sourceId": "S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537",
+      "url": "https://conversationsancetres.wordpress.com/2021/12/17/145-louis-hebert-ascendance-par-les-femmes/"
+    },
+    {
+      "id": "I_LAA_CARMELA_CAUCHI_BORG",
+      "sourceId": "S_LAA_CARMELA_BORG_OBIT_1998",
+      "url": "https://www.genlookups.com/mi/webbbs_config.pl/noframes/read/778"
+    },
+    {
+      "id": "I_LAA_CARMELA_CAUCHI_BORG",
+      "sourceId": "S_LAA_CAUCHI_SZWJEK_OBIT_2016",
+      "url": "https://www.legacy.com/us/obituaries/macombdaily/name/rose-szwejk-obituary?id=11911865"
+    },
+    {
+      "id": "I_LAA_CARMELLO_BORG",
+      "sourceId": "S_LAA_CARMELA_BORG_OBIT_1998",
+      "url": "https://www.genlookups.com/mi/webbbs_config.pl/noframes/read/778"
+    },
+    {
+      "id": "I352464670369",
+      "sourceId": "S_LAA_CARMELA_BORG_OBIT_1998",
+      "url": "https://www.genlookups.com/mi/webbbs_config.pl/noframes/read/778"
     }
   ],
   "historicalAliasEvidence": [

@@ -6,12 +6,13 @@
       "kind": "INDI",
       "before": "8ed5e3f903b307c699ae43485798c8ad8d5ba6d3bb235cf4bb4e1a78dcad8e9e",
       "drop": [
+        "1 BIRT",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE ABT 1563\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@\n2 PLAC Paris, Paris, Ile-De-France, France",
-        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
         "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
         "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
       ]
     },
@@ -2065,8 +2066,9 @@
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1546\n2 PLAC Paris, Paris, Ile-de-France, France",
-        "1 SOUR @S_LAA_JURGENS_ISAAC_PAJOT_1590@",
-        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 FAMS @F_LAA_PAJO_ISAAC_GAUDE@",
+        "1 SOUR @S_LAA_JURGENS_ISAAC_PAJOT_1590@"
       ]
     },
     {
@@ -31417,11 +31419,14 @@
       "add": [
         "1 NAME Marguerite Cécile /LeBlanc/",
         "1 SEX F",
-        "1 BIRT\n2 DATE ABT 1736",
         "1 SOUR @S_LAA_DU6_CECILE@",
         "1 FAMC @F_LAA_DU6_CECILE_JAC@",
         "1 FAMS @F_LAA_DU6_MAR1@",
-        "1 FAMS @F_LAA_DU6_MAR2@"
+        "1 FAMS @F_LAA_DU6_MAR2@",
+        "1 BIRT\n2 DATE 22 JUL 1736\n2 PLAC Les Mines, Acadia\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 BURI\n2 DATE 30 MAY 1815\n2 PLAC Plattenville, Louisiana\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@"
       ]
     },
     {
@@ -31437,7 +31442,9 @@
         "1 SOUR @S_LAA_DU6_CECILE_EXILE@",
         "1 FAMC @F_LAA_DU6_CECILE_JAC@",
         "1 FAMS @F_LAA_DU6_JJ1@",
-        "1 FAMS @F_LAA_DU6_JJ2@"
+        "1 FAMS @F_LAA_DU6_JJ2@",
+        "1 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 DEAT\n2 DATE NOV 1781\n2 PLAC Chantenay, Loire-Atlantique, France\n2 SOUR @S_LAA_DU7_LEBLANC@"
       ]
     },
     {
@@ -31488,9 +31495,14 @@
       "add": [
         "1 NAME André /Templé/",
         "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1759",
         "1 SOUR @S_LAA_DU6_CECILE@",
-        "1 FAMS @F_LAA_DU6_MAR2@"
+        "1 FAMS @F_LAA_DU6_MAR2@",
+        "1 BAPM\n2 DATE 20 MAY 1727\n2 PLAC Vengeons, Manche, France\n2 SOUR @S_LAA_DU7_GFAN@",
+        "1 BURI\n2 DATE 12 NOV 1787\n2 PLAC Saint-Gabriel, Louisiana\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_GFAN@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMC @F_LAA_DU7_MATHIEU_GILLETTE@"
       ]
     },
     {
@@ -31516,7 +31528,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1766",
         "1 SOUR @S_LAA_DU6_CECILE@",
-        "1 FAMS @F_LAA_DU6_JJ2@"
+        "1 FAMS @F_LAA_DU6_JJ2@",
+        "1 SOUR @S_LAA_DU7_BERGERE@"
       ]
     },
     {
@@ -31557,6 +31570,726 @@
         "1 BIRT\n2 DATE BEF 1799",
         "1 SOUR @S_LAA_DU6_CHARLES@",
         "1 FAMS @F_LAA_DU6_CHAR_JEAN@"
+      ]
+    },
+    {
+      "id": "I48571038076",
+      "kind": "INDI",
+      "before": "9409bcd303ed8d0e7400d993d35af880cfcd9ddb02ca36d0897534d16bdbe3e8",
+      "drop": [
+        "1 FAMC @F2144@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I48571038068",
+      "kind": "INDI",
+      "before": "6cf5baa9adecda12e7d4f20510cc5512c9f540dadc0499dc00fc895fa7754020",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 DEAT\n2 DATE AFT 1574\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 FAMS @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I48571038077",
+      "kind": "INDI",
+      "before": "70ab7db2640577529a478a7f4f1be817af325d297778cf767b7a439664af6f74",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 FAMS @F_LAA_PAJO_JEANNE_BEDEAU@"
+      ]
+    },
+    {
+      "id": "I48571018151",
+      "kind": "INDI",
+      "before": "fd58dfdba7ebf48b3aba0e47649993a1fafd9667de012f2c05a9f176763bd175",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 DEAT\n2 DATE ABT 1580\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_JACQUELINE_CUEILLY@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F2144@",
+        "1 DEAT\n2 DATE BEF 1601\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 FAMS @F_LAA_PAJO_GUILLAUME_BOISSIERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F2144@",
+        "1 BIRT\n2 DATE ABT 1550\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
+        "1 FAMS @F_LAA_PAJO_JEAN_SAMBIGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_MARGUERITE_BOISSIERE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /de La Boissière/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_GUILLAUME_BOISSIERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_GUILLAUME_BOISSIERE@",
+        "1 FAMS @F_LAA_PAJO_JEANNE_COURTILLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_GUILLAUME_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_GUILLAUME_BOISSIERE@",
+        "1 FAMS @F_LAA_PAJO_MARIE_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_NICOLAS_COURTILLER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Courtiller/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_JEANNE_COURTILLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_HONORE_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Honoré /Thomas/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_MARIE_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_BARBE_MILLARDOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Millardot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@",
+        "1 FAMS @F_LAA_PAJO_H_COURCELLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@",
+        "1 FAMS @F_LAA_PAJO_H_AUBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@",
+        "1 FAMS @F_LAA_PAJO_H_PILLART@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_THOMASSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomasse /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@",
+        "1 DEAT\n2 DATE 1602\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_H_CAYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_H_NICOLAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_HUGUES_MILLARDOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_COURCELLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bonaventure /de Courcelles/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_H_COURCELLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_AUBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jehan /Aubert/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_H_AUBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_PILLART",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Pillart/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_H_PILLART@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CAYN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Etienne /Cayn/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_H_CAYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CATHERINE_GAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Gaude/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_ISAAC_GAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_ISAAC_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_ISAAC_GAUDE@",
+        "1 FAMS @F_LAA_PAJO_CATHERINE_LAMOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_ISAAC_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Pajot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_ISAAC_GAUDE@",
+        "1 DEAT\n2 DATE 1615\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_CLAUDE_BIENCOURT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEHAN_LAMOTTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jehan /de La Motte/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_CATHERINE_LAMOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_BIENCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Biencourt/ sieur de Poutrincourt",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_CLAUDE_BIENCOURT@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_MATHIEU_BEDEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathieu /Bedeau/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_JEANNE_BEDEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_CATHERINE_SAMBIGES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Chambize/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 NAME Catherine /Sambiges/",
+        "1 FAMS @F_LAA_PAJO_JEAN_SAMBIGES@",
+        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_JEAN_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMC @F_LAA_PAJO_JEAN_SAMBIGES@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_LOUIS_CUEILLY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /de Cueilly/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 DEAT\n2 DATE BEF 1565\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_PAJO_JACQUELINE_CUEILLY@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAJO_PIERRE_BROTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Pajot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 FAMC @F1749@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_MATHIEU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathieu /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1724\n2 SOUR @S_LAA_DU7_GFAN@",
+        "1 SOUR @S_LAA_DU7_GFAN@",
+        "1 FAMS @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_GILLETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gillette /Esnoul/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1724\n2 SOUR @S_LAA_DU7_GFAN@",
+        "1 SOUR @S_LAA_DU7_GFAN@",
+        "1 FAMS @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_FRANCOIS_UNCLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1746\n2 SOUR @S_LAA_DU7_GFAN@",
+        "1 SOUR @S_LAA_DU7_GFAN@",
+        "1 FAMC @F_LAA_DU7_MATHIEU_GILLETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1761\n2 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Casimir /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1763\n2 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques Olivier /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1765\n2 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_SERVAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Servan François /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1770\n2 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_OLIVIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier Mathurin /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JUN 1773\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 BURI\n2 DATE 3 NOV 1785\n2 PLAC Saint-Gabriel, Louisiana\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_ANDRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André Joseph /Templé/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 10 APR 1777\n2 PLAC Saint-Martin, Chantenay, France\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_ELIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Templé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1761\n2 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_MAG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Magdelaine /Templé/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 OCT 1766\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 SOUR @S_LAA_DU7_BONPAPA@",
+        "1 FAMS @F_LAA_DU7_MAG_JOACHIM@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_HYAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hyacinthe /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1771\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 BURI\n2 DATE 27 MAY 1776\n2 PLAC Saint-Jacques, Nantes, France\n2 SOUR @S_LAA_DU7_TEMP_MARG@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_DOM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Dominique /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1768\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 DEAT\n2 DATE 6 SEP 1780\n2 PLAC Chantenay, France\n2 SOUR @S_LAA_DU7_MAGDELAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_FMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François Marie /Templé/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 4 MAY 1780\n2 PLAC Saint-Martin, Chantenay, France\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_FJO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François Joseph /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 15 SEP 1772\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 FAMC @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_JOACHIM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joachim Jacques /Blanchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1769\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 FAMS @F_LAA_DU7_MAG_JOACHIM@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_BRAUD_DOM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dominique /Braud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF NOV 1758\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 DEAT\n2 DATE 1758\n2 PLAC At sea\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 FAMC @F_LAA_DU6_MAR1@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_BRAUD_JF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne Françoise /Braud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE NOV 1758\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 DEAT\n2 DATE NOV 1758\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_TEMP_MARG@",
+        "1 FAMC @F_LAA_DU6_MAR1@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_JJ_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 MAR 1768\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 SOUR @S_LAA_DU7_BERGERE@",
+        "1 FAMC @F_LAA_DU6_JJ2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU7_JJ_MG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1770\n2 PLAC Saint-Servan, France\n2 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 SOUR @S_LAA_DU7_LEBLANC@",
+        "1 SOUR @S_LAA_DU7_BERGERE@",
+        "1 FAMC @F_LAA_DU6_JJ2@"
+      ]
+    },
+    {
+      "id": "I_LAA_CARMELA_CAUCHI_BORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carmela /Cauchi/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 11 JAN 1998\n2 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
+        "1 FAMS @F_LAA_CARMELA_BORG_CHILDREN@",
+        "1 FAMS @F_LAA_CARMELLA_CARMELLO_BORG@",
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
+        "1 SOUR @S_LAA_CAUCHI_SZWJEK_OBIT_2016@"
+      ]
+    },
+    {
+      "id": "I_LAA_CARMELLO_BORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carmello /Borg/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 11 JAN 1998\n2 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
+        "1 FAMS @F_LAA_CARMELLA_CARMELLO_BORG@",
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+      ]
+    },
+    {
+      "id": "I352464670369",
+      "kind": "INDI",
+      "before": "f08ebd2eff9d200ba35cd455312b154a48a1496601c1597a3d6ec93b55b61bdb",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_CARMELA_BORG_CHILDREN@",
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
       ]
     },
     {
@@ -32388,12 +33121,16 @@
       "before": "9793ca73e934928051ae476204e76bea19928a39c2c0ab445be84f6735f9ccff",
       "drop": [
         "1 CHIL @I48571039077@",
+        "1 CHIL @I48571038076@",
         "1 CHIL @I48571038079@",
         "1 CHIL @I48571038078@",
+        "1 CHIL @I48571038075@",
         "1 MARR"
       ],
       "add": [
-        "1 MARR\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
+        "1 MARR\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
+        "1 CHIL @I_LAA_PAJO_GUILLAUME_SON@",
+        "1 CHIL @I_LAA_PAJO_JEAN_SON@"
       ]
     },
     {
@@ -41587,7 +42324,8 @@
         "1 MARR"
       ],
       "add": [
-        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 CHIL @I_LAA_PAJO_PIERRE_BROTHER@"
       ]
     },
     {
@@ -41639,7 +42377,9 @@
         "1 HUSB @I_LAA_DU6_BRAULT@",
         "1 WIFE @I_LAA_DU6_MARG@",
         "1 MARR\n2 DATE ABT 1756",
-        "1 SOUR @S_LAA_DU6_CECILE@"
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 CHIL @I_LAA_DU7_BRAUD_DOM@",
+        "1 CHIL @I_LAA_DU7_BRAUD_JF@"
       ]
     },
     {
@@ -41651,7 +42391,19 @@
         "1 HUSB @I_LAA_DU6_TEMPLE@",
         "1 WIFE @I_LAA_DU6_MARG@",
         "1 MARR\n2 DATE 10 SEP 1759\n2 PLAC Saint-Servan, France",
-        "1 SOUR @S_LAA_DU6_CECILE@"
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 CHIL @I_LAA_DU7_JEAN@",
+        "1 CHIL @I_LAA_DU7_CHARLES@",
+        "1 CHIL @I_LAA_DU7_JACQUES@",
+        "1 CHIL @I_LAA_DU7_SERVAN@",
+        "1 CHIL @I_LAA_DU7_OLIVIER@",
+        "1 CHIL @I_LAA_DU7_ANDRE@",
+        "1 CHIL @I_LAA_DU7_ELIS@",
+        "1 CHIL @I_LAA_DU7_MAG@",
+        "1 CHIL @I_LAA_DU7_HYAC@",
+        "1 CHIL @I_LAA_DU7_DOM@",
+        "1 CHIL @I_LAA_DU7_FMA@",
+        "1 CHIL @I_LAA_DU7_FJO@"
       ]
     },
     {
@@ -41675,7 +42427,9 @@
         "1 HUSB @I_LAA_DU6_JJ@",
         "1 WIFE @I_LAA_DU6_NAT@",
         "1 MARR\n2 DATE 4 FEB 1766\n2 PLAC Saint-Servan, France",
-        "1 SOUR @S_LAA_DU6_CECILE@"
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 CHIL @I_LAA_DU7_JJ_JB@",
+        "1 CHIL @I_LAA_DU7_JJ_MG@"
       ]
     },
     {
@@ -41700,6 +42454,221 @@
         "1 WIFE @I_LAA_DU6_TETR@",
         "1 MARR\n2 DATE 14 JAN 1799\n2 PLAC L’Acadie",
         "1 SOUR @S_LAA_DU6_CHARLES@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_GUILLAUME_BOISSIERE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_GUILLAUME_SON@",
+        "1 WIFE @I_LAA_PAJO_MARGUERITE_BOISSIERE@",
+        "1 CHIL @I_LAA_PAJO_GUILLAUME_JEANNE@",
+        "1 CHIL @I_LAA_PAJO_GUILLAUME_MARIE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_JEANNE_COURTILLER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_NICOLAS_COURTILLER@",
+        "1 WIFE @I_LAA_PAJO_GUILLAUME_JEANNE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_MARIE_THOMAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_HONORE_THOMAS@",
+        "1 WIFE @I_LAA_PAJO_GUILLAUME_MARIE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_HUGUES_MILLARDOT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48571038068@",
+        "1 WIFE @I_LAA_PAJO_BARBE_MILLARDOT@",
+        "1 CHIL @I_LAA_PAJO_H_GUILLAUME@",
+        "1 CHIL @I48571038076@",
+        "1 CHIL @I_LAA_PAJO_H_BARBE@",
+        "1 CHIL @I_LAA_PAJO_H_LOUISE@",
+        "1 CHIL @I_LAA_PAJO_H_MARGUERITE@",
+        "1 CHIL @I_LAA_PAJO_H_THOMASSE@",
+        "1 CHIL @I_LAA_PAJO_H_NICOLAS@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_H_COURCELLES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_COURCELLES@",
+        "1 WIFE @I_LAA_PAJO_H_BARBE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_H_AUBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_AUBERT@",
+        "1 WIFE @I_LAA_PAJO_H_LOUISE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_H_PILLART",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_PILLART@",
+        "1 WIFE @I_LAA_PAJO_H_MARGUERITE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_H_CAYN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_CAYN@",
+        "1 WIFE @I_LAA_PAJO_H_THOMASSE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_ISAAC_GAUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48571038074@",
+        "1 WIFE @I_LAA_PAJO_CATHERINE_GAUDE@",
+        "1 CHIL @I_LAA_PAJO_ISAAC_CATHERINE@",
+        "1 CHIL @I_LAA_PAJO_ISAAC_CLAUDE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_CATHERINE_LAMOTTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_JEHAN_LAMOTTE@",
+        "1 WIFE @I_LAA_PAJO_ISAAC_CATHERINE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_CLAUDE_BIENCOURT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_JEAN_BIENCOURT@",
+        "1 WIFE @I_LAA_PAJO_ISAAC_CLAUDE@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_JEANNE_BEDEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_MATHIEU_BEDEAU@",
+        "1 WIFE @I48571038077@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_JEAN_SAMBIGES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_JEAN_SON@",
+        "1 WIFE @I_LAA_PAJO_CATHERINE_SAMBIGES@",
+        "1 CHIL @I_LAA_PAJO_JEAN_GUILLAUME@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_PAJO_JACQUELINE_CUEILLY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAJO_LOUIS_CUEILLY@",
+        "1 WIFE @I48571018151@",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 MARR\n2 DATE BEF 1565\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU7_MATHIEU_GILLETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_MATHIEU@",
+        "1 WIFE @I_LAA_DU7_GILLETTE@",
+        "1 MARR\n2 DATE BEF 1724\n2 PLAC Vengeons, Manche, France\n2 SOUR @S_LAA_DU7_GFAN@",
+        "1 SOUR @S_LAA_DU7_GFAN@",
+        "1 CHIL @I_LAA_DU6_TEMPLE@",
+        "1 CHIL @I_LAA_DU7_FRANCOIS_UNCLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU7_MAG_JOACHIM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_JOACHIM@",
+        "1 WIFE @I_LAA_DU7_MAG@",
+        "1 MARR\n2 DATE 20 AUG 1793\n2 PLAC Plattenville, Louisiana\n2 SOUR @S_LAA_DU7_MAGDELAINE@",
+        "1 SOUR @S_LAA_DU7_MAGDELAINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_CARMELLA_CARMELLO_BORG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CARMELLO_BORG@",
+        "1 WIFE @I_LAA_CARMELA_CAUCHI_BORG@",
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+      ]
+    },
+    {
+      "id": "F_LAA_CARMELA_BORG_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_CARMELA_CAUCHI_BORG@",
+        "1 CHIL @I352464670369@",
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
       ]
     },
     {
@@ -41784,15 +42753,6 @@
       ]
     },
     {
-      "id": "I48571018151",
-      "kind": "INDI",
-      "before": "fd58dfdba7ebf48b3aba0e47649993a1fafd9667de012f2c05a9f176763bd175",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@"
-      ]
-    },
-    {
       "id": "S_LAA_JURGENS_SIMON_PAJOT_1563",
       "kind": "SOUR",
       "before": null,
@@ -41800,6 +42760,16 @@
       "add": [
         "1 TITL Madeleine Jurgens - La famille maternelle de Louis Hebert : les Pajot (1957), vol. VIII no. 2, pp. 106-112",
         "1 WWW https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+      ]
+    },
+    {
+      "id": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paris notarial inventory, AN MC/ET/IX/217, October 1573 (Familles Parisiennes abstract)",
+        "1 WWW https://www.famillesparisiennes.org/patro/paj.html"
       ]
     },
     {
@@ -55683,6 +56653,86 @@
       ]
     },
     {
+      "id": "S_LAA_DU7_TEMP_MARG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Templet/LeBlanc source-cited research: Saint-Servan baptisms and burials 1758, Rieder 1772 roll p.89, Robichaux Saint-Malo p.164, Baton Rouge Catholic registers",
+        "1 WWW https://mymanymothers.com/2022/02/marguerite-leblanc-braud-templet/"
+      ]
+    },
+    {
+      "id": "S_LAA_DU7_BONPAPA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Le Bon Papa passenger list, family 2 (10 May–29 July 1785); age approximations",
+        "1 WWW https://www.acadian.org/culture/louisiana/ships-transportation-acadians-louisiana/le-bon-papa-acadian-passenger-list/"
+      ]
+    },
+    {
+      "id": "S_LAA_DU7_LEBLANC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian Ancestral Home, Daniel LeBlanc genealogy, families 81 and 130; compiled dates, original scans not inspected",
+        "1 WWW https://www.acadian-home.org/genealogy-daniel-leblanc1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_DU7_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 126187, Archives départementales de la Manche; André Templé baptism at Vengeons 20 May 1727",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=126187"
+      ]
+    },
+    {
+      "id": "S_LAA_DU7_MAGDELAINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie Magdelaine Templet: Saint-Servan baptism 1766, 10 NUM 35313 111; Robichaux Nantes p.154; Baton Rouge records 2:95,686",
+        "1 WWW https://mymanymothers.com/2022/02/marie-magdelaine-templet-blanchard/"
+      ]
+    },
+    {
+      "id": "S_LAA_DU7_BERGERE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Bergère passenger list family 46, 1785, widow Nathalie Pitre and two children",
+        "1 WWW https://www.acadian.org/culture/louisiana/ships-transportation-acadians-louisiana/la-bergere-acadian-passenger-list/"
+      ]
+    },
+    {
+      "id": "S_LAA_CARMELA_BORG_OBIT_1998",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Newspaper obituary transcription: Carmela Borg, 11 January 1998",
+        "1 WWW https://www.genlookups.com/mi/webbbs_config.pl/noframes/read/778"
+      ]
+    },
+    {
+      "id": "S_LAA_CAUCHI_SZWJEK_OBIT_2016",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Macomb Daily obituary of Rose Szwejk, October 2016; confirms birth surname Cauchi of sister Carmela Borg",
+        "1 WWW https://www.legacy.com/us/obituaries/macombdaily/name/rose-szwejk-obituary?id=11911865"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -55849,16 +56899,6 @@
       "drop": [],
       "add": [
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1793-1816_uk600/117.htm"
-      ]
-    },
-    {
-      "id": "S_LAA_PARIS_PAJOT_INVENTORY_1573",
-      "kind": "SOUR",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 TITL Paris notarial inventory, AN MC/ET/IX/217, October 1573 (Familles Parisiennes abstract)",
-        "1 WWW https://www.famillesparisiennes.org/patro/paj.html"
       ]
     },
     {
@@ -57743,6 +58783,14 @@
       "id": "F2937",
       "kind": "FAM",
       "before": "e01db0beeaa00f1d97914b37d9c1b3088267086472bda5646a8a273caea25d05",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571038075",
+      "kind": "INDI",
+      "before": "da859690b25aecf05a4bcb4ec3db08b6d7215f1fd981a41d6984dc3021cfb059",
       "drop": [],
       "add": [],
       "retire": true

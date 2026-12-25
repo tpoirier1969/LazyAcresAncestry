@@ -24,6 +24,17 @@ for(const f of ['F_LAA_FOREST_ISAIE_HAYET','F_LAA_FOREST_ISAIE_BEAUGRAND']) asse
 assert(after.individuals.get('I350043688863').fams.includes('F_LAA_FOREST_ISAIE_HAYET'));
 assert.equal(after.families.get('F_LAA_MESSING_SIB_CLARA').children.length,8);
 for(const c of after.families.get('F_LAA_MESSING_SIB_CLARA').children) assert(after.individuals.get(c).famc.some(x=>x.familyId==='F_LAA_MESSING_SIB_CLARA'));
+assert.equal(after.families.get('F1607').husb,'I350043688860');
+assert.equal(after.families.get('F1607').wife,'I350183791173');
+assert.deepEqual(after.families.get('F1607').children,before.families.get('F1607').children);
+assert.equal(after.families.get('F1607').marriage.date,'12 JUN 1846');
+assert.equal(after.families.get('F1606').marriage.date,'25 JAN 1869');
+assert.equal(after.families.get('F2330').marriage.date,'16 FEB 1858');
+assert.equal(after.individuals.get('I40538615029').birth.date,'ABT 1815');
+assert.equal(after.individuals.get('I350023787471').birth.date,'21 JUN 1801');
+assert.equal(after.families.get('F_LAA_CLOR_GABRIEL_VERNA').wife,'I_LAA_CLOR_VERNA_1933');
+assert.equal(after.families.get('F_LAA_CLOR_GABRIEL_VERNA').children.length,0);
+assert(after.individuals.get('I_LAA_CLOR_GABRIEL_1928').fams.includes('F_LAA_CLOR_GABRIEL_VERNA'));
 const updatedId='I40538615978', originalFamily='F29';
 assert.deepEqual(after.families.get(originalFamily),before.families.get(originalFamily));
 assert.equal(after.families.get(originalFamily).children.length,11);

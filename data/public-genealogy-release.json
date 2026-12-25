@@ -21745,10 +21745,14 @@
       "id": "I350183791173",
       "kind": "INDI",
       "before": "bac7617f6cac94fbf80291d8cd4a7e796ba4b430e298c26e3b8d0632a79180ce",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
+        "1 DEAT\n2 DATE 5 SEP 1857\n2 SOUR @S_LAA_AYET_DOMITHILDE_NOS_VITALS@\n2 PLAC St Paul de Joliette",
         "1 FAMC @F_LAA_FOREST_EMELIE_TELLIER@",
-        "1 SOUR @S_LAA_FOREST_DOMITHILDE_NOS@"
+        "1 SOUR @S_LAA_FOREST_DOMITHILDE_NOS@",
+        "1 SOUR @S_LAA_AYET_DOMITHILDE_NOS_VITALS@"
       ]
     },
     {
@@ -22378,7 +22382,9 @@
         "1 DEAT\n2 DATE 8 DEC 1998\n2 PLAC Caseville, Huron County, Michigan, USA\n2 SOUR @S_LAA_CLOR_GABRIEL_1998@",
         "1 SOUR @S_LAA_CLOR_GABRIEL_1998@",
         "1 FAMC @F_LAA_MESSING_SIB_CLARA@",
-        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@"
+        "1 SOUR @S_LAA_CLOR_PATRICIA_2024@",
+        "1 FAMS @F_LAA_CLOR_GABRIEL_VERNA@",
+        "1 SOUR @S_LAA_CLOR_VERNA_2026@"
       ]
     },
     {
@@ -22624,6 +22630,557 @@
         "1 BIRT\n2 DATE 16 AUG 1791\n2 SOUR @S_LAA_AYET_JOSEPH_NOS@\n2 PLAC St-Paul de Joliette, Québec, Canada",
         "1 SOUR @S_LAA_AYET_JOSEPH_NOS@",
         "1 SOUR @S_LAA_AYET_JOSEPH_SGQ@"
+      ]
+    },
+    {
+      "id": "I350043688860",
+      "kind": "INDI",
+      "before": "485e1e637004533ec78e5f6218eb34f14bd7cf6ac45d9667d8dd9b122d94f98e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_AYET_JB_NOS@"
+      ]
+    },
+    {
+      "id": "I40538615029",
+      "kind": "INDI",
+      "before": "4c49ace2726176984f80c47512fe35469b481bc10aa6136375213e4f1c1ae608",
+      "drop": [
+        "1 NAME Joseph /Ayet Malo/",
+        "1 NAME Medard /Ayette dit Malo/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Joseph /Ayet Malo/\n2 GIVN Joseph\n2 SURN Ayet Malo",
+        "1 BIRT\n2 DATE ABT 1815\n2 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@",
+        "1 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@"
+      ]
+    },
+    {
+      "id": "I350023787471",
+      "kind": "INDI",
+      "before": "ecd9e427555788adbdf4352b2c1cec322573dcf40111ca11c3f5df192f04a918",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Marie Anne /Gravel/\n2 GIVN Marie Anne\n2 SURN Gravel",
+        "1 BIRT\n2 DATE 21 JUN 1801\n2 SOUR @S_LAA_AYET_GRAVEL_NOS@\n2 PLAC Saint-Paul, Joliette, Québec, J0K, Canada",
+        "1 NAME Marie Anne Madeleine /Gravel/",
+        "1 SOUR @S_LAA_AYET_JOSEPH_SGQ@",
+        "1 SOUR @S_LAA_AYET_GRAVEL_NOS@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLOR_VERNA_1933",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Verna Rose /Sawielski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1933\n2 SOUR @S_LAA_CLOR_VERNA_2026@",
+        "1 DEAT\n2 DATE 24 JAN 2026\n2 SOUR @S_LAA_CLOR_VERNA_2026@",
+        "1 SOUR @S_LAA_CLOR_VERNA_2026@",
+        "1 FAMS @F_LAA_CLOR_GABRIEL_VERNA@"
+      ]
+    },
+    {
+      "id": "I350183791180",
+      "kind": "INDI",
+      "before": "5ed687822f872944e7556ff41b1d8d3fcba54ef438456bdfe27a21d7962c0aaf",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMS @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I350183791178",
+      "kind": "INDI",
+      "before": "910a95468114b38f01d3519852384833520eab31c94bd0351de7752b6570320f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMS @F_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@"
+      ]
+    },
+    {
+      "id": "I350183791185",
+      "kind": "INDI",
+      "before": "41e7da6f56f7b2bc33787db0a5533f6000165555bac7c2cf21a1c6fb46d7ed37",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MALO_DESC_NOE_GRANDMAISON@",
+        "1 SOUR @S_LAA_MALO_DESC_NOE_CIVIL@",
+        "1 FAMS @F_LAA_MALO_DESC_NOE_DESHAIES@"
+      ]
+    },
+    {
+      "id": "I48570943231",
+      "kind": "INDI",
+      "before": "7df4a459cdc86bd7f9d0153fca19613bad7e5534c9ca6d436d0f3ee08b38809e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMS @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_OLGUIMINE_JETTE_1861",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olguimine /Jette/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 AUG 1861\n2 PLAC St-Liguori, Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 NAME Willemine /Jette/",
+        "1 DEAT Y",
+        "1 FAMS @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MARIE_LOUISE_PAYET_1860",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Payet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 OCT 1860\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 10 APR 1902\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMS @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_LEONIDE_GOUGER_1852",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léonide /Gouger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 OCT 1852\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 DEAT\n2 DATE 27 OCT 1932\n2 PLAC Ste-Mélanie, Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMS @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ARMESINE_DESHAIES_1855",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Armézine /Deshaies/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 OCT 1855\n2 PLAC St-Ambroise-de-Kildare, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 DEAT\n2 DATE 16 AUG 1918\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 SOUR @S_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 BAPM\n2 DATE 3 OCT 1855\n2 PLAC St-Ambroise-de-Kildare, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 BURI\n2 DATE 19 AUG 1918\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 SOUR @S_LAA_MALO_DESC_NOE_CIVIL@",
+        "1 FAMS @F_LAA_MALO_DESC_NOE_DESHAIES@",
+        "1 SOUR @S_LAA_MALO_DESC_NOE_GRANDMAISON@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ARTHUR_N_1885",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JUN 1885\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 10 JUN 1963\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_FREDERIC_1886",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frédéric /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 AUG 1886\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 5 SEP 1959\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MARIA_N_1887",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1887\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 2 JUN 1946\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_EVA_1889",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 JUN 1889\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 17 JUL 1917\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_VALENTINE_N_1896",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valentine /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 AUG 1896\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 9 MAY 1953\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_YVONNE_N_1903",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yvonne /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 MAY 1903\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 DEAT\n2 DATE 15 APR 1993\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 FAMC @F_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_EUCLIDE_I_1881",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euclide /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 APR 1881\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 28 NOV 1965\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 FAMS @F_LAA_MALO_DESC_EUCLIDE_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_EUCLIDE_JETTE_DETAIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ARTHUR_I_1885",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1885\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 4 SEP 1951\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ALFRED_1886",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfred /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 NOV 1886\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 3 SEP 1943\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ADELARD_1887",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélard /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1887\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 1943\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 FAMS @F_LAA_MALO_DESC_ADELARD_ST_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_PAUL_EMILE_1888",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul-Émile /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1888\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE ABT 1888\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_PRUDENTIENNE_1890",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Prudentienne /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1890\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE ABT 1890\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ROSA_1891",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosa /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE ABT 1891\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_VALENTINE_I_1892",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valentine /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 JUL 1892\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 16 MAR 1948\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_SIMEON_1893",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Siméon /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1893\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 DEAT\n2 DATE 9 MAR 1961\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 FAMC @F_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_JOSEPH_S_1875",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1875\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMC @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ARTHUR_S_1881",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 APR 1881\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 DEAT\n2 DATE 28 NOV 1947\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMC @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_WILFRID_1884",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilfrid /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 NOV 1884\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 DEAT\n2 DATE 22 MAY 1962\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMC @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_EUGENE_S_1887",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugène /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 OCT 1887\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMC @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MARIA_S_1890",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1890\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 FAMC @F_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_ERNESTINE_PELLETIER_1859",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ernestine /Hayet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1859\n2 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 FAMC @F1604@",
+        "1 FAMS @F_LAA_MALO_DESC_ERNESTINE_GOYETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_JULES_GOYETTE_1858",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jules /Goyette/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1858\n2 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 FAMS @F_LAA_MALO_DESC_ERNESTINE_GOYETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MATHILDE_PELLETIER_1862",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /Malo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1862\n2 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@",
+        "1 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@",
+        "1 FAMC @F1604@",
+        "1 FAMS @F_LAA_MALO_DESC_MATHILDE_RIVET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_STANISLAS_RIVET_1860",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislas /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1860\n2 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@",
+        "1 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@",
+        "1 FAMS @F_LAA_MALO_DESC_MATHILDE_RIVET@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_EMILIEN_MALO_1918",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Émilien /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAR 1918\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 DEAT\n2 DATE 9 JUL 1974\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 FAMC @F_LAA_MALO_DESC_ADELARD_ST_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MARIE_ANNE_ST_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /St-Jean/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 JUL 1884\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_MARIE_ANNE_ST_JEAN_DETAIL@",
+        "1 SOUR @S_LAA_MALO_DESC_MARIE_ANNE_ST_JEAN_DETAIL@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 DEAT Y",
+        "1 FAMS @F_LAA_MALO_DESC_ADELARD_ST_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_MARIA_JETTE_1891",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Jette/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 SEP 1891\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 DEAT\n2 DATE 9 NOV 1956\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 FAMS @F_LAA_MALO_DESC_EUCLIDE_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_EUCLIDE_JETTE_DETAIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_MALO_DESC_PHILIPPE_MALO_1917",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Malo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAR 1917\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 DEAT\n2 DATE 9 OCT 2005\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 FAMC @F_LAA_MALO_DESC_EUCLIDE_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_EUCLIDE_JETTE_DETAIL@"
       ]
     },
     {
@@ -30091,6 +30648,197 @@
         "1 HUSB @I_LAA_CLOR_GERALD_1935@",
         "1 CHIL @I_LAA_CLOR_MATTHEW_1964@",
         "1 SOUR @S_LAA_CLOR_MATTHEW_2026@"
+      ]
+    },
+    {
+      "id": "F1607",
+      "kind": "FAM",
+      "before": "a5cf1c5df2ee128a775fdcb1d18beb2fdf35d30d3571621383fcc8caf1d9a8e0",
+      "drop": [
+        "1 HUSB @I350183791173@",
+        "1 WIFE @I350043688860@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I350043688860@",
+        "1 WIFE @I350183791173@",
+        "1 MARR\n2 DATE 12 JUN 1846\n2 SOUR @S_LAA_AYET_JB_NOS@\n2 PLAC St-Paul-de-Lavaltrie, QC",
+        "1 SOUR @S_LAA_AYET_JB_NOS@"
+      ]
+    },
+    {
+      "id": "F1606",
+      "kind": "FAM",
+      "before": "c26099dad6438cd09129d04883b6a6520b9612e4a62ca1462799e5a1a7bf0c89",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 25 JAN 1869\n2 SOUR @S_LAA_AYET_JB_NOS@\n2 PLAC St Ambroise de Kildare, Co. Joliette, Québec, Canada",
+        "1 SOUR @S_LAA_AYET_JB_NOS@"
+      ]
+    },
+    {
+      "id": "F2330",
+      "kind": "FAM",
+      "before": "f6942cad01087f375105d13b85197a065be9ca682a17cd4dd4cb59ffc54c1cea",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 16 FEB 1858\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@",
+        "1 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@"
+      ]
+    },
+    {
+      "id": "F2347",
+      "kind": "FAM",
+      "before": "5afa364afbe3ae3a208a338be3f8dbdd5e03a3d356fb00123bc2ad69b051d428",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 23 SEP 1839\n2 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@\n2 PLAC St-Paul, Joliette, Quebec, Canada",
+        "1 SOUR @S_LAA_AYET_JOSEPH_SPOUSES@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLOR_GABRIEL_VERNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_CLOR_GABRIEL_1928@",
+        "1 WIFE @I_LAA_CLOR_VERNA_1933@",
+        "1 SOUR @S_LAA_CLOR_VERNA_2026@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_NAPOLEON_JETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350183791180@",
+        "1 WIFE @I_LAA_MALO_DESC_OLGUIMINE_JETTE_1861@",
+        "1 CHIL @I_LAA_MALO_DESC_ARTHUR_N_1885@",
+        "1 CHIL @I_LAA_MALO_DESC_FREDERIC_1886@",
+        "1 CHIL @I_LAA_MALO_DESC_MARIA_N_1887@",
+        "1 CHIL @I_LAA_MALO_DESC_EVA_1889@",
+        "1 CHIL @I_LAA_MALO_DESC_VALENTINE_N_1896@",
+        "1 CHIL @I_LAA_MALO_DESC_YVONNE_N_1903@",
+        "1 MARR\n2 DATE 22 OCT 1883\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_NAPOLEON_JETTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_ISRAEL_PAYET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350183791178@",
+        "1 WIFE @I_LAA_MALO_DESC_MARIE_LOUISE_PAYET_1860@",
+        "1 CHIL @I_LAA_MALO_DESC_EUCLIDE_I_1881@",
+        "1 CHIL @I_LAA_MALO_DESC_ARTHUR_I_1885@",
+        "1 CHIL @I_LAA_MALO_DESC_ALFRED_1886@",
+        "1 CHIL @I_LAA_MALO_DESC_ADELARD_1887@",
+        "1 CHIL @I_LAA_MALO_DESC_PAUL_EMILE_1888@",
+        "1 CHIL @I_LAA_MALO_DESC_PRUDENTIENNE_1890@",
+        "1 CHIL @I_LAA_MALO_DESC_ROSA_1891@",
+        "1 CHIL @I_LAA_MALO_DESC_VALENTINE_I_1892@",
+        "1 CHIL @I_LAA_MALO_DESC_SIMEON_1893@",
+        "1 MARR\n2 DATE 4 MAR 1878\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@",
+        "1 SOUR @S_LAA_MALO_DESC_ISRAEL_PAYET@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_SAMUEL_GOUGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570943231@",
+        "1 WIFE @I_LAA_MALO_DESC_LEONIDE_GOUGER_1852@",
+        "1 CHIL @I_LAA_MALO_DESC_JOSEPH_S_1875@",
+        "1 CHIL @I_LAA_MALO_DESC_ARTHUR_S_1881@",
+        "1 CHIL @I_LAA_MALO_DESC_WILFRID_1884@",
+        "1 CHIL @I_LAA_MALO_DESC_EUGENE_S_1887@",
+        "1 CHIL @I_LAA_MALO_DESC_MARIA_S_1890@",
+        "1 MARR\n2 DATE 28 FEB 1870\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@",
+        "1 SOUR @S_LAA_MALO_DESC_SAMUEL_GOUGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_NOE_DESHAIES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350183791185@",
+        "1 WIFE @I_LAA_MALO_DESC_ARMESINE_DESHAIES_1855@",
+        "1 MARR\n2 DATE 3 APR 1883\n2 PLAC St-Ambroise-de-Kildare, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_NOE_GRANDMAISON@",
+        "1 SOUR @S_LAA_MALO_DESC_NOE_GRANDMAISON@"
+      ]
+    },
+    {
+      "id": "F1604",
+      "kind": "FAM",
+      "before": "45ed9d9bdca20199eb757d4e1d0aaf19741c50bb73ca7995389c16c2688f0e97",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_MALO_DESC_ERNESTINE_PELLETIER_1859@",
+        "1 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 CHIL @I_LAA_MALO_DESC_MATHILDE_PELLETIER_1862@",
+        "1 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_ERNESTINE_GOYETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MALO_DESC_JULES_GOYETTE_1858@",
+        "1 WIFE @I_LAA_MALO_DESC_ERNESTINE_PELLETIER_1859@",
+        "1 MARR\n2 DATE 19 JUL 1881\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@",
+        "1 SOUR @S_LAA_MALO_DESC_ERNESTINE_GOYETTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_MATHILDE_RIVET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MALO_DESC_STANISLAS_RIVET_1860@",
+        "1 WIFE @I_LAA_MALO_DESC_MATHILDE_PELLETIER_1862@",
+        "1 MARR\n2 DATE 24 JUL 1882\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@",
+        "1 SOUR @S_LAA_MALO_DESC_MATHILDE_RIVET@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_ADELARD_ST_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MALO_DESC_ADELARD_1887@",
+        "1 WIFE @I_LAA_MALO_DESC_MARIE_ANNE_ST_JEAN@",
+        "1 CHIL @I_LAA_MALO_DESC_EMILIEN_MALO_1918@",
+        "1 MARR\n2 DATE 7 JAN 1902\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@"
+      ]
+    },
+    {
+      "id": "F_LAA_MALO_DESC_EUCLIDE_JETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MALO_DESC_EUCLIDE_I_1881@",
+        "1 WIFE @I_LAA_MALO_DESC_MARIA_JETTE_1891@",
+        "1 CHIL @I_LAA_MALO_DESC_PHILIPPE_MALO_1917@",
+        "1 MARR\n2 DATE 5 JUL 1910\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@",
+        "1 SOUR @S_LAA_MALO_DESC_ARCHIV_HISTO_2005@"
       ]
     },
     {
@@ -41655,6 +42403,16 @@
       ]
     },
     {
+      "id": "S_LAA_AYET_DOMITHILDE_NOS_VITALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-cited Domithilde Forest, married 12 June 1846, died 5 September 1857 at St-Paul",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=132754"
+      ]
+    },
+    {
       "id": "S_LAA_FOREST_DOMITHILDE_NOS",
       "kind": "SOUR",
       "before": null,
@@ -41919,6 +42677,17 @@
       ]
     },
     {
+      "id": "S_LAA_CLOR_VERNA_2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Verna Rose Clor obituary 2026",
+        "1 WWW https://www.legacy.com/us/obituaries/name/verna-clor-obituary?id=60627541",
+        "1 _PHOTO @I_LAA_CLOR_VERNA_1933@"
+      ]
+    },
+    {
       "id": "S_LAA_CLOR_MARIE_2022",
       "kind": "SOUR",
       "before": null,
@@ -42028,6 +42797,149 @@
       "add": [
         "1 TITL Société généalogique canadienne-française, L’Ancêtre vol. 17 no. 6 p. 238 response 1800, marriage 30 Mar 1818 Joseph Ayet-Malo and Marie Anne Madeleine Gravel, named parents.",
         "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V17-N06.pdf#page=39"
+      ]
+    },
+    {
+      "id": "S_LAA_AYET_JB_NOS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines cited parish records for Jean Baptiste Ayet-Malo and Domithilde Forest; St-Paul marriage 12 June 1846; Olive Trudeau marriage 25 January 1869",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=132753"
+      ]
+    },
+    {
+      "id": "S_LAA_AYET_JOSEPH_SPOUSES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines parish record abstractions Joseph Malo, married Mathilde Forest 23 September 1839 and Olive Perrault 16 February 1858",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1306428"
+      ]
+    },
+    {
+      "id": "S_LAA_AYET_GRAVEL_NOS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines cited BMS entries Marie Anne Gravel, born 21 June 1801, married Joseph Hayet-Malo",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488738"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_NAPOLEON_JETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: Napoleon Malo and Olguimine Jette, 22 Oct1883 St-Paul. Parents, dates, occupation farmer and blacksmith, six married children. Spouse death 27 Sep1915 differs from one Fred page (1941), exact death not asserted.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=828197"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_ISRAEL_PAYET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: Israel Malo and Marie-Louise Payet, 4 Mar1878 St-Paul; both parents, dates and nine married/unmarried children from parish sources.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=132728"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_ARCHIV_HISTO_2005",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société de recherche historique Archiv-Histo, Histoire de Saint-Paul-de-Joliette depuis 1855 (2005), printed pp160–162. Israel/Louise parents of Adelard and Euclide; Euclide 1881–1965 labelled portrait, marriage Maria Jetté 5 July1910; Adélard and Marie-Anne St-Jean married 7 Jan1902; son Émilien 1918–1974 labelled wedding photo.",
+        "1 WWW https://archiv-histo.com/web_assets/publications/2005%20-%20Histoire%20de%20Saint-Paul-de-Joliette%20depuis%201855.pdf#page=162",
+        "1 _PHOTO @I_LAA_MALO_DESC_EUCLIDE_I_1881@",
+        "1 _PHOTO @I_LAA_MALO_DESC_EMILIEN_MALO_1918@",
+        "1 _PHOTO @I_LAA_MALO_DESC_PHILIPPE_MALO_1917@"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_NOE_GRANDMAISON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grandmaison genealogy: Joseph Malo son Jean-Baptiste Ayet dit Malo and Domitille Forest; d15 Nov1914, bur17 Nov1914 Joliette, blacksmith; m3 Apr1883 Armézine Deshaies.",
+        "1 WWW https://eleonoredegrandmaison.ca/fr/n68.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_NOE_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index: Joseph-Noe Malo 1848 baptism Joliette; J.-Noe Ayet-Malo married M.-Armezine Deshaies 1883 St-Ambroise-de-Kildare.",
+        "1 WWW https://www.mesaieux.com/genealogy/noe_malo"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_SAMUEL_GOUGER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: Samuel Malo and Léonide Gouger, parish repertoire St-Paul 1786–1986; marriage28 Feb1870, baptisms/burials, five married children.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1306424"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_NOE_DESHAIES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grandmaison genealogy: Armézine Deshaies, daughter Joseph Deshaies and Julie Arnaud, b/bapt3Oct1855 St-Ambroise, d16Aug1918, bur19Aug1918 Joliette; marriage3Apr1883.",
+        "1 WWW https://eleonoredegrandmaison.ca/fr/n32.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_EUCLIDE_JETTE_DETAIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: Euclide Malo and Maria Jette; dates and marriage; son Philippe born25Mar1917 died9Oct2005.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=132308"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_ERNESTINE_GOYETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: St-Paul repertoire 1786–1986, Jules Goyette and Ernestine Hayet married 19 July1881, bride parents Jean-Baptiste Malo and Rose-Delima Pelletier.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2157326"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_MATHILDE_RIVET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: St-Paul repertoire 1786–1986, Mathilde Malo and Stanislas Rivet 24 July1882, bride parents Jean-Baptiste Malo and Rose-Delima Pelletier.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2255760"
+      ]
+    },
+    {
+      "id": "S_LAA_MALO_DESC_MARIE_ANNE_ST_JEAN_DETAIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines historical compilation: Adélard Malo and Marie-Anne St-Jean, Marie-Anne born 12 July 1884 St-Paul, marriage details.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=828238"
       ]
     },
     {

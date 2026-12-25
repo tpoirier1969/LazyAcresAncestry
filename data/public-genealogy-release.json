@@ -11899,7 +11899,9 @@
         "1 NAME Marie-Josèphe /Richard/",
         "1 SEX F",
         "1 FAMS @F_LAA_JOSEPH_LANDRY_MARIE_JOSEPHE_RICHARD@",
-        "1 SOUR @S_LAA_LANDRY_F21_M20@"
+        "1 SOUR @S_LAA_LANDRY_F21_M20@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
       ]
     },
     {
@@ -20615,8 +20617,10 @@
         "1 SEX M",
         "1 FAMC @F_LAA_HENRY_MESSING_HELEN_TENBUSCH@",
         "1 FAMS @F_LAA_MESSING_SIB_LEO@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 BIRT\n2 DATE 1904\n2 SOUR @S_LAA_STACER_LEO@",
+        "1 SOUR @S_LAA_STACER_LEO@",
+        "1 DEAT\n2 DATE 1941\n2 SOUR @S_LAA_STACER_LEO@"
       ]
     },
     {
@@ -20625,11 +20629,16 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Laurette /Messing/",
         "1 SEX F",
         "1 FAMS @F_LAA_MESSING_SIB_LEO@",
-        "1 DEAT\n2 DATE BEF 21 NOV 2009\n2 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
-        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@"
+        "1 SOUR @S_LAA_MESSING_DOROTHY_ROGGENBUCK_2009@",
+        "1 NAME Lauretta /Stacer/",
+        "1 NAME Laurette /Messing/",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 BIRT\n2 DATE 1904\n2 SOUR @S_LAA_STACER_LEO@",
+        "1 SOUR @S_LAA_STACER_LEO@",
+        "1 DEAT\n2 DATE 1989\n2 SOUR @S_LAA_STACER_LEO@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@"
       ]
     },
     {
@@ -23777,13 +23786,16 @@
       "kind": "INDI",
       "before": "bc41d0054de5ba41d2a074950c09b42346945f2495b11be72eb4a307165c1b1c",
       "drop": [
-        "1 BIRT"
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1689\n2 PLAC Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_CENSUS1693@",
         "1 SOUR @S_LAA_F28_CENSUS1693@",
         "1 FAMS @F_LAA_F28_BABIN@",
-        "1 SOUR @S_LAA_F28_WHITE@"
+        "1 SOUR @S_LAA_F28_WHITE@",
+        "1 DEAT\n2 DATE AFT 21 NOV 1740\n2 SOUR @S_LAA_RENE_BABIN_RENE@",
+        "1 SOUR @S_LAA_RENE_BABIN_RENE@"
       ]
     },
     {
@@ -24068,10 +24080,16 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Marie Josette /Babin/\n2 GIVN Marie Josette\n2 SURN Babin",
         "1 SEX F",
         "1 FAMS @F_LAA_F28_BABIN@",
-        "1 SOUR @S_LAA_F28_WHITE@"
+        "1 SOUR @S_LAA_F28_WHITE@",
+        "1 NAME Marie-Josèphe /Babin/",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_RENE@",
+        "1 DEAT\n2 DATE 14 MAR 1738\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 BURI\n2 DATE 15 MAR 1738\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 SOUR @S_LAA_RENE_BABIN_RENE@"
       ]
     },
     {
@@ -24945,6 +24963,832 @@
         "1 DEAT\n2 DATE 1965\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
         "1 SOUR @S_LAA_WALTER_MESSING_ANN@",
         "1 FAMS @F_LAA_WALTER_MESSING_ANN_DRELICH@"
+      ]
+    },
+    {
+      "id": "I40538616456",
+      "kind": "INDI",
+      "before": "99f529c2ef3b3f8936e0244eb1a5a37ad22ddfae448f5149d2f88b8b3a73723b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE MAR 1770\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE@",
+        "1 BAPM\n2 DATE 13 MAR 1770\n2 PLAC Montmagny, Québec, Canada\n2 SOUR @S_LAA_F596_BAPTISM_LOCATOR@",
+        "1 SOUR @S_LAA_F596_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_F596_BAPTISM_LOCATOR@"
+      ]
+    },
+    {
+      "id": "I40538615047",
+      "kind": "INDI",
+      "before": "15968bf9a4e5db8e498971d89a4270a3bd501aed84da7b44136ccc6ef7171b9a",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 NAME Reine /Barthe dit Belleville/\n2 GIVN Reine\n2 SURN Barthe dit Belleville",
+        "1 DEAT\n2 DATE 22 MAY 1855\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_REINE@",
+        "1 BURI\n2 DATE 24 MAY 1855\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_REINE@",
+        "1 NAME Marie Reine /Barthe dit Belleville/",
+        "1 SOUR @S_LAA_F596_REINE@"
+      ]
+    },
+    {
+      "id": "I40538616444",
+      "kind": "INDI",
+      "before": "523faef0e83c65589ad5fce205f45150a48c2c24bbb41738f6e38f0990b3bba6",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 4 MAY 1798\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 BAPM\n2 DATE 4 MAY 1798\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 DEAT\n2 DATE 5 FEB 1876\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 BURI\n2 DATE 8 FEB 1876\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 FAMS @F_LAA_F596_BACON_GENEVIEVE@",
+        "1 SOUR @S_LAA_F596_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I40568164310",
+      "kind": "INDI",
+      "before": "8fcdae98536077e95dac21e5a82d2876da43b4e973f95bc67bb541be8e3e78fc",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 21 JUL 1804\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JOSEPH@",
+        "1 SOUR @S_LAA_F596_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I352063287493",
+      "kind": "INDI",
+      "before": "d4b29f464c8c8eff8e3cf2c768be34110b2b71bf6461b9906c61b83d31361b6e",
+      "drop": [
+        "1 BAPM"
+      ],
+      "add": [
+        "1 NAME Marguerite /Dandonnneau/\n2 GIVN Marguerite\n2 SURN Dandonnneau",
+        "1 BAPM\n2 DATE 15 FEB 1801\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JOSEPH@",
+        "1 BURI\n2 DATE 25 FEB 1842\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JOSEPH@",
+        "1 NAME Marguerite /Dandonneau/",
+        "1 SOUR @S_LAA_F596_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1788",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 SEP 1788\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 DEAT\n2 DATE 18 NOV 1869\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 BAPM\n2 DATE 30 SEP 1788\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 BURI\n2 DATE 20 NOV 1869\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 FAMC @F_LAA_F596_BACON_DUFAULT@",
+        "1 FAMS @F_LAA_F596_BACON_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DUFAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Jeanne /Dufault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 FEB 1745\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 DEAT\n2 DATE 15 JUN 1825\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 FAMS @F_LAA_F596_BACON_DUFAULT@"
+      ]
+    },
+    {
+      "id": "I40538615031",
+      "kind": "INDI",
+      "before": "5326fcd65ebf68506bd26d498d4192d4d22fa0312100b18a561caffc94656b9c",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_F596_BACON_DUFAULT@",
+        "1 SOUR @S_LAA_F596_BACON_PRIOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1816",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Marie /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 AUG 1816\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "1 FAMS @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1817",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 DEC 1817\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 DEAT\n2 DATE AFT 1892\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "1 FAMS @F_LAA_F596_BACON_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_PROSPERE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Prospère /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 FEB 1834\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 26 DEC 1897\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "1 FAMS @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DESORCY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Zoé /Desorcy/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 NOV 1819\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 FAMS @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_VITALINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vitaline /Bacon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 NOV 1845\n2 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 DEAT\n2 DATE 10 AUG 1934\n2 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 FAMC @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BEAUGRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Suzanne /Beaugrand-Champagne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 OCT 1817\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 DEAT\n2 DATE 13 JAN 1892\n2 PLAC Centreville, Rhode Island, USA\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@",
+        "1 FAMS @F_LAA_F596_BACON_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BELANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 AUG 1839\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 10 FEB 1934\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMS @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_ALPHONSINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphonsine /Bacon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 JUL 1868\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 22 MAY 1948\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_SARA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sara /Bacon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 NOV 1874\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 16 JAN 1960\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_GEORGES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georges /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1881\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_MARIE_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Bacon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 MAY 1883\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 17 NOV 1975\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_MARIE_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Bacon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1864\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 DEAT\n2 DATE 1910\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 SOUR @S_LAA_F596_PROSPERE@",
+        "1 FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_GENEVIEVE1834",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1834\n2 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 DEAT\n2 DATE 3 FEB 1904\n2 PLAC Ste-Élisabeth, Joliette, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 FAMC @F1116@",
+        "1 FAMS @F_LAA_F596_HOULE_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_ELIZA1840",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eliza /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1840\n2 SOUR @S_LAA_F596_ELIZA@",
+        "1 DEAT\n2 DATE 2 OCT 1885\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_ELIZA@",
+        "1 SOUR @S_LAA_F596_ELIZA@",
+        "1 FAMC @F1116@",
+        "1 FAMS @F_LAA_F596_DESALLIERS_ELIZA@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_HOULE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Houle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1824\n2 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 DEAT\n2 DATE 10 OCT 1907\n2 PLAC Ste-Élisabeth, Joliette, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 SOUR @S_LAA_F596_GENEVIEVE_HOULE@",
+        "1 FAMS @F_LAA_F596_HOULE_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DESALLIERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amable /Desalliers/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAR 1833\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_ELIZA@",
+        "1 SOUR @S_LAA_F596_ELIZA@",
+        "1 FAMS @F_LAA_F596_DESALLIERS_ELIZA@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_VINCENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vincent /Babin/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_RENE_BABIN_PARENTS@",
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Thériot/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RENE_BABIN_PARENTS@",
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 SEP 1712\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_PIERRE@",
+        "1 BAPM\n2 DATE 28 SEP 1712\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_PIERRE@",
+        "1 DEAT\n2 DATE AFT 6 AUG 1767\n2 PLAC Louisiana\n2 SOUR @S_LAA_RENE_BABIN_PIERRE@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 FAMS @F_LAA_RENE_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_RENE_BABIN_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_MARGUERITE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Granger/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1763\n2 SOUR @S_LAA_RENE_BABIN_PIERRE@",
+        "1 FAMS @F_LAA_RENE_BABIN_PIERRE@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1716\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_RENE@",
+        "1 DEAT\n2 DATE 11 FEB 1747\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 BURI\n2 DATE 12 FEB 1747\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 FAMS @F_LAA_RENE_BABIN_CLAUDE@",
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_CECILE_MELANSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Melanson/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RENE_BABIN_CLAUDE@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1718\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_RENE@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 FAMS @F_LAA_RENE_BABIN_JOSEPH@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_BLANCHE_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Blanche /LeBlanc/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_RENE_BABIN_JOSEPH@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JEAN_BAPTISTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE AUG 1721\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 BAPM\n2 DATE AUG 1721\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 DEAT\n2 DATE 31 DEC 1777\n2 PLAC Ille-et-Vilaine, France\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 BURI\n2 DATE 1 JAN 1778\n2 PLAC Saint-Servan, Ille-et-Vilaine, France\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 FAMS @F_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_MARGUERITE_GENEVIEVE_LANDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Geneviève /Landry/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_JB_LANDRY_MARGUERITE_GAUTROT@",
+        "1 FAMS @F_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARIE_BABIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_AMAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amand /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JAN 1724\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_AMAND@",
+        "1 BAPM\n2 DATE 22 JAN 1724\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_AMAND@",
+        "1 FAMC @F_LAA_F28_BABIN@",
+        "1 SOUR @S_LAA_RENE_BABIN_AMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1746\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 FAMC @F_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_ROSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1748\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 FAMC @F_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1754\n2 PLAC Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 FAMC @F_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_SEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMS @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_MARY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary /Volmering/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMS @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_MARIAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marian /Stacer/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUL 1919\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 DEAT\n2 DATE 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@",
+        "1 FAMS @F_LAA_STACER_DAVID_MARIAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@",
+        "1 FAMS @F_LAA_STACER_SIMON_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_ROSALIND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalind /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 NAME Rosalind /Polk/",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_EMMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 NAME Emma /Kolar/",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_JOHN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 17 MAY 2013\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMC @F_LAA_STACER_JOSEPH_MARY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_DAVID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David /Essenmacher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 23 JAN 2003\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 FAMS @F_LAA_STACER_DAVID_MARIAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_KAREN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karen A. /Essenmacher/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 NOV 1943\n2 SOUR @S_LAA_STACER_KAREN@",
+        "1 DEAT\n2 DATE 27 DEC 2022\n2 SOUR @S_LAA_STACER_KAREN@",
+        "1 SOUR @S_LAA_STACER_KAREN@",
+        "1 FAMC @F_LAA_STACER_DAVID_MARIAN@",
+        "1 FAMS @F_LAA_STACER_KEN_KAREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_KENNETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kenneth /Holdwick/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 24 DEC 1996\n2 SOUR @S_LAA_STACER_KAREN@",
+        "1 SOUR @S_LAA_STACER_KAREN@",
+        "1 FAMS @F_LAA_STACER_KEN_KAREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Campbell/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 22 MAR 2017\n2 SOUR @S_LAA_STACER_DENNIS@",
+        "1 SOUR @S_LAA_STACER_DENNIS@",
+        "1 FAMS @F_LAA_STACER_SIMON_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_DENNIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dennis J. /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 APR 1934\n2 SOUR @S_LAA_STACER_DENNIS@",
+        "1 DEAT\n2 DATE 22 MAR 2017\n2 SOUR @S_LAA_STACER_DENNIS@",
+        "1 SOUR @S_LAA_STACER_DENNIS@",
+        "1 FAMC @F_LAA_STACER_SIMON_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_CALVIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Calvin E. /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 APR 1943\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 DEAT\n2 DATE 20 SEP 2026\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 FAMC @F_LAA_STACER_SIMON_LOUISE@",
+        "1 FAMS @F_LAA_STACER_CALVIN_JUDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_THELMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thelma /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 20 SEP 2026\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 FAMC @F_LAA_STACER_SIMON_LOUISE@",
+        "1 FAMS @F_LAA_STACER_RAY_THELMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_PHYLLIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Phyllis /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 20 SEP 2026\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 FAMC @F_LAA_STACER_SIMON_LOUISE@",
+        "1 FAMS @F_LAA_STACER_RICHARD_PHYLLIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_RAY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ray /Browski/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 22 MAR 2017\n2 SOUR @S_LAA_STACER_DENNIS@",
+        "1 SOUR @S_LAA_STACER_DENNIS@",
+        "1 FAMS @F_LAA_STACER_RAY_THELMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /Ross/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 22 MAR 2017\n2 SOUR @S_LAA_STACER_DENNIS@",
+        "1 SOUR @S_LAA_STACER_DENNIS@",
+        "1 FAMS @F_LAA_STACER_RICHARD_PHYLLIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_JUDY_WIPPING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judy /Wipping/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 20 SEP 2026\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 FAMS @F_LAA_STACER_CALVIN_JUDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Michael /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JAN 1972\n2 SOUR @S_LAA_STACER_THOMAS@",
+        "1 DEAT\n2 DATE 7 DEC 2019\n2 SOUR @S_LAA_STACER_THOMAS@",
+        "1 SOUR @S_LAA_STACER_THOMAS@",
+        "1 FAMC @F_LAA_STACER_CALVIN_JUDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_PAUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 7 DEC 2019\n2 SOUR @S_LAA_STACER_THOMAS@",
+        "1 SOUR @S_LAA_STACER_THOMAS@",
+        "1 FAMC @F_LAA_STACER_CALVIN_JUDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACER_MARY_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary Louise /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 20 SEP 2026\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 FAMC @F_LAA_STACER_CALVIN_JUDY@"
       ]
     },
     {
@@ -28934,7 +29778,8 @@
         "1 CHIL @I_LAA_JB_LANDRY_LABBE_1712@",
         "1 MARR\n2 DATE 16 NOV 1711\n2 PLAC Grand-Pré, Acadia",
         "1 SOUR @S_LAA_LANDRY_F21_M20@",
-        "1 SOUR @S_LAA_LANDRY_F21_J@"
+        "1 SOUR @S_LAA_LANDRY_F21_J@",
+        "1 CHIL @I_LAA_RENE_BABIN_MARGUERITE_GENEVIEVE_LANDRY@"
       ]
     },
     {
@@ -32939,7 +33784,14 @@
       "add": [
         "1 HUSB @I40538616713@",
         "1 WIFE @I_LAA_F28_BABIN@",
-        "1 MARR\n2 DATE ABT 1711\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@"
+        "1 MARR\n2 DATE ABT 1711\n2 PLAC Grand-Pré, Acadie (Nova Scotia, Canada)\n2 SOUR @S_LAA_F28_WHITE@",
+        "1 CHIL @I_LAA_RENE_BABIN_PIERRE@",
+        "1 CHIL @I_LAA_MARIE_JOSEPHE_RICHARD_JOSEPH_LANDRY@",
+        "1 CHIL @I_LAA_RENE_BABIN_CLAUDE@",
+        "1 CHIL @I_LAA_RENE_BABIN_JOSEPH@",
+        "1 CHIL @I_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 CHIL @I_LAA_RENE_BABIN_AMAND@",
+        "1 SOUR @S_LAA_RENE_BABIN_RENE@"
       ]
     },
     {
@@ -33178,6 +34030,261 @@
         "1 WIFE @I_LAA_WALTER_MESSING_ANN@",
         "1 MARR\n2 DATE 28 SEP 1957\n2 SOUR @S_LAA_WALTER_MESSING_ANN@",
         "1 SOUR @S_LAA_WALTER_MESSING_ANN@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_DUFAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615031@",
+        "1 WIFE @I_LAA_F596_DUFAULT@",
+        "1 MARR\n2 DATE 8 NOV 1784\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_BACON_PRIOR@",
+        "1 CHIL @I_LAA_F596_BACON1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_GENEVIEVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_BACON1788@",
+        "1 WIFE @I40538616444@",
+        "1 MARR\n2 DATE 23 JAN 1815\n2 PLAC Ste-Geneviève-de-Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE@",
+        "1 CHIL @I_LAA_F596_BACON1816@",
+        "1 CHIL @I_LAA_F596_BACON1817@",
+        "1 CHIL @I_LAA_F596_PROSPERE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_DESORCY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_BACON1816@",
+        "1 WIFE @I_LAA_F596_DESORCY@",
+        "1 MARR\n2 DATE 15 AUG 1837\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_MARIE@",
+        "1 CHIL @I_LAA_F596_VITALINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_BEAUGRAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_BACON1817@",
+        "1 WIFE @I_LAA_F596_BEAUGRAND@",
+        "1 MARR\n2 DATE 31 JUL 1838\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_JEAN_BAPTISTE_SON@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_BELANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_PROSPERE@",
+        "1 WIFE @I_LAA_F596_BELANGER@",
+        "1 MARR\n2 DATE 4 AUG 1863\n2 PLAC St-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_PROSPERE@",
+        "1 CHIL @I_LAA_F596_ALPHONSINE@",
+        "1 CHIL @I_LAA_F596_SARA@",
+        "1 CHIL @I_LAA_F596_GEORGES@",
+        "1 CHIL @I_LAA_F596_MARIE_ANNE@",
+        "1 CHIL @I_LAA_F596_MARIE_LOUISE@"
+      ]
+    },
+    {
+      "id": "F1116",
+      "kind": "FAM",
+      "before": "4f37cd77b98ea3c1521fb6dd73fe14a0357f649a3421e97de8d7515468136b5e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_F596_GENEVIEVE1834@",
+        "1 CHIL @I_LAA_F596_ELIZA1840@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_HOULE_GENEVIEVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_HOULE@",
+        "1 WIFE @I_LAA_F596_GENEVIEVE1834@",
+        "1 MARR\n2 DATE 22 JUL 1866\n2 PLAC Ste-Élisabeth, Joliette, Québec, Canada\n2 SOUR @S_LAA_F596_GENEVIEVE_HOULE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_DESALLIERS_ELIZA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_F596_DESALLIERS@",
+        "1 WIFE @I_LAA_F596_ELIZA1840@",
+        "1 MARR\n2 DATE 3 SEP 1882\n2 PLAC Ste-Élisabeth, Joliette, Québec, Canada\n2 SOUR @S_LAA_F596_ELIZA@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_BABIN_VINCENT@",
+        "1 WIFE @I_LAA_RENE_BABIN_ANNE@",
+        "1 CHIL @I_LAA_F28_BABIN@",
+        "1 SOUR @S_LAA_RENE_BABIN_BURIAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_PIERRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_BABIN_PIERRE@",
+        "1 WIFE @I_LAA_RENE_BABIN_MARGUERITE_GRANGER@",
+        "1 MARR\n2 DATE 21 NOV 1735\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_MARR@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_CLAUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_BABIN_CLAUDE@",
+        "1 WIFE @I_LAA_RENE_BABIN_CECILE_MELANSON@",
+        "1 MARR\n2 DATE 21 NOV 1740\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_MARR@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_JOSEPH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_BABIN_JOSEPH@",
+        "1 WIFE @I_LAA_RENE_BABIN_BLANCHE_LEBLANC@",
+        "1 MARR\n2 DATE 27 FEB 1745\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_MARR@",
+        "1 SOUR @S_LAA_RENE_BABIN_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_JEAN_BAPTISTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 WIFE @I_LAA_RENE_BABIN_MARGUERITE_GENEVIEVE_LANDRY@",
+        "1 MARR\n2 DATE ABT 1745\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 SOUR @S_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "1 CHIL @I_LAA_RENE_BABIN_JB_PIERRE@",
+        "1 CHIL @I_LAA_RENE_BABIN_JB_ROSE@",
+        "1 CHIL @I_LAA_RENE_BABIN_JB_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_JOSEPH_MARY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_JOSEPH_SEN@",
+        "1 WIFE @I_LAA_STACER_MARY@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 CHIL @I_LAA_MESSING_SIB_LEO_SPOUSE@",
+        "1 CHIL @I_LAA_STACER_MARIAN@",
+        "1 CHIL @I_LAA_STACER_SIMON@",
+        "1 CHIL @I_LAA_STACER_ROSALIND@",
+        "1 CHIL @I_LAA_STACER_EMMA@",
+        "1 CHIL @I_LAA_STACER_JOHN@",
+        "1 CHIL @I_LAA_STACER_JOSEPH_JR@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_DAVID_MARIAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_DAVID@",
+        "1 WIFE @I_LAA_STACER_MARIAN@",
+        "1 MARR\n2 DATE 3 SEP 1940\n2 SOUR @S_LAA_STACER_MARIAN@",
+        "1 SOUR @S_LAA_STACER_MARIAN@",
+        "1 CHIL @I_LAA_STACER_KAREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_KEN_KAREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_KENNETH@",
+        "1 WIFE @I_LAA_STACER_KAREN@",
+        "1 MARR\n2 DATE 4 AUG 1962\n2 SOUR @S_LAA_STACER_KAREN@",
+        "1 SOUR @S_LAA_STACER_KAREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_SIMON_LOUISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_SIMON@",
+        "1 WIFE @I_LAA_STACER_LOUISE@",
+        "1 SOUR @S_LAA_STACER_DENNIS@",
+        "1 CHIL @I_LAA_STACER_DENNIS@",
+        "1 CHIL @I_LAA_STACER_CALVIN@",
+        "1 CHIL @I_LAA_STACER_THELMA@",
+        "1 CHIL @I_LAA_STACER_PHYLLIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_RAY_THELMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_RAY@",
+        "1 WIFE @I_LAA_STACER_THELMA@",
+        "1 SOUR @S_LAA_STACER_CALVIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_RICHARD_PHYLLIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_RICHARD@",
+        "1 WIFE @I_LAA_STACER_PHYLLIS@",
+        "1 SOUR @S_LAA_STACER_CALVIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACER_CALVIN_JUDY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACER_CALVIN@",
+        "1 WIFE @I_LAA_STACER_JUDY_WIPPING@",
+        "1 MARR\n2 DATE 2 MAY 1964\n2 SOUR @S_LAA_STACER_CALVIN@",
+        "1 SOUR @S_LAA_STACER_CALVIN@",
+        "1 CHIL @I_LAA_STACER_THOMAS@",
+        "1 CHIL @I_LAA_STACER_PAUL@",
+        "1 CHIL @I_LAA_STACER_MARY_LOUISE@"
       ]
     },
     {
@@ -40144,6 +41251,16 @@
       ]
     },
     {
+      "id": "S_LAA_RENE_BABIN_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Amis de Grand-Pré, St-Charles-des-Mines marriage register RGP-2 p190, RGP-3 p12 and p62; marriages Pierre Richard 1735, Claude Richard 1740, Joseph Richard 1745 and Marie-Josèphe Richard 1733",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/RGPmarriages.pdf"
+      ]
+    },
+    {
       "id": "S_LAA_LANDRY_F21_PIERRE_DEATH_BOUND",
       "kind": "SOUR",
       "before": null,
@@ -44381,6 +45498,27 @@
       ]
     },
     {
+      "id": "S_LAA_STACER_LEO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SS Peter and Paul Catholic cemetery transcribed registers, Ruth, Huron County",
+        "1 WWW https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_STACER_MARIAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marian Essenmacher obituary, Ramsey Funeral Home, May 2013",
+        "1 WWW https://thumbnet.net/obits/results.php?page=12&year=2013",
+        "1 _PHOTO @I_LAA_STACER_MARIAN@"
+      ]
+    },
+    {
       "id": "S_LAA_CLOR_PATRICIA_2024",
       "kind": "SOUR",
       "before": null,
@@ -45718,6 +46856,16 @@
       ]
     },
     {
+      "id": "S_LAA_RENE_BABIN_RENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, DGFA 1636-1714 p1376; Bona Arsenault, Histoire et généalogie des Acadiens pp1280-1281; son Claude marriage SGA-3 p6b signature; cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=1&p=rene"
+      ]
+    },
+    {
       "id": "S_LAA_F28_GRANDPRE_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -45765,6 +46913,16 @@
       "add": [
         "1 TITL Karen Theriot Reader citing White DGFA p1376, Catholic Church Records vol1a p172 SGA-1,23 and SGA-2,193, Arsenault 1965 p1282; original scans uninspected",
         "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&p=joseph+ignace"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_BABIN_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Amis de Grand-Pré, St-Charles-des-Mines burial index RGP-2 p168 (Marie-Josèphe Babin), RGP-3 p83 (Claude Richard)",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/burials-St-Charles-des-Mines.pdf"
       ]
     },
     {
@@ -45952,6 +47110,190 @@
       ]
     },
     {
+      "id": "S_LAA_F596_JEAN_BAPTISTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 270904 parish repertoire and Montmagny baptism dated 13 Mar 1770 with direct image reference; scan uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=270904"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_BAPTISM_LOCATOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Montmagny parish baptism image 403 cited by NosOrigines 270904; original scan not accessible in this review",
+        "1 WWW https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99W-DZCT?i=403&cc=1321742"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_REINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 270902; Ste-Geneviève and St-Norbert parish repertoires: 22 May 1855 death, 24 May burial, spouse Jean-Marie Bacon",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=270902"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_GENEVIEVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1401566, Ste-Geneviève and St-Norbert parish acts, Geneviève Poirier and Jean-Baptiste Bacon and three named children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401566"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_JOSEPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1905996, Ste-Geneviève de Berthier parish repertoire 1727–1992, Joseph Poirier and Marguerite Dandonneau, two named daughters",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905996"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_JEAN_MARIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1401656, parish repertoires, 1837 marriage Jean-Marie Bacon and Marie Zoé Desorcy",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401656"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_JEAN_BAPTISTE_SON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1440179, parish registers, Jean-Baptiste Bacon and Marie Suzanne Beaugrand marriage 1838",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1440179"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_PROSPERE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1099947 parish repertories, Prospère Bacon and Marguerite Bélanger 1863 marriage and five named children",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_GENEVIEVE_HOULE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1485439 parish register cited 22 July 1866 Geneviève Poirier and Joseph Houle marriage; his earlier children not hers",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1485439"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_ELIZA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1905990 parish register cited 3 Sep1882 Eliza Poirier and Amable Desalliers marriage; earlier children belong to first wife",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905990"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_BABIN_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grand-Pré parish records via Diocese of Baton Rouge Catholic Church Records vol 1a pp86,174; White DGFA p1385; cited compilation including 1763 exile and 1767 Louisiana arrival",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=4&p=pierre"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_BABIN_JEAN_BAPTISTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA p1385, Baton Rouge Diocese Catholic Church Records vol 1a p172 (SGA-2 p26), Rieder Acadians in France vol II pp87,94; cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=18&p=jean+baptiste"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_BABIN_MARIE_BABIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White DGFA p944 and p1385, parentage and marriage of Marguerite-Geneviève Landry, cited by Karen Theriot Reader; 1763 embarkation list lacks her name but does not prove death.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=landry&p=marguerite+genevieve"
+      ]
+    },
+    {
+      "id": "S_LAA_RENE_BABIN_AMAND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA p1385 and Baton Rouge Diocese Catholic Church Records vol 1a p169 (SGA-2 p47), 22 Jan1724 baptism; cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=richard&oc=1&p=amand"
+      ]
+    },
+    {
+      "id": "S_LAA_STACER_KAREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen A Holdwick funeral home obituary, 27 December 2022",
+        "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2022-12-27&firstname=Karen&lastname=Holdwick",
+        "1 _PHOTO @I_LAA_STACER_KAREN@"
+      ]
+    },
+    {
+      "id": "S_LAA_STACER_DENNIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dennis J Stacer Sr obituary, Ramsey Funeral Home, March 2017",
+        "1 WWW https://thumbnet.net/obits/results.php?page=13&year=2017",
+        "1 _PHOTO @I_LAA_STACER_DENNIS@"
+      ]
+    },
+    {
+      "id": "S_LAA_STACER_CALVIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Calvin E Stacer funeral home obituary, 20 September 2026",
+        "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer",
+        "1 _PHOTO @I_LAA_STACER_CALVIN@"
+      ]
+    },
+    {
+      "id": "S_LAA_STACER_THOMAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thomas Michael Stacer funeral home obituary, December 2019",
+        "1 WWW https://www.thumbnet.net/obits/viewObit.php?date=2019-12-07&firstname=Thomas&lastname=Stacer",
+        "1 _PHOTO @I_LAA_STACER_THOMAS@"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -46059,6 +47401,16 @@
       "add": [
         "1 TITL NosOrigines register-cited compilation: Isaie Forest and Rose Hayet marriage 2 Oct 1837 St-Paul; child list and death dates",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=488657"
+      ]
+    },
+    {
+      "id": "S_LAA_F596_BACON_PRIOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1141545: previous 1784 marriage Jean-Marie Bacon and Marie-Jeanne Dufault; family identity and subsequent 1826 marriage; uncertain 1832 burial not asserted",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1141545"
       ]
     },
     {

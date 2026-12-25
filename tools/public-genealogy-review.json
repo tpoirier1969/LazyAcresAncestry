@@ -9212,7 +9212,9 @@
       "id": "I_LAA_MARIE_JOSEPHE_RICHARD_JOSEPH_LANDRY",
       "drop": [],
       "take": [
-        "SOUR @S_LAA_LANDRY_F21_M20@"
+        "SOUR @S_LAA_LANDRY_F21_M20@",
+        "FAMC @F_LAA_F28_BABIN@",
+        "SOUR @S_LAA_RENE_BABIN_MARR@"
       ]
     },
     {
@@ -12942,10 +12944,29 @@
       ]
     },
     {
-      "id": "I_LAA_MESSING_SIB_LEO"
+      "id": "I_LAA_MESSING_SIB_LEO",
+      "take": [
+        "BIRT",
+        "DEAT"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_MESSING_SIB_LEO_SPOUSE"
+      "id": "I_LAA_MESSING_SIB_LEO_SPOUSE",
+      "take": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMC @F_LAA_STACER_JOSEPH_MARY@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_MESSING_SIB_CLARA"
@@ -14018,13 +14039,16 @@
     {
       "id": "I40538616713",
       "drop": [
-        "BIRT"
+        "BIRT",
+        "DEAT"
       ],
       "take": [
         "BIRT",
         "SOUR @S_LAA_F28_CENSUS1693@",
         "FAMS @F_LAA_F28_BABIN@",
-        "SOUR @S_LAA_F28_WHITE@"
+        "SOUR @S_LAA_F28_WHITE@",
+        "DEAT",
+        "SOUR @S_LAA_RENE_BABIN_RENE@"
       ]
     },
     {
@@ -14225,7 +14249,17 @@
     {
       "id": "I_LAA_F28_BABIN",
       "take": [
-        "SOUR @S_LAA_F28_WHITE@"
+        "SOUR @S_LAA_F28_WHITE@",
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "FAMC @F_LAA_RENE_BABIN_PARENTS@",
+        "SOUR @S_LAA_RENE_BABIN_BURIAL@",
+        "SOUR @S_LAA_RENE_BABIN_RENE@"
+      ],
+      "drop": [
+        "NAME"
       ]
     },
     {
@@ -14589,6 +14623,300 @@
     },
     {
       "id": "I_LAA_WALTER_MESSING_JOHN_DRELICH"
+    },
+    {
+      "id": "I40538616456",
+      "take": [
+        "BIRT",
+        "BAPM"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I40538615047",
+      "take": [
+        "DEAT",
+        "BURI",
+        "NAME"
+      ],
+      "drop": [
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538616444",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "FAMS @F_LAA_F596_BACON_GENEVIEVE@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40568164310",
+      "take": [
+        "BAPM"
+      ],
+      "drop": [
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I352063287493",
+      "take": [
+        "BAPM",
+        "BURI",
+        "NAME"
+      ],
+      "drop": [
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1788",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_F596_BACON_DUFAULT@",
+        "FAMS @F_LAA_F596_BACON_GENEVIEVE@"
+      ],
+      "drop": [
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DUFAULT",
+      "take": [
+        "FAMS @F_LAA_F596_BACON_DUFAULT@"
+      ]
+    },
+    {
+      "id": "I40538615031",
+      "take": [
+        "FAMS @F_LAA_F596_BACON_DUFAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1816",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "FAMS @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BACON1817",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "FAMS @F_LAA_F596_BACON_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_PROSPERE",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_GENEVIEVE@",
+        "FAMS @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DESORCY",
+      "take": [
+        "FAMS @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_VITALINE",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_DESORCY@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BEAUGRAND",
+      "take": [
+        "FAMS @F_LAA_F596_BACON_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_BELANGER",
+      "take": [
+        "FAMS @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_ALPHONSINE",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_SARA",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_GEORGES",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_MARIE_ANNE",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_MARIE_LOUISE",
+      "take": [
+        "FAMC @F_LAA_F596_BACON_BELANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_GENEVIEVE1834",
+      "take": [
+        "FAMC @F1116@",
+        "FAMS @F_LAA_F596_HOULE_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_ELIZA1840",
+      "take": [
+        "FAMC @F1116@",
+        "FAMS @F_LAA_F596_DESALLIERS_ELIZA@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_HOULE",
+      "take": [
+        "FAMS @F_LAA_F596_HOULE_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_F596_DESALLIERS",
+      "take": [
+        "FAMS @F_LAA_F596_DESALLIERS_ELIZA@"
+      ]
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_VINCENT"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_ANNE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_PIERRE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_MARGUERITE_GRANGER"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_CLAUDE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_CECILE_MELANSON"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JOSEPH"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_BLANCHE_LEBLANC"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JEAN_BAPTISTE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_MARGUERITE_GENEVIEVE_LANDRY"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_AMAND"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_PIERRE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_ROSE"
+    },
+    {
+      "id": "I_LAA_RENE_BABIN_JB_MARGUERITE"
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_SEN"
+    },
+    {
+      "id": "I_LAA_STACER_MARY"
+    },
+    {
+      "id": "I_LAA_STACER_MARIAN"
+    },
+    {
+      "id": "I_LAA_STACER_SIMON"
+    },
+    {
+      "id": "I_LAA_STACER_ROSALIND"
+    },
+    {
+      "id": "I_LAA_STACER_EMMA"
+    },
+    {
+      "id": "I_LAA_STACER_JOHN"
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_JR"
+    },
+    {
+      "id": "I_LAA_STACER_DAVID"
+    },
+    {
+      "id": "I_LAA_STACER_KAREN"
+    },
+    {
+      "id": "I_LAA_STACER_KENNETH"
+    },
+    {
+      "id": "I_LAA_STACER_LOUISE"
+    },
+    {
+      "id": "I_LAA_STACER_DENNIS"
+    },
+    {
+      "id": "I_LAA_STACER_CALVIN"
+    },
+    {
+      "id": "I_LAA_STACER_THELMA"
+    },
+    {
+      "id": "I_LAA_STACER_PHYLLIS"
+    },
+    {
+      "id": "I_LAA_STACER_RAY"
+    },
+    {
+      "id": "I_LAA_STACER_RICHARD"
+    },
+    {
+      "id": "I_LAA_STACER_JUDY_WIPPING"
+    },
+    {
+      "id": "I_LAA_STACER_THOMAS"
+    },
+    {
+      "id": "I_LAA_STACER_PAUL"
+    },
+    {
+      "id": "I_LAA_STACER_MARY_LOUISE"
     }
   ],
   "families": [
@@ -17504,7 +17832,9 @@
     {
       "id": "F_LAA_JB_LANDRY_MARGUERITE_GAUTROT",
       "drop": [],
-      "take": []
+      "take": [
+        "CHIL @I_LAA_RENE_BABIN_MARGUERITE_GENEVIEVE_LANDRY@"
+      ]
     },
     {
       "id": "F_LAA_BENJAMIN_LANDRY_MARGUERITE_BABIN",
@@ -18963,7 +19293,16 @@
       "id": "F_LAA_F28_GRANGER_C"
     },
     {
-      "id": "F_LAA_F28_BABIN"
+      "id": "F_LAA_F28_BABIN",
+      "take": [
+        "CHIL @I_LAA_RENE_BABIN_PIERRE@",
+        "CHIL @I_LAA_MARIE_JOSEPHE_RICHARD_JOSEPH_LANDRY@",
+        "CHIL @I_LAA_RENE_BABIN_CLAUDE@",
+        "CHIL @I_LAA_RENE_BABIN_JOSEPH@",
+        "CHIL @I_LAA_RENE_BABIN_JEAN_BAPTISTE@",
+        "CHIL @I_LAA_RENE_BABIN_AMAND@",
+        "SOUR @S_LAA_RENE_BABIN_RENE@"
+      ]
     },
     {
       "id": "F_LAA_F28_LATOUR"
@@ -19044,6 +19383,88 @@
     },
     {
       "id": "F_LAA_WALTER_MESSING_ANN_DRELICH"
+    },
+    {
+      "id": "F_LAA_F596_BACON_DUFAULT",
+      "take": [
+        "CHIL @I_LAA_F596_BACON1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_GENEVIEVE",
+      "take": [
+        "CHIL @I_LAA_F596_BACON1816@",
+        "CHIL @I_LAA_F596_BACON1817@",
+        "CHIL @I_LAA_F596_PROSPERE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_DESORCY",
+      "take": [
+        "CHIL @I_LAA_F596_VITALINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_BACON_BEAUGRAND"
+    },
+    {
+      "id": "F_LAA_F596_BACON_BELANGER",
+      "take": [
+        "CHIL @I_LAA_F596_ALPHONSINE@",
+        "CHIL @I_LAA_F596_SARA@",
+        "CHIL @I_LAA_F596_GEORGES@",
+        "CHIL @I_LAA_F596_MARIE_ANNE@",
+        "CHIL @I_LAA_F596_MARIE_LOUISE@"
+      ]
+    },
+    {
+      "id": "F1116",
+      "take": [
+        "CHIL @I_LAA_F596_GENEVIEVE1834@",
+        "CHIL @I_LAA_F596_ELIZA1840@"
+      ]
+    },
+    {
+      "id": "F_LAA_F596_HOULE_GENEVIEVE"
+    },
+    {
+      "id": "F_LAA_F596_DESALLIERS_ELIZA"
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_PARENTS"
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_PIERRE"
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_CLAUDE"
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_JOSEPH"
+    },
+    {
+      "id": "F_LAA_RENE_BABIN_JEAN_BAPTISTE"
+    },
+    {
+      "id": "F_LAA_STACER_JOSEPH_MARY"
+    },
+    {
+      "id": "F_LAA_STACER_DAVID_MARIAN"
+    },
+    {
+      "id": "F_LAA_STACER_KEN_KAREN"
+    },
+    {
+      "id": "F_LAA_STACER_SIMON_LOUISE"
+    },
+    {
+      "id": "F_LAA_STACER_RAY_THELMA"
+    },
+    {
+      "id": "F_LAA_STACER_RICHARD_PHYLLIS"
+    },
+    {
+      "id": "F_LAA_STACER_CALVIN_JUDY"
     }
   ],
   "retire": [
@@ -35356,6 +35777,256 @@
       "id": "I_LAA_WALTER_MESSING_JOHN_DRELICH",
       "sourceId": "S_LAA_WALTER_MESSING_ANN",
       "url": "https://thumbnet.net/obits/results.php?page=12&year=2023"
+    },
+    {
+      "id": "I40538616456",
+      "sourceId": "S_LAA_F596_JEAN_BAPTISTE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=270904"
+    },
+    {
+      "id": "I40538616456",
+      "sourceId": "S_LAA_F596_BAPTISM_LOCATOR",
+      "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99W-DZCT?i=403&cc=1321742"
+    },
+    {
+      "id": "I40538615047",
+      "sourceId": "S_LAA_F596_REINE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=270902"
+    },
+    {
+      "id": "I40538616444",
+      "sourceId": "S_LAA_F596_GENEVIEVE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401566"
+    },
+    {
+      "id": "I40568164310",
+      "sourceId": "S_LAA_F596_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905996"
+    },
+    {
+      "id": "I352063287493",
+      "sourceId": "S_LAA_F596_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905996"
+    },
+    {
+      "id": "I_LAA_F596_BACON1788",
+      "sourceId": "S_LAA_F596_GENEVIEVE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401566"
+    },
+    {
+      "id": "I_LAA_F596_DUFAULT",
+      "sourceId": "S_LAA_F596_GENEVIEVE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401566"
+    },
+    {
+      "id": "I40538615031",
+      "sourceId": "S_LAA_F596_BACON_PRIOR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1141545"
+    },
+    {
+      "id": "I_LAA_F596_BACON1816",
+      "sourceId": "S_LAA_F596_JEAN_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401656"
+    },
+    {
+      "id": "I_LAA_F596_BACON1817",
+      "sourceId": "S_LAA_F596_JEAN_BAPTISTE_SON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1440179"
+    },
+    {
+      "id": "I_LAA_F596_PROSPERE",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_DESORCY",
+      "sourceId": "S_LAA_F596_JEAN_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401656"
+    },
+    {
+      "id": "I_LAA_F596_VITALINE",
+      "sourceId": "S_LAA_F596_JEAN_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1401656"
+    },
+    {
+      "id": "I_LAA_F596_BEAUGRAND",
+      "sourceId": "S_LAA_F596_JEAN_BAPTISTE_SON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1440179"
+    },
+    {
+      "id": "I_LAA_F596_BELANGER",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_ALPHONSINE",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_SARA",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_GEORGES",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_MARIE_ANNE",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_MARIE_LOUISE",
+      "sourceId": "S_LAA_F596_PROSPERE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1099947"
+    },
+    {
+      "id": "I_LAA_F596_GENEVIEVE1834",
+      "sourceId": "S_LAA_F596_GENEVIEVE_HOULE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1485439"
+    },
+    {
+      "id": "I_LAA_F596_ELIZA1840",
+      "sourceId": "S_LAA_F596_ELIZA",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905990"
+    },
+    {
+      "id": "I_LAA_F596_HOULE",
+      "sourceId": "S_LAA_F596_GENEVIEVE_HOULE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1485439"
+    },
+    {
+      "id": "I_LAA_F596_DESALLIERS",
+      "sourceId": "S_LAA_F596_ELIZA",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1905990"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_LEO",
+      "sourceId": "S_LAA_STACER_LEO",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_LEO_SPOUSE",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_MESSING_SIB_LEO_SPOUSE",
+      "sourceId": "S_LAA_STACER_LEO",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_SEN",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_MARY",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_MARIAN",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_SIMON",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_ROSALIND",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_EMMA",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_JOHN",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_JOSEPH_JR",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_DAVID",
+      "sourceId": "S_LAA_STACER_MARIAN",
+      "url": "https://thumbnet.net/obits/results.php?page=12&year=2013"
+    },
+    {
+      "id": "I_LAA_STACER_KAREN",
+      "sourceId": "S_LAA_STACER_KAREN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2022-12-27&firstname=Karen&lastname=Holdwick"
+    },
+    {
+      "id": "I_LAA_STACER_KENNETH",
+      "sourceId": "S_LAA_STACER_KAREN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2022-12-27&firstname=Karen&lastname=Holdwick"
+    },
+    {
+      "id": "I_LAA_STACER_LOUISE",
+      "sourceId": "S_LAA_STACER_DENNIS",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2017"
+    },
+    {
+      "id": "I_LAA_STACER_DENNIS",
+      "sourceId": "S_LAA_STACER_DENNIS",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2017"
+    },
+    {
+      "id": "I_LAA_STACER_CALVIN",
+      "sourceId": "S_LAA_STACER_CALVIN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_THELMA",
+      "sourceId": "S_LAA_STACER_CALVIN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_PHYLLIS",
+      "sourceId": "S_LAA_STACER_CALVIN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_RAY",
+      "sourceId": "S_LAA_STACER_DENNIS",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2017"
+    },
+    {
+      "id": "I_LAA_STACER_RICHARD",
+      "sourceId": "S_LAA_STACER_DENNIS",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2017"
+    },
+    {
+      "id": "I_LAA_STACER_JUDY_WIPPING",
+      "sourceId": "S_LAA_STACER_CALVIN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_THOMAS",
+      "sourceId": "S_LAA_STACER_THOMAS",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2019-12-07&firstname=Thomas&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_PAUL",
+      "sourceId": "S_LAA_STACER_THOMAS",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2019-12-07&firstname=Thomas&lastname=Stacer"
+    },
+    {
+      "id": "I_LAA_STACER_MARY_LOUISE",
+      "sourceId": "S_LAA_STACER_CALVIN",
+      "url": "https://www.thumbnet.net/obits/viewObit.php?date=2026-09-20&firstname=Calvin&lastname=Stacer"
     }
   ],
   "historicalAliasEvidence": [
@@ -35658,6 +36329,26 @@
     {
       "id": "I_LAA_WALTER_MESSING_ANN",
       "sourceId": "S_LAA_WALTER_MESSING_ANN"
+    },
+    {
+      "id": "I_LAA_STACER_MARIAN",
+      "sourceId": "S_LAA_STACER_MARIAN"
+    },
+    {
+      "id": "I_LAA_STACER_KAREN",
+      "sourceId": "S_LAA_STACER_KAREN"
+    },
+    {
+      "id": "I_LAA_STACER_DENNIS",
+      "sourceId": "S_LAA_STACER_DENNIS"
+    },
+    {
+      "id": "I_LAA_STACER_CALVIN",
+      "sourceId": "S_LAA_STACER_CALVIN"
+    },
+    {
+      "id": "I_LAA_STACER_THOMAS",
+      "sourceId": "S_LAA_STACER_THOMAS"
     }
   ],
   "aliasMedia": [

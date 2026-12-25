@@ -134,6 +134,13 @@ assert.equal(after.individuals.get('I40538616684').birth.date,'7 FEB 1712');
 assert(!after.individuals.has('I48570991453'));
 assert(patch.aliases.some(([a,b])=>a==='I48570991453'&&b==='I48570991452'));
 assert.equal(after.families.get('F_LAA_GOURDEAU_MARIN_ELISABETH').children.length,10);
+// Source-cited direct Poirier correction and collateral household reconstruction.
+assert.equal(after.individuals.get('I40538616456').birth.date,'MAR 1770');
+assert.equal(after.individuals.get('I40538615047').death.date,'22 MAY 1855');
+assert.equal(after.individuals.get('I40538616444').death.date,'5 FEB 1876');
+assert.equal(after.families.get('F_LAA_F596_BACON_GENEVIEVE').children.length,3);
+assert.equal(after.families.get('F1116').children.length,2);
+assert.equal(after.families.get('F_LAA_F28_BABIN').children.length,6);
 // The Abraham Poirier chronology audit preserves the person, corrects his parents, and reconnects the collateral branch.
 assert.deepEqual(after.families.get('F489').children,before.families.get('F489').children.filter(id=>id!=='I48572891922'));
 assert.deepEqual(after.families.get('F_LAA_FRANCOIS_POIRIER_MARGUERITE_DOUCET').children,['I48572891922']);

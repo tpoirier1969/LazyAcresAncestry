@@ -9141,7 +9141,10 @@
       "drop": [],
       "take": [
         "SOUR @S_LAA_LANDRY_F21_P@",
-        "SOUR @S_LAA_LANDRY_F21_CB@"
+        "SOUR @S_LAA_LANDRY_F21_CB@",
+        "BIRT",
+        "DEAT",
+        "SOUR"
       ]
     },
     {
@@ -14641,11 +14644,13 @@
         "DEAT",
         "BURI",
         "NAME",
-        "SOUR @S_LAA_COUTU_270902@"
+        "SOUR @S_LAA_COUTU_270902@",
+        "SOUR @S_LAA_F178_NAMESAKE@"
       ],
       "drop": [
         "DEAT",
-        "BURI"
+        "BURI",
+        "FAMS @F178@"
       ]
     },
     {
@@ -14962,7 +14967,10 @@
       "id": "I_LAA_CATHCLOR_ELLEN"
     },
     {
-      "id": "I_LAA_CATHCLOR_JUANITA"
+      "id": "I_LAA_CATHCLOR_JUANITA",
+      "take": [
+        "FAMC"
+      ]
     },
     {
       "id": "I_LAA_CATHCLOR_RONALD"
@@ -15209,6 +15217,72 @@
     },
     {
       "id": "I_LAA_COUTU_JM_JOSEPH"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANTHONY"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANNA"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MERLIN"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_HAROLD"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_WILFRED"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_QUENTIN"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ROBERT"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_JEROME"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LUCILLE_INFANT"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ADELAIDE"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MAGDALENE"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LORETTA"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_DONALD"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_KAY"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_MARIE"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_URSULE"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC_JR"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_SIMON_LEBLANC"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_BAPTISTE_LEBLANC"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_ABRAHAM"
     }
   ],
   "families": [
@@ -18141,7 +18215,10 @@
     {
       "id": "F_LAA_PIERRE_LANDRY_MARIE_BABIN",
       "drop": [],
-      "take": []
+      "take": [
+        "CHIL",
+        "SOUR"
+      ]
     },
     {
       "id": "F_LAA_JOSEPH_LANDRY_ELISABETH_THERIOT",
@@ -19820,6 +19897,27 @@
     },
     {
       "id": "F_LAA_COUTU_JM_CHRETIEN"
+    },
+    {
+      "id": "F_LAA_ANTSTACER_PARENTS"
+    },
+    {
+      "id": "F_LAA_ANTSTACER_MERLIN_MAGDALENE"
+    },
+    {
+      "id": "F_LAA_ANTSTACER_HAROLD_LORETTA"
+    },
+    {
+      "id": "F_LAA_BIM_LANDRY_MARIE_JOSEPH"
+    },
+    {
+      "id": "F27",
+      "take": [
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F_LAA_BIM_LANDRY_URSULE_JEAN"
     }
   ],
   "retire": [
@@ -20019,7 +20117,9 @@
     "I352011025989",
     "F1009",
     "I48571036756",
-    "I48570991453"
+    "I48570991453",
+    "I352006084049",
+    "F178"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -36582,6 +36682,156 @@
       "id": "I_LAA_CATHCLOR_ROSE_SHUB_SP",
       "sourceId": "S_LAA_CLOR_SHUBITOWSKI_OBIT",
       "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/catherine-shubitowski-obituary?id=8256159"
+    },
+    {
+      "id": "I40538615047",
+      "sourceId": "S_LAA_F178_NAMESAKE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=774468"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANTHONY",
+      "sourceId": "S_LAA_ANTSTACER_J",
+      "url": "https://www.migenweb.org/huron/research/A_M_obit.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANTHONY",
+      "sourceId": "S_LAA_ANTSTACER_C",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANNA",
+      "sourceId": "S_LAA_ANTSTACER_J",
+      "url": "https://www.migenweb.org/huron/research/A_M_obit.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANNA",
+      "sourceId": "S_LAA_ANTSTACER_C",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MERLIN",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_HAROLD",
+      "sourceId": "S_LAA_ANTSTACER_H",
+      "url": "https://www.michigansthumb.com/news/article/Sunday-4-7-02-Obituaries-7343255.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_WILFRED",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_WILFRED",
+      "sourceId": "S_LAA_ANTSTACER_C",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_QUENTIN",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_QUENTIN",
+      "sourceId": "S_LAA_ANTSTACER_Q",
+      "url": "https://www.interment.net/united-states/michigan/veterans-burials/transcription/643.php?page=161&sort=za"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ROBERT",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_JEROME",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LUCILLE_INFANT",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ADELAIDE",
+      "sourceId": "S_LAA_ANTSTACER_M",
+      "url": "https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MAGDALENE",
+      "sourceId": "S_LAA_ANTSTACER_G",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/magdalene-stacer-obituary?id=53950431"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LORETTA",
+      "sourceId": "S_LAA_ANTSTACER_H",
+      "url": "https://www.michigansthumb.com/news/article/Sunday-4-7-02-Obituaries-7343255.php"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LORETTA",
+      "sourceId": "S_LAA_ANTSTACER_C",
+      "url": "https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_DONALD",
+      "sourceId": "S_LAA_ANTSTACER_G",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/magdalene-stacer-obituary?id=53950431"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_KAY",
+      "sourceId": "S_LAA_ANTSTACER_G",
+      "url": "https://www.legacy.com/us/obituaries/michigansthumb/name/magdalene-stacer-obituary?id=53950431"
+    },
+    {
+      "id": "I_LAA_MARIE_BABIN_PIERRE_LANDRY",
+      "sourceId": "S_LAA_WHITE_MARIE_BABIN_P61",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=babin&oc=15&p=marie"
+    },
+    {
+      "id": "I_LAA_MARIE_BABIN_PIERRE_LANDRY",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_MARIE",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_URSULE",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC_JR",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_SIMON_LEBLANC",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_BAPTISTE_LEBLANC",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_ABRAHAM",
+      "sourceId": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "url": "https://www.acadian-home.org/declarations-BIM.html"
     }
   ],
   "historicalAliasEvidence": [
@@ -36912,6 +37162,10 @@
     {
       "id": "I_LAA_CATHCLOR_DENNIS_DOWNEY",
       "sourceId": "S_LAA_CLOR_DENNIS_DOWNEY_OBIT"
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MAGDALENE",
+      "sourceId": "S_LAA_ANTSTACER_G"
     }
   ],
   "aliasMedia": [

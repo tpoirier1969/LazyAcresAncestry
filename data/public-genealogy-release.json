@@ -11798,7 +11798,11 @@
         "1 SEX F",
         "1 FAMS @F_LAA_PIERRE_LANDRY_MARIE_BABIN@",
         "1 SOUR @S_LAA_LANDRY_F21_P@",
-        "1 SOUR @S_LAA_LANDRY_F21_CB@"
+        "1 SOUR @S_LAA_LANDRY_F21_CB@",
+        "1 BIRT\n2 DATE AFT 1707\n2 PLAC Acadia\n2 SOUR @S_LAA_WHITE_MARIE_BABIN_P61@",
+        "1 DEAT\n2 DATE 1756\n2 PLAC Maryland, British America\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_WHITE_MARIE_BABIN_P61@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@"
       ]
     },
     {
@@ -24986,6 +24990,7 @@
       "kind": "INDI",
       "before": "15968bf9a4e5db8e498971d89a4270a3bd501aed84da7b44136ccc6ef7171b9a",
       "drop": [
+        "1 FAMS @F178@",
         "1 DEAT Y"
       ],
       "add": [
@@ -24994,6 +24999,7 @@
         "1 BURI\n2 DATE 24 MAY 1855\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_F596_REINE@",
         "1 NAME Marie Reine /Barthe dit Belleville/",
         "1 SOUR @S_LAA_COUTU_270902@",
+        "1 SOUR @S_LAA_F178_NAMESAKE@",
         "1 SOUR @S_LAA_F596_REINE@"
       ]
     },
@@ -26008,7 +26014,8 @@
         "1 BIRT\n2 DATE 23 FEB 1908\n2 SOUR @S_LAA_CLOR_NICHOLAS_OBIT@",
         "1 DEAT\n2 DATE 16 APR 2000\n2 SOUR @S_LAA_CLOR_NICHOLAS_OBIT@",
         "1 SOUR @S_LAA_CLOR_NICHOLAS_OBIT@",
-        "1 FAMS @F_LAA_CATHCLOR_NICHOLAS_JUANITA@"
+        "1 FAMS @F_LAA_CATHCLOR_NICHOLAS_JUANITA@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@"
       ]
     },
     {
@@ -27045,6 +27052,310 @@
         "1 DEAT\n2 DATE 7 OCT 1929\n2 SOUR @S_LAA_COUTU_884380@",
         "1 SOUR @S_LAA_COUTU_884380@",
         "1 FAMC @F_LAA_COUTU_JM_CHRETIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANTHONY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anthony J. /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1869\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 DEAT\n2 DATE 1932\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 SOUR @S_LAA_ANTSTACER_J@",
+        "1 FAMS @F_LAA_ANTSTACER_PARENTS@",
+        "1 SOUR @S_LAA_ANTSTACER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Volmering/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1887\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 DEAT\n2 DATE 1973\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 SOUR @S_LAA_ANTSTACER_J@",
+        "1 FAMS @F_LAA_ANTSTACER_PARENTS@",
+        "1 SOUR @S_LAA_ANTSTACER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MERLIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Merlin Anthony /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 JAN 1921\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 DEAT\n2 DATE 6 FEB 2008\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@",
+        "1 FAMS @F_LAA_ANTSTACER_MERLIN_MAGDALENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_HAROLD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Harold Michael /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 OCT 1914\n2 SOUR @S_LAA_ANTSTACER_H@",
+        "1 DEAT\n2 DATE 4 APR 2002\n2 SOUR @S_LAA_ANTSTACER_H@",
+        "1 SOUR @S_LAA_ANTSTACER_H@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@",
+        "1 FAMS @F_LAA_ANTSTACER_HAROLD_LORETTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_WILFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilfred J. /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 OCT 1912\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 DEAT\n2 DATE 2 NOV 1971\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@",
+        "1 SOUR @S_LAA_ANTSTACER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_QUENTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Quentin J. /Stacer/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 OCT 1918\n2 SOUR @S_LAA_ANTSTACER_Q@",
+        "1 DEAT\n2 DATE 25 AUG 1997\n2 SOUR @S_LAA_ANTSTACER_Q@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@",
+        "1 SOUR @S_LAA_ANTSTACER_Q@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ROBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 6 FEB 2008\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_JEROME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jerome /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 6 FEB 2008\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LUCILLE_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucille /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 6 FEB 2008\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_ADELAIDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelaide /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 6 FEB 2008\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 FAMC @F_LAA_ANTSTACER_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_MAGDALENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalene Marie /Holdwick/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 FEB 1928\n2 SOUR @S_LAA_ANTSTACER_G@",
+        "1 DEAT\n2 DATE 26 DEC 2023\n2 SOUR @S_LAA_ANTSTACER_G@",
+        "1 SOUR @S_LAA_ANTSTACER_G@",
+        "1 FAMS @F_LAA_ANTSTACER_MERLIN_MAGDALENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_LORETTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Loretta E. /Holdwick/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 FEB 1918\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 DEAT\n2 DATE 30 MAY 1995\n2 SOUR @S_LAA_ANTSTACER_C@",
+        "1 SOUR @S_LAA_ANTSTACER_H@",
+        "1 FAMS @F_LAA_ANTSTACER_HAROLD_LORETTA@",
+        "1 SOUR @S_LAA_ANTSTACER_C@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_DONALD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Donald /Stacer/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 DEC 2023\n2 SOUR @S_LAA_ANTSTACER_G@",
+        "1 SOUR @S_LAA_ANTSTACER_G@",
+        "1 FAMC @F_LAA_ANTSTACER_MERLIN_MAGDALENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_ANTSTACER_KAY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kay /Stacer/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 26 DEC 2023\n2 SOUR @S_LAA_ANTSTACER_G@",
+        "1 SOUR @S_LAA_ANTSTACER_G@",
+        "1 FAMC @F_LAA_ANTSTACER_MERLIN_MAGDALENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1727\n2 PLAC Pisiguit, Sainte-Famille, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 DEAT\n2 DATE 24 FEB 1751\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_PIERRE_LANDRY_MARIE_BABIN@",
+        "1 FAMS @F_LAA_BIM_LANDRY_MARIE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_URSULE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1730\n2 PLAC Pisiguit, Sainte-Famille, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_PIERRE_LANDRY_MARIE_BABIN@",
+        "1 FAMS @F_LAA_BIM_LANDRY_URSULE_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1742\n2 PLAC Pisiguit, Sainte-Famille, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_PIERRE_LANDRY_MARIE_BABIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE APR 1722\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMS @F_LAA_BIM_LANDRY_MARIE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JOSEPH_LEBLANC_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1747\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_BIM_LANDRY_MARIE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_SIMON_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1748\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_BIM_LANDRY_MARIE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_BAPTISTE_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1750\n2 PLAC Pisiguit, Sainte-Famille, Acadia\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F_LAA_BIM_LANDRY_MARIE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BIM_LANDRY_JEAN_ABRAHAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Landry/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 FAMC @F27@",
+        "1 FAMS @F_LAA_BIM_LANDRY_URSULE_JEAN@"
       ]
     },
     {
@@ -31079,7 +31390,11 @@
         "1 WIFE @I_LAA_MARIE_BABIN_PIERRE_LANDRY@",
         "1 MARR\n2 DATE ABT 1725\n2 PLAC Pisiguit, Acadia",
         "1 SOUR @S_LAA_LANDRY_F21_P@",
-        "1 SOUR @S_LAA_LANDRY_F21_CB@"
+        "1 SOUR @S_LAA_LANDRY_F21_CB@",
+        "1 CHIL @I_LAA_BIM_LANDRY_MARIE@",
+        "1 CHIL @I_LAA_BIM_LANDRY_URSULE@",
+        "1 CHIL @I_LAA_BIM_LANDRY_JOSEPH@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@"
       ]
     },
     {
@@ -35842,6 +36157,87 @@
         "1 CHIL @I_LAA_COUTU_JM_JOSEPH@",
         "1 MARR\n2 DATE 15 JAN 1869\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_COUTU_884380@",
         "1 SOUR @S_LAA_COUTU_884380@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANTSTACER_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ANTSTACER_ANTHONY@",
+        "1 WIFE @I_LAA_ANTSTACER_ANNA@",
+        "1 SOUR @S_LAA_ANTSTACER_J@",
+        "1 CHIL @I_LAA_CATHCLOR_JUANITA@",
+        "1 CHIL @I_LAA_ANTSTACER_MERLIN@",
+        "1 CHIL @I_LAA_ANTSTACER_HAROLD@",
+        "1 CHIL @I_LAA_ANTSTACER_WILFRED@",
+        "1 CHIL @I_LAA_ANTSTACER_QUENTIN@",
+        "1 CHIL @I_LAA_ANTSTACER_ROBERT@",
+        "1 CHIL @I_LAA_ANTSTACER_JEROME@",
+        "1 CHIL @I_LAA_ANTSTACER_LUCILLE_INFANT@",
+        "1 CHIL @I_LAA_ANTSTACER_ADELAIDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANTSTACER_MERLIN_MAGDALENE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ANTSTACER_MERLIN@",
+        "1 WIFE @I_LAA_ANTSTACER_MAGDALENE@",
+        "1 MARR\n2 DATE 27 OCT 1948\n2 SOUR @S_LAA_ANTSTACER_M@",
+        "1 SOUR @S_LAA_ANTSTACER_M@",
+        "1 CHIL @I_LAA_ANTSTACER_DONALD@",
+        "1 CHIL @I_LAA_ANTSTACER_KAY@"
+      ]
+    },
+    {
+      "id": "F_LAA_ANTSTACER_HAROLD_LORETTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ANTSTACER_HAROLD@",
+        "1 WIFE @I_LAA_ANTSTACER_LORETTA@",
+        "1 MARR\n2 DATE 18 AUG 1945\n2 SOUR @S_LAA_ANTSTACER_H@",
+        "1 SOUR @S_LAA_ANTSTACER_H@"
+      ]
+    },
+    {
+      "id": "F_LAA_BIM_LANDRY_MARIE_JOSEPH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BIM_LANDRY_JOSEPH_LEBLANC@",
+        "1 WIFE @I_LAA_BIM_LANDRY_MARIE@",
+        "1 MARR\n2 DATE NOV 1745\n2 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@",
+        "1 CHIL @I_LAA_BIM_LANDRY_JOSEPH_LEBLANC_JR@",
+        "1 CHIL @I_LAA_BIM_LANDRY_SIMON_LEBLANC@",
+        "1 CHIL @I_LAA_BIM_LANDRY_JEAN_BAPTISTE_LEBLANC@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@"
+      ]
+    },
+    {
+      "id": "F27",
+      "kind": "FAM",
+      "before": "1c842109183ec9e88eb037543341935dccfc3535355e8d3765e439135cedb146",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_BIM_LANDRY_JEAN_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "F_LAA_BIM_LANDRY_URSULE_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BIM_LANDRY_JEAN_ABRAHAM@",
+        "1 WIFE @I_LAA_BIM_LANDRY_URSULE@",
+        "1 SOUR @S_LAA_BIM_LANDRY_BABIN_1767@"
       ]
     },
     {
@@ -42778,6 +43174,26 @@
       ]
     },
     {
+      "id": "S_LAA_WHITE_MARIE_BABIN_P61",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, DGFA vol. 1 p.61 and p.934, marriage dispensation LA as cited by Karen Theriot Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=babin&oc=15&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_BIM_LANDRY_BABIN_1767",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Belle-Île-en-Mer declaration of Joseph LeBlanc, 2 March 1767",
+        "1 WWW https://www.acadian-home.org/declarations-BIM.html"
+      ]
+    },
+    {
       "id": "S_LAA_LANDRY_F21_M23",
       "kind": "SOUR",
       "before": null,
@@ -48716,6 +49132,16 @@
       ]
     },
     {
+      "id": "S_LAA_F178_NAMESAKE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Register-cited Poirier-Senez household and regional historical society",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=774468"
+      ]
+    },
+    {
       "id": "S_LAA_F596_GENEVIEVE",
       "kind": "SOUR",
       "before": null,
@@ -49047,6 +49473,67 @@
       "drop": [],
       "add": [
         "1 TITL NosOrigines: Jean-Marie Coutu and Marguerite Bonin; cited parish repertoires and register reconstruction; originals uninspected"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_C",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SS Peter and Paul cemetery, Ruth, Huron County, Michigan",
+        "1 WWW https://www.migenweb.org/huron/research/st_peter_paul_ruth.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_J",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Juanita Stacer Clor obituary, Huron Daily Tribune April 2000",
+        "1 WWW https://www.migenweb.org/huron/research/A_M_obit.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merlin Anthony Stacer obituary, Huron Daily Tribune 8 February 2008",
+        "1 WWW https://www.michigansthumb.com/news/article/Obituaries-for-February-8-2008-7300693.php"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_H",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Harold Michael Stacer obituary, Huron Daily Tribune 7 April 2002",
+        "1 WWW https://www.michigansthumb.com/news/article/Sunday-4-7-02-Obituaries-7343255.php"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_Q",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Quentin J Stacer, VA cemetery records transcription",
+        "1 WWW https://www.interment.net/united-states/michigan/veterans-burials/transcription/643.php?page=161&sort=za"
+      ]
+    },
+    {
+      "id": "S_LAA_ANTSTACER_G",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Magdalene Stacer obituary, Huron Daily Tribune December 2023",
+        "1 WWW https://www.legacy.com/us/obituaries/michigansthumb/name/magdalene-stacer-obituary?id=53950431",
+        "1 _PHOTO @I_LAA_ANTSTACER_MAGDALENE@"
       ]
     },
     {
@@ -50870,6 +51357,22 @@
       "id": "I48570991453",
       "kind": "INDI",
       "before": "7355f73c01244bf1c05c21f65dcf74f0392ed440bc6d9743a093d4aead52180b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352006084049",
+      "kind": "INDI",
+      "before": "39f0459cfb8d067bfd6a938d24ec2fa96b2ae2b7e455c5e1069afe41e87df250",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F178",
+      "kind": "FAM",
+      "before": "00396439eb26cfb445ebd6c7e088a5c9ffb0dc244b8f3ebbf3b4a7120c599bd1",
       "drop": [],
       "add": [],
       "retire": true

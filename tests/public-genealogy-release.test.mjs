@@ -180,7 +180,37 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490]]);
+// Duplicate Mottin couples must not add a fictional generation or misassign Jeanne.
+for (const id of ['I350133442165','I350133442167','I350133442169']) assert(!after.individuals.has(id));
+for (const id of ['F1829','F206']) assert(!after.families.has(id));
+assert.equal(after.families.get('F131').husb,'I350133339413');
+assert.equal(after.families.get('F131').wife,'I350133339459');
+assert.deepEqual(after.families.get('F131').children,['I350133339348']);
+assert.equal(after.families.get('F265').husb,'I350133339348');
+assert.equal(after.families.get('F265').wife,'I350133339368');
+assert.deepEqual(after.families.get('F265').children,['I350133339208']);
+assert(!after.individuals.get('I350133339348').death.date);
+assert(!after.individuals.get('I350133339348').rawLines.some(line=>/^1 NAME .*Savoie/.test(line)));
+// Previously corrected chronology rows remain corrected in current release.
+assert(!after.individuals.has('I350036588902'));
+assert(!after.families.get('F1030').children.includes('I350037373108'));
+assert(after.families.get('F1028').children.includes('I350037373108'));
+assert(!after.individuals.has('I350058506038'));
+assert(after.families.get('F895').children.includes('I_LAA_MARIE_DE_MENOU_1639'));
+assert(!after.families.get('F890').children.includes('I350039315998'));
+assert(after.families.get('F894').children.includes('I350039315998'));
+assert(after.individuals.get('I350039315998').fams.includes('F1202'));
+assert.equal(after.individuals.get('I350170400920').death.date,'AFT 30 SEP 1509');
+assert.equal(after.individuals.get('I350036588900').birth.date,'BEF 1616');
+assert(!after.individuals.get('I350036588900').death.date);
+assert.deepEqual(after.families.get('F1931').children.sort(),['I352464594308','I352464594309','I352464937526','I352464937528'].sort());
+assert.equal(after.families.get('F1931').wife,'I352464594310');
+for(const id of ['F1789','F1835'])assert(!after.families.has(id));
+for(const id of ['I352464937525','I352464937730'])assert(patch.aliases.some(([from,to])=>from===id&&to==='I352464594310'));
+
+
+
 assert(!after.individuals.has('I48571036756'));
 assert(!after.families.get('F1371').children.includes('I48571036756'));
 assert(after.families.get('F1371').children.includes('I48571019433'));

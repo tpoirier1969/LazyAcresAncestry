@@ -17108,7 +17108,10 @@
       "take": [
         "BIRT",
         "DEAT",
-        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@",
+        "FAMS @F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN@",
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@",
+        "FAMS @F_LAA_STACKELBERG_PETER_ZOGE@"
       ],
       "drop": [
         "BIRT",
@@ -17175,7 +17178,8 @@
       ],
       "drop": [
         "BIRT",
-        "DEAT"
+        "DEAT",
+        "FAMS @F1919@"
       ]
     },
     {
@@ -17197,10 +17201,13 @@
       "id": "I350036630360",
       "take": [
         "DEAT",
-        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@"
+        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@",
+        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "FAMS @F844@",
+        "FAMS @F845@"
       ]
     },
     {
@@ -17211,6 +17218,202 @@
     },
     {
       "id": "I_LAA_H25_FLORISCA"
+    },
+    {
+      "id": "I350036630358",
+      "take": [
+        "NAME",
+        "DEAT",
+        "FAMS @F845@",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ],
+      "drop": [
+        "BIRT",
+        "NAME",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_ELISABET_HARTWICH",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARTWICH_BERNHARD_CLAUSSON",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARTWICH_MAGDALENA_DUHREN",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_MARGARETHA_JOOR",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_JOHANN_JOOR",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MAGDALENA_TOIS",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_TOIS_CLAUS",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_TOIS_ANNA_WULFF",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CHRISTOPHER_PETER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_ARENDT_PETER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MARGARETA_ZOGE",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CASPER_1616",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P2@"
+      ]
+    },
+    {
+      "id": "I350036589277",
+      "take": [
+        "FAMC @F845@",
+        "BIRT",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ],
+      "drop": [
+        "FAMC @F844@",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I350036631122",
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P9@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350170693158",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P10@",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P9@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350036631121",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_MATTHIAS_SON",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_PETER_SON",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_ANNA_DAUGHTER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_NN_DAUGHTER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_HEINRICH_MUHLMANN",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEVIN_JOHANN_MEYER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I350170690212",
+      "take": [
+        "FAMC @F2010@",
+        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ],
+      "drop": [
+        "FAMC @F1919@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_PALMYRE"
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPH_ORSO"
+    },
+    {
+      "id": "I_LAA_H2045_REINE_POCHE"
+    },
+    {
+      "id": "I_LAA_H2045_JEAN_BOURGEOIS"
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPHINE_CANTRELLE"
     }
   ],
   "families": [
@@ -22410,7 +22613,8 @@
       "take": [
         "MARR",
         "CHIL @I_LAA_STACKELBERG_WOLMAR_1592@",
-        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+        "SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@",
+        "CHIL @I350170690212@"
       ],
       "drop": [
         "MARR"
@@ -22443,6 +22647,86 @@
     },
     {
       "id": "F_LAA_H25_FLORISCA"
+    },
+    {
+      "id": "F_LAA_HARTWICH_DUHREN",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_JOOR_TOIS",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_TOIS_WULFF",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_PETER_ZOGE",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F844",
+      "take": [
+        "WIFE @I_LAA_STAEL_ELISABET_HARTWICH@",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@",
+        "CHIL @I_LAA_STAEL_MATTHIAS_SON@",
+        "CHIL @I_LAA_STAEL_PETER_SON@",
+        "CHIL @I_LAA_STAEL_ANNA_DAUGHTER@",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@",
+        "CHIL @I_LAA_STAEL_NN_DAUGHTER@"
+      ],
+      "drop": [
+        "WIFE @I350036630360@",
+        "CHIL @I350036589277@",
+        "CHIL @I350036631124@",
+        "CHIL @I350036631123@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F845",
+      "take": [
+        "HUSB @I350036630358@",
+        "WIFE @I_LAA_STAEL_MARGARETHA_JOOR@",
+        "CHIL @I350036589277@",
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ],
+      "drop": [
+        "HUSB @I350170403132@",
+        "WIFE @I350036630360@"
+      ]
+    },
+    {
+      "id": "F_LAA_STAEL_MUHLMANN",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_STAEL_MEYER",
+      "take": [
+        "SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2045_ORSO_POCHE"
+    },
+    {
+      "id": "F_LAA_H2045_BOURGEOIS_CANTRELLE"
     }
   ],
   "retire": [
@@ -22688,7 +22972,12 @@
     "I352464668436",
     "I352464668437",
     "I352464668438",
-    "I352464668439"
+    "I352464668439",
+    "I350036631124",
+    "I350036631123",
+    "I350170403132",
+    "I350170690209",
+    "F1919"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -42302,6 +42591,181 @@
       "id": "I_LAA_DU9_LO",
       "sourceId": "S_LAA_H25_STJAMES_MARR",
       "url": "https://www.ahgp.org/la/LaMarriages/stjames3.html"
+    },
+    {
+      "id": "I350036630358",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I350036630360",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKELBERG_113_P5",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/4"
+    },
+    {
+      "id": "I_LAA_STAEL_ELISABET_HARTWICH",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_HARTWICH_BERNHARD_CLAUSSON",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_HARTWICH_MAGDALENA_DUHREN",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_STAEL_MARGARETHA_JOOR",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_JOHANN_JOOR",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MAGDALENA_TOIS",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_TOIS_CLAUS",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_TOIS_ANNA_WULFF",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I350170691193",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CHRISTOPHER_PETER",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_ARENDT_PETER",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MARGARETA_ZOGE",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CASPER_1616",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKEL_686_P2",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/1"
+    },
+    {
+      "id": "I350036589277",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+    },
+    {
+      "id": "I350036631122",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P9",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/8"
+    },
+    {
+      "id": "I350170693158",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P10",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/9"
+    },
+    {
+      "id": "I350170693158",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P9",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/8"
+    },
+    {
+      "id": "I350036631121",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_STAEL_MATTHIAS_SON",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_STAEL_PETER_SON",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+    },
+    {
+      "id": "I_LAA_STAEL_ANNA_DAUGHTER",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+    },
+    {
+      "id": "I_LAA_STAEL_NN_DAUGHTER",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+    },
+    {
+      "id": "I_LAA_HEINRICH_MUHLMANN",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+    },
+    {
+      "id": "I_LAA_LEVIN_JOHANN_MEYER",
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+    },
+    {
+      "id": "I350170690212",
+      "sourceId": "S_LAA_RIDDARHUSET_STACKELBERG_113_P5",
+      "url": "https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/4"
+    },
+    {
+      "id": "I_LAA_H2045_PALMYRE",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H2045_PALMYRE",
+      "sourceId": "S_LAA_H2045_TRAHAN_INDEX",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Individual_and_Spouse.pdf#page=3646"
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPH_ORSO",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H2045_REINE_POCHE",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H25_ANTOINETTE",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H2045_JEAN_BOURGEOIS",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPHINE_CANTRELLE",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+    },
+    {
+      "id": "I_LAA_H25_FLORISCA",
+      "sourceId": "S_LAA_H25_TRAHAN_POCHE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
     }
   ],
   "historicalAliasEvidence": [
@@ -42388,6 +42852,18 @@
       "to": "I350133339368",
       "year": 1490,
       "sourceId": "S_LAA_MOTTIN_GFAN_129143"
+    },
+    {
+      "from": "I350170403132",
+      "to": "I350036630358",
+      "year": 1649,
+      "sourceId": "S_LAA_RIDDARHUSET_STAEL_834_P7"
+    },
+    {
+      "from": "I350170690209",
+      "to": "I350170403129",
+      "year": 1586,
+      "sourceId": "S_LAA_RIDDARHUSET_STACKELBERG_113_P5"
     }
   ],
   "publicPhotoSubjects": [

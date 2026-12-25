@@ -33245,7 +33245,10 @@
       "add": [
         "1 BIRT\n2 DATE ABT 1515",
         "1 DEAT\n2 DATE BEF 1589",
-        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@",
+        "1 FAMS @F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@",
+        "1 FAMS @F_LAA_STACKELBERG_PETER_ZOGE@"
       ]
     },
     {
@@ -33328,6 +33331,7 @@
       "kind": "INDI",
       "before": "ae981c0a906bde2a31be2a8c19d81d5ba6c064b0eebf285fcf17b0682691ab6c",
       "drop": [
+        "1 FAMS @F1919@",
         "1 BIRT",
         "1 DEAT"
       ],
@@ -33367,11 +33371,14 @@
       "kind": "INDI",
       "before": "4356cf094bc4b523829198d61bb0d1e4f0e0b393f3361d8f68ab08e8414b2530",
       "drop": [
+        "1 FAMS @F844@",
+        "1 FAMS @F845@",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE AFT 27 AUG 1649",
-        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@"
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
       ]
     },
     {
@@ -33398,7 +33405,10 @@
         "1 SEX F",
         "1 SOUR @S_LAA_H25_STJAMES_MARR@",
         "1 FAMS @F_LAA_H25_ANTOINETTE@",
-        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMC @F_LAA_H2045_ORSO_POCHE@",
+        "1 BIRT\n2 DATE 1828\n2 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 DEAT\n2 DATE 1855\n2 PLAC Convent, Louisiana\n2 SOUR @S_LAA_H25_TRAHAN_POCHE@"
       ]
     },
     {
@@ -33412,7 +33422,379 @@
         "1 SOUR @S_LAA_H25_STJAMES_MARR@",
         "1 FAMS @F_LAA_H25_FLORISCA@",
         "1 BIRT\n2 DATE 23 OCT 1840\n2 SOUR @S_LAA_H25_TRAHAN_POCHE@",
-        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMC @F_LAA_H2045_BOURGEOIS_CANTRELLE@"
+      ]
+    },
+    {
+      "id": "I350036630358",
+      "kind": "INDI",
+      "before": "0f6f200cca382bdeb1e08d27ca62b31712c41c5eeb4c8287a455dbbc538f3207",
+      "drop": [
+        "1 NAME Mathias /Stael von Holstein/",
+        "1 NAME Mattias Hildebrandsson /Stael vonHolstein/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Matthias /Stahl (Staël von Holstein)/",
+        "1 DEAT\n2 DATE 25 JUL 1649\n2 PLAC Pernau, Livland",
+        "1 FAMS @F845@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_ELISABET_HARTWICH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabet /Hartwich/",
+        "1 SEX F",
+        "1 FAMS @F844@",
+        "1 FAMC @F_LAA_HARTWICH_DUHREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARTWICH_BERNHARD_CLAUSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernhard Clausson /Hartwich/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_HARTWICH_DUHREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_HARTWICH_MAGDALENA_DUHREN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /von Dühren/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_HARTWICH_DUHREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_MARGARETHA_JOOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margaretha /von Stackelberg/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_STACKELBERG_JOOR_TOIS@",
+        "1 FAMS @F845@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_JOHANN_JOOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann /von Stackelberg/ of Jöör",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1631",
+        "1 FAMC @F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN@",
+        "1 FAMS @F_LAA_STACKELBERG_JOOR_TOIS@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MAGDALENA_TOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena Clausdotter /Töwis (Tois)/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_TOIS_WULFF@",
+        "1 FAMS @F_LAA_STACKELBERG_JOOR_TOIS@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_TOIS_CLAUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claus /Töwis/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_TOIS_WULFF@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_TOIS_ANNA_WULFF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Wulff/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_TOIS_WULFF@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CHRISTOPHER_PETER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christopher /Stackelberg/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_ARENDT_PETER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arendt /Stackelberg/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MARGARETA_ZOGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta /von Zöge/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_STACKELBERG_PETER_ZOGE@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_CASPER_1616",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Casper /Stackelberg/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 28 APR 1616\n2 PLAC Piddul, Ösel",
+        "1 FAMC @F_LAA_STACKELBERG_PETER_ZOGE@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P2@"
+      ]
+    },
+    {
+      "id": "I350036589277",
+      "kind": "INDI",
+      "before": "66e32d193e2eed0b3f309870990b3adbe7122c6179118ecb04b5bc59c3f9376c",
+      "drop": [
+        "1 FAMC @F844@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F845@",
+        "1 BIRT\n2 DATE 1636\n2 PLAC Livland",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I350036631122",
+      "kind": "INDI",
+      "before": "1c40e4fdeed0afd44a2b6ab1769e654309c1d5ee3f9cd93828c99ed168a957e8",
+      "drop": [
+        "1 NAME Wilhelm /Stael von Holstein/",
+        "1 NAME Jacob /Vrijheer Stael van Holstein Heer van Hannijöggi/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Wilhelm /Stahl (Staël von Holstein)/",
+        "1 DEAT\n2 DATE 14 OCT 1673\n2 PLAC Wismar",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P9@"
+      ]
+    },
+    {
+      "id": "I350170693158",
+      "kind": "INDI",
+      "before": "db5943974cfd9a77498bbfe9e16d58c3880274f30252847c00e57d2a8fd274b0",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 28 MAY 1628\n2 PLAC Pernau, Livland",
+        "1 DEAT\n2 DATE 1 OCT 1679",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P10@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P9@"
+      ]
+    },
+    {
+      "id": "I350036631121",
+      "kind": "INDI",
+      "before": "c08333ee1aeaea0027c74220678c78a7043b9108faa9dbef71aa0005e6094dfa",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE JUL 1656\n2 PLAC Warsaw",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_MATTHIAS_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matthias /Stahl/",
+        "1 SEX M",
+        "1 FAMC @F844@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_PETER_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Peter /Stahl/",
+        "1 SEX M",
+        "1 FAMC @F844@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_ANNA_DAUGHTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Stahl/",
+        "1 SEX F",
+        "1 FAMC @F844@",
+        "1 FAMS @F_LAA_STAEL_MUHLMANN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_STAEL_NN_DAUGHTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME NN /Stahl/",
+        "1 SEX F",
+        "1 FAMC @F844@",
+        "1 FAMS @F_LAA_STAEL_MEYER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_HEINRICH_MUHLMANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heinrich /Mühlmann/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_STAEL_MUHLMANN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_LEVIN_JOHANN_MEYER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Levin Johann /Meyer/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_STAEL_MEYER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "I350170690212",
+      "kind": "INDI",
+      "before": "f7d15ef469d366b38a0b343038718860233e36ea98212212f354bb72d3d1ef37",
+      "drop": [
+        "1 FAMC @F1919@"
+      ],
+      "add": [
+        "1 FAMC @F2010@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_PALMYRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Palmyre /Poche/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMC @F_LAA_H25_ANTOINETTE@",
+        "1 SOUR @S_LAA_H2045_TRAHAN_INDEX@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPH_ORSO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Orso/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMS @F_LAA_H2045_ORSO_POCHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_REINE_POCHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reine Irene /Poche/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMS @F_LAA_H2045_ORSO_POCHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_JEAN_BOURGEOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste Justinien /Bourgeois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMS @F_LAA_H2045_BOURGEOIS_CANTRELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2045_JOSEPHINE_CANTRELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephine /Cantrelle/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMS @F_LAA_H2045_BOURGEOIS_CANTRELLE@"
       ]
     },
     {
@@ -44068,7 +44450,8 @@
       "add": [
         "1 MARR\n2 DATE BEF 1586",
         "1 CHIL @I_LAA_STACKELBERG_WOLMAR_1592@",
-        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@",
+        "1 CHIL @I350170690212@"
       ]
     },
     {
@@ -44115,7 +44498,8 @@
         "1 WIFE @I_LAA_H25_ANTOINETTE@",
         "1 SOUR @S_LAA_H25_STJAMES_MARR@",
         "1 MARR\n2 DATE 2 SEP 1850\n2 PLAC St. James Parish, Louisiana\n2 SOUR @S_LAA_H25_STJAMES_MARR@",
-        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 CHIL @I_LAA_H2045_PALMYRE@"
       ]
     },
     {
@@ -44128,6 +44512,149 @@
         "1 WIFE @I_LAA_H25_FLORISCA@",
         "1 SOUR @S_LAA_H25_STJAMES_MARR@",
         "1 MARR\n2 DATE NOV 1866\n2 PLAC St. James Parish, Louisiana\n2 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_HARTWICH_DUHREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HARTWICH_BERNHARD_CLAUSSON@",
+        "1 WIFE @I_LAA_HARTWICH_MAGDALENA_DUHREN@",
+        "1 CHIL @I_LAA_STAEL_ELISABET_HARTWICH@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_JOOR_TOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACKELBERG_JOHANN_JOOR@",
+        "1 WIFE @I_LAA_STACKELBERG_MAGDALENA_TOIS@",
+        "1 CHIL @I_LAA_STAEL_MARGARETHA_JOOR@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_TOIS_WULFF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_TOIS_CLAUS@",
+        "1 WIFE @I_LAA_TOIS_ANNA_WULFF@",
+        "1 CHIL @I_LAA_STACKELBERG_MAGDALENA_TOIS@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350170691193@",
+        "1 CHIL @I_LAA_STACKELBERG_JOHANN_JOOR@",
+        "1 CHIL @I_LAA_STACKELBERG_CHRISTOPHER_PETER@",
+        "1 CHIL @I_LAA_STACKELBERG_ARENDT_PETER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_PETER_ZOGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350170691193@",
+        "1 WIFE @I_LAA_STACKELBERG_MARGARETA_ZOGE@",
+        "1 CHIL @I_LAA_STACKELBERG_CASPER_1616@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKEL_686_P1@"
+      ]
+    },
+    {
+      "id": "F844",
+      "kind": "FAM",
+      "before": "e2a51906751be15024650e2439777fb8741e03a4d17e23071656afd31b1eeb78",
+      "drop": [
+        "1 WIFE @I350036630360@",
+        "1 CHIL @I350036589277@",
+        "1 CHIL @I350036631124@",
+        "1 CHIL @I350036631123@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 WIFE @I_LAA_STAEL_ELISABET_HARTWICH@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P7@",
+        "1 CHIL @I_LAA_STAEL_MATTHIAS_SON@",
+        "1 CHIL @I_LAA_STAEL_PETER_SON@",
+        "1 CHIL @I_LAA_STAEL_ANNA_DAUGHTER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@",
+        "1 CHIL @I_LAA_STAEL_NN_DAUGHTER@"
+      ]
+    },
+    {
+      "id": "F845",
+      "kind": "FAM",
+      "before": "3d755e8027fc03d79f4f9521064ca1287ef22c5187438b09f3e0745e44b5b988",
+      "drop": [
+        "1 HUSB @I350170403132@",
+        "1 WIFE @I350036630360@"
+      ],
+      "add": [
+        "1 HUSB @I350036630358@",
+        "1 WIFE @I_LAA_STAEL_MARGARETHA_JOOR@",
+        "1 CHIL @I350036589277@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_STAEL_MUHLMANN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_HEINRICH_MUHLMANN@",
+        "1 WIFE @I_LAA_STAEL_ANNA_DAUGHTER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_STAEL_MEYER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_LEVIN_JOHANN_MEYER@",
+        "1 WIFE @I_LAA_STAEL_NN_DAUGHTER@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STAEL_834_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2045_ORSO_POCHE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2045_JOSEPH_ORSO@",
+        "1 WIFE @I_LAA_H2045_REINE_POCHE@",
+        "1 CHIL @I_LAA_H25_ANTOINETTE@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2045_BOURGEOIS_CANTRELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2045_JEAN_BOURGEOIS@",
+        "1 WIFE @I_LAA_H2045_JOSEPHINE_CANTRELLE@",
+        "1 CHIL @I_LAA_H25_FLORISCA@",
         "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
       ]
     },
@@ -58692,6 +59219,16 @@
       ]
     },
     {
+      "id": "S_LAA_RIDDARHUSET_STACKEL_686_P1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Stackelberg 686, 2026, p1, Peter younger and Johann of Jöör, Magdalena Töwis",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/0"
+      ]
+    },
+    {
       "id": "S_LAA_RIDDARHUSET_STACKELBERG_113_P6",
       "kind": "SOUR",
       "before": null,
@@ -58699,6 +59236,66 @@
       "add": [
         "1 TITL Riddarhuset Stackelberg 113, 2026, p6 families -1:1 and 1:1",
         "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/5"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STAEL_834_P7",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Staël von Holstein 834, 2026, p7, Matthias two marriages and first-wife children",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/6"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STACKEL_686_P2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Stackelberg 686, 2026, p2, Casper and his family",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191762/60014/medium-res/1"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STAEL_834_P8",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Staël 834, 2026, p8, first-wife daughters and second-wife son Johann",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/7"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STAEL_834_P9",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Staël 834, 2026, p9, Wilhelm and Jacob distinct brothers",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/8"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STAEL_834_P10",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Staël 834, 2026, p10, Jacob death 1 October 1679",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191768/60020/medium-res/9"
+      ]
+    },
+    {
+      "id": "S_LAA_H2045_TRAHAN_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette, Trahan collection 544 individual and spouse index p.3646; Palmyre Poche is female.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Individual_and_Spouse.pdf#page=3646"
       ]
     },
     {
@@ -60885,6 +61482,46 @@
       "retire": true
     },
     {
+      "id": "I350036631124",
+      "kind": "INDI",
+      "before": "3759d92963faf1a6b8f7a7e3e31892266bd33dd3f0a087f07f9d058f395cea44",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350036631123",
+      "kind": "INDI",
+      "before": "2f8c7c95db89af5e4fcd8e64e9f9ddf8acdbce2ad7265235529fbd7dd27eefc8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350170403132",
+      "kind": "INDI",
+      "before": "f4f96ccf4492cdd43e2b12ff5c8b597f4ccf3f92b8033d4c690170a47c1c090e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350170690209",
+      "kind": "INDI",
+      "before": "3f13e5bbd266359e30a61cf5e8473eae2c6d8113925e8cb7d2a9eb2bbc04b979",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1919",
+      "kind": "FAM",
+      "before": "af1e7d5b695f0747401777be4f0093a6f9afa6fe3b19446b7155d29f2ccbc66a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -61213,6 +61850,14 @@
     [
       "I352464668439",
       "I352466234334"
+    ],
+    [
+      "I350170403132",
+      "I350036630358"
+    ],
+    [
+      "I350170690209",
+      "I350170403129"
     ]
   ],
   "aliasHistoricalYears": [
@@ -61285,6 +61930,16 @@
       "I350133442169",
       "I350133339368",
       1490
+    ],
+    [
+      "I350170403132",
+      "I350036630358",
+      1649
+    ],
+    [
+      "I350170690209",
+      "I350170403129",
+      1586
     ]
   ]
 }

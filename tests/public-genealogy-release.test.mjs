@@ -180,7 +180,20 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490],['I350170403132','I350036630358',1649],['I350170690209','I350170403129',1586]]);
+// Riddarhuset 834 explicitly identifies the two mothers; preserve direct blood path.
+assert.equal(after.families.get('F844').wife,'I_LAA_STAEL_ELISABET_HARTWICH');
+assert.equal(after.families.get('F845').husb,'I350036630358');
+assert.equal(after.families.get('F845').wife,'I_LAA_STAEL_MARGARETHA_JOOR');
+assert.deepEqual(after.families.get('F845').children,['I350036589277']);
+assert(!after.families.get('F844').children.includes('I350036589277'));
+assert(after.families.get('F_LAA_STACKELBERG_JOOR_TOIS').children.includes('I_LAA_STAEL_MARGARETHA_JOOR'));
+assert(after.families.get('F_LAA_STACKELBERG_PETER_YOUNGER_CHILDREN').children.includes('I_LAA_STACKELBERG_JOHANN_JOOR'));
+assert(!after.individuals.get('I350036630360').fams.includes('F844'));
+assert(!after.individuals.get('I350036630360').fams.includes('F845'));
+assert(!after.families.has('F1919'));
+for(const id of ['I350036631124','I350036631123','I350170403132','I350170690209'])assert(!after.individuals.has(id));
+
 // Duplicate Mottin couples must not add a fictional generation or misassign Jeanne.
 for (const id of ['I350133442165','I350133442167','I350133442169']) assert(!after.individuals.has(id));
 for (const id of ['F1829','F206']) assert(!after.families.has(id));

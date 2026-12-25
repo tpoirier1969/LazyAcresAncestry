@@ -12962,11 +12962,16 @@
       "kind": "INDI",
       "before": "3e54e358ccc1680b4295c399022b40b5241dc28ae009db290152978f4e36bf9c",
       "drop": [
-        "1 BIRT"
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1671\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R1@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_R1@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_R1@",
+        "1 FAMS @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_READER@"
       ]
     },
     {
@@ -28172,9 +28177,14 @@
       "id": "I350039396146",
       "kind": "INDI",
       "before": "8532b1d12b0d3bb1cf398932b5a632d576232e0db5d27d7005c7aa3e9afeccde",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_HLAWITSCHKA_PRUM_721@"
+        "1 SOUR @S_LAA_HLAWITSCHKA_PRUM_721@",
+        "1 DEAT\n2 DATE BET 23 JUN 721 AND 13 AUG 762",
+        "1 SOUR @S_LAA_HLAWITSCHKA_HERIBERT_LAON@",
+        "1 SOUR @S_LAA_MEDLANDS_CAROLINGIANS_LAON@"
       ]
     },
     {
@@ -28234,7 +28244,11 @@
         "1 SOUR @S_LAA_BT2_C86@",
         "1 SOUR @S_LAA_BT2_C71@",
         "1 SOUR @S_LAA_BT2_BABIN@",
-        "1 FAMC @F_LAA_BT2_BABIN_MERCIER@"
+        "1 FAMC @F_LAA_BT2_BABIN_MERCIER@",
+        "1 FAMS @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_READER@"
       ]
     },
     {
@@ -28900,7 +28914,9 @@
         "1 BIRT\n2 DATE 10 APR 1921\n2 SOUR @S_LAA_MESSING_HESSLING_OB@",
         "1 DEAT\n2 DATE 15 DEC 2009\n2 SOUR @S_LAA_MESSING_HESSLING_OB@",
         "1 SOUR @S_LAA_MESSING_HESSLING_OB@",
-        "1 FAMC @F_LAA_MESSING_HESSLING_WILLIAM_MARY@"
+        "1 FAMC @F_LAA_MESSING_HESSLING_WILLIAM_MARY@",
+        "1 FAMS @F_LAA_CLEMENT_MESSING_CLEMENT_DONNA@",
+        "1 SOUR @S_LAA_CLEMENT_MESSING_C@"
       ]
     },
     {
@@ -29130,6 +29146,1085 @@
         "1 SOUR @S_LAA_MESSING_HESSLING_CHA@",
         "1 SOUR @S_LAA_MESSING_HESSLING_GLA@",
         "1 FAMC @F_LAA_MESSING_HESSLING_GLADYS_JEROME@"
+      ]
+    },
+    {
+      "id": "I350039331801",
+      "kind": "INDI",
+      "before": "b746752b6edc89ec5984cefe96c140ea1d25558cb447921b1c847dac39783ce2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MEDLANDS_CAROLINGIANS_LAON@",
+        "1 SOUR @S_LAA_HLAWITSCHKA_PRUM_721@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_MARIE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1688",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_MARIE_BAUDART@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_MARG1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1690",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_MARG_DUPUIS@",
+        "1 SOUR @S_LAA_BR3_DUPUIS@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1692\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1694\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1698\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 26 MAY 1748",
+        "1 BURI\n2 DATE 26 MAY 1748",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1700\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1702\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 1752",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 FEB 1708\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 5 JAN 1733",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@",
+        "1 FAMS @F_LAA_BR3_CHARLES@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_MARIE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 FEB 1708\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JUN 1710\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_ISABELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JUN 1711\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_CHARLES_RICHARD@",
+        "1 SOUR @S_LAA_BR3_READER@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_RENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle Élisabeth /Gautreau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMS @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 NOV 1717\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 MAR 1719\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph ou René /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 SEP 1720\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Babin/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 10 JAN 1724\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustache /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAY 1727\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 4 JUL 1747",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 DEC 1730\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Félix /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1732\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_RENE_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAY 1735\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Bourg/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1696",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMS @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 DEC 1717\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 20 SEP 1743",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE MAR 1719\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 OCT 1720\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 20 JUL 1801",
+        "1 BURI\n2 DATE 22 JUL 1801",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 JUN 1729\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambroise /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JUN 1731\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 4 FEB 1797",
+        "1 BURI\n2 DATE 6 FEB 1797",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1734 AND 1735\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 DEC 1741\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_PIERRE_8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne-Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 APR 1746\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 13 JAN 1748",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1702",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMS @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 JAN 1720\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 2 JUL 1789",
+        "1 BURI\n2 DATE 4 JUL 1789",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 APR 1722\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JAN 1724\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amant /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JAN 1726\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alain /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 MAY 1728\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAR 1730\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephte /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1732\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 9 JUN 1742",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 AUG 1734\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 MAY 1736\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurent /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 APR 1739\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CLAUDE_10",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Charles /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 FEB 1742\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_CLAUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Thériault/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AUG 1756",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMS @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babin/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 4 MAR 1723\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 APR 1726\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1728\n2 PLAC Grand-Pré, Acadia",
+        "1 DEAT\n2 DATE 25 JAN 1747",
+        "1 BURI\n2 DATE 25 JAN 1747",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUL 1730\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 JAN 1732\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne Françoise /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 SEP 1733\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 OCT 1735\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 FEB 1739\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUN 1743\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 2 SEP 1743",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JEAN_9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 OCT 1745\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMC @F_LAA_BR3_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Landry/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMS @F_LAA_BR3_JOSEPH@",
+        "1 FAMC @F_LAA_ANTOINE_LANDRY_MARIE_THIBODEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Madeleine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1724\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 MAR 1726\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JUN 1728\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 MAY 1730\n2 PLAC Grand-Pré, Acadia",
+        "1 BURI\n2 DATE 1 JUN 1730",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zacharie /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 APR 1731\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josephe /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 NOV 1733\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 APR 1736\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 FEB 1740\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anselme /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 OCT 1744\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_JOSEPH_9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 JUL 1747\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 FAMC @F_LAA_BR3_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_W_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Melanson/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 FAMS @F_LAA_BR3_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_CHARLES_0",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Bruno /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 OCT 1730\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 FAMC @F_LAA_BR3_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_H_ANTOINE_DUPUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Dupuis/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_BR3_DUPUIS@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 FAMS @F_LAA_BR3_MARG_DUPUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_BR3_H_FRANCOIS_BAUDART",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Baudart/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 FAMS @F_LAA_BR3_MARIE_BAUDART@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLEMENT_MESSING_DONNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Donna Belle /Horton/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 DEC 1925\n2 SOUR @S_LAA_CLEMENT_MESSING_D@",
+        "1 DEAT\n2 DATE 11 FEB 2018\n2 SOUR @S_LAA_CLEMENT_MESSING_D@",
+        "1 SOUR @S_LAA_CLEMENT_MESSING_D@",
+        "1 FAMS @F_LAA_CLEMENT_MESSING_CLEMENT_DONNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLEMENT_MESSING_KEVIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kevin Michael /Messing/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 DEC 1960\n2 SOUR @S_LAA_CLEMENT_MESSING_K@",
+        "1 DEAT\n2 DATE 18 DEC 2022\n2 SOUR @S_LAA_CLEMENT_MESSING_K@",
+        "1 SOUR @S_LAA_CLEMENT_MESSING_K@",
+        "1 FAMC @F_LAA_CLEMENT_MESSING_CLEMENT_DONNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_CLEMENT_MESSING_RONALD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ronald /Messing/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 29 MAR 2007\n2 SOUR @S_LAA_CLEMENT_MESSING_T@",
+        "1 SOUR @S_LAA_CLEMENT_MESSING_T@",
+        "1 FAMC @F_LAA_CLEMENT_MESSING_CLEMENT_DONNA@"
       ]
     },
     {
@@ -33091,7 +34186,8 @@
         "1 WIFE @I_LAA_MARIE_THIBODEAU_LANDRY_1661@",
         "1 CHIL @I350134544341@",
         "1 SOUR @S_LAA_LANDRY_F21_A93@",
-        "1 SOUR @S_LAA_LANDRY_F21_W17@"
+        "1 SOUR @S_LAA_LANDRY_F21_W17@",
+        "1 CHIL @I_LAA_BR3_W_JOSEPH@"
       ]
     },
     {
@@ -38418,6 +39514,215 @@
         "1 MARR\n2 DATE 27 DEC 1947\n2 SOUR @S_LAA_MESSING_HESSLING_GLA@",
         "1 SOUR @S_LAA_MESSING_HESSLING_GLA@",
         "1 SOUR @S_LAA_MESSING_HESSLING_CHA@"
+      ]
+    },
+    {
+      "id": "F1656",
+      "kind": "FAM",
+      "before": "ff98d9430853f9707fc37bf8eae461864f447667d99621e93817c66a505f98dc",
+      "drop": [
+        "1 WIFE @I350039396147@",
+        "1 CHIL @I350039833188@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_HLAWITSCHKA_HERIBERT_LAON@",
+        "1 SOUR @S_LAA_MEDLANDS_CAROLINGIANS_LAON@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_CHARLES_RICHARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BT2_B_CHARLES@",
+        "1 WIFE @I40538616687@",
+        "1 CHIL @I_LAA_BR3_MARIE1@",
+        "1 CHIL @I_LAA_BR3_MARG1@",
+        "1 CHIL @I_LAA_BR3_RENE@",
+        "1 CHIL @I_LAA_BR3_PIERRE@",
+        "1 CHIL @I_LAA_BR3_CLAUDE@",
+        "1 CHIL @I_LAA_BR3_JEAN@",
+        "1 CHIL @I_LAA_BR3_JOSEPH@",
+        "1 CHIL @I_LAA_BR3_CHARLES@",
+        "1 CHIL @I_LAA_BR3_MARIE2@",
+        "1 CHIL @I_LAA_BR3_MADELEINE@",
+        "1 CHIL @I_LAA_BR3_ISABELLE@",
+        "1 MARR\n2 DATE BEF 1686",
+        "1 SOUR @S_LAA_BR3_MAIN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_READER@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_RENE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_RENE@",
+        "1 WIFE @I_LAA_BR3_W_RENE@",
+        "1 CHIL @I_LAA_BR3_RENE_0@",
+        "1 CHIL @I_LAA_BR3_RENE_1@",
+        "1 CHIL @I_LAA_BR3_RENE_2@",
+        "1 CHIL @I_LAA_BR3_RENE_3@",
+        "1 CHIL @I_LAA_BR3_RENE_4@",
+        "1 CHIL @I_LAA_BR3_RENE_5@",
+        "1 CHIL @I_LAA_BR3_RENE_6@",
+        "1 CHIL @I_LAA_BR3_RENE_7@",
+        "1 MARR\n2 DATE 26 NOV 1714\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_RENE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_PIERRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_PIERRE@",
+        "1 WIFE @I_LAA_BR3_W_PIERRE@",
+        "1 CHIL @I_LAA_BR3_PIERRE_0@",
+        "1 CHIL @I_LAA_BR3_PIERRE_1@",
+        "1 CHIL @I_LAA_BR3_PIERRE_2@",
+        "1 CHIL @I_LAA_BR3_PIERRE_3@",
+        "1 CHIL @I_LAA_BR3_PIERRE_4@",
+        "1 CHIL @I_LAA_BR3_PIERRE_5@",
+        "1 CHIL @I_LAA_BR3_PIERRE_6@",
+        "1 CHIL @I_LAA_BR3_PIERRE_7@",
+        "1 CHIL @I_LAA_BR3_PIERRE_8@",
+        "1 MARR\n2 DATE ABT 1716\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_PIERRE@",
+        "1 SOUR @S_LAA_BR3_DGAA@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_CLAUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_CLAUDE@",
+        "1 WIFE @I_LAA_BR3_W_CLAUDE@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_0@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_1@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_2@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_3@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_4@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_5@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_6@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_7@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_8@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_9@",
+        "1 CHIL @I_LAA_BR3_CLAUDE_10@",
+        "1 MARR\n2 DATE 14 NOV 1718\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_CLAUDE@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_JEAN@",
+        "1 WIFE @I_LAA_BR3_W_JEAN@",
+        "1 CHIL @I_LAA_BR3_JEAN_0@",
+        "1 CHIL @I_LAA_BR3_JEAN_1@",
+        "1 CHIL @I_LAA_BR3_JEAN_2@",
+        "1 CHIL @I_LAA_BR3_JEAN_3@",
+        "1 CHIL @I_LAA_BR3_JEAN_4@",
+        "1 CHIL @I_LAA_BR3_JEAN_5@",
+        "1 CHIL @I_LAA_BR3_JEAN_6@",
+        "1 CHIL @I_LAA_BR3_JEAN_7@",
+        "1 CHIL @I_LAA_BR3_JEAN_8@",
+        "1 CHIL @I_LAA_BR3_JEAN_9@",
+        "1 MARR\n2 DATE 14 OCT 1721\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_JEAN@",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_JOSEPH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_JOSEPH@",
+        "1 WIFE @I_LAA_BR3_W_JOSEPH@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_0@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_1@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_2@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_3@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_4@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_5@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_6@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_7@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_8@",
+        "1 CHIL @I_LAA_BR3_JOSEPH_9@",
+        "1 MARR\n2 DATE ABT 1723",
+        "1 SOUR @S_LAA_BR3_JOSEPH@",
+        "1 SOUR @S_LAA_BR3_DGAA@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_CHARLES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_CHARLES@",
+        "1 WIFE @I_LAA_BR3_W_CHARLES@",
+        "1 CHIL @I_LAA_BR3_CHARLES_0@",
+        "1 MARR\n2 DATE 10 JUL 1729\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_DGAA@",
+        "1 SOUR @S_LAA_BR3_RGP@",
+        "1 SOUR @S_LAA_BR3_MAIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_MARG_DUPUIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_H_ANTOINE_DUPUIS@",
+        "1 WIFE @I_LAA_BR3_MARG1@",
+        "1 MARR\n2 DATE 4 JUL 1712\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_BR3_DUPUIS@",
+        "1 SOUR @S_LAA_BR3_RGP@"
+      ]
+    },
+    {
+      "id": "F_LAA_BR3_MARIE_BAUDART",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_H_FRANCOIS_BAUDART@",
+        "1 WIFE @I_LAA_BR3_MARIE1@",
+        "1 MARR\n2 DATE ABT 1708\n2 PLAC Pisiguit, Acadia",
+        "1 SOUR @S_LAA_BR3_MAIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_CLEMENT_MESSING_CLEMENT_DONNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MESSING_HESSLING_CLEMENT@",
+        "1 WIFE @I_LAA_CLEMENT_MESSING_DONNA@",
+        "1 CHIL @I_LAA_CLEMENT_MESSING_KEVIN@",
+        "1 CHIL @I_LAA_CLEMENT_MESSING_RONALD@",
+        "1 MARR\n2 DATE 24 JUN 1944\n2 SOUR @S_LAA_CLEMENT_MESSING_D@",
+        "1 SOUR @S_LAA_CLEMENT_MESSING_D@"
       ]
     },
     {
@@ -45884,6 +47189,36 @@
       ]
     },
     {
+      "id": "S_LAA_BR3_MAIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 85441, Charles Babin and Madeleine Richard, census, DGFA White and parish register citations; originals not inspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=85441"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_DGAA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionnaire généalogique de l’ancienne Acadie, Babin, BRD parish register and census citations, original images not inspected",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-b1.php"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_READER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader cites DGFA White pp58,1374, 1671 census; Madeleine Richard, twin of Anne",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=2&p=madeleine"
+      ]
+    },
+    {
       "id": "S_LAA_RICHARD_BLANC_OL",
       "kind": "SOUR",
       "before": null,
@@ -51938,6 +53273,26 @@
       ]
     },
     {
+      "id": "S_LAA_HLAWITSCHKA_HERIBERT_LAON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Eduard Hlawitschka, Die Vorfahren Karls des Großen, in Karl der Große I, p. 79 (transcription); Beyer I no. 8 and Wampach Echternach I/2 no. 33",
+        "1 WWW https://www.manfred-hiebl.de/mittelalter-genealogie/_voelkerwanderung/h/heribert_graf_von_laon/heribert_graf_von_laon_721.html"
+      ]
+    },
+    {
+      "id": "S_LAA_MEDLANDS_CAROLINGIANS_LAON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Carolingians: Annales Laurissenses, 762 inheritance charter and Bertrada’s parentage",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/CAROLINGIANS.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BT2_ELISABETH",
       "kind": "SOUR",
       "before": null,
@@ -52008,6 +53363,16 @@
       ]
     },
     {
+      "id": "S_LAA_CLEMENT_MESSING_C",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune, Clement Joseph Messing obituary, 16 December 2009",
+        "1 WWW https://www.michigansthumb.com/news/article/Obituaries-for-Wednesday-December-16-2009-7302156.php"
+      ]
+    },
+    {
       "id": "S_LAA_MESSING_HESSLING_GLA",
       "kind": "SOUR",
       "before": null,
@@ -52025,6 +53390,108 @@
       "add": [
         "1 TITL Charlene M. Priemer Hessling obituary, 4 July 2013, names parents Gladys Messing and Jerome Priemer.",
         "1 WWW https://thumbnet.net/obits/results.php?page=10&year=2013"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_DUPUIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 84709, Antoine Dupuis and Marguerite Babin, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84709"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_RGP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Roger Hétu, Grand-Pré St-Charles-des-Mines marriage repertoire, RGP-1,11 and 39; RGP-2,226,237,253,257; original images not inspected",
+        "1 WWW https://www.amis-de-grand-pre.ca/projets/genealogie/gpbms/RGPmarriages.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_RENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 84136, René Babin and Isabelle Gautreau, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84136"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 46452, Pierre Babin and Madeleine Bourg, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=46452"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_CLAUDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 84129, Claude Babin and Marguerite Dupuis, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84129"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 84131, Jean Babin and Marguerite Thériault, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84131"
+      ]
+    },
+    {
+      "id": "S_LAA_BR3_JOSEPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 85924, Joseph Babin and Angélique Landry, register-cited compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=85924"
+      ]
+    },
+    {
+      "id": "S_LAA_CLEMENT_MESSING_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Zinger-Smigielski Funeral Home, Donna Belle Horton Messing obituary, 11 February 2018",
+        "1 WWW https://www.smigielskifuneralhomes.com/obituaries/4624032",
+        "1 _PHOTO @I_LAA_CLEMENT_MESSING_DONNA@"
+      ]
+    },
+    {
+      "id": "S_LAA_CLEMENT_MESSING_K",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sharp Funeral Homes, Kevin Michael Messing obituary, 18 December 2022",
+        "1 WWW https://www.sharpfuneralhomes.com/obituaries/kevin-messing",
+        "1 _PHOTO @I_LAA_CLEMENT_MESSING_KEVIN@"
+      ]
+    },
+    {
+      "id": "S_LAA_CLEMENT_MESSING_T",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Huron Daily Tribune, Thomas James Schumacher obituary, 2 April 2007, transcription",
+        "1 WWW https://migenweb.org/huron/research/N_Z_obits.htm"
       ]
     },
     {
@@ -53904,6 +55371,22 @@
       "id": "F2823",
       "kind": "FAM",
       "before": "b6e4c328613475469ce5afa4273b85723d94d4db739b772cf2ee04c7e9b83319",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350039396147",
+      "kind": "INDI",
+      "before": "367cf0a3a927a56bb47808d9d5e49988a80694bd2954d625284c882c2bbd9982",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350039833188",
+      "kind": "INDI",
+      "before": "a48a40720d4a9388b10cb8e448454e599313479b7a00d9c2b2ad0d0262dff60d",
       "drop": [],
       "add": [],
       "retire": true

@@ -32036,7 +32036,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1761\n2 SOUR @S_LAA_DU7_BONPAPA@",
         "1 SOUR @S_LAA_DU7_BONPAPA@",
-        "1 FAMC @F_LAA_DU6_MAR2@"
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
       ]
     },
     {
@@ -32049,7 +32051,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1763\n2 SOUR @S_LAA_DU7_BONPAPA@",
         "1 SOUR @S_LAA_DU7_BONPAPA@",
-        "1 FAMC @F_LAA_DU6_MAR2@"
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_CHARLES@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
       ]
     },
     {
@@ -32075,7 +32079,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1770\n2 SOUR @S_LAA_DU7_BONPAPA@",
         "1 SOUR @S_LAA_DU7_BONPAPA@",
-        "1 FAMC @F_LAA_DU6_MAR2@"
+        "1 FAMC @F_LAA_DU6_MAR2@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_SERVAN@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
       ]
     },
     {
@@ -33798,6 +33804,353 @@
       ]
     },
     {
+      "id": "I350058506040",
+      "kind": "INDI",
+      "before": "51fed1de910ab8cf01eaf65005a7a047c9ac6d14a87631fff9ec196cf7549128",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1604\n2 PLAC Château de Charnisay, France\n2 SOUR @S_LAA_DCB_MENOU_1604@",
+        "1 DEAT\n2 DATE 24 MAY 1650\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_DCB_MENOU_1604@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I352042283956",
+      "kind": "INDI",
+      "before": "052a731f2937721228a95e9973b62b7a7ef1012f11612bba3f6c122cc0a883b7",
+      "drop": [
+        "1 NAME Nicole /Unk./"
+      ],
+      "add": [
+        "1 NAME Nicole /de Jousserand/\n2 GIVN Nicole\n2 SURN de Jousserand",
+        "1 SOUR @S_LAA_DCB_MENOU_1604@"
+      ]
+    },
+    {
+      "id": "I_LAA_MENOU_JOSEPH_2145",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /de Menou d’Aulnay/",
+        "1 SEX M",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE ABT 1640\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_MENOU_CHARLES_2145",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /de Menou d’Aulnay/",
+        "1 SEX M",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE ABT 1642\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_MENOU_JEANNE_2145",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Menou d’Aulnay/",
+        "1 SEX F",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE ABT 1646\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_MENOU_ANNE_2145",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /de Menou d’Aulnay/",
+        "1 SEX F",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE ABT 1649\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_MENOU_RENEE_2145",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /de Menou d’Aulnay/",
+        "1 SEX F",
+        "1 FAMC @F895@",
+        "1 BIRT\n2 DATE BEF 1651\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose /Doiron/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE 1763\n2 PLAC Belle-Île-en-Mer, France\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Marie /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE 15 NOV 1786\n2 PLAC St. Gabriel, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin Mederique /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE 1791\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 DEAT\n2 DATE MAY 1815\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Celestin /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE BEF 22 JAN 1821\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rosalie /Templet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE BEF 6 JUN 1808\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Scholastique /Templet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE 20 APR 1794\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_JEAN_C6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valentin /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_JEAN@",
+        "1 BIRT\n2 DATE BEF 3 DEC 1825\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_CHARLES_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose /Livois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_CHARLES@",
+        "1 BIRT\n2 DATE 31 MAR 1764\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_CHARLES_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Marie /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_CHARLES@",
+        "1 BIRT\n2 PLAC St. Gabriel, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 DEAT\n2 DATE 13 NOV 1824\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_CHARLES_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Constance /Templet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_CHARLES@",
+        "1 BIRT\n2 DATE BEF 9 MAY 1814\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_CHARLES_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Noel Andre /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_CHARLES@",
+        "1 BIRT\n2 DATE 25 DEC 1787\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 DEAT\n2 DATE 13 MAR 1841\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_SERVAN_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Celeste Cecile /Aucoin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMS @F_LAA_H2145_TEMPLET_SERVAN@",
+        "1 BIRT\n2 DATE 1770\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_SERVAN_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eulalie /Templet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_SERVAN@",
+        "1 BIRT\n2 DATE 1809\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145_TEMPLET_SERVAN_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Narcisse /Templet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 FAMC @F_LAA_H2145_TEMPLET_SERVAN@",
+        "1 BIRT\n2 DATE BEF 1838\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@"
+      ]
+    },
+    {
+      "id": "I352464435563",
+      "kind": "INDI",
+      "before": "583a5ee0d789234ab802e4d38af3738193a99785db059ad012a6bb96ccd086c0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_MCMICHAEL_1942_BOMBARDIER@"
+      ]
+    },
+    {
+      "id": "I352464436344",
+      "kind": "INDI",
+      "before": "3bff137102bd0827e1310d2e850663c70f67fc5f5663a1f7ec5f0f1b38b6aace",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_SEMPLE_ANDREW_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_1938_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_THEORA_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_SEMPLE_ANDREW_RAHWAY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andrew /Semple/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAR 1896\n2 SOUR @S_LAA_SEMPLE_ANDREW_SSDI@",
+        "1 DEAT\n2 DATE DEC 1979\n2 SOUR @S_LAA_SEMPLE_ANDREW_SSDI@",
+        "1 FAMS @F_LAA_SEMPLE_ANDREW_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_1938_DAUGHTERS@",
+        "1 SOUR @S_LAA_ELIZABETH_DAILY_JOURNAL_MCMICHAEL_SEMPLE_1948@",
+        "1 SOUR @S_LAA_SEMPLE_ANDREW_1968@",
+        "1 SOUR @S_LAA_SEMPLE_ANDREW_SSDI@"
+      ]
+    },
+    {
+      "id": "I_LAA_SEMPLE_THEORA_1919",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theora L. /Semple/",
+        "1 NAME Theora L. /Pascucci/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 DEC 1919\n2 PLAC Rahway, New Jersey, USA\n2 SOUR @S_LAA_SEMPLE_THEORA_OBIT@",
+        "1 DEAT\n2 DATE 22 JAN 2013\n2 PLAC Shrewsbury, New Jersey, USA\n2 SOUR @S_LAA_SEMPLE_THEORA_OBIT@",
+        "1 FAMC @F_LAA_SEMPLE_ANDREW_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_1938_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_THEORA_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_SEMPLE_ISABEL_1915",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabel Kathryn /Semple/",
+        "1 NAME Isabel Kathryn /Shults/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 OCT 1915\n2 SOUR @S_LAA_SEMPLE_ISABEL_CEM@",
+        "1 DEAT\n2 DATE 2 DEC 2001\n2 SOUR @S_LAA_SEMPLE_ISABEL_CEM@",
+        "1 FAMC @F_LAA_SEMPLE_ANDREW_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_1938_DAUGHTERS@",
+        "1 SOUR @S_LAA_SEMPLE_THEORA_OBIT@",
+        "1 SOUR @S_LAA_SEMPLE_ISABEL_CEM@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -34387,12 +34740,20 @@
       "kind": "FAM",
       "before": "5968e885d8c7eb9e5a4d39701d12dde514c2929d82282ceb512d42fbaa6e2404",
       "drop": [
-        "1 CHIL @I350058506038@"
+        "1 CHIL @I350058506038@",
+        "1 MARR"
       ],
       "add": [
         "1 CHIL @I_LAA_MARIE_DE_MENOU_1639@",
         "1 CHIL @I_LAA_PAUL_DE_MENOU_1650@",
-        "1 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@"
+        "1 SOUR @S_LAA_MASSIGNON_MENOU_BAPT_1639@",
+        "1 CHIL @I_LAA_MENOU_JOSEPH_2145@",
+        "1 CHIL @I_LAA_MENOU_CHARLES_2145@",
+        "1 CHIL @I_LAA_MENOU_JEANNE_2145@",
+        "1 CHIL @I_LAA_MENOU_ANNE_2145@",
+        "1 CHIL @I_LAA_MENOU_RENEE_2145@",
+        "1 MARR\n2 DATE ABT 1638\n2 PLAC Port-Royal, Acadie\n2 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@",
+        "1 SOUR @S_LAA_CAMPBELL_MENOU_CHILDREN_1995@"
       ]
     },
     {
@@ -44656,6 +45017,68 @@
         "1 WIFE @I_LAA_H2045_JOSEPHINE_CANTRELLE@",
         "1 CHIL @I_LAA_H25_FLORISCA@",
         "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145_TEMPLET_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_JEAN@",
+        "1 WIFE @I_LAA_H2145_TEMPLET_JEAN_W@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 MARR\n2 DATE 10 OCT 1785\n2 PLAC St. Gabriel, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C1@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C2@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C3@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C4@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C5@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_JEAN_C6@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145_TEMPLET_CHARLES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_CHARLES@",
+        "1 WIFE @I_LAA_H2145_TEMPLET_CHARLES_W@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 MARR\n2 DATE 27 FEB 1786\n2 PLAC Ascension Parish, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_CHARLES_C1@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_CHARLES_C2@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_CHARLES_C3@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145_TEMPLET_SERVAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU7_SERVAN@",
+        "1 WIFE @I_LAA_H2145_TEMPLET_SERVAN_W@",
+        "1 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 MARR\n2 DATE 7 MAY 1792\n2 PLAC Donaldsonville, Louisiana\n2 SOUR @S_LAA_H2145_TRAHAN_TEMPLET@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_SERVAN_C1@",
+        "1 CHIL @I_LAA_H2145_TEMPLET_SERVAN_C2@"
+      ]
+    },
+    {
+      "id": "F_LAA_SEMPLE_ANDREW_DAUGHTERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_SEMPLE_ANDREW_RAHWAY@",
+        "1 CHIL @I_LAA_SEMPLE_ISABEL_1915@",
+        "1 CHIL @I352464436344@",
+        "1 CHIL @I_LAA_SEMPLE_THEORA_1919@",
+        "1 SOUR @S_LAA_SEMPLE_1938_DAUGHTERS@",
+        "1 SOUR @S_LAA_ELIZABETH_DAILY_JOURNAL_MCMICHAEL_SEMPLE_1948@",
+        "1 SOUR @S_LAA_SEMPLE_THEORA_OBIT@"
       ]
     },
     {
@@ -58710,6 +59133,16 @@
       ]
     },
     {
+      "id": "S_LAA_H2145_TRAHAN_TEMPLET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, p. 605; families 3254, 3255, 3259 (register-citing compilation, original acts uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=605"
+      ]
+    },
+    {
       "id": "S_LAA_DU8_JB",
       "kind": "SOUR",
       "before": null,
@@ -59296,6 +59729,76 @@
       "add": [
         "1 TITL University of Louisiana Lafayette, Trahan collection 544 individual and spouse index p.3646; Palmyre Poche is female.",
         "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Individual_and_Spouse.pdf#page=3646"
+      ]
+    },
+    {
+      "id": "S_LAA_DCB_MENOU_1604",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Charles de Menou d’Aulnay; birth circa 1604 at Château de Charnisay, parents René de Menou and Nicole de Jousserand",
+        "1 WWW https://www.biographi.ca/en/bio.php?id_nbr=465"
+      ]
+    },
+    {
+      "id": "S_LAA_MCMICHAEL_1942_BOMBARDIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Independent Leader, 20 Feb 1942, printed p. 1, Edwin McMichael",
+        "1 WWW https://www.digifind-it.com/woodbridge/data/newspapers/IndependentLeader/1942/1942-02-20.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_SEMPLE_1938_DAUGHTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elizabeth Daily Journal, 30 Jul 1938, scan p. 22, Mrs Andrew Semple and daughters",
+        "1 WWW https://www.digifind-it.com/elizabeth/data/newspapers/Daily%20Journal/dj1936-1965/1938/1938-07-30.pdf#page=22"
+      ]
+    },
+    {
+      "id": "S_LAA_SEMPLE_THEORA_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Woolley-Boglioli Funeral Home, Theora L. Pascucci obituary, 22 Jan 2013",
+        "1 WWW https://www.wbhfh.com/obituaries/theora-pascucci"
+      ]
+    },
+    {
+      "id": "S_LAA_SEMPLE_ANDREW_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LocateAncestors index of death records, Andrew Semple, Rahway",
+        "1 WWW https://www.locateancestors.com/semple-new-jersey/"
+      ]
+    },
+    {
+      "id": "S_LAA_SEMPLE_ANDREW_1968",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Clark Patriot, 12 Dec 1968, p. 1, Andrew Semple 50-year service recognition",
+        "1 WWW https://www.digifind-it.com/clark/DATA/newspapers/patriot/1968/1968-12-12.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_SEMPLE_ISABEL_CEM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PeopleLegacy cemetery transcription, Isabel Kathryn Semple Shults",
+        "1 WWW https://peoplelegacy.com/isabel_kathryn_semple_shults-1x762r"
       ]
     },
     {

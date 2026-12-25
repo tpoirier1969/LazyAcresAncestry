@@ -3,7 +3,8 @@
     {
       "id": "I48571037648",
       "take": [
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
       ],
       "drop": [
         "DEAT"
@@ -1223,11 +1224,13 @@
       "id": "I48571037651",
       "drop": [
         "DEAT",
-        "FAMC @F30@"
+        "FAMC @F30@",
+        "BIRT"
       ],
       "take": [
         "DEAT",
-        "FAMC @F_LAA_GUERINEAU_JUMAULT@"
+        "FAMC @F_LAA_GUERINEAU_JUMAULT@",
+        "SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
       ]
     },
     {
@@ -16008,7 +16011,12 @@
       "id": "I_LAA_DU4_ISABELLE"
     },
     {
-      "id": "I_LAA_DU4_CECILE"
+      "id": "I_LAA_DU4_CECILE",
+      "take": [
+        "SOUR @S_LAA_DU6_CECILE@",
+        "SOUR @S_LAA_DU6_CECILE_EXILE@",
+        "FAMS @F_LAA_DU6_CECILE_JAC@"
+      ]
     },
     {
       "id": "I_LAA_DU4_MADELEINE"
@@ -16152,10 +16160,22 @@
       "id": "I_LAA_DU5_AD_JOS_S"
     },
     {
-      "id": "I_LAA_DU5_AD_CHAR"
+      "id": "I_LAA_DU5_AD_CHAR",
+      "take": [
+        "SOUR @S_LAA_DU6_CHARLES@"
+      ]
     },
     {
-      "id": "I_LAA_DU5_AD_CHAR_S"
+      "id": "I_LAA_DU5_AD_CHAR_S",
+      "take": [
+        "SOUR @S_LAA_DU6_CHARLES@",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_DU5_AD_FROS"
@@ -16219,6 +16239,84 @@
     },
     {
       "id": "I_LAA_VANDALEN_KIRSCH_MARTHA"
+    },
+    {
+      "id": "I352459956103",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "DEAT",
+        "FAMS @F_LAA_GUILLAUME_PAJOT_JEANNE_AINEE@",
+        "SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I352459956106",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "I48571039055",
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_GUERINEAU_AINEE"
+    },
+    {
+      "id": "I_LAA_GUILLAUME_GUERINEAU_1537"
+    },
+    {
+      "id": "I_LAA_DU6_JAC"
+    },
+    {
+      "id": "I_LAA_DU6_HEL"
+    },
+    {
+      "id": "I_LAA_DU6_MARG"
+    },
+    {
+      "id": "I_LAA_DU6_JJ"
+    },
+    {
+      "id": "I_LAA_DU6_MAD"
+    },
+    {
+      "id": "I_LAA_DU6_HONORE"
+    },
+    {
+      "id": "I_LAA_DU6_BRAULT"
+    },
+    {
+      "id": "I_LAA_DU6_TEMPLE"
+    },
+    {
+      "id": "I_LAA_DU6_URS"
+    },
+    {
+      "id": "I_LAA_DU6_NAT"
+    },
+    {
+      "id": "I_LAA_DU6_ANS"
+    },
+    {
+      "id": "I_LAA_DU6_CHAR_JEAN"
+    },
+    {
+      "id": "I_LAA_DU6_TETR"
     }
   ],
   "families": [
@@ -16282,7 +16380,10 @@
       "id": "F_LAA_DANIEL_LEBLANC_FRANCOISE_GAUDET"
     },
     {
-      "id": "F_LAA_ANTOINE_LEBLANC_MARIE_BOURGEOIS"
+      "id": "F_LAA_ANTOINE_LEBLANC_MARIE_BOURGEOIS",
+      "take": [
+        "CHIL @I_LAA_DU6_JAC@"
+      ]
     },
     {
       "id": "F_LAA_RENE_LEBLANC_ANNE_BOURGEOIS"
@@ -16748,7 +16849,12 @@
       ]
     },
     {
-      "id": "F_LAA_GUERINEAU_JUMAULT"
+      "id": "F_LAA_GUERINEAU_JUMAULT",
+      "take": [
+        "CHIL @I_LAA_JEANNE_GUERINEAU_AINEE@",
+        "CHIL @I_LAA_GUILLAUME_GUERINEAU_1537@",
+        "MARR"
+      ]
     },
     {
       "id": "F_LAA_JUMAULT_DUPRE"
@@ -21102,7 +21208,10 @@
       "id": "F_LAA_DU5_AD_JOS"
     },
     {
-      "id": "F_LAA_DU5_AD_CHAR"
+      "id": "F_LAA_DU5_AD_CHAR",
+      "take": [
+        "CHIL @I_LAA_DU6_CHAR_JEAN@"
+      ]
     },
     {
       "id": "F_LAA_DU5_AD_FROS"
@@ -21133,6 +21242,44 @@
     },
     {
       "id": "F_LAA_DU5_HEB_BEN"
+    },
+    {
+      "id": "F1749",
+      "drop": [
+        "HUSB",
+        "WIFE",
+        "MARR"
+      ],
+      "take": [
+        "SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_GUILLAUME_PAJOT_JEANNE_AINEE"
+    },
+    {
+      "id": "F_LAA_DU6_CECILE_JAC"
+    },
+    {
+      "id": "F_LAA_DU6_HEL"
+    },
+    {
+      "id": "F_LAA_DU6_MAR1"
+    },
+    {
+      "id": "F_LAA_DU6_MAR2"
+    },
+    {
+      "id": "F_LAA_DU6_JJ1"
+    },
+    {
+      "id": "F_LAA_DU6_JJ2"
+    },
+    {
+      "id": "F_LAA_DU6_MAD"
+    },
+    {
+      "id": "F_LAA_DU6_CHAR_JEAN"
     }
   ],
   "retire": [
@@ -21349,7 +21496,20 @@
     "I350133272775",
     "I350133272779",
     "I350133272771",
-    "F920"
+    "F920",
+    "I352459956079",
+    "I352459955540",
+    "I352459956083",
+    "I352459956087",
+    "I352459956085",
+    "I352459956089",
+    "I352459956091",
+    "I352459956097",
+    "I48571039051",
+    "I48571039049",
+    "I352459955366",
+    "F1431",
+    "F2937"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -40458,6 +40618,141 @@
       "id": "I_LAA_DU5_HEB_BEN_S",
       "sourceId": "S_LAA_DU5_HEB",
       "url": "https://www.francogene.com/ymtx/gfangfna.php?no=84874"
+    },
+    {
+      "id": "I352459956103",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I352459956106",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I48571039055",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I352459956103",
+      "sourceId": "S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537",
+      "url": "https://conversationsancetres.wordpress.com/2021/12/17/145-louis-hebert-ascendance-par-les-femmes/"
+    },
+    {
+      "id": "I48571037648",
+      "sourceId": "S_LAA_JURGENS_SIMON_PAJOT_1563",
+      "url": "https://www.oocities.org/capitolhill/congress/1107/simon_pajot.html"
+    },
+    {
+      "id": "I352464367185",
+      "sourceId": "S_LAA_KIZAS_NAUJIENOS_1949",
+      "url": "https://www.spauda.org/naujienos/archive/1949/1949-10-19-NAUJIENOS-i7-8.pdf#page=2"
+    },
+    {
+      "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
+      "sourceId": "S_LAA_KIZAS_NAUJIENOS_1949",
+      "url": "https://www.spauda.org/naujienos/archive/1949/1949-10-19-NAUJIENOS-i7-8.pdf#page=2"
+    },
+    {
+      "id": "I352478736040",
+      "sourceId": "S_LAA_KIZAS_NAUJIENOS_1949",
+      "url": "https://www.spauda.org/naujienos/archive/1949/1949-10-19-NAUJIENOS-i7-8.pdf#page=2"
+    },
+    {
+      "id": "I_LAA_DU4_CECILE",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU4_CECILE",
+      "sourceId": "S_LAA_DU6_CECILE_EXILE",
+      "url": "https://www.acadian-home.org/leblanc-marriages-france.html"
+    },
+    {
+      "id": "I_LAA_DU6_JAC",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_JAC",
+      "sourceId": "S_LAA_DU6_CECILE_EXILE",
+      "url": "https://www.acadian-home.org/leblanc-marriages-france.html"
+    },
+    {
+      "id": "I_LAA_DU6_HEL",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_MARG",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_JJ",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_JJ",
+      "sourceId": "S_LAA_DU6_CECILE_EXILE",
+      "url": "https://www.acadian-home.org/leblanc-marriages-france.html"
+    },
+    {
+      "id": "I_LAA_DU6_MAD",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_HONORE",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_BRAULT",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_TEMPLE",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_URS",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_NAT",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU6_ANS",
+      "sourceId": "S_LAA_DU6_CECILE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+    },
+    {
+      "id": "I_LAA_DU5_AD_CHAR",
+      "sourceId": "S_LAA_DU6_CHARLES",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45368"
+    },
+    {
+      "id": "I_LAA_DU5_AD_CHAR_S",
+      "sourceId": "S_LAA_DU6_CHARLES",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45368"
+    },
+    {
+      "id": "I_LAA_DU6_CHAR_JEAN",
+      "sourceId": "S_LAA_DU6_CHARLES",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45368"
+    },
+    {
+      "id": "I_LAA_DU6_TETR",
+      "sourceId": "S_LAA_DU6_CHARLES",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=45368"
     }
   ],
   "historicalAliasEvidence": [

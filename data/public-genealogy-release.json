@@ -10,6 +10,7 @@
       ],
       "add": [
         "1 DEAT\n2 DATE ABT 1563\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@\n2 PLAC Paris, Paris, Ile-De-France, France",
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
         "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
         "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
       ]
@@ -2017,14 +2018,15 @@
       "before": "bc2cfcc689a86c788f91800405dc9def70ba5a3108bf752a40b307f2b5180982",
       "drop": [
         "1 FAMC @F30@",
+        "1 BIRT",
         "1 DEAT"
       ],
       "add": [
         "1 FAMC @F_LAA_GUERINEAU_JUMAULT@",
         "1 DEAT\n2 DATE BET 3 OCT 1572 AND 8 MAR 1574\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@\n2 PLAC Paris, Ile-De-France, France",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
         "1 SOUR @S_LAA_PARIS_PAJOT_INVENTORY_1573@",
-        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@",
-        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+        "1 SOUR @S_LAA_PARIS_DUPRE_INVENTORY_1537@"
       ]
     },
     {
@@ -3400,7 +3402,8 @@
         "1 NAME James J /Samuels/\n2 GIVN James J\n2 SURN Samuels",
         "1 NAME Jim /Samuels/\n2 GIVN Jim\n2 SURN Samuels",
         "1 BIRT\n2 DATE 15 Mar 1893\n2 PLAC Lithuania",
-        "1 SOUR @S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION@"
+        "1 SOUR @S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION@",
+        "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ],
       "dropGroupDigests": [
         "a4df7d5b831e100b528c9bacd476d8f801d8c2b060bf6544c1029f91e708df0e",
@@ -5138,7 +5141,8 @@
         "1 SOUR @S_LAA_OZALAS_MICHAEL_VYTIS_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_NECROLOGY_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@",
-        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@"
+        "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ]
     },
     {
@@ -5342,7 +5346,8 @@
         "1 FAMS @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
         "1 SOUR @S_LAA_KLOVAINIAI_MARRIAGE_1899_23@",
         "1 SOUR @S_LAA_RADAVICIENE_NAUJIENOS_1947@",
-        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@"
+        "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1902_124@",
+        "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ]
     },
     {
@@ -30404,7 +30409,10 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1716",
         "1 SOUR @S_LAA_DU4_GFAN@",
-        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 SOUR @S_LAA_DU6_CECILE_EXILE@",
+        "1 FAMS @F_LAA_DU6_CECILE_JAC@"
       ]
     },
     {
@@ -31003,7 +31011,8 @@
         "1 BIRT\n2 DATE BEF 1768",
         "1 SOUR @S_LAA_DU5_ANTOINE@",
         "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@",
-        "1 FAMS @F_LAA_DU5_AD_CHAR@"
+        "1 FAMS @F_LAA_DU5_AD_CHAR@",
+        "1 SOUR @S_LAA_DU6_CHARLES@"
       ]
     },
     {
@@ -31014,9 +31023,12 @@
       "add": [
         "1 NAME Anne /Doucet/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1768",
+        "1 BIRT\n2 DATE 21 MAY 1750\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 16 AUG 1790\n2 PLAC L’Acadie",
+        "1 BURI\n2 DATE 17 AUG 1790\n2 PLAC L’Acadie",
         "1 SOUR @S_LAA_DU5_ANTOINE@",
-        "1 FAMS @F_LAA_DU5_AD_CHAR@"
+        "1 FAMS @F_LAA_DU5_AD_CHAR@",
+        "1 SOUR @S_LAA_DU6_CHARLES@"
       ]
     },
     {
@@ -31304,6 +31316,250 @@
       ]
     },
     {
+      "id": "I352459956103",
+      "kind": "INDI",
+      "before": "ed468fa710a1244c8c39d63241fec38bba905ca3fee63614f3d6aa1acda9e6a1",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 DEAT\n2 DATE BEF 9 MAY 1559\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 FAMS @F_LAA_GUILLAUME_PAJOT_JEANNE_AINEE@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I352459956106",
+      "kind": "INDI",
+      "before": "f63346999ee86ead3a13addd03bd099dfe5a03105483ebc0a5eb380b8cfbf4d7",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "I48571039055",
+      "kind": "INDI",
+      "before": "ffcb5d76a54737b3f2c2e0273c9bca9a6efb43abb6f5431f1fe6e01dc192a694",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_GUERINEAU_AINEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Guérineau/ l’aînée",
+        "1 SEX F",
+        "1 FAMC @F_LAA_GUERINEAU_JUMAULT@",
+        "1 FAMS @F_LAA_GUILLAUME_PAJOT_JEANNE_AINEE@",
+        "1 DEAT\n2 DATE 1557\n2 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_GUILLAUME_GUERINEAU_1537",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Guérineau/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_GUERINEAU_JUMAULT@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_JAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1693",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 SOUR @S_LAA_DU6_CECILE_EXILE@",
+        "1 FAMC @F_LAA_ANTOINE_LEBLANC_MARIE_BOURGEOIS@",
+        "1 FAMS @F_LAA_DU6_CECILE_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_HEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1717",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@",
+        "1 FAMS @F_LAA_DU6_HEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Cécile /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1736",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@",
+        "1 FAMS @F_LAA_DU6_MAR1@",
+        "1 FAMS @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_JJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Jacques /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1751",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 SOUR @S_LAA_DU6_CECILE_EXILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@",
+        "1 FAMS @F_LAA_DU6_JJ1@",
+        "1 FAMS @F_LAA_DU6_JJ2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_MAD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1748",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMC @F_LAA_DU6_CECILE_JAC@",
+        "1 FAMS @F_LAA_DU6_MAD@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_HONORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Honoré /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1742",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_HEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_BRAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Brault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1756",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_MAR1@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_TEMPLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Templé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1759",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_MAR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_URS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Aucoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1751",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_JJ1@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_NAT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nathalie /Pitre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1766",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_JJ2@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_ANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anselme /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1748",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 FAMS @F_LAA_DU6_MAD@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_CHAR_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1799",
+        "1 SOUR @S_LAA_DU6_CHARLES@",
+        "1 FAMC @F_LAA_DU5_AD_CHAR@",
+        "1 FAMS @F_LAA_DU6_CHAR_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU6_TETR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Tétreault dit Ducharme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1799",
+        "1 SOUR @S_LAA_DU6_CHARLES@",
+        "1 FAMS @F_LAA_DU6_CHAR_JEAN@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -31391,7 +31647,8 @@
         "1 WIFE @I_LAA_MARIE_BOURGEOIS_LEBLANC@",
         "1 CHIL @I_LAA_PIERRE_LEBLANC_LANDRY_1711@",
         "1 SOUR @S_LAA_1693_ANTOINE_LEBLANC_TRANSCRIPT@",
-        "1 SOUR @S_LAA_RGP_1711_LEBLANC_LANDRY@"
+        "1 SOUR @S_LAA_RGP_1711_LEBLANC_LANDRY@",
+        "1 CHIL @I_LAA_DU6_JAC@"
       ]
     },
     {
@@ -32148,7 +32405,10 @@
         "1 HUSB @I_LAA_CLAUDE_GUERINEAU_1501@",
         "1 WIFE @I_LAA_MARGUERITE_JUMAULT_1501@",
         "1 CHIL @I48571037651@",
-        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 CHIL @I_LAA_JEANNE_GUERINEAU_AINEE@",
+        "1 CHIL @I_LAA_GUILLAUME_GUERINEAU_1537@",
+        "1 MARR\n2 DATE BEF 15 FEB 1501\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
       ]
     },
     {
@@ -41193,7 +41453,8 @@
         "1 HUSB @I_LAA_DU5_AD_CHAR@",
         "1 WIFE @I_LAA_DU5_AD_CHAR_S@",
         "1 MARR\n2 DATE JUL 1768\n2 PLAC New England",
-        "1 SOUR @S_LAA_DU5_ANTOINE@"
+        "1 SOUR @S_LAA_DU5_ANTOINE@",
+        "1 CHIL @I_LAA_DU6_CHAR_JEAN@"
       ]
     },
     {
@@ -41314,6 +41575,131 @@
         "1 WIFE @I_LAA_DU5_HEB_BEN_S@",
         "1 MARR\n2 DATE ABT 1752\n2 PLAC Acadia",
         "1 SOUR @S_LAA_DU5_HEB@"
+      ]
+    },
+    {
+      "id": "F1749",
+      "kind": "FAM",
+      "before": "b4984d1ca75208cb1473d51255f1396f3ca8cdb4e787dd01f18934c48bbbf1e3",
+      "drop": [
+        "1 HUSB @I48571039049@",
+        "1 WIFE @I48571039051@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_JURGENS_SIMON_PAJOT_1563@"
+      ]
+    },
+    {
+      "id": "F_LAA_GUILLAUME_PAJOT_JEANNE_AINEE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352459956103@",
+        "1 WIFE @I_LAA_JEANNE_GUERINEAU_AINEE@",
+        "1 MARR\n2 DATE BEF 5 APR 1537\n2 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@",
+        "1 SOUR @S_LAA_PARIS_DUPRE_TRANSCRIPTION_1537@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_CECILE_JAC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_JAC@",
+        "1 WIFE @I_LAA_DU4_CECILE@",
+        "1 MARR\n2 DATE ABT 1716",
+        "1 SOUR @S_LAA_DU6_CECILE@",
+        "1 CHIL @I_LAA_DU6_HEL@",
+        "1 CHIL @I_LAA_DU6_MARG@",
+        "1 CHIL @I_LAA_DU6_JJ@",
+        "1 CHIL @I_LAA_DU6_MAD@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_HEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_HONORE@",
+        "1 WIFE @I_LAA_DU6_HEL@",
+        "1 MARR\n2 DATE 6 NOV 1742\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_MAR1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_BRAULT@",
+        "1 WIFE @I_LAA_DU6_MARG@",
+        "1 MARR\n2 DATE ABT 1756",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_MAR2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_TEMPLE@",
+        "1 WIFE @I_LAA_DU6_MARG@",
+        "1 MARR\n2 DATE 10 SEP 1759\n2 PLAC Saint-Servan, France",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_JJ1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_JJ@",
+        "1 WIFE @I_LAA_DU6_URS@",
+        "1 MARR\n2 DATE ABT 1751\n2 PLAC Acadia",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_JJ2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_JJ@",
+        "1 WIFE @I_LAA_DU6_NAT@",
+        "1 MARR\n2 DATE 4 FEB 1766\n2 PLAC Saint-Servan, France",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_MAD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_ANS@",
+        "1 WIFE @I_LAA_DU6_MAD@",
+        "1 MARR\n2 DATE ABT 1748\n2 PLAC Acadia",
+        "1 SOUR @S_LAA_DU6_CECILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU6_CHAR_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU6_CHAR_JEAN@",
+        "1 WIFE @I_LAA_DU6_TETR@",
+        "1 MARR\n2 DATE 14 JAN 1799\n2 PLAC L’Acadie",
+        "1 SOUR @S_LAA_DU6_CHARLES@"
       ]
     },
     {
@@ -44910,6 +45296,16 @@
       "add": [
         "1 TITL Klovainiai parish death register, 1887 act88 (LVIA 1412/1/5, frame110) — dates as recorded, calendar unconfirmed",
         "1 WWW https://www.epaveldas.lt/static/arch-bucket/1412-1-5/original/0110-428CE0930011804F33ACDF5DDBFA8C4F.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_KIZAS_NAUJIENOS_1949",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Naujienos, 19 October 1949, p. 2, obituary of Salomia Kizas (Brazis), corroborates Samuolis–Ozalas–Gronskis collateral cousins",
+        "1 WWW https://www.spauda.org/naujienos/archive/1949/1949-10-19-NAUJIENOS-i7-8.pdf#page=2"
       ]
     },
     {
@@ -55207,6 +55603,26 @@
       ]
     },
     {
+      "id": "S_LAA_DU6_CECILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 115813: Jacques LeBlanc and Cécile Dupuis; White, Acadian Exiles in Nantes and Saint-Malo (cited compilations; original scans uninspected).",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=115813"
+      ]
+    },
+    {
+      "id": "S_LAA_DU6_CECILE_EXILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian marriages in France: Jacques LeBlanc, Cécile Dupuis and 1775 convoy with son Jean-Jacques.",
+        "1 WWW https://www.acadian-home.org/leblanc-marriages-france.html"
+      ]
+    },
+    {
       "id": "S_LAA_DU5_ANTOINE",
       "kind": "SOUR",
       "before": null,
@@ -55234,6 +55650,16 @@
       "add": [
         "1 TITL GFAN 87499 (White DGFA and PRDH register-derived reconstruction), Germain Dupuis and Marie Granger; original images uninspected",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=87499"
+      ]
+    },
+    {
+      "id": "S_LAA_DU6_CHARLES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 45368: Charles Dupuis and Anne Doucet; marriage rehabilitation 9 April 1769 at La Prairie, son Jean marriage at L’Acadie.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=45368"
       ]
     },
     {
@@ -57213,6 +57639,110 @@
       "id": "F920",
       "kind": "FAM",
       "before": "1cbfbc3f5271e85a149320bb72450d5a3b60e33cb3445fe2ed46c6e3f1548896",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956079",
+      "kind": "INDI",
+      "before": "3023dea5d7557bdeac841415c36107eb9581a07ca9a77818eb20aedb4eb31c72",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955540",
+      "kind": "INDI",
+      "before": "3468f2eb3dc4f1f019ce41add2aae5b632208b100c6a4628d2f26f3f473734a6",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956083",
+      "kind": "INDI",
+      "before": "5b51136dfc0287cfde234e9eb7f8cfcddcd98c50cf23d7efd89aed2a006d83f1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956087",
+      "kind": "INDI",
+      "before": "0d9635a8d28336b4ff34498156401c61b5c0ef6518c497c8cb2e890f13049778",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956085",
+      "kind": "INDI",
+      "before": "ec0b7fe31ed98b08f47fc23f44a7352455e6e3c23ccb0ab2e601c9c7e7cd02ed",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956089",
+      "kind": "INDI",
+      "before": "3bb27b900fd3305875107e4d2ce5c78edaa39ca64f406999b64811b0c66d601e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956091",
+      "kind": "INDI",
+      "before": "9077f71cfb00476e61afe8b6d4ba185ef25e8dcc37cec039bdd61e8985c91529",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459956097",
+      "kind": "INDI",
+      "before": "d41b76c4c1e192e51ed75ebc388b62afde8ffb4860a48cf208ceb9d848058be1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571039051",
+      "kind": "INDI",
+      "before": "d54eda0981633e3ef4a18058f6e1c80b85030bde7f3b3881befa156924973cf6",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48571039049",
+      "kind": "INDI",
+      "before": "a5cd70b3ec65b3ff211c8bdc7fedb0fce3c247bb44ac1c17df094c2a67a199f1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955366",
+      "kind": "INDI",
+      "before": "403582ab13ec856ac25f4f81ca838eda12770e1e2a7423ea299cc067331cc573",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1431",
+      "kind": "FAM",
+      "before": "929d24bdc5fc7f9ed91de4c30ff24a7aef4953d833090a7bade7cb2d5151c80b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2937",
+      "kind": "FAM",
+      "before": "e01db0beeaa00f1d97914b37d9c1b3088267086472bda5646a8a273caea25d05",
       "drop": [],
       "add": [],
       "retire": true

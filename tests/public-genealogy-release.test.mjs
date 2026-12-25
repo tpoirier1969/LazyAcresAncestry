@@ -186,6 +186,10 @@ assert(after.families.get('F1967').children.includes('I_LAA_POLKKI_MARIA_1821'))
 assert(after.individuals.get('I_LAA_POLKKI_ELIAS_1818').rawLines.includes('2 DATE 15 AUG 1818'));
 assert(after.individuals.get('I350034390539').rawLines.includes('2 DATE 21 JUN 1823'));
 for(const id of ['I350034562980','I350034390542','I352058969977','I352058969971'])assert(!after.individuals.has(id));
+assert(after.individuals.get('I40538615224').rawLines.includes('2 DATE BEF 1619'));
+assert(after.families.get('F_LAA_CHEBRAT_JACQUET_1619').children.includes('I_LAA_JEANNE_CHEBRAT_POITIERS_1627'));
+assert(after.individuals.get('I352464878015').rawLines.includes('2 DATE 5 Jul 1992'));
+assert(!after.individuals.get('I352464878015').rawLines.includes('2 DATE 19 Mar 1992'));
 // Riddarhuset 834 explicitly identifies the two mothers; preserve direct blood path.
 assert.equal(after.families.get('F844').wife,'I_LAA_STAEL_ELISABET_HARTWICH');
 assert.equal(after.families.get('F845').husb,'I350036630358');

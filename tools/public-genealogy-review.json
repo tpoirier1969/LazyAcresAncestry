@@ -684,10 +684,15 @@
     {
       "id": "I40538615224",
       "drop": [
-        "FAMC @F2414@"
+        "FAMC @F2414@",
+        "BIRT"
       ],
       "take": [
-        "FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@"
+        "FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@",
+        "BIRT",
+        "FAMS @F_LAA_CHEBRAT_JACQUET_1619@",
+        "SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "SOUR @S_LAA_CHEBRAT_GFAN_109557@"
       ]
     },
     {
@@ -17620,7 +17625,11 @@
       "id": "I_LAA_H2245_TEMPLET_J1_W"
     },
     {
-      "id": "I_LAA_H2245_TEMPLET_J1_C1"
+      "id": "I_LAA_H2245_TEMPLET_J1_C1",
+      "take": [
+        "FAMS @F_LAA_H2345_MARCELLIN@",
+        "SOUR @S_LAA_H2345_TRAHAN_1963@"
+      ]
     },
     {
       "id": "I_LAA_H2245_TEMPLET_J2_W"
@@ -17653,7 +17662,12 @@
       "id": "I_LAA_H2245_TEMPLET_C1_W"
     },
     {
-      "id": "I_LAA_H2245_TEMPLET_C1_C1"
+      "id": "I_LAA_H2245_TEMPLET_C1_C1",
+      "take": [
+        "FAMS @F_LAA_H2345_ALEXANDRE_1@",
+        "SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "FAMS @F_LAA_H2345_ALEXANDRE_2@"
+      ]
     },
     {
       "id": "I_LAA_H2245_TEMPLET_C1_C2"
@@ -17680,13 +17694,21 @@
       "id": "I_LAA_H2245_TEMPLET_C3_W"
     },
     {
-      "id": "I_LAA_H2245_TEMPLET_C3_C1"
+      "id": "I_LAA_H2245_TEMPLET_C3_C1",
+      "take": [
+        "FAMS @F_LAA_H2345_VALERY@",
+        "SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
     },
     {
       "id": "I_LAA_H2245_TEMPLET_S1_W"
     },
     {
-      "id": "I_LAA_H2245_TEMPLET_S1_C1"
+      "id": "I_LAA_H2245_TEMPLET_S1_C1",
+      "take": [
+        "FAMS @F_LAA_H2345_CELESTINE@",
+        "SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
     },
     {
       "id": "I_LAA_H2245_TEMPLET_S1_C2"
@@ -17701,13 +17723,152 @@
       "id": "I_LAA_H2245_TEMPLET_S1_C5"
     },
     {
-      "id": "I_LAA_H2245_TEMPLET_S1_C6"
+      "id": "I_LAA_H2245_TEMPLET_S1_C6",
+      "take": [
+        "FAMS @F_LAA_H2345_HENRY@",
+        "SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
     },
     {
       "id": "I_LAA_H2245_TEMPLET_S1_C7"
     },
     {
       "id": "I_LAA_H2245_TEMPLET_S2_W"
+    },
+    {
+      "id": "I_LAA_SAVINE_JACQUET_1619"
+    },
+    {
+      "id": "I_LAA_JEANNE_CHEBRAT_POITIERS_1627"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_S"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C1"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C2"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_S"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C1",
+      "take": [
+        "FAMS @F_LAA_H2345_MARCILLIENNE1@",
+        "SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "FAMS @F_LAA_H2345_MARCILLIENNE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C2"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C3"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_2_S"
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_S"
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_C1"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_S"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C1"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C2"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C3"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C4"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C5"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C6"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_S"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C1"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C2"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C3"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C4"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C5"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C6",
+      "take": [
+        "FAMS @F_LAA_H2345_CLAIRBORNE@",
+        "SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_S"
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C1"
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C2"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_S"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C1"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C2"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C3"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C4"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_S"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C1"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C2"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C3"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C4"
+    },
+    {
+      "id": "I352464878015",
+      "take": [
+        "DEAT"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     }
   ],
   "families": [
@@ -23090,6 +23251,36 @@
     },
     {
       "id": "F_LAA_H2245_TEMPLET_S2"
+    },
+    {
+      "id": "F_LAA_CHEBRAT_JACQUET_1619"
+    },
+    {
+      "id": "F_LAA_H2345_MARCELLIN"
+    },
+    {
+      "id": "F_LAA_H2345_ALEXANDRE_1"
+    },
+    {
+      "id": "F_LAA_H2345_ALEXANDRE_2"
+    },
+    {
+      "id": "F_LAA_H2345_VALERY"
+    },
+    {
+      "id": "F_LAA_H2345_CELESTINE"
+    },
+    {
+      "id": "F_LAA_H2345_HENRY"
+    },
+    {
+      "id": "F_LAA_H2345_CLAIRBORNE"
+    },
+    {
+      "id": "F_LAA_H2345_MARCILLIENNE1"
+    },
+    {
+      "id": "F_LAA_H2345_MARCILLIENNE2"
     }
   ],
   "retire": [
@@ -43578,6 +43769,276 @@
       "id": "I_LAA_H2145_TEMPLET_SERVAN_C2",
       "sourceId": "S_LAA_H2245_TRAHAN_TEMPLET_1316",
       "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1316"
+    },
+    {
+      "id": "I40538615224",
+      "sourceId": "S_LAA_CHEBRAT_JACQUET_1619",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V49-N342.pdf#page=69"
+    },
+    {
+      "id": "I40538615224",
+      "sourceId": "S_LAA_CHEBRAT_GFAN_109557",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=109557"
+    },
+    {
+      "id": "I_LAA_SAVINE_JACQUET_1619",
+      "sourceId": "S_LAA_CHEBRAT_JACQUET_1619",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V49-N342.pdf#page=69"
+    },
+    {
+      "id": "I_LAA_SAVINE_JACQUET_1619",
+      "sourceId": "S_LAA_CHEBRAT_GFAN_109557",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=109557"
+    },
+    {
+      "id": "I_LAA_JEANNE_CHEBRAT_POITIERS_1627",
+      "sourceId": "S_LAA_CHEBRAT_JACQUET_1619",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V49-N342.pdf#page=69"
+    },
+    {
+      "id": "I_LAA_JEANNE_CHEBRAT_POITIERS_1627",
+      "sourceId": "S_LAA_CHEBRAT_NOSORIGINES_1627",
+      "url": "https://www.nosorigines.qc.ca/biography.aspx?id=631758&name=Chebra_Jeanne"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_1963",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1963"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_J1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_1963",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1963"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_1963",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1963"
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_1963",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1963"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_C1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C3",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_2_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_C1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_C3_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_S1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2684",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C3",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C4",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C5",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C6",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2245_TEMPLET_S1_C6",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C3",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C4",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C5",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C6",
+      "sourceId": "S_LAA_H2345_TRAHAN_2685",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C6",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_4772",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4772"
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_4772",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4772"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C3",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C4",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_S",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C1",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C2",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C3",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C4",
+      "sourceId": "S_LAA_H2345_TRAHAN_4771",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+    },
+    {
+      "id": "I352464878015",
+      "sourceId": "S_LAA_D2345_CORBETT_KTO",
+      "url": "https://edanddebby.com/ktobits/KTOcoocoz.html"
+    },
+    {
+      "id": "I352464878015",
+      "sourceId": "S_LAA_D2345_CORBETT_PUEBLO",
+      "url": "https://www.pueblolibrary.org/sites/default/files/pdf/obits/Corbett_Sean_Joseph_Chieftain1992WedJuly8p8D.pdf#page=1"
     }
   ],
   "historicalAliasEvidence": [

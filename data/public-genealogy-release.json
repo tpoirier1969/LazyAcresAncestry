@@ -1130,10 +1130,15 @@
       "kind": "INDI",
       "before": "446f495d1ef544f4b0f9684921f76aacbe3e01d5223f9eba9e2a3c674ee7369a",
       "drop": [
-        "1 FAMC @F2414@"
+        "1 FAMC @F2414@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@",
+        "1 BIRT\n2 DATE BEF 1619\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 FAMS @F_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_109557@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
     },
@@ -34269,7 +34274,9 @@
         "1 SEX M",
         "1 FAMC @F_LAA_H2245_TEMPLET_J1@",
         "1 BIRT\n2 DATE 13 JUN 1811\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_889@",
-        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_889@"
+        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_889@",
+        "1 FAMS @F_LAA_H2345_MARCELLIN@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_1963@"
       ]
     },
     {
@@ -34413,7 +34420,10 @@
         "1 SEX M",
         "1 FAMC @F_LAA_H2245_TEMPLET_C1@",
         "1 BIRT\n2 DATE BEF 26 FEB 1838\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1315@",
-        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1315@"
+        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1315@",
+        "1 FAMS @F_LAA_H2345_ALEXANDRE_1@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 FAMS @F_LAA_H2345_ALEXANDRE_2@"
       ]
     },
     {
@@ -34532,7 +34542,9 @@
         "1 SEX M",
         "1 FAMC @F_LAA_H2245_TEMPLET_C3@",
         "1 BIRT\n2 DATE 3 MAR 1821\n2 PLAC Assumption Parish, Louisiana\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
-        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@"
+        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
+        "1 FAMS @F_LAA_H2345_VALERY@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
       ]
     },
     {
@@ -34558,7 +34570,9 @@
         "1 SEX F",
         "1 FAMC @F_LAA_H2245_TEMPLET_S1@",
         "1 BIRT\n2 DATE 1830\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
-        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@"
+        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
+        "1 FAMS @F_LAA_H2345_CELESTINE@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
       ]
     },
     {
@@ -34626,7 +34640,9 @@
         "1 FAMC @F_LAA_H2245_TEMPLET_S1@",
         "1 BIRT\n2 DATE 1840\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
         "1 DEAT\n2 DATE 1894\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
-        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@"
+        "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
+        "1 FAMS @F_LAA_H2345_HENRY@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
       ]
     },
     {
@@ -34653,6 +34669,550 @@
         "1 FAMS @F_LAA_H2245_TEMPLET_S2@",
         "1 BIRT\n2 DATE BEF 1838\n2 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@",
         "1 SOUR @S_LAA_H2245_TRAHAN_TEMPLET_1316@"
+      ]
+    },
+    {
+      "id": "I_LAA_SAVINE_JACQUET_1619",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Savine /Jacquet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1619\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 FAMS @F_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_109557@"
+      ]
+    },
+    {
+      "id": "I_LAA_JEANNE_CHEBRAT_POITIERS_1627",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Chebrat/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_CHEBRAT_JACQUET_1619@",
+        "1 BIRT\n2 DATE ABT APR 1627\n2 PLAC Poitiers, Vienne, France\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 BAPM\n2 DATE APR 1627\n2 PLAC Poitiers, Vienne, France\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_NOSORIGINES_1627@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aglace /Trahan/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_MARCELLIN@",
+        "1 BIRT\n2 DATE BEF 2 JAN 1837\n2 SOUR @S_LAA_H2345_TRAHAN_1963@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_1963@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Amedee /Templet/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCELLIN@",
+        "1 BIRT\n2 DATE 30 MAR 1838\n2 PLAC Baton Rouge, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_1963@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_1963@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCELLIN_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Volzi /Templet/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCELLIN@",
+        "1 BIRT\n2 DATE BEF 22 JAN 1867\n2 SOUR @S_LAA_H2345_TRAHAN_1963@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_1963@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marcellite /Ducharme/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_ALEXANDRE_1@",
+        "1 DEAT\n2 DATE 1868\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marcillienne /Temple/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_ALEXANDRE_1@",
+        "1 BIRT\n2 DATE 17 FEB 1840\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 FAMS @F_LAA_H2345_MARCILLIENNE1@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 FAMS @F_LAA_H2345_MARCILLIENNE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre Belizer /Templet/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_ALEXANDRE_1@",
+        "1 BIRT\n2 DATE 1837\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 DEAT\n2 DATE 5 FEB 1840\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 BAPM\n2 DATE 20 OCT 1839\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_1_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Telesphore /Templet/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_ALEXANDRE_1@",
+        "1 BIRT\n2 DATE 18 FEB 1857\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_ALEXANDRE_2_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Felicia /Boudreaux/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_ALEXANDRE_2@",
+        "1 BIRT\n2 DATE 1834\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Adeline /Frioux/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_VALERY@",
+        "1 BIRT\n2 DATE 27 NOV 1821\n2 PLAC Plattenville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 BAPM\n2 DATE 3 FEB 1822\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_VALERY_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Eugenie /Templet/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_VALERY@",
+        "1 BIRT\n2 DATE 23 MAY 1860\n2 PLAC Assumption Parish, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 DEAT\n2 DATE 25 AUG 1912\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Athanas /Broussard/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 22 DEC 1815\n2 PLAC St. Martinville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 BAPM\n2 DATE 1815\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Broussard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 17 DEC 1848\n2 PLAC Plattenville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Azelie /Broussard/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 31 OCT 1851\n2 PLAC Paincourtville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Francoise Anastasia /Broussard/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 9 MAR 1853\n2 PLAC Paincourtville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephine /Broussard/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 23 DEC 1855\n2 PLAC Paincourtville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julien Tiburce /Broussard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 25 JUL 1858\n2 PLAC Paincourtville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CELESTINE_C6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Broussard/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_CELESTINE@",
+        "1 BIRT\n2 DATE 11 AUG 1861\n2 PLAC Pierre Part, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clementine Octamelia /Landry/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1847\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 DEAT\n2 DATE 1894\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Leon /Vaughan/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1866\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 DEAT\n2 DATE 1866\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Vaughan/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1873\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Faustine Honora /Vaughan/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1876\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Antonia /Vaughan/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1881\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Mathilde /Vaughan/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1883\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_HENRY_C6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Clairborne /Vaughan/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_HENRY@",
+        "1 BIRT\n2 DATE 1886\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 DEAT\n2 DATE 1956\n2 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@",
+        "1 FAMS @F_LAA_H2345_CLAIRBORNE@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Regina Marie /Boutte/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H2345_CLAIRBORNE@",
+        "1 BIRT\n2 DATE 1886\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 DEAT\n2 DATE 1975\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Steven Joseph /Vaughan/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_CLAIRBORNE@",
+        "1 BIRT\n2 DATE 1912\n2 SOUR @S_LAA_H2345_TRAHAN_4772@",
+        "1 DEAT\n2 DATE 1974\n2 SOUR @S_LAA_H2345_TRAHAN_4772@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4772@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_CLAIRBORNE_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice Clarence /Vaughan/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_CLAIRBORNE@",
+        "1 BIRT\n2 DATE 1922\n2 SOUR @S_LAA_H2345_TRAHAN_4772@",
+        "1 DEAT\n2 DATE 1991\n2 SOUR @S_LAA_H2345_TRAHAN_4772@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4772@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martin /Abshire/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H2345_MARCILLIENNE1@",
+        "1 BIRT\n2 DATE JUL 1836\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 BAPM\n2 DATE 13 OCT 1836\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Azelima /Abshire/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
+        "1 BIRT\n2 DATE BEF 26 NOV 1877\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arcadus /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
+        "1 BIRT\n2 DATE 9 DEC 1856\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Philosi /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
+        "1 BIRT\n2 DATE BEF 13 AUG 1877\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE1_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valsin /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
+        "1 BIRT\n2 DATE MAR 1864\n2 PLAC Lyons Point, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 DEAT\n2 DATE 10 JAN 1937\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Duhon/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H2345_MARCILLIENNE2@",
+        "1 BIRT\n2 DATE 1835\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 DEAT\n2 DATE 1913\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 BAPM\n2 DATE 20 JAN 1836\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alice /Duhon/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE2@",
+        "1 BIRT\n2 DATE 28 APR 1870\n2 PLAC Youngsville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philibert /Duhon/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE2@",
+        "1 BIRT\n2 DATE 9 JUN 1872\n2 PLAC Youngsville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elise /Duhon/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE2@",
+        "1 BIRT\n2 DATE 19 AUG 1880\n2 PLAC Youngsville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2345_MARCILLIENNE2_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Duplessis /Duhon/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H2345_MARCILLIENNE2@",
+        "1 BIRT\n2 DATE 10 OCT 1882\n2 PLAC Youngsville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 DEAT\n2 DATE AUG 1955\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "I352464878015",
+      "kind": "INDI",
+      "before": "8edc242691d059292abe6715bf00b148ac79e9e3a15b7d6ba52b33b17215097a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 5 Jul 1992\n2 PLAC Pueblo, Pueblo, Colorado, USA\n2 SOUR @S_LAA_D2345_CORBETT_KTO@\n2 SOUR @S_LAA_D2345_CORBETT_PUEBLO@",
+        "1 SOUR @S_LAA_D2345_CORBETT_KTO@",
+        "1 SOUR @S_LAA_D2345_CORBETT_PUEBLO@"
       ]
     },
     {
@@ -45764,6 +46324,154 @@
       ]
     },
     {
+      "id": "F_LAA_CHEBRAT_JACQUET_1619",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615224@",
+        "1 WIFE @I_LAA_SAVINE_JACQUET_1619@",
+        "1 CHIL @I_LAA_JEANNE_CHEBRAT_POITIERS_1627@",
+        "1 MARR\n2 DATE 5 MAY 1619\n2 PLAC Sainte-Triaise, Poitiers, Vienne, France\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
+        "1 SOUR @S_LAA_CHEBRAT_GFAN_109557@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_MARCELLIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_TEMPLET_J1_C1@",
+        "1 WIFE @I_LAA_H2345_MARCELLIN_S@",
+        "1 CHIL @I_LAA_H2345_MARCELLIN_C1@",
+        "1 CHIL @I_LAA_H2345_MARCELLIN_C2@",
+        "1 MARR\n2 DATE 2 JAN 1837\n2 PLAC St. John the Baptist, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_1963@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_1963@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_ALEXANDRE_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_TEMPLET_C1_C1@",
+        "1 WIFE @I_LAA_H2345_ALEXANDRE_1_S@",
+        "1 CHIL @I_LAA_H2345_ALEXANDRE_1_C1@",
+        "1 CHIL @I_LAA_H2345_ALEXANDRE_1_C2@",
+        "1 CHIL @I_LAA_H2345_ALEXANDRE_1_C3@",
+        "1 MARR\n2 DATE 26 FEB 1838\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_ALEXANDRE_2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_TEMPLET_C1_C1@",
+        "1 WIFE @I_LAA_H2345_ALEXANDRE_2_S@",
+        "1 MARR\n2 DATE 10 JAN 1869\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_VALERY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_TEMPLET_C3_C1@",
+        "1 WIFE @I_LAA_H2345_VALERY_S@",
+        "1 CHIL @I_LAA_H2345_VALERY_C1@",
+        "1 MARR\n2 DATE 14 JUN 1841\n2 PLAC Paincourtville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_CELESTINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_CELESTINE_S@",
+        "1 WIFE @I_LAA_H2245_TEMPLET_S1_C1@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C1@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C2@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C3@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C4@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C5@",
+        "1 CHIL @I_LAA_H2345_CELESTINE_C6@",
+        "1 MARR\n2 DATE 17 AUG 1848\n2 PLAC Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_2684@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2684@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_HENRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_TEMPLET_S1_C6@",
+        "1 WIFE @I_LAA_H2345_HENRY_S@",
+        "1 CHIL @I_LAA_H2345_HENRY_C1@",
+        "1 CHIL @I_LAA_H2345_HENRY_C2@",
+        "1 CHIL @I_LAA_H2345_HENRY_C3@",
+        "1 CHIL @I_LAA_H2345_HENRY_C4@",
+        "1 CHIL @I_LAA_H2345_HENRY_C5@",
+        "1 CHIL @I_LAA_H2345_HENRY_C6@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_2685@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_CLAIRBORNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_HENRY_C6@",
+        "1 WIFE @I_LAA_H2345_CLAIRBORNE_S@",
+        "1 CHIL @I_LAA_H2345_CLAIRBORNE_C1@",
+        "1 CHIL @I_LAA_H2345_CLAIRBORNE_C2@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_MARCILLIENNE1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_MARCILLIENNE1_S@",
+        "1 WIFE @I_LAA_H2345_ALEXANDRE_1_C1@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE1_C1@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE1_C2@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE1_C3@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE1_C4@",
+        "1 MARR\n2 DATE 5 FEB 1855\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2345_MARCILLIENNE2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_MARCILLIENNE2_S@",
+        "1 WIFE @I_LAA_H2345_ALEXANDRE_1_C1@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE2_C1@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE2_C2@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE2_C3@",
+        "1 CHIL @I_LAA_H2345_MARCILLIENNE2_C4@",
+        "1 MARR\n2 DATE 15 JUN 1870\n2 PLAC Youngsville, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -46458,6 +47166,26 @@
       "add": [
         "1 TITL Stephen A. White, corrections to the Acadian families dictionary, p. 338 (August 2007)",
         "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/corrections.pdf#page=41"
+      ]
+    },
+    {
+      "id": "S_LAA_CHEBRAT_JACQUET_1619",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Ancêtre vol 49 no 342 (Spring 2023), p217, François Chebrat and Savine Jacquet marriage and Jeanne baptism, citing AGCF vol 10 p27",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V49-N342.pdf#page=69"
+      ]
+    },
+    {
+      "id": "S_LAA_CHEBRAT_GFAN_109557",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie des Français d’Amérique du Nord family 109557 François Chebrat and Savine Jacquet, AGCF",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=109557"
       ]
     },
     {
@@ -60582,6 +61310,86 @@
       "add": [
         "1 TITL Karstula baptism UK601 March 1821, Maria daughter of Esaias Pölkki and Stina Eriksdotter",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1817-1844_uk601/28.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_H2345_TRAHAN_1963",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 1963 (register-citing compilation, original records uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1963"
+      ]
+    },
+    {
+      "id": "S_LAA_H2345_TRAHAN_2684",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 2684 (register-citing compilation, original records uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2684"
+      ]
+    },
+    {
+      "id": "S_LAA_H2345_TRAHAN_2685",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 2685 (register-citing compilation, original records uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2685"
+      ]
+    },
+    {
+      "id": "S_LAA_CHEBRAT_NOSORIGINES_1627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Jeanne Chebra biography, two candidate baptism records, source Jean-Marie Germe AGCF no10 1999",
+        "1 WWW https://www.nosorigines.qc.ca/biography.aspx?id=631758&name=Chebra_Jeanne"
+      ]
+    },
+    {
+      "id": "S_LAA_H2345_TRAHAN_4771",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 4771 (register-citing compilation, original records uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4771"
+      ]
+    },
+    {
+      "id": "S_LAA_H2345_TRAHAN_4772",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 4772 (register-citing compilation, original records uninspected).",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=4772"
+      ]
+    },
+    {
+      "id": "S_LAA_D2345_CORBETT_KTO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kenosha obituary index (1992, page 178), Sean Joseph Corbett",
+        "1 WWW https://edanddebby.com/ktobits/KTOcoocoz.html"
+      ]
+    },
+    {
+      "id": "S_LAA_D2345_CORBETT_PUEBLO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pueblo Chieftain, 8 July 1992, p. 8D, funeral notice, Sean Joseph Corbett; Pueblo City-County Library",
+        "1 WWW https://www.pueblolibrary.org/sites/default/files/pdf/obits/Corbett_Sean_Joseph_Chieftain1992WedJuly8p8D.pdf#page=1"
       ]
     },
     {

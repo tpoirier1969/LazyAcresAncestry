@@ -32946,9 +32946,11 @@
         "1 NAME Henri /Poche/",
         "1 SEX M",
         "1 SOUR @S_LAA_DU9_POCHE@",
-        "1 DEAT\n2 DATE BEF 18 SEP 1839\n2 SOUR @S_LAA_DU9_POCHE@",
         "1 FAMS @F_LAA_DU9_NATHALIE_POCHE@",
-        "1 FAMC @F_LAA_DU9_POCHE_ROME@"
+        "1 FAMC @F_LAA_DU9_POCHE_ROME@",
+        "1 DEAT\n2 DATE 9 JUL 1836\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 BIRT\n2 DATE MAY 1794\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@"
       ]
     },
     {
@@ -32998,8 +33000,11 @@
         "1 NAME Alexander Ludger /Poche/",
         "1 SEX M",
         "1 SOUR @S_LAA_DU9_POCHE@",
-        "1 BIRT\n2 DATE 1819\n2 SOUR @S_LAA_DU9_POCHE@",
-        "1 FAMC @F_LAA_DU9_NATHALIE_POCHE@"
+        "1 FAMC @F_LAA_DU9_NATHALIE_POCHE@",
+        "1 BIRT\n2 DATE 12 OCT 1819\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 DEAT\n2 DATE 26 MAY 1874\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 FAMS @F_LAA_H25_FLORESTINE@"
       ]
     },
     {
@@ -33026,8 +33031,12 @@
         "1 NAME Louis Ovide /Poche/",
         "1 SEX M",
         "1 SOUR @S_LAA_DU9_POCHE@",
-        "1 BIRT\n2 DATE 1824\n2 SOUR @S_LAA_DU9_POCHE@",
-        "1 FAMC @F_LAA_DU9_NATHALIE_POCHE@"
+        "1 FAMC @F_LAA_DU9_NATHALIE_POCHE@",
+        "1 BIRT\n2 DATE 17 AUG 1824\n2 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 FAMS @F_LAA_H25_ANTOINETTE@",
+        "1 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 FAMS @F_LAA_H25_FLORISCA@"
       ]
     },
     {
@@ -33106,6 +33115,304 @@
         "1 SEX F",
         "1 SOUR @S_LAA_DU9_LUC_MARR@",
         "1 FAMS @F_LAA_DU9_LUCIEN_LECHE@"
+      ]
+    },
+    {
+      "id": "I350170691190",
+      "kind": "INDI",
+      "before": "772169967489be8cfd982766774cddc6ff3fbb5711a893e9829e1f37b50b52ea",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 10 SEP 1504\n2 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@",
+        "1 FAMC @F_LAA_STACKELBERG_ARENT@",
+        "1 FAMS @F_LAA_STACKELBERG_ANNA_UNION@",
+        "1 FAMS @F_LAA_STACKELBERG_ENGEDES_UNION@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I350170691192",
+      "kind": "INDI",
+      "before": "c663b9ecb526c1a0f5307df44bcda0447dd4dd3d98783d67cc06213a0ea73f39",
+      "drop": [
+        "1 FAMS @F1724@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1545\n2 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@",
+        "1 FAMS @F_LAA_STACKELBERG_ANNA_UNION@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_ARENT_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arent /von Stackelberg/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_STACKELBERG_ARENT@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_NN_ENGEDES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME NN /Engedes/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_ENGEDES_JURGEN_MARGARETHA@",
+        "1 FAMS @F_LAA_STACKELBERG_ENGEDES_UNION@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_ENGEDES_JURGEN_KAMBY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jürgen /Engedes/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1504",
+        "1 FAMS @F_LAA_ENGEDES_JURGEN_MARGARETHA@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_ENGEDES_MARGARETHA_NN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margaretha /[surname unknown]/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_ENGEDES_JURGEN_MARGARETHA@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_JOHANN_ELDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann the Elder /von Stackelberg/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 2 MAR 1568",
+        "1 FAMC @F1724@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_JOHANN_YOUNGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann the Younger /von Stackelberg/",
+        "1 SEX M",
+        "1 FAMC @F1724@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_MAJIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Majin (Maye) /von Stackelberg/",
+        "1 SEX F",
+        "1 FAMC @F1724@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I350170691193",
+      "kind": "INDI",
+      "before": "c8f0b3a3c962c7617e45d141df148b0079f2c91ba72af0b58c767ad2c40d123d",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1515",
+        "1 DEAT\n2 DATE BEF 1589",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I350170691690",
+      "kind": "INDI",
+      "before": "6c054e921f19daafa56f5f993e187370a520b59184e592a976ba8ddd4f2b437e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1608",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I_LAA_JOHAN_VON_LODE_GERTICKE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /von Lode/",
+        "1 SEX M",
+        "1 FAMS @F2301@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "I350170690206",
+      "kind": "INDI",
+      "before": "d3d2c87b176a5a64e17d2678be1a0606c3b66c3c1df7c268d3d0233ba05ecb5c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 2 FEB 1528",
+        "1 DEAT\n2 DATE AFT 4 DEC 1557",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I350170690207",
+      "kind": "INDI",
+      "before": "b08cfa5b1f96cc4c118d79a8f53e371afe1fb3382c9f066879107d4e4ebfeb37",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_TIESENHAUSEN_DONHOFF@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I_LAA_BRIGITTE_TIESENHAUSEN_DETLOF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Detlof /von Tiesenhausen/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_TIESENHAUSEN_DONHOFF@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I_LAA_BRIGITTE_TIESENHAUSEN_GERTRUD_DONHOFF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrud /von Dönhoff/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_TIESENHAUSEN_DONHOFF@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I350170403127",
+      "kind": "INDI",
+      "before": "ae981c0a906bde2a31be2a8c19d81d5ba6c064b0eebf285fcf17b0682691ab6c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 15 MAR 1566",
+        "1 DEAT\n2 DATE BEF 26 AUG 1626",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I350170403129",
+      "kind": "INDI",
+      "before": "dd7864aae8c9009f6cc87ccf95f9197925ca862c69143759988033e4a1acc6ac",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "I_LAA_STACKELBERG_WOLMAR_1592",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wolmar /von Stackelberg/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1592",
+        "1 DEAT\n2 DATE 1652",
+        "1 FAMC @F2010@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@"
+      ]
+    },
+    {
+      "id": "I350036630360",
+      "kind": "INDI",
+      "before": "4356cf094bc4b523829198d61bb0d1e4f0e0b393f3361d8f68ab08e8414b2530",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 27 AUG 1649",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P6@"
+      ]
+    },
+    {
+      "id": "I_LAA_H25_FLORESTINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florestine Marie /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 FAMS @F_LAA_H25_FLORESTINE@",
+        "1 BIRT\n2 DATE 9 NOV 1830\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 DEAT\n2 DATE 3 SEP 1849\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H25_ANTOINETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Antoinette /Orso/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 FAMS @F_LAA_H25_ANTOINETTE@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H25_FLORISCA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florisca /Bourgeois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 FAMS @F_LAA_H25_FLORISCA@",
+        "1 BIRT\n2 DATE 23 OCT 1840\n2 SOUR @S_LAA_H25_TRAHAN_POCHE@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
       ]
     },
     {
@@ -43653,6 +43960,175 @@
         "1 WIFE @I_LAA_DU9_CELESTINE@",
         "1 SOUR @S_LAA_DU9_LUC_MARR@",
         "1 MARR\n2 DATE 25 JAN 1836\n2 SOUR @S_LAA_DU9_LUC_MARR@"
+      ]
+    },
+    {
+      "id": "F1724",
+      "kind": "FAM",
+      "before": "c769525ce4bf9e355b49c001f5810333d84cae9f9054627644a572127d72b825",
+      "drop": [
+        "1 WIFE @I350170691192@",
+        "1 CHIL @I350170691421@"
+      ],
+      "add": [
+        "1 CHIL @I_LAA_STACKELBERG_JOHANN_ELDER@",
+        "1 CHIL @I_LAA_STACKELBERG_JOHANN_YOUNGER@",
+        "1 CHIL @I_LAA_STACKELBERG_MAJIN@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_ARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_STACKELBERG_ARENT_FATHER@",
+        "1 CHIL @I350170691190@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F_LAA_ENGEDES_JURGEN_MARGARETHA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ENGEDES_JURGEN_KAMBY@",
+        "1 WIFE @I_LAA_ENGEDES_MARGARETHA_NN@",
+        "1 CHIL @I_LAA_STACKELBERG_NN_ENGEDES@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_ENGEDES_UNION",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350170691190@",
+        "1 WIFE @I_LAA_STACKELBERG_NN_ENGEDES@",
+        "1 MARR\n2 DATE BEF 1504",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F_LAA_STACKELBERG_ANNA_UNION",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350170691190@",
+        "1 WIFE @I350170691192@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F2301",
+      "kind": "FAM",
+      "before": "5a4bee9189ba769124dd33141a70152b1104e525c899f4e20acc23a874eadc5f",
+      "drop": [
+        "1 HUSB @I350170692488@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_JOHAN_VON_LODE_GERTICKE@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P4@"
+      ]
+    },
+    {
+      "id": "F_LAA_TIESENHAUSEN_DONHOFF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BRIGITTE_TIESENHAUSEN_DETLOF@",
+        "1 WIFE @I_LAA_BRIGITTE_TIESENHAUSEN_GERTRUD_DONHOFF@",
+        "1 CHIL @I350170690207@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "F1904",
+      "kind": "FAM",
+      "before": "75ac2de47eae0c5601157ff7ee0848feb769a1ccc07aec474f0931b39e575c66",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE BEF 24 FEB 1543",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "F2010",
+      "kind": "FAM",
+      "before": "1869923ecfa124f72ba2408c69ea26844990f3dab612665f9562eb11cc524ff4",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE BEF 1586",
+        "1 CHIL @I_LAA_STACKELBERG_WOLMAR_1592@",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "F1916",
+      "kind": "FAM",
+      "before": "e9761a68926a13e62f8014ad52ac6666d6c35e299f2a177becf1a30435ce984c",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 1568",
+        "1 SOUR @S_LAA_RIDDARHUSET_STACKELBERG_113_P5@"
+      ]
+    },
+    {
+      "id": "F1929",
+      "kind": "FAM",
+      "before": "4be4bc547413f12b28c3d14a3f927b10c4cc56da16c38578a70c806d1a6d3203",
+      "drop": [
+        "1 CHIL @I352464668436@",
+        "1 CHIL @I352464668437@",
+        "1 CHIL @I352464668438@",
+        "1 CHIL @I352464668439@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_H25_FLORESTINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU9_AL@",
+        "1 WIFE @I_LAA_H25_FLORESTINE@",
+        "1 SOUR @S_LAA_H25_STMICHAEL_POCHE@",
+        "1 MARR\n2 DATE 28 SEP 1848\n2 PLAC St. James Parish, Louisiana\n2 SOUR @S_LAA_H25_STMICHAEL_POCHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H25_ANTOINETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU9_LO@",
+        "1 WIFE @I_LAA_H25_ANTOINETTE@",
+        "1 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 MARR\n2 DATE 2 SEP 1850\n2 PLAC St. James Parish, Louisiana\n2 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H25_FLORISCA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU9_LO@",
+        "1 WIFE @I_LAA_H25_FLORISCA@",
+        "1 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 MARR\n2 DATE NOV 1866\n2 PLAC St. James Parish, Louisiana\n2 SOUR @S_LAA_H25_STJAMES_MARR@",
+        "1 SOUR @S_LAA_H25_TRAHAN_POCHE@"
       ]
     },
     {
@@ -58136,6 +58612,16 @@
       ]
     },
     {
+      "id": "S_LAA_H25_STMICHAEL_POCHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Louisiana GenWeb St Michael Cemetery O-Z; Henrique Victorin, Ludger and Florestine Marie Poche entries; cemetery compilation, original not inspected.",
+        "1 WWW https://www.lagenweb.org/stjames/cemeteries/StMichael/1SMA03.html"
+      ]
+    },
+    {
       "id": "S_LAA_DU9_CLAIR",
       "kind": "SOUR",
       "before": null,
@@ -58143,6 +58629,26 @@
       "add": [
         "1 TITL Diocese of Baton Rouge Catholic Church Records vol.4 SJA-3,416 birth/baptism and SMI-8,52 burial name both parents; cited transcription, original image not inspected.",
         "1 WWW https://www.wikitree.com/wiki/Poche-390"
+      ]
+    },
+    {
+      "id": "S_LAA_H25_TRAHAN_POCHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette, Trahan collection 544 narrative p.2683; Louis Ovide Poche spouses and birth; exact marriage dates conflict with index.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2683"
+      ]
+    },
+    {
+      "id": "S_LAA_H25_STJAMES_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St James Parish marriage index; Ovide Poche and Marie Antoinett Orso, 2 Sep 1850; Louis Ovide Poche and Floriska Bourgeois, November 1866 (two index dates).",
+        "1 WWW https://www.ahgp.org/la/LaMarriages/stjames3.html"
       ]
     },
     {
@@ -58163,6 +58669,36 @@
       "add": [
         "1 TITL Diocese of Baton Rouge Catholic Church Records vol.4 SMI-3,164 baptism names both parents; cited transcription, original image not inspected.",
         "1 WWW https://www.wikitree.com/wiki/Poche-166"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STACKELBERG_113_P4",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Stackelberg 113, 2026, p4 families -4:1 and -3:1, 1544 inheritance",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/3"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STACKELBERG_113_P5",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Stackelberg 113, 2026, p5 families -2:1, -2:2, -1:1",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/4"
+      ]
+    },
+    {
+      "id": "S_LAA_RIDDARHUSET_STACKELBERG_113_P6",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Stackelberg 113, 2026, p6 families -1:1 and 1:1",
+        "1 WWW https://minerva.riddarhuset.se/wp-json/riddarhuset/v1/pdf-image/191761/60013/medium-res/5"
       ]
     },
     {
@@ -60301,6 +60837,54 @@
       "retire": true
     },
     {
+      "id": "I350170692488",
+      "kind": "INDI",
+      "before": "323adcd41cceb814642a21882c15cbbe562a2c86a57c372151c241c42919fc4b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350170691421",
+      "kind": "INDI",
+      "before": "3ebca88924f7b47d52b32094aa32760c02bfc6ec4579d7110deffcb80759b09a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352464668436",
+      "kind": "INDI",
+      "before": "f181dae82989a2bc281fbbda9e965f8e7d5ff8a581f216dd1498f5802325ed9b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352464668437",
+      "kind": "INDI",
+      "before": "ae0f63ffcaebe38c984cd5168786af1bd06363e80c6653fdec579ed46b96be38",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352464668438",
+      "kind": "INDI",
+      "before": "8ccadb906120c847408bef5e095a56e34b76a610f9f47eb37763bab3c9bb9975",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352464668439",
+      "kind": "INDI",
+      "before": "8478a1e07515f49acbc7c63c0406fc4504d84e1f39d0b6fb48e150178900ff22",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -60621,6 +61205,14 @@
     [
       "I352464937730",
       "I352464594310"
+    ],
+    [
+      "I352464668437",
+      "I352466234492"
+    ],
+    [
+      "I352464668439",
+      "I352466234334"
     ]
   ],
   "aliasHistoricalYears": [

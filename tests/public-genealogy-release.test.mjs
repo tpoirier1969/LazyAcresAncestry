@@ -208,6 +208,18 @@ assert.deepEqual(after.families.get('F1931').children.sort(),['I352464594308','I
 assert.equal(after.families.get('F1931').wife,'I352464594310');
 for(const id of ['F1789','F1835'])assert(!after.families.has(id));
 for(const id of ['I352464937525','I352464937730'])assert(patch.aliases.some(([from,to])=>from===id&&to==='I352464594310'));
+// Inheritance lists six children but does not identify their mothers.
+assert.equal(after.families.get('F1724').husb,'I350170691190');
+assert(!after.families.get('F1724').wife);
+assert.equal(after.families.get('F1724').children.length,6);
+assert.equal(after.families.get('F_LAA_STACKELBERG_ANNA_UNION').wife,'I350170691192');
+assert.equal(after.families.get('F2301').husb,'I_LAA_JOHAN_VON_LODE_GERTICKE');
+assert(!after.individuals.has('I350170692488'));
+assert(!after.individuals.has('I350170691421'));
+// Wrong family-role imports removed without projecting private identities.
+assert.equal(after.families.get('F1929').children.length,4);
+for(const id of ['I352464668436','I352464668437','I352464668438','I352464668439'])assert(!after.individuals.has(id));
+
 
 
 

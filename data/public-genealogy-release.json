@@ -2168,18 +2168,8 @@
       ],
       "add": [
         "1 SOUR @S_LAA_BEATRIX_ROBERT_HENRYPROJECT@",
-        "1 DEAT\n2 DATE BEF 1000\n2 SOUR @S_LAA_BEATRIX_ROBERT_HENRYPROJECT@"
-      ]
-    },
-    {
-      "id": "I350133273702",
-      "kind": "INDI",
-      "before": "11fee5f422da922d2345adcdad604d5ab4ae19287394c28a7d03c3789ddc869f",
-      "drop": [
-        "1 BIRT"
-      ],
-      "add": [
-        "1 BIRT\n2 PLAC Bohain, Aisne, Picardie, France"
+        "1 DEAT\n2 DATE BEF 1000\n2 SOUR @S_LAA_BEATRIX_ROBERT_HENRYPROJECT@",
+        "1 SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
       ]
     },
     {
@@ -7590,7 +7580,9 @@
         "1 FAMS @F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY@",
         "1 DEAT\n2 DATE 9 SEP 1709\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
         "1 BURI\n2 DATE 9 SEP 1709\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
-        "1 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@"
+        "1 SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
+        "1 FAMC @F_LAA_DU4_MICHEL_GAUTROT@",
+        "1 SOUR @S_LAA_DU4_GFA@"
       ]
     },
     {
@@ -13091,7 +13083,10 @@
         "1 SEX M",
         "1 FAMS @F_LAA_JEAN_DUPUIS_MARGUERITE_RICHARD@",
         "1 BIRT\n2 DATE BEF 1713\n2 PLAC Acadia\n2 SOUR @S_LAA_RICHARD_BLANC_OM@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_OM@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "1 SOUR @S_LAA_DU4_NSA@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@"
       ]
     },
     {
@@ -28968,11 +28963,14 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME James /Messing/",
+        "1 NAME James W. /Messing/",
         "1 SEX M",
-        "1 DEAT\n2 DATE BEF 30 SEP 2008\n2 SOUR @S_LAA_MESSING_HESSLING_OB@",
+        "1 DEAT\n2 DATE 9 AUG 2002\n2 PLAC Brooksville, Florida, USA\n2 SOUR @S_LAA_MESSING_EMMING_J@",
         "1 SOUR @S_LAA_MESSING_HESSLING_OB@",
-        "1 FAMC @F_LAA_MESSING_HESSLING_WILLIAM_MARY@"
+        "1 FAMC @F_LAA_MESSING_HESSLING_WILLIAM_MARY@",
+        "1 FAMS @F_LAA_MESSING_EMMING_JAMES_ULA@",
+        "1 BIRT\n2 DATE 25 JUL 1925\n2 PLAC Ruth, Michigan, USA\n2 SOUR @S_LAA_MESSING_EMMING_J@",
+        "1 SOUR @S_LAA_MESSING_EMMING_J@"
       ]
     },
     {
@@ -29104,7 +29102,9 @@
         "1 SEX F",
         "1 DEAT\n2 DATE 30 AUG 2004\n2 SOUR @S_LAA_MESSING_HESSLING_OB@",
         "1 SOUR @S_LAA_MESSING_HESSLING_OB@",
-        "1 FAMS @F_LAA_MESSING_HESSLING_NORMAN_ELEANOR@"
+        "1 FAMS @F_LAA_MESSING_HESSLING_NORMAN_ELEANOR@",
+        "1 SOUR @S_LAA_MESSING_EMMING_N@",
+        "1 BIRT\n2 DATE 21 FEB 1921\n2 PLAC Harbor Beach, Michigan, USA\n2 SOUR @S_LAA_MESSING_EMMING_N@"
       ]
     },
     {
@@ -29638,7 +29638,9 @@
         "1 SOUR @S_LAA_BR3_CLAUDE@",
         "1 SOUR @S_LAA_BR3_DGAA@",
         "1 SOUR @S_LAA_BR3_RGP@",
-        "1 FAMS @F_LAA_BR3_CLAUDE@"
+        "1 FAMS @F_LAA_BR3_CLAUDE@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@"
       ]
     },
     {
@@ -30171,7 +30173,11 @@
         "1 SEX M",
         "1 SOUR @S_LAA_BR3_DUPUIS@",
         "1 SOUR @S_LAA_BR3_RGP@",
-        "1 FAMS @F_LAA_BR3_MARG_DUPUIS@"
+        "1 FAMS @F_LAA_BR3_MARG_DUPUIS@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_ANTOINE_DUGAS@",
+        "1 SOUR @S_LAA_DU4_BIM@"
       ]
     },
     {
@@ -30225,6 +30231,426 @@
         "1 DEAT\n2 DATE BEF 29 MAR 2007\n2 SOUR @S_LAA_CLEMENT_MESSING_T@",
         "1 SOUR @S_LAA_CLEMENT_MESSING_T@",
         "1 FAMC @F_LAA_CLEMENT_MESSING_CLEMENT_DONNA@"
+      ]
+    },
+    {
+      "id": "I350039331275",
+      "kind": "INDI",
+      "before": "ac3c0fc349dd89a122e5464491c0cf9e640fce3c2f4a256db7ac0b609d82aa5b",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 900 AND 906",
+        "1 SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
+      ]
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_MARY_C",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary C. /Messing/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 APR 1923\n2 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 DEAT\n2 DATE 30 APR 2020\n2 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 FAMC @F_LAA_MESSING_HESSLING_WILLIAM_MARY@",
+        "1 FAMS @F_LAA_MESSING_EMMING_MARY_KENZIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_KENZIE_ESSENMACHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kenzie /Essenmacher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 27 DEC 1963\n2 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 FAMS @F_LAA_MESSING_EMMING_MARY_KENZIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_ULA_RAE_HORTON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ula Rae /Horton/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 SEP 1928\n2 SOUR @S_LAA_MESSING_EMMING_J@",
+        "1 DEAT\n2 DATE 16 JUN 2002\n2 SOUR @S_LAA_MESSING_EMMING_J@",
+        "1 SOUR @S_LAA_MESSING_EMMING_J@",
+        "1 FAMS @F_LAA_MESSING_EMMING_JAMES_ULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martin /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1665",
+        "1 SOUR @S_LAA_DU4_C93@",
+        "1 FAMC @F_LAA_DU4_MICHEL_GAUTROT@",
+        "1 SOUR @S_LAA_DU4_GFA@",
+        "1 FAMS @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_LANDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1670",
+        "1 SOUR @S_LAA_DU4_C93@",
+        "1 FAMC @F492@",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMS @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1634",
+        "1 SOUR @S_LAA_DU4_DGAA@",
+        "1 FAMS @F_LAA_DU4_MICHEL_GAUTROT@",
+        "1 SOUR @S_LAA_DU4_GFA@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_GAUTROT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gautrot/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1636",
+        "1 SOUR @S_LAA_DU4_GFA@",
+        "1 FAMS @F_LAA_DU4_MICHEL_GAUTROT@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_GERMAIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germain /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1689",
+        "1 DEAT\n2 DATE 3 MAY 1776",
+        "1 SOUR @S_LAA_DU4_C93@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_GERMAIN_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_MARIE_JOSEPHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1692",
+        "1 SOUR @S_LAA_DU4_C93@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_JOSEPHE_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_ISABELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1714",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_CECILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1716",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1725",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 FAMS @F_LAA_DU4_ROBICHAUD_MAD@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_MARIE_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1726",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JUL 1708",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_HENRIETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henriette /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 SEP 1710",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 SEP 1712",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 FAMS @F_LAA_DU4_CHARLES_TRAHAN@"
+      ]
+    },
+    {
+      "id": "I40538615358",
+      "kind": "INDI",
+      "before": "f5a0a7ef4657a7cfdbe13024df0c180261088e592a44e0d69d95c72fe3285a4b",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Granger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1717",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_GERMAIN_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Hébert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1711",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_JOSEPHE_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_ROBICHAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Robichaud/ dit Cadet",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1725",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_ROBICHAUD_MAD@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Trahan/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1735",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 FAMS @F_LAA_DU4_CHARLES_TRAHAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_DUGAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1703\n2 PLAC Cobequid, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMS @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_MJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 NOV 1721\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@",
+        "1 FAMS @F_LAA_DU4_AD_MJ_THERIOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_MAD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE MAR 1729\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_ANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1732\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_SIM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Pierre /Dupuis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1734\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1736\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_ANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1731\n2 PLAC Rivière aux Canards, Acadia",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_AD_OZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise Ozide /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1731\n2 PLAC Rivière aux Canards, Acadia",
+        "1 DEAT\n2 DATE 22 NOV 1756",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMC @F_LAA_DU4_ANTOINE_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_PIERRE_T",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Thériot/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1741",
+        "1 DEAT\n2 DATE BEF 27 FEB 1767",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 FAMS @F_LAA_DU4_AD_MJ_THERIOT@"
       ]
     },
     {
@@ -34138,7 +34564,8 @@
         "1 SOUR @S_LAA_LANDRY_F21_A86@",
         "1 SOUR @S_LAA_LANDRY_F21_J@",
         "1 SOUR @S_LAA_LANDRY_F21_W17@",
-        "1 CHIL @I40538615903@"
+        "1 CHIL @I40538615903@",
+        "1 CHIL @I_LAA_DU4_LANDRY@"
       ]
     },
     {
@@ -39457,7 +39884,8 @@
         "1 SOUR @S_LAA_MESSING_HESSLING_OB@",
         "1 SOUR @S_LAA_MESSING_HESSLING_CEC@",
         "1 SOUR @S_LAA_MESSING_HESSLING_MAR@",
-        "1 SOUR @S_LAA_MESSING_HESSLING_GLA@"
+        "1 SOUR @S_LAA_MESSING_HESSLING_GLA@",
+        "1 CHIL @I_LAA_MESSING_HESSLING_MARY_C@"
       ]
     },
     {
@@ -39723,6 +40151,170 @@
         "1 CHIL @I_LAA_CLEMENT_MESSING_RONALD@",
         "1 MARR\n2 DATE 24 JUN 1944\n2 SOUR @S_LAA_CLEMENT_MESSING_D@",
         "1 SOUR @S_LAA_CLEMENT_MESSING_D@"
+      ]
+    },
+    {
+      "id": "F384",
+      "kind": "FAM",
+      "before": "0e79d788ee5326caabc0655eb748f6c84d40164f57fc0e6a0dc5422119af2403",
+      "drop": [
+        "1 WIFE @I350133273702@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
+      ]
+    },
+    {
+      "id": "F_LAA_MESSING_EMMING_MARY_KENZIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MESSING_HESSLING_KENZIE_ESSENMACHER@",
+        "1 WIFE @I_LAA_MESSING_HESSLING_MARY_C@",
+        "1 MARR\n2 DATE 19 OCT 1941\n2 SOUR @S_LAA_MESSING_EMMING_M@",
+        "1 SOUR @S_LAA_MESSING_EMMING_M@"
+      ]
+    },
+    {
+      "id": "F_LAA_MESSING_EMMING_JAMES_ULA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MESSING_HESSLING_JAMES@",
+        "1 WIFE @I_LAA_MESSING_HESSLING_ULA_RAE_HORTON@",
+        "1 MARR\n2 DATE 21 JUN 1947\n2 SOUR @S_LAA_MESSING_EMMING_J@",
+        "1 SOUR @S_LAA_MESSING_EMMING_J@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_MICHEL_GAUTROT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_MICHEL@",
+        "1 WIFE @I_LAA_DU4_GAUTROT@",
+        "1 SOUR @S_LAA_DU4_GFA@",
+        "1 CHIL @I_LAA_DU4_MARTIN@",
+        "1 CHIL @I_LAA_PIERRE_DUPUIS_1672@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_MARTIN_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_MARTIN@",
+        "1 WIFE @I_LAA_DU4_LANDRY@",
+        "1 MARR\n2 DATE ABT 1686",
+        "1 SOUR @S_LAA_DU4_GFAN@",
+        "1 CHIL @I_LAA_JEAN_DUPUIS_RICHARD_1687@",
+        "1 CHIL @I_LAA_BR3_H_ANTOINE_DUPUIS@",
+        "1 CHIL @I_LAA_DU4_GERMAIN@",
+        "1 CHIL @I_LAA_DU4_MARIE_JOSEPHE@",
+        "1 CHIL @I_LAA_DU4_ISABELLE@",
+        "1 CHIL @I_LAA_DU4_CECILE@",
+        "1 CHIL @I_LAA_DU4_MADELEINE@",
+        "1 CHIL @I_LAA_DU4_MARIE_ANNE@",
+        "1 CHIL @I_LAA_DU4_JOSEPH@",
+        "1 CHIL @I_LAA_DU4_HENRIETTE@",
+        "1 CHIL @I_LAA_DU4_CHARLES@",
+        "1 CHIL @I_LAA_BR3_W_CLAUDE@",
+        "1 CHIL @I40538615358@",
+        "1 SOUR @S_LAA_DU4_C93@",
+        "1 SOUR @S_LAA_DU4_BIM@"
+      ]
+    },
+    {
+      "id": "F2408",
+      "kind": "FAM",
+      "before": "aae4aec6a23c7111ba930785e68d9fa1447d9203b45b662cd51cf92e132e0b68",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 4 JUL 1718\n2 PLAC Grand-Pré, Acadia",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_GERMAIN_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_GERMAIN@",
+        "1 WIFE @I_LAA_DU4_GRANGER@",
+        "1 MARR\n2 DATE 3 NOV 1717",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_JOSEPHE_HEBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_HEBERT@",
+        "1 WIFE @I_LAA_DU4_MARIE_JOSEPHE@",
+        "1 MARR\n2 DATE 14 JAN 1711",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_ROBICHAUD_MAD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_ROBICHAUD@",
+        "1 WIFE @I_LAA_DU4_MADELEINE@",
+        "1 MARR\n2 DATE 24 MAY 1725",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_CHARLES_TRAHAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_CHARLES@",
+        "1 WIFE @I_LAA_DU4_TRAHAN@",
+        "1 MARR\n2 DATE ABT 1735",
+        "1 SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_ANTOINE_DUGAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_BR3_H_ANTOINE_DUPUIS@",
+        "1 WIFE @I_LAA_DU4_DUGAS@",
+        "1 MARR\n2 DATE 1719",
+        "1 SOUR @S_LAA_DU4_BIM@",
+        "1 CHIL @I_LAA_DU4_AD_MJ@",
+        "1 CHIL @I_LAA_DU4_AD_MAD@",
+        "1 CHIL @I_LAA_DU4_AD_ANT@",
+        "1 CHIL @I_LAA_DU4_AD_SIM@",
+        "1 CHIL @I_LAA_DU4_AD_MARG@",
+        "1 CHIL @I_LAA_DU4_AD_ANN@",
+        "1 CHIL @I_LAA_DU4_AD_OZ@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_AD_MJ_THERIOT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_DU4_PIERRE_T@",
+        "1 WIFE @I_LAA_DU4_AD_MJ@",
+        "1 SOUR @S_LAA_DU4_BIM@"
       ]
     },
     {
@@ -41048,6 +41640,16 @@
       "add": [
         "1 TITL The Henry Project, Béatrix (wife of Robert I), with the charter of 26 March 931 and discussion of disputed dates and parentage",
         "1 WWW https://fasg.org/projects/henryproject/data/beatr001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_HERIBERT_I_HENRYPROJECT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project: Heribert I — wife unknown, Beatrix paternity disputed",
+        "1 WWW https://fasg.org/projects/henryproject/data/herib001.htm"
       ]
     },
     {
@@ -44834,6 +45436,16 @@
       ]
     },
     {
+      "id": "S_LAA_DU4_GFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Ancêtre vol5 no8 p18, Faucher family reconstruction based on historical Acadian enumeration; Dupuis family",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V05-N08.pdf#page=18"
+      ]
+    },
+    {
       "id": "S_LAA_FRANCOISE_BOUDROT_DGFA",
       "kind": "SOUR",
       "before": null,
@@ -47266,6 +47878,26 @@
       "add": [
         "1 TITL Nova Scotia Archives RG1 v26, 1 August 1713 marriage Jean Dupuis and Marguerite Richard names late Alexandre and Isabelle Petitpas",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1291"
+      ]
+    },
+    {
+      "id": "S_LAA_DU4_NSA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p306 Jean Dupuis and Marguerite Richard marriage 1 Aug 1713, official register index",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1291"
+      ]
+    },
+    {
+      "id": "S_LAA_DU4_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 110334 (cites White DGFA, church registers, Belle-Île declarations), Martin Dupuis and Marie Landry; original images uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=110334"
       ]
     },
     {
@@ -53383,6 +54015,26 @@
       ]
     },
     {
+      "id": "S_LAA_MESSING_EMMING_J",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL James W. Messing (13 August 2002) and Ula Rae Horton Messing (18 June 2002), Huron Daily Tribune obituary transcripts",
+        "1 WWW https://migenweb.org/huron/research/MESSING_obits.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MESSING_EMMING_N",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Norman H. Messing, Huron Daily Tribune 2 October 2008 and Eleanor E. Swartz Messing, 31 August 2004, obituary transcripts",
+        "1 WWW https://migenweb.org/huron/research/MESSING_obits.htm"
+      ]
+    },
+    {
       "id": "S_LAA_MESSING_HESSLING_CHA",
       "kind": "SOUR",
       "before": null,
@@ -53463,6 +54115,16 @@
       ]
     },
     {
+      "id": "S_LAA_DU4_BIM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Belle-Île declarations 27 February 1767 Marie Josèphe Dupuis and 28 February Laurent Babin, transcription; note conflicting paternal grandparents and age estimates",
+        "1 WWW https://www.acadian-home.org/declarations-BIM.html"
+      ]
+    },
+    {
       "id": "S_LAA_CLEMENT_MESSING_D",
       "kind": "SOUR",
       "before": null,
@@ -53492,6 +54154,37 @@
       "add": [
         "1 TITL Huron Daily Tribune, Thomas James Schumacher obituary, 2 April 2007, transcription",
         "1 WWW https://migenweb.org/huron/research/N_Z_obits.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_MESSING_EMMING_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mary C. Messing Essenmacher obituary, Ramsey Funeral Home via Thumbnet, 30 April 2020",
+        "1 WWW https://thumbnet.net/obits/results.php?page=13&year=2020",
+        "1 _PHOTO @I_LAA_MESSING_HESSLING_MARY_C@"
+      ]
+    },
+    {
+      "id": "S_LAA_DU4_C93",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1693 Acadie census transcription, Martin Dupuis household",
+        "1 WWW https://www.acadian-home.org/census1693.html"
+      ]
+    },
+    {
+      "id": "S_LAA_DU4_DGAA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL DGAA Dupuis, White and parish record citations; original register uninspected",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-d3.php"
       ]
     },
     {
@@ -55387,6 +56080,14 @@
       "id": "I350039833188",
       "kind": "INDI",
       "before": "a48a40720d4a9388b10cb8e448454e599313479b7a00d9c2b2ad0d0262dff60d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350133273702",
+      "kind": "INDI",
+      "before": "11fee5f422da922d2345adcdad604d5ab4ae19287394c28a7d03c3789ddc869f",
       "drop": [],
       "add": [],
       "retire": true

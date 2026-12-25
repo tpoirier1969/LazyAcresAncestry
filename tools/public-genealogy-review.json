@@ -1324,16 +1324,8 @@
       ],
       "take": [
         "SOUR @S_LAA_BEATRIX_ROBERT_HENRYPROJECT@",
-        "DEAT"
-      ]
-    },
-    {
-      "id": "I350133273702",
-      "drop": [
-        "BIRT"
-      ],
-      "take": [
-        "BIRT"
+        "DEAT",
+        "SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
       ]
     },
     {
@@ -5600,7 +5592,9 @@
         "FAMS @F_LAA_PIERRE_DUPUIS_MADELEINE_LANDRY@",
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@"
+        "SOUR @S_LAA_PIERRE_DUPUIS_1709_BURIAL@",
+        "FAMC @F_LAA_DU4_MICHEL_GAUTROT@",
+        "SOUR @S_LAA_DU4_GFA@"
       ]
     },
     {
@@ -10045,7 +10039,10 @@
     {
       "id": "I_LAA_JEAN_DUPUIS_RICHARD_1687",
       "take": [
-        "SOUR @S_LAA_RICHARD_BLANC_OM@"
+        "SOUR @S_LAA_RICHARD_BLANC_OM@",
+        "SOUR @S_LAA_DU4_NSA@",
+        "FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "SOUR @S_LAA_DU4_GFAN@"
       ]
     },
     {
@@ -15966,6 +15963,111 @@
     },
     {
       "id": "I_LAA_CLEMENT_MESSING_RONALD"
+    },
+    {
+      "id": "I350039331275",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_MARY_C"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_KENZIE_ESSENMACHER"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_ULA_RAE_HORTON"
+    },
+    {
+      "id": "I_LAA_DU4_MARTIN"
+    },
+    {
+      "id": "I_LAA_DU4_LANDRY"
+    },
+    {
+      "id": "I_LAA_DU4_MICHEL"
+    },
+    {
+      "id": "I_LAA_DU4_GAUTROT"
+    },
+    {
+      "id": "I_LAA_DU4_GERMAIN"
+    },
+    {
+      "id": "I_LAA_DU4_MARIE_JOSEPHE"
+    },
+    {
+      "id": "I_LAA_DU4_ISABELLE"
+    },
+    {
+      "id": "I_LAA_DU4_CECILE"
+    },
+    {
+      "id": "I_LAA_DU4_MADELEINE"
+    },
+    {
+      "id": "I_LAA_DU4_MARIE_ANNE"
+    },
+    {
+      "id": "I_LAA_DU4_JOSEPH"
+    },
+    {
+      "id": "I_LAA_DU4_HENRIETTE"
+    },
+    {
+      "id": "I_LAA_DU4_CHARLES"
+    },
+    {
+      "id": "I40538615358",
+      "take": [
+        "FAMC @F_LAA_DU4_MARTIN_LANDRY@",
+        "SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_DU4_GRANGER"
+    },
+    {
+      "id": "I_LAA_DU4_HEBERT"
+    },
+    {
+      "id": "I_LAA_DU4_ROBICHAUD"
+    },
+    {
+      "id": "I_LAA_DU4_TRAHAN"
+    },
+    {
+      "id": "I_LAA_DU4_DUGAS"
+    },
+    {
+      "id": "I_LAA_DU4_AD_MJ"
+    },
+    {
+      "id": "I_LAA_DU4_AD_MAD"
+    },
+    {
+      "id": "I_LAA_DU4_AD_ANT"
+    },
+    {
+      "id": "I_LAA_DU4_AD_SIM"
+    },
+    {
+      "id": "I_LAA_DU4_AD_MARG"
+    },
+    {
+      "id": "I_LAA_DU4_AD_ANN"
+    },
+    {
+      "id": "I_LAA_DU4_AD_OZ"
+    },
+    {
+      "id": "I_LAA_DU4_PIERRE_T"
     }
   ],
   "families": [
@@ -18847,7 +18949,8 @@
         "SOUR @S_LAA_LANDRY_F21_A86@",
         "SOUR @S_LAA_LANDRY_F21_J@",
         "SOUR @S_LAA_LANDRY_F21_W17@",
-        "CHIL @I40538615903@"
+        "CHIL @I40538615903@",
+        "CHIL @I_LAA_DU4_LANDRY@"
       ]
     },
     {
@@ -20744,6 +20847,53 @@
     },
     {
       "id": "F_LAA_CLEMENT_MESSING_CLEMENT_DONNA"
+    },
+    {
+      "id": "F384",
+      "take": [
+        "SOUR @S_LAA_HERIBERT_I_HENRYPROJECT@"
+      ],
+      "drop": [
+        "WIFE @I350133273702@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_MESSING_EMMING_MARY_KENZIE"
+    },
+    {
+      "id": "F_LAA_MESSING_EMMING_JAMES_ULA"
+    },
+    {
+      "id": "F_LAA_DU4_MICHEL_GAUTROT"
+    },
+    {
+      "id": "F_LAA_DU4_MARTIN_LANDRY"
+    },
+    {
+      "id": "F2408",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_DU4_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_DU4_GERMAIN_GRANGER"
+    },
+    {
+      "id": "F_LAA_DU4_JOSEPHE_HEBERT"
+    },
+    {
+      "id": "F_LAA_DU4_ROBICHAUD_MAD"
+    },
+    {
+      "id": "F_LAA_DU4_CHARLES_TRAHAN"
+    },
+    {
+      "id": "F_LAA_DU4_ANTOINE_DUGAS"
+    },
+    {
+      "id": "F_LAA_DU4_AD_MJ_THERIOT"
     }
   ],
   "retire": [
@@ -20952,7 +21102,8 @@
     "F420",
     "F2823",
     "I350039396147",
-    "I350039833188"
+    "I350039833188",
+    "I350133273702"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -39760,6 +39911,41 @@
       "id": "I_LAA_MESSING_HESSLING_CLEMENT",
       "sourceId": "S_LAA_CLEMENT_MESSING_C",
       "url": "https://www.michigansthumb.com/news/article/Obituaries-for-Wednesday-December-16-2009-7302156.php"
+    },
+    {
+      "id": "I350039331275",
+      "sourceId": "S_LAA_HERIBERT_I_HENRYPROJECT",
+      "url": "https://fasg.org/projects/henryproject/data/herib001.htm"
+    },
+    {
+      "id": "I350039331242",
+      "sourceId": "S_LAA_HERIBERT_I_HENRYPROJECT",
+      "url": "https://fasg.org/projects/henryproject/data/herib001.htm"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_MARY_C",
+      "sourceId": "S_LAA_MESSING_EMMING_M",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2020"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_KENZIE_ESSENMACHER",
+      "sourceId": "S_LAA_MESSING_EMMING_M",
+      "url": "https://thumbnet.net/obits/results.php?page=13&year=2020"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_ULA_RAE_HORTON",
+      "sourceId": "S_LAA_MESSING_EMMING_J",
+      "url": "https://migenweb.org/huron/research/MESSING_obits.htm"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_JAMES",
+      "sourceId": "S_LAA_MESSING_EMMING_J",
+      "url": "https://migenweb.org/huron/research/MESSING_obits.htm"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_ELEANOR_SWARTZ",
+      "sourceId": "S_LAA_MESSING_EMMING_N",
+      "url": "https://migenweb.org/huron/research/MESSING_obits.htm"
     }
   ],
   "historicalAliasEvidence": [
@@ -40106,6 +40292,10 @@
     {
       "id": "I_LAA_CLEMENT_MESSING_KEVIN",
       "sourceId": "S_LAA_CLEMENT_MESSING_K"
+    },
+    {
+      "id": "I_LAA_MESSING_HESSLING_MARY_C",
+      "sourceId": "S_LAA_MESSING_EMMING_M"
     }
   ],
   "aliasMedia": [

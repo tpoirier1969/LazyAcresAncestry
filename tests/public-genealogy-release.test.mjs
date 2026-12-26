@@ -438,3 +438,11 @@ try {
 } finally {globalThis.fetch=oldFetch;delete globalThis.window;delete globalThis.document;}
 console.log('Released genealogy is verified against the archived baseline, isolates reviewed historical people, and preserves the old site on mismatch.');
 
+assert.equal(after.individuals.get('I350036436401').birth.date,'ABT 1580');
+assert(!after.individuals.get('I350036436401').rawLines.includes('2 DATE 1570'));
+assert.equal(after.individuals.get('I350036436526').death.date,'AFT 4 MAY 1602');
+assert.equal(after.individuals.get('I350036528032').birth.date,'25 MAY 1629');
+assert.equal(after.individuals.get('I350036528032').death.date,'31 JUL 1697');
+assert.equal(after.families.get('F_LAA_IHERING_CHRISTIAN').children.length,5);
+assert.deepEqual(after.families.get('F_LAA_IHERING_FATHER_ONLY').children,['I_LAA_IHERING_ELSA']);
+assert(!after.families.get('F_LAA_IHERING_FATHER_ONLY').wife);

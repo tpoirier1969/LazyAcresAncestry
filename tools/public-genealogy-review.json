@@ -19745,7 +19745,8 @@
         "DEAT",
         "BURI",
         "SOUR @S_LAA_OULAINEN_DEATH1774@",
-        "SOUR @S_LAA_OULAINEN_RK1771_P37@"
+        "SOUR @S_LAA_OULAINEN_RK1771_P37@",
+        "SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -19761,7 +19762,8 @@
         "BURI",
         "SOUR @S_LAA_OULAINEN_DEATH1780@",
         "SOUR @S_LAA_OULAINEN_RK1771_P37@",
-        "SOUR @S_LAA_OULAINEN_RK1777_P50@"
+        "SOUR @S_LAA_OULAINEN_RK1777_P50@",
+        "SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -19911,6 +19913,142 @@
     },
     {
       "id": "I_LAA_H1245_PHI0"
+    },
+    {
+      "id": "I350193580286",
+      "take": [
+        "SOUR @S_LAA_OULAINEN_BIRTH1777_80@",
+        "BIRT",
+        "CHR"
+      ],
+      "drop": [
+        "BIRT",
+        "CHR"
+      ]
+    },
+    {
+      "id": "I_LAA_OULAINEN_CHRISTIAN_261345"
+    },
+    {
+      "id": "I40538616390",
+      "take": [
+        "SOUR @S_LAA_H1345_WHITE_COMMIS@",
+        "SOUR @S_LAA_H1345_CAPLAN@",
+        "BIRT",
+        "FAMC @F1711@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_EPH"
+    },
+    {
+      "id": "I_LAA_H1345_P_MA"
+    },
+    {
+      "id": "I_LAA_H1345_P_CP"
+    },
+    {
+      "id": "I_LAA_H1345_P_EP"
+    },
+    {
+      "id": "I_LAA_H1345_P_FP"
+    },
+    {
+      "id": "I_LAA_H1345_P_PP"
+    },
+    {
+      "id": "I_LAA_H1345_P_AP"
+    },
+    {
+      "id": "I_LAA_H1345_P_AN"
+    },
+    {
+      "id": "I_LAA_H1345_P_PI"
+    },
+    {
+      "id": "I_LAA_H1345_P_JP"
+    },
+    {
+      "id": "I_LAA_H1345_P_FI"
+    },
+    {
+      "id": "I40538616391",
+      "take": [
+        "FAMS @F_LAA_H1345_PIERRE@",
+        "SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "FAMS @F_LAA_H1345_PIERRE2@",
+        "SOUR @S_LAA_H1345_PIERRE_FLUET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_FLU"
+    },
+    {
+      "id": "I_LAA_H1345_SCH"
+    },
+    {
+      "id": "I_LAA_H1345_M_AND"
+    },
+    {
+      "id": "I_LAA_H1345_M_GEN"
+    },
+    {
+      "id": "I_LAA_H1345_M_LOU"
+    },
+    {
+      "id": "I40538616507",
+      "take": [
+        "FAMS @F_LAA_H1345_MAXIME@",
+        "SOUR @S_LAA_H1345_MAXIME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_NIC"
+    },
+    {
+      "id": "I_LAA_H1345_A_MM"
+    },
+    {
+      "id": "I_LAA_H1345_A_T"
+    },
+    {
+      "id": "I_LAA_H1345_A_G"
+    },
+    {
+      "id": "I_LAA_H1345_A_E"
+    },
+    {
+      "id": "I_LAA_H1345_A_TH"
+    },
+    {
+      "id": "I_LAA_H1345_OLI"
+    },
+    {
+      "id": "I_LAA_H1345_L_MO"
+    },
+    {
+      "id": "I_LAA_H1345_L_MD"
+    },
+    {
+      "id": "I_LAA_H1345_L_EMJ"
+    },
+    {
+      "id": "I_LAA_H1345_L_A"
+    },
+    {
+      "id": "I_LAA_H1345_L_L"
+    },
+    {
+      "id": "I_LAA_H1345_L_P"
+    },
+    {
+      "id": "I_LAA_SIMON_NAMYSLOWSKI_1896"
+    },
+    {
+      "id": "I_LAA_MARZIANNA_KRYGEL_1896"
     }
   ],
   "families": [
@@ -26026,7 +26164,8 @@
       "id": "F2514",
       "take": [
         "CHIL @I_LAA_OULAINEN_1_261245@",
-        "CHIL @I_LAA_OULAINEN_2_261245@"
+        "CHIL @I_LAA_OULAINEN_2_261245@",
+        "SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -26098,6 +26237,33 @@
     },
     {
       "id": "F_LAA_H1245_PLAC1"
+    },
+    {
+      "id": "F1711",
+      "take": [
+        "CHIL @I40538616390@"
+      ],
+      "drop": [
+        "CHIL @I350185306467@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_PIERRE"
+    },
+    {
+      "id": "F_LAA_H1345_PIERRE2"
+    },
+    {
+      "id": "F_LAA_H1345_MAXIME"
+    },
+    {
+      "id": "F_LAA_H1345_ANDRE"
+    },
+    {
+      "id": "F_LAA_H1345_LOUIS"
+    },
+    {
+      "id": "F_LAA_NAMYSLOWSKI_KRYGEL"
     }
   ],
   "retire": [
@@ -26395,7 +26561,8 @@
     "I48570996928",
     "I48570996932",
     "I350123509966",
-    "I350123510222"
+    "I350123510222",
+    "I350185306467"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -26445,7 +26612,8 @@
     "I350133272771",
     "I350039396149",
     "I350122432301",
-    "I48570996928"
+    "I48570996928",
+    "I350185306467"
   ],
   "retainAliasRecords": [
     {
@@ -48157,6 +48325,46 @@
       "id": "I_LAA_OULAINEN_19_261245",
       "sourceId": "S_LAA_OULAINEN_TRANS1777",
       "url": "https://perttuveikko.kapsi.fi/doku.php?id=oulainen_rk1777"
+    },
+    {
+      "id": "I350193580286",
+      "sourceId": "S_LAA_OULAINEN_BIRTH1777_80",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/oulainen/syntyneet-vihityt-kuolleet_1764-1793_ik341/80.htm"
+    },
+    {
+      "id": "I_LAA_OULAINEN_CHRISTIAN_261345",
+      "sourceId": "S_LAA_OULAINEN_BIRTH1777_80",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/oulainen/syntyneet-vihityt-kuolleet_1764-1793_ik341/80.htm"
+    },
+    {
+      "id": "I40538615653",
+      "sourceId": "S_LAA_PYHAJOKI_MARR1725_11",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/11.htm"
+    },
+    {
+      "id": "I40538615655",
+      "sourceId": "S_LAA_PYHAJOKI_MARR1725_11",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/11.htm"
+    },
+    {
+      "id": "I40538616390",
+      "sourceId": "S_LAA_H1345_WHITE_COMMIS",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1982-1984.pdf#page=105"
+    },
+    {
+      "id": "I_LAA_SIMON_NAMYSLOWSKI_1896",
+      "sourceId": "S_LAA_ZERKOW_1896_69_NAMYSLOWSKA",
+      "url": "https://poznan-project.psnc.pl/index.php?lang=en"
+    },
+    {
+      "id": "I_LAA_MARZIANNA_KRYGEL_1896",
+      "sourceId": "S_LAA_ZERKOW_1896_69_NAMYSLOWSKA",
+      "url": "https://poznan-project.psnc.pl/index.php?lang=en"
+    },
+    {
+      "id": "I_LAA_SZOSTEK_0845_NAMYSLOWSKA",
+      "sourceId": "S_LAA_ZERKOW_1896_69_NAMYSLOWSKA",
+      "url": "https://poznan-project.psnc.pl/index.php?lang=en"
     }
   ],
   "historicalAliasEvidence": [
@@ -48285,6 +48493,12 @@
       "year": 1673,
       "sourceId": "S_LAA_GABRIELLE_FOREST_DGAA",
       "from": "I48570996928"
+    },
+    {
+      "from": "I350185306467",
+      "to": "I40538616390",
+      "year": 1741,
+      "sourceId": "S_LAA_H1345_WHITE_COMMIS"
     }
   ],
   "publicPhotoSubjects": [

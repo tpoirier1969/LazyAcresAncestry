@@ -39473,7 +39473,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1879\n2 SOUR @S_LAA_SZOSTEK_0845_SZ@",
         "1 SOUR @S_LAA_SZOSTEK_0845_SZ@",
-        "1 FAMS @F_LAA_SZOSTEK_0845_ADALBERT@"
+        "1 FAMS @F_LAA_SZOSTEK_0845_ADALBERT@",
+        "1 FAMC @F_LAA_NAMYSLOWSKI_KRYGEL@",
+        "1 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@"
       ]
     },
     {
@@ -42215,7 +42217,8 @@
         "1 DEAT\n2 DATE 29 APR 1774\n2 PLAC Oulainen, Finland\n2 SOUR @S_LAA_OULAINEN_DEATH1774@",
         "1 BURI\n2 DATE 12 MAY 1774\n2 PLAC Oulainen, Finland\n2 SOUR @S_LAA_OULAINEN_DEATH1774@",
         "1 SOUR @S_LAA_OULAINEN_DEATH1774@",
-        "1 SOUR @S_LAA_OULAINEN_RK1771_P37@"
+        "1 SOUR @S_LAA_OULAINEN_RK1771_P37@",
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -42232,7 +42235,8 @@
         "1 BURI\n2 DATE 16 APR 1780\n2 PLAC Oulainen, Finland\n2 SOUR @S_LAA_OULAINEN_DEATH1780@",
         "1 SOUR @S_LAA_OULAINEN_DEATH1780@",
         "1 SOUR @S_LAA_OULAINEN_RK1771_P37@",
-        "1 SOUR @S_LAA_OULAINEN_RK1777_P50@"
+        "1 SOUR @S_LAA_OULAINEN_RK1777_P50@",
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -42901,6 +42905,492 @@
         "1 SEX F",
         "1 FAMS @F_LAA_H1245_PHI0@",
         "1 SOUR @S_LAA_H1245_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "I350193580286",
+      "kind": "INDI",
+      "before": "bc7da4753ba716f794b684b2822951ef064cd1ded0708976b5ec8e230c2164c1",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 15 DEC 1777\n2 PLAC Oulainen, Törmäkangas, Finland",
+        "1 CHR\n2 DATE 15 DEC 1777\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_OULAINEN_BIRTH1777_80@"
+      ]
+    },
+    {
+      "id": "I_LAA_OULAINEN_CHRISTIAN_261345",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christian Andersson /Törmäkangas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 JAN 1778\n2 PLAC Oulainen, Finland",
+        "1 CHR\n2 DATE 7 JAN 1778\n2 PLAC Oulainen, Finland",
+        "1 FAMC @F_LAA_OULAINEN_ANDERS_MARIA_261245@",
+        "1 SOUR @S_LAA_OULAINEN_BIRTH1777_80@"
+      ]
+    },
+    {
+      "id": "I40538616390",
+      "kind": "INDI",
+      "before": "47c27dfb79f556a47d52c82586b042a28f3d42d2b44b49b129e526db0ad101f6",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 12 NOV 1741\n2 PLAC Beaubassin, Acadie",
+        "1 FAMC @F1711@",
+        "1 SOUR @S_LAA_H1345_WHITE_COMMIS@",
+        "1 SOUR @S_LAA_H1345_CAPLAN@",
+        "1 NAME Charles Poirier /dit Commis/\n2 GIVN Charles Poirier\n2 SURN dit Commis"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_EPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euphrosine /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 APR 1776",
+        "1 DEAT\n2 DATE 11 FEB 1829",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMS @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_MA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1797",
+        "1 DEAT\n2 DATE 22 DEC 1861",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_CP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 APR 1799",
+        "1 DEAT\n2 DATE 25 MAY 1839",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_EP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euphrosine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 NOV 1800",
+        "1 DEAT\n2 DATE 4 FEB 1853",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_FP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Felix /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 SEP 1807",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_PP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Polycarpe /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 JUL 1812",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_AP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 AUG 1815",
+        "1 DEAT\n2 DATE 1 NOV 1908",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_AN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelique /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 APR 1819",
+        "1 DEAT\n2 DATE 5 FEB 1908",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_PI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1803",
+        "1 DEAT\n2 DATE 16 FEB 1846",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_JP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 NOV 1809",
+        "1 DEAT\n2 DATE 28 NOV 1809",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_P_FI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fidele /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 AUG 1815",
+        "1 DEAT\n2 DATE 4 NOV 1815",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMC @F_LAA_H1345_PIERRE@"
+      ]
+    },
+    {
+      "id": "I40538616391",
+      "kind": "INDI",
+      "before": "f19e6656725d61a3df7165c009db69bc61009121aa691190b541ba8d0e046a3a",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H1345_PIERRE@",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
+        "1 FAMS @F_LAA_H1345_PIERRE2@",
+        "1 SOUR @S_LAA_H1345_PIERRE_FLUET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_FLU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Fluet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1775",
+        "1 SOUR @S_LAA_H1345_PIERRE_FLUET@",
+        "1 FAMS @F_LAA_H1345_PIERRE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_SCH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Scholastique /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 MAY 1778",
+        "1 SOUR @S_LAA_H1345_MAXIME@",
+        "1 FAMS @F_LAA_H1345_MAXIME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_M_AND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 JUN 1812",
+        "1 DEAT\n2 DATE 8 JUN 1874",
+        "1 SOUR @S_LAA_H1345_MAXIME@",
+        "1 FAMC @F_LAA_H1345_MAXIME@",
+        "1 FAMS @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_M_GEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE MAR 1818",
+        "1 SOUR @S_LAA_H1345_MAXIME@",
+        "1 FAMC @F_LAA_H1345_MAXIME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_M_LOU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1820",
+        "1 SOUR @S_LAA_H1345_MAXIME@",
+        "1 FAMC @F_LAA_H1345_MAXIME@",
+        "1 FAMS @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I40538616507",
+      "kind": "INDI",
+      "before": "6965cf5cd4bee42cc2a58472ce021e420efaa6ef27e1d1eedce1a501fdee9c97",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H1345_MAXIME@",
+        "1 SOUR @S_LAA_H1345_MAXIME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_NIC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolette /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 DEC 1814",
+        "1 DEAT\n2 DATE 26 NOV 1882",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMS @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_A_MM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Mathilde /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 OCT 1840",
+        "1 DEAT\n2 DATE 29 DEC 1902",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMC @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_A_T",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 FEB 1842",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMC @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_A_G",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 APR 1845",
+        "1 DEAT\n2 DATE 12 AUG 1878",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMC @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_A_E",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 FEB 1849",
+        "1 DEAT\n2 DATE 2 MAY 1910",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMC @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_A_TH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Théophile /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 MAR 1852",
+        "1 DEAT\n2 DATE 4 AUG 1857",
+        "1 SOUR @S_LAA_H1345_ANDRE@",
+        "1 FAMC @F_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_OLI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Olive /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 OCT 1822",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMS @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_MO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Olive /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 NOV 1846",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_MD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Delphine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 MAR 1851",
+        "1 DEAT\n2 DATE 22 JAN 1933",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_EMJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugénie-Marie-Julie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 DEC 1858",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_A",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 DEC 1848",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_L",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAR 1853",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1345_L_P",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomène /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 FEB 1856",
+        "1 SOUR @S_LAA_H1345_LOUIS@",
+        "1 FAMC @F_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_SIMON_NAMYSLOWSKI_1896",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Namysłowski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1879\n2 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@",
+        "1 FAMS @F_LAA_NAMYSLOWSKI_KRYGEL@",
+        "1 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARZIANNA_KRYGEL_1896",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marzianna /Krygel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1879\n2 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@",
+        "1 DEAT\n2 DATE BEF 1896\n2 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@",
+        "1 FAMS @F_LAA_NAMYSLOWSKI_KRYGEL@",
+        "1 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@"
       ]
     },
     {
@@ -56905,7 +57395,8 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_OULAINEN_1_261245@",
-        "1 CHIL @I_LAA_OULAINEN_2_261245@"
+        "1 CHIL @I_LAA_OULAINEN_2_261245@",
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1725_11@"
       ]
     },
     {
@@ -56919,7 +57410,8 @@
         "1 CHIL @I_LAA_OULAINEN_4_261245@",
         "1 CHIL @I_LAA_OULAINEN_5_261245@",
         "1 CHIL @I_LAA_OULAINEN_6_261245@",
-        "1 MARR\n2 DATE 21 DEC 1774\n2 PLAC Oulainen, Finland"
+        "1 MARR\n2 DATE 21 DEC 1774\n2 PLAC Oulainen, Finland",
+        "1 CHIL @I_LAA_OULAINEN_CHRISTIAN_261345@"
       ]
     },
     {
@@ -57132,6 +57624,113 @@
         "1 CHIL @I_LAA_H1245_PHI@",
         "1 MARR\n2 DATE ABT 1795",
         "1 SOUR @S_LAA_H1245_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F1711",
+      "kind": "FAM",
+      "before": "511b4b672929771f0470aa7f0478f8b4a40358b018bd5de1a0a2964fc0dc9748",
+      "drop": [
+        "1 CHIL @I350185306467@"
+      ],
+      "add": [
+        "1 CHIL @I40538616390@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_PIERRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616391@",
+        "1 WIFE @I_LAA_H1345_EPH@",
+        "1 CHIL @I_LAA_H1345_P_MA@",
+        "1 CHIL @I_LAA_H1345_P_CP@",
+        "1 CHIL @I_LAA_H1345_P_EP@",
+        "1 CHIL @I_LAA_H1345_P_FP@",
+        "1 CHIL @I_LAA_H1345_P_PP@",
+        "1 CHIL @I_LAA_H1345_P_AP@",
+        "1 CHIL @I_LAA_H1345_P_AN@",
+        "1 CHIL @I_LAA_H1345_P_PI@",
+        "1 CHIL @I_LAA_H1345_P_JP@",
+        "1 CHIL @I_LAA_H1345_P_FI@",
+        "1 MARR\n2 DATE 7 JAN 1796\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_H1345_PIERRE_BABIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_PIERRE2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616391@",
+        "1 WIFE @I_LAA_H1345_FLU@",
+        "1 MARR\n2 DATE 19 NOV 1831\n2 PLAC Notre-Dame de Québec, Québec, Canada",
+        "1 SOUR @S_LAA_H1345_PIERRE_FLUET@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_MAXIME",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616507@",
+        "1 WIFE @I_LAA_H1345_SCH@",
+        "1 CHIL @I_LAA_H1345_M_AND@",
+        "1 CHIL @I_LAA_H1345_M_GEN@",
+        "1 CHIL @I_LAA_H1345_M_LOU@",
+        "1 MARR\n2 DATE 4 JUL 1803\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_H1345_MAXIME@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_ANDRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1345_M_AND@",
+        "1 WIFE @I_LAA_H1345_NIC@",
+        "1 CHIL @I_LAA_H1345_A_MM@",
+        "1 CHIL @I_LAA_H1345_A_T@",
+        "1 CHIL @I_LAA_H1345_A_G@",
+        "1 CHIL @I_LAA_H1345_A_E@",
+        "1 CHIL @I_LAA_H1345_A_TH@",
+        "1 MARR\n2 DATE 7 JAN 1840\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_H1345_ANDRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1345_LOUIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1345_M_LOU@",
+        "1 WIFE @I_LAA_H1345_OLI@",
+        "1 CHIL @I_LAA_H1345_L_MO@",
+        "1 CHIL @I_LAA_H1345_L_MD@",
+        "1 CHIL @I_LAA_H1345_L_EMJ@",
+        "1 CHIL @I_LAA_H1345_L_A@",
+        "1 CHIL @I_LAA_H1345_L_L@",
+        "1 CHIL @I_LAA_H1345_L_P@",
+        "1 MARR\n2 DATE 15 JAN 1845\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_H1345_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_NAMYSLOWSKI_KRYGEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_SIMON_NAMYSLOWSKI_1896@",
+        "1 WIFE @I_LAA_MARZIANNA_KRYGEL_1896@",
+        "1 CHIL @I_LAA_SZOSTEK_0845_NAMYSLOWSKA@",
+        "1 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@"
       ]
     },
     {
@@ -72896,6 +73495,16 @@
       ]
     },
     {
+      "id": "S_LAA_ZERKOW_1896_69_NAMYSLOWSKA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poznań Project Żerków civil marriage act 69 (1896): Adalbert Szóstek born 1868, Viktoria Namysłowska born 1879, parents Simon Namysłowski and Marzianna Krygel. Kretków Catholic marriage act 10 (1896) names her father Simon and mother Marianna deceased. Both indexes consulted; original images uninspected. Parents born before daughter, no exact birth or marriage dates asserted.",
+        "1 WWW https://poznan-project.psnc.pl/index.php?lang=en"
+      ]
+    },
+    {
       "id": "S_LAA_SZOSTEK_WILKOWYJA_1813",
       "kind": "SOUR",
       "before": null,
@@ -72986,6 +73595,16 @@
       ]
     },
     {
+      "id": "S_LAA_PYHAJOKI_MARR1725_11",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki original marriages 1691–1733 MKO1 pp312–313 scan 11: 14 February 1725 Erik Philipsson and Margeta Henriksdotter",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/11.htm"
+      ]
+    },
+    {
       "id": "S_LAA_OULAINEN_RK1777_P50",
       "kind": "SOUR",
       "before": null,
@@ -73053,6 +73672,86 @@
       "add": [
         "1 TITL Stephen A. White, La généalogie des trente-sept familles hôtesses des Retrouvailles 94, Poirier, pp. 4–5, family 6. CEAAC, Université de Moncton. Published reconstruction read; underlying originals not inspected.",
         "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-poirier.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_OULAINEN_BIRTH1777_80",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulainen original births and baptisms IK341 scan 80, December 1777 and January 1778",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/oulainen/syntyneet-vihityt-kuolleet_1764-1793_ik341/80.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_WHITE_COMMIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, CEAAC 1982–1984 pp. 105–106: Beaubassin baptism and Bonaventure consanguinity dispensations; underlying scans uninspected",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1982-1984.pdf#page=105"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_CAPLAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Caplan historical committee, Mouvements de population: Charles Commis and Claire Bujold, 1777 Bonaventure census",
+        "1 WWW https://caplan150.com/demographie-et-population/mouvements-de-population/"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_PIERRE_BABIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 519508/643002: Bonaventure M-1, 7 Jan 1796, m81038; Bonaventure 1771–1811 p24; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=643002&pid=519508"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_PIERRE_FLUET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 519508/808824: Notre-Dame Québec M-174, 19 Nov 1831, m81038; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Pierre&pid=519508"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_MAXIME",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 515547: Bonaventure 1771–1811 p22, M-2 m81038, 4 Jul 1803; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Maxime&pid=515547"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_ANDRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2340804: BAnQ Bonaventure marriage 7 Jan 1840 and burial, FamilySearch baptism; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Andre&pid=2340804"
+      ]
+    },
+    {
+      "id": "S_LAA_H1345_LOUIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 895463: Bonaventure marriage act 4 m96838, 15 Jan 1845, Marie-Olive baptism Bonaventure 1822 p14; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Louis&pid=895463"
       ]
     },
     {
@@ -75685,6 +76384,14 @@
       "retire": true
     },
     {
+      "id": "I350185306467",
+      "kind": "INDI",
+      "before": "5fb06d7d10545b965b0457874b92af6fafcb77be8288205f92bf7dff11787fd2",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -76060,6 +76767,10 @@
     [
       "I48570996928",
       "I48570997631"
+    ],
+    [
+      "I350185306467",
+      "I40538616390"
     ]
   ],
   "aliasHistoricalYears": [
@@ -76167,6 +76878,11 @@
       "I48570996928",
       "I48570997631",
       1673
+    ],
+    [
+      "I350185306467",
+      "I40538616390",
+      1741
     ]
   ]
 }

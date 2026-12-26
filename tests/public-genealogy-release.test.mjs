@@ -185,7 +185,7 @@ assert(!after.individuals.has('I350122432301'));
 assert(!after.families.has('F1820'));
 assert.equal(after.families.get('F2477').wife,'I40538615345');
 assert.equal(after.families.get('F2477').husb,'I40538615493');
-assert.deepEqual(after.families.get('F2477').children,[...before.families.get('F2477').children,'I_LAA_GENEREUX_PIERRE_1701','I_LAA_GENEREUX_MARIE_JEANNE']);
+assert.deepEqual(after.families.get('F2477').children,[...before.families.get('F2477').children,'I_LAA_GENEREUX_PIERRE_1701','I_LAA_GENEREUX_MARIE_JEANNE','I_LAA_GENE0845_JOSEPH1700','I_LAA_GENE0845_MF1710']);
 assert(!after.families.get('F524').rawLines.some(line=>/1699/.test(line) && !line.includes('SOUR')));
 // DuLong's cited estate records and independent Y-DNA refute the inherited link.
 assert(!after.families.has('F2542'));

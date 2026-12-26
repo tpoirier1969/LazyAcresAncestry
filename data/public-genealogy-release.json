@@ -29170,10 +29170,14 @@
       "id": "I350039331801",
       "kind": "INDI",
       "before": "b746752b6edc89ec5984cefe96c140ea1d25558cb447921b1c847dac39783ce2",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
         "1 SOUR @S_LAA_MEDLANDS_CAROLINGIANS_LAON@",
-        "1 SOUR @S_LAA_HLAWITSCHKA_PRUM_721@"
+        "1 SOUR @S_LAA_HLAWITSCHKA_PRUM_721@",
+        "1 BIRT\n2 DATE ABT 720",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@"
       ]
     },
     {
@@ -35103,7 +35107,9 @@
         "1 SEX F",
         "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
         "1 BIRT\n2 DATE BEF 26 NOV 1877\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
-        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 FAMS @F_LAA_H0145_AZELIMA@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
       ]
     },
     {
@@ -35129,7 +35135,9 @@
         "1 SEX M",
         "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
         "1 BIRT\n2 DATE BEF 13 AUG 1877\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
-        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 FAMS @F_LAA_H0145_JEAN@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
       ]
     },
     {
@@ -35143,7 +35151,10 @@
         "1 FAMC @F_LAA_H2345_MARCILLIENNE1@",
         "1 BIRT\n2 DATE MAR 1864\n2 PLAC Lyons Point, Louisiana\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
         "1 DEAT\n2 DATE 10 JAN 1937\n2 SOUR @S_LAA_H2345_TRAHAN_4771@",
-        "1 SOUR @S_LAA_H2345_TRAHAN_4771@"
+        "1 SOUR @S_LAA_H2345_TRAHAN_4771@",
+        "1 FAMS @F_LAA_H0145_VALSIN1@",
+        "1 FAMS @F_LAA_H0145_VALSIN2@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
       ]
     },
     {
@@ -35698,7 +35709,9 @@
         "1 SEX F",
         "1 FAMS @F_LAA_H0045_REMY@",
         "1 BIRT\n2 DATE BEF 26 APR 1900\n2 SOUR @S_LAA_H0045_TRAHAN_4663@",
-        "1 SOUR @S_LAA_H0045_TRAHAN_4663@"
+        "1 SOUR @S_LAA_H0045_TRAHAN_4663@",
+        "1 FAMC @F_LAA_H0145_MAMIE_PARENT@",
+        "1 SOUR @S_LAA_H0145_P2_853@"
       ]
     },
     {
@@ -35780,6 +35793,534 @@
         "1 BIRT\n2 DATE 17 DEC 1881\n2 PLAC Pierre Part, Louisiana\n2 SOUR @S_LAA_H0045_TRAHAN_4664@",
         "1 BAPM\n2 DATE 20 JUN 1882\n2 PLAC St Joseph Church, Pierre Part, Louisiana\n2 SOUR @S_LAA_H0045_TRAHAN_4664@",
         "1 SOUR @S_LAA_H0045_TRAHAN_4664@"
+      ]
+    },
+    {
+      "id": "I350039331800",
+      "kind": "INDI",
+      "before": "8fa0668176788dfbb6c0a81a54d854710cc0a3d078578e675c00fbc0b249ae52",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Pepin (Pippin) \"The Short\" /of Franks/ Mayor of the Palace, Duke of the Franks, Duke of Rotrude of Trier, King\n2 GIVN Pepin (Pippin) \"The Short\"\n2 SURN of Franks",
+        "1 NAME Pepin /Carolingian/\n2 GIVN Pepin\n2 SURN Carolingian",
+        "1 BIRT\n2 DATE ABT 714",
+        "1 DEAT\n2 DATE 24 SEP 768\n2 PLAC Saint-Denis, France",
+        "1 NAME Pepin /Carolingian/ King of the Franks",
+        "1 SOUR @S_LAA_PEPIN_BRIT@",
+        "1 SOUR @S_LAA_PEPIN_CAM@",
+        "1 NAME Pepin \"The Short\" /de Austrasia, de Neustria and de Franks/ III, King\n2 GIVN Pepin \"The Short\"\n2 SURN de Austrasia, de Neustria and de Franks"
+      ]
+    },
+    {
+      "id": "I350039331543",
+      "kind": "INDI",
+      "before": "89c78983257b0a17c60dd249c95d1058a1d6fd5d42c0552d9ea1281f82d2ec27",
+      "drop": [
+        "1 BIRT",
+        "1 RESI",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BET 747 AND 748",
+        "1 DEAT\n2 DATE 28 JAN 814\n2 PLAC Aachen, Germany",
+        "1 SOUR @S_LAA_PEPIN_HENRY@",
+        "1 SOUR @S_LAA_PEPIN_CAM@"
+      ]
+    },
+    {
+      "id": "I350039832568",
+      "kind": "INDI",
+      "before": "b36db1326eefa161eb09e4781b7c5bcc5a4f57f33a4b1e7bb21a70f6e9be79a9",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 751",
+        "1 DEAT\n2 DATE 4 DEC 771",
+        "1 FAMS @F_LAA_PEPIN_CARLOMAN_GERBERGA@",
+        "1 SOUR @S_LAA_PEPIN_IDA@",
+        "1 SOUR @S_LAA_PEPIN_HENRY@",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_PEPIN_GISELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela /Carolingian/",
+        "1 SEX F",
+        "1 FAMC @F1378@",
+        "1 BIRT\n2 DATE 757",
+        "1 DEAT\n2 DATE ABT 810",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@",
+        "1 SOUR @S_LAA_PEPIN_MED@"
+      ]
+    },
+    {
+      "id": "I_LAA_PEPIN_YOUNG_PEPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pepin /Carolingian/",
+        "1 SEX M",
+        "1 FAMC @F1378@",
+        "1 BIRT\n2 DATE 759",
+        "1 DEAT\n2 DATE BET 761 AND 762",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@",
+        "1 SOUR @S_LAA_PEPIN_MED@"
+      ]
+    },
+    {
+      "id": "I_LAA_PEPIN_CHROTHAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Chrothais /Carolingian/",
+        "1 SEX F",
+        "1 FAMC @F1378@",
+        "1 BURI\n2 PLAC Saint-Arnoul, Metz, France",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@",
+        "1 SOUR @S_LAA_PEPIN_MED@"
+      ]
+    },
+    {
+      "id": "I_LAA_PEPIN_ADELAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelais /Carolingian/",
+        "1 SEX F",
+        "1 FAMC @F1378@",
+        "1 BURI\n2 PLAC Saint-Arnoul, Metz, France",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@",
+        "1 SOUR @S_LAA_PEPIN_MED@"
+      ]
+    },
+    {
+      "id": "I_LAA_PEPIN_GERBERGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerberga //",
+        "1 SEX F",
+        "1 FAMS @F_LAA_PEPIN_CARLOMAN_GERBERGA@",
+        "1 SOUR @S_LAA_PEPIN_IDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_HOLDON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Holdon /Guillot/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_AZELIMA@",
+        "1 BIRT\n2 DATE BEF 26 NOV 1877\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@",
+        "1 FAMC @F_LAA_H0145_GUILLOT_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_FRANCOIS_G",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Guillot/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_AZELIMA@",
+        "1 BIRT\n2 DATE 10 NOV 1887\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 DEAT\n2 DATE 11 NOV 1959\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_AGNES_G",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnes Anaïs /Guillot/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_AZELIMA@",
+        "1 BIRT\n2 DATE 22 JAN 1890\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 DEAT\n2 DATE 16 MAY 1962\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_GUILLOT_PARENT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Severin /Guillot/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_GUILLOT_PARENT@",
+        "1 BIRT\n2 DATE BEF 26 NOV 1877\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_GUILLOT_PARENT_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pauline /Bernard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_GUILLOT_PARENT@",
+        "1 BIRT\n2 DATE BEF 26 NOV 1877\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_JOSEPHINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephine /Broussard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_JEAN@",
+        "1 BIRT\n2 DATE BEF 13 AUG 1877\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 DEAT\n2 DATE 1894\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@",
+        "1 FAMC @F_LAA_H0145_JOSEPHINE_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_HELENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena /Abshire/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_JEAN@",
+        "1 BIRT\n2 DATE 16 AUG 1878\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_SYLVIANA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylviana Celina /Abshire/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_JEAN@",
+        "1 BIRT\n2 DATE 28 FEB 1882\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_ELIZABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elizabeth /Abshire/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_JEAN@",
+        "1 BIRT\n2 DATE 26 OCT 1883\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_JOSEPHINE_PARENT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jules Jean François /Broussard/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_JOSEPHINE_PARENT@",
+        "1 BIRT\n2 DATE BEF 13 AUG 1877\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_JOSEPHINE_PARENT_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Duhon/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_JOSEPHINE_PARENT@",
+        "1 BIRT\n2 DATE BEF 13 AUG 1877\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_MARIE_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gaspard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 9 OCT 1866\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 DEAT\n2 DATE BEF 1898\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@",
+        "1 FAMC @F_LAA_H0145_GASPARD_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_ANNA_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Richard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_VALSIN2@",
+        "1 BIRT\n2 DATE 1875\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@",
+        "1 FAMC @F_LAA_H0145_RICHARD_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_VALSIN_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valsin Martin /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 19 JUL 1884\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 DEAT\n2 DATE BEF 1930\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 6 JAN 1887\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 DEAT\n2 DATE 15 OCT 1952\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_TEE_SAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Deshussaide Tilbert /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 11 JUL 1889\n2 PLAC Cossinade, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 DEAT\n2 DATE 26 JAN 1973\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_TELESPHORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Telesphore /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 6 APR 1891\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_EVA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva /Abshire/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 26 NOV 1892\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Ozan /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 14 NOV 1894\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_JEAN_NUMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Numa /Abshire/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145_VALSIN1@",
+        "1 BIRT\n2 DATE 8 SEP 1896\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_GASPARD_PARENT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine Derneville /Gaspard/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_GASPARD_PARENT@",
+        "1 BIRT\n2 DATE BEF 9 OCT 1866\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_GASPARD_PARENT_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalie /Abshire/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_GASPARD_PARENT@",
+        "1 BIRT\n2 DATE BEF 9 OCT 1866\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_RICHARD_PARENT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alex /Richard/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_RICHARD_PARENT@",
+        "1 BIRT\n2 DATE BEF 1875\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_RICHARD_PARENT_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Virginia Amelie /Bernard/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_RICHARD_PARENT@",
+        "1 BIRT\n2 DATE BEF 1875\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_FRANCOIS_RENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François René Louis /Broussard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0045_REMY@",
+        "1 BIRT\n2 DATE 23 OCT 1902\n2 PLAC New Iberia, Louisiana\n2 SOUR @S_LAA_H0145_P2_853@",
+        "1 DEAT\n2 DATE 1961\n2 SOUR @S_LAA_H0145_BROUSSARD65@",
+        "1 SOUR @S_LAA_H0145_P2_853@",
+        "1 SOUR @S_LAA_H0145_BROUSSARD65@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_ADAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam Anthony /Broussard/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0045_REMY@",
+        "1 FAMS @F_LAA_H0145_ADAM@",
+        "1 BIRT\n2 DATE 27 FEB 1904\n2 PLAC New Iberia, Louisiana\n2 SOUR @S_LAA_H0145_P2_853@",
+        "1 DEAT\n2 DATE BEF 7 JUL 2011\n2 SOUR @S_LAA_H0145_MCCLINTOCK@",
+        "1 SOUR @S_LAA_H0145_P2_853@",
+        "1 SOUR @S_LAA_H0145_MCCLINTOCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_GRACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grace Mary /Drouet/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_ADAM@",
+        "1 BIRT\n2 DATE BEF 1 JAN 1934\n2 SOUR @S_LAA_H0145_P2_853@",
+        "1 DEAT\n2 DATE BEF 7 JUL 2011\n2 SOUR @S_LAA_H0145_MCCLINTOCK@",
+        "1 SOUR @S_LAA_H0145_P2_853@",
+        "1 SOUR @S_LAA_H0145_MCCLINTOCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_MARY_ANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary Ann /Broussard/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0145_ADAM@",
+        "1 BIRT\n2 DATE 1 JAN 1934\n2 PLAC Port Arthur, Texas\n2 SOUR @S_LAA_H0145_MCCLINTOCK@",
+        "1 DEAT\n2 DATE 7 JUL 2011\n2 SOUR @S_LAA_H0145_MCCLINTOCK@",
+        "1 SOUR @S_LAA_H0145_MCCLINTOCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_MAMIE_PARENT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rodolphe Louis /Boudreaux/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0145_MAMIE_PARENT@",
+        "1 BIRT\n2 DATE BEF 26 APR 1900\n2 SOUR @S_LAA_H0145_P2_853@",
+        "1 SOUR @S_LAA_H0145_P2_853@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145_MAMIE_PARENT_W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amanda /Doty/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0145_MAMIE_PARENT@",
+        "1 BIRT\n2 DATE BEF 26 APR 1900\n2 SOUR @S_LAA_H0145_P2_853@",
+        "1 SOUR @S_LAA_H0145_P2_853@"
       ]
     },
     {
@@ -47188,7 +47729,10 @@
         "1 HUSB @I_LAA_H0045_JEAN_C2@",
         "1 WIFE @I_LAA_H0045_REMY_S@",
         "1 MARR\n2 DATE 26 APR 1900\n2 PLAC New Iberia, Louisiana\n2 SOUR @S_LAA_H0045_TRAHAN_4663@",
-        "1 SOUR @S_LAA_H0045_TRAHAN_4663@"
+        "1 SOUR @S_LAA_H0045_TRAHAN_4663@",
+        "1 CHIL @I_LAA_H0145_FRANCOIS_RENE@",
+        "1 CHIL @I_LAA_H0145_ADAM@",
+        "1 SOUR @S_LAA_H0145_P2_853@"
       ]
     },
     {
@@ -47228,6 +47772,168 @@
         "1 CHIL @I_LAA_H0045_MARIE_C2@",
         "1 MARR\n2 DATE 1 FEB 1879\n2 PLAC St Joseph Catholic Church, Pierre Part, Louisiana\n2 SOUR @S_LAA_H0045_TRAHAN_4664@",
         "1 SOUR @S_LAA_H0045_TRAHAN_4664@"
+      ]
+    },
+    {
+      "id": "F1378",
+      "kind": "FAM",
+      "before": "a99d5aebc350008f73fca68b81f91aef00066a8b55a68f7a8a34b44c1dd61103",
+      "drop": [
+        "1 CHIL @I350039331543@",
+        "1 CHIL @I350039832568@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I350039331543@",
+        "1 CHIL @I350039832568@",
+        "1 MARR\n2 DATE BET 744 AND 749",
+        "1 CHIL @I_LAA_PEPIN_GISELA@",
+        "1 CHIL @I_LAA_PEPIN_YOUNG_PEPIN@",
+        "1 CHIL @I_LAA_PEPIN_CHROTHAIS@",
+        "1 CHIL @I_LAA_PEPIN_ADELAIS@",
+        "1 SOUR @S_LAA_PEPIN_NAMUR@"
+      ]
+    },
+    {
+      "id": "F_LAA_PEPIN_CARLOMAN_GERBERGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039832568@",
+        "1 WIFE @I_LAA_PEPIN_GERBERGA@",
+        "1 SOUR @S_LAA_PEPIN_IDA@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_AZELIMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_HOLDON@",
+        "1 WIFE @I_LAA_H2345_MARCILLIENNE1_C1@",
+        "1 CHIL @I_LAA_H0145_FRANCOIS_G@",
+        "1 CHIL @I_LAA_H0145_AGNES_G@",
+        "1 MARR\n2 DATE 26 NOV 1877\n2 PLAC Abbeville, Louisiana\n2 SOUR @S_LAA_H0145_P2_933@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_GUILLOT_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_GUILLOT_PARENT_H@",
+        "1 WIFE @I_LAA_H0145_GUILLOT_PARENT_W@",
+        "1 CHIL @I_LAA_H0145_HOLDON@",
+        "1 SOUR @S_LAA_H0145_P2_933@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_MARCILLIENNE1_C3@",
+        "1 WIFE @I_LAA_H0145_JOSEPHINE@",
+        "1 CHIL @I_LAA_H0145_HELENA@",
+        "1 CHIL @I_LAA_H0145_SYLVIANA@",
+        "1 CHIL @I_LAA_H0145_ELIZABETH@",
+        "1 MARR\n2 DATE 13 AUG 1877\n2 PLAC Lafayette, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_JOSEPHINE_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_JOSEPHINE_PARENT_H@",
+        "1 WIFE @I_LAA_H0145_JOSEPHINE_PARENT_W@",
+        "1 CHIL @I_LAA_H0145_JOSEPHINE@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_VALSIN1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_MARCILLIENNE1_C4@",
+        "1 WIFE @I_LAA_H0145_MARIE_GASPARD@",
+        "1 CHIL @I_LAA_H0145_VALSIN_M@",
+        "1 CHIL @I_LAA_H0145_ANTOINE@",
+        "1 CHIL @I_LAA_H0145_TEE_SAR@",
+        "1 CHIL @I_LAA_H0145_TELESPHORE@",
+        "1 CHIL @I_LAA_H0145_EVA@",
+        "1 CHIL @I_LAA_H0145_PIERRE@",
+        "1 CHIL @I_LAA_H0145_JEAN_NUMA@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_VALSIN2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2345_MARCILLIENNE1_C4@",
+        "1 WIFE @I_LAA_H0145_ANNA_RICHARD@",
+        "1 MARR\n2 DATE 25 AUG 1898\n2 PLAC Vermilion Parish, Louisiana\n2 SOUR @S_LAA_H0145_P2_934@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_GASPARD_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_GASPARD_PARENT_H@",
+        "1 WIFE @I_LAA_H0145_GASPARD_PARENT_W@",
+        "1 CHIL @I_LAA_H0145_MARIE_GASPARD@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_RICHARD_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_RICHARD_PARENT_H@",
+        "1 WIFE @I_LAA_H0145_RICHARD_PARENT_W@",
+        "1 CHIL @I_LAA_H0145_ANNA_RICHARD@",
+        "1 SOUR @S_LAA_H0145_P2_934@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_ADAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_ADAM@",
+        "1 WIFE @I_LAA_H0145_GRACE@",
+        "1 CHIL @I_LAA_H0145_MARY_ANN@",
+        "1 SOUR @S_LAA_H0145_MCCLINTOCK@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145_MAMIE_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0145_MAMIE_PARENT_H@",
+        "1 WIFE @I_LAA_H0145_MAMIE_PARENT_W@",
+        "1 CHIL @I_LAA_H0045_REMY_S@",
+        "1 SOUR @S_LAA_H0145_P2_853@"
       ]
     },
     {
@@ -61000,6 +61706,16 @@
       ]
     },
     {
+      "id": "S_LAA_PEPIN_NAMUR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cudorge, Université de Namur, 2023 annexes p. 47, Bertrada II; Annales Prumienses 744 and Laurissenses 749, 759",
+        "1 WWW https://pure.unamur.be/ws/portalfiles/portal/87864837/2023_CudorgeJ_annexes.pdf#page=48"
+      ]
+    },
+    {
       "id": "S_LAA_BR3_DUPUIS",
       "kind": "SOUR",
       "before": null,
@@ -62172,6 +62888,26 @@
       ]
     },
     {
+      "id": "S_LAA_H0145_P2_933",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan narrative, part 2, PDF page 933, register-citing compilation, originals uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=933"
+      ]
+    },
+    {
+      "id": "S_LAA_H0145_P2_934",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan narrative, part 2, PDF page 934, register-citing compilation, originals uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=934"
+      ]
+    },
+    {
       "id": "S_LAA_D2345_CORBETT_KTO",
       "kind": "SOUR",
       "before": null,
@@ -62289,6 +63025,86 @@
       "add": [
         "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan Narrative Report for Nicolas Trahan, PDF page 5362 (register-citing compilation, original records uninspected).",
         "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=5362"
+      ]
+    },
+    {
+      "id": "S_LAA_H0145_P2_853",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana at Lafayette, Coll. 544 Trahan narrative, part 2, PDF page 853, register-citing compilation, originals uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=853"
+      ]
+    },
+    {
+      "id": "S_LAA_PEPIN_BRIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Encyclopaedia Britannica, Pippin III: circa 714; death 24 September 768 Saint-Denis",
+        "1 WWW https://www.britannica.com/biography/Pippin-III"
+      ]
+    },
+    {
+      "id": "S_LAA_PEPIN_CAM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Costambeys, Innes & MacLean, The Carolingian World, Cambridge University Press, family chart p. xx",
+        "1 WWW https://assets.cambridge.org/97805215/64946/frontmatter/9780521564946_frontmatter.pdf#page=20"
+      ]
+    },
+    {
+      "id": "S_LAA_PEPIN_HENRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Charlemagne, citing Lorsch calendar, Annales Petaviani and Annales Regni Francorum",
+        "1 WWW https://fasg.org/projects/henryproject/data/charl000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PEPIN_IDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, St. Ida commentary, Annales Mettenses s.a. 771, MGH SS 13:28",
+        "1 WWW https://fasg.org/projects/henryproject/data/ida00000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PEPIN_MED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Foundation for Medieval Genealogy, Carolingians, citing Annales Laurissenses and Pauli Gesta",
+        "1 WWW https://fmg.ac/Projects/MedLands/CAROLINGIANS.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_H0145_BROUSSARD65",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Louisiana, Coll544 Broussard narrative part 2, PDF p65, exact birth and death of François René Louis Broussard",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_2_Pages_4264_to_8526.pdf#page=65"
+      ]
+    },
+    {
+      "id": "S_LAA_H0145_MCCLINTOCK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mary Ann Broussard McClintock obituary, Dignity Memorial, 7 July 2011",
+        "1 WWW https://www.dignitymemorial.com/obituaries/groves-tx/mary-mcclintock-4740141"
       ]
     },
     {
@@ -64547,6 +65363,22 @@
       "retire": true
     },
     {
+      "id": "I350039396149",
+      "kind": "INDI",
+      "before": "2cbdedccc743d70d0cc577e2a88681c41af2ff9d66da86c41dbbf5854fdd0fce",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1379",
+      "kind": "FAM",
+      "before": "04b46bc17616deb9cc6ed9eff53b7aa3768801001860c893aade3a2343d6f974",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -64597,6 +65429,21 @@
       "I40569435448",
       "I40538615303",
       "O3019"
+    ],
+    [
+      "I350039396149",
+      "I350039331800",
+      "O1157"
+    ],
+    [
+      "I350039396149",
+      "I350039331800",
+      "O24"
+    ],
+    [
+      "I350039396149",
+      "I350039331800",
+      "O90"
     ]
   ],
   "aliases": [
@@ -64895,6 +65742,10 @@
     [
       "I352058969977",
       "I352058969978"
+    ],
+    [
+      "I350039396149",
+      "I350039331800"
     ]
   ],
   "aliasHistoricalYears": [

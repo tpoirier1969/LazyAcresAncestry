@@ -18514,6 +18514,96 @@
     },
     {
       "id": "I_LAA_DF0445_JEREMIE"
+    },
+    {
+      "id": "I40538615345",
+      "take": [
+        "SOUR @S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615494",
+      "take": [],
+      "drop": [
+        "FAMS @F1820@"
+      ]
+    },
+    {
+      "id": "I_LAA_DF0545_MARIE"
+    },
+    {
+      "id": "I_LAA_DF0545_JEAN"
+    },
+    {
+      "id": "I_LAA_DF0545_ELIZ"
+    },
+    {
+      "id": "I_LAA_DF0545_DAVID"
+    },
+    {
+      "id": "I_LAA_DF0545_JESSE"
+    },
+    {
+      "id": "I_LAA_DF0545_ISAAC"
+    },
+    {
+      "id": "I_LAA_DF0545_ISRAEL"
+    },
+    {
+      "id": "I_LAA_DF0545_PHILIPPE"
+    },
+    {
+      "id": "I_LAA_DF0545_RACHEL"
+    },
+    {
+      "id": "I_LAA_DF0545_MOUNIER"
+    },
+    {
+      "id": "I_LAA_DF0545_RACHEL_M"
+    },
+    {
+      "id": "I_LAA_DF0545_GUILLAUME"
+    },
+    {
+      "id": "I_LAA_DF0545_INBURCH"
+    },
+    {
+      "id": "I_LAA_DF0545_NICAISE"
+    },
+    {
+      "id": "I350193139626",
+      "drop": [
+        "NAME",
+        "BIRT"
+      ],
+      "take": [
+        "NAME",
+        "BIRT",
+        "BAPM",
+        "FAMC",
+        "SOUR @S_LAA_DF0545_RECORDS@"
+      ]
+    },
+    {
+      "id": "I350045118359",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_DF0545_RECORDS@"
+      ]
+    },
+    {
+      "id": "I350045118360",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_DF0545_RECORDS@"
+      ]
     }
   ],
   "families": [
@@ -24142,6 +24232,25 @@
         "MARR",
         "SOUR @S_LAA_DF_AVESNES_APX@"
       ]
+    },
+    {
+      "id": "F524",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_DF0545_RACHEL"
+    },
+    {
+      "id": "F_LAA_DF0545_INBURCH"
+    },
+    {
+      "id": "F_LAA_DF0545_CLOUX"
     }
   ],
   "retire": [
@@ -24398,7 +24507,9 @@
     "I352058969977",
     "I352058969971",
     "I350039396149",
-    "F1379"
+    "F1379",
+    "I350122432301",
+    "F1820"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -24446,7 +24557,8 @@
     "I352011025989",
     "I48570991453",
     "I350133272771",
-    "I350039396149"
+    "I350039396149",
+    "I350122432301"
   ],
   "retainAliasRecords": [
     {
@@ -45668,6 +45780,96 @@
       "id": "I_LAA_DF0445_JEREMIE",
       "sourceId": "S_LAA_DF_AVESNES_APX",
       "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I40538615345",
+      "sourceId": "S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699",
+      "url": "https://sggtr.com/images/Heritage/44_2_Printemps_Ete_2022/Heritagevol44n2.-mai2022-version-finale88.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_DF0545_MARIE",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_JEAN",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_ELIZ",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_DAVID",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_JESSE",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_ISAAC",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_ISRAEL",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_PHILIPPE",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_RACHEL",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_MOUNIER",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_RACHEL_M",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_GUILLAUME",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_INBURCH",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I_LAA_DF0545_NICAISE",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I350193139626",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I350045118359",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
+    },
+    {
+      "id": "I350045118360",
+      "sourceId": "S_LAA_DF0545_RECORDS",
+      "url": "https://archive.org/details/deforestsofavesn00defo"
     }
   ],
   "historicalAliasEvidence": [
@@ -45784,6 +45986,12 @@
       "to": "I352058969978",
       "year": 1816,
       "sourceId": "S_LAA_KARSTULA_POLKKI_BAPTISM_1816"
+    },
+    {
+      "from": "I350122432301",
+      "to": "I40538615345",
+      "year": 1678,
+      "sourceId": "S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699"
     }
   ],
   "publicPhotoSubjects": [

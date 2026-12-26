@@ -185,7 +185,7 @@ assert(!after.individuals.has('I350122432301'));
 assert(!after.families.has('F1820'));
 assert.equal(after.families.get('F2477').wife,'I40538615345');
 assert.equal(after.families.get('F2477').husb,'I40538615493');
-assert.deepEqual(after.families.get('F2477').children,before.families.get('F2477').children);
+assert.deepEqual(after.families.get('F2477').children,[...before.families.get('F2477').children,'I_LAA_GENEREUX_PIERRE_1701','I_LAA_GENEREUX_MARIE_JEANNE']);
 assert(!after.families.get('F524').rawLines.some(line=>/1699/.test(line) && !line.includes('SOUR')));
 // DuLong's cited estate records and independent Y-DNA refute the inherited link.
 assert(!after.families.has('F2542'));
@@ -196,7 +196,8 @@ assert(!after.individuals.get('I48570996035').famc.some(x=>x.familyId==='F2542')
 assert(after.individuals.get('I48570996035').rawLines.includes('2 DATE ABT 1638'));
 assert(!after.individuals.has('I48570996928'));
 assert(after.families.get('F2219').children.includes('I48570997631'));
-assert.deepEqual(after.families.get('F2219').children,['I48570996932','I48570996925','I48570996922','I48570994955','I48570997631','I48570997626','I48570996920']);
+assert(!after.individuals.has('I48570996932'));
+assert.deepEqual(after.families.get('F2219').children,['I48570996925','I48570996922','I48570994955','I48570997631','I48570997626','I48570996920']);
 assert.equal(after.families.get('F2220').husb,'I48570996035');
 assert.deepEqual(after.families.get('F2220').children,['I48570996936']);
 assert(after.families.get('F1967').children.includes('I_LAA_POLKKI_ELIAS_1818'));

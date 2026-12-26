@@ -11792,7 +11792,9 @@
         "1 NAME Cécile /Forest/",
         "1 SEX F",
         "1 FAMS @F_LAA_GERMAIN_LANDRY_CECILE_FOREST@",
-        "1 SOUR @S_LAA_LANDRY_F21_W17@"
+        "1 SOUR @S_LAA_LANDRY_F21_W17@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@",
+        "1 SOUR @S_LAA_H0745_PRICH@"
       ]
     },
     {
@@ -13016,7 +13018,9 @@
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1676\n2 PLAC Port Royal, Acadia (Nova Scotia, Canada)\n2 SOUR @S_LAA_RICHARD_BLANC_R2@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_R2@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_R2@",
+        "1 FAMS @F_LAA_H0745_PIERRE_RICH@",
+        "1 SOUR @S_LAA_H0745_DGAA@"
       ]
     },
     {
@@ -27454,7 +27458,9 @@
         "1 BIRT\n2 DATE ABT 1697\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
         "1 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
         "1 DEAT\n2 DATE BEF 1756\n2 SOUR @S_LAA_VINCENT_BABIN_MADELEINE@",
-        "1 FAMS @F_LAA_VB_MADELEINE_FOREST@"
+        "1 FAMS @F_LAA_VB_MADELEINE_FOREST@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@",
+        "1 SOUR @S_LAA_H0745_DGAA@"
       ]
     },
     {
@@ -37936,6 +37942,539 @@
       ]
     },
     {
+      "id": "I_LAA_GENEREUX_PIERRE_1701",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Généreux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1701",
+        "1 DEAT\n2 DATE 31 OCT 1778\n2 PLAC Berthierville, Québec",
+        "1 BURI\n2 DATE 2 NOV 1778\n2 PLAC Berthierville, Québec",
+        "1 FAMC @F2477@",
+        "1 FAMS @F_LAA_GENEREUX_0745_1@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Latour/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1723",
+        "1 FAMS @F_LAA_GENEREUX_0745_1@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_MARIE_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Jeanne /Généreux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1740",
+        "1 FAMC @F2477@",
+        "1 FAMS @F_LAA_GENEREUX_0745_2@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Auré dit Laferrière/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1740",
+        "1 FAMS @F_LAA_GENEREUX_0745_2@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615487",
+      "kind": "INDI",
+      "before": "cb4b1c08360600b1e04034f018f7658a3a3c5871b7eb65ed157f2610edcd28a6",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_GENEREUX_0745_3@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Françoise /Beaugrand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1731",
+        "1 FAMS @F_LAA_GENEREUX_0745_3@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615486",
+      "kind": "INDI",
+      "before": "f027becce11e66da03929ad26e8fbc116b1750eedbe1d7d529757beda5f5b081",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMS @F_LAA_GENEREUX_0745_4@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@",
+        "1 DEAT\n2 DATE BEF 13 NOV 1781\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@",
+        "1 BURI\n2 DATE 12 NOV 1781\n2 PLAC Louiseville, Québec\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Turcot/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1733",
+        "1 FAMS @F_LAA_GENEREUX_0745_4@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615488",
+      "kind": "INDI",
+      "before": "4ba3d1a7d61bb904a1adc070d26e7aeab3083de37989a9b7340baead00097c99",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMS @F_LAA_GENEREUX_0745_5@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@",
+        "1 DEAT\n2 DATE BEF 15 JUN 1788\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@",
+        "1 BURI\n2 DATE 14 JUN 1788\n2 PLAC Berthierville, Québec\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Hénault dit Frenière et Canada/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1720",
+        "1 FAMS @F_LAA_GENEREUX_0745_5@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615489",
+      "kind": "INDI",
+      "before": "c827eb84fa0d964052c4bbc016f70fe58484135e5b7dfe707d99785798d3c409",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_GENEREUX_0745_6@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Rivière/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1742",
+        "1 FAMS @F_LAA_GENEREUX_0745_6@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615491",
+      "kind": "INDI",
+      "before": "4e421978f4f5bb5125aa2e18fc6bb4800a6faf5e1383612dd4e32ac0c934ec44",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_GENEREUX_0745_7@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENEREUX_0745_SP7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose /Latour dit Forget/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1739",
+        "1 FAMS @F_LAA_GENEREUX_0745_7@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I40538615492",
+      "kind": "INDI",
+      "before": "17043a5ed49ba021326199b9ef720f0021d4a9d32d8089f88336f2bfe3983ae1",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 20 JUN 1795\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@",
+        "1 BURI\n2 DATE 19 JUN 1795\n2 PLAC Berthierville, Québec\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_EL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Labarre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 OCT 1681\n2 SOUR @S_LAA_H0745_JBLAB@",
+        "1 SOUR @S_LAA_H0745_JBLAB@",
+        "1 FAMS @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_JAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Forest/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H0745_DGAA@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@",
+        "1 FAMS @F_LAA_H0745_JACQUES@",
+        "1 SOUR @S_LAA_H0745_JAC@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_AL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1701\n2 SOUR @S_LAA_H0745_DGAA@",
+        "1 SOUR @S_LAA_H0745_DGAA@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@",
+        "1 FAMS @F_LAA_H0745_ALEXANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_JJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Joseph /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1703\n2 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_JO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Forest/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H0745_DGAA@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_MG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1707\n2 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_FR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1711\n2 SOUR @S_LAA_H0745_JBLAB@",
+        "1 DEAT\n2 DATE 16 MAR 1761\n2 SOUR @S_LAA_H0745_JBLAB@",
+        "1 SOUR @S_LAA_H0745_JBLAB@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_AN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1715\n2 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_CH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1722\n2 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_CA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine Josephe /Forest/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@"
+      ]
+    },
+    {
+      "id": "I48570996920",
+      "kind": "INDI",
+      "before": "52df903576e9adb4f8ac7997c97656f7f9e6783512d829b8247f50f39dac3873",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1750\n2 SOUR @S_LAA_H0745_JBDEATH@",
+        "1 FAMS @F_LAA_H0745_JEAN_LAB@",
+        "1 SOUR @S_LAA_H0745_JBLAB@",
+        "1 SOUR @S_LAA_H0745_JBDEATH@"
+      ]
+    },
+    {
+      "id": "I40538615466",
+      "kind": "INDI",
+      "before": "2ba728e7e602bbb2a5907f5e7bb4dbee88427fb678a9eb0e5c3eb1aa566a4f1d",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_H0745_JEAN_LAB@",
+        "1 SOUR @S_LAA_H0745_WHITE@",
+        "1 SOUR @S_LAA_H0745_MARIE1720@",
+        "1 BAPM\n2 DATE 30 MAY 1720\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_H0745_MARIE1720@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_JACW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Girouard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE DEC 1705\n2 SOUR @S_LAA_H0745_JAC@",
+        "1 DEAT\n2 DATE BEF 5 JAN 1765\n2 SOUR @S_LAA_H0745_JAC@",
+        "1 SOUR @S_LAA_H0745_JAC@",
+        "1 FAMS @F_LAA_H0745_JACQUES@",
+        "1 SOUR @S_LAA_H0745_DGAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_JACD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JUN 1732\n2 SOUR @S_LAA_H0745_DGAA@",
+        "1 SOUR @S_LAA_H0745_DGAA@",
+        "1 FAMC @F_LAA_H0745_JACQUES@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_ALW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Babineau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 MAY 1704\n2 SOUR @S_LAA_H0745_BABINEAU@",
+        "1 SOUR @S_LAA_H0745_BABINEAU@",
+        "1 FAMS @F_LAA_H0745_ALEXANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1693\n2 SOUR @S_LAA_H0745_DGAA@",
+        "1 SOUR @S_LAA_H0745_DGAA@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1695\n2 SOUR @S_LAA_H0745_PRICH@",
+        "1 SOUR @S_LAA_H0745_PRICH@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine Josèphe /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1710\n2 SOUR @S_LAA_H0745_CATHERINE@",
+        "1 SOUR @S_LAA_H0745_CATHERINE@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1712\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 DEAT\n2 DATE 11 JAN 1777\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMC @F_LAA_H0745_PIERRE_RICH@",
+        "1 FAMS @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I48570996922",
+      "kind": "INDI",
+      "before": "ea430a24e59080124495515c772115f3cf1d7223ed7cfe1b66132af296426c20",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H0745_PIERRE_RICH@",
+        "1 SOUR @S_LAA_H0745_TRI@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PDH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 OCT 1707\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMS @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anastasie /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 JAN 1732\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 DEAT\n2 DATE 27 MAR 1808\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMC @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PDJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1738\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMC @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PDO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JAN 1739\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMC @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745_PDL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephte-Luce /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 DEC 1744\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 DEAT\n2 DATE 22 JUN 1770\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 FAMC @F_LAA_H0745_PAUL_MADELEINE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -38608,11 +39147,14 @@
       "kind": "FAM",
       "before": "e0dd8da7bdcd42a0cb28953ae69dff919f4ad030538fc689df6546b4c71cde5e",
       "drop": [
+        "1 CHIL @I48570996932@",
         "1 CHIL @I48570996928@",
         "1 CHIL @I48570996936@",
         "1 CHIL @I48570996942@"
       ],
-      "add": []
+      "add": [
+        "1 SOUR @S_LAA_FOREST_GENEVIEVE_WHITE_DGFA@"
+      ]
     },
     {
       "id": "F_LAA_TRAHAN_BENOIT_1693",
@@ -50041,6 +50583,176 @@
       ]
     },
     {
+      "id": "F_LAA_GENEREUX_0745_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENEREUX_PIERRE_1701@",
+        "1 WIFE @I_LAA_GENEREUX_0745_SP1@",
+        "1 MARR\n2 DATE 1723\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENEREUX_0745_SP2@",
+        "1 WIFE @I_LAA_GENEREUX_MARIE_JEANNE@",
+        "1 MARR\n2 DATE 1740\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_3",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615487@",
+        "1 WIFE @I_LAA_GENEREUX_0745_SP3@",
+        "1 MARR\n2 DATE 20 AUG 1731\n2 PLAC Berthierville, Québec\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_4",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615486@",
+        "1 WIFE @I_LAA_GENEREUX_0745_SP4@",
+        "1 MARR\n2 DATE 1733\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_5",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENEREUX_0745_SP5@",
+        "1 WIFE @I40538615488@",
+        "1 MARR\n2 DATE 1720\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_6",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615489@",
+        "1 WIFE @I_LAA_GENEREUX_0745_SP6@",
+        "1 MARR\n2 DATE 1742\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENEREUX_0745_7",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615491@",
+        "1 WIFE @I_LAA_GENEREUX_0745_SP7@",
+        "1 MARR\n2 DATE 1739\n2 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F2477",
+      "kind": "FAM",
+      "before": "4918395fcffb1ad35bd96d3df469b4c632804616803326158c641c9e944f9a73",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_GENEREUX_PIERRE_1701@",
+        "1 CHIL @I_LAA_GENEREUX_MARIE_JEANNE@",
+        "1 SOUR @S_LAA_GFAN_006701_GENEREUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745_JEAN_LAB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570996920@",
+        "1 WIFE @I_LAA_H0745_EL@",
+        "1 CHIL @I_LAA_H0745_JAC@",
+        "1 CHIL @I_LAA_H0745_AL@",
+        "1 CHIL @I_LAA_H0745_JJ@",
+        "1 CHIL @I_LAA_H0745_JO@",
+        "1 CHIL @I_LAA_H0745_MG@",
+        "1 CHIL @I_LAA_H0745_FR@",
+        "1 CHIL @I_LAA_H0745_AN@",
+        "1 CHIL @I40538615466@",
+        "1 CHIL @I_LAA_H0745_CH@",
+        "1 CHIL @I_LAA_H0745_PI@",
+        "1 CHIL @I_LAA_H0745_CA@",
+        "1 MARR\n2 DATE ABT 1698\n2 PLAC Acadia\n2 SOUR @S_LAA_H0745_TRI@",
+        "1 SOUR @S_LAA_H0745_TRI@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745_JACQUES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745_JAC@",
+        "1 WIFE @I_LAA_H0745_JACW@",
+        "1 CHIL @I_LAA_H0745_JACD@",
+        "1 MARR\n2 DATE 11 FEB 1726\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_H0745_DGAA@",
+        "1 SOUR @S_LAA_H0745_DGAA@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745_ALEXANDRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745_AL@",
+        "1 WIFE @I_LAA_H0745_ALW@",
+        "1 MARR\n2 DATE 17 JUN 1724\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_H0745_BABINEAU@",
+        "1 SOUR @S_LAA_H0745_BABINEAU@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745_PIERRE_RICH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570996922@",
+        "1 WIFE @I40538616676@",
+        "1 CHIL @I_LAA_H0745_PM@",
+        "1 CHIL @I_LAA_VB_PIERRE_FOREST@",
+        "1 CHIL @I_LAA_H0745_PG@",
+        "1 CHIL @I_LAA_CECILE_FOREST_GERMAIN@",
+        "1 CHIL @I_LAA_H0745_PC@",
+        "1 CHIL @I_LAA_H0745_PD@",
+        "1 MARR\n2 DATE ABT 1692\n2 PLAC Acadia\n2 SOUR @S_LAA_H0745_PRICH@",
+        "1 SOUR @S_LAA_H0745_PRICH@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745_PAUL_MADELEINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745_PDH@",
+        "1 WIFE @I_LAA_H0745_PD@",
+        "1 CHIL @I_LAA_H0745_PDA@",
+        "1 CHIL @I_LAA_H0745_PDJ@",
+        "1 CHIL @I_LAA_H0745_PDO@",
+        "1 CHIL @I_LAA_H0745_PDL@",
+        "1 MARR\n2 DATE 13 NOV 1730\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_H0745_MADELEINE@",
+        "1 SOUR @S_LAA_H0745_MADELEINE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -57066,6 +57778,16 @@
       ]
     },
     {
+      "id": "S_LAA_H0745_PRICH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Pierre Forest pid111662, marriage estimate attributed to S A White, family group; original acts uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Pierre&pid=111662"
+      ]
+    },
+    {
       "id": "S_LAA_LANDRY_F21_P",
       "kind": "SOUR",
       "before": null,
@@ -57613,6 +58335,16 @@
       "add": [
         "1 TITL Karen Theriot Reader cites DGFA White pp58,1374, 1671 census; Madeleine Richard, twin of Anne",
         "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=richard&oc=2&p=madeleine"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_DGAA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Denis Beauregard, Dictionnaire généalogique des Acadiens (DGAA), Forest household summaries citing 1693 Mines p18; 1714 Beaubassin p21 #43; ACR-2/4 and BRD registers; cited originals uninspected",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-ef.php"
       ]
     },
     {
@@ -65582,6 +66314,106 @@
       ]
     },
     {
+      "id": "S_LAA_GFAN_006701_GENEREUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene GFAN 006701, Jetté and PRDH-RAB family reconstruction; cited marriages and parish burial records",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=006701"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_JBLAB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Jean-Baptiste Forest and Elisabeth Labarre pid873389, White p882 and 1701 census cited; original acts uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Jean-Baptiste&pid=873389"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_JAC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Jacques Forest pid1285647, birth approximate; spouse baptism 28 Feb 1706 act m52388 cited; 1726 marriage corroborated DGAA ACR-4; originals uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Jacques&pid=1285647"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karen Theriot Reader, Marie Forest profile explicitly citing Stephen A White DGFA 1999 p639 and Beaubassin register transcription; original image uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=forest&oc=8&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_JBDEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Genacadie White-based family group cites death after Jan 1752; corrected 1714 census transcript cites White DGFA pp638–640 and after 1750 date; originals uninspected. Exact day/place unknown.",
+        "1 WWW https://famille.genacadie.ca/g5/p4849.htm#i121222"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_MARIE1720",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Charente-Maritime Beaubassin parish register, Marie Forest born 22 Apr baptized 30 May 1720; link located in Karen Theriot Reader transcription; original image uninspected",
+        "1 WWW https://archinoe.fr/v2/ark:/18812/ba2d440ca502cd657ed29cc6f9aa281a"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_BABINEAU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 85443, Marie Babineau birth 29 May and baptism 30 May 1704 Port-Royal, marriage 17 Jun 1724; corroborated DGAA ACR-3/4; original acts uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=085443"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_CATHERINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Catherine Forest pid2183351, Grand-Pré marriage 12 Jun 1730 corroborated DGAA BRD; original acts uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Catherine&pid=2183351"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_MADELEINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Madeleine Forest pid1105170, Grand-Pré marriage register 13 Nov 1730, census 1763, St-Jacques-de-l’Achigan burial 12 Jan 1777; originals not viewed",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Madeleine&pid=1105170"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745_TRI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN TRI0053, Association des Forest d’Amérique, White/Godbout and microfilm citations; named spouses of the six children; originals uninspected",
+        "1 WWW https://www.francogene.com/triangulation/TRI0053.php"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -65619,6 +66451,16 @@
       "add": [
         "1 TITL Recensement de 1666, Montréal: Jacques de la Porte et Nicolle Duchesne",
         "1 WWW https://archive.org/details/rapport13queb/page/n122/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_GENEVIEVE_WHITE_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes, p1454; NosOrigines 86955 and Francogene 120073",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Genevieve&lng=en&pid=86955"
       ]
     },
     {
@@ -68162,6 +69004,14 @@
       "id": "I48570996928",
       "kind": "INDI",
       "before": "f7cc588cfe661f28dc707150b77ed9625ff4ce79f61e237f9bc083c2b6998f25",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48570996932",
+      "kind": "INDI",
+      "before": "9dcbe919b9b1825178a66761bd02f6b601bedc11fe41a8d2c4726543faa1334b",
       "drop": [],
       "add": [],
       "retire": true

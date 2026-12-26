@@ -7806,9 +7806,21 @@
     },
     {
       "id": "I48570996035",
-      "drop": [],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMC @F2542@",
+        "SOUR @S_435630125@"
+      ],
       "take": [
-        "SOUR @S_LAA_COMEAU_ACADIA_1686@"
+        "SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_FOREST_1671_ORIGINAL@",
+        "SOUR @S_LAA_FOREST_1686_ORIGINAL@",
+        "SOUR @S_LAA_FOREST_DULONG_ORIGINS@"
       ]
     },
     {
@@ -18438,84 +18450,6 @@
       "id": "I_LAA_H0445_JUDY"
     },
     {
-      "id": "I350193139321",
-      "drop": [
-        "DEAT",
-        "BURI"
-      ],
-      "take": [
-        "DEAT",
-        "BURI",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193139319",
-      "drop": [
-        "DEAT"
-      ],
-      "take": [
-        "DEAT",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193138970",
-      "drop": [
-        "BIRT"
-      ],
-      "take": [
-        "BIRT",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193139900",
-      "drop": [
-        "DEAT"
-      ],
-      "take": [
-        "DEAT",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_JESSE"
-    },
-    {
-      "id": "I_LAA_DF0445_MARIE"
-    },
-    {
-      "id": "I_LAA_DF0445_MELCHIOR"
-    },
-    {
-      "id": "I_LAA_DF0445_GOBERT"
-    },
-    {
-      "id": "I_LAA_DF0445_JAN"
-    },
-    {
-      "id": "I_LAA_DF0445_ANNE"
-    },
-    {
-      "id": "I_LAA_DF0445_LEFEVRE"
-    },
-    {
-      "id": "I_LAA_DF0445_CHEVAL"
-    },
-    {
-      "id": "I_LAA_DF0445_DAVID"
-    },
-    {
-      "id": "I_LAA_DF0445_SUSANNE"
-    },
-    {
-      "id": "I_LAA_DF0445_RACHEL"
-    },
-    {
-      "id": "I_LAA_DF0445_JEREMIE"
-    },
-    {
       "id": "I40538615345",
       "take": [
         "SOUR @S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699@"
@@ -18530,80 +18464,100 @@
       ]
     },
     {
-      "id": "I_LAA_DF0545_MARIE"
-    },
-    {
-      "id": "I_LAA_DF0545_JEAN"
-    },
-    {
-      "id": "I_LAA_DF0545_ELIZ"
-    },
-    {
-      "id": "I_LAA_DF0545_DAVID"
-    },
-    {
-      "id": "I_LAA_DF0545_JESSE"
-    },
-    {
-      "id": "I_LAA_DF0545_ISAAC"
-    },
-    {
-      "id": "I_LAA_DF0545_ISRAEL"
-    },
-    {
-      "id": "I_LAA_DF0545_PHILIPPE"
-    },
-    {
-      "id": "I_LAA_DF0545_RACHEL"
-    },
-    {
-      "id": "I_LAA_DF0545_MOUNIER"
-    },
-    {
-      "id": "I_LAA_DF0545_RACHEL_M"
-    },
-    {
-      "id": "I_LAA_DF0545_GUILLAUME"
-    },
-    {
-      "id": "I_LAA_DF0545_INBURCH"
-    },
-    {
-      "id": "I_LAA_DF0545_NICAISE"
-    },
-    {
-      "id": "I350193139626",
-      "drop": [
-        "NAME",
-        "BIRT"
-      ],
+      "id": "I48570997631",
       "take": [
-        "NAME",
-        "BIRT",
-        "BAPM",
-        "FAMC",
-        "SOUR @S_LAA_DF0545_RECORDS@"
-      ]
+        "BURI",
+        "SOUR @S_LAA_GABRIELLE_FOREST_DGAA@",
+        "SOUR @S_LAA_FOREST_1686_ORIGINAL@"
+      ],
+      "drop": []
     },
     {
-      "id": "I350045118359",
-      "drop": [
-        "DEAT"
-      ],
-      "take": [
-        "DEAT",
-        "SOUR @S_LAA_DF0545_RECORDS@"
-      ]
+      "id": "I_LAA_H0645_BRUNO"
     },
     {
-      "id": "I350045118360",
-      "drop": [
-        "DEAT"
-      ],
-      "take": [
-        "DEAT",
-        "SOUR @S_LAA_DF0545_RECORDS@"
-      ]
+      "id": "I_LAA_H0645_FIRMIN"
+    },
+    {
+      "id": "I_LAA_H0645_BRUNOJR"
+    },
+    {
+      "id": "I_LAA_H0645_SURETTE"
+    },
+    {
+      "id": "I_LAA_H0645_EUL"
+    },
+    {
+      "id": "I_LAA_H0645_ROSE"
+    },
+    {
+      "id": "I_LAA_H0645_JULIENNE"
+    },
+    {
+      "id": "I_LAA_H0645_ADELAIDE"
+    },
+    {
+      "id": "I_LAA_H0645_SCHOL"
+    },
+    {
+      "id": "I_LAA_H0645_VICT"
+    },
+    {
+      "id": "I_LAA_H0645_JULIEN"
+    },
+    {
+      "id": "I_LAA_H0645_MELANIE"
+    },
+    {
+      "id": "I_LAA_H0645_JULIE"
+    },
+    {
+      "id": "I_LAA_H0645_ALEX"
+    },
+    {
+      "id": "I_LAA_H0645_MJ"
+    },
+    {
+      "id": "I_LAA_H0645_ALEXD"
+    },
+    {
+      "id": "I_LAA_H0645_FRD"
+    },
+    {
+      "id": "I_LAA_H0645_DUP"
+    },
+    {
+      "id": "I_LAA_H0645_SEV"
+    },
+    {
+      "id": "I_LAA_H0645_ED"
+    },
+    {
+      "id": "I_LAA_H0645_ZOE"
+    },
+    {
+      "id": "I_LAA_H0645_JOSE1"
+    },
+    {
+      "id": "I_LAA_H0645_ALD"
+    },
+    {
+      "id": "I_LAA_H0645_JOSE2"
+    },
+    {
+      "id": "I_LAA_H0645_AIME"
+    },
+    {
+      "id": "I_LAA_H0645_NAZ"
+    },
+    {
+      "id": "I_LAA_H0645_MOD"
+    },
+    {
+      "id": "I_LAA_H0645_OL1"
+    },
+    {
+      "id": "I_LAA_H0645_OL2"
     }
   ],
   "families": [
@@ -19023,7 +18977,8 @@
       "id": "F2219",
       "drop": [
         "CHIL @I48570996942@",
-        "CHIL @I48570996936@"
+        "CHIL @I48570996936@",
+        "CHIL @I48570996928@"
       ],
       "take": []
     },
@@ -24198,42 +24153,6 @@
       "id": "F_LAA_H0445_BRAD"
     },
     {
-      "id": "F_LAA_DF0445_JESSE"
-    },
-    {
-      "id": "F_LAA_DF0445_MELCHIOR"
-    },
-    {
-      "id": "F_LAA_DF0445_ANNE"
-    },
-    {
-      "id": "F_LAA_DF0445_LEFEVRE_MOTHER"
-    },
-    {
-      "id": "F2032",
-      "drop": [
-        "CHIL",
-        "MARR"
-      ],
-      "take": [
-        "CHIL",
-        "MARR",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "F1872",
-      "drop": [
-        "CHIL",
-        "MARR"
-      ],
-      "take": [
-        "CHIL",
-        "MARR",
-        "SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
       "id": "F524",
       "take": [
         "MARR",
@@ -24244,13 +24163,16 @@
       ]
     },
     {
-      "id": "F_LAA_DF0545_RACHEL"
+      "id": "F_LAA_H0645_BRUNO"
     },
     {
-      "id": "F_LAA_DF0545_INBURCH"
+      "id": "F_LAA_H0645_FIRMIN"
     },
     {
-      "id": "F_LAA_DF0545_CLOUX"
+      "id": "F_LAA_H0645_DUGAS"
+    },
+    {
+      "id": "F_LAA_H0645_FRD"
     }
   ],
   "retire": [
@@ -24509,7 +24431,43 @@
     "I350039396149",
     "F1379",
     "I350122432301",
-    "F1820"
+    "F1820",
+    "F1173",
+    "F1174",
+    "F1201",
+    "F1247",
+    "F1303",
+    "F1872",
+    "F2020",
+    "F2025",
+    "F2032",
+    "F2476",
+    "F2542",
+    "F2629",
+    "F2633",
+    "I350045118359",
+    "I350045118360",
+    "I350193138970",
+    "I350193138973",
+    "I350193139319",
+    "I350193139321",
+    "I350193139622",
+    "I350193139625",
+    "I350193139626",
+    "I350193139742",
+    "I350193139744",
+    "I350193139748",
+    "I350193139900",
+    "I350193139904",
+    "I350193140519",
+    "I350193140521",
+    "I352459955039",
+    "I352459955067",
+    "I352459955118",
+    "I352460271186",
+    "I352460271227",
+    "I352460271243",
+    "I48570996928"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -24558,7 +24516,8 @@
     "I48570991453",
     "I350133272771",
     "I350039396149",
-    "I350122432301"
+    "I350122432301",
+    "I48570996928"
   ],
   "retainAliasRecords": [
     {
@@ -45702,174 +45661,184 @@
       "url": "https://www.legacy.com/us/obituaries/acadiana/name/bradley-trahan-obituary?id=22288934"
     },
     {
-      "id": "I350193139321",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I350193139319",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I350193138970",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I350193139900",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_JESSE",
-      "sourceId": "S_LAA_DF_WALLOON",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/A_Walloon_family_in_America%3B_Lockwood_de_Forest_and_his_forbears_1500-1848_%28IA_cu31924092514847%29.pdf#page=49"
-    },
-    {
-      "id": "I_LAA_DF0445_MARIE",
-      "sourceId": "S_LAA_DF_WALLOON",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/A_Walloon_family_in_America%3B_Lockwood_de_Forest_and_his_forbears_1500-1848_%28IA_cu31924092514847%29.pdf#page=49"
-    },
-    {
-      "id": "I_LAA_DF0445_MELCHIOR",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_GOBERT",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_JAN",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_ANNE",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_LEFEVRE",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_CHEVAL",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_DAVID",
-      "sourceId": "S_LAA_DF_LEIDEN_DAVID",
-      "url": "https://www.daktari.antenna.nl/foret.htm"
-    },
-    {
-      "id": "I_LAA_DF0445_SUSANNE",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_RACHEL",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
-      "id": "I_LAA_DF0445_JEREMIE",
-      "sourceId": "S_LAA_DF_AVESNES_APX",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
-    },
-    {
       "id": "I40538615345",
       "sourceId": "S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699",
       "url": "https://sggtr.com/images/Heritage/44_2_Printemps_Ete_2022/Heritagevol44n2.-mai2022-version-finale88.pdf#page=14"
     },
     {
-      "id": "I_LAA_DF0545_MARIE",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I48570996035",
+      "sourceId": "S_LAA_FOREST_1671_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014342"
     },
     {
-      "id": "I_LAA_DF0545_JEAN",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I48570996035",
+      "sourceId": "S_LAA_FOREST_1686_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014369"
     },
     {
-      "id": "I_LAA_DF0545_ELIZ",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I48570996035",
+      "sourceId": "S_LAA_FOREST_DULONG_ORIGINS",
+      "url": "https://habitant.org/forest/index.htm"
     },
     {
-      "id": "I_LAA_DF0545_DAVID",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I48570997631",
+      "sourceId": "S_LAA_GABRIELLE_FOREST_DGAA",
+      "url": "https://www.francogene.com/dgaa/dgaa-b5.php"
     },
     {
-      "id": "I_LAA_DF0545_JESSE",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I48570997631",
+      "sourceId": "S_LAA_FOREST_1686_ORIGINAL",
+      "url": "https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014369"
     },
     {
-      "id": "I_LAA_DF0545_ISAAC",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_VB_BROUSSARD_ANNE",
+      "sourceId": "S_LAA_H0645_P28",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=28"
     },
     {
-      "id": "I_LAA_DF0545_ISRAEL",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_BRUNO",
+      "sourceId": "S_LAA_H0645_P28",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=28"
     },
     {
-      "id": "I_LAA_DF0545_PHILIPPE",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_FIRMIN",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I_LAA_DF0545_RACHEL",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_BRUNOJR",
+      "sourceId": "S_LAA_H0645_P28",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=28"
     },
     {
-      "id": "I_LAA_DF0545_MOUNIER",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_SURETTE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I_LAA_DF0545_RACHEL_M",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_EUL",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I_LAA_DF0545_GUILLAUME",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_ROSE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I_LAA_DF0545_INBURCH",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_JULIENNE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I_LAA_DF0545_NICAISE",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_ADELAIDE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I350193139626",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_SCHOL",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I350045118359",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_VICT",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
     },
     {
-      "id": "I350045118360",
-      "sourceId": "S_LAA_DF0545_RECORDS",
-      "url": "https://archive.org/details/deforestsofavesn00defo"
+      "id": "I_LAA_H0645_JULIEN",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
+    },
+    {
+      "id": "I_LAA_H0645_MELANIE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
+    },
+    {
+      "id": "I_LAA_H0645_JULIE",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
+    },
+    {
+      "id": "I_LAA_H0645_ALEX",
+      "sourceId": "S_LAA_H0645_P100",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
+    },
+    {
+      "id": "I_LAA_H0645_MJ",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_ALEXD",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_FRD",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_DUP",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_SEV",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_ED",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_ZOE",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_JOSE1",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_ALD",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_JOSE2",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_AIME",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_NAZ",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_MOD",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_OL1",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
+    },
+    {
+      "id": "I_LAA_H0645_OL2",
+      "sourceId": "S_LAA_H0645_DUGAS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
     }
   ],
   "historicalAliasEvidence": [
@@ -45992,6 +45961,12 @@
       "to": "I40538615345",
       "year": 1678,
       "sourceId": "S_LAA_CHAMPLAIN_GENEREUX_DESSUREAU_1699"
+    },
+    {
+      "to": "I48570997631",
+      "year": 1673,
+      "sourceId": "S_LAA_GABRIELLE_FOREST_DGAA",
+      "from": "I48570996928"
     }
   ],
   "publicPhotoSubjects": [

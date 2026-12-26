@@ -10142,9 +10142,21 @@
       "id": "I48570996035",
       "kind": "INDI",
       "before": "9ab5388ed3a3886a992c8efa64c86f20a5e2d7f0fb7860179a9e3b7583d94cfc",
-      "drop": [],
+      "drop": [
+        "1 NAME Michel /DeForest/",
+        "1 FAMC @F2542@",
+        "1 BIRT",
+        "1 DEAT",
+        "1 SOUR @S_435630125@"
+      ],
       "add": [
-        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@"
+        "1 SOUR @S_LAA_COMEAU_ACADIA_1686@",
+        "1 NAME Michel /DeForest/\n2 GIVN Michel\n2 SURN DeForest",
+        "1 BIRT\n2 DATE ABT 1638\n2 SOUR @S_LAA_FOREST_1671_ORIGINAL@\n2 SOUR @S_LAA_FOREST_1686_ORIGINAL@",
+        "1 DEAT\n2 DATE BET 1687 AND 1691\n2 SOUR @S_LAA_FOREST_DULONG_ORIGINS@",
+        "1 SOUR @S_LAA_FOREST_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_FOREST_1686_ORIGINAL@",
+        "1 SOUR @S_LAA_FOREST_DULONG_ORIGINS@"
       ]
     },
     {
@@ -27731,7 +27743,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1732\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
         "1 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
-        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@"
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@",
+        "1 FAMS @F_LAA_H0645_BRUNO@",
+        "1 SOUR @S_LAA_H0645_P28@"
       ]
     },
     {
@@ -37492,214 +37506,6 @@
       ]
     },
     {
-      "id": "I350193139321",
-      "kind": "INDI",
-      "before": "08aa6f98b5d79b79007b2e50572a9e764ccf4972133567d15f0656e49a47b929",
-      "drop": [
-        "1 DEAT"
-      ],
-      "add": [
-        "1 DEAT\n2 DATE BEF 22 APR 1640\n2 PLAC Amsterdam, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 BURI\n2 DATE 21 APR 1640\n2 PLAC Amsterdam, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193139319",
-      "kind": "INDI",
-      "before": "ee474e7627e4ba815012157eb4a9d9f4bdf8470ab207655d7f282312bc4f0426",
-      "drop": [
-        "1 DEAT"
-      ],
-      "add": [
-        "1 DEAT\n2 DATE AFT 25 NOV 1604\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193138970",
-      "kind": "INDI",
-      "before": "79eec8de2950299cf350e22d3803c759f32d36a760bb025cb96198a73e80e259",
-      "drop": [
-        "1 BIRT"
-      ],
-      "add": [
-        "1 BIRT\n2 DATE ABT 1583\n2 PLAC Avesnes, Hainaut\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I350193139900",
-      "kind": "INDI",
-      "before": "172c82af868a95428c80fbab2aa554db4003443d33c4c15c9427b3c93adc96a1",
-      "drop": [
-        "1 DEAT"
-      ],
-      "add": [
-        "1 DEAT\n2 DATE BEF 13 DEC 1582\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_JESSE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Jesse /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1576\n2 PLAC Avesnes, Hainaut\n2 SOUR @S_LAA_DF_WALLOON@",
-        "1 DEAT\n2 DATE 22 OCT 1624\n2 PLAC Guiana\n2 SOUR @S_LAA_DF_WALLOON@",
-        "1 SOUR @S_LAA_DF_WALLOON@",
-        "1 FAMC @F2032@",
-        "1 FAMS @F_LAA_DF0445_JESSE@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_MARIE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Marie /du Cloux/",
-        "1 SEX F",
-        "1 SOUR @S_LAA_DF_WALLOON@",
-        "1 FAMS @F_LAA_DF0445_JESSE@",
-        "1 FAMC @F_LAA_DF0545_CLOUX@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_MELCHIOR",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Melchior /du Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1611\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F2032@",
-        "1 FAMS @F_LAA_DF0445_MELCHIOR@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_GOBERT",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Marie /Gobert/",
-        "1 SEX F",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMS @F_LAA_DF0445_MELCHIOR@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_JAN",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Jan /du Forest/",
-        "1 SEX M",
-        "1 BAPM\n2 DATE 6 APR 1616\n2 PLAC Amsterdam, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F_LAA_DF0445_MELCHIOR@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_ANNE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Anne /du Forest/",
-        "1 SEX F",
-        "1 BIRT\n2 DATE ABT 1587\n2 PLAC Avesnes, Hainaut\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F2032@",
-        "1 FAMS @F_LAA_DF0445_ANNE@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_LEFEVRE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Jean /Le Febure/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1584\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F_LAA_DF0445_LEFEVRE_MOTHER@",
-        "1 FAMS @F_LAA_DF0445_ANNE@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_CHEVAL",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Anne /Cheval/",
-        "1 SEX F",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMS @F_LAA_DF0445_LEFEVRE_MOTHER@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_DAVID",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME David /du Foret/",
-        "1 SEX M",
-        "1 BAPM\n2 DATE 13 APR 1603\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_LEIDEN_DAVID@",
-        "1 SOUR @S_LAA_DF_LEIDEN_DAVID@",
-        "1 FAMC @F2032@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_SUSANNE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Susanne /du Forest/",
-        "1 SEX F",
-        "1 BAPM\n2 DATE MAY 1614\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F1872@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_RACHEL",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Rachel /du Forest/",
-        "1 SEX F",
-        "1 BAPM\n2 DATE 31 MAY 1620\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F1872@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0445_JEREMIE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Jeremie /des Forest/",
-        "1 SEX M",
-        "1 BAPM\n2 DATE 22 JAN 1623\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 FAMC @F1872@"
-      ]
-    },
-    {
       "id": "I40538615345",
       "kind": "INDI",
       "before": "ec6409d8ff894e37752a29a63dd112e725c87be8d52899a3f276e4cd54c95e49",
@@ -37719,235 +37525,414 @@
       "add": []
     },
     {
-      "id": "I_LAA_DF0545_MARIE",
+      "id": "I48570997631",
+      "kind": "INDI",
+      "before": "026e1d025b96b028b66fa4011010861600cc12012cc8debec4c40952dbd7bd39",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 10 NOV 1710\n2 PLAC Saint-Charles-des-Mines, Acadie\n2 SOUR @S_LAA_GABRIELLE_FOREST_DGAA@",
+        "1 SOUR @S_LAA_GABRIELLE_FOREST_DGAA@",
+        "1 SOUR @S_LAA_FOREST_1686_ORIGINAL@",
+        "1 NAME Gabriel /Forest/\n2 GIVN Gabriel\n2 SURN Forest"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_BRUNO",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Marie /de Forest/",
+        "1 NAME Bruno /Robichaud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 SEP 1724\n2 PLAC Port Royal, Acadia\n2 SOUR @S_LAA_H0645_P28@",
+        "1 FAMS @F_LAA_H0645_BRUNO@",
+        "1 SOUR @S_LAA_H0645_P28@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_FIRMIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Firmin dit Ephrem /Robichaud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1751\n2 PLAC Grand Pré, Acadia\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 11 JAN 1804\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_BRUNO@",
+        "1 FAMS @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_BRUNOJR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bruno /Robichaud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1764\n2 SOUR @S_LAA_H0645_P28@",
+        "1 FAMC @F_LAA_H0645_BRUNO@",
+        "1 SOUR @S_LAA_H0645_P28@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_SURETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Surette/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 7 JUL 1602\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 7 JUL 1602\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 BIRT\n2 DATE ABT 1764\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 9 NOV 1817\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMS @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_JEAN",
+      "id": "I_LAA_H0645_EUL",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Jean /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 22 JUL 1604\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 22 JUL 1604\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_ELIZ",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Elizabeth /de Forest/",
+        "1 NAME Eulalie /Robichaud/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1 NOV 1607\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 1 NOV 1607\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 BIRT\n2 DATE FEB 1779\n2 PLAC Opelousas, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 BAPM\n2 DATE 9 MAY 1779\n2 PLAC Opelousas, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_DAVID",
+      "id": "I_LAA_H0645_ROSE",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME David /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 11 DEC 1608\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 11 DEC 1608\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_JESSE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Jesse /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1 MAR 1615\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 1 MAR 1615\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_ISAAC",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Isaac /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 10 JUL 1616\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 10 JUL 1616\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_ISRAEL",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Israel /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 7 OCT 1617\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 7 OCT 1617\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_PHILIPPE",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Philippe /de Forest/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 13 SEP 1620\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 13 SEP 1620\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_RACHEL",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Rachel /de Forest/",
+        "1 NAME Marie Rose /Robichaud/",
         "1 SEX F",
-        "1 BIRT\n2 DATE ABT 1609\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 FAMS @F_LAA_DF0545_RACHEL@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 BIRT\n2 DATE 28 JAN 1781\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 2 NOV 1819\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_MOUNIER",
+      "id": "I_LAA_H0645_JULIENNE",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Jean Mousnier /La Montagne/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1595\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMS @F_LAA_DF0545_RACHEL@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
-      ]
-    },
-    {
-      "id": "I_LAA_DF0545_RACHEL_M",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Rachel /Le Monier de la Montagne/",
+        "1 NAME Julienne /Robichaud/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1654\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0545_RACHEL@",
-        "1 FAMS @F_LAA_DF0545_INBURCH@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 BIRT\n2 DATE 1 DEC 1782\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_GUILLAUME",
+      "id": "I_LAA_H0645_ADELAIDE",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Guillaume /Le Monier de la Montagne/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1654\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0545_RACHEL@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 NAME Adélaïde /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 DEC 1784\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 11 JUL 1806\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_INBURCH",
+      "id": "I_LAA_H0645_SCHOL",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Gysbrecht /van Inburch/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1654\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMS @F_LAA_DF0545_INBURCH@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 NAME Scholastique /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 MAY 1787\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I_LAA_DF0545_NICAISE",
+      "id": "I_LAA_H0645_VICT",
       "kind": "INDI",
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Nicaise /du Cloux/",
+        "1 NAME Victoire /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 OCT 1789\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_JULIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julien /Robichaud/",
         "1 SEX M",
-        "1 BIRT\n2 DATE BEF 1601\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMS @F_LAA_DF0545_CLOUX@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 BIRT\n2 DATE JAN 1795\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 1845\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I350193139626",
+      "id": "I_LAA_H0645_MELANIE",
       "kind": "INDI",
-      "before": "1e610fe3c196bffe42a41b164ae4e94e38730424a0b6c7f6be6d12c632d20792",
-      "drop": [
-        "1 NAME Crispin de /Forest/",
-        "1 BIRT"
-      ],
+      "before": null,
+      "drop": [],
       "add": [
-        "1 NAME Henry /de Forest/",
-        "1 BIRT\n2 DATE BEF 7 MAR 1606\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 BAPM\n2 DATE 7 MAR 1606\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 FAMC @F_LAA_DF0445_JESSE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 NAME Mélanie /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1797\n2 PLAC Saint Martin Parish, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I350045118359",
+      "id": "I_LAA_H0645_JULIE",
       "kind": "INDI",
-      "before": "59c61f9446392c62c177fa276bf425aaf4cf9be9ad8070fcbcfb2d1cc153c8f1",
-      "drop": [
-        "1 DEAT"
-      ],
+      "before": null,
+      "drop": [],
       "add": [
-        "1 DEAT\n2 DATE AFT 7 JUN 1656\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 NAME Julie /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 MAR 1800\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "I350045118360",
+      "id": "I_LAA_H0645_ALEX",
       "kind": "INDI",
-      "before": "29098835766d663020ac3a26cc8fd10bf8dafb5c2b12aae9c2d3b7059ca8a308",
-      "drop": [
-        "1 DEAT"
-      ],
+      "before": null,
+      "drop": [],
       "add": [
-        "1 DEAT\n2 DATE AFT 11 OCT 1640\n2 SOUR @S_LAA_DF0545_RECORDS@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 NAME Alexandre /Robichaud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 FEB 1804\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 DEAT\n2 DATE 8 SEP 1860\n2 PLAC Grand Coteau, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 FAMC @F_LAA_H0645_FIRMIN@",
+        "1 SOUR @S_LAA_H0645_P100@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_MJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephte /Broussard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 NOV 1739\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 17 AUG 1784\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_VB_CECILE_BROUSSARD@",
+        "1 FAMS @F_LAA_H0645_DUGAS@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_ALEXD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1732\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 13 SEP 1789\n2 PLAC Mascouche, Québec\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMS @F_LAA_H0645_DUGAS@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_FRD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUN 1776\n2 PLAC Mascouche, Québec\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_DUGAS@",
+        "1 FAMS @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_DUP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Angélique /Dupuis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 MAR 1782\n2 PLAC Saint-Jacques-de-l’Achigan, Québec\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMS @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_SEV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sévère /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JAN 1806\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 26 SEP 1843\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_ED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Édouard /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 OCT 1807\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 17 MAR 1868\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_ZOE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zoé /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 OCT 1809\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 4 MAY 1833\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_JOSE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joséphine /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 SEP 1811\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 6 OCT 1811\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_ALD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 AUG 1812\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 25 JAN 1886\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_JOSE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joséphine /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 AUG 1814\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 15 MAR 1815\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_AIME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aimé /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAR 1816\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 14 OCT 1869\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_NAZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nazaire /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 AUG 1817\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 9 SEP 1817\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_MOD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Modeste /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 SEP 1818\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_OL1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olive /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 SEP 1823\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 15 OCT 1823\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0645_OL2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olive /Dugas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 SEP 1826\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 DEAT\n2 DATE 5 JUN 1901\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 FAMC @F_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
       ]
     },
     {
@@ -38623,6 +38608,7 @@
       "kind": "FAM",
       "before": "e0dd8da7bdcd42a0cb28953ae69dff919f4ad030538fc689df6546b4c71cde5e",
       "drop": [
+        "1 CHIL @I48570996928@",
         "1 CHIL @I48570996936@",
         "1 CHIL @I48570996942@"
       ],
@@ -46941,7 +46927,8 @@
         "1 CHIL @I_LAA_VB_BROUSSARD_JB@",
         "1 CHIL @I_LAA_VB_BROUSSARD_ANNE@",
         "1 CHIL @I_LAA_VB_BROUSSARD_MARG@",
-        "1 MARR\n2 DATE ABT 1728\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@"
+        "1 MARR\n2 DATE ABT 1728\n2 SOUR @S_LAA_VINCENT_BABIN_BROUSSARD@",
+        "1 CHIL @I_LAA_H0645_MJ@"
       ]
     },
     {
@@ -49969,98 +49956,6 @@
       ]
     },
     {
-      "id": "F_LAA_DF0445_JESSE",
-      "kind": "FAM",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 HUSB @I_LAA_DF0445_JESSE@",
-        "1 WIFE @I_LAA_DF0445_MARIE@",
-        "1 MARR\n2 DATE 23 SEP 1601\n2 PLAC Sedan, France\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 CHIL @I_LAA_DF0545_MARIE@",
-        "1 CHIL @I_LAA_DF0545_JEAN@",
-        "1 CHIL @I_LAA_DF0545_ELIZ@",
-        "1 CHIL @I_LAA_DF0545_DAVID@",
-        "1 CHIL @I_LAA_DF0545_JESSE@",
-        "1 CHIL @I_LAA_DF0545_ISAAC@",
-        "1 CHIL @I_LAA_DF0545_ISRAEL@",
-        "1 CHIL @I_LAA_DF0545_PHILIPPE@",
-        "1 CHIL @I_LAA_DF0545_RACHEL@",
-        "1 CHIL @I350193139626@"
-      ]
-    },
-    {
-      "id": "F_LAA_DF0445_MELCHIOR",
-      "kind": "FAM",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 HUSB @I_LAA_DF0445_MELCHIOR@",
-        "1 WIFE @I_LAA_DF0445_GOBERT@",
-        "1 CHIL @I_LAA_DF0445_JAN@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "F_LAA_DF0445_ANNE",
-      "kind": "FAM",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 HUSB @I_LAA_DF0445_LEFEVRE@",
-        "1 WIFE @I_LAA_DF0445_ANNE@",
-        "1 MARR\n2 DATE 24 JAN 1607\n2 PLAC Amsterdam, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "F_LAA_DF0445_LEFEVRE_MOTHER",
-      "kind": "FAM",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 WIFE @I_LAA_DF0445_CHEVAL@",
-        "1 CHIL @I_LAA_DF0445_LEFEVRE@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "F2032",
-      "kind": "FAM",
-      "before": "9068ae47dcf75f41d54567e7868ce77c61b97d0b3c9c3e824b8b4e3c4f435ea5",
-      "drop": [
-        "1 CHIL @I350193138970@",
-        "1 MARR"
-      ],
-      "add": [
-        "1 CHIL @I350193138970@",
-        "1 CHIL @I_LAA_DF0445_JESSE@",
-        "1 CHIL @I_LAA_DF0445_MELCHIOR@",
-        "1 CHIL @I_LAA_DF0445_ANNE@",
-        "1 CHIL @I_LAA_DF0445_DAVID@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 MARR\n2 DATE ABT 1570\n2 PLAC Avesnes, Hainaut\n2 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
-      "id": "F1872",
-      "kind": "FAM",
-      "before": "0bef862342bdb25f3fb70cd0e49ace82f74aac5e5e3bf21503296070995f26ea",
-      "drop": [
-        "1 CHIL @I350045118359@",
-        "1 MARR"
-      ],
-      "add": [
-        "1 CHIL @I350045118359@",
-        "1 CHIL @I_LAA_DF0445_SUSANNE@",
-        "1 CHIL @I_LAA_DF0445_RACHEL@",
-        "1 CHIL @I_LAA_DF0445_JEREMIE@",
-        "1 SOUR @S_LAA_DF_AVESNES_APX@",
-        "1 MARR\n2 DATE 12 AUG 1611\n2 PLAC Leiden, Netherlands\n2 SOUR @S_LAA_DF_AVESNES_APX@"
-      ]
-    },
-    {
       "id": "F524",
       "kind": "FAM",
       "before": "3c72e2b903db247a5b0d9212642599fd6d197d195de104c50348786abfd899ad",
@@ -50076,38 +49971,73 @@
       ]
     },
     {
-      "id": "F_LAA_DF0545_RACHEL",
+      "id": "F_LAA_H0645_BRUNO",
       "kind": "FAM",
       "before": null,
       "drop": [],
       "add": [
-        "1 HUSB @I_LAA_DF0545_MOUNIER@",
-        "1 WIFE @I_LAA_DF0545_RACHEL@",
-        "1 CHIL @I_LAA_DF0545_RACHEL_M@",
-        "1 CHIL @I_LAA_DF0545_GUILLAUME@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 HUSB @I_LAA_H0645_BRUNO@",
+        "1 WIFE @I_LAA_VB_BROUSSARD_ANNE@",
+        "1 CHIL @I_LAA_H0645_FIRMIN@",
+        "1 CHIL @I_LAA_H0645_BRUNOJR@",
+        "1 SOUR @S_LAA_H0645_P28@"
       ]
     },
     {
-      "id": "F_LAA_DF0545_INBURCH",
+      "id": "F_LAA_H0645_FIRMIN",
       "kind": "FAM",
       "before": null,
       "drop": [],
       "add": [
-        "1 HUSB @I_LAA_DF0545_INBURCH@",
-        "1 WIFE @I_LAA_DF0545_RACHEL_M@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 HUSB @I_LAA_H0645_FIRMIN@",
+        "1 WIFE @I_LAA_H0645_SURETTE@",
+        "1 CHIL @I_LAA_H0645_EUL@",
+        "1 CHIL @I_LAA_H0645_ROSE@",
+        "1 CHIL @I_LAA_H0645_JULIENNE@",
+        "1 CHIL @I_LAA_H0645_ADELAIDE@",
+        "1 CHIL @I_LAA_H0645_SCHOL@",
+        "1 CHIL @I_LAA_H0645_VICT@",
+        "1 CHIL @I_LAA_H0645_JULIEN@",
+        "1 CHIL @I_LAA_H0645_MELANIE@",
+        "1 CHIL @I_LAA_H0645_JULIE@",
+        "1 CHIL @I_LAA_H0645_ALEX@",
+        "1 MARR\n2 DATE 25 APR 1778\n2 PLAC Saint-Martinville, Louisiana\n2 SOUR @S_LAA_H0645_P100@",
+        "1 SOUR @S_LAA_H0645_P100@"
       ]
     },
     {
-      "id": "F_LAA_DF0545_CLOUX",
+      "id": "F_LAA_H0645_DUGAS",
       "kind": "FAM",
       "before": null,
       "drop": [],
       "add": [
-        "1 HUSB @I_LAA_DF0545_NICAISE@",
-        "1 CHIL @I_LAA_DF0445_MARIE@",
-        "1 SOUR @S_LAA_DF0545_RECORDS@"
+        "1 HUSB @I_LAA_H0645_ALEXD@",
+        "1 WIFE @I_LAA_H0645_MJ@",
+        "1 CHIL @I_LAA_H0645_FRD@",
+        "1 SOUR @S_LAA_H0645_P29@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0645_FRD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0645_FRD@",
+        "1 WIFE @I_LAA_H0645_DUP@",
+        "1 CHIL @I_LAA_H0645_SEV@",
+        "1 CHIL @I_LAA_H0645_ED@",
+        "1 CHIL @I_LAA_H0645_ZOE@",
+        "1 CHIL @I_LAA_H0645_JOSE1@",
+        "1 CHIL @I_LAA_H0645_ALD@",
+        "1 CHIL @I_LAA_H0645_JOSE2@",
+        "1 CHIL @I_LAA_H0645_AIME@",
+        "1 CHIL @I_LAA_H0645_NAZ@",
+        "1 CHIL @I_LAA_H0645_MOD@",
+        "1 CHIL @I_LAA_H0645_OL1@",
+        "1 CHIL @I_LAA_H0645_OL2@",
+        "1 MARR\n2 DATE 26 SEP 1803\n2 PLAC Saint-Jacques-de-l’Achigan, Québec\n2 SOUR @S_LAA_H0645_DUGAS@",
+        "1 SOUR @S_LAA_H0645_DUGAS@"
       ]
     },
     {
@@ -56339,6 +56269,36 @@
       "add": [
         "1 TITL Archivio di Stato di Udine, Friuli in Prin, Domenico Bucco 1882",
         "1 WWW https://friulinprin.cultura.gov.it/act/201510"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_1671_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1671 Port Royal census LAC e002014342, fifth household on left page: Michel de Forest age 33, Marie Hebert age 20, Michel 4, Pierre 2, Rene 1",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014342"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_1686_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1686 Port Royal census LAC e002014369 top household: Michel DeForest 47, Jacqueline Benoist 13, six first-marriage children",
+        "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014369"
+      ]
+    },
+    {
+      "id": "S_LAA_FOREST_DULONG_ORIGINS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL John P. DuLong, The Origins of the Acadian Michel Forest, updated 19 April 2017, Walloon register microfilm 0199828, E. De Forest 1914, Riker 1904, Y-DNA evidence; death between 1687 and 1691",
+        "1 WWW https://habitant.org/forest/index.htm"
       ]
     },
     {
@@ -63659,6 +63619,16 @@
       ]
     },
     {
+      "id": "S_LAA_H0645_P28",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL UL Lafayette Coll544 Broussard narrative, part 1 PDF p28, family 82 (compiled, original acts uninspected; couple corroborated by Rozendal Fort Edward 1761–63 household research)",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=28"
+      ]
+    },
+    {
       "id": "S_LAA_HENRYTERBRACK_D",
       "kind": "SOUR",
       "before": null,
@@ -65582,43 +65552,33 @@
       ]
     },
     {
-      "id": "S_LAA_DF_AVESNES_APX",
+      "id": "S_LAA_GABRIELLE_FOREST_DGAA",
       "kind": "SOUR",
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL J W de Forest, The De Forests of Avesnes (1900), appendix paras 11,16,17 pp178,183–186: transcripts of civic and Walloon registers",
-        "1 WWW https://archive.org/details/deforestsofavesn00defo"
+        "1 TITL Denis Beauregard, DGAA, Brasseaux entry, Gabrielle Forest burial 10 November 1710, Mines (BRD); 1686 and 1699 evidence",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-b5.php"
       ]
     },
     {
-      "id": "S_LAA_DF_WALLOON",
+      "id": "S_LAA_H0645_P100",
       "kind": "SOUR",
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL A Walloon Family in America (1914), pp9–14, family research with church records",
-        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/ae/A_Walloon_family_in_America%3B_Lockwood_de_Forest_and_his_forbears_1500-1848_%28IA_cu31924092514847%29.pdf#page=49"
+        "1 TITL UL Lafayette Coll544 Broussard narrative, part 1 PDF p100, family 374 and children 1296–1305 (compiled church register data, originals uninspected)",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=100"
       ]
     },
     {
-      "id": "S_LAA_DF_LEIDEN_DAVID",
+      "id": "S_LAA_H0645_DUGAS",
       "kind": "SOUR",
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL Leiden Walloon baptisms Archive 1004 inv270, David du Foret baptized 13 April 1603, cited index transcription",
-        "1 WWW https://www.daktari.antenna.nl/foret.htm"
-      ]
-    },
-    {
-      "id": "S_LAA_DF0545_RECORDS",
-      "kind": "SOUR",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 TITL J W de Forest, The De Forests of Avesnes (1900), app 13 pp180–181 Sedan Huguenot baptisms; app 16–17 pp184–186 Leiden Walloon registers and civic probate; app 26–28 pp197–200 New Netherland colonial estate documents; pp91–93 marriage subscription",
-        "1 WWW https://archive.org/details/deforestsofavesn00defo"
+        "1 TITL NosOrigines Dugas–Dupuis household pid1105112, source-linked parish register compilation, original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dugas_Francois&pid=1105112"
       ]
     },
     {
@@ -65739,6 +65699,16 @@
       "add": [
         "1 TITL NosOrigines 1141545: previous 1784 marriage Jean-Marie Bacon and Marie-Jeanne Dufault; family identity and subsequent 1826 marriage; uncertain 1832 burial not asserted",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1141545"
+      ]
+    },
+    {
+      "id": "S_LAA_H0645_P29",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL UL Lafayette Coll544 Broussard narrative, part 1 PDF p29 family 85; parent household corroborated by Mascouche en 1910, p127; marriage year estimate only",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=29"
       ]
     },
     {
@@ -67909,6 +67879,294 @@
       "retire": true
     },
     {
+      "id": "F1173",
+      "kind": "FAM",
+      "before": "a774dfa050f7257bfbf4802758e21a4ae3cefc124c3a52a867b71228fa436542",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1174",
+      "kind": "FAM",
+      "before": "a7f72fb52dd3d383151dab8e753582a0097a2d305539ecb43b407cf8efaa4ab3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1201",
+      "kind": "FAM",
+      "before": "ed5fe1566842e05cda89ee36f38c39882f52db6035e7823050690f7c576ec7e8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1247",
+      "kind": "FAM",
+      "before": "beb862b66f9cdb6f60133f5d2f6b54d523916acee7d692f9c9eb9e7b093bcc0a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1303",
+      "kind": "FAM",
+      "before": "423c9e0d272d1728caa94dd198bd2116b1caea56f206cc741b4c981cd87de38d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1872",
+      "kind": "FAM",
+      "before": "0bef862342bdb25f3fb70cd0e49ace82f74aac5e5e3bf21503296070995f26ea",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2020",
+      "kind": "FAM",
+      "before": "5f48cef2b68ba5d51b69682d72a7e13500cb75b6dfe5e95dcbda077cee256532",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2025",
+      "kind": "FAM",
+      "before": "5b4da141967db85ed77efbbbd3158bf47374ce40ba31baedf68a5178b629a331",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2032",
+      "kind": "FAM",
+      "before": "9068ae47dcf75f41d54567e7868ce77c61b97d0b3c9c3e824b8b4e3c4f435ea5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2476",
+      "kind": "FAM",
+      "before": "98a7e79652bd8125f0389e1063384cc414f46ec12526433a5841113aea2ebd85",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2542",
+      "kind": "FAM",
+      "before": "7000a0619a0d7d1e7d02537a98bfb51302c75f86acf25d3c05f7de9eba0b4ec3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2629",
+      "kind": "FAM",
+      "before": "91664828b0d83545604ad3619621574198a5be08f16117d1ad67773212620994",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2633",
+      "kind": "FAM",
+      "before": "6df7fb0d6ec708a9c51e61d9cb18252a6c59c0602224d9e9dce608e61f39e996",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350045118359",
+      "kind": "INDI",
+      "before": "59c61f9446392c62c177fa276bf425aaf4cf9be9ad8070fcbcfb2d1cc153c8f1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350045118360",
+      "kind": "INDI",
+      "before": "29098835766d663020ac3a26cc8fd10bf8dafb5c2b12aae9c2d3b7059ca8a308",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193138970",
+      "kind": "INDI",
+      "before": "79eec8de2950299cf350e22d3803c759f32d36a760bb025cb96198a73e80e259",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193138973",
+      "kind": "INDI",
+      "before": "e97ac9a2da6ad0c52039a3e1db373cf07c753a054f8c079002fd104bacb9b9af",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139319",
+      "kind": "INDI",
+      "before": "ee474e7627e4ba815012157eb4a9d9f4bdf8470ab207655d7f282312bc4f0426",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139321",
+      "kind": "INDI",
+      "before": "08aa6f98b5d79b79007b2e50572a9e764ccf4972133567d15f0656e49a47b929",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139622",
+      "kind": "INDI",
+      "before": "2034e5a68722b9e26e11987b55592e230374905e1260f63fe48436901f47d991",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139625",
+      "kind": "INDI",
+      "before": "42448434a6ad30e9871005f084d2e58e354bae7a8aad0c26e0996c9271d6f901",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139626",
+      "kind": "INDI",
+      "before": "1e610fe3c196bffe42a41b164ae4e94e38730424a0b6c7f6be6d12c632d20792",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139742",
+      "kind": "INDI",
+      "before": "2634665577db426b325520271eaa0e4df38f6392e9704bd18fe171ed8aa003cd",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139744",
+      "kind": "INDI",
+      "before": "eb74a14e64a47276ee14902a01fc3c20060f0ee9ab6f75cf051ba670288e4ad5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139748",
+      "kind": "INDI",
+      "before": "59a9732c3f71b668a411bc64d8201c37cc446d60578db12b1433bf7f62f8f798",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139900",
+      "kind": "INDI",
+      "before": "172c82af868a95428c80fbab2aa554db4003443d33c4c15c9427b3c93adc96a1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193139904",
+      "kind": "INDI",
+      "before": "f9120919929d7a553712d2d9e6c46c276961a5d27aab7bb4095fad78121f055a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193140519",
+      "kind": "INDI",
+      "before": "0e10be813e4f414fda1d056107625c69c4095953ba1186fdec884d4582f61e54",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350193140521",
+      "kind": "INDI",
+      "before": "21649f949a77ccc237735e893d07da6f9a650eb385248a1ebc5486d78b9eeb29",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955039",
+      "kind": "INDI",
+      "before": "5a6a63a118368c5101b3ee3e99c2b3faf50ba281629f4863add000c419ed9572",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955067",
+      "kind": "INDI",
+      "before": "a3fe878ca04b79f864fbba6f4c5d0039116a38149f9aa4c002f6d12281aa7411",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459955118",
+      "kind": "INDI",
+      "before": "75b8c287fcfa1433527994cc8cbc4bfeaa35bb05e65b5b9b80c91c226aaed7fb",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460271186",
+      "kind": "INDI",
+      "before": "c04f6bc44bb0e68579a0d8a50d0b77ce21a8f14cbe17077636f4dab20b072c2e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460271227",
+      "kind": "INDI",
+      "before": "e61a9d4ce6833bc2a8c908420f287db29b587165c3deb02df3dd16bef51ba3c3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460271243",
+      "kind": "INDI",
+      "before": "3472b59c9a1837a7224d7cdd30c3a1a33b2d8faf62cf38e2848b688f0bebefc9",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I48570996928",
+      "kind": "INDI",
+      "before": "f7cc588cfe661f28dc707150b77ed9625ff4ce79f61e237f9bc083c2b6998f25",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -68280,6 +68538,10 @@
     [
       "I350122432301",
       "I40538615345"
+    ],
+    [
+      "I48570996928",
+      "I48570997631"
     ]
   ],
   "aliasHistoricalYears": [
@@ -68382,6 +68644,11 @@
       "I350122432301",
       "I40538615345",
       1678
+    ],
+    [
+      "I48570996928",
+      "I48570997631",
+      1673
     ]
   ]
 }

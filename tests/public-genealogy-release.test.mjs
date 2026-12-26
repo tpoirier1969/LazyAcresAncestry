@@ -181,6 +181,15 @@ assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
 assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490],['I350170403132','I350036630358',1649],['I350170690209','I350170403129',1586],['I350034562980','I352058970746',1810],['I350034390542','I352058970746',1810],['I352058969977','I352058969978',1816],['I350122432301','I40538615345',1678],['I48570996928','I48570997631',1673],['I350185306467','I40538616390',1741]]);
+// Confirmed Kauppila duplicate identities and household consolidation.
+for (const [oldId,keepId] of [['I352129622599','I40538615220'],['I352129622911','I40538615251'],['I352129622782','I352058412277'],['I352129622783','I352058412316'],['I352287070064','I352058412316']]) {
+  assert(!after.individuals.has(oldId));
+  assert(patch.aliases.some(([from,to])=>from===oldId && to===keepId));
+}
+for (const id of ['F2491','F2454','F1784']) assert(!after.families.has(id));
+assert.deepEqual(new Set(after.families.get('F1900').children),new Set(['I352058412405','I40538615220','I352287070065']));
+assert.equal(after.families.get('F2416').children.length,8);
+assert.equal(after.families.get('F2955').husb,'I_LAA_ESKEL_KAMUNEN_261545');
 assert(!after.individuals.has('I350122432301'));
 assert(!after.families.has('F1820'));
 assert.equal(after.families.get('F2477').wife,'I40538615345');

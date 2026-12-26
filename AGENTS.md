@@ -1170,3 +1170,8 @@
 ## Dec. 26 Abshire/Guillot and Rahkola (data only)
 - Original Ylivieska I C:1 death register p.287 (SSHY scan 25) identifies Sigfrid Sigfridsson Rahkola, died 17 May 1697 aged 26, buried 25 May. Approximate birth 1671 replaces unsupported competing 1665. Elder Sigfrid Larsson died 28 May aged 72, distinct p.288 scan 26. No genealogy relationship or media changes.
 - Coll544 Trahan part2 pp3238–3239,3341–3342, crossrefs pp933–934: 34 historical additions and 16 documented family groups of existing blood relatives, spouse and immediate family only; no extended in-law branches. Unverified life status held. No protected changes, no app version bump.
+
+## Dec. 26 Krook / Samuels and Abshire households (data only)
+- Maria Nilsdotter Krook and Erik Andersson Noponen: original UK598 communion registers 1797–1804 scan 50 and 1804–1811 scan 79 record wife Maria born 1764, husband Erik born 1763. Corrected her approximate birth; preserved unresolved death claims and all original relationships/portrait. Original UK601 1833 death scan 31 may be a different Maja Nilsdotter born circa 1771. No parentage or death change without evidence.
+- F1020: aligned Joseph Victor's family-side step relationship with documented 1950 Detroit ED85-1340 sheet24 lines10–13 and his existing individual-side step pedigree; preserved archived but unverified adoption annotation in individual note. Biological family F1018 unchanged, Diana remains stepchild.
+- 32 historical Abshire relatives in eight groups, source-specific Coll544, vital indexes, cemetery and funeral notices. Confirmed immediate blood/affinal scope; living survivors not added publicly. No app version change.

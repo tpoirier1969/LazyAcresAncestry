@@ -20254,17 +20254,22 @@
     {
       "id": "I40538615220",
       "take": [
-        "SOUR @S_LAA_PYHAJOKI_MATTS_1736_261545@"
+        "SOUR @S_LAA_PYHAJOKI_MATTS_1736_261545@",
+        "SOUR @S_LAA_PYHAJOKI_DEATH1737_261745@"
       ]
     },
     {
       "id": "I40538615251",
       "take": [
         "DEAT",
-        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
+        "SOUR @S_LAA_PYHAJOKI_DEATH1743_261745@",
+        "BURI",
+        "SOUR @S_LAA_PYHAJOKI_MARR1742_261745@"
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BURI"
       ]
     },
     {
@@ -20272,7 +20277,14 @@
       "take": [
         "DEAT",
         "FAMS @F_LAA_LARS_WALBORG_261545@",
-        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
+        "SOUR @S_LAA_PYHAJOKI_DEATH1746_261745@",
+        "BURI",
+        "SOUR @S_LAA_PYHAJOKI_MARR1744_261745@"
+      ],
+      "drop": [
+        "DEAT",
+        "BURI"
       ]
     },
     {
@@ -20544,6 +20556,150 @@
     },
     {
       "id": "I_LAA_GENTNER_COLLATERAL_5665"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7797"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13983"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13984"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13985"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13986"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13987"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13988"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13989"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13990"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13991"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13992"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14131"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7796"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14132"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14134"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14127"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13873"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13874"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13875"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13876"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13877"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7805"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14005"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14006"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14007"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14008"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14009"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14010"
+    },
+    {
+      "id": "I_LAA_H1745_804150"
+    },
+    {
+      "id": "I_LAA_H1745_804151"
+    },
+    {
+      "id": "I_LAA_H1745_804959"
+    },
+    {
+      "id": "I_LAA_H1745_804960"
+    },
+    {
+      "id": "I_LAA_H1745_804565"
+    },
+    {
+      "id": "I_LAA_H1745_804566"
+    },
+    {
+      "id": "I_LAA_H1745_804097"
+    },
+    {
+      "id": "I_LAA_H1745_804098"
+    },
+    {
+      "id": "I_LAA_H1745_2015039"
+    },
+    {
+      "id": "I_LAA_H1745_2015040"
+    },
+    {
+      "id": "I_LAA_H1745_2015041"
+    },
+    {
+      "id": "I_LAA_H1745_2015042"
+    },
+    {
+      "id": "I_LAA_H1745_807679"
+    },
+    {
+      "id": "I_LAA_H1745_807671"
+    },
+    {
+      "id": "I_LAA_H1745_2015032"
+    },
+    {
+      "id": "I_LAA_H1745_2015033"
+    },
+    {
+      "id": "I_LAA_H1745_2015043"
+    },
+    {
+      "id": "I_LAA_H1745_2015044"
+    },
+    {
+      "id": "I_LAA_H1745_2071457"
+    },
+    {
+      "id": "I_LAA_H1745_2071456"
     }
   ],
   "families": [
@@ -26810,7 +26966,11 @@
         "HUSB @I_LAA_ESKEL_KAMUNEN_261545@",
         "CHIL @I_LAA_MARIA_ESKELS_261545@",
         "MARR",
-        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
+        "SOUR @S_LAA_PYHAJOKI_MARR1742_261745@"
+      ],
+      "drop": [
+        "MARR"
       ]
     },
     {
@@ -26884,6 +27044,51 @@
     },
     {
       "id": "F_LAA_GENTNER_COLLATERAL_5663"
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7793"
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_13984"
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7791"
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7798"
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7799"
+    },
+    {
+      "id": "F_LAA_H1745_804150"
+    },
+    {
+      "id": "F_LAA_H1745_804959"
+    },
+    {
+      "id": "F_LAA_H1745_804565"
+    },
+    {
+      "id": "F_LAA_H1745_804097"
+    },
+    {
+      "id": "F_LAA_H1745_2015039"
+    },
+    {
+      "id": "F_LAA_H1745_2015041"
+    },
+    {
+      "id": "F_LAA_H1745_807679"
+    },
+    {
+      "id": "F_LAA_H1745_2015032"
+    },
+    {
+      "id": "F_LAA_H1745_2015043"
+    },
+    {
+      "id": "F_LAA_H1745_2071457"
     }
   ],
   "retire": [
@@ -49373,6 +49578,301 @@
       "id": "I_LAA_GENTNER_COLLATERAL_5665",
       "sourceId": "S_LAA_WIESENTAL_GENTNER_261645",
       "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/566.html"
+    },
+    {
+      "id": "I40538615251",
+      "sourceId": "S_LAA_PYHAJOKI_DEATH1743_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/9.htm"
+    },
+    {
+      "id": "I_LAA_KAUPPILA_CARIN_SAMUEL_261445",
+      "sourceId": "S_LAA_PYHAJOKI_DEATH1743_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/9.htm"
+    },
+    {
+      "id": "I40538615251",
+      "sourceId": "S_LAA_PYHAJOKI_MARR1742_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/4.htm"
+    },
+    {
+      "id": "I352006081908",
+      "sourceId": "S_LAA_PYHAJOKI_MARR1744_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/5.htm"
+    },
+    {
+      "id": "I352006081908",
+      "sourceId": "S_LAA_PYHAJOKI_DEATH1746_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/11.htm"
+    },
+    {
+      "id": "I40538615220",
+      "sourceId": "S_LAA_PYHAJOKI_DEATH1737_261745",
+      "url": "https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/3.htm"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7793",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7797",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13983",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13984",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13985",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13986",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13987",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13988",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13989",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13990",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13991",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13992",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14131",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7791",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7796",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14132",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14134",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14127",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7798",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7804",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13873",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13874",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13875",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13876",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13877",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7799",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7805",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14005",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14006",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14007",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14008",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14009",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14010",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_H1745_804150",
+      "sourceId": "S_LAA_H1745_804150",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804150"
+    },
+    {
+      "id": "I_LAA_H1745_804151",
+      "sourceId": "S_LAA_H1745_804150",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804150"
+    },
+    {
+      "id": "I_LAA_H1745_804959",
+      "sourceId": "S_LAA_H1745_804959",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804959"
+    },
+    {
+      "id": "I_LAA_H1745_804960",
+      "sourceId": "S_LAA_H1745_804959",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804959"
+    },
+    {
+      "id": "I_LAA_H1745_804565",
+      "sourceId": "S_LAA_H1745_804565",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804565"
+    },
+    {
+      "id": "I_LAA_H1745_804566",
+      "sourceId": "S_LAA_H1745_804565",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804565"
+    },
+    {
+      "id": "I_LAA_H1745_804097",
+      "sourceId": "S_LAA_H1745_804097",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804097"
+    },
+    {
+      "id": "I_LAA_H1745_804098",
+      "sourceId": "S_LAA_H1745_804097",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804097"
+    },
+    {
+      "id": "I_LAA_H1745_2015039",
+      "sourceId": "S_LAA_H1745_2015039",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015039"
+    },
+    {
+      "id": "I_LAA_H1745_2015040",
+      "sourceId": "S_LAA_H1745_2015039",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015039"
+    },
+    {
+      "id": "I_LAA_H1745_2015041",
+      "sourceId": "S_LAA_H1745_2015041",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015041"
+    },
+    {
+      "id": "I_LAA_H1745_2015042",
+      "sourceId": "S_LAA_H1745_2015041",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015041"
+    },
+    {
+      "id": "I_LAA_H1745_807679",
+      "sourceId": "S_LAA_H1745_807679",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=807679"
+    },
+    {
+      "id": "I_LAA_H1745_807671",
+      "sourceId": "S_LAA_H1745_807679",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=807679"
+    },
+    {
+      "id": "I_LAA_H1745_2015032",
+      "sourceId": "S_LAA_H1745_2015032",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015032"
+    },
+    {
+      "id": "I_LAA_H1745_2015033",
+      "sourceId": "S_LAA_H1745_2015032",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015032"
+    },
+    {
+      "id": "I_LAA_H1745_2015043",
+      "sourceId": "S_LAA_H1745_2015043",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015043"
+    },
+    {
+      "id": "I_LAA_H1745_2015044",
+      "sourceId": "S_LAA_H1745_2015043",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015043"
+    },
+    {
+      "id": "I_LAA_H1745_2071457",
+      "sourceId": "S_LAA_H1745_2071457",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071457"
+    },
+    {
+      "id": "I_LAA_H1745_2071456",
+      "sourceId": "S_LAA_H1745_2071457",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071457"
     }
   ],
   "historicalAliasEvidence": [

@@ -43438,12 +43438,14 @@
       "add": [
         "1 NAME Carin Samuelsdotter /Kauppila/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1715",
         "1 FAMS @F_LAA_KAUPPILA_PHILIP_CARIN_261445@",
         "1 SOUR @S_LAA_PYHAJOKI_RK1736_105@",
         "1 SOUR @S_LAA_PYHAJOKI_RK1742_118@",
         "1 SOUR @S_LAA_PYHAJOKI_TRANS1736@",
-        "1 SOUR @S_LAA_PYHAJOKI_TRANS1742@"
+        "1 SOUR @S_LAA_PYHAJOKI_TRANS1742@",
+        "1 BIRT\n2 DATE ABT 1694",
+        "1 SOUR @S_LAA_PYHAJOKI_DEATH1743_261745@",
+        "1 DEAT\n2 DATE 27 JUN 1743\n2 PLAC Pyhäjoki, Finland"
       ]
     },
     {
@@ -44080,6 +44082,7 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_PYHAJOKI_MATTS_1736_261545@",
+        "1 SOUR @S_LAA_PYHAJOKI_DEATH1737_261745@",
         "1 NAME Matts Johansson /Kauppila/\n2 GIVN Matts Johansson\n2 SURN Kauppila"
       ]
     },
@@ -44091,8 +44094,11 @@
         "1 DEAT"
       ],
       "add": [
-        "1 DEAT\n2 DATE ABT 1746",
         "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
+        "1 DEAT\n2 DATE 17 NOV 1743\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_PYHAJOKI_DEATH1743_261745@",
+        "1 BURI\n2 DATE 27 NOV 1743\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1742_261745@",
         "1 NAME Chirstin /Larsdotter/\n2 GIVN Chirstin\n2 SURN Larsdotter"
       ]
     },
@@ -44102,9 +44108,12 @@
       "before": "7095a24c9661acfa8cfb186072e97a35f2f9473e31ec9aee164ea5a9d62bd806",
       "drop": [],
       "add": [
-        "1 DEAT\n2 DATE 8 APR 1746",
         "1 FAMS @F_LAA_LARS_WALBORG_261545@",
-        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
+        "1 DEAT\n2 DATE 8 APR 1746\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_PYHAJOKI_DEATH1746_261745@",
+        "1 BURI\n2 DATE 11 APR 1746\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1744_261745@"
       ]
     },
     {
@@ -45063,10 +45072,12 @@
       "add": [
         "1 NAME Wendelin /Gentner/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1837",
-        "1 DEAT\n2 DATE 1907",
+        "1 BIRT\n2 DATE 25 SEP 1837\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 14 SEP 1907\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 FAMC @F_LAA_GENTNER_COLLATERAL_5660@",
-        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7791@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
       ]
     },
     {
@@ -45091,10 +45102,12 @@
       "add": [
         "1 NAME Joseph /Gentner/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1842",
-        "1 DEAT\n2 DATE 1908",
+        "1 BIRT\n2 DATE 31 JAN 1842\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 19 APR 1908\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 FAMC @F_LAA_GENTNER_COLLATERAL_5660@",
-        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
       ]
     },
     {
@@ -45134,10 +45147,12 @@
       "add": [
         "1 NAME Johann Maximilian /Gentner/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1830",
-        "1 DEAT\n2 DATE 1902",
+        "1 BIRT\n2 DATE 26 OCT 1830\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 1 OCT 1902\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 FAMC @F_LAA_GENTNER_COLLATERAL_5661@",
-        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
       ]
     },
     {
@@ -45148,10 +45163,12 @@
       "add": [
         "1 NAME Max /Gentner/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1833",
-        "1 DEAT\n2 DATE 1905",
+        "1 BIRT\n2 DATE 1 FEB 1833\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 12 DEC 1905\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 FAMC @F_LAA_GENTNER_COLLATERAL_5661@",
-        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
       ]
     },
     {
@@ -45249,7 +45266,9 @@
         "1 BIRT\n2 DATE 1833",
         "1 DEAT\n2 DATE 1901",
         "1 FAMC @F_LAA_GENTNER_COLLATERAL_5663@",
-        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
       ]
     },
     {
@@ -45278,6 +45297,689 @@
         "1 DEAT\n2 DATE 5 APR 1822\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 FAMC @F_LAA_JAKOB_GENTNER_ELISABETH_HACKIN@",
         "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7797",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karolina /Rolli/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 JUL 1844\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 7 FEB 1897",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13983",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franz Anton /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUL 1865\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 12 AUG 1865\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13984",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hieronymus /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 JUN 1866\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 2 MAY 1915\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_13984@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13985",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theresia /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 OCT 1868\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 8 JUN 1938\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13986",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nikolaus /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAY 1870\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 18 JUL 1870\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13987",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nikolaus /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JUN 1871\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 2 SEP 1871\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13988",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambrosius /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 AUG 1873\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 5 DEC 1873\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13989",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Josepha /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 FEB 1875\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 2 AUG 1915\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13990",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franz /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1877",
+        "1 DEAT\n2 DATE 1877",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13991",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermina /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1880",
+        "1 DEAT\n2 DATE 1880",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13992",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heinrich /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1887",
+        "1 DEAT Y",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7793@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14131",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Seider/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1866",
+        "1 DEAT\n2 DATE 1925",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_13984@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7796",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katharina /Brecht/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 MAY 1841\n2 PLAC Neudorf, Karlsruhe, Baden, Germany",
+        "1 DEAT\n2 DATE 16 AUG 1903",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7791@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14132",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philipp /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1865",
+        "1 DEAT\n2 DATE 1931",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7791@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14134",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sebastian /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1867",
+        "1 DEAT\n2 DATE 1943",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7791@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14127",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andreas /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1869",
+        "1 DEAT\n2 DATE 1905",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7791@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13873",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albert /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1856",
+        "1 DEAT\n2 DATE 1857",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13874",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albert /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1858",
+        "1 DEAT\n2 DATE 1859",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13875",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eigen /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1859",
+        "1 DEAT\n2 DATE 1928",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13876",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sophia /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1864",
+        "1 DEAT\n2 DATE 1864",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13877",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann Joseph /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1869",
+        "1 DEAT\n2 DATE 1896",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7798@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7805",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Veronica /Knebel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1833",
+        "1 DEAT\n2 DATE 1912",
+        "1 FAMS @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14005",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Natalia /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1860",
+        "1 DEAT\n2 DATE 1939",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14006",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sophia /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1862",
+        "1 DEAT\n2 DATE 1862",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14007",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1864",
+        "1 DEAT\n2 DATE 1864",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14008",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lorenz /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1866",
+        "1 DEAT\n2 DATE 1935",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14009",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heinrich /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1868",
+        "1 DEAT\n2 DATE 1868",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_14010",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emilia /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1871",
+        "1 DEAT\n2 DATE 1947",
+        "1 FAMC @F_LAA_GENTNER_COLLATERAL_7799@",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804150",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JUL 1830",
+        "1 DEAT Y\n2 DATE 2 JUN 1895",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_804150@",
+        "1 SOUR @S_LAA_H1745_804150@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804151",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Apolline /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 NOV 1827",
+        "1 DEAT Y\n2 DATE 26 APR 1896",
+        "1 FAMS @F_LAA_H1745_804150@",
+        "1 SOUR @S_LAA_H1745_804150@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804959",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zacharie /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 DEC 1832",
+        "1 DEAT Y\n2 DATE 21 AUG 1913",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_804959@",
+        "1 SOUR @S_LAA_H1745_804959@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804960",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sophie /Shaw/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 OCT 1836",
+        "1 DEAT Y\n2 DATE 14 MAR 1922",
+        "1 FAMS @F_LAA_H1745_804959@",
+        "1 SOUR @S_LAA_H1745_804959@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804565",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Felix /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 OCT 1834",
+        "1 DEAT Y\n2 DATE 24 AUG 1930",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_804565@",
+        "1 SOUR @S_LAA_H1745_804565@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804566",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelique /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 JUL 1836",
+        "1 DEAT Y",
+        "1 FAMS @F_LAA_H1745_804565@",
+        "1 SOUR @S_LAA_H1745_804565@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804097",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andre Eusèbe /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 SEP 1836",
+        "1 DEAT Y\n2 DATE 26 MAY 1921",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_804097@",
+        "1 SOUR @S_LAA_H1745_804097@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_804098",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Marine /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 SEP 1837",
+        "1 DEAT Y\n2 DATE 30 JUL 1904",
+        "1 FAMS @F_LAA_H1745_804097@",
+        "1 SOUR @S_LAA_H1745_804097@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015039",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JAN 1839",
+        "1 DEAT Y\n2 DATE 19 JUL 1911",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_2015039@",
+        "1 SOUR @S_LAA_H1745_2015039@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015040",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frederic /Cavanagh/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 AUG 1835",
+        "1 DEAT Y\n2 DATE 9 DEC 1923",
+        "1 FAMS @F_LAA_H1745_2015039@",
+        "1 SOUR @S_LAA_H1745_2015039@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015041",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marthe /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JUL 1842",
+        "1 DEAT Y\n2 DATE 16 NOV 1928",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_2015041@",
+        "1 SOUR @S_LAA_H1745_2015041@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015042",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Lévi /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 JUL 1837",
+        "1 DEAT Y\n2 DATE 24 JUL 1891",
+        "1 FAMS @F_LAA_H1745_2015041@",
+        "1 SOUR @S_LAA_H1745_2015041@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_807679",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 AUG 1845",
+        "1 DEAT Y\n2 DATE 23 OCT 1896",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_807679@",
+        "1 SOUR @S_LAA_H1745_807679@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_807671",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 DEC 1835",
+        "1 DEAT Y\n2 DATE 19 AUG 1886",
+        "1 FAMS @F_LAA_H1745_807679@",
+        "1 SOUR @S_LAA_H1745_807679@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015032",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jérôme-Ignace /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAY 1848",
+        "1 DEAT Y\n2 DATE 20 NOV 1932",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_2015032@",
+        "1 SOUR @S_LAA_H1745_2015032@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015033",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomene /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE JUN 1851",
+        "1 DEAT Y",
+        "1 FAMS @F_LAA_H1745_2015032@",
+        "1 SOUR @S_LAA_H1745_2015032@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015043",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelique /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 OCT 1850",
+        "1 DEAT Y\n2 DATE 26 SEP 1896",
+        "1 FAMC @F_LAA_H1545_SOPHIE0@",
+        "1 FAMS @F_LAA_H1745_2015043@",
+        "1 SOUR @S_LAA_H1745_2015043@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2015044",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Janvier /Caillouette/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1845",
+        "1 DEAT Y\n2 DATE 22 JUL 1891",
+        "1 FAMS @F_LAA_H1745_2015043@",
+        "1 SOUR @S_LAA_H1745_2015043@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2071457",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Cavanagh/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 DEC 1840",
+        "1 DEAT Y\n2 DATE 24 JUL 1898",
+        "1 FAMC @F_LAA_H1545_OLIVETTE0@",
+        "1 FAMS @F_LAA_H1745_2071457@",
+        "1 SOUR @S_LAA_H1745_2071457@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1745_2071456",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugene /Bourdages/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUN 1828",
+        "1 DEAT Y\n2 DATE 18 DEC 1906",
+        "1 FAMS @F_LAA_H1745_2071457@",
+        "1 SOUR @S_LAA_H1745_2071457@"
       ]
     },
     {
@@ -59773,8 +60475,9 @@
         "1 HUSB @I352006081908@",
         "1 WIFE @I_LAA_WALBORG_MICKOLA_261545@",
         "1 CHIL @I_LAA_MARGETA_LARS_261545@",
+        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
         "1 MARR\n2 DATE 3 JUN 1744\n2 PLAC Pyhäjoki, Finland",
-        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1744_261745@"
       ]
     },
     {
@@ -59785,8 +60488,9 @@
       "add": [
         "1 HUSB @I_LAA_ESKEL_KAMUNEN_261545@",
         "1 CHIL @I_LAA_MARIA_ESKELS_261545@",
+        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@",
         "1 MARR\n2 DATE 18 APR 1742\n2 PLAC Pyhäjoki, Finland",
-        "1 SOUR @S_LAA_PYHAJOKI_MATTS_261545@"
+        "1 SOUR @S_LAA_PYHAJOKI_MARR1742_261745@"
       ]
     },
     {
@@ -59853,7 +60557,16 @@
         "1 HUSB @I_LAA_H1545_SOPHIE_W0@",
         "1 WIFE @I_LAA_H1545_SOPHIE@",
         "1 MARR\n2 DATE 7 SEP 1829\n2 PLAC Bonaventure, Québec",
-        "1 SOUR @S_LAA_H1545_467997@"
+        "1 SOUR @S_LAA_H1545_467997@",
+        "1 CHIL @I_LAA_H1745_804150@",
+        "1 CHIL @I_LAA_H1745_804959@",
+        "1 CHIL @I_LAA_H1745_804565@",
+        "1 CHIL @I_LAA_H1745_804097@",
+        "1 CHIL @I_LAA_H1745_2015039@",
+        "1 CHIL @I_LAA_H1745_2015041@",
+        "1 CHIL @I_LAA_H1745_807679@",
+        "1 CHIL @I_LAA_H1745_2015032@",
+        "1 CHIL @I_LAA_H1745_2015043@"
       ]
     },
     {
@@ -59865,7 +60578,8 @@
         "1 HUSB @I_LAA_H1545_OLIVETTE_W0@",
         "1 WIFE @I_LAA_H1545_OLIVETTE@",
         "1 MARR\n2 DATE 7 JAN 1833\n2 PLAC Bonaventure, Québec",
-        "1 SOUR @S_LAA_H1545_498400@"
+        "1 SOUR @S_LAA_H1545_498400@",
+        "1 CHIL @I_LAA_H1745_2071457@"
       ]
     },
     {
@@ -60109,6 +60823,210 @@
         "1 CHIL @I_LAA_GENTNER_COLLATERAL_7804@",
         "1 MARR\n2 DATE 3 MAY 1832\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
         "1 SOUR @S_LAA_WIESENTAL_GENTNER_261645@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7793",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_COLLATERAL_7793@",
+        "1 WIFE @I_LAA_GENTNER_COLLATERAL_7797@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13983@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13984@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13985@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13986@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13987@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13988@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13989@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13990@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13991@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13992@",
+        "1 MARR\n2 DATE 6 OCT 1864\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_13984",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_COLLATERAL_13984@",
+        "1 WIFE @I_LAA_GENTNER_COLLATERAL_14131@",
+        "1 MARR\n2 DATE 20 FEB 1892\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_1398@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7791",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_COLLATERAL_7791@",
+        "1 WIFE @I_LAA_GENTNER_COLLATERAL_7796@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14132@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14134@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14127@",
+        "1 MARR\n2 DATE 16 APR 1863\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7798",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_COLLATERAL_7798@",
+        "1 WIFE @I_LAA_GENTNER_COLLATERAL_7804@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13873@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13874@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13875@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13876@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_13877@",
+        "1 MARR\n2 DATE 13 SEP 1855\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_COLLATERAL_7799",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_COLLATERAL_7799@",
+        "1 WIFE @I_LAA_GENTNER_COLLATERAL_7805@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14005@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14006@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14007@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14008@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14009@",
+        "1 CHIL @I_LAA_GENTNER_COLLATERAL_14010@",
+        "1 MARR\n2 DATE 10 FEB 1859\n2 PLAC Wiesental, Karlsruhe, Baden, Germany",
+        "1 SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_804150",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_804150@",
+        "1 WIFE @I_LAA_H1745_804151@",
+        "1 MARR\n2 DATE 17 JAN 1854\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_804150@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_804959",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_804959@",
+        "1 WIFE @I_LAA_H1745_804960@",
+        "1 MARR\n2 DATE 18 JAN 1858\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_804959@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_804565",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_804565@",
+        "1 WIFE @I_LAA_H1745_804566@",
+        "1 MARR\n2 DATE 3 FEB 1857\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_804565@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_804097",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_804097@",
+        "1 WIFE @I_LAA_H1745_804098@",
+        "1 MARR\n2 DATE 8 FEB 1859\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_804097@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_2015039",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_2015040@",
+        "1 WIFE @I_LAA_H1745_2015039@",
+        "1 MARR\n2 DATE 26 SEP 1859\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_2015039@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_2015041",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_2015042@",
+        "1 WIFE @I_LAA_H1745_2015041@",
+        "1 MARR\n2 DATE 12 JAN 1863\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_2015041@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_807679",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_807671@",
+        "1 WIFE @I_LAA_H1745_807679@",
+        "1 MARR\n2 DATE 6 FEB 1866\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_807679@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_2015032",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_2015032@",
+        "1 WIFE @I_LAA_H1745_2015033@",
+        "1 MARR\n2 DATE 27 JAN 1880\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_2015032@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_2015043",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_2015044@",
+        "1 WIFE @I_LAA_H1745_2015043@",
+        "1 MARR\n2 DATE 12 JAN 1869\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_2015043@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1745_2071457",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745_2071456@",
+        "1 WIFE @I_LAA_H1745_2071457@",
+        "1 MARR\n2 DATE 18 JAN 1858\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H1745_2071457@"
       ]
     },
     {
@@ -76203,6 +77121,16 @@
       ]
     },
     {
+      "id": "S_LAA_PYHAJOKI_DEATH1743_261745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki deaths 1734–1762 MKO2–3 scan 9 pp 275–276 (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/9.htm"
+      ]
+    },
+    {
       "id": "S_LAA_H1445_CHICHE",
       "kind": "SOUR",
       "before": null,
@@ -76263,6 +77191,16 @@
       ]
     },
     {
+      "id": "S_LAA_PYHAJOKI_DEATH1737_261745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki deaths 1734–1762 MKO2–3 scan 3 p 263 (original inspected, faded entry)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/3.htm"
+      ]
+    },
+    {
       "id": "S_LAA_PYHAJOKI_MATTS_261545",
       "kind": "SOUR",
       "before": null,
@@ -76270,6 +77208,36 @@
       "add": [
         "1 TITL Pyhäjoki 1742–1748 communion register p124 published register-cited transcription; 18 Apr 1742 and 3 Jun 1744 marriages, death dates, children; underlying exact page uninspected",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742"
+      ]
+    },
+    {
+      "id": "S_LAA_PYHAJOKI_MARR1742_261745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki marriages 1734–1762 MKO2 scan 4 (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/4.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PYHAJOKI_DEATH1746_261745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki deaths 1734–1762 MKO2–3 scan 11 p 280 (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/11.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PYHAJOKI_MARR1744_261745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki marriages 1734–1762 MKO2 scan 5 (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/5.htm"
       ]
     },
     {
@@ -76440,6 +77408,126 @@
       "add": [
         "1 TITL Don Gentner family reconstruction, page 566, profiles 5660–5665; Wiesental parish source 533 pp32,311,363,364; original register images uninspected.",
         "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/566.html"
+      ]
+    },
+    {
+      "id": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family reconstruction, page 779, Wiesental parish family register citations; original register images uninspected.",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+      ]
+    },
+    {
+      "id": "S_LAA_WIESENTAL_GENTNER_261745_1398",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family reconstruction, page 1398, Wiesental parish family register citations; original register images uninspected.",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_804150",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 804150; Les Registres de Bonaventure 1791–1900, Bona Arsenault; B.27, S.7; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804150"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_804959",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 804959; Les Registres de Bonaventure 1791–1900, Bona Arsenault; St-Germain Rimouski B-35; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804959"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_804565",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 804565; Les Registres de Bonaventure 1791–1900, Bona Arsenault; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804565"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_804097",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 804097; Les Registres de Bonaventure 1791–1900, Bona Arsenault; M-8, S-11; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=804097"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_2015039",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2015039; Saint-Bonaventure B-6, M-12; Saint-Charles Caplan S-18; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015039"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_2015041",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2015041; Saint-Bonaventure B-20, M-2; Saint-Charles Caplan S-28; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015041"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_807679",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 807679; Bonaventure 1845 p10, 1866 p7, 1835 p15, 1886 p14; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=807679"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_2015032",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2015032; Saint-Bonaventure B-16, M-3, B.37; Saint-Charles Caplan S-14; Philomene baptized 31 AUG 1851, born June; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015032"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_2015043",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2015043; Saint-Bonaventure B-27, M-1, B-5, S-22, S-25; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015043"
+      ]
+    },
+    {
+      "id": "S_LAA_H1745_2071457",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2071457; Saint-Bonaventure B-35, M-6, S-23, B-11, S-54; register-cited reconstruction, original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071457"
       ]
     },
     {

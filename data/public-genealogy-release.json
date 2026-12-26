@@ -1134,11 +1134,13 @@
         "1 BIRT"
       ],
       "add": [
+        "1 FAMC @F_LAA_MATHURIN_CHEBRAT_1619@",
         "1 FAMS @F_LAA_FRANCOIS_CHEBRAT_ETIENNE@",
         "1 BIRT\n2 DATE BEF 1619\n2 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
         "1 FAMS @F_LAA_CHEBRAT_JACQUET_1619@",
         "1 SOUR @S_LAA_CHEBRAT_JACQUET_1619@",
         "1 SOUR @S_LAA_CHEBRAT_GFAN_109557@",
+        "1 SOUR @S_LAA_MATHURIN_CHEBRAT_1619@",
         "1 SOUR @S_LAA_WHITE_CORRECTIONS_CHEBRAT_2003@"
       ]
     },
@@ -40671,7 +40673,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1863\n2 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@",
         "1 FAMS @F_LAA_IZYDORCZYK_SMULKA_1880@",
-        "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@"
+        "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@",
+        "1 FAMC @F_LAA_SMULKA_WALCZYKOWSKA@"
       ]
     },
     {
@@ -40681,6 +40684,986 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_IZYDORCZYK_SMULKA_1880@",
+        "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@"
+      ]
+    },
+    {
+      "id": "I40538615230",
+      "kind": "INDI",
+      "before": "82c7941798e8b1695f03e72ee540565592dc7b31adc93626991b72118b9a2329",
+      "drop": [
+        "1 SEX U",
+        "1 SEX M",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 NOV 1629\n2 PLAC Monts-sur-Guesnes, Vienne, France\n2 SOUR @S_LAA_MATHURINE_CHEBRAT_1629@",
+        "1 BAPM\n2 DATE 8 NOV 1629\n2 PLAC Saint-Vincent de l’Oratoire, Monts-sur-Guesnes, Vienne, France\n2 SOUR @S_LAA_MATHURINE_CHEBRAT_1629@",
+        "1 SOUR @S_LAA_MATHURINE_CHEBRAT_1629@"
+      ]
+    },
+    {
+      "id": "I_LAA_MATHURIN_CHEBRAT_1619",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurin /Chebrat/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1600\n2 SOUR @S_LAA_MATHURIN_CHEBRAT_1619@",
+        "1 FAMS @F_LAA_MATHURIN_CHEBRAT_1619@",
+        "1 SOUR @S_LAA_MATHURIN_CHEBRAT_1619@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AMB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambroise /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1732\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F628@",
+        "1 FAMS @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AMBW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gaudet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1732\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre dit Pierrot /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JAN 1733\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AP@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_APW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Girouard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1754\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph dit Maître /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1737\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 27 AUG 1809\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_AMB@",
+        "1 FAMS @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AJW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1765\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1740\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 MAY 1742\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AM@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AMW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François-Sylvestre /Gallant/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1764\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AM@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 SEP 1744\n2 PLAC Beaubassin, Acadia\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1748\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 7 APR 1825\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AG@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AGW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1765\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AG@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_AN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anastasie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1775\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AN@",
+        "1 FAMC @F_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_ANW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph dit Oussard /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1775\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_AN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1766\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 20 APR 1825\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_AJ@",
+        "1 FAMS @F_LAA_H1045_JP@",
+        "1 FAMS @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JPW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Goguen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1792\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JPW2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Victoire /Haché/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1804\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raphaël /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1767\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 6 FEB 1836\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JR@",
+        "1 FAMS @F_LAA_H1045_JR2@",
+        "1 FAMS @F_LAA_H1045_JR3@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JRW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Le Blanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1789\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JR2W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Esther /Bellefontaine/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1810\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JR3W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne dite Jeannette /Richard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1832\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JR3@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1774\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 10 JAN 1852\n2 PLAC Barachois, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JM@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JMW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Boudreau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1799\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JM@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1774\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 1 MAY 1849\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JH@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JHW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Léger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1807\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JH@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1777\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 26 MAY 1810\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JJ@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JJW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Marguerite /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1799\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1778\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 17 JAN 1864\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JG@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JGW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Le Blanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1798\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JG@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1778\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 6 MAY 1848\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JT@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JTW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalie /Babineau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1806\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne-Esther /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1782\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 17 SEP 1862\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JA@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JAW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babineau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1800\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pascal /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1783\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 10 SEP 1869\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JS@",
+        "1 FAMS @F_LAA_H1045_JS2@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JSW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luce /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1805\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JS2W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Caissie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1846\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JS2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Chrysostôme /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1786\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 5 OCT 1822\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JC@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JCW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrude /Boudreau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1807\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JC@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Modeste /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1806\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JD@",
+        "1 FAMC @F_LAA_H1045_AJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_JDW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fabien /Boudreau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1806\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_JD@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Placide /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JUL 1793\n2 PLAC Saint-Basile, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 15 APR 1825\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP1@",
+        "1 FAMC @F_LAA_H1045_JP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP1W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélaïde /Gallant/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1814\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP1@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1797\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 3 AUG 1829\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP2@",
+        "1 FAMC @F_LAA_H1045_JP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP2W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Léger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1821\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1819\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP3@",
+        "1 FAMC @F_LAA_H1045_JP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP3W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1819\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_PP3@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_PP4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 MAR 1801\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE ABT APR 1808\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_JP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 SEP 1806\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P6@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P6W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1829\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P6@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 JUL 1808\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P7@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P7W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georges /Hébert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1835\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P7@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Polycarpe dit Hippolyte /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1810\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 10 APR 1883\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P8@",
+        "1 FAMS @F_LAA_H1045_P82@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P8W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1835\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P82W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Le Blanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1854\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P82@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambroise /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAR 1812\n2 PLAC Cocagne, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P9@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P9W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1841\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P9@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P10",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marc /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 16 SEP 1813\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 26 OCT 1892\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P10@",
+        "1 FAMS @F_LAA_H1045_P102@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P10W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanne /Caissie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1843\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P10@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P102W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Théotiste /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1855\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P102@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P11",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maximin /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 OCT 1815\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 6 OCT 1881\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P11@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P11W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Monique /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1843\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P11@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P13",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1819\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P14",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JUN 1821\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE 8 FEB 1899\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P14@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P14W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Gallant/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1841\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P14@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P15",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Abraham /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JUN 1823\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P15@",
+        "1 FAMS @F_LAA_H1045_P152@",
+        "1 FAMC @F_LAA_H1045_JP2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P15W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bibianne /Gallant/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1852\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P15@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1045_P152W",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Domithilde /Landry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1867\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 FAMS @F_LAA_H1045_P152@"
+      ]
+    },
+    {
+      "id": "I_LAA_PAUL_SMULKA_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Smułka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1863\n2 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@",
+        "1 FAMS @F_LAA_SMULKA_WALCZYKOWSKA@",
+        "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_MARIE_WALCZYKOWSKA_MOTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Walczykowska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1863\n2 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@",
+        "1 FAMS @F_LAA_SMULKA_WALCZYKOWSKA@",
         "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@"
       ]
     },
@@ -53949,6 +54932,489 @@
       ]
     },
     {
+      "id": "F_LAA_MATHURIN_CHEBRAT_1619",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_MATHURIN_CHEBRAT_1619@",
+        "1 CHIL @I40538615224@",
+        "1 SOUR @S_LAA_MATHURIN_CHEBRAT_1619@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_AP@",
+        "1 WIFE @I_LAA_H1045_APW@",
+        "1 MARR\n2 DATE ABT 1754\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_AMW@",
+        "1 WIFE @I_LAA_H1045_AM@",
+        "1 MARR\n2 DATE ABT 1764\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_AGW@",
+        "1 WIFE @I_LAA_H1045_AG@",
+        "1 MARR\n2 DATE ABT 1765\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_ANW@",
+        "1 WIFE @I_LAA_H1045_AN@",
+        "1 MARR\n2 DATE ABT 1775\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AMB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_AMB@",
+        "1 WIFE @I_LAA_H1045_AMBW@",
+        "1 CHIL @I_LAA_H1045_AP@",
+        "1 CHIL @I_LAA_H1045_AJ@",
+        "1 CHIL @I_LAA_H1045_AC@",
+        "1 CHIL @I_LAA_H1045_AM@",
+        "1 CHIL @I_LAA_H1045_AE@",
+        "1 CHIL @I_LAA_H1045_AG@",
+        "1 CHIL @I_LAA_H1045_AN@",
+        "1 MARR\n2 DATE ABT 1732\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JR@",
+        "1 WIFE @I_LAA_H1045_JRW@",
+        "1 MARR\n2 DATE ABT 1789\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JR2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JR@",
+        "1 WIFE @I_LAA_H1045_JR2W@",
+        "1 MARR\n2 DATE 11 JUN 1810\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JR3",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JR@",
+        "1 WIFE @I_LAA_H1045_JR3W@",
+        "1 MARR\n2 DATE 6 NOV 1832\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JMW@",
+        "1 WIFE @I_LAA_H1045_JM@",
+        "1 MARR\n2 DATE ABT 1799\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JHW@",
+        "1 WIFE @I_LAA_H1045_JH@",
+        "1 MARR\n2 DATE 2 FEB 1807\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JJ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JJ@",
+        "1 WIFE @I_LAA_H1045_JJW@",
+        "1 MARR\n2 DATE ABT 1799\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JGW@",
+        "1 WIFE @I_LAA_H1045_JG@",
+        "1 MARR\n2 DATE ABT 1798\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JT@",
+        "1 WIFE @I_LAA_H1045_JTW@",
+        "1 MARR\n2 DATE ABT 1806\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JAW@",
+        "1 WIFE @I_LAA_H1045_JA@",
+        "1 MARR\n2 DATE 10 NOV 1800\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JS@",
+        "1 WIFE @I_LAA_H1045_JSW@",
+        "1 MARR\n2 DATE 28 OCT 1805\n2 PLAC Richibouctou-Village, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JS2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JS@",
+        "1 WIFE @I_LAA_H1045_JS2W@",
+        "1 MARR\n2 DATE 6 JUL 1846\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JC@",
+        "1 WIFE @I_LAA_H1045_JCW@",
+        "1 MARR\n2 DATE 20 JUL 1807\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JDW@",
+        "1 WIFE @I_LAA_H1045_JD@",
+        "1 MARR\n2 DATE 18 AUG 1806\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_AJ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_AJ@",
+        "1 WIFE @I_LAA_H1045_AJW@",
+        "1 CHIL @I_LAA_H1045_JP@",
+        "1 CHIL @I_LAA_H1045_JR@",
+        "1 CHIL @I_LAA_H1045_JM@",
+        "1 CHIL @I_LAA_H1045_JH@",
+        "1 CHIL @I_LAA_H1045_JJ@",
+        "1 CHIL @I_LAA_H1045_JG@",
+        "1 CHIL @I_LAA_H1045_JT@",
+        "1 CHIL @I_LAA_H1045_JA@",
+        "1 CHIL @I_LAA_H1045_JS@",
+        "1 CHIL @I_LAA_H1045_JC@",
+        "1 CHIL @I_LAA_H1045_JD@",
+        "1 MARR\n2 DATE ABT 1765\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_PP1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_PP1@",
+        "1 WIFE @I_LAA_H1045_PP1W@",
+        "1 MARR\n2 DATE 25 JUL 1814\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_PP2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_PP2@",
+        "1 WIFE @I_LAA_H1045_PP2W@",
+        "1 MARR\n2 DATE 26 NOV 1821\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_PP3",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_PP3W@",
+        "1 WIFE @I_LAA_H1045_PP3@",
+        "1 MARR\n2 DATE 12 JUL 1819\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JP@",
+        "1 WIFE @I_LAA_H1045_JPW@",
+        "1 CHIL @I_LAA_H1045_PP1@",
+        "1 CHIL @I_LAA_H1045_PP2@",
+        "1 CHIL @I_LAA_H1045_PP3@",
+        "1 CHIL @I_LAA_H1045_PP4@",
+        "1 MARR\n2 DATE ABT 1792\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P6",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P6@",
+        "1 WIFE @I_LAA_H1045_P6W@",
+        "1 MARR\n2 DATE 7 JAN 1829\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P7",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P7W@",
+        "1 WIFE @I_LAA_H1045_P7@",
+        "1 MARR\n2 DATE 23 FEB 1835\n2 PLAC Barachois, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P8",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P8@",
+        "1 WIFE @I_LAA_H1045_P8W@",
+        "1 MARR\n2 DATE 26 JAN 1835\n2 PLAC Richibouctou-Village, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P82",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P8@",
+        "1 WIFE @I_LAA_H1045_P82W@",
+        "1 MARR\n2 DATE 11 SEP 1854\n2 PLAC Bouctouche, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P9",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P9@",
+        "1 WIFE @I_LAA_H1045_P9W@",
+        "1 MARR\n2 DATE 5 JUL 1841\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P10",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P10@",
+        "1 WIFE @I_LAA_H1045_P10W@",
+        "1 MARR\n2 DATE 6 FEB 1843\n2 PLAC Barachois, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P102",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P10@",
+        "1 WIFE @I_LAA_H1045_P102W@",
+        "1 MARR\n2 DATE 13 FEB 1855\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P11",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P11@",
+        "1 WIFE @I_LAA_H1045_P11W@",
+        "1 MARR\n2 DATE 21 AUG 1843\n2 PLAC Bouctouche, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P14",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P14W@",
+        "1 WIFE @I_LAA_H1045_P14@",
+        "1 MARR\n2 DATE 15 NOV 1841\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P15",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P15@",
+        "1 WIFE @I_LAA_H1045_P15W@",
+        "1 MARR\n2 DATE 8 NOV 1852\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_P152",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_P15@",
+        "1 WIFE @I_LAA_H1045_P152W@",
+        "1 MARR\n2 DATE 25 NOV 1867\n2 PLAC Cocagne, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1045_JP2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1045_JP@",
+        "1 WIFE @I_LAA_H1045_JPW2@",
+        "1 CHIL @I_LAA_H1045_P6@",
+        "1 CHIL @I_LAA_H1045_P7@",
+        "1 CHIL @I_LAA_H1045_P8@",
+        "1 CHIL @I_LAA_H1045_P9@",
+        "1 CHIL @I_LAA_H1045_P10@",
+        "1 CHIL @I_LAA_H1045_P11@",
+        "1 CHIL @I_LAA_H1045_P13@",
+        "1 CHIL @I_LAA_H1045_P14@",
+        "1 CHIL @I_LAA_H1045_P15@",
+        "1 MARR\n2 DATE 30 JUL 1804\n2 PLAC Grande-Digue, New Brunswick, Canada\n2 SOUR @S_LAA_H1045_POIRIER_WHITE@",
+        "1 SOUR @S_LAA_H1045_POIRIER_WHITE@"
+      ]
+    },
+    {
+      "id": "F628",
+      "kind": "FAM",
+      "before": "f6b476eadbbf32c80492a626f228ddbe826b5635bdb563ad5eed4b2d12e391da",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_H1045_AMB@"
+      ]
+    },
+    {
+      "id": "F_LAA_SMULKA_WALCZYKOWSKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_PAUL_SMULKA_FATHER@",
+        "1 WIFE @I_LAA_MARIE_WALCZYKOWSKA_MOTHER@",
+        "1 CHIL @I_LAA_ROZALIA_SMULKA_1863@",
+        "1 SOUR @S_LAA_IZYDORCZYK_SMULKA_1880@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -54663,6 +56129,16 @@
       "add": [
         "1 TITL Généalogie des Français d’Amérique du Nord family 109557 François Chebrat and Savine Jacquet, AGCF",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=109557"
+      ]
+    },
+    {
+      "id": "S_LAA_MATHURIN_CHEBRAT_1619",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Roselyne Germe-Leblanc transcription of Poitiers Sainte-Triaise marriages 1618–1628, p14 of 70, 5 May 1619 François Chebrat of Mirebeau and Savine Jacquet; witness Mathurin Chebrat expressly father of groom. Original scan uninspected.",
+        "1 WWW https://archives-deux-sevres-vienne.fr/ark:/28387/vta6afedad8698e162c/daogrp/0/14"
       ]
     },
     {
@@ -69727,6 +71203,26 @@
       "add": [
         "1 TITL Poznań Project: Żerków civil marriage index L-8/1880",
         "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
+      "id": "S_LAA_MATHURINE_CHEBRAT_1629",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Roselyne Germe-Leblanc transcription of Monts-sur-Guesnes Saint-Vincent de l’Oratoire BMS 1624–1652, p16 of 127; Mathurine Chebrac born and baptized 8 Nov 1629, parents Anthoine Chebrat and Françoise Chaumoret; DGFA p338. Original scan uninspected.",
+        "1 WWW https://archives-deux-sevres-vienne.fr/ark:/28387/vta817d2d93f917c490/daogrp/0/16"
+      ]
+    },
+    {
+      "id": "S_LAA_H1045_POIRIER_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, La généalogie des trente-sept familles hôtesses des Retrouvailles 94, Poirier, pp. 1–3. CEAAC, Université de Moncton. Published family reconstruction read; individual original registers not inspected.",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-poirier.pdf"
       ]
     },
     {

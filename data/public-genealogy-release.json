@@ -18216,7 +18216,11 @@
         "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
         "1 SOUR @S_LAA_GENTNER_ALOIS_CENSUS_1920@",
         "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
-        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMS @F_LAA_GENTNER_262245_GEORGE@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@"
       ]
     },
     {
@@ -18268,7 +18272,9 @@
         "1 DEAT\n2 DATE 27 MAR 1985\n2 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
         "1 FAMC @F_LAA_ALOIS_GENTNER_ANNA_LAUTNER@",
         "1 SOUR @S_LAA_GENTNER_ALOIS_FAMILY@",
-        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@"
+        "1 SOUR @S_LAA_GENTNER_ANNA_FAMILY@",
+        "1 FAMS @F_LAA_GENTNER_262245_THERESA@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@"
       ]
     },
     {
@@ -48446,11 +48452,14 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Anna //",
+        "1 NAME Anna Mattsdotter /Karvonen/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1806",
+        "1 BIRT\n2 DATE ABT 1784",
+        "1 DEAT\n2 DATE 16 AUG 1809\n2 PLAC Perho, Finland",
         "1 FAMS @F_LAA_PERHO_MATTS_ANNA_262045@",
-        "1 SOUR @S_LAA_PERHO_BIRTH1806_68_262045@"
+        "1 SOUR @S_LAA_PERHO_BIRTH1806_68_262045@",
+        "1 SOUR @S_LAA_PERHO_DEATH1809_47_262245@",
+        "1 SOUR @S_LAA_PERHO_RK1806_33_262245@"
       ]
     },
     {
@@ -48839,6 +48848,329 @@
         "1 DEAT\n2 DATE 28 AUG 1967",
         "1 FAMS @F_LAA_H2045_2356293@",
         "1 SOUR @S_LAA_H2045_2356293@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_LORETTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Loretta Magdaline /Hessling/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1913",
+        "1 DEAT\n2 DATE 17 JUN 1994",
+        "1 FAMS @F_LAA_GENTNER_262245_GEORGE@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@",
+        "1 SOUR @S_LAA_GENTNER_262245_CEM@",
+        "1 SOUR @S_LAA_GENTNER_262245_IDX@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_DALE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dale J. /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1946",
+        "1 DEAT\n2 DATE 8 MAR 1995",
+        "1 FAMC @F_LAA_GENTNER_262245_GEORGE@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@",
+        "1 SOUR @S_LAA_GENTNER_262245_IDX@",
+        "1 SOUR @S_LAA_GENTNER_262245_CEM@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_JACK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John F. \"Jack\" /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAY 1938",
+        "1 DEAT\n2 DATE 4 MAY 1997",
+        "1 FAMC @F_LAA_GENTNER_262245_GEORGE@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@",
+        "1 SOUR @S_LAA_GENTNER_262245_JACK@",
+        "1 SOUR @S_LAA_GENTNER_262245_IDX@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard Eugene /Gentner/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JAN 1935",
+        "1 DEAT\n2 DATE 18 NOV 2025",
+        "1 FAMC @F_LAA_GENTNER_262245_GEORGE@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_JOANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME JoAnn /Gentner/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAY 1953",
+        "1 DEAT\n2 DATE 21 MAR 2025",
+        "1 FAMC @F_LAA_GENTNER_262245_GEORGE@",
+        "1 NAME JoAnn /Learman/",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_ANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ann /Gentner/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 21 MAR 2025",
+        "1 FAMC @F_LAA_GENTNER_262245_GEORGE@",
+        "1 NAME Ann /Phillips/",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_262245_FRANK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frank /Hunyor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1897",
+        "1 DEAT\n2 DATE 1961",
+        "1 FAMS @F_LAA_GENTNER_262245_THERESA@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1610428",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Angelique /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 DEC 1854",
+        "1 DEAT Y\n2 DATE 27 MAR 1886",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 SOUR @S_LAA_H2245_1610428@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1610563",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Christine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 DEC 1855",
+        "1 DEAT Y\n2 DATE 18 JUL 1856",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 SOUR @S_LAA_H2245_1610563@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1611240",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Elie /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JUN 1857",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 SOUR @S_LAA_H2245_1611240@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1612247",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Christine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 AUG 1858",
+        "1 DEAT Y\n2 DATE 23 JAN 1859",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 SOUR @S_LAA_H2245_1612247@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1612873",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Felix /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1861",
+        "1 DEAT Y\n2 DATE 21 JUL 1861",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 SOUR @S_LAA_H2245_1612873@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_2346007",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Delphine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 NOV 1859",
+        "1 DEAT Y\n2 DATE 21 JUN 1952",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 FAMS @F_LAA_H2245_2346007@",
+        "1 SOUR @S_LAA_H2245_2346007@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_925069",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William /Dumas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JAN 1858",
+        "1 DEAT Y\n2 DATE 15 SEP 1925",
+        "1 FAMS @F_LAA_H2245_2346007@",
+        "1 SOUR @S_LAA_H2245_2346007@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_2365245",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 SEP 1863",
+        "1 DEAT Y\n2 DATE 7 JUN 1943",
+        "1 FAMC @F_LAA_H1645_ZOE@",
+        "1 FAMS @F_LAA_H2245_2365245@",
+        "1 SOUR @S_LAA_H2245_2365245@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_2365244",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth Isabelle /Briere/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 JAN 1873",
+        "1 DEAT Y\n2 DATE 1 FEB 1936",
+        "1 FAMS @F_LAA_H2245_2365245@",
+        "1 SOUR @S_LAA_H2245_2365245@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_471295",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Ambroise /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 DEC 1867",
+        "1 DEAT Y\n2 DATE 23 JAN 1954",
+        "1 FAMC @F_LAA_H1645_ANGELIQUE@",
+        "1 FAMS @F_LAA_H2245_471295@",
+        "1 SOUR @S_LAA_H2245_471295@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_471300",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Amanda /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 MAR 1871",
+        "1 DEAT Y\n2 DATE 3 APR 1904",
+        "1 FAMS @F_LAA_H2245_471295@",
+        "1 SOUR @S_LAA_H2245_471295@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_2013700",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1868",
+        "1 FAMC @F_LAA_H1645_ANGELIQUE@",
+        "1 FAMS @F_LAA_H2245_2013700@",
+        "1 SOUR @S_LAA_H2245_2013700@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_2013701",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylvestre /Cousin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 AUG 1864",
+        "1 DEAT Y\n2 DATE 25 JAN 1958",
+        "1 FAMS @F_LAA_H2245_2013700@",
+        "1 SOUR @S_LAA_H2245_2013700@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1080017",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Olivier /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 FEB 1873",
+        "1 FAMC @F_LAA_H1645_ANGELIQUE@",
+        "1 FAMS @F_LAA_H2245_1080017@",
+        "1 SOUR @S_LAA_H2245_1080017@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2245_1080018",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1878",
+        "1 FAMS @F_LAA_H2245_1080017@",
+        "1 SOUR @S_LAA_H2245_1080017@"
       ]
     },
     {
@@ -63561,7 +63893,14 @@
         "1 HUSB @I_LAA_H1645_ZOE_W@",
         "1 WIFE @I_LAA_H1645_ZOE@",
         "1 MARR\n2 DATE 17 JAN 1854\n2 PLAC Bonaventure, Québec",
-        "1 SOUR @S_LAA_H1645_2321403@"
+        "1 SOUR @S_LAA_H1645_2321403@",
+        "1 CHIL @I_LAA_H2245_1610428@",
+        "1 CHIL @I_LAA_H2245_1610563@",
+        "1 CHIL @I_LAA_H2245_1611240@",
+        "1 CHIL @I_LAA_H2245_1612247@",
+        "1 CHIL @I_LAA_H2245_1612873@",
+        "1 CHIL @I_LAA_H2245_2346007@",
+        "1 CHIL @I_LAA_H2245_2365245@"
       ]
     },
     {
@@ -63617,7 +63956,10 @@
         "1 HUSB @I_LAA_H1645_ANGELIQUE_W@",
         "1 WIFE @I_LAA_H1645_ANGELIQUE@",
         "1 MARR\n2 DATE 3 OCT 1865\n2 PLAC Bonaventure, Québec",
-        "1 SOUR @S_LAA_H1645_803955@"
+        "1 SOUR @S_LAA_H1645_803955@",
+        "1 CHIL @I_LAA_H2245_471295@",
+        "1 CHIL @I_LAA_H2245_2013700@",
+        "1 CHIL @I_LAA_H2245_1080017@"
       ]
     },
     {
@@ -64911,6 +65253,96 @@
         "1 WIFE @I_LAA_H2045_2356293@",
         "1 MARR\n2 DATE 19 JAN 1897\n2 PLAC Bonaventure, Québec",
         "1 SOUR @S_LAA_H2045_2356293@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_262245_GEORGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GEORGE_GENTNER_1907@",
+        "1 WIFE @I_LAA_GENTNER_262245_LORETTA@",
+        "1 CHIL @I_LAA_GENTNER_262245_RICHARD@",
+        "1 CHIL @I_LAA_GENTNER_262245_JACK@",
+        "1 CHIL @I_LAA_GENTNER_262245_DALE@",
+        "1 CHIL @I_LAA_GENTNER_262245_JOANN@",
+        "1 CHIL @I_LAA_GENTNER_262245_ANN@",
+        "1 MARR\n2 DATE 23 MAY 1933\n2 PLAC Ss. Peter and Paul Catholic Church, Ruth, Huron County, Michigan, USA",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@",
+        "1 SOUR @S_LAA_GENTNER_262245_JOANN@",
+        "1 SOUR @S_LAA_GENTNER_262245_RICH@"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_262245_THERESA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_GENTNER_262245_FRANK@",
+        "1 WIFE @I_LAA_THERESA_GENTNER_1897@",
+        "1 SOUR @S_LAA_GENTNER_262245_G1041@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2245_2346007",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_925069@",
+        "1 WIFE @I_LAA_H2245_2346007@",
+        "1 MARR\n2 DATE 28 OCT 1890\n2 PLAC Saint-Charles de Caplan, Québec",
+        "1 SOUR @S_LAA_H2245_2346007@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2245_2365245",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_2365245@",
+        "1 WIFE @I_LAA_H2245_2365244@",
+        "1 MARR\n2 DATE 1892\n2 PLAC Saint-Charles de Caplan, Québec",
+        "1 SOUR @S_LAA_H2245_2365245@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2245_471295",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_471295@",
+        "1 WIFE @I_LAA_H2245_471300@",
+        "1 MARR\n2 DATE 15 NOV 1898\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H2245_471295@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2245_2013700",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_2013701@",
+        "1 WIFE @I_LAA_H2245_2013700@",
+        "1 MARR\n2 DATE 4 NOV 1890\n2 PLAC Saint-Bonaventure, Québec",
+        "1 SOUR @S_LAA_H2245_2013700@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2245_1080017",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2245_1080017@",
+        "1 WIFE @I_LAA_H2245_1080018@",
+        "1 MARR\n2 DATE 31 JAN 1899\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_H2245_1080017@"
       ]
     },
     {
@@ -75505,6 +75937,36 @@
       ]
     },
     {
+      "id": "S_LAA_GENTNER_262245_G1041",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Don Gentner family history p1041, profiles 10411 and 10416; cited sources 1992 and 1540 for marriage; original registers not inspected",
+        "1 WWW https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1041.html"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_262245_RICH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Richard Eugene Gentner obituary published through MacAlpine Funeral Home; birth, death, parents and deceased siblings",
+        "1 WWW https://www.legacy.com/person/richard-eugene-gentner-60004463"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_262245_JOANN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL JoAnn Gentner Learman obituary from Adams Funeral Home, 2025; dates, parents and deceased siblings",
+        "1 WWW https://www.legacy.com/us/obituaries/name/joann-gentner-learman-obituary?id=57960451"
+      ]
+    },
+    {
       "id": "S_LAA_HOLDWICK_MARIE_GENTNER_FAMILY",
       "kind": "SOUR",
       "before": null,
@@ -81955,6 +82417,26 @@
       ]
     },
     {
+      "id": "S_LAA_PERHO_DEATH1809_47_262245",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Perho deaths UK530 scan47 p84, 16 Aug 1809 (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/perho/syntyneet-vihityt-kuolleet_1784-1825_uk530/47.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_PERHO_RK1806_33_262245",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Perho communion book 1806–1819 UK530 scan33 Humalalampi household (original inspected)",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/perho/rippikirja_1806-1819_uk530/33.htm"
+      ]
+    },
+    {
       "id": "S_LAA_GENTNER_RAMISCH_ELMER_262045",
       "kind": "SOUR",
       "before": null,
@@ -82052,6 +82534,136 @@
       "add": [
         "1 TITL NosOrigines 2356293, St-Bonaventure baptism and marriage; conflicting Eugenie burial date omitted; Find a Grave 263206542 (originals uninspected)",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2356293"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_262245_CEM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Our Lady of Lake Huron Catholic Cemetery, Huron County Michigan Genealogy (transcription)",
+        "1 WWW https://www.migenweb.org/huron/research/Our_Lady_of_Lake_Huron.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_262245_IDX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bad Axe Area District Library obituary index G, p4",
+        "1 WWW https://www.badaxelibrary.org/huron-daily-tribune-obituaries-index/obituaries-pdf/g-obituaries.pdf#page=4"
+      ]
+    },
+    {
+      "id": "S_LAA_GENTNER_262245_JACK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Michigan Attorney General Diocese of Saginaw report, p96, biographical record and obituary citations for dates and priesthood",
+        "1 WWW https://www.michigan.gov/ag/-/media/Project/Websites/AG/releases/2026/June/Master-Diocese-of-Saginaw-AG-Report-Updated-06-29-2026.pdf#page=96"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1610428",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1610428; BAnQ parish registers, Saint-Bonaventure-de-Hamilton; birth/baptism and death where recorded; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?pid=1610428"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1610563",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1610563; BAnQ parish registers, Saint-Bonaventure-de-Hamilton; birth/baptism and death where recorded; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?pid=1610563"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1611240",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1611240; BAnQ parish registers, Saint-Bonaventure-de-Hamilton; birth/baptism and death where recorded; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?pid=1611240"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1612247",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1612247; BAnQ parish registers, Saint-Bonaventure-de-Hamilton; birth/baptism and death where recorded; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?pid=1612247"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1612873",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1612873; BAnQ parish registers, Saint-Bonaventure-de-Hamilton; birth/baptism and death where recorded; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?pid=1612873"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_2346007",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2346007; linked family reconstruction including Saints-Anges (Cascapedia) baptism 31 Jan 1858 and burial 17 Sep 1925; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2346007"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_2365245",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2365245; Saint-Bonaventure-de-Hamilton baptism 16 Sep 1863; St-Charles de Caplan baptism 6 Jan 1873, marriage (month conflicting) and burial 4 Feb 1936; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2365245"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_471295",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 471295; Québec civil/parish records Bonaventure birth 1867 p15 and 1871 p5; marriage 1898 p25; death 1904 p10; Bona Arsenault Les registres de Bonaventure; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=471295"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_2013700",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2013700; Saint-Bonaventure marriage register M-9 and baptism B-37 (31 Aug); burial index BSQ; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2013700"
+      ]
+    },
+    {
+      "id": "S_LAA_H2245_1080017",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1080017; Bona Arsenault Les Registres de Bonaventure 1791-1900; marriage register 1899 p4 M5; original register images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1080017"
       ]
     },
     {

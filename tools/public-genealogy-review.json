@@ -20552,7 +20552,12 @@
       "id": "I_LAA_GENTNER_COLLATERAL_5665"
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7797"
+      "id": "I_LAA_GENTNER_COLLATERAL_7797",
+      "take": [
+        "FAMC @F_LAA_GENTNER_270445_ROLLI@",
+        "SOUR @S_LAA_GENTNER_270445_ROLLI_779@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_GENTNER_COLLATERAL_13983"
@@ -20815,16 +20820,49 @@
       "id": "I_LAA_GENTNER_COLLATERAL_13969"
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_13970"
+      "id": "I_LAA_GENTNER_COLLATERAL_13970",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_GENTNER_270445_1397@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_13971"
+      "id": "I_LAA_GENTNER_COLLATERAL_13971",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_GENTNER_270445_1397@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_13972"
+      "id": "I_LAA_GENTNER_COLLATERAL_13972",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_GENTNER_270445_1397@",
+        "DEAT",
+        "FAMS @F_LAA_GENTNER_270445_13972@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_13973"
+      "id": "I_LAA_GENTNER_COLLATERAL_13973",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_GENTNER_270445_1397@",
+        "DEAT"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_GENTNER_COLLATERAL_14112"
@@ -21857,7 +21895,9 @@
         "BAPM",
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_LANGLOIS_ANNE_1637@"
+        "SOUR @S_LAA_LANGLOIS_ANNE_1637@",
+        "FAMS @F_LAA_H0445_PELLETIER@",
+        "SOUR @S_LAA_H0445_LANGLOIS_ANNE@"
       ],
       "drop": [
         "FAMC @F1440@",
@@ -21872,7 +21912,9 @@
         "BURI",
         "FAMS @F_LAA_NOEL_LANGLOIS_CREVT_1666@",
         "SOUR @S_LAA_NOEL_LANGLOIS_FO_24011@",
-        "SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@"
+        "SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@",
+        "SOUR @S_LAA_LANGLOIS_PARENT_GFAN239@",
+        "SOUR @S_LAA_NOEL_LANGLOIS_BURIAL_ORIGINAL@"
       ],
       "drop": [
         "BIRT"
@@ -21890,6 +21932,128 @@
       "drop": [
         "MARR"
       ]
+    },
+    {
+      "id": "I352460268648",
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_LANGLOIS_PARENT_GFAN239@",
+        "SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352251119949",
+      "take": [
+        "NAME",
+        "DEAT",
+        "FAMS @F2747@",
+        "SOUR @S_LAA_LANGLOIS_PARENT_GFAN239@",
+        "SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT",
+        "FAMS @F1277@"
+      ]
+    },
+    {
+      "id": "I350134544542",
+      "drop": [
+        "FAMC @F1277@",
+        "FAMS @F1275@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_LANGLOIS_PARIS_GFAN3065@"
+      ]
+    },
+    {
+      "id": "I350134544543",
+      "take": [
+        "SOUR @S_LAA_LANGLOIS_PARIS_GFAN3065@"
+      ]
+    },
+    {
+      "id": "I350134541681",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_LANGLOIS_PARIS_GFAN3065@",
+        "SOUR @S_LAA_LANGLOIS_HONORE_TANGUAY@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_14076"
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_8012"
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_13982"
+    },
+    {
+      "id": "I_LAA_H0445_ROBERT"
+    },
+    {
+      "id": "I_LAA_H0445_MARIE1636"
+    },
+    {
+      "id": "I_LAA_H0445_MARGUERITE"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_AINE"
+    },
+    {
+      "id": "I_LAA_H0445_JEANNE"
+    },
+    {
+      "id": "I_LAA_H0445_ELISABETH"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_JEUNE"
+    },
+    {
+      "id": "I_LAA_H0445_NOEL"
+    },
+    {
+      "id": "I_LAA_H0445_PAUL"
+    },
+    {
+      "id": "I_LAA_H0445_CHARLOTTE"
+    },
+    {
+      "id": "I_LAA_H0445_RENE"
+    },
+    {
+      "id": "I_LAA_H0445_LOUIS"
+    },
+    {
+      "id": "I_LAA_H0445_GUILLAUME"
+    },
+    {
+      "id": "I_LAA_H0445_MARIE_CADIEUX"
+    },
+    {
+      "id": "I_LAA_H0445_AIMEE"
+    },
+    {
+      "id": "I_LAA_H0445_GENEVIEVE"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_PELLETIER"
     }
   ],
   "families": [
@@ -28713,14 +28877,27 @@
     {
       "id": "F1440",
       "drop": [
-        "CHIL @I350134544545@"
+        "CHIL @I350134544545@",
+        "MARR"
+      ],
+      "take": [
+        "MARR"
       ]
     },
     {
       "id": "F2228",
       "take": [
         "MARR",
-        "CHIL @I350134544545@"
+        "CHIL @I350134544545@",
+        "CHIL @I_LAA_H0445_ROBERT@",
+        "CHIL @I_LAA_H0445_MARIE1636@",
+        "CHIL @I_LAA_H0445_MARGUERITE@",
+        "CHIL @I_LAA_H0445_JEAN_AINE@",
+        "CHIL @I_LAA_H0445_JEANNE@",
+        "CHIL @I_LAA_H0445_ELISABETH@",
+        "CHIL @I_LAA_H0445_JEAN_JEUNE@",
+        "CHIL @I_LAA_H0445_NOEL@",
+        "SOUR @S_LAA_H0445_LANGLOIS_CHILDREN@"
       ],
       "drop": [
         "MARR"
@@ -28728,6 +28905,46 @@
     },
     {
       "id": "F_LAA_NOEL_LANGLOIS_CREVT_1666"
+    },
+    {
+      "id": "F2747",
+      "take": [
+        "WIFE",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_GENTNER_270445_13972"
+    },
+    {
+      "id": "F_LAA_GENTNER_270445_ROLLI"
+    },
+    {
+      "id": "F_LAA_H0445_VACHON"
+    },
+    {
+      "id": "F_LAA_H0445_BELANGER"
+    },
+    {
+      "id": "F_LAA_H0445_CHEVALIER"
+    },
+    {
+      "id": "F_LAA_H0445_COTE"
+    },
+    {
+      "id": "F_LAA_H0445_LEMIEUX"
+    },
+    {
+      "id": "F_LAA_H0445_CADIEUX"
+    },
+    {
+      "id": "F_LAA_H0445_CARON"
+    },
+    {
+      "id": "F_LAA_H0445_PARENT"
+    },
+    {
+      "id": "F_LAA_H0445_PELLETIER"
     }
   ],
   "retire": [
@@ -29055,7 +29272,14 @@
     "I48571016600",
     "I48571036495",
     "I48571036503",
-    "I48571036519"
+    "I48571036519",
+    "I352251119945",
+    "F2063",
+    "I352460269446",
+    "I352460269454",
+    "F1277",
+    "I352251119955",
+    "F1275"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -53784,6 +54008,241 @@
       "id": "I352459911049",
       "sourceId": "S_LAA_NOEL_LANGLOIS_FO_24011",
       "url": "https://www.fichierorigine.com/fr/repertoire/langlois-5"
+    },
+    {
+      "id": "I352460268648",
+      "sourceId": "S_LAA_LANGLOIS_PARENT_GFAN239",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=239"
+    },
+    {
+      "id": "I352251119949",
+      "sourceId": "S_LAA_LANGLOIS_PARENT_GFAN239",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=239"
+    },
+    {
+      "id": "I40539171370",
+      "sourceId": "S_LAA_LANGLOIS_PARENT_GFAN239",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=239"
+    },
+    {
+      "id": "I350134544542",
+      "sourceId": "S_LAA_LANGLOIS_PARIS_GFAN3065",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=3065"
+    },
+    {
+      "id": "I350134544543",
+      "sourceId": "S_LAA_LANGLOIS_PARIS_GFAN3065",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=3065"
+    },
+    {
+      "id": "I350134541681",
+      "sourceId": "S_LAA_LANGLOIS_PARIS_GFAN3065",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=3065"
+    },
+    {
+      "id": "I350134541681",
+      "sourceId": "S_LAA_LANGLOIS_HONORE_TANGUAY",
+      "url": "https://www.genealogie.quebec/stemma4web/info/29656"
+    },
+    {
+      "id": "I40539171370",
+      "sourceId": "S_LAA_NOEL_LANGLOIS_BURIAL_ORIGINAL",
+      "url": "https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/crm/documents/024011-1759080329.pdf"
+    },
+    {
+      "id": "I352460268648",
+      "sourceId": "S_LAA_NOEL_LANGLOIS_LOISEAU",
+      "url": "https://www.perche-quebec.com/perche/individus/langlois.htm"
+    },
+    {
+      "id": "I352251119949",
+      "sourceId": "S_LAA_NOEL_LANGLOIS_LOISEAU",
+      "url": "https://www.perche-quebec.com/perche/individus/langlois.htm"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13972",
+      "sourceId": "S_LAA_GENTNER_270445_1397",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1397.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13970",
+      "sourceId": "S_LAA_GENTNER_270445_1397",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1397.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13971",
+      "sourceId": "S_LAA_GENTNER_270445_1397",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1397.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_13973",
+      "sourceId": "S_LAA_GENTNER_270445_1397",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1397.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_14076",
+      "sourceId": "S_LAA_GENTNER_270445_1397",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1397.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_8012",
+      "sourceId": "S_LAA_GENTNER_270445_ROLLI",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270445_13982",
+      "sourceId": "S_LAA_GENTNER_270445_ROLLI",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/1398.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7797",
+      "sourceId": "S_LAA_GENTNER_270445_ROLLI_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_H0445_ROBERT",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_ROBERT",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Anne&pid=2264"
+    },
+    {
+      "id": "I_LAA_H0445_MARIE1636",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_MARIE1636",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Anne&pid=2264"
+    },
+    {
+      "id": "I_LAA_H0445_MARGUERITE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_MARGUERITE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_MARGUERITE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Marguerite&pid=7911"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_AINE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_AINE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEAN_AINE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jean&pid=7906"
+    },
+    {
+      "id": "I_LAA_H0445_JEANNE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_JEANNE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jeanne&pid=1011"
+    },
+    {
+      "id": "I_LAA_H0445_ELISABETH",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_ELISABETH",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ELISABETH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Elisabeth&pid=5895"
+    },
+    {
+      "id": "I_LAA_H0445_ELISABETH",
+      "sourceId": "S_LAA_H0445_LANGLOIS_LOUIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=7156&pid=5895"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_JEUNE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_JEUNE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEAN_JEUNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jean&pid=7913"
+    },
+    {
+      "id": "I_LAA_H0445_NOEL",
+      "sourceId": "S_LAA_H0445_LANGLOIS_CHILDREN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1017&pid=1016"
+    },
+    {
+      "id": "I_LAA_H0445_NOEL",
+      "sourceId": "S_LAA_H0445_LANGLOIS_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Noel&pid=5372"
+    },
+    {
+      "id": "I_LAA_H0445_NOEL",
+      "sourceId": "S_LAA_H0445_LANGLOIS_AIMEE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=5373&pid=5372"
+    },
+    {
+      "id": "I_LAA_H0445_PAUL",
+      "sourceId": "S_LAA_H0445_LANGLOIS_MARGUERITE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Marguerite&pid=7911"
+    },
+    {
+      "id": "I_LAA_H0445_CHARLOTTE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEAN_AINE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jean&pid=7906"
+    },
+    {
+      "id": "I_LAA_H0445_RENE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jeanne&pid=1011"
+    },
+    {
+      "id": "I_LAA_H0445_LOUIS",
+      "sourceId": "S_LAA_H0445_LANGLOIS_LOUIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=7156&pid=5895"
+    },
+    {
+      "id": "I_LAA_H0445_LOUIS",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ELISABETH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Elisabeth&pid=5895"
+    },
+    {
+      "id": "I_LAA_H0445_GUILLAUME",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ELISABETH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Elisabeth&pid=5895"
+    },
+    {
+      "id": "I_LAA_H0445_MARIE_CADIEUX",
+      "sourceId": "S_LAA_H0445_LANGLOIS_JEAN_JEUNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Jean&pid=7913"
+    },
+    {
+      "id": "I_LAA_H0445_AIMEE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_AIMEE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=5373&pid=5372"
+    },
+    {
+      "id": "I_LAA_H0445_GENEVIEVE",
+      "sourceId": "S_LAA_H0445_LANGLOIS_NOEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Noel&pid=5372"
+    },
+    {
+      "id": "I_LAA_H0445_JEAN_PELLETIER",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Anne&pid=2264"
+    },
+    {
+      "id": "I350134544545",
+      "sourceId": "S_LAA_H0445_LANGLOIS_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Anne&pid=2264"
     }
   ],
   "historicalAliasEvidence": [
@@ -53918,6 +54377,18 @@
       "to": "I40538616390",
       "year": 1741,
       "sourceId": "S_LAA_H1345_WHITE_COMMIS"
+    },
+    {
+      "from": "I352251119945",
+      "to": "I352460268648",
+      "year": 1604,
+      "sourceId": "S_LAA_LANGLOIS_PARENT_GFAN239"
+    },
+    {
+      "from": "I352251119955",
+      "to": "I350134544543",
+      "year": 1629,
+      "sourceId": "S_LAA_LANGLOIS_PARIS_GFAN3065"
     }
   ],
   "publicPhotoSubjects": [

@@ -51869,6 +51869,7 @@
       "kind": "INDI",
       "before": "1f5b664e2847753b4ef1e9b5fefd9ec1d318d25f6750bf335826f95bddd0c7bb",
       "drop": [
+        "1 FAMS @F2113@",
         "1 BIRT",
         "1 DEAT"
       ],
@@ -52062,7 +52063,9 @@
         "1 DEAT\n2 DATE BEF 19 JUL 1764\n2 PLAC Varennes, Québec, Canada",
         "1 BURI\n2 DATE 18 JUL 1764\n2 PLAC Varennes, Québec, Canada",
         "1 FAMS @F_LAA_H0545_GAUTHIER@",
-        "1 SOUR @S_LAA_H0545_GFAN9881@"
+        "1 SOUR @S_LAA_H0545_GFAN9881@",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
       ]
     },
     {
@@ -52142,7 +52145,11 @@
         "1 BIRT\n2 DATE 15 JAN 1712\n2 PLAC Port Royal, Acadia",
         "1 BAPM\n2 DATE 2 FEB 1712\n2 PLAC Port Royal, Acadia",
         "1 FAMC @F_LAA_H0545_FRANCOIS_COMEAU@",
-        "1 SOUR @S_LAA_H0645_NS386@"
+        "1 SOUR @S_LAA_H0645_NS386@",
+        "1 FAMS @F_LAA_H0745R_PIERRE_BENARD@",
+        "1 DEAT\n2 DATE BET 1753 AND 1758",
+        "1 SOUR @S_LAA_H0745R_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
       ]
     },
     {
@@ -52411,7 +52418,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1749",
         "1 FAMS @F_LAA_H0645_BENARD@",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 FAMC @F_LAA_H0745R_BENARD_LONGUEPEE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@",
+        "1 SOUR @S_LAA_H0745R_HENRIETTE@"
       ]
     },
     {
@@ -52462,7 +52472,8 @@
         "1 BAPM\n2 DATE 14 OCT 1680\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
         "1 BURI\n2 DATE 30 NOV 1763\n2 PLAC Repentigny, Québec",
         "1 SOUR @S_LAA_H0545_GFAN6917@",
-        "1 SOUR @S_LAA_H0645H_NO@"
+        "1 SOUR @S_LAA_H0645H_NO@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
       ]
     },
     {
@@ -52695,6 +52706,840 @@
         "1 BIRT\n2 DATE 18 APR 1716\n2 PLAC Repentigny, Québec",
         "1 DEAT\n2 DATE 9 JUL 1716\n2 PLAC Repentigny, Québec",
         "1 SOUR @S_LAA_H0645H_TH@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_HENRIETTE_BENARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henriette /Bénard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1720",
+        "1 DEAT\n2 DATE 15 DEC 1758",
+        "1 FAMC @F_LAA_H0745R_BENARD_LONGUEPEE@",
+        "1 FAMS @F_LAA_H0745R_PIERRE_BENARD@",
+        "1 SOUR @S_LAA_H0745R_HENRIETTE@",
+        "1 SOUR @S_LAA_H0745R_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_HENRIETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henriette /Langlois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1751",
+        "1 FAMC @F_LAA_H0745R_PIERRE_BENARD@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@",
+        "1 SOUR @S_LAA_H0745R_DAUGHTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_ANDRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Langlois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1753",
+        "1 DEAT\n2 DATE 28 DEC 1758",
+        "1 FAMC @F_LAA_H0745R_PIERRE_BENARD@",
+        "1 SOUR @S_LAA_H0745R_ANDRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_PIERRE_BENARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bénard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1686",
+        "1 FAMS @F_LAA_H0745R_BENARD_LONGUEPEE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@",
+        "1 SOUR @S_LAA_H0745R_HENRIETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_CECILE_LONGUEPEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Longuepée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1702",
+        "1 FAMS @F_LAA_H0745R_BENARD_LONGUEPEE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@",
+        "1 SOUR @S_LAA_H0745R_HENRIETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1726",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1729",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_MARIE_JOSEPHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Josse/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1730",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Josse/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1733",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_MATHIEU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathieu /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1735",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1739",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_GABRIEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1741",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_AIMABLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aimable /Josse/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1744",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JOSSE_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Josse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1746",
+        "1 FAMC @F_LAA_H0645_JOSSE@",
+        "1 SOUR @S_LAA_H0745R_NOELE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_POUGET_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Pouget/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1738",
+        "1 FAMC @F_LAA_H0645_POUGET_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_POUGET_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Pouget/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1743",
+        "1 FAMC @F_LAA_H0645_POUGET_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_POUGET_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Pouget/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1745",
+        "1 FAMC @F_LAA_H0645_POUGET_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_POUGET_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Pouget/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1750",
+        "1 FAMC @F_LAA_H0645_POUGET_PIERRE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_NICOLAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Langlois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1750",
+        "1 FAMC @F_LAA_H0645_POUGET_ISABELLE@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_JEAN_POUGET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Pouget/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1751",
+        "1 FAMC @F_LAA_H0645_POUGET_JEAN@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745R_CATHERINE_BENARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Bénard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1751",
+        "1 FAMC @F_LAA_H0645_BENARD@",
+        "1 SOUR @S_LAA_H0745R_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MATHURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurin /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1643\n2 PLAC Legé, Loire-Atlantique, France",
+        "1 DEAT\n2 DATE 8 SEP 1711\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 9 SEP 1711\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_MATHURIN@",
+        "1 FAMS @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "I352460269423",
+      "kind": "INDI",
+      "before": "079aeeb133d890c3f9f0714a663610a36c212fa5074678bdbb2eae724ecf5d14",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1655\n2 PLAC France",
+        "1 DEAT\n2 DATE 11 MAY 1716\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 12 MAY 1716\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_ANGELIQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 29 JUN 1672\n2 PLAC Montréal, Québec",
+        "1 BAPM\n2 DATE 28 JUN 1672\n2 PLAC Montréal, Québec",
+        "1 DEAT\n2 DATE 1 NOV 1749\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 2 NOV 1749\n2 PLAC Varennes, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_CHAPUT@",
+        "1 FAMS @F_LAA_H0745H_SENECAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_CHAPUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas Mathurin /Chaput/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 19 APR 1689",
+        "1 DEAT\n2 DATE AFT 19 APR 1689",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_CHAPUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_SENECAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Senécal/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 13 MAY 1723",
+        "1 DEAT\n2 DATE AFT 13 MAY 1723",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_SENECAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 26 JUL 1673\n2 PLAC Montréal, Québec",
+        "1 BAPM\n2 DATE 25 JUL 1673\n2 PLAC Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 29 JUN 1741\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BURI\n2 DATE 28 JUN 1741\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MILLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MILLET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Millet/ dit Beausseron",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 2 MAY 1695",
+        "1 DEAT\n2 DATE AFT 2 MAY 1695",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MILLET@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 26 JUL 1673\n2 PLAC Montréal, Québec",
+        "1 BAPM\n2 DATE 25 JUL 1673\n2 PLAC Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 27 NOV 1673\n2 PLAC Montréal, Québec",
+        "1 BURI\n2 DATE 26 NOV 1673\n2 PLAC Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_LOUIS1675",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 4 FEB 1675\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 3 FEB 1675\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 18 JUL 1694\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BURI\n2 DATE 17 JUL 1694\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_LOUIS1676",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 30 MAR 1676\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 29 MAR 1676\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE 1 JUL 1756\n2 PLAC Repentigny, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_LOUIS@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MENARD@",
+        "1 FAMS @F_LAA_H0745H_BENOIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MENARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite /Ménard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 25 JAN 1701",
+        "1 DEAT\n2 DATE AFT 25 JAN 1701",
+        "1 SOUR @S_LAA_H0745H_LOUIS@",
+        "1 FAMS @F_LAA_H0745H_MENARD@"
+      ]
+    },
+    {
+      "id": "I40538615485",
+      "kind": "INDI",
+      "before": "d4e8ff6f2ee8c470bb782d3f5f5cf96959b020ead7f9f8e56bd03594af0b2e3b",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_H0745H_MENARD@",
+        "1 SOUR @S_LAA_H0745H_MARIELOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_BENOIT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite /Benoît/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 20 SEP 1694\n2 PLAC Montréal, Québec",
+        "1 BAPM\n2 DATE 19 SEP 1694\n2 PLAC Montréal, Québec",
+        "1 DEAT\n2 DATE AFT 2 AUG 1717",
+        "1 SOUR @S_LAA_H0745H_LOUIS@",
+        "1 FAMS @F_LAA_H0745H_BENOIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 AUG 1677\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 17 AUG 1677\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 26 AUG 1748\n2 PLAC Repentigny, Québec",
+        "1 BURI\n2 DATE 25 AUG 1748\n2 PLAC Repentigny, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_GOURNAY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_GOURNAY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Barbe /Gournay/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 12 DEC 1701",
+        "1 DEAT\n2 DATE AFT 12 DEC 1701",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_GOURNAY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 MAR 1679\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 31 MAR 1679\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE 30 DEC 1728\n2 PLAC Montréal, Québec",
+        "1 BURI\n2 DATE 31 DEC 1728\n2 PLAC Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_RAYNAUD@",
+        "1 FAMS @F_LAA_H0745H_MENARD_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_RAYNAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Raynaud dit Planchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 23 NOV 1699",
+        "1 DEAT\n2 DATE AFT 23 NOV 1699",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_RAYNAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MENARD_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Ménard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 25 JUL 1723",
+        "1 DEAT\n2 DATE AFT 25 JUL 1723",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MENARD_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 7 APR 1682\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 6 APR 1682\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE 22 NOV 1762\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 23 NOV 1762\n2 PLAC Varennes, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MOREAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MOREAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Moreau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 2 NOV 1720",
+        "1 DEAT\n2 DATE AFT 2 NOV 1720",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_MOREAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MARIEANNE1684",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 13 OCT 1684\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 12 OCT 1684\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_GAUDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_GAUDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Gaudry dit Bourbonnière/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 2 JUL 1703",
+        "1 DEAT\n2 DATE AFT 2 JUL 1703",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_GAUDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_ANONYME1687",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 28 OCT 1687",
+        "1 DEAT\n2 DATE BEF 28 OCT 1687\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BURI\n2 DATE 27 OCT 1687\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_FRANCOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 APR 1689\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 5 APR 1689\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 3 AUG 1761\n2 PLAC Repentigny, Québec",
+        "1 BURI\n2 DATE 2 AUG 1761\n2 PLAC Repentigny, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_FRANCOISE@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_CUSSON@",
+        "1 FAMS @F_LAA_H0745H_RICHAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_CUSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 NOV 1682\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 DEAT\n2 DATE 13 OCT 1717\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 14 OCT 1717\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_FRANCOISE@",
+        "1 FAMS @F_LAA_H0745H_CUSSON@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_RICHAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Richaume dit Toulouse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 29 MAY 1719",
+        "1 DEAT\n2 DATE AFT 29 MAY 1719",
+        "1 SOUR @S_LAA_H0745H_FRANCOISE@",
+        "1 FAMS @F_LAA_H0745H_RICHAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_LAMBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lambert /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 11 FEB 1691\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 10 FEB 1691\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE 3 NOV 1770\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BURI\n2 DATE 5 NOV 1770\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_PHILIPPEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_PHILIPPEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Philippeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 25 NOV 1726",
+        "1 DEAT\n2 DATE AFT 25 NOV 1726",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_PHILIPPEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gauthier dit Landreville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 28 FEB 1693\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 27 FEB 1693\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_PREVOST@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_PREVOST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Prévost/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 23 NOV 1718",
+        "1 DEAT\n2 DATE AFT 23 NOV 1718",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_PREVOST@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MARIEANNE1695",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JAN 1695\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 BAPM\n2 DATE 23 JAN 1695\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 DEAT\n2 DATE BEF 4 MAR 1767\n2 PLAC L’Assomption, Québec",
+        "1 BURI\n2 DATE 3 MAR 1767\n2 PLAC L’Assomption, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_VAILLANT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_VAILLANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre René /Vaillant/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 23 MAY 1717",
+        "1 DEAT\n2 DATE AFT 23 MAY 1717",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_VAILLANT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Gauthier dit Landreville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 MAR 1697\n2 PLAC Varennes, Québec",
+        "1 BAPM\n2 DATE 26 MAR 1697\n2 PLAC Varennes, Québec",
+        "1 DEAT\n2 DATE 6 MAR 1774\n2 PLAC L’Assomption, Québec",
+        "1 BURI\n2 DATE 7 MAR 1774\n2 PLAC L’Assomption, Québec",
+        "1 FAMC @F2804@",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_JANSON@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0745H_JANSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christophe /Janson dit Lapalme/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 29 JAN 1720",
+        "1 DEAT\n2 DATE AFT 29 JAN 1720",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 FAMS @F_LAA_H0745H_JANSON@"
+      ]
+    },
+    {
+      "id": "I352503217664",
+      "kind": "INDI",
+      "before": "31952af98360ae228cc9c408b41a267407f3b37ffe8da021a04cda4174a2a069",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 7 JUN 1897\n2 PLAC St. Albertus Catholic Church, Detroit, Wayne County, Michigan, USA\n2 SOUR @S_LAA_ST_ALBERTUS_WROBLEWSKI_BAPTISMS@",
+        "1 BIRT\n2 DATE 6 JUN 1897\n2 PLAC Michigan",
+        "1 SOUR @S_LAA_ST_ALBERTUS_TWINS_18970606@"
+      ]
+    },
+    {
+      "id": "I352503217667",
+      "kind": "INDI",
+      "before": "0f26df159cbccb24a5ce215d343e2f950525356a2bbf4693159931a83c2a4881",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BAPM\n2 DATE 7 JUN 1897\n2 PLAC St. Albertus Catholic Church, Detroit, Wayne County, Michigan, USA",
+        "1 BIRT\n2 DATE 6 JUN 1897\n2 PLAC Detroit, Wayne, Michigan, USA",
+        "1 SOUR @S_LAA_ST_ALBERTUS_TWINS_18970606@"
       ]
     },
     {
@@ -69938,7 +70783,16 @@
         "1 HUSB @I_LAA_H0645_JOSSE@",
         "1 WIFE @I_LAA_H0645_NOELE@",
         "1 MARR\n2 DATE ABT 1724\n2 PLAC Port Toulouse, Acadia",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_FRANCOIS@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_PIERRE@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_MARIE_JOSEPHE@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_MARGUERITE@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_MATHIEU@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_GUILLAUME@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_GABRIEL@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_AIMABLE@",
+        "1 CHIL @I_LAA_H0745R_JOSSE_JEAN@"
       ]
     },
     {
@@ -70034,7 +70888,11 @@
         "1 HUSB @I_LAA_H0645_POUGET_PIERRE@",
         "1 WIFE @I_LAA_H0645_MADELEINE@",
         "1 MARR\n2 DATE ABT 1737\n2 PLAC Port Toulouse, Acadia",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 CHIL @I_LAA_H0745R_POUGET_MADELEINE@",
+        "1 CHIL @I_LAA_H0745R_POUGET_PIERRE@",
+        "1 CHIL @I_LAA_H0745R_POUGET_JEAN@",
+        "1 CHIL @I_LAA_H0745R_POUGET_FRANCOIS@"
       ]
     },
     {
@@ -70046,7 +70904,8 @@
         "1 HUSB @I_LAA_H0645_NICOLAS@",
         "1 WIFE @I_LAA_H0645_POUGET_ISABELLE@",
         "1 MARR\n2 DATE 25 MAY 1747\n2 PLAC Beaubassin, Acadia",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 CHIL @I_LAA_H0745R_NICOLAS@"
       ]
     },
     {
@@ -70058,7 +70917,8 @@
         "1 HUSB @I_LAA_H0645_BENARD@",
         "1 WIFE @I_LAA_H0645_CATHERINE@",
         "1 MARR\n2 DATE ABT 1749\n2 PLAC Acadia",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 CHIL @I_LAA_H0745R_CATHERINE_BENARD@"
       ]
     },
     {
@@ -70082,7 +70942,8 @@
         "1 HUSB @I_LAA_H0645_POUGET_JEAN@",
         "1 WIFE @I_LAA_H0645_MARGUERITE@",
         "1 MARR\n2 DATE ABT 1750\n2 PLAC Port Toulouse, Acadia",
-        "1 SOUR @S_LAA_H0645_GFAN43305@"
+        "1 SOUR @S_LAA_H0645_GFAN43305@",
+        "1 CHIL @I_LAA_H0745R_JEAN_POUGET@"
       ]
     },
     {
@@ -70218,6 +71079,254 @@
         "1 WIFE @I_LAA_H0645H_MARIE_JOSEPHE@",
         "1 MARR\n2 DATE 22 JAN 1753\n2 PLAC Repentigny, Québec",
         "1 SOUR @S_LAA_H0545_GFAN6917@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745R_PIERRE_BENARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0645_PIERRE@",
+        "1 WIFE @I_LAA_H0745R_HENRIETTE_BENARD@",
+        "1 CHIL @I_LAA_H0745R_HENRIETTE@",
+        "1 CHIL @I_LAA_H0745R_ANDRE@",
+        "1 MARR\n2 DATE 18 JUL 1740\n2 PLAC Louisbourg, Acadia",
+        "1 SOUR @S_LAA_H0745R_PIERRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745R_BENARD_LONGUEPEE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745R_PIERRE_BENARD@",
+        "1 WIFE @I_LAA_H0745R_CECILE_LONGUEPEE@",
+        "1 CHIL @I_LAA_H0745R_HENRIETTE_BENARD@",
+        "1 CHIL @I_LAA_H0645_BENARD@",
+        "1 MARR\n2 DATE ABT 1718\n2 PLAC Port Toulouse, Acadia",
+        "1 SOUR @S_LAA_H0745R_HENRIETTE@"
+      ]
+    },
+    {
+      "id": "F2804",
+      "kind": "FAM",
+      "before": "de91187c4b6bd7c8a3c03ffa95320857acf7c4ea871b4078b42d49cc7e9c6a47",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_MATHURIN@",
+        "1 MARR\n2 DATE BEF 1672",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@",
+        "1 CHIL @I_LAA_H0545_GAUTHIER@",
+        "1 CHIL @I_LAA_H0745H_ANGELIQUE@",
+        "1 CHIL @I_LAA_H0745H_CATHERINE@",
+        "1 CHIL @I_LAA_H0745H_ANNE@",
+        "1 CHIL @I_LAA_H0745H_LOUIS1675@",
+        "1 CHIL @I_LAA_H0745H_LOUIS1676@",
+        "1 CHIL @I_LAA_H0745H_CHARLES@",
+        "1 CHIL @I_LAA_H0745H_MARIE@",
+        "1 CHIL @I_LAA_H0745H_JEAN@",
+        "1 CHIL @I_LAA_H0745H_MARIEANNE1684@",
+        "1 CHIL @I_LAA_H0745H_ANONYME1687@",
+        "1 CHIL @I_LAA_H0745H_FRANCOISE@",
+        "1 CHIL @I_LAA_H0745H_LAMBERT@",
+        "1 CHIL @I_LAA_H0745H_PIERRE@",
+        "1 CHIL @I_LAA_H0745H_MARIEANNE1695@",
+        "1 CHIL @I_LAA_H0745H_MADELEINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_CHAPUT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_CHAPUT@",
+        "1 WIFE @I_LAA_H0745H_ANGELIQUE@",
+        "1 MARR\n2 DATE 19 APR 1689\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_SENECAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_SENECAL@",
+        "1 WIFE @I_LAA_H0745H_ANGELIQUE@",
+        "1 MARR\n2 DATE 13 MAY 1723\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_MILLET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_MILLET@",
+        "1 WIFE @I_LAA_H0745H_CATHERINE@",
+        "1 MARR\n2 DATE 2 MAY 1695\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_MENARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_LOUIS1676@",
+        "1 WIFE @I_LAA_H0745H_MENARD@",
+        "1 MARR\n2 DATE 25 JAN 1701\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_H0745H_LOUIS@",
+        "1 CHIL @I40538615485@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_BENOIT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_LOUIS1676@",
+        "1 WIFE @I_LAA_H0745H_BENOIT@",
+        "1 MARR\n2 DATE 2 AUG 1717\n2 PLAC Contrecoeur, Québec",
+        "1 SOUR @S_LAA_H0745H_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_GOURNAY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_CHARLES@",
+        "1 WIFE @I_LAA_H0745H_GOURNAY@",
+        "1 MARR\n2 DATE 12 DEC 1701\n2 PLAC Repentigny, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_RAYNAUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_RAYNAUD@",
+        "1 WIFE @I_LAA_H0745H_MARIE@",
+        "1 MARR\n2 DATE 23 NOV 1699\n2 PLAC Pointe-aux-Trembles, Montréal, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_MENARD_JB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_MENARD_JB@",
+        "1 WIFE @I_LAA_H0745H_MARIE@",
+        "1 MARR\n2 DATE 25 JUL 1723\n2 PLAC Saint-François de Laval, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_MOREAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_JEAN@",
+        "1 WIFE @I_LAA_H0745H_MOREAU@",
+        "1 MARR\n2 DATE 2 NOV 1720\n2 PLAC Québec, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_GAUDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_GAUDRY@",
+        "1 WIFE @I_LAA_H0745H_MARIEANNE1684@",
+        "1 MARR\n2 DATE 2 JUL 1703\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_CUSSON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_CUSSON@",
+        "1 WIFE @I_LAA_H0745H_FRANCOISE@",
+        "1 MARR\n2 DATE 26 OCT 1709\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_RICHAUME",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_RICHAUME@",
+        "1 WIFE @I_LAA_H0745H_FRANCOISE@",
+        "1 MARR\n2 DATE 29 MAY 1719\n2 PLAC Repentigny, Québec",
+        "1 SOUR @S_LAA_H0745H_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_PHILIPPEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_LAMBERT@",
+        "1 WIFE @I_LAA_H0745H_PHILIPPEAU@",
+        "1 MARR\n2 DATE 25 NOV 1726\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_PREVOST",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_PIERRE@",
+        "1 WIFE @I_LAA_H0745H_PREVOST@",
+        "1 MARR\n2 DATE 23 NOV 1718\n2 PLAC Repentigny, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_VAILLANT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_VAILLANT@",
+        "1 WIFE @I_LAA_H0745H_MARIEANNE1695@",
+        "1 MARR\n2 DATE 23 MAY 1717\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0745H_JANSON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0745H_JANSON@",
+        "1 WIFE @I_LAA_H0745H_MADELEINE@",
+        "1 MARR\n2 DATE 29 JAN 1720\n2 PLAC Varennes, Québec",
+        "1 SOUR @S_LAA_H0745H_GFAN10513@"
       ]
     },
     {
@@ -88830,6 +89939,16 @@
       ]
     },
     {
+      "id": "S_LAA_H0745H_GFAN10513",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 10513; PRDH-RAB parish-register compilation, original scans uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=10513"
+      ]
+    },
+    {
       "id": "S_LAA_H0645_NS192",
       "kind": "SOUR",
       "before": null,
@@ -88877,6 +89996,26 @@
       "add": [
         "1 TITL Nova Scotia Archives, St Jean-Baptiste register RG 1 vol 26 p 105, official transcription",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=386"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745R_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen White DGFA p 954 and Robichaux Acadian Exiles in St Malo p 544 family 614 as cited by Reader; original registers uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=langlois&p=pierre+francois+marie"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745R_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1752 La Roque census, Isles Madame, published transcription pp 10–11",
+        "1 WWW https://www.acadian-home.org/1752laroque.pdf#page=10"
       ]
     },
     {
@@ -88960,6 +90099,16 @@
       ]
     },
     {
+      "id": "S_LAA_H0745R_HENRIETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux p 544 family 614 and Rieder Acadians in France III, St Servan port records, cited by Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=benard&p=henriette"
+      ]
+    },
+    {
       "id": "S_LAA_H0645H_NO",
       "kind": "SOUR",
       "before": null,
@@ -89037,6 +90186,86 @@
       "add": [
         "1 TITL NosOrigines TH; parish register and PRDH/LAFRANCE indexed family details, original images uninspected",
         "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Therese&pid=1343456"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745R_DAUGHTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robichaux p 544 family 614 cited by Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=langlois&p=henriette"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745R_ANDRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Rieder Acadians in France III p 3 and Robichaux p 544 family 614, cited by Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=langlois&p=andre"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745R_NOELE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA pp 953–954, Noele family, as cited by Reader",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=langlois&p=noele"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745H_MATHURIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 884292, PRDH marriage and burial",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Mathurin_Gauthier&lng=en&pid=884292"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745H_LOUIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 26423, parish register citations and explicit children of both unions",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gauthier_Louis&pid=26423"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745H_MARIELOUISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 91145, verified family and parents Louis and Marguerite Menard",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Gauthier_Marie-Louise&pid=91145"
+      ]
+    },
+    {
+      "id": "S_LAA_H0745H_FRANCOISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 28624 and 28625, cited original registers FS 005458788 image 151, 005470852 image542, 005468663 image165, 005459710 image33, 005470473 image378",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=28625&pid=28624"
+      ]
+    },
+    {
+      "id": "S_LAA_ST_ALBERTUS_TWINS_18970606",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St Albertus Catholic Church baptism register transcription, PDF p 318, consecutive entries Ladisława and Maria Wróblewska, born 6 June 1897 and baptised 7 June 1897, both daughters of Walenty Wróblewski and Katarzyna Cebulska; original register not inspected.",
+        "1 WWW https://www.mipolonia.net/wp-content/uploads/2021/04/St.-Albertus_Baptisms_Use-this_8-Font-1.pdf#page=318"
       ]
     },
     {
@@ -92064,6 +93293,22 @@
       "id": "F1435",
       "kind": "FAM",
       "before": "9dfb71a15c578049c3f572194989e691a40324a32d95f2691cd0bf460f94e811",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350134541696",
+      "kind": "INDI",
+      "before": "d144dcd81f2aaf051e5129cecb59306f398dd1fd1874ea6d24ce523569372b5d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2113",
+      "kind": "FAM",
+      "before": "6c743b5d30cbfd6304e1dd8a8c2140e62fb6355a5f717c46bbb2cae0056c78a5",
       "drop": [],
       "add": [],
       "retire": true

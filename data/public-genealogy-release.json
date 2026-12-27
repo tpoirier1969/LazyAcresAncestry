@@ -63467,7 +63467,9 @@
         "1 DEAT\n2 DATE 18 AUG 1911\n2 SOUR @S_LAA_H1745H_2091019@",
         "1 FAMC @F_LAA_H1645H_2091032@",
         "1 FAMS @F_LAA_H1745H_2091019@",
-        "1 SOUR @S_LAA_H1745H_2091019@"
+        "1 SOUR @S_LAA_H1745H_2091019@",
+        "1 FAMS @F_LAA_H2145H_2091022@",
+        "1 SOUR @S_LAA_H2145H_2091022@"
       ]
     },
     {
@@ -64171,7 +64173,9 @@
         "1 FAMC @F_LAA_H1845R_ADEL@",
         "1 SOUR @S_LAA_H1845R_1466099@",
         "1 SOUR @S_LAA_H2045R_1466123@",
-        "1 SOUR @S_LAA_H2045R_975941@"
+        "1 SOUR @S_LAA_H2045R_975941@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_CHERTSEY@"
       ]
     },
     {
@@ -64187,7 +64191,11 @@
         "1 SOUR @S_LAA_H1845R_982159@",
         "1 FAMS @F_LAA_H1845R_MARTHA@",
         "1 SOUR @S_LAA_H2045R_1466123@",
-        "1 SOUR @S_LAA_H2045R_975941@"
+        "1 SOUR @S_LAA_H2045R_975941@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_CHERTSEY@",
+        "1 SOUR @S_LAA_H2145R_MILL98@",
+        "1 SOUR @S_LAA_H2145R_MILL99@"
       ]
     },
     {
@@ -65800,7 +65808,9 @@
         "1 SOUR @S_LAA_H1945D_4125923@",
         "1 FAMC @F_LAA_H1945D_WAL@",
         "1 FAMS @F_LAA_H2045D_VIK@",
-        "1 SOUR @S_LAA_H2045D_5106875@"
+        "1 SOUR @S_LAA_H2045D_5106875@",
+        "1 DEAT\n2 DATE 1921\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_8075374@",
+        "1 SOUR @S_LAA_H2145D_8075374@"
       ]
     },
     {
@@ -65972,11 +65982,12 @@
       "add": [
         "1 NAME Stanisław /Szewczyk/",
         "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1877\n2 SOUR @S_LAA_H1945D_4302252@",
+        "1 BIRT\n2 DATE 1877\n2 PLAC Żółków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_1568486@\n2 SOUR @S_LAA_H1945D_4302252@",
         "1 SOUR @S_LAA_H1945D_4302252@",
         "1 FAMS @F_LAA_H1945D_JOZ@",
         "1 FAMC @F_LAA_H2045D_SZEP@",
-        "1 SOUR @S_LAA_H2045D_4302252@"
+        "1 SOUR @S_LAA_H2045D_4302252@",
+        "1 SOUR @S_LAA_H2145D_1568486@"
       ]
     },
     {
@@ -66580,7 +66591,8 @@
         "1 SOUR @S_LAA_H2045R_975941@",
         "1 FAMC @F_LAA_H1845R_MARTHA@",
         "1 FAMS @F_LAA_H2045R_MELINA@",
-        "1 SOUR @S_LAA_H2045R_MELINAM@"
+        "1 SOUR @S_LAA_H2045R_MELINAM@",
+        "1 SOUR @S_LAA_H2145R_FROMENT@"
       ]
     },
     {
@@ -66595,7 +66607,9 @@
         "1 DEAT\n2 DATE 2 JAN 1940\n2 PLAC Morinville, Alberta, Canada\n2 SOUR @S_LAA_H2045R_975941@",
         "1 SOUR @S_LAA_H2045R_975941@",
         "1 FAMS @F_LAA_H2045R_MELINA@",
-        "1 SOUR @S_LAA_H2045R_MELINAM@"
+        "1 SOUR @S_LAA_H2045R_MELINAM@",
+        "1 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 SOUR @S_LAA_H2145R_ALCIDE40@"
       ]
     },
     {
@@ -67033,9 +67047,569 @@
       "add": [
         "1 NAME Marianna /Waszak/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 1877\n2 SOUR @S_LAA_H2045D_4302252@",
+        "1 BIRT\n2 DATE ABT 1835\n2 SOUR @S_LAA_H2145D_5244739@\n2 SOUR @S_LAA_H2045D_4302252@",
         "1 FAMS @F_LAA_H2045D_SZEP@",
+        "1 DEAT\n2 DATE 1907\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_5244739@",
+        "1 SOUR @S_LAA_H2145D_5244739@",
         "1 SOUR @S_LAA_H2045D_4302252@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_FIRMIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Firmin /Morin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1892\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 FAMC @F_LAA_H1845R_MARTHA@",
+        "1 FAMS @F_LAA_H2145R_FIRMIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_DELVINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Délvina /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1892\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 FAMC @F_LAA_H1845R_MARTHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_LILLY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lilly /Beaudry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1901\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 FAMS @F_LAA_H2145R_FIRMIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_IRMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Irma /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1902\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 DEAT\n2 DATE 1976\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_IRMA76@",
+        "1 FAMC @F_LAA_H2145R_FIRMIN@",
+        "1 FAMS @F_LAA_H2145R_IRMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Lefebvre/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 24 AUG 1934\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 FAMS @F_LAA_H2145R_IRMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_ROLLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rolland Firmin /Lefebvre/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 NOV 1920\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 DEAT\n2 DATE BEF 24 APR 2014\n2 SOUR @S_LAA_H2145R_FLORENCE@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_FLORENCE@",
+        "1 FAMC @F_LAA_H2145R_IRMA@",
+        "1 FAMS @F_LAA_H2145R_ROLLAND@",
+        "1 SOUR @S_LAA_H2145R_MARR1852G@",
+        "1 SOUR @S_LAA_H2145R_MARR1852B@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_FLORENCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florence Valerie /Pitre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 NOV 1920\n2 PLAC Laurier, Manitoba, Canada\n2 SOUR @S_LAA_H2145R_FLORENCE@",
+        "1 DEAT\n2 DATE 24 APR 2014\n2 SOUR @S_LAA_H2145R_FLORENCE@",
+        "1 SOUR @S_LAA_H2145R_FLORENCE@",
+        "1 SOUR @S_LAA_H2145R_MARR1852G@",
+        "1 SOUR @S_LAA_H2145R_MARR1852B@",
+        "1 FAMS @F_LAA_H2145R_ROLLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_LEOPOLD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Angelbert Leopold /Froment/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1894\n2 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 DEAT\n2 DATE 1982\n2 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 FAMC @F_LAA_H2045R_MELINA@",
+        "1 FAMS @F_LAA_H2145R_LEOPOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_ROMEO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Romeo Firmin /Froment/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1905\n2 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 DEAT\n2 DATE 1989\n2 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 SOUR @S_LAA_H2145R_FROMENT@",
+        "1 SOUR @S_LAA_H2145R_ROMEO@",
+        "1 FAMC @F_LAA_H2045R_MELINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_ROSIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosie /Francoeur/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 FAMS @F_LAA_H2145R_LEOPOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145R_MARGARET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margaret /Froment/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 NOV 1927\n2 PLAC Morinville, Alberta, Canada\n2 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 DEAT\n2 DATE 17 FEB 2024\n2 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 FAMC @F_LAA_H2145R_LEOPOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_FRAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszek /Szewczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1901\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_4755688@",
+        "1 SOUR @S_LAA_H2145D_4755688@",
+        "1 FAMC @F_LAA_H1945D_JOZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_JAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Szewczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1903\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_4477614@",
+        "1 SOUR @S_LAA_H2145D_4477614@",
+        "1 FAMC @F_LAA_H1945D_JOZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_MARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Szewczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1906\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_4961510@",
+        "1 SOUR @S_LAA_H2145D_4961510@",
+        "1 FAMC @F_LAA_H1945D_JOZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_PEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pelagia /Szewczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1908\n2 PLAC Dobieszczyzna, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_8458696@",
+        "1 SOUR @S_LAA_H2145D_8458696@",
+        "1 FAMC @F_LAA_H1945D_JOZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_JOH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Szewczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1872\n2 SOUR @S_LAA_H2145D_3801958@",
+        "1 SOUR @S_LAA_H2145D_3801958@",
+        "1 FAMC @F_LAA_H2045D_SZEP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145D_FRAD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszka /Kostrzewski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1919\n2 SOUR @S_LAA_H2145D_5182616@",
+        "1 SOUR @S_LAA_H2145D_5182616@",
+        "1 FAMC @F_LAA_H2045D_VIK@",
+        "1 DEAT\n2 DATE 1919\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2145D_5182616@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692550",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emilien /Houle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JUN 1881\n2 PLAC Notre-Dame, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692550@",
+        "1 DEAT\n2 DATE 14 JAN 1953\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550@",
+        "1 FAMC @F_LAA_H1745H_646861@",
+        "1 FAMS @F_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550_CIVIL@",
+        "1 FAMS @F_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692551",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Delia /Brazeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1886\n2 SOUR @S_LAA_H2145H_692550@",
+        "1 DEAT\n2 DATE 14 MAR 1907\n2 PLAC Ste-Agathe-des-Monts, Québec, Canada\n2 SOUR @S_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550@",
+        "1 FAMS @F_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_1106705",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juliette /Latour/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JUN 1890\n2 PLAC St-Jacques, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705@",
+        "1 FAMS @F_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692562",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Edouard /Houle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 MAY 1890\n2 PLAC St-Jean-Baptiste, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692562@",
+        "1 DEAT\n2 DATE 7 DEC 1918\n2 PLAC Ste-Agathe-des-Monts, Québec, Canada\n2 SOUR @S_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562@",
+        "1 FAMC @F_LAA_H1745H_646861@",
+        "1 FAMS @F_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692563",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Melina /St-Onge/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 OCT 1893\n2 SOUR @S_LAA_H2145H_692562@",
+        "1 DEAT\n2 DATE 19 MAR 1969\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562@",
+        "1 FAMS @F_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692571",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ernest /Houle/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 APR 1894\n2 PLAC St-Jean-Baptiste, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692571@",
+        "1 DEAT\n2 DATE 28 APR 1966\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571@",
+        "1 FAMC @F_LAA_H1745H_646861@",
+        "1 FAMS @F_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_692572",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose /Bouthillette/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 MAY 1898\n2 PLAC Contrecoeur, Québec, Canada\n2 SOUR @S_LAA_H2145H_692571@",
+        "1 DEAT\n2 DATE 5 FEB 1972\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571@",
+        "1 FAMS @F_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_141075",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zephirin /Arpin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAY 1853\n2 PLAC St-Joseph de Lanoraie, Berthier, Québec, Canada\n2 SOUR @S_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075@",
+        "1 FAMC @F_LAA_H1645H_141058@",
+        "1 FAMS @F_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_141076",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexina /Rheaume/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1855\n2 SOUR @S_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075@",
+        "1 FAMS @F_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_1904922",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Arthur /Arpin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1891\n2 SOUR @S_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922@",
+        "1 FAMC @F_LAA_H2145H_141075@",
+        "1 FAMS @F_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_1904923",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eleonore /Blouin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1891\n2 SOUR @S_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922@",
+        "1 FAMS @F_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_1904921",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yvette /Arpin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1924\n2 SOUR @S_LAA_H2145H_1904920@",
+        "1 DEAT\n2 DATE 4 MAY 2020\n2 PLAC Laval, Québec, Canada\n2 SOUR @S_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_1904920@",
+        "1 FAMC @F_LAA_H2145H_1904922@",
+        "1 FAMS @F_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_YVETTE_OBIT@",
+        "1 SOUR @S_LAA_H2145H_YVETTE_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_1904920",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaston /Boivin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1923\n2 SOUR @S_LAA_H2145H_1904920@",
+        "1 DEAT\n2 DATE BEF 4 MAY 2020\n2 SOUR @S_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_1904920@",
+        "1 FAMS @F_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_YVETTE_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_141066",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Gonzague /Arpin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1845\n2 SOUR @S_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066@",
+        "1 FAMC @F_LAA_H1645H_141058@",
+        "1 FAMS @F_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_141067",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Emond/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAR 1851\n2 SOUR @S_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066@",
+        "1 FAMS @F_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_885179",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Norbert /Arpin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 FEB 1875\n2 SOUR @S_LAA_H2145H_885179@",
+        "1 DEAT\n2 DATE 26 MAY 1917\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179@",
+        "1 FAMC @F_LAA_H2145H_141066@",
+        "1 FAMS @F_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_885180",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosa /Lafrance/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAR 1880\n2 SOUR @S_LAA_H2145H_885179@",
+        "1 DEAT\n2 DATE 28 NOV 1953\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179@",
+        "1 FAMS @F_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_885181",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Arpin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 DEC 1905\n2 SOUR @S_LAA_H2145H_885181@",
+        "1 DEAT\n2 DATE 1 OCT 1994\n2 PLAC Sillery, Québec, Canada\n2 SOUR @S_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181@",
+        "1 FAMC @F_LAA_H2145H_885179@",
+        "1 FAMS @F_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_885182",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florence /Berube/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 NOV 1906\n2 SOUR @S_LAA_H2145H_885181@",
+        "1 DEAT\n2 DATE 1 SEP 1988\n2 PLAC Saint-Charles-Borromée, Québec, Canada\n2 SOUR @S_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181@",
+        "1 FAMS @F_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181_CIVIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_PAULINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pauline /Arpin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1936\n2 PLAC Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_PAULINE@",
+        "1 DEAT\n2 DATE 27 JUN 2020\n2 PLAC Drummondville, Québec, Canada\n2 SOUR @S_LAA_H2145H_PAULINE@",
+        "1 SOUR @S_LAA_H2145H_PAULINE@",
+        "1 FAMC @F_LAA_H2145H_885181@"
+      ]
+    },
+    {
+      "id": "I_LAA_H2145H_2091022",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Melina /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1866\n2 SOUR @S_LAA_H2145H_2091022@",
+        "1 DEAT\n2 DATE 20 AUG 1893\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_H2145H_2091022@",
+        "1 SOUR @S_LAA_H2145H_2091022@",
+        "1 FAMS @F_LAA_H2145H_2091022@"
       ]
     },
     {
@@ -88716,7 +89290,11 @@
         "1 CHIL @I_LAA_H1745H_141070@",
         "1 CHIL @I_LAA_H1745H_141072@",
         "1 CHIL @I_LAA_H1745H_141077@",
-        "1 CHIL @I_LAA_H1745H_141079@"
+        "1 CHIL @I_LAA_H1745H_141079@",
+        "1 CHIL @I_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075@",
+        "1 CHIL @I_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066@"
       ]
     },
     {
@@ -89420,7 +89998,13 @@
         "1 HUSB @I_LAA_H1745H_646861@",
         "1 WIFE @I_LAA_H1745H_646860@",
         "1 MARR\n2 DATE 19 JUL 1880\n2 PLAC Montréal, Basilique Notre-Dame, Île-de-Montréal, Québec Canada\n2 SOUR @S_LAA_H1745H_646861@",
-        "1 SOUR @S_LAA_H1745H_646861@"
+        "1 SOUR @S_LAA_H1745H_646861@",
+        "1 CHIL @I_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550@",
+        "1 CHIL @I_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562@",
+        "1 CHIL @I_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571@"
       ]
     },
     {
@@ -89509,7 +90093,9 @@
         "1 MARR\n2 DATE 4 SEP 1860\n2 PLAC Chertsey, Québec, Canada\n2 SOUR @S_LAA_H1845R_982159@",
         "1 SOUR @S_LAA_H1845R_982159@",
         "1 CHIL @I_LAA_H2045R_EULALIE@",
-        "1 CHIL @I_LAA_H2045R_MELINA@"
+        "1 CHIL @I_LAA_H2045R_MELINA@",
+        "1 CHIL @I_LAA_H2145R_FIRMIN@",
+        "1 CHIL @I_LAA_H2145R_DELVINA@"
       ]
     },
     {
@@ -90208,7 +90794,11 @@
         "1 HUSB @I_LAA_H1945D_SZE@",
         "1 WIFE @I_LAA_H1945D_JOZ@",
         "1 MARR\n2 DATE 1901\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4302252@",
-        "1 SOUR @S_LAA_H1945D_4302252@"
+        "1 SOUR @S_LAA_H1945D_4302252@",
+        "1 CHIL @I_LAA_H2145D_FRAN@",
+        "1 CHIL @I_LAA_H2145D_JAN@",
+        "1 CHIL @I_LAA_H2145D_MARI@",
+        "1 CHIL @I_LAA_H2145D_PEL@"
       ]
     },
     {
@@ -90447,7 +91037,9 @@
         "1 HUSB @I_LAA_H2045R_MELINAS@",
         "1 WIFE @I_LAA_H2045R_MELINA@",
         "1 MARR\n2 DATE 14 JAN 1891\n2 PLAC Saint-Jacques-de-l’Achigan, Québec, Canada\n2 SOUR @S_LAA_H2045R_975941@",
-        "1 SOUR @S_LAA_H2045R_975941@"
+        "1 SOUR @S_LAA_H2045R_975941@",
+        "1 CHIL @I_LAA_H2145R_LEOPOLD@",
+        "1 CHIL @I_LAA_H2145R_ROMEO@"
       ]
     },
     {
@@ -90557,7 +91149,8 @@
         "1 HUSB @I_LAA_H2045D_KOST@",
         "1 WIFE @I_LAA_H1945D_VIK@",
         "1 MARR\n2 DATE 1917\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H2045D_5106875@",
-        "1 SOUR @S_LAA_H2045D_5106875@"
+        "1 SOUR @S_LAA_H2045D_5106875@",
+        "1 CHIL @I_LAA_H2145D_FRAD@"
       ]
     },
     {
@@ -90617,7 +91210,213 @@
         "1 HUSB @I_LAA_H2045D_SZEPH@",
         "1 WIFE @I_LAA_H2045D_SZEPW@",
         "1 SOUR @S_LAA_H2045D_4302252@",
-        "1 CHIL @I_LAA_H1945D_SZE@"
+        "1 CHIL @I_LAA_H1945D_SZE@",
+        "1 CHIL @I_LAA_H2145D_JOH@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145R_FIRMIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145R_FIRMIN@",
+        "1 WIFE @I_LAA_H2145R_LILLY@",
+        "1 MARR\n2 DATE 19 JUL 1901\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 CHIL @I_LAA_H2145R_IRMA@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145R_IRMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145R_LOUIS@",
+        "1 WIFE @I_LAA_H2145R_IRMA@",
+        "1 MARR\n2 DATE 26 NOV 1919\n2 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 CHIL @I_LAA_H2145R_ROLLAND@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145R_ROLLAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145R_ROLLAND@",
+        "1 WIFE @I_LAA_H2145R_FLORENCE@",
+        "1 MARR\n2 DATE 1941\n2 PLAC St. Paul, Alberta, Canada\n2 SOUR @S_LAA_H2145R_MARR1852G@",
+        "1 SOUR @S_LAA_H2145R_MARR1852G@",
+        "1 SOUR @S_LAA_H2145R_MARR1852B@",
+        "1 SOUR @S_LAA_H2145R_GIRARD@",
+        "1 SOUR @S_LAA_H2145R_FLORENCE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145R_LEOPOLD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145R_LEOPOLD@",
+        "1 WIFE @I_LAA_H2145R_ROSIE@",
+        "1 SOUR @S_LAA_H2145R_MARGARET@",
+        "1 CHIL @I_LAA_H2145R_MARGARET@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_692550",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_692550@",
+        "1 WIFE @I_LAA_H2145H_692551@",
+        "1 MARR\n2 DATE 19 SEP 1904\n2 PLAC Ste-Agathe-des-Monts, Terrebonne, Québec, Canada\n2 SOUR @S_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550@",
+        "1 SOUR @S_LAA_H2145H_692550_CIVIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_1106705",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_692550@",
+        "1 WIFE @I_LAA_H2145H_1106705@",
+        "1 MARR\n2 DATE 30 SEP 1913\n2 PLAC St-Jean-Baptiste, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705@",
+        "1 SOUR @S_LAA_H2145H_1106705_CIVIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_692562",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_692562@",
+        "1 WIFE @I_LAA_H2145H_692563@",
+        "1 MARR\n2 DATE 29 MAY 1917\n2 PLAC St-Denis, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562@",
+        "1 SOUR @S_LAA_H2145H_692562_CIVIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_692571",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_692571@",
+        "1 WIFE @I_LAA_H2145H_692572@",
+        "1 MARR\n2 DATE 16 AUG 1924\n2 PLAC St-Jean-Baptiste, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571@",
+        "1 SOUR @S_LAA_H2145H_692571_CIVIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_141075",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_141075@",
+        "1 WIFE @I_LAA_H2145H_141076@",
+        "1 MARR\n2 DATE 14 JUL 1879\n2 PLAC Notre-Dame, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075@",
+        "1 SOUR @S_LAA_H2145H_141075_CIVIL@",
+        "1 CHIL @I_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_1904922",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_1904922@",
+        "1 WIFE @I_LAA_H2145H_1904923@",
+        "1 MARR\n2 DATE 15 AUG 1916\n2 PLAC Immaculée-Conception, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922@",
+        "1 SOUR @S_LAA_H2145H_1904922_CIVIL@",
+        "1 CHIL @I_LAA_H2145H_1904921@",
+        "1 SOUR @S_LAA_H2145H_1904920@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_1904920",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_1904920@",
+        "1 WIFE @I_LAA_H2145H_1904921@",
+        "1 MARR\n2 DATE 5 OCT 1946\n2 PLAC St-Denis, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_1904920@",
+        "1 SOUR @S_LAA_H2145H_YVETTE_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_141066",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_141066@",
+        "1 WIFE @I_LAA_H2145H_141067@",
+        "1 MARR\n2 DATE 24 JAN 1871\n2 PLAC Notre-Dame, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066@",
+        "1 SOUR @S_LAA_H2145H_141066_CIVIL@",
+        "1 CHIL @I_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_885179",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_885179@",
+        "1 WIFE @I_LAA_H2145H_885180@",
+        "1 MARR\n2 DATE 7 JAN 1902\n2 PLAC Saint-Pierre Apôtre, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179@",
+        "1 SOUR @S_LAA_H2145H_885179_CIVIL@",
+        "1 CHIL @I_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_885181",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H2145H_885181@",
+        "1 WIFE @I_LAA_H2145H_885182@",
+        "1 MARR\n2 DATE 24 JUN 1930\n2 PLAC N-Dame-du-Très-Saint-Sacrement, Montréal, Québec, Canada\n2 SOUR @S_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181@",
+        "1 SOUR @S_LAA_H2145H_885181_CIVIL@",
+        "1 CHIL @I_LAA_H2145H_PAULINE@",
+        "1 SOUR @S_LAA_H2145H_PAULINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H2145H_2091022",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1745H_2091019@",
+        "1 WIFE @I_LAA_H2145H_2091022@",
+        "1 MARR\n2 DATE 1 OCT 1884\n2 PLAC St-Paul de Joliette, Québec, Canada\n2 SOUR @S_LAA_H2145H_2091022@",
+        "1 SOUR @S_LAA_H2145H_2091022@"
       ]
     },
     {
@@ -114240,6 +115039,16 @@
       ]
     },
     {
+      "id": "S_LAA_H2145H_2091022",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2091022 and 2091019, St-Paul de Joliette parish repertory 1786–1986; original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2091022"
+      ]
+    },
+    {
       "id": "S_LAA_H1745H_2102708",
       "kind": "SOUR",
       "before": null,
@@ -114577,6 +115386,46 @@
       "add": [
         "1 TITL NosOrigines 975941; St-Jacques marriage 14 Jan 1891 cross-checked vital index; Morinville death dates; cited original images uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=975941"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_GIRARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Provincial Archives of Alberta, Documenter l’Alberta francophone, Irma Girard fonds, p. 61 (PR1073 accession PR1981.0249)",
+        "1 WWW https://www.provincialarchives.alberta.ca/sites/default/files/2018-05/documenting-francophone-alberta.pdf#page=77"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_CHERTSEY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marcel Fournier, Histoire de Chertsey des origines à l’an 2000, printed p.123, Delphin Morin",
+        "1 WWW https://chertsey.ca/storage/app/media/municipalite/a_propos/histoire_de_chertsey/livre_histoire_de_chertsey1.pdf#page=125"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_MILL98",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL North-West Territories Registrar of Joint Stock Companies, Annual Report 1901, printed p.40: 28 July 1898 Morinville mill company",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/9/95/Report_of_the_Territorial_Secretary_of_the_Northwest_Territories_including_the_Report_of_the_Registrar_of_Joint_Stock_Companies_%28IA_ableg_33398004097977%29.pdf#page=46"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_MILL99",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL North-West Territories Registrar of Joint Stock Companies, Annual Report 1901, printed p.47: 11 September 1899 Morinville flour mill/elevator company",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/9/95/Report_of_the_Territorial_Secretary_of_the_Northwest_Territories_including_the_Report_of_the_Registrar_of_Joint_Stock_Companies_%28IA_ableg_33398004097977%29.pdf#page=53"
       ]
     },
     {
@@ -115430,6 +116279,16 @@
       ]
     },
     {
+      "id": "S_LAA_H2145D_8075374",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 8075374, State Archive in Kalisz, 773/3/227, scan 43: Żerków 1921 civil death; Wiktoria Gościarzek age 40, spouse Aleksander Kostrzewski, father Walenty Gościarzek, mother recorded Katarzyna Lis (earlier marriage gives Sip); original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594441#scan43"
+      ]
+    },
+    {
       "id": "S_LAA_H1945D_922727",
       "kind": "SOUR",
       "before": null,
@@ -115577,6 +116436,16 @@
       "add": [
         "1 TITL BaSIA 1360159, State Archive in Kalisz, 773/3/63, scan 197: Żerków 1893 death Agnes Smułczynska age 8, parents Martin Smułczynski and Marianna Gościaszek; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962591#scan197"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_1568486",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1568486, State Archive in Kalisz, 774/1/10, scan 16: Żółków 1877 civil birth; Stanislaus child of Andrzej Szewczyk and Marianna Waszak; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962608#scan16"
       ]
     },
     {
@@ -115750,6 +116619,26 @@
       ]
     },
     {
+      "id": "S_LAA_H2145R_FROMENT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Alcide Froment LVLN-GTC, cited 1901 and 1926 census and BC death registration for Joseph Angelbeat Leopold Froment; originals not inspected",
+        "1 WWW https://ancestors.familysearch.org/en/LVLN-GTC/alcide-froment-1865"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_ALCIDE40",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alberta death index, Morinville 1940 registration 422 J. Alcide Froment",
+        "1 WWW https://www.provincialarchives.alberta.ca/sites/default/files/2018-11/deaths-fo-1936-1950.pdf#page=5"
+      ]
+    },
+    {
       "id": "S_LAA_H2045H_1559011",
       "kind": "SOUR",
       "before": null,
@@ -115847,6 +116736,356 @@
       "add": [
         "1 TITL BaSIA 4808761, 773/3/72, scan 7: Żerków 1896 death Agnes aged thirty minutes, parents Walenty Gościaszek and Katarzyna Sib; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962594#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_5244739",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5244739, State Archive in Kalisz, 773/3/106, scan 10: Żerków 1907 civil death; Marianna Waszak age 72, spouse Andreas Szewczyk, parents Jacenty Waszak and Rosalia; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962553#scan10"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_IRMA76",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edmonton Journal obituary index 1975–1979, p.143, Irma Juliette Girard (Morin), 1976; original death notice not inspected",
+        "1 WWW https://www.albertagenealogy-research.ca/Data/Catalogs/EdmontonJournal1975-1979.pdf#page=143"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_FLORENCE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL St. Albert Gazette obituary, Florence Valerie Lefebvre, 24 April 2014",
+        "1 WWW https://www.legacy.com/ca/obituaries/stalbertgazette/name/florence-lefebvre-obituary?id=41971948"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_MARR1852G",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Provincial Archives Alberta groom index, 1941 registration 1852 St. Paul, Rolland Lefebvre",
+        "1 WWW https://provincialarchives.alberta.ca/sites/default/files/2021-02/grooms-le-1931-1945%28op%29.pdf#page=17"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_MARR1852B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Provincial Archives Alberta bride index, 1941 registration 1852 St. Paul, Florence Pitre",
+        "1 WWW https://www.provincialarchives.alberta.ca/sites/default/files/2026-01/Brides_pi_1919-1950%28op%29.pdf#page=22"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_MARGARET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Burquitlam Funeral Home obituary, Margaret Lilje, 17 February 2024",
+        "1 WWW https://www.burquitlamfuneralhome.ca/obituaries/margaret-lilje"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145R_ROMEO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Morinville Community Cemetery, Romeo Firmin Froment LVLN-P7G, 1905–1989; stone uninspected",
+        "1 WWW https://www.familysearch.org/en/cemeteries/sites/31875/morinville-community-cemetery?page=1&pageSize=50&placeId=5801&relativeId=&relativesOnly=false&selectedSiteTypes=CEMETERY&showMap=false&showOriginal=false&sortOrder=asc"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_4755688",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4755688, State Archive in Kalisz, 773/1/86, scan 211: Żerków 1901 civil birth; Franciszek child of Stanisław Szewczyk and Józefa Smułczyńska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962496#scan211"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_4477614",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4477614, State Archive in Kalisz, 773/1/92, scan 185: Żerków 1903 civil birth; Jan child of Stanisław Szewczyk and Józefa Smułczyńska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962498#scan185"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_4961510",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4961510, State Archive in Kalisz, 773/1/101, scan 100: Żerków 1906 civil birth; Marianna child of Stanisław Szewczyk and Józefa Smułczyńska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962439#scan100"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_8458696",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 8458696, State Archive in Kalisz, 1322/1/11, scan 288: Dobieszczyzna 1908 civil birth; Pelagia child of Stanisław Szewczyk and Józefa Smułczyńska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/12069035#scan288"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_3801958",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3801958, State Archive in Kalisz, 773/2/68, scan 12: Żerków 1895 civil marriage; Johann Szewczyk age 23, parents Andreas Szewczyk and Marianna Waszak; spouse Marianna Tomczak age 23; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962539#scan12"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145D_5182616",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5182616, State Archive in Kalisz, 773/3/210, scan 82: Żerków 1919 civil death; Franciszka age 20 days, parents Aleksy Kostrzewski and Wiktoria Gościaszek; sex/name conflicts with likely related birth index entry Franciszek, not merged; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450319#scan82"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692550",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 692550/692551, Drouin baptism and burial and Québec deaths 1926–1996; marriage entry corroborated by civil index, originals uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=692550"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692550_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/delia_brazeau"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_1106705",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 692550/1106705, Drouin baptism and 1913 Montréal marriage, originals uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1106705"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_1106705_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching 1913 Montréal marriage, original uninspected",
+        "1 WWW https://www.mesaieux.com/genealogy/juliette_latour"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692562",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 692562/692563, Drouin baptism and burial, Québec deaths 1926–1996, civil marriage index corroboration, original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=692562"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692562_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/charles_houle"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692571",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 692571/692572, Drouin baptisms and Québec deaths 1926–1996; civil marriage index corroboration, original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=692571"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_692571_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/ernest_houle"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_141075",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 141075/141076, Lanoraie parish register repertory and civil marriage index; original scans uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=141075"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_141075_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/alexina_rheaume"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_1904922",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1904922/1904923 and 141075/141076; 1916 Montréal civil marriage index corroborates union, originals uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1904922"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_1904922_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/eleonore_blouin"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_1904920",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1904920/1904921 and 1904922/1904923 family and 1946 Montréal marriage entry; corroborated by civil index and newspaper death notice; original marriage image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1904920"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_YVETTE_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Journal de Montréal, Yvette Arpin Boivin obituary 8 May 2020 confirms death 4 May, age 95",
+        "1 WWW https://www.journaldemontreal.com/2020/05/08/5e68acdf40/arpin-boivin-yvette"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_YVETTE_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux, 1946 Montréal civil marriage index, original uninspected",
+        "1 WWW https://www.mesaieux.com/genealogy/yvette_arpin"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_141066",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 141066/141067 and 141057/141058; named 1871 marriage corroborated by civil index, original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=141066"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_141066_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/louis_arpin"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_885179",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 885179/885180 and 141066/141067; marriage corroborated by 1902 civil index, original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=885179"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_885179_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/rose-de-lima_lafrance"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_885181",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 885181/885182 and 885179/885180, marriage corroborated by civil index; original uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=885181"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_885181_CIVIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil record index, matching named couple and marriage year; original image not inspected",
+        "1 WWW https://www.mesaieux.com/genealogy/florence_berube"
+      ]
+    },
+    {
+      "id": "S_LAA_H2145H_PAULINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Express, Pauline Arpin obituary 2020; names parents Jean Arpin and Florence Bérubé, confirms death and two deceased siblings",
+        "1 WWW https://www.journalexpress.ca/avis-de-deces/pauline-arpin/"
       ]
     },
     {

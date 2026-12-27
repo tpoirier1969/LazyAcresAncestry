@@ -5299,7 +5299,8 @@
         "SOUR @S_LAA_BOURG_LANDRY_1671_CENSUS@",
         "SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@",
         "BIRT",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@"
       ]
     },
     {
@@ -20489,25 +20490,82 @@
       "id": "I_LAA_GENTNER_COLLATERAL_5759"
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7785"
+      "id": "I_LAA_GENTNER_COLLATERAL_7785",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_GENTNER_270545_778@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7787"
+      "id": "I_LAA_GENTNER_COLLATERAL_7787",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_GENTNER_270545_778@",
+        "FAMS @F_LAA_GENTNER_270545_HEGER@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7788"
+      "id": "I_LAA_GENTNER_COLLATERAL_7788",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_GENTNER_270545_778@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7789"
+      "id": "I_LAA_GENTNER_COLLATERAL_7789",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_GENTNER_270545_778@",
+        "FAMS @F_LAA_GENTNER_270545_KREMER_1@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7790"
+      "id": "I_LAA_GENTNER_COLLATERAL_7790",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@",
+        "FAMS @F_LAA_GENTNER_270545_KREMER_2@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_GENTNER_COLLATERAL_7791"
     },
     {
-      "id": "I_LAA_GENTNER_COLLATERAL_7792"
+      "id": "I_LAA_GENTNER_COLLATERAL_7792",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_WIESENTAL_GENTNER_261745_779@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_GENTNER_COLLATERAL_7793"
@@ -21914,7 +21972,8 @@
         "SOUR @S_LAA_NOEL_LANGLOIS_FO_24011@",
         "SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@",
         "SOUR @S_LAA_LANGLOIS_PARENT_GFAN239@",
-        "SOUR @S_LAA_NOEL_LANGLOIS_BURIAL_ORIGINAL@"
+        "SOUR @S_LAA_NOEL_LANGLOIS_BURIAL_ORIGINAL@",
+        "SOUR @S_LAA_LANGLOIS_PILOT_CRITIQUE@"
       ],
       "drop": [
         "BIRT"
@@ -21992,7 +22051,8 @@
       ],
       "drop": [
         "BIRT",
-        "DEAT"
+        "DEAT",
+        "FAMS @F1435@"
       ]
     },
     {
@@ -22054,6 +22114,242 @@
     },
     {
       "id": "I_LAA_H0445_JEAN_PELLETIER"
+    },
+    {
+      "id": "I_LAA_H0545_GILLES_GOLDSMITH",
+      "take": [
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_ANTOINETTE_MURI",
+      "take": [
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_FRANCOIS_LANGLOIS",
+      "take": [
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@",
+        "SOUR @S_LAA_FRANCOIS_LANGLOIS_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_MAGDELEINE_COMEAU",
+      "take": [
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@",
+        "SOUR @S_LAA_COMEAU_LANGLOIS_WHITE@"
+      ]
+    },
+    {
+      "id": "I350181027759",
+      "take": [
+        "SOUR @S_LAA_COMEAU_LANGLOIS_1707@"
+      ]
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7794"
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7795"
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7786"
+    },
+    {
+      "id": "I350134541684",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544546",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544553",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "FAMS @F_LAA_H0545_HENAULT@",
+        "SOUR @S_LAA_H0545_GFAN5459@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544550",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "FAMS @F_LAA_H0545_JANOT@",
+        "SOUR @S_LAA_H0545_GFAN6828@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350023786702",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "SOUR @S_LAA_H0545_GFAN6917@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544551",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "FAMS @F_LAA_H0545_BISSONNETTE@",
+        "SOUR @S_LAA_H0545_GFAN7798@",
+        "FAMS @F_LAA_H0545_GAUTHIER@",
+        "SOUR @S_LAA_H0545_GFAN9881@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544549",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "FAMS @F_LAA_H0545_BEAUDRY@",
+        "SOUR @S_LAA_H0545_GFAN6113@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I350134544558",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_H0545_GFAN609@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_JEANNE",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN609@",
+        "FAMS @F_LAA_H0545_LOISELLE@",
+        "SOUR @S_LAA_H0545_GFAN5650@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_JOSEPH",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN609@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_ANTOINE",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN609@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_LOISELLE",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN5650@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_HENAULT",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN5459@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_JANOT",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN6828@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_BISSONNETTE",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN7798@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_GAUTHIER",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN9881@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0545_BEAUDRY",
+      "take": [
+        "SOUR @S_LAA_H0545_GFAN6113@"
+      ]
     }
   ],
   "families": [
@@ -22281,7 +22577,11 @@
     {
       "id": "F2536",
       "drop": [
-        "CHIL @I350134541695@"
+        "CHIL @I350134541695@",
+        "MARR"
+      ],
+      "take": [
+        "MARR"
       ]
     },
     {
@@ -23693,7 +23993,8 @@
       ],
       "take": [
         "MARR",
-        "SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@"
+        "SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@",
+        "CHIL @I_LAA_H0545_MAGDELEINE_COMEAU@"
       ]
     },
     {
@@ -28394,7 +28695,10 @@
       "id": "F_LAA_H1645_PIERRE"
     },
     {
-      "id": "F_LAA_GENTNER_COLLATERAL_5660"
+      "id": "F_LAA_GENTNER_COLLATERAL_5660",
+      "take": [
+        "CHIL @I_LAA_GENTNER_270545_7786@"
+      ]
     },
     {
       "id": "F_LAA_GENTNER_COLLATERAL_5661"
@@ -28945,6 +29249,52 @@
     },
     {
       "id": "F_LAA_H0445_PELLETIER"
+    },
+    {
+      "id": "F2118",
+      "drop": [
+        "CHIL @I350134544557@",
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "CHIL @I_LAA_H0545_JEANNE@",
+        "CHIL @I_LAA_H0545_JOSEPH@",
+        "CHIL @I_LAA_H0545_ANTOINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0545_GILLES_MURI"
+    },
+    {
+      "id": "F_LAA_H0545_FRANCOIS_COMEAU"
+    },
+    {
+      "id": "F_LAA_GENTNER_270545_HEGER"
+    },
+    {
+      "id": "F_LAA_GENTNER_270545_KREMER_1"
+    },
+    {
+      "id": "F_LAA_GENTNER_270545_KREMER_2"
+    },
+    {
+      "id": "F_LAA_H0545_LOISELLE"
+    },
+    {
+      "id": "F_LAA_H0545_HENAULT"
+    },
+    {
+      "id": "F_LAA_H0545_JANOT"
+    },
+    {
+      "id": "F_LAA_H0545_BISSONNETTE"
+    },
+    {
+      "id": "F_LAA_H0545_GAUTHIER"
+    },
+    {
+      "id": "F_LAA_H0545_BEAUDRY"
     }
   ],
   "retire": [
@@ -29279,7 +29629,10 @@
     "I352460269454",
     "F1277",
     "I352251119955",
-    "F1275"
+    "F1275",
+    "I350134544557",
+    "I350134544559",
+    "F1435"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -54243,6 +54596,216 @@
       "id": "I350134544545",
       "sourceId": "S_LAA_H0445_LANGLOIS_ANNE",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Langlois_Anne&pid=2264"
+    },
+    {
+      "id": "I40539171370",
+      "sourceId": "S_LAA_LANGLOIS_PILOT_CRITIQUE",
+      "url": "https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V26-N01-02.pdf#page=47"
+    },
+    {
+      "id": "I_LAA_H0545_GILLES_GOLDSMITH",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I_LAA_H0545_ANTOINETTE_MURI",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I_LAA_H0545_FRANCOIS_LANGLOIS",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I_LAA_H0545_FRANCOIS_LANGLOIS",
+      "sourceId": "S_LAA_FRANCOIS_LANGLOIS_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=langlois&p=francois"
+    },
+    {
+      "id": "I_LAA_H0545_MAGDELEINE_COMEAU",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I_LAA_H0545_MAGDELEINE_COMEAU",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_WHITE",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=comeau&oc=4&p=madeleine"
+    },
+    {
+      "id": "I350181027759",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I350181027761",
+      "sourceId": "S_LAA_COMEAU_LANGLOIS_1707",
+      "url": "https://archives.novascotia.ca/acadian/archives/?ID=1222"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7785",
+      "sourceId": "S_LAA_GENTNER_270545_778",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/778.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7787",
+      "sourceId": "S_LAA_GENTNER_270545_778",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/778.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7788",
+      "sourceId": "S_LAA_GENTNER_270545_778",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/778.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7789",
+      "sourceId": "S_LAA_GENTNER_270545_778",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/778.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7790",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_COLLATERAL_7792",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7794",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7795",
+      "sourceId": "S_LAA_WIESENTAL_GENTNER_261745_779",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/779.html"
+    },
+    {
+      "id": "I_LAA_GENTNER_270545_7786",
+      "sourceId": "S_LAA_GENTNER_270545_778",
+      "url": "https://math.uww.edu/~mcfarlat/pictures/gentner/gentner/778.html"
+    },
+    {
+      "id": "I350134541684",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544546",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544553",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544550",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350023786702",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544551",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544549",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I350134544558",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I_LAA_H0545_JEANNE",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I_LAA_H0545_JOSEPH",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I_LAA_H0545_ANTOINE",
+      "sourceId": "S_LAA_H0545_GFAN609",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=609"
+    },
+    {
+      "id": "I_LAA_H0545_LOISELLE",
+      "sourceId": "S_LAA_H0545_GFAN5650",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5650"
+    },
+    {
+      "id": "I_LAA_H0545_JEANNE",
+      "sourceId": "S_LAA_H0545_GFAN5650",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5650"
+    },
+    {
+      "id": "I_LAA_H0545_HENAULT",
+      "sourceId": "S_LAA_H0545_GFAN5459",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5459"
+    },
+    {
+      "id": "I350134544553",
+      "sourceId": "S_LAA_H0545_GFAN5459",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5459"
+    },
+    {
+      "id": "I_LAA_H0545_JANOT",
+      "sourceId": "S_LAA_H0545_GFAN6828",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=6828"
+    },
+    {
+      "id": "I350134544550",
+      "sourceId": "S_LAA_H0545_GFAN6828",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=6828"
+    },
+    {
+      "id": "I_LAA_H0545_BISSONNETTE",
+      "sourceId": "S_LAA_H0545_GFAN7798",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7798"
+    },
+    {
+      "id": "I350134544551",
+      "sourceId": "S_LAA_H0545_GFAN7798",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7798"
+    },
+    {
+      "id": "I_LAA_H0545_GAUTHIER",
+      "sourceId": "S_LAA_H0545_GFAN9881",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9881"
+    },
+    {
+      "id": "I350134544551",
+      "sourceId": "S_LAA_H0545_GFAN9881",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9881"
+    },
+    {
+      "id": "I_LAA_H0545_BEAUDRY",
+      "sourceId": "S_LAA_H0545_GFAN6113",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=6113"
+    },
+    {
+      "id": "I350134544549",
+      "sourceId": "S_LAA_H0545_GFAN6113",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=6113"
+    },
+    {
+      "id": "I350023786702",
+      "sourceId": "S_LAA_H0545_GFAN6917",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=6917"
     }
   ],
   "historicalAliasEvidence": [

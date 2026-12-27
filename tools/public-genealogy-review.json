@@ -22696,7 +22696,15 @@
       "id": "I_LAA_H0745H_MENARD",
       "take": [
         "SOUR @S_LAA_H0745H_LOUIS@",
-        "FAMS @F_LAA_H0745H_MENARD@"
+        "FAMS @F_LAA_H0745H_MENARD@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_H0845H_GFAN7758@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
       ]
     },
     {
@@ -22883,6 +22891,87 @@
         "BAPM",
         "SOUR @S_LAA_ST_ALBERTUS_TWINS_18970606@"
       ]
+    },
+    {
+      "id": "I_LAA_H0845R_MARIEDET"
+    },
+    {
+      "id": "I_LAA_H0845R_CECILE"
+    },
+    {
+      "id": "I_LAA_H0845R_MADELEINE"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRE"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRESON"
+    },
+    {
+      "id": "I_LAA_H0845R_GIROUARD"
+    },
+    {
+      "id": "I_LAA_H0845R_PATESON"
+    },
+    {
+      "id": "I_LAA_H0845R_JEANPIERRE"
+    },
+    {
+      "id": "I_LAA_H0845R_FRANCOIS"
+    },
+    {
+      "id": "I_LAA_H0845R_MARIEMAIL"
+    },
+    {
+      "id": "I_LAA_H0845R_BOUDROT"
+    },
+    {
+      "id": "I_LAA_H0845R_BREAU"
+    },
+    {
+      "id": "I_LAA_H0845H_FRANCOIS"
+    },
+    {
+      "id": "I_LAA_H0845H_ROY"
+    },
+    {
+      "id": "I_LAA_H0845H_MARGUERITE"
+    },
+    {
+      "id": "I_LAA_H0845H_HETU"
+    },
+    {
+      "id": "I_LAA_H0845H_LOUIS1710"
+    },
+    {
+      "id": "I_LAA_H0845H_LESCARBEAU"
+    },
+    {
+      "id": "I_LAA_H0845H_BARBE_COITOU"
+    },
+    {
+      "id": "I_LAA_H0845H_PIERRE1718"
+    },
+    {
+      "id": "I_LAA_H0845H_CATHERINE_COITOU"
+    },
+    {
+      "id": "I_LAA_H0845H_MADELEINE"
+    },
+    {
+      "id": "I_LAA_H0845H_RENAUD"
+    },
+    {
+      "id": "I_LAA_H0845H_JOSEPHE"
+    },
+    {
+      "id": "I_LAA_H0845H_FONTIGNY"
+    },
+    {
+      "id": "I_LAA_H0845H_ANNE"
+    },
+    {
+      "id": "I_LAA_H0845H_PROVOST"
     }
   ],
   "families": [
@@ -29947,11 +30036,20 @@
     {
       "id": "F_LAA_H0745H_MENARD",
       "take": [
-        "CHIL @I40538615485@"
+        "CHIL @I40538615485@",
+        "CHIL @I_LAA_H0845H_FRANCOIS@",
+        "CHIL @I_LAA_H0845H_MARGUERITE@",
+        "CHIL @I_LAA_H0845H_LOUIS1710@"
       ]
     },
     {
-      "id": "F_LAA_H0745H_BENOIT"
+      "id": "F_LAA_H0745H_BENOIT",
+      "take": [
+        "CHIL @I_LAA_H0845H_PIERRE1718@",
+        "CHIL @I_LAA_H0845H_MADELEINE@",
+        "CHIL @I_LAA_H0845H_JOSEPHE@",
+        "CHIL @I_LAA_H0845H_ANNE@"
+      ]
     },
     {
       "id": "F_LAA_H0745H_GOURNAY"
@@ -29985,6 +30083,42 @@
     },
     {
       "id": "F_LAA_H0745H_JANSON"
+    },
+    {
+      "id": "F_LAA_H0845R_DAGUERRE"
+    },
+    {
+      "id": "F_LAA_H0845R_GIROUARD"
+    },
+    {
+      "id": "F_LAA_H0845R_BOUDROT"
+    },
+    {
+      "id": "F_LAA_H0845R_BREAU"
+    },
+    {
+      "id": "F_LAA_H0845H_FRANCOIS_ROY"
+    },
+    {
+      "id": "F_LAA_H0845H_HETU"
+    },
+    {
+      "id": "F_LAA_H0845H_LOUIS_LESCARBEAU"
+    },
+    {
+      "id": "F_LAA_H0845H_LOUIS_COITOU"
+    },
+    {
+      "id": "F_LAA_H0845H_PIERRE_COITOU"
+    },
+    {
+      "id": "F_LAA_H0845H_RENAUD"
+    },
+    {
+      "id": "F_LAA_H0845H_FONTIGNY"
+    },
+    {
+      "id": "F_LAA_H0845H_PROVOST"
     }
   ],
   "retire": [
@@ -56208,6 +56342,271 @@
       "id": "I352503217667",
       "sourceId": "S_LAA_ST_ALBERTUS_TWINS_18970606",
       "url": "https://www.mipolonia.net/wp-content/uploads/2021/04/St.-Albertus_Baptisms_Use-this_8-Font-1.pdf#page=318"
+    },
+    {
+      "id": "I_LAA_H0845R_MARIEDET",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_MARIEDET",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_CECILE",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_CECILE",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_MADELEINE",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_MADELEINE",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRE",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRE",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRESON",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_DAGUERRESON",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_GIROUARD",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_GIROUARD",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_PATESON",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_PATESON",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_JEANPIERRE",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_JEANPIERRE",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_JEANPIERRE",
+      "sourceId": "S_LAA_H0845R_MAILLET",
+      "url": "https://www.wikitree.com/wiki/Maillet-532"
+    },
+    {
+      "id": "I_LAA_H0845R_FRANCOIS",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_FRANCOIS",
+      "sourceId": "S_LAA_H0845R_CENSUS",
+      "url": "https://www.acadian-home.org/1752laroque.pdf#page=14"
+    },
+    {
+      "id": "I_LAA_H0845R_MARIEMAIL",
+      "sourceId": "S_LAA_H0845R_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf5/1985-1987.pdf#page=45"
+    },
+    {
+      "id": "I_LAA_H0845R_BOUDROT",
+      "sourceId": "S_LAA_H0845R_MAILLET",
+      "url": "https://www.wikitree.com/wiki/Maillet-532"
+    },
+    {
+      "id": "I_LAA_H0845R_BREAU",
+      "sourceId": "S_LAA_H0845R_MAILLET",
+      "url": "https://www.wikitree.com/wiki/Maillet-532"
+    },
+    {
+      "id": "I_LAA_H0845H_FRANCOIS",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_FRANCOIS",
+      "sourceId": "S_LAA_H0845H_FRANCOIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=41743"
+    },
+    {
+      "id": "I_LAA_H0845H_ROY",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_ROY",
+      "sourceId": "S_LAA_H0845H_FRANCOIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=41743"
+    },
+    {
+      "id": "I_LAA_H0845H_MARGUERITE",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_MARGUERITE",
+      "sourceId": "S_LAA_H0845H_MARGUERITE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=85712"
+    },
+    {
+      "id": "I_LAA_H0845H_HETU",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_HETU",
+      "sourceId": "S_LAA_H0845H_MARGUERITE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=85712"
+    },
+    {
+      "id": "I_LAA_H0845H_LOUIS1710",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_LOUIS1710",
+      "sourceId": "S_LAA_H0845H_LOUIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=648393"
+    },
+    {
+      "id": "I_LAA_H0845H_LESCARBEAU",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_LESCARBEAU",
+      "sourceId": "S_LAA_H0845H_LESCARBEAU",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=648394&pid=648393"
+    },
+    {
+      "id": "I_LAA_H0845H_BARBE_COITOU",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
+    },
+    {
+      "id": "I_LAA_H0845H_BARBE_COITOU",
+      "sourceId": "S_LAA_H0845H_LOUIS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=648393"
+    },
+    {
+      "id": "I_LAA_H0845H_PIERRE1718",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_PIERRE1718",
+      "sourceId": "S_LAA_H0845H_PIERRE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=84942"
+    },
+    {
+      "id": "I_LAA_H0845H_CATHERINE_COITOU",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_CATHERINE_COITOU",
+      "sourceId": "S_LAA_H0845H_PIERRE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=84942"
+    },
+    {
+      "id": "I_LAA_H0845H_MADELEINE",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_MADELEINE",
+      "sourceId": "S_LAA_H0845H_MADELEINE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=472629"
+    },
+    {
+      "id": "I_LAA_H0845H_RENAUD",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_RENAUD",
+      "sourceId": "S_LAA_H0845H_MADELEINE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=472629"
+    },
+    {
+      "id": "I_LAA_H0845H_JOSEPHE",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_JOSEPHE",
+      "sourceId": "S_LAA_H0845H_JOSEPHE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=314072"
+    },
+    {
+      "id": "I_LAA_H0845H_FONTIGNY",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_FONTIGNY",
+      "sourceId": "S_LAA_H0845H_JOSEPHE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=314072"
+    },
+    {
+      "id": "I_LAA_H0845H_ANNE",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_ANNE",
+      "sourceId": "S_LAA_H0845H_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=73790"
+    },
+    {
+      "id": "I_LAA_H0845H_PROVOST",
+      "sourceId": "S_LAA_H0845H_GFAN12821",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=12821"
+    },
+    {
+      "id": "I_LAA_H0845H_PROVOST",
+      "sourceId": "S_LAA_H0845H_ANNE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=73790"
+    },
+    {
+      "id": "I_LAA_H0745H_MENARD",
+      "sourceId": "S_LAA_H0845H_GFAN7758",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=7758"
     }
   ],
   "historicalAliasEvidence": [

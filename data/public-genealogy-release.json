@@ -39326,7 +39326,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1827\n2 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
         "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
-        "1 FAMS @F_LAA_SZOSTEK_0845_NOWAK@"
+        "1 FAMS @F_LAA_SZOSTEK_0845_NOWAK@",
+        "1 DEAT\n2 DATE 1890\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_1327057@",
+        "1 SOUR @S_LAA_H1945D_1327057@",
+        "1 FAMC @F_LAA_H1945D_NOWAKP@"
       ]
     },
     {
@@ -39366,7 +39369,8 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_SZOSTEK_0845_NOWAK@",
-        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@"
+        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
+        "1 SOUR @S_LAA_H1945D_5182498@"
       ]
     },
     {
@@ -64253,7 +64257,10 @@
         "1 SOUR @S_LAA_H1845R_1466121@",
         "1 FAMS @F_LAA_H1845R_FTR@",
         "1 FAMC @F_LAA_H1845R_ADEL@",
-        "1 SOUR @S_LAA_H1845R_1466099@"
+        "1 SOUR @S_LAA_H1845R_1466099@",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 DEAT\n2 DATE BEF 1924\n2 PLAC Boston, Massachusetts, USA\n2 SOUR @S_LAA_H1945R_BIO@",
+        "1 NAME Philemon /Truesdale/"
       ]
     },
     {
@@ -64266,7 +64273,10 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 10 MAY 1841\n2 SOUR @S_LAA_H1845R_1466121@",
         "1 SOUR @S_LAA_H1845R_1466121@",
-        "1 FAMS @F_LAA_H1845R_FTR@"
+        "1 FAMS @F_LAA_H1845R_FTR@",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 DEAT\n2 DATE BEF 1924\n2 PLAC Boston, Massachusetts, USA\n2 SOUR @S_LAA_H1945R_BIO@",
+        "1 NAME Elizabeth Burns /Keough/"
       ]
     },
     {
@@ -65121,6 +65131,824 @@
         "1 BIRT\n2 DATE 1881\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1845D_4125934@",
         "1 FAMC @F_LAA_SZOSTEK_0845_BANDYK@",
         "1 SOUR @S_LAA_H1845D_4125934@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_DOC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philemon Edwards /Truesdale/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 AUG 1874\n2 PLAC Canada",
+        "1 DEAT\n2 DATE 12 JUN 1945\n2 PLAC Fall River, Massachusetts, USA",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_DEATH@",
+        "1 FAMC @F_LAA_H1845R_FTR@",
+        "1 FAMS @F_LAA_H1945R_DOCTOR@",
+        "1 SOUR @S_LAA_H1945R_JR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_MINNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Minna /Dickenson/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 2002",
+        "1 NAME Minna /Dickinson/",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 SOUR @S_LAA_H1945R_MINNA@",
+        "1 FAMS @F_LAA_H1945R_DOCTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_ELIZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Truesdale/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1924",
+        "1 DEAT\n2 DATE BEF 1974",
+        "1 NAME Elizabeth /Philippi/",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 SOUR @S_LAA_H1945R_ELIZ@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_ELINOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elinor /Truesdale/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1914",
+        "1 DEAT\n2 DATE 18 NOV 2009\n2 PLAC Tiverton, Rhode Island, USA",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_ELINOR@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@",
+        "1 FAMS @F_LAA_H1945R_MARVELL@",
+        "1 SOUR @S_LAA_H1945R_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_ROBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /Truesdale/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1924",
+        "1 DEAT\n2 DATE BEF 3 MAY 2008",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_MARY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary /Truesdale/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1924",
+        "1 DEAT\n2 DATE BEF 14 DEC 2004",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 SOUR @S_LAA_H1945R_MARY@",
+        "1 SOUR @S_LAA_H1945R_CARNEYOB@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@",
+        "1 FAMS @F_LAA_H1945R_CARNEY@",
+        "1 SOUR @S_LAA_H1945R_CARNEY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_PETE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philemon E. /Truesdale/ Jr.",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1922\n2 PLAC Fall River, Massachusetts, USA",
+        "1 DEAT\n2 DATE 3 MAY 2008\n2 PLAC New Bedford, Massachusetts, USA",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_JOHN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John /Truesdale/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 3 MAY 2008",
+        "1 SOUR @S_LAA_H1945R_JR@",
+        "1 FAMC @F_LAA_H1945R_DOCTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Brayton /Marvell/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1983",
+        "1 SOUR @S_LAA_H1945R_ELINOR@",
+        "1 SOUR @S_LAA_H1945R_THOMAS@",
+        "1 FAMS @F_LAA_H1945R_MARVELL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_CARNEY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilfred Ignatius /Carney/ Sr.",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 22 NOV 2026",
+        "1 SOUR @S_LAA_H1945R_CARNEY@",
+        "1 SOUR @S_LAA_H1945R_CARNEYOB@",
+        "1 FAMS @F_LAA_H1945R_CARNEY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945R_CARNEYJR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilfred Ignatius /Carney/ Jr.",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1943\n2 PLAC Fall River, Massachusetts, USA",
+        "1 DEAT\n2 DATE 22 NOV 2026\n2 PLAC Providence, Rhode Island, USA",
+        "1 SOUR @S_LAA_H1945R_CARNEY@",
+        "1 SOUR @S_LAA_H1945R_CARNEYOB@",
+        "1 FAMC @F_LAA_H1945R_CARNEY@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1947188",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Bertrand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1887\n2 PLAC Sainte-Julienne, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947188@",
+        "1 DEAT\n2 DATE 21 NOV 1971\n2 PLAC Saint-Laurent, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947188@",
+        "1 FAMC @F_LAA_H1845H_1600565@",
+        "1 FAMS @F_LAA_H1945H_1947188@",
+        "1 SOUR @S_LAA_H1945H_1947188@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1947189",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Onesime /Lapierre/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1885\n2 SOUR @S_LAA_H1945H_1947188@",
+        "1 FAMS @F_LAA_H1945H_1947188@",
+        "1 SOUR @S_LAA_H1945H_1947188@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1947162",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edouard /Bertrand/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUL 1889\n2 PLAC Sainte-Julienne, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947162@",
+        "1 DEAT\n2 DATE 22 DEC 1966\n2 PLAC Sainte-Julienne, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947162@",
+        "1 FAMC @F_LAA_H1845H_1600565@",
+        "1 FAMS @F_LAA_H1945H_1947162@",
+        "1 SOUR @S_LAA_H1945H_1947162@",
+        "1 FAMS @F_LAA_H1945H_1947163@",
+        "1 SOUR @S_LAA_H1945H_1947163@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1947172",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julienne-Clemence-Louisa /Perreault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 DEC 1886\n2 PLAC Sainte-Julienne, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947162@",
+        "1 DEAT\n2 DATE 16 JUN 1975\n2 PLAC Saint-Lin, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947162@",
+        "1 FAMS @F_LAA_H1945H_1947162@",
+        "1 SOUR @S_LAA_H1945H_1947162@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1947163",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aloysia-Alouisia /Mireault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1890\n2 PLAC Saint-Alexis, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947163@",
+        "1 DEAT\n2 DATE 13 JAN 1915\n2 PLAC Sainte-Julienne, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947163@",
+        "1 FAMS @F_LAA_H1945H_1947163@",
+        "1 SOUR @S_LAA_H1945H_1947163@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_359565",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georges /Latendresse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JAN 1891\n2 PLAC L'Assomption, Québec, Canada\n2 SOUR @S_LAA_H1945H_359565@",
+        "1 DEAT\n2 DATE 8 JUN 1967\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_359565@",
+        "1 FAMC @F_LAA_H1845H_2026305@",
+        "1 FAMS @F_LAA_H1945H_359565@",
+        "1 SOUR @S_LAA_H1945H_359565@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_359563",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma-Amanda /Boucher/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAR 1886\n2 PLAC Ste-Mélanie, Québec, Canada\n2 SOUR @S_LAA_H1945H_359565@",
+        "1 DEAT\n2 DATE 8 JUL 1978\n2 PLAC Rawdon, Québec, Canada\n2 SOUR @S_LAA_H1945H_359565@",
+        "1 FAMS @F_LAA_H1945H_359565@",
+        "1 SOUR @S_LAA_H1945H_359565@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1950669",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alma /Lapalme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1886\n2 SOUR @S_LAA_H1945H_1950669@",
+        "1 FAMC @F_LAA_H1845H_1951362@",
+        "1 FAMS @F_LAA_H1945H_1950669@",
+        "1 SOUR @S_LAA_H1945H_1950669@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1950668",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugene /Roch/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAY 1885\n2 PLAC St-Esprit de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950669@",
+        "1 DEAT\n2 DATE 29 JAN 1946\n2 PLAC St-Esprit de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950669@",
+        "1 FAMS @F_LAA_H1945H_1950669@",
+        "1 SOUR @S_LAA_H1945H_1950669@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1950658",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fernande /Roch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 JUL 1909\n2 PLAC St-Esprit de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950658@",
+        "1 DEAT\n2 DATE 9 JUN 1981\n2 PLAC St-Alexis de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950658@",
+        "1 FAMC @F_LAA_H1945H_1950669@",
+        "1 FAMS @F_LAA_H1945H_1950658@",
+        "1 SOUR @S_LAA_H1945H_1950658@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1950657",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaston /Laurin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JUN 1912\n2 PLAC St-Esprit de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950658@",
+        "1 DEAT\n2 DATE 1988\n2 PLAC St-Alexis de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950658@",
+        "1 FAMS @F_LAA_H1945H_1950658@",
+        "1 SOUR @S_LAA_H1945H_1950658@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_2083495",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clotilde /Trudel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1893\n2 SOUR @S_LAA_H1945H_2083495@",
+        "1 FAMC @F_LAA_H1845H_2083508@",
+        "1 FAMS @F_LAA_H1945H_2083495@",
+        "1 SOUR @S_LAA_H1945H_2083495@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_2083494",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Romeo /Montagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1890\n2 SOUR @S_LAA_H1945H_2083495@",
+        "1 FAMS @F_LAA_H1945H_2083495@",
+        "1 SOUR @S_LAA_H1945H_2083495@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_538601",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dolores /Pelletier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 DEC 1907\n2 PLAC Sainte-Mélanie, Québec, Canada\n2 SOUR @S_LAA_H1945H_538601@",
+        "1 DEAT\n2 DATE 19 FEB 1993\n2 PLAC Saint-Charles-Borromée, Québec, Canada\n2 SOUR @S_LAA_H1945H_538601@",
+        "1 FAMC @F_LAA_H1845H_538737@",
+        "1 FAMS @F_LAA_H1945H_538601@",
+        "1 SOUR @S_LAA_H1945H_538601@",
+        "1 SOUR @S_LAA_H1945H_538601_ALT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_538600",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalbert /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JUN 1907\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_538601@",
+        "1 DEAT\n2 DATE 8 APR 1980\n2 SOUR @S_LAA_H1945H_538601@",
+        "1 FAMS @F_LAA_H1945H_538601@",
+        "1 SOUR @S_LAA_H1945H_538601@",
+        "1 SOUR @S_LAA_H1945H_538601_ALT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1652455",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Blanche-Annette /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 MAR 1906\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_1652455@",
+        "1 DEAT\n2 DATE 2 MAR 1980\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_1652455@",
+        "1 FAMC @F_LAA_H1845H_2342537@",
+        "1 FAMS @F_LAA_H1945H_1652455@",
+        "1 SOUR @S_LAA_H1945H_1652455@",
+        "1 SOUR @S_LAA_H1945H_1652455_ALT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945H_1652454",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albert-Hector /Brule/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 MAY 1904\n2 PLAC St-Paul, Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_1652455@",
+        "1 DEAT\n2 DATE 3 MAY 1998\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H1945H_1652455@",
+        "1 FAMS @F_LAA_H1945H_1652455@",
+        "1 SOUR @S_LAA_H1945H_1652455@",
+        "1 SOUR @S_LAA_H1945H_1652455_ALT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_PEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pelagia /Nowak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1868\n2 SOUR @S_LAA_H1945D_3801473@",
+        "1 SOUR @S_LAA_H1945D_3801473@",
+        "1 DEAT\n2 DATE 1874\n2 PLAC Żółków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_3801473@",
+        "1 FAMC @F_LAA_SZOSTEK_0845_NOWAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mikołaj /Nowak/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H1945D_1327057@",
+        "1 FAMS @F_LAA_H1945D_NOWAKP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_BAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbara",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H1945D_1327057@",
+        "1 FAMS @F_LAA_H1945D_NOWAKP@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_ANDR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andrzej /Gościaszek/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 FAMS @F_LAA_H1945D_GOSC@",
+        "1 SOUR @S_LAA_H1945D_5210670@",
+        "1 SOUR @S_LAA_H1945D_937712@",
+        "1 SOUR @S_LAA_H1945D_3208301@",
+        "1 SOUR @S_LAA_H1945D_5216070@",
+        "1 SOUR @S_LAA_H1945D_3207971@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_WAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walenty /Gościaszek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1851\n2 SOUR @S_LAA_H1945D_5210611@",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 FAMC @F_LAA_H1945D_GOSC@",
+        "1 DEAT\n2 DATE 1914\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_5210611@",
+        "1 FAMS @F_LAA_H1945D_WAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_KAT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katarzyna /Sip/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 FAMS @F_LAA_H1945D_WAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_WOJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wojciech /Gościaszek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1854\n2 SOUR @S_LAA_H1945D_5210670@",
+        "1 SOUR @S_LAA_H1945D_5210670@",
+        "1 FAMC @F_LAA_H1945D_GOSC@",
+        "1 DEAT\n2 DATE 1914\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_5210670@",
+        "1 FAMS @F_LAA_H1945D_WOJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_HEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H1945D_5210670@",
+        "1 FAMS @F_LAA_H1945D_WOJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_JAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Gościaszek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1856\n2 SOUR @S_LAA_H1945D_937712@",
+        "1 SOUR @S_LAA_H1945D_937712@",
+        "1 FAMC @F_LAA_H1945D_GOSC@",
+        "1 FAMS @F_LAA_H1945D_JAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_LUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ludwika /Bajerowicz/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1846\n2 SOUR @S_LAA_H1945D_937712@",
+        "1 SOUR @S_LAA_H1945D_937712@",
+        "1 FAMS @F_LAA_H1945D_JAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MAG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /Gościaszek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1862\n2 SOUR @S_LAA_H1945D_3208301@",
+        "1 SOUR @S_LAA_H1945D_3208301@",
+        "1 FAMC @F_LAA_H1945D_GOSC@",
+        "1 FAMS @F_LAA_H1945D_MAG@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_ANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Smułczyński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1858\n2 SOUR @S_LAA_H1945D_3208301@",
+        "1 SOUR @S_LAA_H1945D_3208301@",
+        "1 FAMS @F_LAA_H1945D_MAG@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Gościaszek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1858\n2 SOUR @S_LAA_H1945D_5216070@",
+        "1 SOUR @S_LAA_H1945D_5216070@",
+        "1 FAMC @F_LAA_H1945D_GOSC@",
+        "1 DEAT\n2 DATE 1912\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_5216070@",
+        "1 FAMS @F_LAA_H1945D_MAR@",
+        "1 SOUR @S_LAA_H1945D_3207971@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MART",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marcin /Smułczyński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1849\n2 SOUR @S_LAA_H1945D_3207971@",
+        "1 SOUR @S_LAA_H1945D_3207971@",
+        "1 FAMS @F_LAA_H1945D_MAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_ROS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rozalia /Gościaszek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1879\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125862@",
+        "1 SOUR @S_LAA_H1945D_4125862@",
+        "1 FAMC @F_LAA_H1945D_WAL@",
+        "1 FAMS @F_LAA_H1945D_GRZ@",
+        "1 SOUR @S_LAA_H1945D_4302064@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_VIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wiktoria /Gościaszek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1880\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125923@",
+        "1 SOUR @S_LAA_H1945D_4125923@",
+        "1 FAMC @F_LAA_H1945D_WAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_TOM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tomasz /Gościaszek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1884\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_922727@",
+        "1 SOUR @S_LAA_H1945D_922727@",
+        "1 FAMC @F_LAA_H1945D_WAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Gościaszek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1886\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_940572@",
+        "1 SOUR @S_LAA_H1945D_940572@",
+        "1 FAMC @F_LAA_H1945D_WAL@",
+        "1 FAMS @F_LAA_H1945D_KUF@",
+        "1 SOUR @S_LAA_H1945D_5283685@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_FRA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszek /Gościaszek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1896\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4452659@",
+        "1 SOUR @S_LAA_H1945D_4452659@",
+        "1 FAMC @F_LAA_H1945D_WAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_GRZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michał /Grzegorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1874\n2 SOUR @S_LAA_H1945D_4302064@",
+        "1 SOUR @S_LAA_H1945D_4302064@",
+        "1 FAMS @F_LAA_H1945D_GRZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_KUF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ludwik /Kufliński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1888\n2 SOUR @S_LAA_H1945D_5283685@",
+        "1 SOUR @S_LAA_H1945D_5283685@",
+        "1 FAMS @F_LAA_H1945D_KUF@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_AND2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andrzej /Smułczyński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1884\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_935592@",
+        "1 SOUR @S_LAA_H1945D_935592@",
+        "1 FAMC @F_LAA_H1945D_MAG@",
+        "1 FAMS @F_LAA_H1945D_AND2@",
+        "1 SOUR @S_LAA_H1945D_5268009@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_GMER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnieszka /Gmerek/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H1945D_5268009@",
+        "1 FAMS @F_LAA_H1945D_AND2@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_MAR2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Smułczyński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1878\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125815@",
+        "1 SOUR @S_LAA_H1945D_4125815@",
+        "1 FAMC @F_LAA_H1945D_MAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_JOZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józefa /Smułczyński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1880\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125905@",
+        "1 SOUR @S_LAA_H1945D_4125905@",
+        "1 FAMC @F_LAA_H1945D_MAR@",
+        "1 DEAT\n2 DATE 24 APR 1965\n2 PLAC Ludwinowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125905@",
+        "1 FAMS @F_LAA_H1945D_JOZ@",
+        "1 SOUR @S_LAA_H1945D_4302252@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_WIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wincenty /Smułczyński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1882\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4125968@",
+        "1 SOUR @S_LAA_H1945D_4125968@",
+        "1 FAMC @F_LAA_H1945D_MAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_AGN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnieszka /Smułczyński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1885\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_924074@",
+        "1 SOUR @S_LAA_H1945D_924074@",
+        "1 FAMC @F_LAA_H1945D_MAR@",
+        "1 DEAT\n2 DATE 1893\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_1360159@",
+        "1 SOUR @S_LAA_H1945D_1360159@"
+      ]
+    },
+    {
+      "id": "I_LAA_H1945D_SZE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisław /Szewczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1877\n2 SOUR @S_LAA_H1945D_4302252@",
+        "1 SOUR @S_LAA_H1945D_4302252@",
+        "1 FAMS @F_LAA_H1945D_JOZ@"
+      ]
+    },
+    {
+      "id": "I352464366354",
+      "kind": "INDI",
+      "before": "17844a31c4e5ef0d7ec4a8781e1d9af5304c702e884e686f9659de1a5e4545e4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_H1945D_3207971@",
+        "1 SOUR @S_LAA_H1945D_3208301@",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 SOUR @S_LAA_H1945D_5210670@",
+        "1 SOUR @S_LAA_H1945D_5216070@",
+        "1 SOUR @S_LAA_H1945D_937712@"
       ]
     },
     {
@@ -77741,7 +78569,8 @@
         "1 CHIL @I_LAA_SZOSTEK_0845_VIKTORIA@",
         "1 CHIL @I_LAA_SZOSTEK_0845_HEDWIG@",
         "1 MARR\n2 DATE 1851\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
-        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@"
+        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
+        "1 CHIL @I_LAA_H1945D_PEL@"
       ]
     },
     {
@@ -87622,7 +88451,8 @@
         "1 HUSB @I_LAA_H1845R_FTR@",
         "1 WIFE @I_LAA_H1845R_FTRS@",
         "1 MARR\n2 DATE 17 SEP 1867\n2 PLAC Rawdon, Québec, Canada\n2 SOUR @S_LAA_H1845R_1466121@",
-        "1 SOUR @S_LAA_H1845R_1466121@"
+        "1 SOUR @S_LAA_H1845R_1466121@",
+        "1 CHIL @I_LAA_H1945R_DOC@"
       ]
     },
     {
@@ -87857,7 +88687,8 @@
         "1 HUSB @I_LAA_H1845H_2342536@",
         "1 WIFE @I_LAA_H1845H_2342537@",
         "1 MARR\n2 DATE 17 MAR 1903\n2 PLAC Sainte-Mélanie, co Joliette, Québec Canada\n2 SOUR @S_LAA_H1845H_2342537@",
-        "1 SOUR @S_LAA_H1845H_2342537@"
+        "1 SOUR @S_LAA_H1845H_2342537@",
+        "1 CHIL @I_LAA_H1945H_1652455@"
       ]
     },
     {
@@ -87881,7 +88712,9 @@
         "1 HUSB @I_LAA_H1845H_1600564@",
         "1 WIFE @I_LAA_H1845H_1600565@",
         "1 MARR\n2 DATE 7 OCT 1884\n2 PLAC Ste-Julienne, L'Assomption, Québec Canada\n2 SOUR @S_LAA_H1845H_1600565@",
-        "1 SOUR @S_LAA_H1845H_1600565@"
+        "1 SOUR @S_LAA_H1845H_1600565@",
+        "1 CHIL @I_LAA_H1945H_1947188@",
+        "1 CHIL @I_LAA_H1945H_1947162@"
       ]
     },
     {
@@ -87893,7 +88726,8 @@
         "1 HUSB @I_LAA_H1845H_1951361@",
         "1 WIFE @I_LAA_H1845H_1951362@",
         "1 MARR\n2 DATE 29 MAR 1886\n2 PLAC L'Épiphanie, l'Assomption, Québec Canada\n2 SOUR @S_LAA_H1845H_1951362@",
-        "1 SOUR @S_LAA_H1845H_1951362@"
+        "1 SOUR @S_LAA_H1845H_1951362@",
+        "1 CHIL @I_LAA_H1945H_1950669@"
       ]
     },
     {
@@ -87905,7 +88739,8 @@
         "1 HUSB @I_LAA_H1845H_2026305@",
         "1 WIFE @I_LAA_H1845H_2026306@",
         "1 MARR\n2 DATE 19 FEB 1889\n2 PLAC St-Antoine de Lavaltrie, Berthier, Québec Canada\n2 SOUR @S_LAA_H1845H_2026305@",
-        "1 SOUR @S_LAA_H1845H_2026305@"
+        "1 SOUR @S_LAA_H1845H_2026305@",
+        "1 CHIL @I_LAA_H1945H_359565@"
       ]
     },
     {
@@ -87929,7 +88764,8 @@
         "1 HUSB @I_LAA_H1845H_2083507@",
         "1 WIFE @I_LAA_H1845H_2083508@",
         "1 MARR\n2 DATE 8 OCT 1878\n2 PLAC St-Charles Borromée, Joliette, Québec Canada\n2 SOUR @S_LAA_H1845H_2083508@",
-        "1 SOUR @S_LAA_H1845H_2083508@"
+        "1 SOUR @S_LAA_H1845H_2083508@",
+        "1 CHIL @I_LAA_H1945H_2083495@"
       ]
     },
     {
@@ -87965,7 +88801,305 @@
         "1 HUSB @I_LAA_H1845H_538736@",
         "1 WIFE @I_LAA_H1845H_538737@",
         "1 MARR\n2 DATE 11 FEB 1907\n2 PLAC Ste-Mélanie de Joliette, Québec, Québec Canada\n2 SOUR @S_LAA_H1845H_538737@",
-        "1 SOUR @S_LAA_H1845H_538737@"
+        "1 SOUR @S_LAA_H1845H_538737@",
+        "1 CHIL @I_LAA_H1945H_538601@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945R_DOCTOR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945R_DOC@",
+        "1 WIFE @I_LAA_H1945R_MINNA@",
+        "1 CHIL @I_LAA_H1945R_ELIZ@",
+        "1 CHIL @I_LAA_H1945R_ELINOR@",
+        "1 CHIL @I_LAA_H1945R_ROBERT@",
+        "1 CHIL @I_LAA_H1945R_MARY@",
+        "1 CHIL @I_LAA_H1945R_PETE@",
+        "1 CHIL @I_LAA_H1945R_JOHN@",
+        "1 MARR\n2 DATE 1911",
+        "1 SOUR @S_LAA_H1945R_BIO@",
+        "1 SOUR @S_LAA_H1945R_JR@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945R_MARVELL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945R_THOMAS@",
+        "1 WIFE @I_LAA_H1945R_ELINOR@",
+        "1 SOUR @S_LAA_H1945R_ELINOR@",
+        "1 SOUR @S_LAA_H1945R_THOMAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945R_CARNEY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945R_CARNEY@",
+        "1 WIFE @I_LAA_H1945R_MARY@",
+        "1 CHIL @I_LAA_H1945R_CARNEYJR@",
+        "1 SOUR @S_LAA_H1945R_CARNEY@",
+        "1 SOUR @S_LAA_H1945R_CARNEYOB@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1947188",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1947189@",
+        "1 WIFE @I_LAA_H1945H_1947188@",
+        "1 MARR\n2 DATE 21 FEB 1911\n2 PLAC Sainte-Julienne, Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947188@",
+        "1 SOUR @S_LAA_H1945H_1947188@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1947162",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1947162@",
+        "1 WIFE @I_LAA_H1945H_1947172@",
+        "1 MARR\n2 DATE 13 FEB 1917\n2 PLAC Saint-Alexis, Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947162@",
+        "1 SOUR @S_LAA_H1945H_1947162@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1947163",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1947162@",
+        "1 WIFE @I_LAA_H1945H_1947163@",
+        "1 MARR\n2 DATE 11 FEB 1914\n2 PLAC Montréal, Immaculé-Conception, Québec, Canada\n2 SOUR @S_LAA_H1945H_1947163@",
+        "1 SOUR @S_LAA_H1945H_1947163@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_359565",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_359565@",
+        "1 WIFE @I_LAA_H1945H_359563@",
+        "1 MARR\n2 DATE 7 JUN 1960\n2 PLAC St-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_H1945H_359565@",
+        "1 SOUR @S_LAA_H1945H_359565@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1950669",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1950668@",
+        "1 WIFE @I_LAA_H1945H_1950669@",
+        "1 MARR\n2 DATE 5 OCT 1908\n2 PLAC St-Esprit de Montcalm, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950669@",
+        "1 SOUR @S_LAA_H1945H_1950669@",
+        "1 CHIL @I_LAA_H1945H_1950658@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1950658",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1950657@",
+        "1 WIFE @I_LAA_H1945H_1950658@",
+        "1 MARR\n2 DATE 29 MAY 1937\n2 PLAC St-Stanislas, Montréal, Québec, Canada\n2 SOUR @S_LAA_H1945H_1950658@",
+        "1 SOUR @S_LAA_H1945H_1950658@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_2083495",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_2083494@",
+        "1 WIFE @I_LAA_H1945H_2083495@",
+        "1 MARR\n2 DATE 29 APR 1913\n2 PLAC St-Henri de Mascouche, l'Assomption, Québec, Canada\n2 SOUR @S_LAA_H1945H_2083495@",
+        "1 SOUR @S_LAA_H1945H_2083495@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_538601",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_538600@",
+        "1 WIFE @I_LAA_H1945H_538601@",
+        "1 MARR\n2 DATE 18 MAY 1929\n2 PLAC Joliette, Saint-Charles-Borromée, Québec, Canada\n2 SOUR @S_LAA_H1945H_538601@",
+        "1 SOUR @S_LAA_H1945H_538601@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945H_1652455",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945H_1652454@",
+        "1 WIFE @I_LAA_H1945H_1652455@",
+        "1 MARR\n2 DATE 28 APR 1934\n2 PLAC Joliette, St-Paul, Québec, Canada\n2 SOUR @S_LAA_H1945H_1652455@",
+        "1 SOUR @S_LAA_H1945H_1652455@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_NOWAKP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_MIK@",
+        "1 WIFE @I_LAA_H1945D_BAR@",
+        "1 SOUR @S_LAA_H1945D_1327057@",
+        "1 CHIL @I_LAA_SZOSTEK_0845_ANDREAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_GOSC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_ANDR@",
+        "1 WIFE @I352464366354@",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 CHIL @I_LAA_H1945D_WAL@",
+        "1 CHIL @I_LAA_H1945D_WOJ@",
+        "1 CHIL @I_LAA_H1945D_JAN@",
+        "1 CHIL @I_LAA_H1945D_MAG@",
+        "1 CHIL @I_LAA_H1945D_MAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_WAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_WAL@",
+        "1 WIFE @I_LAA_H1945D_KAT@",
+        "1 SOUR @S_LAA_H1945D_5210611@",
+        "1 CHIL @I_LAA_H1945D_ROS@",
+        "1 CHIL @I_LAA_H1945D_VIK@",
+        "1 CHIL @I_LAA_H1945D_TOM@",
+        "1 CHIL @I_LAA_H1945D_MARI@",
+        "1 CHIL @I_LAA_H1945D_FRA@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_WOJ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_WOJ@",
+        "1 WIFE @I_LAA_H1945D_HEL@",
+        "1 SOUR @S_LAA_H1945D_5210670@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_JAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_JAN@",
+        "1 WIFE @I_LAA_H1945D_LUD@",
+        "1 MARR\n2 DATE 1881\n2 PLAC Lubinia Mała, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_937712@",
+        "1 SOUR @S_LAA_H1945D_937712@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_MAG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_ANT@",
+        "1 WIFE @I_LAA_H1945D_MAG@",
+        "1 MARR\n2 DATE 1883\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_3208301@",
+        "1 SOUR @S_LAA_H1945D_3208301@",
+        "1 CHIL @I_LAA_H1945D_AND2@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_MAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_MART@",
+        "1 WIFE @I_LAA_H1945D_MAR@",
+        "1 MARR\n2 DATE 1877\n2 PLAC Kamień, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_3207971@",
+        "1 SOUR @S_LAA_H1945D_3207971@",
+        "1 CHIL @I_LAA_H1945D_MAR2@",
+        "1 CHIL @I_LAA_H1945D_JOZ@",
+        "1 CHIL @I_LAA_H1945D_WIN@",
+        "1 CHIL @I_LAA_H1945D_AGN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_GRZ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_GRZ@",
+        "1 WIFE @I_LAA_H1945D_ROS@",
+        "1 MARR\n2 DATE 1902\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4302064@",
+        "1 SOUR @S_LAA_H1945D_4302064@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_KUF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_KUF@",
+        "1 WIFE @I_LAA_H1945D_MARI@",
+        "1 MARR\n2 DATE 1911\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_5283685@",
+        "1 SOUR @S_LAA_H1945D_5283685@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_AND2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_AND2@",
+        "1 WIFE @I_LAA_H1945D_GMER@",
+        "1 MARR\n2 DATE 1909\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_5268009@",
+        "1 SOUR @S_LAA_H1945D_5268009@"
+      ]
+    },
+    {
+      "id": "F_LAA_H1945D_JOZ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1945D_SZE@",
+        "1 WIFE @I_LAA_H1945D_JOZ@",
+        "1 MARR\n2 DATE 1901\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1945D_4302252@",
+        "1 SOUR @S_LAA_H1945D_4302252@"
       ]
     },
     {
@@ -103898,6 +105032,16 @@
       ]
     },
     {
+      "id": "S_LAA_H1945D_1327057",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1327057, State Archive in Kalisz, 773/3/54, scan 49: Żerków 1890 death, Andreas Nowak age 63 spouse Franziska Szóstek Nowak, parents Nikolaus Nowak and Barbara; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962587#scan49"
+      ]
+    },
+    {
       "id": "S_LAA_SZOSTEK_0845_NOWAK",
       "kind": "SOUR",
       "before": null,
@@ -111928,6 +113072,16 @@
       ]
     },
     {
+      "id": "S_LAA_H1945R_BIO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL A History of Bristol County, Massachusetts, vol. 3 (1923), pp. 137–138, Philemon E. Truesdale biography",
+        "1 WWW https://ldsgenealogy.com/MA/books/A-History-of-Bristol-County-Massachusetts-vol-3-part-14.htm"
+      ]
+    },
+    {
       "id": "S_LAA_H1845R_2262106",
       "kind": "SOUR",
       "before": null,
@@ -112285,6 +113439,426 @@
       "add": [
         "1 TITL BaSIA 4125934, State Archive in Kalisz, Kamień civil birth 1881 register 695/1/22 scan 9, Agnes daughter of Mikołaj Bandyk and Victoria Nowak; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950601#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL The Record of Sigma Alpha Epsilon, December 1945, p. 54, death notice",
+        "1 WWW https://saearchives.net/wp-content/uploads/2023/10/1945_Dec_the_record_Vol65_No4__.pdf#page=54"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_JR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Philemon E. Truesdale Jr., obituary, 7 May 2008",
+        "1 WWW https://www.legacy.com/us/obituaries/legacyremembers/philemon-truesdale-obituary?id=24933758"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_MINNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Rhode Island Senate S2952, 2002, names late Minna and Dr. Philemon Truesdale as great-grandparents of Dr. Philemon Truesdale Marvell",
+        "1 WWW https://webserver.rilegislature.gov/BillText02/SenateText02/S2952.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_ELIZ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fall River Public Library, obituary index 1973 p. 40, Elizabeth Truesdale Philippi",
+        "1 WWW https://piperlibraryfiles.com/ckfinder/connector?command=Proxy&currentFolder=%2Fdocuments%2Fobitindex%2F&fileName=Obit1973.pdf#page=40"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_ELINOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Providence Journal, Elinor Truesdale Marvell obituary, 24 Nov 2009",
+        "1 WWW https://www.legacy.com/us/obituaries/providence/name/elinor-marvell-obituary?id=15917942"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_THOMAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Preservation Society of Newport County, Thomas Brayton Marvell archival collection, biographical note",
+        "1 WWW https://www.riamco.org/render?eadid=US-RiNpPs-PSNCA.H.020&view=all"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_MARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fall River Public Library, obituary index 2004 p. 7, Mary Truesdale Carney, obituary dated 13 Dec 2004",
+        "1 WWW https://fallriverlibrary.org/wp-content/uploads/obit2004.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_CARNEYOB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Waring-Sullivan funeral home, Wilfred Ignatius Carney Jr. obituary, 2026",
+        "1 WWW https://www.dignitymemorial.com/obituaries/fall-river-ma/dr-wilfred-carney-13142153"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945R_CARNEY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Westport town report 1943, p. 8 birth register, Wilfred Carney Jr., parents",
+        "1 WWW https://cms2.revize.com/revize/westportma/Documents/Government/Annual%20Reports/1943_board-of-selectmen.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1947188",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1947188/1947189; Registre état civil (marriage); Décès Québec SGCF (Maria); original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1947188"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1947162",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1947162/1947172; Registre état civil (marriage); original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1947162"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1947163",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1947163; Registre état civil (marriage and death); source describes death during delivery of unnamed stillborn son; original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1947163"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_359565",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 359565/359563; St-Norbert Co. Berthier 1847–1990 SG de Lanaudière and Mariages du Québec 1926–1997 SGQ; baptism B-2 and B-15; Décès Québec SGQ; original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=359565"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1950669",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1950669/1950668; Répertoire de la paroisse de St-Esprit de Montcalm (1808–1999); original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1950669"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1950658",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1950658/1950657; Répertoire de St-Esprit 1808–1999 annotations; Fernande burial St-Alexis parish; Gaston monument St-Alexis; original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1950658"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_2083495",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2083495/2083494; Répertoire de la paroisse de St-Henri de Mascouche (1750–1993); original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2083495"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_538601",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 538601/538600; Baptism 3 Dec 1907 Sainte-Mélanie; marriage independently indexed in MesAieux vital records; original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=538601"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_538601_ALT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux Adalbert Goulet and Dolores Pelletier marriage 1929 Joliette vital records and 1931 census index; original register uninspected",
+        "1 WWW https://www.mesaieux.com/genealogy/adalbert_goulet"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1652455",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1652455/1652454; BMS2000 burial 5 Mar; marriage and death supported independently by MesAieux vital record index and obituary; original register uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1652455"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945H_1652455_ALT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux Hector Brule marriage 1934 St-Paul vital records and obituary identifying late wife Annette Forest; original register uninspected",
+        "1 WWW https://www.mesaieux.com/genealogy/hector_brule"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_3801473",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3801473, State Archive in Kalisz, 774/3/3, scan 5: Żółków 1874 death, Pelagia Nowak age five years six months, parents Andrzej Nowak and Franciska Szóstak; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962653#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5210611",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5210611, State Archive in Kalisz, 773/3/194, scan 44: Żerków 1914 death, Walenty Gosciaszek age 63, parents Andreas Goscieszak and Balbina Szostek, spouse Katharina Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962070#scan44"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5210670",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5210670, State Archive in Kalisz, 773/3/194, scan 19: Żerków 1914 death, Wojciech Gosciaszek age 60, parents Andreas Gosciaszek and Balbina Szostek, spouse Helena; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962070#scan19"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_937712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 937712, State Archive in Kalisz, 775/2/23, scan 26: Lubinia Mała 1881 marriage Johann Gosciaszek age 25, parents Andreas Gosciaszek and Balbina Szóstek, and Ludwika Stawowa née Bajerowicz age 35; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962776#scan26"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_3208301",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3208301, State Archive in Kalisz, 695/2/29, scan 4: Kamień 1883 marriage Anton Smulczyński age 25 and Magdalena Gościaszek age 21, daughter of Andreas Gościaszek and Balbina Szostek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950623#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5216070",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5216070, State Archive in Kalisz, 773/3/185, scan 33: Żerków 1912 death Marianna Gosciaszek age 54, parents Andreas Gosciaszek and Balbina Szustek, spouse Martin Smułczynski; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962067#scan33"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_3207971",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3207971, State Archive in Kalisz, 695/2/11, scan 8: Kamień 1877 marriage Martin Smurzyński age 28 and Maryanna Gościaszek age 18, daughter of Andreas Gościaszek and Balbina Szostak; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950616#scan8"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4125862",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4125862, State Archive in Kalisz, 695/1/16, scan 28: Kamień 1879 civil birth, Rozalia /Gościaszek/ child of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950599#scan28"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4302064",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4302064, State Archive in Kalisz, 773/2/90, scan 5: Żerków civil marriage 1902, Michał /Grzegorczyk/ and daughter of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962547#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4125923",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4125923, State Archive in Kalisz, 695/1/19, scan 27: Kamień 1880 civil birth, Wiktoria /Gościaszek/ child of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950600#scan27"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_922727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 922727, State Archive in Kalisz, 773/1/31, scan 126: Żerków 1884 civil birth, Tomasz /Gościaszek/ child of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962476#scan126"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_940572",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 940572, State Archive in Kalisz, 773/1/37, scan 113: Żerków 1886 civil birth, Marianna /Gościaszek/ child of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962478#scan113"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5283685",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5283685, State Archive in Kalisz, 773/2/176, scan 28: Żerków civil marriage 1911, Ludwik /Kufliński/ and daughter of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962515#scan28"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4452659",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4452659, State Archive in Kalisz, 773/1/70, scan 130: Żerków 1896 civil birth, Franciszek /Gościaszek/ child of Walenty Gościaszek and Katarzyna Sip; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962491#scan130"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_935592",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 935592, State Archive in Kalisz, 772/1/31, scan 180: Żerków 1884 civil birth, Andrzej /Smułczyński/ child of Antoni Smułczyński and Magdalena Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962374#scan180"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5268009",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5268009, State Archive in Kalisz, 773/2/167, scan 18: Żerków 1909 marriage Andrzej Smulczyński, parents Anton Smulczyński and Magdalena Gosciaszek, and Agnes Gmerek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962511#scan18"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4125815",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4125815, State Archive in Kalisz, 695/1/13, scan 27: Kamień 1878 civil birth, Maria /Smułczyński/ child of Marcin Smułczyński and Marianna Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950598#scan27"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4125905",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4125905, State Archive in Kalisz, 695/1/19, scan 10: Kamień 1880 civil birth, Józefa /Smułczyński/ child of Marcin Smułczyński and Marianna Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950600#scan10"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4302252",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4302252, State Archive in Kalisz, 773/2/87, scan 9: Żerków 1901 marriage Stanislaus Szewczyk age 24 and Josefa Smułczynska age 21, parents Martin Smułczynski and Marianna Gosciaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962546#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_4125968",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4125968, State Archive in Kalisz, 695/1/25, scan 20: Kamień 1882 civil birth, Wincenty /Smułczyński/ child of Marcin Smułczyński and Marianna Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11950602#scan20"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_924074",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 924074, State Archive in Kalisz, 773/1/34, scan 6: Żerków 1885 civil birth, Agnieszka /Smułczyński/ child of Marcin Smułczyński and Marianna Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962477#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_1360159",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1360159, State Archive in Kalisz, 773/3/63, scan 197: Żerków 1893 death Agnes Smułczynska age 8, parents Martin Smułczynski and Marianna Gościaszek; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962591#scan197"
       ]
     },
     {
@@ -112664,6 +114238,16 @@
       "add": [
         "1 TITL BaSIA entry 943392, Żerków civil death register 772/3/15, scan 14. Indexed record; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962414#scan14"
+      ]
+    },
+    {
+      "id": "S_LAA_H1945D_5182498",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5182498, State Archive in Kalisz, 773/3/210, scan 47: Żerków 1919 death, Franciszka Szóstek age 88 spouse Andrzej Nowak; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450319#scan47"
       ]
     },
     {

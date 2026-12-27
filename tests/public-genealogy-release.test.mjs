@@ -167,7 +167,7 @@ assert(!after.individuals.has('I350119607789'));
 assert.equal(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').husb,'I_LAA_JULIEN_COUTANCINEAU_1630');
 assert.equal(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').wife,'I350134541695');
 assert.deepEqual(after.families.get('F_LAA_COUTANCINEAU_LANGLOIS').children,['I352460269940']);
-assert.deepEqual(after.families.get('F2536').children,before.families.get('F2536').children.filter(x=>x!=='I350134541695'));
+assert.deepEqual(after.families.get('F2536').children,[...before.families.get('F2536').children.filter(x=>x!=='I350134541695'),'I_LAA_MADELEINE_LANGLOIS_PIERRE','I_LAA_H0645H_NICOLAS','I_LAA_H0645H_JOSEPH','I_LAA_H0645H_MARIE_JOSEPHE','I_LAA_H0645H_JEAN_BAPTISTE','I_LAA_H0645H_THERESE']);
 assert.deepEqual(after.families.get('F2170'),before.families.get('F2170'));
 assert.equal(after.families.get('F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER').husb,'I40538616458');
 assert.deepEqual(after.families.get('F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER').children,['I_LAA_CECILE_POIRIER_OLIVIER_LANDRY']);

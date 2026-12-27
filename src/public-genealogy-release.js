@@ -6,9 +6,9 @@ const idPattern = /^[IFS][A-Za-z0-9_]{0,90}$/;
 const head = /^0 @([IFS][A-Za-z0-9_]{0,90})@ (INDI|FAM|SOUR)$/;
 const privateMarker = /(?:[IFN]_LAA_PRIVATE_|_LAA_(?:PRIVATE|PROVENANCE|RESEARCH_SOURCE))/;
 // Keep a finite review budget while allowing sustained sourced genealogy corrections.
-export const MAX_REVIEWED_RECORDS = 8192;
+export const MAX_REVIEWED_RECORDS = 16384;
 const MAX_GROUPS_PER_RECORD = 512;
-const MAX_REVIEWED_CHARACTERS = 2_000_000;
+export const MAX_REVIEWED_CHARACTERS = 4_000_000;
 const fail = () => { throw Error('Invalid or stale public genealogy release'); };
 export const gedcomBlocks = text => text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trimEnd().split(/\n(?=0 )/);
 export const gedcomGroups = block => block.split(/\n(?=1 )/);

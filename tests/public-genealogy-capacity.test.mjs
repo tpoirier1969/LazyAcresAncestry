@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {applyPublicGenealogyRelease,MAX_REVIEWED_RECORDS} from '../src/public-genealogy-release.js';
+import {applyPublicGenealogyRelease,MAX_REVIEWED_RECORDS,MAX_REVIEWED_CHARACTERS} from '../src/public-genealogy-release.js';
 const baseline='0 HEAD\n0 TRLR\n';
 const row=(i,add=['1 TITL Historical citation'])=>({id:'S_CAPACITY_'+i,kind:'SOUR',before:null,add,drop:[]});
 const eligible=Array.from({length:MAX_REVIEWED_RECORDS},(_,i)=>row(i));
@@ -10,6 +10,6 @@ await assert.rejects(applyPublicGenealogyRelease(baseline,{schema:2,entries:Arra
 await assert.rejects(applyPublicGenealogyRelease(baseline,{schema:2,entries:[row(1),row(1)]}),/Invalid or stale/);
 await assert.rejects(applyPublicGenealogyRelease(baseline,{schema:2,entries:[row(1,['1 TITL _LAA_PRIVATE'])]}),/Invalid or stale/);
 await assert.rejects(applyPublicGenealogyRelease(baseline,{schema:2,entries:[row(1,Array.from({length:513},(_,i)=>'1 TITL '+i))]}),/Invalid or stale/);
-const excessive=Array.from({length:1100},(_,i)=>row(i,['1 TITL '+'x'.repeat(1900)]));
+const excessive=Array.from({length:Math.ceil(MAX_REVIEWED_CHARACTERS/1900)+1},(_,i)=>row(i,['1 TITL '+'x'.repeat(1900)]));
 await assert.rejects(applyPublicGenealogyRelease(baseline,{schema:2,entries:excessive}),/Invalid or stale/);
 console.log('Expanded bounded review capacity, duplicate/private/malformed and size rejection verified.');

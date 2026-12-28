@@ -39500,7 +39500,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1856\n2 SOUR @S_LAA_SZOSTEK_0845_SZ@",
         "1 SOUR @S_LAA_SZOSTEK_0845_SZ@",
-        "1 FAMS @F_LAA_SZOSTEK_0845_MICHAL@"
+        "1 FAMS @F_LAA_SZOSTEK_0845_MICHAL@",
+        "1 FAMC @F_LAA_H0245D_JAKP@",
+        "1 SOUR @S_LAA_H0245D_1747728@"
       ]
     },
     {
@@ -68872,6 +68874,532 @@
       ]
     },
     {
+      "id": "I352251011921",
+      "kind": "INDI",
+      "before": "20b7f6da727d06bd181f0124fc9c61499a59c3cdec63621516b893c6f977696d",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 13 MAY 1803\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 BURI\n2 DATE 14 MAY 1803\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_LACASSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Amable /Lacasse/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE DEC 1734\n2 PLAC Longue-Pointe, Montréal, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 21 JUN 1805\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 BURI\n2 DATE 23 JUN 1805\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_BASILE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_BASILE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile /Laperche/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE BEF 1 OCT 1753\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 DEAT\n2 DATE BEF 2 SEP 1766\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BURI\n2 DATE 1 SEP 1766\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BAPM\n2 DATE 30 SEP 1753\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Laperche/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE BEF 23 MAR 1755\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BAPM\n2 DATE 22 MAR 1755\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise-Angelique /Laperche/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE 25 DEC 1757\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 20 OCT 1823\n2 PLAC Saint-Paul-de-Joliette, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 BURI\n2 DATE 21 OCT 1823\n2 PLAC Saint-Paul-de-Joliette, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 BAPM\n2 DATE 25 DEC 1757\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Laperche/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE BEF 3 MAR 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 DEAT\n2 DATE BEF 5 MAY 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BURI\n2 DATE 4 MAY 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BAPM\n2 DATE 2 MAR 1759\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Amable /Laperche/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE BEF 17 DEC 1760\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 BAPM\n2 DATE 16 DEC 1760\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Laperche/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE 11 SEP 1762\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 28 MAR 1826\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_ANTOINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_JOSEPHTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Josephe /Laperche/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE 6 JUN 1764\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 27 JUN 1828\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_JOSEPHTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Laperche/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE ABT 1766\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 13 JUN 1806\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 BAPM\n2 DATE 2 JAN 1766\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_MORIN@",
+        "1 FAMS @F_LAA_H0245R_CATHERINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Laperche/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_H0245R_BASILE@",
+        "1 BIRT\n2 DATE 7 FEB 1768\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 DEAT\n2 DATE 17 FEB 1842\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 FAMS @F_LAA_H0245R_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_PERRAULT_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Perrault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 MAR 1750\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_LOUISE@",
+        "1 DEAT\n2 DATE 30 JAN 1838\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H0245R_LOUISE@",
+        "1 BURI\n2 DATE 1 FEB 1838\n2 PLAC Joliette, Québec, Canada\n2 SOUR @S_LAA_H0245R_LOUISE@",
+        "1 SOUR @S_LAA_H0245R_LOUISE@",
+        "1 FAMS @F_LAA_H0245R_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_ARCHANGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Archange /Beaudoin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_H0245R_MORIN@",
+        "1 FAMS @F_LAA_H0245R_ANTOINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Perrault/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H0245R_MORIN@",
+        "1 FAMS @F_LAA_H0245R_JOSEPHTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Pierre /Beignet dit Charly/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H0245R_MORIN@",
+        "1 FAMS @F_LAA_H0245R_CATHERINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245R_RIVET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Rivet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_H0245R_MORIN@",
+        "1 FAMS @F_LAA_H0245R_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I352251011915",
+      "kind": "INDI",
+      "before": "b90b2d6f77876ba0e3ffe8620968f54dc360b6d962ec8f171d82afae15090414",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H0245R_GABRIEL@",
+        "1 SOUR @S_LAA_H0245R_GABRIEL@"
+      ]
+    },
+    {
+      "id": "I40538616726",
+      "kind": "INDI",
+      "before": "ad39356f991af61307986fed13254343ffde6b747e86b4769e2b6cdd04080ef1",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H0245R_GABRIEL@",
+        "1 SOUR @S_LAA_H0245R_GABRIEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245H_1293522",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Lépine/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_H0145H_1235937@",
+        "1 BIRT\n2 DATE 16 JUL 1925\n2 PLAC Saint-Liguori, Québec, Canada\n2 SOUR @S_LAA_H0245H_1293522@",
+        "1 DEAT\n2 DATE 1993\n2 SOUR @S_LAA_H0245H_RENEGRAVE@",
+        "1 SOUR @S_LAA_H0245H_1293522@",
+        "1 SOUR @S_LAA_H0245H_RENEGRAVE@"
+      ]
+    },
+    {
+      "id": "I352464366037",
+      "kind": "INDI",
+      "before": "2390ea97acaa643f78f7fef9e4d4a26ece9e12c21cc3644bad60643e89fd121f",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_4802924@"
+      ]
+    },
+    {
+      "id": "I352464366350",
+      "kind": "INDI",
+      "before": "35bd3a35d37f2d6b0fa3f12e6613a035461f023d7edb8d4be16f0997e2796d28",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_H0245D_3851375@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_KAT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katarzyna /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1844\n2 SOUR @S_LAA_H0245D_4802924@",
+        "1 DEAT\n2 DATE 1918\n2 SOUR @S_LAA_H0245D_5184625@",
+        "1 FAMS @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_4802924@",
+        "1 SOUR @S_LAA_H0245D_5184625@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_MAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maciej /Izydorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1877\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_1530238@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_1530238@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Izydorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1879\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_894118@",
+        "1 DEAT\n2 DATE 1879\n2 SOUR @S_LAA_H0245D_1010132@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_894118@",
+        "1 SOUR @S_LAA_H0245D_1010132@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_PEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pelagia /Izydorczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1880\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_904946@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 FAMS @F_LAA_H0245D_PEL1@",
+        "1 FAMS @F_LAA_H0245D_PEL2@",
+        "1 SOUR @S_LAA_H0245D_904946@",
+        "1 SOUR @S_LAA_H0245D_4304118@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_IGN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignacy /Izydorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1883\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_933678@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_933678@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_ANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Izydorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1887\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_954141@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 SOUR @S_LAA_H0245D_954141@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_MICH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michał /Izydorczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1874\n2 SOUR @S_LAA_H0245D_4054435@",
+        "1 FAMC @F_LAA_H0245D_WOJ@",
+        "1 FAMS @F_LAA_H0245D_MICH@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_GLAPA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Glapa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1878\n2 SOUR @S_LAA_H0245D_4054435@",
+        "1 FAMC @F_LAA_H0245D_GLAPAP@",
+        "1 FAMS @F_LAA_H0245D_MICH@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_KAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kazimierz /Wawrzyniak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1873\n2 SOUR @S_LAA_H0245D_4304118@",
+        "1 DEAT\n2 DATE 1912\n2 SOUR @S_LAA_H0245D_5570966@",
+        "1 FAMC @F_LAA_H0245D_KASP@",
+        "1 FAMS @F_LAA_H0245D_PEL1@",
+        "1 SOUR @S_LAA_H0245D_4304118@",
+        "1 SOUR @S_LAA_H0245D_5570966@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JOZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józef /Bartkowiak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1884\n2 SOUR @S_LAA_H0245D_5951692@",
+        "1 FAMC @F_LAA_H0245D_JOZP@",
+        "1 FAMS @F_LAA_H0245D_PEL2@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_GLAPAH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walenty /Glapa/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0245D_GLAPAP@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_GLAPAW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Odasz/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0245D_GLAPAP@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_KASH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszek /Wawrzyniak/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0245D_KASP@",
+        "1 SOUR @S_LAA_H0245D_4304118@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_KASW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Apolonia /Stefaniak/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0245D_KASP@",
+        "1 SOUR @S_LAA_H0245D_4304118@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JOZH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Bartkowiak/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0245D_JOZP@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JOZW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnieszka /Kaźmierczak/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_H0245D_JOZP@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JAKH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kacper /Jakubiak/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_H0245D_JAKP@",
+        "1 SOUR @S_LAA_H0245D_1747728@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0245D_JAKW",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Kowalska/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1882\n2 SOUR @S_LAA_H0245D_1747728@",
+        "1 FAMS @F_LAA_H0245D_JAKP@",
+        "1 SOUR @S_LAA_H0245D_1747728@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -72663,13 +73191,16 @@
       "id": "F726",
       "kind": "FAM",
       "before": "db4a440d3ca821a864e4c3c0751b82f9b996636a95e80b99ab1131c608009081",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
         "1 CHIL @I_LAA_AUGUSTIN_LAPERCHE_1707@",
         "1 SOUR @S_LAA_MORIN_DICTIONNAIRE_LAPERCHE_526@",
         "1 SOUR @S_LAA_LAPERCHE_JOSEPH_PRDH_1775@",
         "1 CHIL @I_LAA_H2345R_FRANCOIS@",
-        "1 CHIL @I_LAA_H2345R_FRANCOISE@"
+        "1 CHIL @I_LAA_H2345R_FRANCOISE@",
+        "1 MARR\n2 DATE 11 JAN 1700\n2 PLAC Boucherville, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@"
       ]
     },
     {
@@ -93240,7 +93771,202 @@
         "1 HUSB @I_LAA_H0145H_1235936@",
         "1 WIFE @I_LAA_H0145H_1235937@",
         "1 MARR\n2 DATE 12 JAN 1904\n2 PLAC Saint-Liguori, Québec, Canada\n2 SOUR @S_LAA_H0145H_1235937@",
-        "1 SOUR @S_LAA_H0145H_1235937@"
+        "1 SOUR @S_LAA_H0145H_1235937@",
+        "1 CHIL @I_LAA_H0245H_1293522@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_BASILE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352251011921@",
+        "1 WIFE @I_LAA_H0245R_LACASSE@",
+        "1 MARR\n2 DATE 22 JAN 1753\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_BASILE@",
+        "1 SOUR @S_LAA_H0245R_BASILE@",
+        "1 CHIL @I_LAA_H0245R_BASILE2@",
+        "1 CHIL @I_LAA_H0245R_CHARLES@",
+        "1 CHIL @I_LAA_H0245R_LOUISE@",
+        "1 CHIL @I_LAA_H0245R_JOSEPH@",
+        "1 CHIL @I_LAA_H0245R_LOUIS@",
+        "1 CHIL @I_LAA_H0245R_ANTOINE@",
+        "1 CHIL @I_LAA_H0245R_JOSEPHTE@",
+        "1 CHIL @I_LAA_H0245R_CATHERINE@",
+        "1 CHIL @I_LAA_H0245R_MADELEINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_LOUISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245R_PERRAULT_JB@",
+        "1 WIFE @I_LAA_H0245R_LOUISE@",
+        "1 MARR\n2 DATE 30 JAN 1775\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_LOUISE@",
+        "1 SOUR @S_LAA_H0245R_LOUISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_ANTOINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245R_ANTOINE@",
+        "1 WIFE @I_LAA_H0245R_ARCHANGE@",
+        "1 MARR\n2 DATE 19 JUN 1794\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_JOSEPHTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245R_FRANCOIS@",
+        "1 WIFE @I_LAA_H0245R_JOSEPHTE@",
+        "1 MARR\n2 DATE 16 JUL 1781\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_CATHERINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245R_PIERRE@",
+        "1 WIFE @I_LAA_H0245R_CATHERINE@",
+        "1 MARR\n2 DATE 17 NOV 1788\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_MADELEINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245R_RIVET@",
+        "1 WIFE @I_LAA_H0245R_MADELEINE@",
+        "1 MARR\n2 DATE 16 JUL 1781\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_MORIN@",
+        "1 SOUR @S_LAA_H0245R_MORIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245R_GABRIEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352251011915@",
+        "1 WIFE @I40538616726@",
+        "1 MARR\n2 DATE 12 NOV 1742\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H0245R_GABRIEL@",
+        "1 SOUR @S_LAA_H0245R_GABRIEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_WOJ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352464366037@",
+        "1 WIFE @I_LAA_H0245D_KAT@",
+        "1 CHIL @I_LAA_H0245D_MAC@",
+        "1 CHIL @I_LAA_H0245D_JAN@",
+        "1 CHIL @I_LAA_H0245D_PEL@",
+        "1 CHIL @I_LAA_H0245D_IGN@",
+        "1 CHIL @I_LAA_H0245D_ANT@",
+        "1 CHIL @I_LAA_H0245D_MICH@",
+        "1 SOUR @S_LAA_H0245D_4802924@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_MICH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_MICH@",
+        "1 WIFE @I_LAA_H0245D_GLAPA@",
+        "1 MARR\n2 DATE 1899\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_4054435@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_PEL1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_KAS@",
+        "1 WIFE @I_LAA_H0245D_PEL@",
+        "1 MARR\n2 DATE 1900\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_4304118@",
+        "1 SOUR @S_LAA_H0245D_4304118@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_PEL2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_JOZ@",
+        "1 WIFE @I_LAA_H0245D_PEL@",
+        "1 MARR\n2 DATE 1912\n2 PLAC Bronisław, Wielkopolskie, Poland\n2 SOUR @S_LAA_H0245D_5951692@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_GLAPAP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_GLAPAH@",
+        "1 WIFE @I_LAA_H0245D_GLAPAW@",
+        "1 CHIL @I_LAA_H0245D_GLAPA@",
+        "1 SOUR @S_LAA_H0245D_4054435@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_KASP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_KASH@",
+        "1 WIFE @I_LAA_H0245D_KASW@",
+        "1 CHIL @I_LAA_H0245D_KAS@",
+        "1 SOUR @S_LAA_H0245D_4304118@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_JOZP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_JOZH@",
+        "1 WIFE @I_LAA_H0245D_JOZW@",
+        "1 CHIL @I_LAA_H0245D_JOZ@",
+        "1 SOUR @S_LAA_H0245D_5951692@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0245D_JAKP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H0245D_JAKH@",
+        "1 WIFE @I_LAA_H0245D_JAKW@",
+        "1 CHIL @I_LAA_SZOSTEK_0845_JAKUBIAK@",
+        "1 SOUR @S_LAA_H0245D_1747728@"
       ]
     },
     {
@@ -109281,6 +110007,16 @@
       ]
     },
     {
+      "id": "S_LAA_H0245D_1747728",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1747728, Nowe Miasto nad Wartą civil marriage 1882, Michael Szóstek and Agnes Jakubiak, daughter of Casper Jakubiak and Anna Kowalska (deceased); archival register 1912/3/26, scan 81; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1406798#scan81"
+      ]
+    },
+    {
       "id": "S_LAA_ZERKOW_1896_69_NAMYSLOWSKA",
       "kind": "SOUR",
       "before": null,
@@ -119571,6 +120307,186 @@
       ]
     },
     {
+      "id": "S_LAA_H0245R_BASILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 90827, original register citations St-Sulpice B24 and S14, marriage register 22 Jan 1753, Longue-Pointe B30 #12074, Lacasse burial 23 Jun 1805. Original register images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=90827"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245R_MORIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionnaire Émile Morin, PDF pp. 526–527, Huard-11/12, PRDH FUIAMAJ 2009; parish baptism, marriage and burial dates, original register images uninspected.",
+        "1 WWW https://genealogieroy.ca/Livres/Dictionnaire%20Morin.pdf#page=526"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245R_LOUISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 112745/112744, Saint-Sulpice marriage 30 Jan 1775, birth/baptism 25 Dec 1757 and burial 21 Oct 1823; husband Jean-Baptiste son Claude Perrault and Marie-Josephte Rivet. Original register images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=112745"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245H_1293522",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1293522, Répertoire de la paroisse de St-Liguori de Montcalm (birth 16 July 1925); St-Alexis parish marriage 25 May 1946 (1852–1993); parent household 1235937, originals uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1293522"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245H_RENEGRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Liguori cemetery, France Desmarais, September 2020 transcription, photo 448337: René Lépine 1925–1993.",
+        "1 WWW https://www.cimetieresduquebec.ca/lanaudiere/st-ligori/photos/448337/"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_4802924",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4802924, Żerków death 1895, Wojciech Izydorczyk aged 55, son of Wawrzyn and Anna Szostek, spouse Katharina Panczak; archival register 773/3/69, scan 84; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962593#scan84"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_3851375",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3851375, Żerków Catholic birth/baptism 1822 act 10, Marianna daughter of Joannes Szostek and Rosalia Rosieyka; archival register 3570/4/5, scan 4; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1493344#scan4"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_5184625",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5184625, Żerków death 1918, Katharina Panczak aged 74, spouse Adalbert Izydorczyk; archival register 773/3/209, scan 5; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450318#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_1530238",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1530238, Żerków birth 1877, Maciej, son of Wojciech Izydorczyk and Catharina Panczak; archival register 772/1/10, scan 26; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962367#scan26"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_894118",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 894118, Żerków birth 1879, Johann, same parents; archival register 772/1/16, scan 87; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962369#scan87"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_1010132",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1010132, Żerków death 1879, Johann, same parents, age 30 minutes; archival register 772/3/18, scan 51; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962415#scan51"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_904946",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 904946, Żerków birth 1880, Pelagia, same parents; archival register 772/1/19, scan 195; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962370#scan195"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_4304118",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4304118, Żerków marriage 1900, Kasimir Wawrzyniak aged 27 son of Franz and Apollonia Stefaniak, Pelagia Izydorczyk aged 20 daughter of Adalbert and Katharina Panczak; archival register 773/2/84, scan 52; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962545#scan52"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_5951692",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5951692, Bronisław marriage 1912, Josef Bartkowiak aged 28 son of Anton and Agnes Kaźmierczak, widow Pelagia Wawrzyniak geb. Izydorczyk aged 32 daughter of Adalbert deceased and Katharina Panczak; archival register 1832/3/228, scan 38; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/6045548#scan38"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_933678",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 933678, Żerków birth 1883, Ignatz, same parents; archival register 772/1/28, scan 117; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962373#scan117"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_954141",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 954141, Żerków birth 1887, Anton, same parents; archival register 773/1/43, scan 82; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962481#scan82"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_4054435",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4054435, Żerków marriage 1899, Michael Izydorczak aged 25 son of Adalbert Izydorczak and Katharina Panczak, Marianna Glapa aged 21 daughter of Valentin Glapa and Marianna Odasz; archival register 773/2/81, scan 72; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962544#scan72"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245D_5570966",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5570966, Bronisław death 1912, Kasimir Wawrzyniak age 39 son of Franz and Apollonia, spouse Pelagia Izydorczyk; archival register 1832/4/215, scan 25; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/2817794#scan25"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -119728,6 +120644,16 @@
       "add": [
         "1 TITL GFAN family 8701: Jean son of Guy Cousineau and Marie Pepuchon, approximate 1659 birth, 1690 Montréal marriage to Jeanne Bénard and 1731 burial; distinct from Marguerite’s purported parents",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=8701"
+      ]
+    },
+    {
+      "id": "S_LAA_H0245R_GABRIEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 155048, St-Sulpice parish repertory 1706–1992; Gabriel baptism 15 Feb 1718, death 1 Sep 1771 burial 2 Sep; marriage 12 Nov 1742, spouse Marie-Anne Rivet born 13 Dec 1723 to Nicolas Rivet and Marie-Anne Langlois. Original scans uninspected. Later claimed death is a Catherine namesake, held.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=155048"
       ]
     },
     {

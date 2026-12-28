@@ -1,3 +1,4 @@
+import { openLineageReport } from './lineage-report.js';
 import { remarkableLifeFor } from './remarkable-lives.js';
 import { familyDisplayIndex } from './family-display.js';
 import { APP_VERSION } from './version.js';
@@ -78,6 +79,7 @@ const PEOPLE_INDEX_BATCH = 50;
 let alphabeticalPeople = [];
 let portraitPeople = [];
 let privateFamilyAccess = false;
+let lineageSession = null;
 let privatePhotoViewer, privatePhotoUploader;
 let manualBadgeStore;
 let peopleIndexPage = 0;
@@ -104,6 +106,7 @@ async function boot() {
   // Renew the archive session before capturing its token for protected views.
   [publicFamily] = await Promise.all([loadFamily(), profilePhotos.restoreArchiveSession()]);
   const privateSession = watchPrivateFamilySession(window);
+  lineageSession = privateSession;
   const accountLink = document.getElementById('treeAccountLink');
   if (accountLink && privateSession.token) {
     accountLink.textContent = 'Account';
@@ -582,6 +585,7 @@ function showPerson(person) {
       ${person.privateRelative ? '' : `<button type="button" id="galleryBtn">Photos (${photoCount ?? '…'})</button>
       <button type="button" id="notesBtn">Notes (${noteCount})</button>`}
       ${person.privateRelative ? '' : `<button type="button" id="personPlacesBtn">Places (${placeCount})</button>`}
+      <button type="button" id="lineageReportBtn">Lineage report</button>
       <button type="button" data-open-person-family aria-controls="treeFamilyPicker" aria-expanded="false" hidden>Family</button>
     </div>
     ${story ? `<div class="note-card remarkable-life"><div class="note-meta"><strong>Remarkable life</strong><span>${escapeHtml(story.source)}</span></div><a href="${escapeHtml(story.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(story.title)}</a></div>` : ''}
@@ -641,6 +645,11 @@ function showPerson(person) {
     });
   });
   document.getElementById('notesBtn')?.addEventListener('click', () => showNotes(person));
+  const lineageButton = details.querySelector('#lineageReportBtn');
+  lineageButton?.addEventListener('click', () => openLineageReport({
+    getGraph: () => family, subjectId: person.id, opener: lineageButton,
+    authorized: () => !privateFamilyAccess || lineageSession?.valid() === true,
+  }));
   const recordsButton = details.querySelector('#personRecordsBtn');
   recordsButton?.addEventListener('click', () => showPersonRecords(person, recordsButton));
   document.getElementById('personPlacesBtn')?.addEventListener('click', () => void showPlaces({ personId: person.id }));

@@ -44,3 +44,40 @@
 .private-photo-upload label{display:grid;gap:.3rem}
 .private-photo-upload label[hidden]{display:none}
 .private-photo-upload input[type=checkbox]{justify-self:start}
+
+/* Readable report preview and native PDF print layout. */
+.lineage-report-dialog{box-sizing:border-box;width:min(56rem,calc(100vw - 1.25rem));max-height:calc(100dvh - 1.25rem);padding:0;margin:auto;overflow:auto;background:#fcf8ef;color:#30261c;border:1px solid #8b6338;box-shadow:0 16px 50px #28190766}
+.lineage-report-dialog::backdrop{background:#201409a8}
+.lineage-report-tools{position:sticky;top:0;z-index:1;padding:14px 20px;background:#ead4a4;border-bottom:1px solid #b99560}
+.lineage-report-tools h2{margin:0 0 10px;font-size:21px}
+.lineage-report-buttons{display:flex;flex-wrap:wrap;gap:7px}
+.lineage-report-buttons button,.lineage-report-buttons select{font:inherit;font-size:14px;min-height:44px;border:1px solid #987044;background:#fff8e6;color:#30261c;padding:8px 12px;border-radius:3px}
+.lineage-report-buttons button{cursor:pointer}
+.lineage-report-buttons button:focus-visible,.lineage-report-buttons select:focus-visible{outline:2px solid #4d3218;outline-offset:2px}
+.lineage-report-content,.lineage-print-root{padding:24px 32px;line-height:1.42;font-family:Georgia,serif}
+.lineage-report-content h1,.lineage-print-root h1{font-size:30px;margin:4px 0 8px;overflow-wrap:anywhere}
+.lineage-eyebrow{font:600 11px system-ui;letter-spacing:.16em;color:#806440;margin:0}
+.lineage-totals{font-weight:700;color:#63472c;margin:.3em 0}
+.lineage-scope-note{font-size:13px;color:#5f574c;margin:8px 0 18px}
+.lineage-direction{font-size:23px;margin:24px 0 12px;border-bottom:2px solid #ac8d5f;padding-bottom:5px}
+.lineage-generation-label{font-size:16px;line-height:1.4;background:#e9dfcb;padding:7px 10px;margin:0 0 10px}
+.lineage-person{margin:0 0 14px;padding:0 0 12px;border-bottom:1px solid #d9cbb5;overflow-wrap:anywhere}
+.lineage-person h4{font-size:17px;font-weight:700;margin:0 0 5px}
+.lineage-person dl{display:grid;gap:4px;margin:0}
+.lineage-person dl>div{display:grid;grid-template-columns:minmax(8rem,26%) 1fr;gap:6px}
+.lineage-person dt{font:600 12px/1.4 system-ui;color:#72573c}
+.lineage-person dd{font-size:14px;margin:0}
+.lineage-print-root{display:none}
+@media(max-width:520px){.lineage-report-tools{padding:10px 12px}.lineage-report-content{padding:16px}.lineage-report-content h1{font-size:25px}.lineage-report-buttons select{flex-basis:100%;width:100%}.lineage-report-buttons button{flex:1;padding:6px}.lineage-person dl>div{grid-template-columns:1fr;gap:1px}.lineage-person dd{margin-bottom:4px}}
+@media print{
+  html:has(body.lineage-printing),body.lineage-printing{height:auto!important;min-height:0!important;overflow:visible!important;background:white!important;color:black!important}
+  body.lineage-printing>*:not(.lineage-print-root){display:none!important}
+  body.lineage-printing .lineage-print-root{display:block!important;position:static!important;padding:0!important;margin:0!important;max-height:none!important;overflow:visible!important;color:#181818}
+  .lineage-print-root .lineage-person{break-inside:avoid;page-break-inside:avoid}
+  .lineage-print-root .lineage-direction,.lineage-print-root .lineage-generation-label{break-after:avoid;page-break-after:avoid;color:#222}
+  .lineage-print-root .lineage-generation-label{background:#eee;border-top:1px solid #777;padding:5px 0}
+  .lineage-print-root .lineage-person h4{font-size:12pt}
+  .lineage-print-root .lineage-person dt,.lineage-print-root .lineage-person dd{font-size:10.5pt;color:#222}
+  .lineage-print-root .lineage-scope-note{font-size:10.5pt;color:#444}
+  @page{size:letter;margin:.65in}
+}

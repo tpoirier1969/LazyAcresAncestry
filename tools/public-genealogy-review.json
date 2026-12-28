@@ -25877,7 +25877,8 @@
       "take": [
         "BIRT",
         "BURI",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_H0145R_LEMAS@"
       ],
       "drop": [
         "BIRT",
@@ -26065,6 +26066,69 @@
     },
     {
       "id": "I_LAA_H0045H_851728"
+    },
+    {
+      "id": "I40538615914",
+      "take": [
+        "SOUR @S_LAA_H0145R_LAPERCHE_PARENT@"
+      ]
+    },
+    {
+      "id": "I40538615300",
+      "take": [
+        "SOUR @S_LAA_H0145R_LAPERCHE_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_H0145R_AMIEL"
+    },
+    {
+      "id": "I_LAA_H0145R_AMIEL_S"
+    },
+    {
+      "id": "I_LAA_H0145R_PELLETIER"
+    },
+    {
+      "id": "I_LAA_H0145R_PELLETIER_S"
+    },
+    {
+      "id": "I_LAA_H0145R_PAUL"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS1"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS2"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS3"
+    },
+    {
+      "id": "I_LAA_H0145H_1318802"
+    },
+    {
+      "id": "I_LAA_H0145H_1318803"
+    },
+    {
+      "id": "I_LAA_H0145H_1683823"
+    },
+    {
+      "id": "I_LAA_H0145H_2310648"
+    },
+    {
+      "id": "I_LAA_H0145H_2310647"
+    },
+    {
+      "id": "I_LAA_H0145H_1235940"
+    },
+    {
+      "id": "I_LAA_H0145H_1235939"
+    },
+    {
+      "id": "I_LAA_H0145H_1235936"
+    },
+    {
+      "id": "I_LAA_H0145H_1235937"
     }
   ],
   "families": [
@@ -33561,7 +33625,10 @@
       "id": "F_LAA_H1145H_58796_0"
     },
     {
-      "id": "F_LAA_H1145H_479126_0"
+      "id": "F_LAA_H1145H_479126_0",
+      "take": [
+        "CHIL @I_LAA_H0145H_1318802@"
+      ]
     },
     {
       "id": "F_LAA_H1145H_1094797_0"
@@ -34551,7 +34618,10 @@
       ]
     },
     {
-      "id": "F_LAA_H2345R_MARIE"
+      "id": "F_LAA_H2345R_MARIE",
+      "take": [
+        "CHIL @I_LAA_H0145R_PAUL@"
+      ]
     },
     {
       "id": "F_LAA_H2345R_FRANCOIS",
@@ -34603,7 +34673,11 @@
       "id": "F_LAA_H2345D_SMUL"
     },
     {
-      "id": "F_LAA_H0045R_AMIEL"
+      "id": "F_LAA_H0045R_AMIEL",
+      "take": [
+        "CHIL @I_LAA_H0145R_AMIEL@",
+        "CHIL @I_LAA_H0145R_PELLETIER@"
+      ]
     },
     {
       "id": "F_LAA_H0045R_LAURENT"
@@ -34631,6 +34705,46 @@
     },
     {
       "id": "F_LAA_H0045H_851727"
+    },
+    {
+      "id": "F42",
+      "drop": [
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_H0145R_LAPERCHE_PARENT@"
+      ]
+    },
+    {
+      "id": "F_LAA_H0145R_AMIEL"
+    },
+    {
+      "id": "F_LAA_H0145R_PELLETIER"
+    },
+    {
+      "id": "F_LAA_H0145R_PAUL1"
+    },
+    {
+      "id": "F_LAA_H0145R_PAUL2"
+    },
+    {
+      "id": "F_LAA_H0145R_PAUL3"
+    },
+    {
+      "id": "F_LAA_H0145H_1318802"
+    },
+    {
+      "id": "F_LAA_H0145H_1683823"
+    },
+    {
+      "id": "F_LAA_H0145H_2310648"
+    },
+    {
+      "id": "F_LAA_H0145H_1235940"
+    },
+    {
+      "id": "F_LAA_H0145H_1235937"
     }
   ],
   "retire": [
@@ -67699,6 +67813,121 @@
       "id": "I_LAA_H0045H_851727",
       "sourceId": "S_LAA_H0045H_ELECTION1973",
       "url": "https://www.bibliotheque.assnat.qc.ca/guides/fr/elections-au-quebec-depuis-1867/17879-election-generale-de-1973"
+    },
+    {
+      "id": "I40538615914",
+      "sourceId": "S_LAA_H0145R_LAPERCHE_PARENT",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9014"
+    },
+    {
+      "id": "I40538615300",
+      "sourceId": "S_LAA_H0145R_LAPERCHE_PARENT",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9014"
+    },
+    {
+      "id": "I352251011155",
+      "sourceId": "S_LAA_H0145R_LEMAS",
+      "url": "https://sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V40-N304.pdf#page=8"
+    },
+    {
+      "id": "I_LAA_H0145R_AMIEL",
+      "sourceId": "S_LAA_H0145R_AMIEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1204030"
+    },
+    {
+      "id": "I_LAA_H0145R_AMIEL_S",
+      "sourceId": "S_LAA_H0145R_AMIEL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1204030"
+    },
+    {
+      "id": "I_LAA_H0145R_PELLETIER",
+      "sourceId": "S_LAA_H0145R_PELLETIER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1606222"
+    },
+    {
+      "id": "I_LAA_H0145R_PELLETIER_S",
+      "sourceId": "S_LAA_H0145R_PELLETIER",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1606222"
+    },
+    {
+      "id": "I_LAA_H0145R_PAUL",
+      "sourceId": "S_LAA_H0145R_PAUL",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1098293"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS1",
+      "sourceId": "S_LAA_H0145R_PAULS1",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1098294"
+    },
+    {
+      "id": "I_LAA_H0145R_PAUL",
+      "sourceId": "S_LAA_H0145R_PAULS1",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1098294"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS2",
+      "sourceId": "S_LAA_H0145R_PAULS2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1098295"
+    },
+    {
+      "id": "I_LAA_H0145R_PAUL",
+      "sourceId": "S_LAA_H0145R_PAULS2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=1098295"
+    },
+    {
+      "id": "I_LAA_H0145R_PAULS3",
+      "sourceId": "S_LAA_H0145R_PAULS3",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=95628"
+    },
+    {
+      "id": "I_LAA_H0145R_PAUL",
+      "sourceId": "S_LAA_H0145R_PAULS3",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?lng=fr&pid=95628"
+    },
+    {
+      "id": "I_LAA_H0145H_1318802",
+      "sourceId": "S_LAA_H0145H_1318802",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1318802&partID=1318803"
+    },
+    {
+      "id": "I_LAA_H0145H_1318803",
+      "sourceId": "S_LAA_H0145H_1318802",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1318802&partID=1318803"
+    },
+    {
+      "id": "I_LAA_H0145H_1683823",
+      "sourceId": "S_LAA_H0145H_1683823",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1683823"
+    },
+    {
+      "id": "I_LAA_H0145H_2310648",
+      "sourceId": "S_LAA_H0145H_2310648",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2310648"
+    },
+    {
+      "id": "I_LAA_H0145H_2310647",
+      "sourceId": "S_LAA_H0145H_2310648",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2310648"
+    },
+    {
+      "id": "I_LAA_H0145H_1235940",
+      "sourceId": "S_LAA_H0145H_1235940",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1235940"
+    },
+    {
+      "id": "I_LAA_H0145H_1235939",
+      "sourceId": "S_LAA_H0145H_1235940",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1235940"
+    },
+    {
+      "id": "I_LAA_H0145H_1235936",
+      "sourceId": "S_LAA_H0145H_1235937",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1235937"
+    },
+    {
+      "id": "I_LAA_H0145H_1235937",
+      "sourceId": "S_LAA_H0145H_1235937",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1235937"
     }
   ],
   "historicalAliasEvidence": [

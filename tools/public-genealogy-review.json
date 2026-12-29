@@ -31004,8 +31004,174 @@
     {
       "id": "I40538615138",
       "drop": [
-        "FAMS @F1964@"
+        "FAMS @F1964@",
+        "FAMS @F1965@",
+        "FAMS @F1966@"
+      ],
+      "take": [
+        "SOUR @S_LAA_B107_BRISARD@"
       ]
+    },
+    {
+      "id": "I350045288357",
+      "take": [
+        "FAMS @F1965@",
+        "SOUR @S_LAA_B107_STAMAND@",
+        "SOUR @S_LAA_B107_STAMANDIDX@",
+        "DEAT",
+        "BURI"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350045287910",
+      "take": [
+        "SEX",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_ST_ANT",
+      "take": [
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_ST_LOUIS",
+      "take": [
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_ST_AGATHE",
+      "take": [
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_ST_JF",
+      "take": [
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_ST_JL",
+      "take": [
+        "SOUR @S_LAA_B107_STAMAND@"
+      ]
+    },
+    {
+      "id": "I350045287906",
+      "drop": [
+        "FAMS @F1963@",
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_B107_GERLAISE@",
+        "NOTE"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_MJOSEPHGERLAISE",
+      "take": [
+        "SOUR @S_LAA_B107_LESAGE@",
+        "SOUR @S_LAA_B107_LESAGE2@"
+      ]
+    },
+    {
+      "id": "I350045288806",
+      "take": [
+        "SOUR @S_LAA_B107_LESAGE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_MJLESAGE",
+      "take": [
+        "SOUR @S_LAA_B107_LESAGE2@"
+      ]
+    },
+    {
+      "id": "I350045288801",
+      "take": [
+        "FAMC @F_LAA_B107_TRUDEL@",
+        "NAME",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B107_TRUDEL@",
+        "SOUR @S_LAA_B107_GERLAISE@"
+      ],
+      "drop": [
+        "FAMC @F2174@",
+        "NAME",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B107_JEANTRUDEL",
+      "take": [
+        "SOUR @S_LAA_B107_TRUDEL2@"
+      ]
+    },
+    {
+      "id": "I350045305195",
+      "take": [
+        "FAMS @F_LAA_B107_TRUDEL@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B107_TRUDEL@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350045288813",
+      "drop": [
+        "DEAT"
+      ],
+      "take": [
+        "SOUR @S_LAA_B107_LESAGE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B107H_FELIX"
+    },
+    {
+      "id": "I_LAA_B107H_CECILE"
+    },
+    {
+      "id": "I_LAA_B107H_GERARD"
+    },
+    {
+      "id": "I_LAA_B107H_OLIVA"
+    },
+    {
+      "id": "I_LAA_B107H_ALEX"
+    },
+    {
+      "id": "I_LAA_B107H_CAROLINE"
+    },
+    {
+      "id": "I_LAA_B107H_MARIE"
+    },
+    {
+      "id": "I_LAA_B107H_JANVIER"
+    },
+    {
+      "id": "I_LAA_B107H_THEO"
+    },
+    {
+      "id": "I_LAA_B107H_ANNE"
+    },
+    {
+      "id": "I_LAA_B107H_LUCE"
+    },
+    {
+      "id": "I_LAA_B107H_PIERRE"
     }
   ],
   "families": [
@@ -41923,6 +42089,87 @@
     },
     {
       "id": "F_LAA_B106H_ALCIDE"
+    },
+    {
+      "id": "F1965",
+      "drop": [
+        "MARR",
+        "WIFE @I40538615138@"
+      ],
+      "take": [
+        "WIFE @I350045288357@",
+        "MARR",
+        "SOUR @S_LAA_B107_STAMAND@",
+        "SOUR @S_LAA_B107_STAMANDIDX@",
+        "CHIL @I_LAA_B107_ST_ANT@",
+        "CHIL @I_LAA_B107_ST_LOUIS@",
+        "CHIL @I_LAA_B107_ST_AGATHE@",
+        "CHIL @I_LAA_B107_ST_JF@",
+        "CHIL @I_LAA_B107_ST_JL@"
+      ]
+    },
+    {
+      "id": "F2172",
+      "take": [
+        "CHIL @I_LAA_B107_MJOSEPHGERLAISE@",
+        "MARR",
+        "SOUR @S_LAA_B107_GERLAISE@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1963",
+      "take": [
+        "WIFE @I_LAA_B107_MJOSEPHGERLAISE@",
+        "MARR",
+        "SOUR @S_LAA_B107_LESAGE@",
+        "CHIL @I_LAA_B107_MJLESAGE@"
+      ],
+      "drop": [
+        "WIFE @I350045287906@"
+      ]
+    },
+    {
+      "id": "F2174",
+      "drop": [
+        "CHIL @I350045288801@"
+      ]
+    },
+    {
+      "id": "F_LAA_B107_TRUDEL",
+      "take": [
+        "SOUR @S_LAA_B107_TRUDEL2@"
+      ]
+    },
+    {
+      "id": "F1961",
+      "drop": [
+        "MARR"
+      ],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B107_BRISARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B107H_FELIX"
+    },
+    {
+      "id": "F_LAA_B107H_GERARD"
+    },
+    {
+      "id": "F_LAA_B107H_ALEX"
+    },
+    {
+      "id": "F_LAA_B107H_MARIE"
+    },
+    {
+      "id": "F_LAA_B107H_THEO"
+    },
+    {
+      "id": "F_LAA_B107H_LUCE"
     }
   ],
   "retire": [
@@ -42264,7 +42511,9 @@
     "I350134541696",
     "F2113",
     "I350045287907",
-    "F1964"
+    "F1964",
+    "I350045287911",
+    "F1966"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -83873,6 +84122,181 @@
       "id": "I350009564241",
       "sourceId": "S_LAA_B106_RENE_INDEX",
       "url": "https://www.mesaieux.com/genealogy/rene_coutu"
+    },
+    {
+      "id": "I40538615138",
+      "sourceId": "S_LAA_B107_BRISARD",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=11309"
+    },
+    {
+      "id": "I350045288357",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I350045288357",
+      "sourceId": "S_LAA_B107_STAMANDIDX",
+      "url": "https://www.mesaieux.com/genealogie/laurent_st-amant"
+    },
+    {
+      "id": "I350045287910",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I_LAA_B107_ST_ANT",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I_LAA_B107_ST_LOUIS",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I_LAA_B107_ST_AGATHE",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I_LAA_B107_ST_JF",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I_LAA_B107_ST_JL",
+      "sourceId": "S_LAA_B107_STAMAND",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=150942"
+    },
+    {
+      "id": "I350045287906",
+      "sourceId": "S_LAA_B107_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B107_MJOSEPHGERLAISE",
+      "sourceId": "S_LAA_B107_LESAGE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9926"
+    },
+    {
+      "id": "I_LAA_B107_MJOSEPHGERLAISE",
+      "sourceId": "S_LAA_B107_LESAGE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=55348"
+    },
+    {
+      "id": "I350045288806",
+      "sourceId": "S_LAA_B107_LESAGE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=55348"
+    },
+    {
+      "id": "I_LAA_B107_MJLESAGE",
+      "sourceId": "S_LAA_B107_LESAGE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=55348"
+    },
+    {
+      "id": "I350045288801",
+      "sourceId": "S_LAA_B107_TRUDEL",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000482"
+    },
+    {
+      "id": "I350045288801",
+      "sourceId": "S_LAA_B107_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B107_JEANTRUDEL",
+      "sourceId": "S_LAA_B107_TRUDEL2",
+      "url": "https://genealogie.quebec/stemma4web/info/9351"
+    },
+    {
+      "id": "I350045305195",
+      "sourceId": "S_LAA_B107_TRUDEL",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000482"
+    },
+    {
+      "id": "I350045288813",
+      "sourceId": "S_LAA_B107_LESAGE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=55348"
+    },
+    {
+      "id": "I_LAA_B107H_FELIX",
+      "sourceId": "S_LAA_B107H_FELIX",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071743"
+    },
+    {
+      "id": "I_LAA_B107H_CECILE",
+      "sourceId": "S_LAA_B107H_FELIX",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071743"
+    },
+    {
+      "id": "I_LAA_B107H_GERARD",
+      "sourceId": "S_LAA_B107H_GERARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2248519"
+    },
+    {
+      "id": "I_LAA_B107H_OLIVA",
+      "sourceId": "S_LAA_B107H_GERARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2248519"
+    },
+    {
+      "id": "I_LAA_B107H_ALEX",
+      "sourceId": "S_LAA_B107H_ALEX",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=803930"
+    },
+    {
+      "id": "I_LAA_B107H_CAROLINE",
+      "sourceId": "S_LAA_B107H_ALEX",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=803930"
+    },
+    {
+      "id": "I_LAA_B107H_MARIE",
+      "sourceId": "S_LAA_B107H_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=764495"
+    },
+    {
+      "id": "I_LAA_B107H_JANVIER",
+      "sourceId": "S_LAA_B107H_MARIE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=764495"
+    },
+    {
+      "id": "I_LAA_B107H_THEO",
+      "sourceId": "S_LAA_B107H_THEO",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=640944"
+    },
+    {
+      "id": "I_LAA_B107H_THEO",
+      "sourceId": "S_LAA_B107H_THEOIDX",
+      "url": "https://www.mesaieux.com/genealogy/marie_cayouette"
+    },
+    {
+      "id": "I_LAA_B107H_ANNE",
+      "sourceId": "S_LAA_B107H_THEO",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=640944"
+    },
+    {
+      "id": "I_LAA_B107H_ANNE",
+      "sourceId": "S_LAA_B107H_THEOIDX",
+      "url": "https://www.mesaieux.com/genealogy/marie_cayouette"
+    },
+    {
+      "id": "I_LAA_B107H_LUCE",
+      "sourceId": "S_LAA_B107H_LUCE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=772047"
+    },
+    {
+      "id": "I_LAA_B107H_LUCE",
+      "sourceId": "S_LAA_B107H_LUCEIDX",
+      "url": "https://www.mesaieux.com/genealogy/luce_arsenault"
+    },
+    {
+      "id": "I_LAA_B107H_PIERRE",
+      "sourceId": "S_LAA_B107H_LUCE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=772047"
+    },
+    {
+      "id": "I_LAA_B107H_PIERRE",
+      "sourceId": "S_LAA_B107H_LUCEIDX",
+      "url": "https://www.mesaieux.com/genealogy/luce_arsenault"
     }
   ],
   "historicalAliasEvidence": [

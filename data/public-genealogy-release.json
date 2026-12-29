@@ -89751,7 +89751,8 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_B106_RENE@",
-        "1 SOUR @S_LAA_B106_RENE@"
+        "1 SOUR @S_LAA_B106_RENE@",
+        "1 SOUR @S_LAA_B106_RENE_INDEX@"
       ]
     },
     {
@@ -90229,6 +90230,15 @@
         "1 SOUR @S_LAA_B106H_ALCIDE@",
         "1 SOUR @S_LAA_B106H_ALCIDEIDX@"
       ]
+    },
+    {
+      "id": "I40538615138",
+      "kind": "INDI",
+      "before": "2eb6eba943fbc2586ce14e67bc7bcb5711ed907401d3bdb5bf2a205dfbf138d2",
+      "drop": [
+        "1 FAMS @F1964@"
+      ],
+      "add": []
     },
     {
       "id": "F535",
@@ -158931,6 +158941,16 @@
       ]
     },
     {
+      "id": "S_LAA_B106_RENE_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux vital marriage index, René Coutu and Marguerite St-Germain, Maskinongé 1749, independent index corroborating NosOrigines 28 Jan 1749 and distinguishing Marguerite from Marie-Louise married Jacques Coutu 1748. Original acts uninspected.",
+        "1 WWW https://www.mesaieux.com/genealogy/rene_coutu"
+      ]
+    },
+    {
       "id": "S_LAA_B106_CHAPDELAINE",
       "kind": "SOUR",
       "before": null,
@@ -162386,6 +162406,22 @@
       "retire": true
     },
     {
+      "id": "I350045287907",
+      "kind": "INDI",
+      "before": "c65a20137aaf6dddac523c21c2afd178b285bbaeb1fb64987c4f4a24a2c2a02e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1964",
+      "kind": "FAM",
+      "before": "3ff658b329ca948e9683bc9c82deadbb7d19911de5b5f864e65a22900d1baca8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -162797,6 +162833,10 @@
     [
       "I352251119955",
       "I350134544543"
+    ],
+    [
+      "I350045287907",
+      "I350009564241"
     ]
   ],
   "aliasHistoricalYears": [

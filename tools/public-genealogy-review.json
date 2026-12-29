@@ -30873,7 +30873,8 @@
       "id": "I350009564241",
       "take": [
         "FAMS @F_LAA_B106_RENE@",
-        "SOUR @S_LAA_B106_RENE@"
+        "SOUR @S_LAA_B106_RENE@",
+        "SOUR @S_LAA_B106_RENE_INDEX@"
       ]
     },
     {
@@ -30999,6 +31000,12 @@
     },
     {
       "id": "I_LAA_B106H_BLANCHE"
+    },
+    {
+      "id": "I40538615138",
+      "drop": [
+        "FAMS @F1964@"
+      ]
     }
   ],
   "families": [
@@ -42255,7 +42262,9 @@
     "I350134544559",
     "F1435",
     "I350134541696",
-    "F2113"
+    "F2113",
+    "I350045287907",
+    "F1964"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -83859,6 +83868,11 @@
       "id": "I_LAA_B106H_BLANCHE",
       "sourceId": "S_LAA_B106H_ALCIDEIDX",
       "url": "https://www.mesaieux.com/genealogy/alcide_arsenault"
+    },
+    {
+      "id": "I350009564241",
+      "sourceId": "S_LAA_B106_RENE_INDEX",
+      "url": "https://www.mesaieux.com/genealogy/rene_coutu"
     }
   ],
   "historicalAliasEvidence": [

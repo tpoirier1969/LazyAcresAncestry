@@ -86375,7 +86375,8 @@
         "1 DEAT\n2 DATE 1895\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B95D_4802950@",
         "1 FAMS @F_LAA_B95D_PANCZAK_1864@",
         "1 SOUR @S_LAA_B95D_MARR1864@",
-        "1 SOUR @S_LAA_B95D_4802950@"
+        "1 SOUR @S_LAA_B95D_4802950@",
+        "1 FAMC @F_LAA_B96D_STEFAN_AGNES@"
       ]
     },
     {
@@ -86498,7 +86499,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1887\n2 SOUR @S_LAA_B95D_954066@",
         "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
-        "1 SOUR @S_LAA_B95D_954066@"
+        "1 SOUR @S_LAA_B95D_954066@",
+        "1 FAMS @F_LAA_B96D_FRANZ_GRZELAK@",
+        "1 SOUR @S_LAA_B96D_7795855@"
       ]
     },
     {
@@ -86574,6 +86577,524 @@
       "add": [
         "1 SOUR @S_LAA_B95_SD763075@",
         "1 SOUR @S_LAA_B95_SD376@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_STEFAN_PANCZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stefan /Pańczak/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_B96D_STEFAN_AGNES@",
+        "1 SOUR @S_LAA_B95D_4802950@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_AGNES_PRZYGODZKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnes /Przygodzka/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_B96D_STEFAN_AGNES@",
+        "1 SOUR @S_LAA_B95D_4802950@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_LUDWIKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ludwika /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1888\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_985760@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 FAMS @F_LAA_B96D_LUDWIKA_UNION@",
+        "1 SOUR @S_LAA_B96D_985760@",
+        "1 SOUR @S_LAA_B96D_4224502@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_LUDWIKA_SPOUSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislaus /Furmaniak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1876\n2 SOUR @S_LAA_B96D_4224502@",
+        "1 FAMS @F_LAA_B96D_LUDWIKA_UNION@",
+        "1 SOUR @S_LAA_B96D_4224502@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_JAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1885\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_924161@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 FAMS @F_LAA_B96D_JAN_UNION@",
+        "1 SOUR @S_LAA_B96D_924161@",
+        "1 SOUR @S_LAA_B96D_7091338@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_JAN_SPOUSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisława /Pietrzak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891\n2 SOUR @S_LAA_B96D_7091338@",
+        "1 FAMS @F_LAA_B96D_JAN_UNION@",
+        "1 SOUR @S_LAA_B96D_7091338@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_WALENTYNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walentyna /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1881\n2 SOUR @S_LAA_B96D_5108231@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 FAMS @F_LAA_B96D_WALENTYNA_UNION@",
+        "1 SOUR @S_LAA_B96D_5108231@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_WALENTYNA_SPOUSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josef /Piasecki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1860\n2 SOUR @S_LAA_B96D_5108231@",
+        "1 FAMS @F_LAA_B96D_WALENTYNA_UNION@",
+        "1 SOUR @S_LAA_B96D_5108231@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_MARIA_GRZELAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Grzelak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1897\n2 SOUR @S_LAA_B96D_7795855@",
+        "1 FAMS @F_LAA_B96D_FRANZ_GRZELAK@",
+        "1 SOUR @S_LAA_B96D_7795855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_STANISLAUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisław /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1890\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_1097376@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 SOUR @S_LAA_B96D_1097376@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_JOZEF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józef /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1873\n2 SOUR @S_LAA_B96D_7795801@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 FAMS @F_LAA_B96D_JOZEF_GOLINSKA@",
+        "1 FAMS @F_LAA_B96D_JOZEF_BLASZAK@",
+        "1 SOUR @S_LAA_B96D_7795801@",
+        "1 SOUR @S_LAA_B96D_7845018@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_MARIANNA_GOLINSKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Golińska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1896\n2 SOUR @S_LAA_B96D_7795801@",
+        "1 FAMS @F_LAA_B96D_JOZEF_GOLINSKA@",
+        "1 SOUR @S_LAA_B96D_7795801@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96D_SEWERYNA_BLASZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Seweryna /Błaszak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1880\n2 SOUR @S_LAA_B96D_7845018@",
+        "1 FAMS @F_LAA_B96D_JOZEF_BLASZAK@",
+        "1 SOUR @S_LAA_B96D_7845018@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1268359",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermeline /Gravel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JUN 1875\n2 PLAC Saint-Gabriel de Brandon, Québec, Canada\n2 SOUR @S_LAA_B96H_1268359@",
+        "1 DEAT\n2 DATE 1897\n2 PLAC Slatersville, Rhode Island, USA\n2 SOUR @S_LAA_B96H_1268359@",
+        "1 FAMC @F_LAA_B95H_1555600@",
+        "1 FAMS @F_LAA_B96H_1268359@",
+        "1 SOUR @S_LAA_B96H_1268359@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1268359_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Oscar /Vadnais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 SEP 1873\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1268359@",
+        "1 DEAT\n2 DATE 23 FEB 1931\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1268359@",
+        "1 FAMS @F_LAA_B96H_1268359@",
+        "1 SOUR @S_LAA_B96H_1268359@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1314064",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose-Alba /Hervieux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 APR 1887\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1314064@",
+        "1 DEAT\n2 DATE 10 NOV 1918\n2 PLAC Saint-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1314064@",
+        "1 FAMC @F_LAA_B95H_1321089@",
+        "1 FAMS @F_LAA_B96H_1314064@",
+        "1 SOUR @S_LAA_B96H_1314064@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1314064_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Piette/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 MAY 1887\n2 PLAC Saint-Norbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1314064@",
+        "1 DEAT\n2 DATE 26 JAN 1976\n2 PLAC Sorel, Québec, Canada\n2 SOUR @S_LAA_B96H_1314064@",
+        "1 FAMS @F_LAA_B96H_1314064@",
+        "1 SOUR @S_LAA_B96H_1314064@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1353420",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célina /Gravel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 AUG 1882\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_1353420@",
+        "1 FAMC @F_LAA_B95H_1985011@",
+        "1 FAMS @F_LAA_B96H_1353420@",
+        "1 SOUR @S_LAA_B96H_1353420@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1353420_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hercule-Azarie /Bacon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1880\n2 PLAC Sainte-Geneviève de Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1353420@",
+        "1 FAMS @F_LAA_B96H_1353420@",
+        "1 SOUR @S_LAA_B96H_1353420@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1483222",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aurore /Gravel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 MAR 1888\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_1483222@",
+        "1 DEAT\n2 DATE 1 JAN 1950\n2 PLAC Trois-Rivières, Québec, Canada\n2 SOUR @S_LAA_B96H_1483222@",
+        "1 FAMC @F_LAA_B95H_1555600@",
+        "1 FAMS @F_LAA_B96H_1483222@",
+        "1 SOUR @S_LAA_B96H_1483222@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1483222_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Delagrave/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAY 1874\n2 PLAC Saint-Paul-de-Montminy, Québec, Canada\n2 SOUR @S_LAA_B96H_1483222@",
+        "1 DEAT\n2 DATE 30 JAN 1939\n2 PLAC Trois-Rivières, Québec, Canada\n2 SOUR @S_LAA_B96H_1483222@",
+        "1 FAMS @F_LAA_B96H_1483222@",
+        "1 SOUR @S_LAA_B96H_1483222@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1491995",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomène /Hervieux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 NOV 1883\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1491995@",
+        "1 DEAT\n2 DATE 6 SEP 1941\n2 PLAC Saint-Gabriel de Brandon, Québec, Canada\n2 SOUR @S_LAA_B96H_1491995@",
+        "1 FAMC @F_LAA_B95H_1321089@",
+        "1 FAMS @F_LAA_B96H_1491995@",
+        "1 SOUR @S_LAA_B96H_1491995@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1491995_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-François-Xavier /Champagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 AUG 1881\n2 PLAC Saint-Gabriel de Brandon, Québec, Canada\n2 SOUR @S_LAA_B96H_1491995@",
+        "1 DEAT\n2 DATE 12 SEP 1944\n2 PLAC Saint-Gabriel de Brandon, Québec, Canada\n2 SOUR @S_LAA_B96H_1491995@",
+        "1 FAMS @F_LAA_B96H_1491995@",
+        "1 SOUR @S_LAA_B96H_1491995@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1496627",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Hervieux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 MAY 1885\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1496627@",
+        "1 DEAT\n2 DATE BEF 4 NOV 1980\n2 SOUR @S_LAA_B96H_1496627@",
+        "1 FAMC @F_LAA_B95H_1321089@",
+        "1 FAMS @F_LAA_B96H_1496627@",
+        "1 SOUR @S_LAA_B96H_1496627@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1496627_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Flore /Roberge/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 DEC 1885\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1496627@",
+        "1 DEAT\n2 DATE 4 NOV 1980\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1496627@",
+        "1 FAMS @F_LAA_B96H_1496627@",
+        "1 SOUR @S_LAA_B96H_1496627@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1604986",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélard-Antonio /Gravel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAY 1891\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1604986@",
+        "1 FAMC @F_LAA_B95H_1604982@",
+        "1 FAMS @F_LAA_B96H_1604986@",
+        "1 SOUR @S_LAA_B96H_1604986@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_1604986_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robertine /Lapierre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1896\n2 SOUR @S_LAA_B96H_1604986@",
+        "1 FAMS @F_LAA_B96H_1604986@",
+        "1 SOUR @S_LAA_B96H_1604986@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2000799",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David /Gravel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 OCT 1885\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2000799@",
+        "1 DEAT\n2 DATE 9 OCT 1973\n2 PLAC Saint-Jacques, Joliette, Québec, Canada\n2 SOUR @S_LAA_B96H_2000799@",
+        "1 FAMC @F_LAA_B95H_1555600@",
+        "1 FAMS @F_LAA_B96H_2000799@",
+        "1 SOUR @S_LAA_B96H_2000799@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2000799_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermina /Champagne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1887\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_2000799@",
+        "1 DEAT\n2 DATE 7 APR 1977\n2 PLAC Saint-Jacques, Joliette, Québec, Canada\n2 SOUR @S_LAA_B96H_2000799@",
+        "1 FAMS @F_LAA_B96H_2000799@",
+        "1 SOUR @S_LAA_B96H_2000799@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2050319",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Anne /St-Georges/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1904\n2 SOUR @S_LAA_B96H_2050319@",
+        "1 DEAT\n2 DATE BEF 1927\n2 SOUR @S_LAA_B96H_2050319@",
+        "1 FAMC @F_LAA_B95H_2050531@",
+        "1 FAMS @F_LAA_B96H_2050319@",
+        "1 SOUR @S_LAA_B96H_2050319@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2050319_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisée /St-Jean/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1898\n2 SOUR @S_LAA_B96H_2050319@",
+        "1 FAMS @F_LAA_B96H_2050319@",
+        "1 SOUR @S_LAA_B96H_2050319@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2320377",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Gravel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 DEC 1890\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2320377@",
+        "1 DEAT\n2 DATE 8 SEP 1953\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2320377@",
+        "1 FAMC @F_LAA_B95H_1555600@",
+        "1 FAMS @F_LAA_B96H_2320377@",
+        "1 SOUR @S_LAA_B96H_2320377@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_2320377_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Siméon /Rocheleau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 SEP 1890\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2320377@",
+        "1 DEAT\n2 DATE 4 OCT 1956\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2320377@",
+        "1 FAMS @F_LAA_B96H_2320377@",
+        "1 SOUR @S_LAA_B96H_2320377@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_478949",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucien /Hétu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAY 1915\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478949@",
+        "1 DEAT\n2 DATE 27 MAR 1971\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478949@",
+        "1 FAMC @F_LAA_B95H_89137@",
+        "1 FAMS @F_LAA_B96H_478949@",
+        "1 SOUR @S_LAA_B96H_478949@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_478949_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Blais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAY 1914\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478949@",
+        "1 DEAT\n2 DATE 25 FEB 1987\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478949@",
+        "1 FAMS @F_LAA_B96H_478949@",
+        "1 SOUR @S_LAA_B96H_478949@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_478951",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léo /Hétu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 MAY 1917\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478951@",
+        "1 DEAT\n2 DATE 1 AUG 1972\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478951@",
+        "1 FAMC @F_LAA_B95H_89137@",
+        "1 FAMS @F_LAA_B96H_478951@",
+        "1 SOUR @S_LAA_B96H_478951@"
+      ]
+    },
+    {
+      "id": "I_LAA_B96H_478951_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rollande /Larue/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 APR 1911\n2 SOUR @S_LAA_B96H_478951@",
+        "1 DEAT\n2 DATE 10 JUN 1966\n2 PLAC Saint-Roch de l’Achigan, Québec, Canada\n2 SOUR @S_LAA_B96H_478951@",
+        "1 FAMS @F_LAA_B96H_478951@",
+        "1 SOUR @S_LAA_B96H_478951@"
       ]
     },
     {
@@ -118641,7 +119162,15 @@
         "1 HUSB @I_LAA_B95H_1555600@",
         "1 WIFE @I_LAA_B95H_1555600_S@",
         "1 MARR\n2 DATE 16 FEB 1874\n2 PLAC Saint-Gabriel de Brandon, Québec, Canada\n2 SOUR @S_LAA_B95H_1555600@",
-        "1 SOUR @S_LAA_B95H_1555600@"
+        "1 SOUR @S_LAA_B95H_1555600@",
+        "1 CHIL @I_LAA_B96H_1268359@",
+        "1 SOUR @S_LAA_B96H_1268359@",
+        "1 CHIL @I_LAA_B96H_1483222@",
+        "1 SOUR @S_LAA_B96H_1483222@",
+        "1 CHIL @I_LAA_B96H_2000799@",
+        "1 SOUR @S_LAA_B96H_2000799@",
+        "1 CHIL @I_LAA_B96H_2320377@",
+        "1 SOUR @S_LAA_B96H_2320377@"
       ]
     },
     {
@@ -118653,7 +119182,9 @@
         "1 HUSB @I_LAA_B95H_1985011@",
         "1 WIFE @I_LAA_B95H_1985011_S@",
         "1 MARR\n2 DATE 4 FEB 1873\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B95H_1985011@",
-        "1 SOUR @S_LAA_B95H_1985011@"
+        "1 SOUR @S_LAA_B95H_1985011@",
+        "1 CHIL @I_LAA_B96H_1353420@",
+        "1 SOUR @S_LAA_B96H_1353420@"
       ]
     },
     {
@@ -118725,7 +119256,11 @@
         "1 HUSB @I_LAA_B95H_89137@",
         "1 WIFE @I_LAA_B95H_89137_S@",
         "1 MARR\n2 DATE 14 JAN 1913\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B95H_89137@",
-        "1 SOUR @S_LAA_B95H_89137@"
+        "1 SOUR @S_LAA_B95H_89137@",
+        "1 CHIL @I_LAA_B96H_478949@",
+        "1 SOUR @S_LAA_B96H_478949@",
+        "1 CHIL @I_LAA_B96H_478951@",
+        "1 SOUR @S_LAA_B96H_478951@"
       ]
     },
     {
@@ -118749,7 +119284,13 @@
         "1 HUSB @I_LAA_B95H_1321089_S@",
         "1 WIFE @I_LAA_B95H_1321089@",
         "1 MARR\n2 DATE 29 MAY 1881\n2 PLAC Lowell, Massachusetts, USA\n2 SOUR @S_LAA_B95H_1321089@",
-        "1 SOUR @S_LAA_B95H_1321089@"
+        "1 SOUR @S_LAA_B95H_1321089@",
+        "1 CHIL @I_LAA_B96H_1314064@",
+        "1 SOUR @S_LAA_B96H_1314064@",
+        "1 CHIL @I_LAA_B96H_1491995@",
+        "1 SOUR @S_LAA_B96H_1491995@",
+        "1 CHIL @I_LAA_B96H_1496627@",
+        "1 SOUR @S_LAA_B96H_1496627@"
       ]
     },
     {
@@ -118761,7 +119302,9 @@
         "1 HUSB @I_LAA_B95H_1604982@",
         "1 WIFE @I_LAA_B95H_1604982_S@",
         "1 MARR\n2 DATE 20 OCT 1889\n2 PLAC Fall River, Bristol, Massachusetts, USA\n2 SOUR @S_LAA_B95H_1604982@",
-        "1 SOUR @S_LAA_B95H_1604982@"
+        "1 SOUR @S_LAA_B95H_1604982@",
+        "1 CHIL @I_LAA_B96H_1604986@",
+        "1 SOUR @S_LAA_B96H_1604986@"
       ]
     },
     {
@@ -118773,7 +119316,9 @@
         "1 HUSB @I_LAA_B95H_2050531_S@",
         "1 WIFE @I_LAA_B95H_2050531@",
         "1 MARR\n2 DATE 29 FEB 1892\n2 PLAC Saint-Esprit, Montcalm, Québec, Canada\n2 SOUR @S_LAA_B95H_2050531@",
-        "1 SOUR @S_LAA_B95H_2050531@"
+        "1 SOUR @S_LAA_B95H_2050531@",
+        "1 CHIL @I_LAA_B96H_2050319@",
+        "1 SOUR @S_LAA_B96H_2050319@"
       ]
     },
     {
@@ -118841,7 +119386,12 @@
         "1 CHIL @I_LAA_B95D_JOSEFA_PANCZAK@",
         "1 CHIL @I_LAA_B95D_HEDWIG_PANCZAK@",
         "1 CHIL @I_LAA_B95D_FRANZ_PANCZAK@",
-        "1 CHIL @I_LAA_B95D_THOMAS_PANCZAK@"
+        "1 CHIL @I_LAA_B95D_THOMAS_PANCZAK@",
+        "1 CHIL @I_LAA_B96D_LUDWIKA@",
+        "1 CHIL @I_LAA_B96D_JAN@",
+        "1 CHIL @I_LAA_B96D_WALENTYNA@",
+        "1 CHIL @I_LAA_B96D_STANISLAUS@",
+        "1 CHIL @I_LAA_B96D_JOZEF@"
       ]
     },
     {
@@ -118862,6 +119412,234 @@
       "add": [
         "1 SOUR @S_LAA_B95_SD763075@",
         "1 SOUR @S_LAA_B95_SD376@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_STEFAN_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_STEFAN_PANCZAK@",
+        "1 WIFE @I_LAA_B96D_AGNES_PRZYGODZKA@",
+        "1 CHIL @I_LAA_B95D_FRANCISZEK_PANCZAK@",
+        "1 SOUR @S_LAA_B95D_4802950@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_LUDWIKA_UNION",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_LUDWIKA_SPOUSE@",
+        "1 WIFE @I_LAA_B96D_LUDWIKA@",
+        "1 MARR\n2 DATE 1905\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_4224502@",
+        "1 SOUR @S_LAA_B96D_4224502@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_JAN_UNION",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_JAN@",
+        "1 WIFE @I_LAA_B96D_JAN_SPOUSE@",
+        "1 MARR\n2 DATE 1912\n2 PLAC Mieszków, Poland\n2 SOUR @S_LAA_B96D_7091338@",
+        "1 SOUR @S_LAA_B96D_7091338@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_WALENTYNA_UNION",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_WALENTYNA_SPOUSE@",
+        "1 WIFE @I_LAA_B96D_WALENTYNA@",
+        "1 MARR\n2 DATE 1918\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_5108231@",
+        "1 SOUR @S_LAA_B96D_5108231@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_FRANZ_GRZELAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B95D_FRANZ_PANCZAK@",
+        "1 WIFE @I_LAA_B96D_MARIA_GRZELAK@",
+        "1 MARR\n2 DATE 1921\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_7795855@",
+        "1 SOUR @S_LAA_B96D_7795855@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_JOZEF_GOLINSKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_JOZEF@",
+        "1 WIFE @I_LAA_B96D_MARIANNA_GOLINSKA@",
+        "1 MARR\n2 DATE 1921\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_7795801@",
+        "1 SOUR @S_LAA_B96D_7795801@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96D_JOZEF_BLASZAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96D_JOZEF@",
+        "1 WIFE @I_LAA_B96D_SEWERYNA_BLASZAK@",
+        "1 MARR\n2 DATE 1925\n2 PLAC Mikuszewo, Poland\n2 SOUR @S_LAA_B96D_7845018@",
+        "1 SOUR @S_LAA_B96D_7845018@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1268359",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1268359_S@",
+        "1 WIFE @I_LAA_B96H_1268359@",
+        "1 MARR\n2 DATE 19 JAN 1897\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_1268359@",
+        "1 SOUR @S_LAA_B96H_1268359@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1314064",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1314064_S@",
+        "1 WIFE @I_LAA_B96H_1314064@",
+        "1 MARR\n2 DATE 29 JUN 1909\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1314064@",
+        "1 SOUR @S_LAA_B96H_1314064@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1353420",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1353420_S@",
+        "1 WIFE @I_LAA_B96H_1353420@",
+        "1 MARR\n2 DATE 28 OCT 1901\n2 PLAC Sainte-Geneviève de Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1353420@",
+        "1 SOUR @S_LAA_B96H_1353420@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1483222",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1483222_S@",
+        "1 WIFE @I_LAA_B96H_1483222@",
+        "1 MARR\n2 DATE 27 FEB 1911\n2 PLAC Immaculée-Conception, Trois-Rivières, Québec, Canada\n2 SOUR @S_LAA_B96H_1483222@",
+        "1 SOUR @S_LAA_B96H_1483222@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1491995",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1491995_S@",
+        "1 WIFE @I_LAA_B96H_1491995@",
+        "1 MARR\n2 DATE 26 JAN 1904\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1491995@",
+        "1 SOUR @S_LAA_B96H_1491995@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1496627",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1496627@",
+        "1 WIFE @I_LAA_B96H_1496627_S@",
+        "1 MARR\n2 DATE 18 MAY 1909\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B96H_1496627@",
+        "1 SOUR @S_LAA_B96H_1496627@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_1604986",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_1604986@",
+        "1 WIFE @I_LAA_B96H_1604986_S@",
+        "1 MARR\n2 DATE 13 JUN 1916\n2 PLAC Saint-Éphrem, Québec, Canada\n2 SOUR @S_LAA_B96H_1604986@",
+        "1 SOUR @S_LAA_B96H_1604986@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_2000799",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_2000799@",
+        "1 WIFE @I_LAA_B96H_2000799_S@",
+        "1 MARR\n2 DATE 12 FEB 1912\n2 PLAC Immaculée-Conception, Trois-Rivières, Québec, Canada\n2 SOUR @S_LAA_B96H_2000799@",
+        "1 SOUR @S_LAA_B96H_2000799@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_2050319",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_2050319_S@",
+        "1 WIFE @I_LAA_B96H_2050319@",
+        "1 MARR\n2 DATE 11 SEP 1926\n2 PLAC Saint-Esprit, Montcalm, Québec, Canada\n2 SOUR @S_LAA_B96H_2050319@",
+        "1 SOUR @S_LAA_B96H_2050319@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_2320377",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_2320377_S@",
+        "1 WIFE @I_LAA_B96H_2320377@",
+        "1 MARR\n2 DATE 20 NOV 1911\n2 PLAC Saint-Didace, Maskinongé, Québec, Canada\n2 SOUR @S_LAA_B96H_2320377@",
+        "1 SOUR @S_LAA_B96H_2320377@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_478949",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_478949@",
+        "1 WIFE @I_LAA_B96H_478949_S@",
+        "1 MARR\n2 DATE 29 DEC 1934\n2 PLAC Saint-Joseph de Lanoraie, Québec, Canada\n2 SOUR @S_LAA_B96H_478949@",
+        "1 SOUR @S_LAA_B96H_478949@"
+      ]
+    },
+    {
+      "id": "F_LAA_B96H_478951",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B96H_478951@",
+        "1 WIFE @I_LAA_B96H_478951_S@",
+        "1 MARR\n2 DATE 11 DEC 1948\n2 PLAC Saint-Louis de France, Montréal, Québec, Canada\n2 SOUR @S_LAA_B96H_478951@",
+        "1 SOUR @S_LAA_B96H_478951@"
       ]
     },
     {
@@ -152366,6 +153144,16 @@
       ]
     },
     {
+      "id": "S_LAA_B96D_7795855",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7795855; Żerków marriage 1921, Franciszek Pańczak age34 son Franciszek Pańczak and Agnieszka Izydorczyk, and Maria Grzelak age24; archival register 773/2/221 scan85; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594435#scan85"
+      ]
+    },
+    {
       "id": "S_LAA_B95D_1200821",
       "kind": "SOUR",
       "before": null,
@@ -152403,6 +153191,206 @@
       "add": [
         "1 TITL South Dakota Department of Health birth index, state file 376, filed 24 Jul 1905: Vivian Austin born 17 Jul 1905, Kingsbury County, parents Mennie Cadieux and Emay Austin. Same birth date as Constance. Official index inspected; certificate image uninspected.",
         "1 WWW https://apps.sd.gov/ph14over100birthrec/index.aspx"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_985760",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 985760; Żerków birth 1888, Ludovica, parents Franz Pańczak and Agnes Izidorczyk; archival register 773/1/46 scan199; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962482#scan199"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_4224502",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4224502; Żerków marriage 1905, Stanislaus Furmaniak age29 and Ludwika Pańczak age17, daughter Franz Pańczak and Agnes Izydorczyk; archival register 773/2/99 scan62; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962550#scan62"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_924161",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 924161; Żerków birth 1885, Johann, parents Franz Panczak and Agnes Isidorczyk; archival register 773/1/34 scan64; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962477#scan64"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_7091338",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7091338; Mieszków marriage 1912, Johann Pańczak age27 son Franz Pańczak and Agnes Izydorczyk, and Stanisława Pietrzak age21; archival register 720/2/225 scan115; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954554#scan115"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_5108231",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5108231; Żerków marriage 1918, Josef Piasecki age58 and Walentyna Panczak age37, daughter Franz Panczak and Agnes Izydorczyk; archival register 773/2/203 scan15; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450312#scan15"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_1097376",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1097376; Żerków birth 1890, Stanislaus, parents Franz Panczak and Agnes Isidorczyk; archival register 773/1/52 scan107; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962484#scan107"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_7795801",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7795801; Żerków marriage 1921, widower Józef Pańczak age48 son Franciszek Pańczak and Agnieszka Jzidorczyk, and Marianna Golińska age25; archival register 773/2/221 scan31; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594435#scan31"
+      ]
+    },
+    {
+      "id": "S_LAA_B96D_7845018",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7845018; Mikuszewo marriage 1925, Józef Pańczak age52 son Franciszek Pańczak and Agnieszka Izdydorczyk, and Seweryna Błaszak age45; archival register 1897/2/227 scan109; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/7200077#scan109"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1268359",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1268359; Saint-Gabriel baptism 18 Jun 1875 (Marie-Isoline Gravel); Saint-Didace marriage repertoire 1853–1993; FamilySearch death citation; Saint-Cuthbert parish repertoire; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1268359"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1314064",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1314064; Saint-Cuthbert marriage repertoire 1770–1993 and Saint-Norbert birth/burial repertory (Rose-Alba buried as Héroux); original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1314064"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1353420",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1353420; Saint-Didace and Sainte-Geneviève de Berthier parish registers, named parents; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1353420"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1483222",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1483222; Saint-Didace B-22; Trois-Rivières M-14; Saint-Paul-de-Montminy B-23; Trois-Rivières S-3; Québec death index 1926–1997; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1483222"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1491995",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1491995; Saint-Cuthbert marriage repertoire 1770–1993 and Saint-Gabriel parish repertoire, burials 9 Sep 1941 and 15 Sep 1944; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1491995"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1496627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1496627; Saint-Cuthbert marriage repertoire 1770–1993; baptism Joseph Ulric Charles; spouse burial 6 Nov 1980 names widow of Joseph Hervieux; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1496627"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_1604986",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1604986; Saint-Cuthbert marriage repertoire 1770–1993 annotations; Robertine baptism year 1896, Saint-Éphrem; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1604986"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_2000799",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2000799; Saint-Didace B-84; Trois-Rivières M-7; Saint-Cuthbert B-99–106 (birth September vs baptism October, year only retained); Québec deaths 1926–1997; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2000799"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_2050319",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2050319; Saint-Esprit marriage act dated 11 Sep 1926 cited via Ancestry; death before 1927 marriage; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2050319"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_2320377",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2320377; Saint-Didace parish repertoire 1853–1993; birth and burial records 11 Sep 1953 and 8 Oct 1956; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2320377"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_478949",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 478949; Saint-Joseph de Lanoraie parish repertoire 1732–1988; burials 30 Mar 1971 and 28 Feb 1987; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=478949"
+      ]
+    },
+    {
+      "id": "S_LAA_B96H_478951",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 478951; Saint-Joseph de Lanoraie parish repertoire 1732–1988 annotations; baptism Joseph Léo Étu; burial 4 Aug 1972 names deceased spouse; original images uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=478951"
       ]
     },
     {

@@ -12606,7 +12606,8 @@
       "take": [
         "BIRT",
         "SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@",
-        "SOUR @S_LAA_B109_NIVERVILLE@"
+        "SOUR @S_LAA_B109_NIVERVILLE@",
+        "SOUR @S_LAA_B111_BOUCHER_CONCESSION@"
       ],
       "drop": [
         "FAMS @F2366@",
@@ -31752,6 +31753,48 @@
     },
     {
       "id": "I_LAA_B110_SARTO_ARBOUR"
+    },
+    {
+      "id": "I352061115248",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B111_BOUCHER_JEAN@",
+        "SOUR @S_LAA_B111_JEAN_NAMESAKE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B111_ANONYME_BOUCHER",
+      "take": [
+        "SOUR @S_LAA_B111_GFAN139@"
+      ]
+    },
+    {
+      "id": "I_LAA_B111_CHARLES_BOUCHER_1659",
+      "take": [
+        "SOUR @S_LAA_B111_CENSUS1666@",
+        "SOUR @S_LAA_B111_BOUCHER_CONCESSION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B111H_LOUIS"
+    },
+    {
+      "id": "I_LAA_B111H_HELEN"
+    },
+    {
+      "id": "I_LAA_B111H_AZARIE"
+    },
+    {
+      "id": "I_LAA_B111H_PHILOMENE"
+    },
+    {
+      "id": "I_LAA_B111H_ADELE"
+    },
+    {
+      "id": "I_LAA_B111H_JOSEPH"
     }
   ],
   "families": [
@@ -42587,7 +42630,11 @@
       "id": "F_LAA_B103_HONORIUS",
       "take": [
         "CHIL @I_LAA_B104_MARIE_CAISSE@",
-        "SOUR @S_LAA_B104_MATTE1899@"
+        "SOUR @S_LAA_B104_MATTE1899@",
+        "CHIL"
+      ],
+      "drop": [
+        "CHIL"
       ]
     },
     {
@@ -43009,6 +43056,12 @@
     },
     {
       "id": "F_LAA_B110_ANDREE_ARSENAULT"
+    },
+    {
+      "id": "F_LAA_B111H_CAISSE"
+    },
+    {
+      "id": "F_LAA_B111H_RIVARD"
     }
   ],
   "retire": [
@@ -85812,6 +85865,101 @@
       "id": "I_LAA_B110_SARTO_ARBOUR",
       "sourceId": "S_LAA_B110_GILLES",
       "url": "https://hgdivision.com/fr/avis-de-deces/details/14820/gilles-arbour"
+    },
+    {
+      "id": "I352061115248",
+      "sourceId": "S_LAA_B111_BOUCHER_JEAN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=782"
+    },
+    {
+      "id": "I352061115248",
+      "sourceId": "S_LAA_B111_JEAN_NAMESAKE",
+      "url": "https://www.francogene.com/triangulation/TRI0065.php"
+    },
+    {
+      "id": "I_LAA_B111_ANONYME_BOUCHER",
+      "sourceId": "S_LAA_B111_GFAN139",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000139"
+    },
+    {
+      "id": "I_LAA_B111_CHARLES_BOUCHER_1659",
+      "sourceId": "S_LAA_B111_CENSUS1666",
+      "url": "https://www.eirenicon.com/1666/home/habittants-des-sillery/"
+    },
+    {
+      "id": "I_LAA_B111_CHARLES_BOUCHER_1659",
+      "sourceId": "S_LAA_B111_BOUCHER_CONCESSION",
+      "url": "https://genealogie.quebec/stemma4web/info/2802"
+    },
+    {
+      "id": "I352090809445",
+      "sourceId": "S_LAA_B111_BOUCHER_CONCESSION",
+      "url": "https://genealogie.quebec/stemma4web/info/2802"
+    },
+    {
+      "id": "I_LAA_B111H_LOUIS",
+      "sourceId": "S_LAA_B111H_CAISSE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caisse_Louis&pid=1171387"
+    },
+    {
+      "id": "I_LAA_B111H_LOUIS",
+      "sourceId": "S_LAA_B111H_CTDEATH",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_B111H_HELEN",
+      "sourceId": "S_LAA_B111H_CAISSE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caisse_Louis&pid=1171387"
+    },
+    {
+      "id": "I_LAA_B111H_HELEN",
+      "sourceId": "S_LAA_B111H_RIVARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Racine_Philomene&pid=1171309"
+    },
+    {
+      "id": "I_LAA_B111H_HELEN",
+      "sourceId": "S_LAA_B111H_CTDEATH",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_B111H_AZARIE",
+      "sourceId": "S_LAA_B111H_RIVARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Racine_Philomene&pid=1171309"
+    },
+    {
+      "id": "I_LAA_B111H_AZARIE",
+      "sourceId": "S_LAA_B111H_CTDEATH",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_B111H_PHILOMENE",
+      "sourceId": "S_LAA_B111H_RIVARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Racine_Philomene&pid=1171309"
+    },
+    {
+      "id": "I_LAA_B111H_PHILOMENE",
+      "sourceId": "S_LAA_B111H_CTDEATH",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_B111H_ADELE",
+      "sourceId": "S_LAA_B111H_ADELE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Marquis_Edward-J.&pid=1179085"
+    },
+    {
+      "id": "I_LAA_B111H_ADELE",
+      "sourceId": "S_LAA_B111H_RIVARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Racine_Philomene&pid=1171309"
+    },
+    {
+      "id": "I_LAA_B111H_JOSEPH",
+      "sourceId": "S_LAA_B111H_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivard_Joseph-Dieudonne&pid=1171298"
+    },
+    {
+      "id": "I_LAA_B111H_JOSEPH",
+      "sourceId": "S_LAA_B111H_RIVARD",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Racine_Philomene&pid=1171309"
     }
   ],
   "historicalAliasEvidence": [
@@ -86248,6 +86396,22 @@
     {
       "id": "I_LAA_B98H_803929",
       "sourceId": "S_LAA_B108H_HOUSE"
+    },
+    {
+      "id": "I_LAA_B110_GILLES_ARBOUR",
+      "sourceId": "S_LAA_B110_GILLES"
+    },
+    {
+      "id": "I_LAA_B110_NICOLE_APPLEBY",
+      "sourceId": "S_LAA_B110_NICOLE"
+    },
+    {
+      "id": "I_LAA_B110_ANDREE_ARBOUR",
+      "sourceId": "S_LAA_B110_ANDREE"
+    },
+    {
+      "id": "I_LAA_B110_EMILIEN_ARSENAULT",
+      "sourceId": "S_LAA_B110_EMILIEN"
     }
   ],
   "aliasMedia": [

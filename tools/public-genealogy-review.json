@@ -32262,7 +32262,15 @@
       "id": "I_LAA_B114_ANNE_MICHEL_UNNAMED_DUBOIS"
     },
     {
-      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS"
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "take": [
+        "SOUR @S_LAA_B115_MARGUERITE_ROBICHAUX@",
+        "SOUR @S_LAA_B115_MARGUERITE_BEAUMONT@",
+        "SOUR @S_LAA_B115_MARGUERITE_BURIAL@",
+        "FAMS @F_LAA_B115_MARGUERITE_DAIGLE@",
+        "FAMS @F_LAA_B115_MARGUERITE_GAUDREAUX@",
+        "BURI"
+      ]
     },
     {
       "id": "I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS"
@@ -32281,6 +32289,110 @@
     },
     {
       "id": "I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE"
+    },
+    {
+      "id": "I350134030926",
+      "drop": [
+        "FAMC @F2040@",
+        "FAMS @F2711@"
+      ],
+      "take": [
+        "FAMC @F2017@",
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@",
+        "SOUR @S_LAA_B115_ALIX_VERGY_SIGILLA@"
+      ]
+    },
+    {
+      "id": "I350134031232",
+      "drop": [
+        "FAMC @F2017@"
+      ],
+      "take": [
+        "FAMC @F2040@",
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@",
+        "SOUR @S_LAA_B115_BEATRIX_TESTAMENT@"
+      ]
+    },
+    {
+      "id": "I350134031236",
+      "drop": [
+        "FAMC @F2017@"
+      ],
+      "take": [
+        "FAMC @F2040@",
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@",
+        "SOUR @S_LAA_B115_BEATRIX_TESTAMENT@"
+      ]
+    },
+    {
+      "id": "I350134031238",
+      "drop": [
+        "FAMC @F2017@"
+      ],
+      "take": [
+        "FAMC @F2040@",
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@",
+        "SOUR @S_LAA_B115_BEATRIX_TESTAMENT@"
+      ]
+    },
+    {
+      "id": "I350134030833",
+      "drop": [
+        "FAMC @F2711@"
+      ],
+      "take": [
+        "FAMC @F2041@",
+        "SOUR @S_LAA_B115_ALIX_VERGY_SIGILLA@"
+      ]
+    },
+    {
+      "id": "I350134030975",
+      "take": [
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@"
+      ]
+    },
+    {
+      "id": "I350134031227",
+      "take": [
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@"
+      ]
+    },
+    {
+      "id": "I350134031080",
+      "take": [
+        "SOUR @S_LAA_B115_BIBALE_HUGUES@",
+        "SOUR @S_LAA_B115_BEATRIX_TESTAMENT@"
+      ]
+    },
+    {
+      "id": "I350134031081",
+      "take": [
+        "SOUR @S_LAA_B115_ALIX_VERGY_SIGILLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_LOUIS_DAIGLE"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_MARIN_GAUDREAUX"
+    },
+    {
+      "id": "I_LAA_B115_PIERRE_DAIGRE"
+    },
+    {
+      "id": "I_LAA_B115_MADELEINE_GAUTREAU"
+    },
+    {
+      "id": "I_LAA_B115_ANNE_DAIGRE"
+    },
+    {
+      "id": "I_LAA_B115_JOSEPH_DAIGRE_1745"
+    },
+    {
+      "id": "I_LAA_B115_JOSEPH_DAIGRE_1747"
     }
   ],
   "families": [
@@ -43716,6 +43828,45 @@
     },
     {
       "id": "F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM"
+    },
+    {
+      "id": "F2017",
+      "drop": [
+        "CHIL @I350134031232@",
+        "CHIL @I350134031236@",
+        "CHIL @I350134031238@"
+      ],
+      "take": [
+        "CHIL @I350134030926@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F2040",
+      "drop": [
+        "CHIL @I350134030926@"
+      ],
+      "take": [
+        "CHIL @I350134031232@",
+        "CHIL @I350134031236@",
+        "CHIL @I350134031238@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F2041",
+      "take": [
+        "CHIL @I350134030833@"
+      ]
+    },
+    {
+      "id": "F_LAA_B115_MARGUERITE_DAIGLE"
+    },
+    {
+      "id": "F_LAA_B115_MARGUERITE_GAUDREAUX"
+    },
+    {
+      "id": "F_LAA_B115_PIERRE_DAIGRE_MADELEINE_GAUTREAU"
     }
   ],
   "retire": [
@@ -44068,7 +44219,8 @@
     "I40569454258",
     "I40569454248",
     "I40569454260",
-    "I40569454256"
+    "I40569454256",
+    "F2711"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -87472,6 +87624,146 @@
       "id": "I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS",
       "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB",
       "url": "https://www.mwlandry.ca/acadiens_en_exil_france.htm"
+    },
+    {
+      "id": "I350134030926",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031232",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031232",
+      "sourceId": "S_LAA_B115_BEATRIX_TESTAMENT",
+      "url": "https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=104"
+    },
+    {
+      "id": "I350134031236",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031236",
+      "sourceId": "S_LAA_B115_BEATRIX_TESTAMENT",
+      "url": "https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=104"
+    },
+    {
+      "id": "I350134031238",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031238",
+      "sourceId": "S_LAA_B115_BEATRIX_TESTAMENT",
+      "url": "https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=104"
+    },
+    {
+      "id": "I350134030833",
+      "sourceId": "S_LAA_B115_ALIX_VERGY_SIGILLA",
+      "url": "https://sigilla.irht.cnrs.fr/A.php/212711"
+    },
+    {
+      "id": "I350134030975",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031227",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031080",
+      "sourceId": "S_LAA_B115_BIBALE_HUGUES",
+      "url": "https://bibale.irht.cnrs.fr/62538"
+    },
+    {
+      "id": "I350134031080",
+      "sourceId": "S_LAA_B115_BEATRIX_TESTAMENT",
+      "url": "https://bibnum-patrimoniale.univ-grenoble-alpes.fr/numerisation/384212101_9629_002.pdf#page=104"
+    },
+    {
+      "id": "I350134031081",
+      "sourceId": "S_LAA_B115_ALIX_VERGY_SIGILLA",
+      "url": "https://sigilla.irht.cnrs.fr/A.php/212711"
+    },
+    {
+      "id": "I350134030926",
+      "sourceId": "S_LAA_B115_ALIX_VERGY_SIGILLA",
+      "url": "https://sigilla.irht.cnrs.fr/A.php/212711"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE",
+      "sourceId": "S_LAA_B115_MARGUERITE_ROBICHAUX",
+      "url": "https://www.werelate.org/wiki/Person%3AMarguerite_Dubois_%281%29"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE",
+      "sourceId": "S_LAA_B115_MARGUERITE_BEAUMONT",
+      "url": "https://www.acadian.org/culture/louisiana/ships-transportation-acadians-louisiana/le-beaumont-acadian-passenger-list/"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_LOUIS_DAIGLE",
+      "sourceId": "S_LAA_B115_MARGUERITE_BEAUMONT",
+      "url": "https://www.acadian.org/culture/louisiana/ships-transportation-acadians-louisiana/le-beaumont-acadian-passenger-list/"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_MARIN_GAUDREAUX",
+      "sourceId": "S_LAA_B115_MARGUERITE_BURIAL",
+      "url": "https://www.werelate.org/wiki/Person%3AMarguerite_Dubois_%281%29"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B115_MARGUERITE_ROBICHAUX",
+      "url": "https://www.werelate.org/wiki/Person%3AMarguerite_Dubois_%281%29"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B115_MARGUERITE_BEAUMONT",
+      "url": "https://www.acadian.org/culture/louisiana/ships-transportation-acadians-louisiana/le-beaumont-acadian-passenger-list/"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B115_MARGUERITE_BURIAL",
+      "url": "https://www.werelate.org/wiki/Person%3AMarguerite_Dubois_%281%29"
+    },
+    {
+      "id": "I_LAA_B115_PIERRE_DAIGRE",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I_LAA_B115_MADELEINE_GAUTREAU",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I_LAA_B115_ANNE_DAIGRE",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I_LAA_B115_JOSEPH_DAIGRE_1745",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I_LAA_B115_JOSEPH_DAIGRE_1747",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGLE_110908",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=110908"
+    },
+    {
+      "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE",
+      "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
+      "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
     }
   ],
   "historicalAliasEvidence": [

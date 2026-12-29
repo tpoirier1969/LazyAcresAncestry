@@ -32269,7 +32269,10 @@
         "SOUR @S_LAA_B115_MARGUERITE_BURIAL@",
         "FAMS @F_LAA_B115_MARGUERITE_DAIGLE@",
         "FAMS @F_LAA_B115_MARGUERITE_GAUDREAUX@",
-        "BURI"
+        "BURI",
+        "FAMS @F_LAA_B116_DUBOIS_GRANGER@",
+        "SOUR @S_LAA_B116_GRANGER_BENOIT@",
+        "SOUR @S_LAA_B116_GRANGER_AUGUSTE@"
       ]
     },
     {
@@ -32393,6 +32396,135 @@
     },
     {
       "id": "I_LAA_B115_JOSEPH_DAIGRE_1747"
+    },
+    {
+      "id": "I350022505628",
+      "drop": [
+        "FAMC @F1231@",
+        "BIRT",
+        "DEAT"
+      ],
+      "take": [
+        "FAMC @F1232@",
+        "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B116_RIEL_COUTU@",
+        "SOUR @S_LAA_B116_COUTU_RIEL_GFAN@"
+      ]
+    },
+    {
+      "id": "I350022505630",
+      "drop": [
+        "FAMC @F1231@"
+      ],
+      "take": [
+        "FAMC @F1232@",
+        "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350022505623",
+      "take": [
+        "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
+        "SOUR @S_LAA_B116_COUTU_LESIEGE_GFAN@"
+      ]
+    },
+    {
+      "id": "I350176057001",
+      "take": [
+        "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350022505624",
+      "take": [
+        "SOUR @S_LAA_B116_COUTU_LESIEGE_GFAN@",
+        "SOUR @S_LAA_B116_LESIEGE_SISTERS_GFAN@",
+        "SOUR @S_LAA_B116_DANSEREAU_GFAN@"
+      ],
+      "drop": [
+        "FAMS @F1237@",
+        "FAMS @F1238@"
+      ]
+    },
+    {
+      "id": "I_LAA_B116_MARIE_MADELEINE_LESIEGE"
+    },
+    {
+      "id": "I350022561769",
+      "take": [
+        "SOUR @S_LAA_B116_LESIEGE_SISTERS_GFAN@"
+      ]
+    },
+    {
+      "id": "I350022561771",
+      "take": [
+        "SOUR @S_LAA_B116_LESIEGE_SISTERS_GFAN@"
+      ]
+    },
+    {
+      "id": "I350022561765",
+      "take": [
+        "SOUR @S_LAA_B116_DANSEREAU_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B116_JEAN_BAPTISTE_RIEL"
+    },
+    {
+      "id": "I40538615189",
+      "drop": [
+        "BIRT"
+      ],
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B116_POIRIER_BABIN_TRAHAN@",
+        "SOUR @S_LAA_B116_POIRIER_BABIN_WHITE@"
+      ]
+    },
+    {
+      "id": "I350010351378",
+      "take": [
+        "SOUR @S_LAA_B116_POIRIER_BABIN_WHITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B116_CHARLES_BENOIT_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_CHARLES_AUGUSTE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_CONSTANCE_MIRE"
+    },
+    {
+      "id": "I_LAA_B116_SUSANNE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_ANASTASIE_GIROUARD"
+    },
+    {
+      "id": "I_LAA_B116_CLEMENCE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_URSIN_LANDRY"
+    },
+    {
+      "id": "I_LAA_B116_HERMOGENE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_CLEONISE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_JOSEPHINE_GRANGER"
+    },
+    {
+      "id": "I_LAA_B116_CLAIRVILLE_GRANGER"
     }
   ],
   "families": [
@@ -43867,6 +43999,84 @@
     },
     {
       "id": "F_LAA_B115_PIERRE_DAIGRE_MADELEINE_GAUTREAU"
+    },
+    {
+      "id": "F1231",
+      "drop": [
+        "CHIL @I350022505628@",
+        "CHIL @I350022505630@",
+        "MARR"
+      ],
+      "take": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1232",
+      "take": [
+        "CHIL @I350022505628@",
+        "CHIL @I350022505630@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1699",
+      "take": [
+        "CHIL @I_LAA_B116_MARIE_MADELEINE_LESIEGE@"
+      ]
+    },
+    {
+      "id": "F1237",
+      "drop": [
+        "WIFE @I350022505624@"
+      ],
+      "take": [
+        "WIFE @I_LAA_B116_MARIE_MADELEINE_LESIEGE@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1238",
+      "drop": [
+        "WIFE @I350022505624@"
+      ],
+      "take": [
+        "WIFE @I_LAA_B116_MARIE_MADELEINE_LESIEGE@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1235",
+      "take": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B116_RIEL_COUTU"
+    },
+    {
+      "id": "F350",
+      "take": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B116_DUBOIS_GRANGER"
+    },
+    {
+      "id": "F_LAA_B116_CLEMENCE_LANDRY"
+    },
+    {
+      "id": "F_LAA_B116_GRANGER_MIRE"
+    },
+    {
+      "id": "F_LAA_B116_GRANGER_GRANGER"
+    },
+    {
+      "id": "F_LAA_B116_GRANGER_GIROUARD"
     }
   ],
   "retire": [
@@ -87764,6 +87974,171 @@
       "id": "I_LAA_B115_MARGUERITE_JEAN_DAIGLE",
       "sourceId": "S_LAA_B115_FRANCOGENE_DAIGRE_REGISTER",
       "url": "https://www.francogene.com/dgaa/dgaa-d1.php"
+    },
+    {
+      "id": "I350022505628",
+      "sourceId": "S_LAA_B116_COUTU_VERDON_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5156"
+    },
+    {
+      "id": "I350022505630",
+      "sourceId": "S_LAA_B116_COUTU_VERDON_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5156"
+    },
+    {
+      "id": "I350022505623",
+      "sourceId": "S_LAA_B116_COUTU_VERDON_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5156"
+    },
+    {
+      "id": "I350176057001",
+      "sourceId": "S_LAA_B116_COUTU_VERDON_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=5156"
+    },
+    {
+      "id": "I350022505623",
+      "sourceId": "S_LAA_B116_COUTU_LESIEGE_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16269"
+    },
+    {
+      "id": "I350022505624",
+      "sourceId": "S_LAA_B116_COUTU_LESIEGE_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16269"
+    },
+    {
+      "id": "I_LAA_B116_MARIE_MADELEINE_LESIEGE",
+      "sourceId": "S_LAA_B116_LESIEGE_SISTERS_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16284"
+    },
+    {
+      "id": "I350022561769",
+      "sourceId": "S_LAA_B116_LESIEGE_SISTERS_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16284"
+    },
+    {
+      "id": "I350022561771",
+      "sourceId": "S_LAA_B116_LESIEGE_SISTERS_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16284"
+    },
+    {
+      "id": "I350022505624",
+      "sourceId": "S_LAA_B116_LESIEGE_SISTERS_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=16284"
+    },
+    {
+      "id": "I350022505624",
+      "sourceId": "S_LAA_B116_DANSEREAU_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=37935"
+    },
+    {
+      "id": "I350022561765",
+      "sourceId": "S_LAA_B116_DANSEREAU_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=37935"
+    },
+    {
+      "id": "I_LAA_B116_JEAN_BAPTISTE_RIEL",
+      "sourceId": "S_LAA_B116_COUTU_RIEL_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=8370"
+    },
+    {
+      "id": "I350022505628",
+      "sourceId": "S_LAA_B116_COUTU_RIEL_GFAN",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=8370"
+    },
+    {
+      "id": "I40538615189",
+      "sourceId": "S_LAA_B116_POIRIER_BABIN_TRAHAN",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=508"
+    },
+    {
+      "id": "I40538615189",
+      "sourceId": "S_LAA_B116_POIRIER_BABIN_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-babin.pdf#page=2"
+    },
+    {
+      "id": "I350010351378",
+      "sourceId": "S_LAA_B116_POIRIER_BABIN_WHITE",
+      "url": "https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-babin.pdf#page=2"
+    },
+    {
+      "id": "I_LAA_B116_CHARLES_BENOIT_GRANGER",
+      "sourceId": "S_LAA_B116_GRANGER_BENOIT",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+benoit"
+    },
+    {
+      "id": "I_LAA_B116_CHARLES_AUGUSTE_GRANGER",
+      "sourceId": "S_LAA_B116_GRANGER_AUGUSTE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+auguste"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B116_GRANGER_BENOIT",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+benoit"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B116_GRANGER_AUGUSTE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+auguste"
+    },
+    {
+      "id": "I_LAA_B116_CONSTANCE_MIRE",
+      "sourceId": "S_LAA_B116_CONSTANCE_MIRE",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=mire&p=constance"
+    },
+    {
+      "id": "I_LAA_B116_CONSTANCE_MIRE",
+      "sourceId": "S_LAA_B116_GRANGER_AUGUSTE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+auguste"
+    },
+    {
+      "id": "I_LAA_B116_SUSANNE_GRANGER",
+      "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
+    },
+    {
+      "id": "I_LAA_B116_SUSANNE_GRANGER",
+      "sourceId": "S_LAA_B116_GRANGER_AUGUSTE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+auguste"
+    },
+    {
+      "id": "I_LAA_B116_ANASTASIE_GIROUARD",
+      "sourceId": "S_LAA_B116_GRANGER_AUGUSTE",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=charles+auguste"
+    },
+    {
+      "id": "I_LAA_B116_CLEMENCE_GRANGER",
+      "sourceId": "S_LAA_B116_CLEMENCE_GRANGER",
+      "url": "https://friedman.cs.illinois.edu/genealogy/Joseph-Marie.htm"
+    },
+    {
+      "id": "I_LAA_B116_URSIN_LANDRY",
+      "sourceId": "S_LAA_B116_CLEMENCE_GRANGER",
+      "url": "https://friedman.cs.illinois.edu/genealogy/Joseph-Marie.htm"
+    },
+    {
+      "id": "I_LAA_B116_HERMOGENE_GRANGER",
+      "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
+    },
+    {
+      "id": "I_LAA_B116_HERMOGENE_GRANGER",
+      "sourceId": "S_LAA_B116_HERMOGENE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=hermogene"
+    },
+    {
+      "id": "I_LAA_B116_CLEONISE_GRANGER",
+      "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
+    },
+    {
+      "id": "I_LAA_B116_JOSEPHINE_GRANGER",
+      "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
+    },
+    {
+      "id": "I_LAA_B116_CLAIRVILLE_GRANGER",
+      "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
+      "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
     }
   ],
   "historicalAliasEvidence": [

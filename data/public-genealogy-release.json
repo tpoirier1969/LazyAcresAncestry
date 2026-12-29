@@ -12877,7 +12877,9 @@
         "1 BIRT\n2 DATE ABT 1645\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
         "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
         "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
-        "1 DEAT\n2 DATE AFT 1714\n2 SOUR @S_LAA_RICHARD_BLANC_BW@"
+        "1 DEAT\n2 DATE AFT 1714\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
       ]
     },
     {
@@ -92198,7 +92200,19 @@
       "before": "ae5b9de33d129f358b4cf6e652136aab5f9c951f3a40321fbde4e30f188760b0",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B112_CHANTENAY1785@"
+        "1 SOUR @S_LAA_B112_CHANTENAY1785@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_LEBLANC_FAM@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_LANDRY_FAM@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LEBLANC@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_NO660404@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DAIGRE@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB@"
       ]
     },
     {
@@ -93428,6 +93442,227 @@
       "add": [
         "1 SOUR @S_LAA_B113H_ST_MARTIN@",
         "1 FAMS @F_LAA_B113H_ST_ORIG@"
+      ]
+    },
+    {
+      "id": "I40538615524",
+      "kind": "INDI",
+      "before": "cf31d987c20c1d756b90203229771c60163d5e6529aa7e9fdccae6a2afabc937",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@",
+        "1 SOUR @S_LAA_B114_CATHERINE_NAMESAKE@",
+        "1 SOUR @S_LAA_B114_ETIENNE_NAMESAKE@",
+        "1 DEAT\n2 DATE BEF 1671\n2 PLAC Port-Royal, Acadie"
+      ]
+    },
+    {
+      "id": "I40538615522",
+      "kind": "INDI",
+      "before": "60cd0f4dfd8220f0317948cdaa574202c7279d1472f435fea35c1172589ba77b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615527",
+      "kind": "INDI",
+      "before": "3fbd5f69a46f05a241dbeb925324eafda76bf41498e4336b8df47e613f9cf972",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615525",
+      "kind": "INDI",
+      "before": "4130194cc57d17de2e6b5eec1e7ab12719dd5fa3d3c53d4556d2ad1dcdbd3211",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615651",
+      "kind": "INDI",
+      "before": "343f4a68bcb32853257b61d5dfb62ccca956dc330579984602198c5fd8e09646",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615523",
+      "kind": "INDI",
+      "before": "86d077ef178558e9f2f55a8a49630455dec2815103c75bdd37a567357da8028b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "1 SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JOSEPH_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Dubois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1725\n2 PLAC Acadie",
+        "1 DEAT\n2 DATE BEF 3 NOV 1773",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARIE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Dubois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1749\n2 PLAC Petitcoudiac, Acadie",
+        "1 BURI\n2 DATE 12 FEB 1759\n2 PLAC Sainte-Trinité, Cherbourg, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_ANSELME_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anselme /Dubois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAR 1754\n2 PLAC Petitcoudiac, Acadie",
+        "1 DEAT\n2 DATE BEF 9 AUG 1761",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_UNNAMED_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unknown son /Dubois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1755\n2 PLAC Petitcoudiac, Acadie",
+        "1 DEAT\n2 DATE BEF 9 AUG 1761",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Angèle /Dubois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 DEC 1755\n2 PLAC Petitcoudiac, Acadie",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Marie /Dubois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 DEC 1759\n2 PLAC At sea, Halifax to Cherbourg",
+        "1 CHR\n2 DATE 15 JAN 1760\n2 PLAC Sainte-Trinité, Cherbourg, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Blanche /Dubois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 AUG 1761\n2 PLAC Cherbourg, France",
+        "1 CHR\n2 DATE 8 AUG 1761\n2 PLAC Sainte-Trinité, Cherbourg, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MADELEINE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Dubois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1763\n2 PLAC Cherbourg, France",
+        "1 CHR\n2 DATE 6 MAR 1763\n2 PLAC Sainte-Trinité, Cherbourg, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 FAMC @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_FELIX_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Félix /LeBlanc/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 SEP 1719\n2 PLAC Grand-Pré, Acadie",
+        "1 BURI\n2 DATE 13 NOV 1775\n2 PLAC Saint-Jacques, Châtellerault, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LEBLANC@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_LEBLANC_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_NO660404@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JEAN_BAPTISTE_LANDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Landry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1720\n2 PLAC Grand-Pré, Acadie",
+        "1 DEAT\n2 DATE 1783\n2 PLAC Saint-Jacques, Nantes, France",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_LANDRY_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Pierre /Daigre/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1735\n2 PLAC Rivière aux Canards, Acadie",
+        "1 DEAT\n2 DATE 1792\n2 PLAC Iberville, Louisiana",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DAIGRE@",
+        "1 FAMS @F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT@"
       ]
     },
     {
@@ -99655,7 +99890,6 @@
         "1 CHIL @I40569454247@"
       ],
       "add": [
-        "1 CHIL @I40538615098@",
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_CORRECTION_WHITE@",
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_GFAN_84239@",
         "1 SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@"
@@ -128409,6 +128643,73 @@
       ]
     },
     {
+      "id": "F2411",
+      "kind": "FAM",
+      "before": "f0e23749bdcd93a280819a1fdc3850077273277f99ddd71e5157b5ecf5b378f4",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1659\n2 PLAC Port-Royal, Acadie",
+        "1 SOUR @S_LAA_B114_GUERIN_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B114_ANNE_MICHEL_JOSEPH_DUBOIS@",
+        "1 WIFE @I48571064174@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_MARIE_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_ANSELME_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_UNNAMED_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS@",
+        "1 CHIL @I_LAA_B114_ANNE_MICHEL_MADELEINE_DUBOIS@",
+        "1 MARR\n2 DATE ABT 1750\n2 PLAC Acadie\n2 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_LEBLANC_FAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B114_ANNE_MICHEL_FELIX_LEBLANC@",
+        "1 WIFE @I48571064174@",
+        "1 MARR\n2 DATE 3 NOV 1773\n2 PLAC Saint-Servan, Ille-et-Vilaine, France\n2 SOUR @S_LAA_B114_ANNE_MICHEL_LEBLANC@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LEBLANC@"
+      ]
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_LANDRY_FAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B114_ANNE_MICHEL_JEAN_BAPTISTE_LANDRY@",
+        "1 WIFE @I48571064174@",
+        "1 MARR\n2 DATE 1777\n2 PLAC Saint-Nicolas, Nantes, France\n2 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE@",
+        "1 WIFE @I48571064174@",
+        "1 MARR\n2 DATE 3 FEB 1785\n2 PLAC Saint-Martin, Chantenay, Loire-Atlantique, France\n2 SOUR @S_LAA_B114_ANNE_MICHEL_DAIGRE@",
+        "1 SOUR @S_LAA_B114_ANNE_MICHEL_DAIGRE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -136101,6 +136402,26 @@
       "add": [
         "1 TITL 1686 Port Royal census original p26 frame27: Jean Blanchard age75, Radegonde age65, Guillaume and Huguette separate household",
         "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/27"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_GUERIN_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Corrections aux Notes Explicatives de Rameau de Saint-Père, Société historique acadienne Cahiers 15 nos2–3 (1984), pp116–121, especially 118–119. The 1671 census establishes widow of François Guérin and five children; 1686 census confirms Anne Blanchard and Jérôme. White refutes supposed first Jérôme and Marie Blanchard and invented intermediary; parents of François unknown.",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_GUERIN_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1671 Port-Royal census household 11, ANOM image25, transcribed in Francogene DGAA: widow of François Guérin, 5 children Anne, Marie, Frivoline (Jérôme), Huguette and François. 1686 continued household confirms Jérôme. Original image access denied; official locator and transcription cited.",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-gk.php"
       ]
     },
     {
@@ -164456,6 +164777,86 @@
       ]
     },
     {
+      "id": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes 1715–1780 draft p. 346; Donald J. Hébert, Acadians in Exile p. 121; 1761 Cherbourg census transcript, LAC MG1 C11B vol. 38, C-9297 image 1433 (original F-167 fol. 249–264); compiled transcription reviewed, original images uninspected.",
+        "1 WWW https://www.wikitree.com/wiki/Dubois-3076"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_LEBLANC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Albert J. Robichaux, Acadian Exiles in Saint-Malo, family 346; Acadian Exiles in Chatellerault, p. 67 family 135; White draft p. 530; 3 Nov 1773 Saint-Servan marriage of Félix LeBlanc and Anne Michel, widow of Joseph Dubois; 13 Nov 1775 burial. Compiled transcription reviewed, originals uninspected.",
+        "1 WWW https://www.werelate.org/wiki/Person%3AFelix_Le_Blanc_%281%29"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_NO660404",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 660404 names Anne Michel, daughter Louis Michel and Marguerite Forest, widow of Joseph Dubois, married Felix Leblanc 3 Nov 1773, Saint-Servan; compiled register index, original uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=660404"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_LANDRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux vital-record index Anne Michel/Jean-Baptiste Landry marriage 1777 Nantes; Marcel Landry, René le cadet Landry, annotated generation chart p. 3, persons 1271 and 1336, provides spouse and birth/death years. Original record uninspected; exact wedding day not asserted.",
+        "1 WWW https://mwlandry.ca/landryrenelecadet6gene_annote.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux Nantes, Loire-Atlantique, vital-record marriage index 1777 Jean-Baptiste Landry and Anne Michel. Original uninspected.",
+        "1 WWW https://www.mesaieux.com/genealogy/anne_michel"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_DAIGRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chantenay Saint-Martin BMS 1785, image 12/98, 3 Feb marriage; Pierre Daigre widower of Madeleine Theriot, son of Olivier Daigre and Françoise Granger; Anne Michel widow of Jean Landry, daughter of Louis Michel and Marguerite Forest. Robichaux Acadian Exiles in Nantes p. 48; cited transcription, original uninspected.",
+        "1 WWW https://www.wikitree.com/wiki/Daigre-15"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_BEAUMONT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald J. Hébert, Acadian Families in Exile, 1785, pp. 30–31, first family of nine; ship Le Beaumont departed France 11 Jun 1785 and arrived New Orleans 19 Aug 1785, passenger-list transcription. Anne Michel and husband Simon Daigre traveled with seven children of Simon's first marriage. Original passenger record uninspected.",
+        "1 WWW https://associationrichardnb.com/le-beaumont/"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marcel Landry, Acadiens en France, Le Beaumont passenger list and 6–7 Dec 1775 convoy no. 3: Anne Michel identified as widow of Joseph Dubois and Felix Leblanc, with Louis and Marie Blanche Dubois. Passenger transcription reviewed; originals uninspected.",
+        "1 WWW https://www.mwlandry.ca/acadiens_en_exil_france.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B112_PETITPAS",
       "kind": "SOUR",
       "before": null,
@@ -164895,6 +165296,26 @@
       "add": [
         "1 TITL NosOrigines 96103, Répertoire de la paroisse St-Pierre de Sorel 1675–1858, dated marriage 9 Jan 1792, birth/baptism of Agathe, St-Ours register birth/baptism of Pierre and both parent pairs; original records uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Lavallee_Agathe&pid=96103"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_CATHERINE_NAMESAKE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine/Tanguay-citing Stemma16100 and Mantes-la-Jolie burial 24 Dec 1684 identify Catherine Guérin as wife of Pierre Bougret, mother of Prudent (1641), not an Acadian Guérin child. Exact relationship unsupported; original burial uninspected.",
+        "1 WWW https://genealogie.quebec/stemma4web/info/16100"
+      ]
+    },
+    {
+      "id": "S_LAA_B114_ETIENNE_NAMESAKE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 130387, White DGFA and Acadian Church Records, Étienne Guérin dit Laforge and Marie Panet/Ranet, son Pierre married Jeanne Bourg 12 Oct 1705. No parents established for Étienne and no proved relationship to François; independent family. Original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=130387"
       ]
     },
     {
@@ -168203,6 +168624,70 @@
       "retire": true
     },
     {
+      "id": "F2409",
+      "kind": "FAM",
+      "before": "e6a464c6a4aaf69ae512fe1d4d3e1a726a0ebb101e96f8ae60ac901b8e59c83f",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615526",
+      "kind": "INDI",
+      "before": "3de084a69ec4418993da75125cebdeb64492967411faa6e4bcf5cf04d228c488",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615098",
+      "kind": "INDI",
+      "before": "b135da1068e1742ee03f88fa3ab1ab2b46fbd41d9e9c53f86a1f1799d5737b07",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40569454253",
+      "kind": "INDI",
+      "before": "80f53565ee86535dd0a8ffc94a5e7d4be67204e3c10334b1717ede6bcf1e18fb",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40569454258",
+      "kind": "INDI",
+      "before": "2d7e058c5994e50343c42ab6e13d7d7a7ee1807e5e5e00e8c83b7f331a2925de",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40569454248",
+      "kind": "INDI",
+      "before": "d4064145ed807124a072456c1187d413c04d866022142a97cc4861fe824b58d4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40569454260",
+      "kind": "INDI",
+      "before": "032c3d25802db9ab55e07493b64a93bbc4bac169c0cebe0650e84c1dc0825a1b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40569454256",
+      "kind": "INDI",
+      "before": "8bc4820154a6c1229f121c96e76446a3270de4c3f6900c3ffe1083df6c138f4b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -168618,6 +169103,14 @@
     [
       "I350045287907",
       "I350009564241"
+    ],
+    [
+      "I40569454248",
+      "I40538615524"
+    ],
+    [
+      "I40569454260",
+      "I40538615524"
     ]
   ],
   "aliasHistoricalYears": [
@@ -168740,6 +169233,16 @@
       "I352251119955",
       "I350134544543",
       1629
+    ],
+    [
+      "I40569454248",
+      "I40538615524",
+      1671
+    ],
+    [
+      "I40569454260",
+      "I40538615524",
+      1671
     ]
   ]
 }

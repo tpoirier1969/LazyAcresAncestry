@@ -9895,7 +9895,9 @@
         "BIRT",
         "SOUR @S_LAA_RICHARD_BLANC_B1@",
         "SOUR @S_LAA_RICHARD_BLANC_BW@",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
       ]
     },
     {
@@ -31847,7 +31849,19 @@
     {
       "id": "I48571064174",
       "take": [
-        "SOUR @S_LAA_B112_CHANTENAY1785@"
+        "SOUR @S_LAA_B112_CHANTENAY1785@",
+        "FAMS @F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM@",
+        "FAMS @F_LAA_B114_ANNE_MICHEL_LEBLANC_FAM@",
+        "FAMS @F_LAA_B114_ANNE_MICHEL_LANDRY_FAM@",
+        "FAMS @F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_DUBOIS@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_LEBLANC@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_NO660404@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_DAIGRE@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT@",
+        "SOUR @S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB@"
       ]
     },
     {
@@ -32189,6 +32203,84 @@
         "SOUR @S_LAA_B113H_ST_MARTIN@",
         "FAMS @F_LAA_B113H_ST_ORIG@"
       ]
+    },
+    {
+      "id": "I40538615524",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@",
+        "SOUR @S_LAA_B114_CATHERINE_NAMESAKE@",
+        "SOUR @S_LAA_B114_ETIENNE_NAMESAKE@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615522",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615527",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615525",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615651",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538615523",
+      "take": [
+        "SOUR @S_LAA_B114_GUERIN_WHITE@",
+        "SOUR @S_LAA_B114_GUERIN_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JOSEPH_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARIE_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_ANSELME_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_UNNAMED_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MADELEINE_DUBOIS"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_FELIX_LEBLANC"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JEAN_BAPTISTE_LANDRY"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE"
     }
   ],
   "families": [
@@ -43602,6 +43694,28 @@
     },
     {
       "id": "F_LAA_B113H_DUMAS_ORIG"
+    },
+    {
+      "id": "F2411",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B114_GUERIN_WHITE@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_DUBOIS_FAM"
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_LEBLANC_FAM"
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_LANDRY_FAM"
+    },
+    {
+      "id": "F_LAA_B114_ANNE_MICHEL_DAIGRE_FAM"
     }
   ],
   "retire": [
@@ -43946,7 +44060,15 @@
     "F1964",
     "I350045287911",
     "F1966",
-    "I352090810007"
+    "I352090810007",
+    "F2409",
+    "I40538615526",
+    "I40538615098",
+    "I40569454253",
+    "I40569454258",
+    "I40569454248",
+    "I40569454260",
+    "I40569454256"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -87150,6 +87272,206 @@
       "id": "I_LAA_B113H_AF",
       "sourceId": "S_LAA_B113H_MERC",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=86119&pid=85449"
+    },
+    {
+      "id": "I40538615524",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615102",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615522",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615527",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615525",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615651",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615523",
+      "sourceId": "S_LAA_B114_GUERIN_WHITE",
+      "url": "https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=83"
+    },
+    {
+      "id": "I40538615524",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615102",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615522",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615527",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615525",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615651",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615523",
+      "sourceId": "S_LAA_B114_GUERIN_CENSUS",
+      "url": "https://www.francogene.com/dgaa/dgaa-gk.php"
+    },
+    {
+      "id": "I40538615524",
+      "sourceId": "S_LAA_B114_CATHERINE_NAMESAKE",
+      "url": "https://genealogie.quebec/stemma4web/info/16100"
+    },
+    {
+      "id": "I40538615524",
+      "sourceId": "S_LAA_B114_ETIENNE_NAMESAKE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=130387"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JOSEPH_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARIE_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_ANSELME_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_UNNAMED_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MARGUERITE_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_MADELEINE_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_FELIX_LEBLANC",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LEBLANC",
+      "url": "https://www.werelate.org/wiki/Person%3AFelix_Le_Blanc_%281%29"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JEAN_BAPTISTE_LANDRY",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LANDRY",
+      "url": "https://mwlandry.ca/landryrenelecadet6gene_annote.pdf#page=3"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DAIGRE",
+      "url": "https://www.wikitree.com/wiki/Daigre-15"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DUBOIS",
+      "url": "https://www.wikitree.com/wiki/Dubois-3076"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LEBLANC",
+      "url": "https://www.werelate.org/wiki/Person%3AFelix_Le_Blanc_%281%29"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_NO660404",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=660404"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LANDRY",
+      "url": "https://mwlandry.ca/landryrenelecadet6gene_annote.pdf#page=3"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX",
+      "url": "https://www.mesaieux.com/genealogy/anne_michel"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_DAIGRE",
+      "url": "https://www.wikitree.com/wiki/Daigre-15"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT",
+      "url": "https://associationrichardnb.com/le-beaumont/"
+    },
+    {
+      "id": "I48571064174",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB",
+      "url": "https://www.mwlandry.ca/acadiens_en_exil_france.htm"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_FELIX_LEBLANC",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_NO660404",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=660404"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_JEAN_BAPTISTE_LANDRY",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_LANDRY_INDEX",
+      "url": "https://www.mesaieux.com/genealogy/anne_michel"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_SIMON_PIERRE_DAIGRE",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT",
+      "url": "https://associationrichardnb.com/le-beaumont/"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_LOUIS_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB",
+      "url": "https://www.mwlandry.ca/acadiens_en_exil_france.htm"
+    },
+    {
+      "id": "I_LAA_B114_ANNE_MICHEL_BLANCHE_DUBOIS",
+      "sourceId": "S_LAA_B114_ANNE_MICHEL_BEAUMONT_CORROB",
+      "url": "https://www.mwlandry.ca/acadiens_en_exil_france.htm"
     }
   ],
   "historicalAliasEvidence": [
@@ -87296,6 +87618,18 @@
       "to": "I350134544543",
       "year": 1629,
       "sourceId": "S_LAA_LANGLOIS_PARIS_GFAN3065"
+    },
+    {
+      "from": "I40569454248",
+      "to": "I40538615524",
+      "year": 1671,
+      "sourceId": "S_LAA_B114_GUERIN_WHITE"
+    },
+    {
+      "from": "I40569454260",
+      "to": "I40538615524",
+      "year": 1671,
+      "sourceId": "S_LAA_B114_GUERIN_WHITE"
     }
   ],
   "publicPhotoSubjects": [

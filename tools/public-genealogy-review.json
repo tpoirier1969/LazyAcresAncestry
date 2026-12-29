@@ -26834,13 +26834,15 @@
     {
       "id": "I_LAA_H0545H_1997661",
       "take": [
-        "SOUR @S_LAA_B101_CAISSE_1880@"
+        "SOUR @S_LAA_B101_CAISSE_1880@",
+        "SOUR @S_LAA_B102_CT_DEATHS@"
       ]
     },
     {
       "id": "I_LAA_H0545H_1997662",
       "take": [
-        "SOUR @S_LAA_B101_CAISSE_1880@"
+        "SOUR @S_LAA_B101_CAISSE_1880@",
+        "SOUR @S_LAA_B102_CT_DEATHS@"
       ]
     },
     {
@@ -29495,7 +29497,11 @@
     {
       "id": "I_LAA_H2145R_CAISSE_CARMELITE",
       "take": [
-        "SOUR @S_LAA_B101_CAISSE_1880@"
+        "SOUR @S_LAA_B101_CAISSE_1880@",
+        "FAMS @F_LAA_B102_CAISSE_VEGIARD@",
+        "SOUR @S_LAA_B102_CARMELITE_VEGIARD@",
+        "SOUR @S_LAA_B102_CT_DEATHS@",
+        "DEAT"
       ]
     },
     {
@@ -30551,6 +30557,24 @@
     },
     {
       "id": "I_LAA_B101H_1802914"
+    },
+    {
+      "id": "I_LAA_B102_CAISSE_JOSEPH_VEGIARD"
+    },
+    {
+      "id": "I_LAA_B102H_1972724"
+    },
+    {
+      "id": "I_LAA_B102H_1972725"
+    },
+    {
+      "id": "I_LAA_B102H_1972718"
+    },
+    {
+      "id": "I_LAA_B102H_1972719"
+    },
+    {
+      "id": "I_LAA_B102H_1776042"
     }
   ],
   "families": [
@@ -41205,7 +41229,10 @@
       "id": "F_LAA_B98H_461254"
     },
     {
-      "id": "F_LAA_B98H_2326248"
+      "id": "F_LAA_B98H_2326248",
+      "take": [
+        "CHIL @I_LAA_B102H_1972724@"
+      ]
     },
     {
       "id": "F_LAA_B98H_1995972",
@@ -41277,7 +41304,10 @@
       "id": "F_LAA_B99H_462667"
     },
     {
-      "id": "F_LAA_B99H_463796"
+      "id": "F_LAA_B99H_463796",
+      "take": [
+        "CHIL @I_LAA_B102H_1776042@"
+      ]
     },
     {
       "id": "F_LAA_B99H_423026"
@@ -41302,6 +41332,15 @@
     },
     {
       "id": "F_LAA_B101H_1802914"
+    },
+    {
+      "id": "F_LAA_B102_CAISSE_VEGIARD"
+    },
+    {
+      "id": "F_LAA_B102H_1972724"
+    },
+    {
+      "id": "F_LAA_B102H_1972718"
     }
   ],
   "retire": [
@@ -82135,6 +82174,76 @@
       "id": "I_LAA_B101H_1802914",
       "sourceId": "S_LAA_B101H_1802914",
       "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1802915&pid=1802914"
+    },
+    {
+      "id": "I_LAA_H0545H_1997661",
+      "sourceId": "S_LAA_B102_CT_DEATHS",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_H0545H_1997662",
+      "sourceId": "S_LAA_B102_CT_DEATHS",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_H2145R_CAISSE_CARMELITE",
+      "sourceId": "S_LAA_B102_CT_DEATHS",
+      "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+    },
+    {
+      "id": "I_LAA_H2145R_CAISSE_CARMELITE",
+      "sourceId": "S_LAA_B102_CARMELITE_VEGIARD",
+      "url": "https://www.wikitree.com/wiki/Caisse-48"
+    },
+    {
+      "id": "I_LAA_B102_CAISSE_JOSEPH_VEGIARD",
+      "sourceId": "S_LAA_B102_CARMELITE_VEGIARD",
+      "url": "https://www.wikitree.com/wiki/Caisse-48"
+    },
+    {
+      "id": "I_LAA_B102H_1972724",
+      "sourceId": "S_LAA_B102H_1972724",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Henri&pid=1972724"
+    },
+    {
+      "id": "I_LAA_B102H_1972724",
+      "sourceId": "S_LAA_B102H_1972718",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Real&pid=1972718"
+    },
+    {
+      "id": "I_LAA_B102H_1972725",
+      "sourceId": "S_LAA_B102H_1972724",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Henri&pid=1972724"
+    },
+    {
+      "id": "I_LAA_B102H_1972725",
+      "sourceId": "S_LAA_B102H_1972718",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Real&pid=1972718"
+    },
+    {
+      "id": "I_LAA_B102H_1972718",
+      "sourceId": "S_LAA_B102H_1972718",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Real&pid=1972718"
+    },
+    {
+      "id": "I_LAA_B102H_1972718",
+      "sourceId": "S_LAA_B102H_REALOB",
+      "url": "https://www.hthibodeau.com/fr/avis-de-deces/details/7617/m-real-arsenault-bonaventure"
+    },
+    {
+      "id": "I_LAA_B102H_1972719",
+      "sourceId": "S_LAA_B102H_1972718",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Real&pid=1972718"
+    },
+    {
+      "id": "I_LAA_B102H_1972719",
+      "sourceId": "S_LAA_B102H_REALOB",
+      "url": "https://www.hthibodeau.com/fr/avis-de-deces/details/7617/m-real-arsenault-bonaventure"
+    },
+    {
+      "id": "I_LAA_B102H_1776042",
+      "sourceId": "S_LAA_B102H_1776042",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Yvette&pid=1776042"
     }
   ],
   "historicalAliasEvidence": [

@@ -71944,7 +71944,8 @@
         "1 SOUR @S_LAA_H0545H_1997661@",
         "1 SOUR @S_LAA_H2145R_CAISSE1871@",
         "1 SOUR @S_LAA_H2145R_CAISSE1861@",
-        "1 SOUR @S_LAA_B101_CAISSE_1880@"
+        "1 SOUR @S_LAA_B101_CAISSE_1880@",
+        "1 SOUR @S_LAA_B102_CT_DEATHS@"
       ]
     },
     {
@@ -71961,7 +71962,8 @@
         "1 SOUR @S_LAA_H0545H_1997661@",
         "1 SOUR @S_LAA_H2145R_CAISSE1871@",
         "1 SOUR @S_LAA_H2145R_CAISSE1861@",
-        "1 SOUR @S_LAA_B101_CAISSE_1880@"
+        "1 SOUR @S_LAA_B101_CAISSE_1880@",
+        "1 SOUR @S_LAA_B102_CT_DEATHS@"
       ]
     },
     {
@@ -83827,7 +83829,11 @@
         "1 FAMC @F_LAA_H0545H_1997661@",
         "1 SOUR @S_LAA_H2145R_CAISSE1871@",
         "1 SOUR @S_LAA_H2145R_CAISSE1861@",
-        "1 SOUR @S_LAA_B101_CAISSE_1880@"
+        "1 SOUR @S_LAA_B101_CAISSE_1880@",
+        "1 DEAT\n2 DATE 26 MAY 1941\n2 PLAC Willimantic, Windham, Connecticut, USA\n2 SOUR @S_LAA_B102_CT_DEATHS@",
+        "1 SOUR @S_LAA_B102_CT_DEATHS@",
+        "1 SOUR @S_LAA_B102_CARMELITE_VEGIARD@",
+        "1 FAMS @F_LAA_B102_CAISSE_VEGIARD@"
       ]
     },
     {
@@ -88586,6 +88592,95 @@
         "1 DEAT\n2 DATE 8 SEP 1970\n2 PLAC Bonaventure, Québec, Canada",
         "1 FAMS @F_LAA_B101H_1802914@",
         "1 SOUR @S_LAA_B101H_1802914@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102_CAISSE_JOSEPH_VEGIARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Vegiard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1862\n2 SOUR @S_LAA_B102_CARMELITE_VEGIARD@",
+        "1 FAMS @F_LAA_B102_CAISSE_VEGIARD@",
+        "1 SOUR @S_LAA_B102_CARMELITE_VEGIARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102H_1972724",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1891",
+        "1 DEAT Y",
+        "1 FAMC @F_LAA_B98H_2326248@",
+        "1 FAMS @F_LAA_B102H_1972724@",
+        "1 SOUR @S_LAA_B102H_1972724@",
+        "1 SOUR @S_LAA_B102H_1972718@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102H_1972725",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laetitia /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891",
+        "1 DEAT Y",
+        "1 FAMS @F_LAA_B102H_1972724@",
+        "1 SOUR @S_LAA_B102H_1972724@",
+        "1 SOUR @S_LAA_B102H_1972718@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102H_1972718",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Réal /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 APR 1919\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 19 APR 2015\n2 PLAC Maria, Québec, Canada",
+        "1 FAMC @F_LAA_B102H_1972724@",
+        "1 FAMS @F_LAA_B102H_1972718@",
+        "1 SOUR @S_LAA_B102H_1972718@",
+        "1 SOUR @S_LAA_B102H_REALOB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102H_1972719",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aline /Leblanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAR 1914\n2 PLAC Québec, Canada",
+        "1 DEAT\n2 DATE BEF 19 APR 2015",
+        "1 FAMS @F_LAA_B102H_1972718@",
+        "1 SOUR @S_LAA_B102H_1972718@",
+        "1 SOUR @S_LAA_B102H_REALOB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B102H_1776042",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yvette /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAR 1927\n2 PLAC New Carlisle, Québec, Canada",
+        "1 DEAT\n2 DATE 26 JAN 2019\n2 PLAC Maria, Québec, Canada",
+        "1 FAMC @F_LAA_B99H_463796@",
+        "1 SOUR @S_LAA_B102H_1776042@"
       ]
     },
     {
@@ -121379,7 +121474,8 @@
         "1 HUSB @I_LAA_B98H_2326248@",
         "1 WIFE @I_LAA_B98H_2326249@",
         "1 MARR\n2 DATE 27 JAN 1891\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_2326248@",
-        "1 SOUR @S_LAA_B98H_2326248@"
+        "1 SOUR @S_LAA_B98H_2326248@",
+        "1 CHIL @I_LAA_B102H_1972724@"
       ]
     },
     {
@@ -121670,7 +121766,8 @@
         "1 HUSB @I_LAA_B99H_463796@",
         "1 WIFE @I_LAA_B99H_464317@",
         "1 MARR\n2 DATE 8 JUN 1925\n2 PLAC New Carlisle, Québec, Canada\n2 SOUR @S_LAA_B99H_463796@",
-        "1 SOUR @S_LAA_B99H_463796@"
+        "1 SOUR @S_LAA_B99H_463796@",
+        "1 CHIL @I_LAA_B102H_1776042@"
       ]
     },
     {
@@ -121769,6 +121866,42 @@
         "1 WIFE @I_LAA_B101H_1802918@",
         "1 MARR\n2 DATE 4 OCT 1952\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B101H_1802914@",
         "1 SOUR @S_LAA_B101H_1802914@"
+      ]
+    },
+    {
+      "id": "F_LAA_B102_CAISSE_VEGIARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B102_CAISSE_JOSEPH_VEGIARD@",
+        "1 WIFE @I_LAA_H2145R_CAISSE_CARMELITE@",
+        "1 SOUR @S_LAA_B102_CARMELITE_VEGIARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B102H_1972724",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B102H_1972724@",
+        "1 WIFE @I_LAA_B102H_1972725@",
+        "1 MARR\n2 DATE 13 FEB 1917\n2 PLAC Bonaventure, Québec, Canada",
+        "1 CHIL @I_LAA_B102H_1972718@",
+        "1 SOUR @S_LAA_B102H_1972724@"
+      ]
+    },
+    {
+      "id": "F_LAA_B102H_1972718",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B102H_1972718@",
+        "1 WIFE @I_LAA_B102H_1972719@",
+        "1 MARR\n2 DATE 26 JAN 1944\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B102H_1972718@"
       ]
     },
     {
@@ -149633,6 +149766,16 @@
       ]
     },
     {
+      "id": "S_LAA_B102_CT_DEATHS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Connecticut State Library statewide vital records death index 1897–2001: Antoine Caisse, Windham, 4 July 1901; Carmelite Vegiard, Willimantic, 26 May 1941. Zoe Caisse Windham 12 Sep 1899 conflicts with compiled 3 Oct 1899; verify original certificate. Index checked, originals uninspected.",
+        "1 WWW https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+      ]
+    },
+    {
       "id": "S_LAA_H0545H_1997659",
       "kind": "SOUR",
       "before": null,
@@ -154223,6 +154366,16 @@
       ]
     },
     {
+      "id": "S_LAA_B102_CARMELITE_VEGIARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL WikiTree Caisse-48 cites original 1861 and 1871 Lanoraie census household and 1920 US census, Connecticut Windham Willimantic Ward 1 ED353 image17 of28 NARA T625, Joseph Vegiard age58 and wife Carmelitte age60. Original 1920 scan not accessible; no marriage date known.",
+        "1 WWW https://www.wikitree.com/wiki/Caisse-48"
+      ]
+    },
+    {
       "id": "S_LAA_H2145H90_2098267",
       "kind": "SOUR",
       "before": null,
@@ -156190,6 +156343,46 @@
       "add": [
         "1 TITL NosOrigines 1802914; Les Registres de Bonaventure 1791–1900, Bona Arsenault; second Bonaventure marriage 4 Oct 1952 independently indexed by MesAieux vital records; original registers uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1802915&pid=1802914"
+      ]
+    },
+    {
+      "id": "S_LAA_B102H_1972724",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1972724/1972725 identifies André and Félicité as parents of Henri, and Henri/Laetitia marriage 13 Feb 1917. Independently indexed by MesAieux civil vital records. Original register uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Henri&pid=1972724"
+      ]
+    },
+    {
+      "id": "S_LAA_B102H_1972718",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1972718 transcribes 13 Apr 1919 Bonaventure baptism explicitly naming Henri Arsenault and Laetitia Arsenault; 26 Jan 1944 marriage independently indexed by MesAieux civil vital records. Original register uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Real&pid=1972718"
+      ]
+    },
+    {
+      "id": "S_LAA_B102H_REALOB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henri Thibodeau funeral notice: Réal Arsenault age 96 died 19 April in Maria, husband of deceased Aline Leblanc. Bonaventure cemetery index confirms 1919–2015.",
+        "1 WWW https://www.hthibodeau.com/fr/avis-de-deces/details/7617/m-real-arsenault-bonaventure"
+      ]
+    },
+    {
+      "id": "S_LAA_B102H_1776042",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1776042 explicitly identifies Laurent Arsenault and Hilda Babin as parents, corroborated by their family page 463796; cites Henri Thibodeau obituary 20855 for 26 Jan 2019 death. Obituary link unavailable and original register uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Yvette&pid=1776042"
       ]
     },
     {

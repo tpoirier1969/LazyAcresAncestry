@@ -19731,7 +19731,8 @@
       ],
       "add": [
         "1 BIRT\n2 DATE 4 APR 1658\n2 PLAC Québec (Sillery), Nouvelle-France\n2 SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@",
-        "1 SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@"
+        "1 SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@",
+        "1 SOUR @S_LAA_B109_NIVERVILLE@"
       ]
     },
     {
@@ -87379,7 +87380,7 @@
         "1 NAME Joseph /Arsenault/",
         "1 SEX M",
         "1 BIRT\n2 DATE 12 OCT 1849\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
-        "1 DEAT Y\n2 DATE 7 JUN 1907\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
+        "1 DEAT\n2 DATE 7 JUN 1907\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
         "1 FAMC @F_LAA_H270045_464440@",
         "1 FAMS @F_LAA_B98H_803928@",
         "1 SOUR @S_LAA_B98H_803928@",
@@ -87395,7 +87396,7 @@
         "1 NAME Angèle /Lucas dit Ducasse/",
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1848\n2 PLAC Rimouski, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
-        "1 DEAT Y\n2 DATE 20 OCT 1924\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
+        "1 DEAT\n2 DATE 20 OCT 1924\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
         "1 FAMS @F_LAA_B98H_803928@",
         "1 SOUR @S_LAA_B98H_803928@",
         "1 SOUR @S_LAA_B108H_HOUSE@"
@@ -88125,9 +88126,10 @@
         "1 NAME Claudia /Pratte/",
         "1 SEX F",
         "1 BIRT\n2 DATE 13 NOV 1891\n2 PLAC New Richmond, Québec, Canada\n2 SOUR @S_LAA_B99H_908147@",
-        "1 DEAT Y",
         "1 FAMS @F_LAA_B99H_908147@",
-        "1 SOUR @S_LAA_B99H_908147@"
+        "1 SOUR @S_LAA_B99H_908147@",
+        "1 DEAT\n2 DATE 1979",
+        "1 SOUR @S_LAA_B109_PRATTE@"
       ]
     },
     {
@@ -90355,7 +90357,8 @@
         "1 DEAT"
       ],
       "add": [
-        "1 SOUR @S_LAA_B107_GERLAISE@"
+        "1 SOUR @S_LAA_B107_GERLAISE@",
+        "1 SOUR @S_LAA_B109_FOUCAULT@"
       ]
     },
     {
@@ -90711,7 +90714,9 @@
         "1 BAPM\n2 DATE 13 JUL 1659\n2 PLAC Québec",
         "1 DEAT\n2 DATE 18 DEC 1700",
         "1 FAMC @F_LAA_B107_TRUDEL@",
-        "1 SOUR @S_LAA_B108_TRUDEL@"
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B109_TRUDEL_LEFEBVRE@",
+        "1 SOUR @S_LAA_B109_LEFEBVRE@"
       ]
     },
     {
@@ -91032,7 +91037,9 @@
         "1 BURI\n2 DATE 22 FEB 1762\n2 PLAC Louiseville",
         "1 FAMC @F2172@",
         "1 SOUR @S_LAA_B108_GERLAISE@",
-        "1 SOUR @S_LAA_B108_GERLAISE2@"
+        "1 SOUR @S_LAA_B108_GERLAISE2@",
+        "1 FAMS @F_LAA_B109_GERLAISE_PELLETIER@",
+        "1 SOUR @S_LAA_B109_GERLAISE@"
       ]
     },
     {
@@ -91237,6 +91244,236 @@
         "1 BIRT\n2 DATE ABT 1900",
         "1 SOUR @S_LAA_B108H_WIL@",
         "1 FAMS @F_LAA_B108H_WIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_LEFEBVRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Lefebvre/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1639\n2 PLAC Caen, Saint-Nicolas, Calvados, France",
+        "1 DEAT\n2 DATE 20 NOV 1727\n2 PLAC Charlesbourg, Québec",
+        "1 BAPM\n2 DATE BET 13 NOV 1639 AND 16 NOV 1639\n2 PLAC Caen, Saint-Nicolas",
+        "1 SOUR @S_LAA_B109_LEFEBVRE@",
+        "1 FAMS @F_LAA_B109_TRUDEL_LEFEBVRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_ANGELIQUE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Angélique /Pelletier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1662\n2 PLAC Sillery, Québec",
+        "1 DEAT\n2 DATE BEF 19 MAR 1741\n2 PLAC Louiseville, Québec",
+        "1 BAPM\n2 DATE 14 OCT 1662\n2 PLAC Sillery",
+        "1 BURI\n2 DATE 18 MAR 1741\n2 PLAC Louiseville",
+        "1 SOUR @S_LAA_B109_PELLETIER@",
+        "1 FAMS @F_LAA_B109_GERLAISE_PELLETIER@",
+        "1 SOUR @S_LAA_B109_GERLAISE@",
+        "1 FAMC @F_LAA_B109_PELLETIER_MORISSEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Pelletier dit Antaya/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1633\n2 PLAC Gallardon, Eure-et-Loir, France",
+        "1 DEAT\n2 DATE BET 14 MAY 1690 AND 9 JUL 1697",
+        "1 SOUR @S_LAA_B109_PELLETIER@",
+        "1 FAMS @F_LAA_B109_PELLETIER_MORISSEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_MORISSEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Madeleine /Morisseau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1637\n2 PLAC Roye, Somme, France",
+        "1 DEAT\n2 DATE 15 DEC 1707\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B109_PELLETIER@",
+        "1 FAMS @F_LAA_B109_PELLETIER_MORISSEAU@"
+      ]
+    },
+    {
+      "id": "I352090809449",
+      "kind": "INDI",
+      "before": "f39cd07eeef1927266a11b7f954366c859362ddc991a240aff2e925159582016",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B109_PELLETIER_MORISSEAU@",
+        "1 SOUR @S_LAA_B109_PELLETIER@",
+        "1 SOUR @S_LAA_B109_NIVERVILLE@"
+      ]
+    },
+    {
+      "id": "I350045288805",
+      "kind": "INDI",
+      "before": "00aa19f48c1b06acd4066e24c8f88d214d65f8916debeaa5bc97e78cb039970b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B109_FOUCAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_AGATHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agathe /Foucault dit Courchesne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1736\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 11 NOV 1761\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F1962@",
+        "1 SOUR @S_LAA_B109_AGATHE@",
+        "1 FAMS @F_LAA_B109_COUTU_FOUCAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_COUTU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Daniel-Louis /Coutu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1728\n2 PLAC St-Sulpice, Québec",
+        "1 DEAT\n2 DATE 20 JAN 1792\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F475@",
+        "1 SOUR @S_LAA_B109_AGATHE@",
+        "1 FAMS @F_LAA_B109_COUTU_FOUCAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_GENEVIEVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Courchesne dit Foucault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1740\n2 PLAC Québec",
+        "1 FAMC @F1962@",
+        "1 SOUR @S_LAA_B109_GENEVIEVE@",
+        "1 FAMS @F_LAA_B109_AUBIN_COURCHESNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_AUBIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Lambert dit Aubin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JUL 1740\n2 PLAC Lanoraie, Québec",
+        "1 DEAT\n2 DATE 12 APR 1800\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B109_GENEVIEVE@",
+        "1 FAMS @F_LAA_B109_AUBIN_COURCHESNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_AMEDEE_ROBERGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amédée-Gustave /Roberge/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 MAR 1914\n2 PLAC Bonaventure, Québec",
+        "1 DEAT\n2 DATE 2004\n2 PLAC Bonaventure, Québec",
+        "1 FAMC @F_LAA_B99H_908147@",
+        "1 SOUR @S_LAA_B109_ROBERGE_CYR@",
+        "1 SOUR @S_LAA_B109_AMEDEE@",
+        "1 FAMS @F_LAA_B109_ROBERGE_CYR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_JEANNETTE_CYR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeannette /Cyr/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 MAY 1916",
+        "1 DEAT\n2 DATE 2007",
+        "1 SOUR @S_LAA_B109_ROBERGE_CYR@",
+        "1 SOUR @S_LAA_B109_JEANNETTE@",
+        "1 FAMS @F_LAA_B109_ROBERGE_CYR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_MARG_ROBERGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Marie /Roberge/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1921\n2 PLAC Bonaventure, Québec",
+        "1 DEAT\n2 DATE BEF 2 SEP 2019",
+        "1 FAMC @F_LAA_B99H_908147@",
+        "1 SOUR @S_LAA_B109_FOREST_ROBERGE@",
+        "1 SOUR @S_LAA_B109_FOREST_OBIT@",
+        "1 FAMS @F_LAA_B109_FOREST_ROBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_GILDAS_FOREST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Gildas /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 DEC 1916\n2 PLAC Bonaventure, Québec",
+        "1 DEAT\n2 DATE 2 SEP 2019\n2 PLAC Maria, Québec",
+        "1 SOUR @S_LAA_B109_FOREST_ROBERGE@",
+        "1 SOUR @S_LAA_B109_FOREST_OBIT@",
+        "1 FAMS @F_LAA_B109_FOREST_ROBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_ROLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roland /Forest/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1943",
+        "1 DEAT\n2 DATE 1972",
+        "1 FAMC @F_LAA_B109_FOREST_ROBERGE@",
+        "1 SOUR @S_LAA_B109_ROLAND@",
+        "1 SOUR @S_LAA_B109_FOREST_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_FRANCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME France /Forest/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1951",
+        "1 FAMC @F_LAA_B109_FOREST_ROBERGE@",
+        "1 SOUR @S_LAA_B109_FRANCE@",
+        "1 SOUR @S_LAA_B109_FOREST_OBIT@"
       ]
     },
     {
@@ -95512,6 +95749,7 @@
       "kind": "FAM",
       "before": "1a6773d9d91edec3c62ce2f5e7a68d38bcaa7a6e420bc5fc008d278c72a68e59",
       "drop": [
+        "1 CHIL @I352090810007@",
         "1 CHIL @I350154896240@"
       ],
       "add": []
@@ -124265,7 +124503,9 @@
         "1 HUSB @I_LAA_B99H_908147@",
         "1 WIFE @I_LAA_B99H_908148@",
         "1 MARR\n2 DATE 17 JAN 1911\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B99H_908147@",
-        "1 SOUR @S_LAA_B99H_908147@"
+        "1 SOUR @S_LAA_B99H_908147@",
+        "1 CHIL @I_LAA_B109_AMEDEE_ROBERGE@",
+        "1 CHIL @I_LAA_B109_MARG_ROBERGE@"
       ]
     },
     {
@@ -124820,7 +125060,8 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_B106_CATHERINE@",
-        "1 SOUR @S_LAA_B106_MARSAN@"
+        "1 SOUR @S_LAA_B106_MARSAN@",
+        "1 CHIL @I_LAA_B109_PIERRE_COUTU@"
       ]
     },
     {
@@ -125337,6 +125578,108 @@
         "1 WIFE @I_LAA_B108H_CLAIRE@",
         "1 MARR\n2 DATE 14 JUL 1938\n2 PLAC Paspébiac, Québec, Canada",
         "1 SOUR @S_LAA_B108H_WIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_TRUDEL_LEFEBVRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_PIERRE_LEFEBVRE@",
+        "1 WIFE @I_LAA_B108_TR_MADELEINE@",
+        "1 MARR\n2 DATE 11 OCT 1674\n2 PLAC L’Ange-Gardien, Québec",
+        "1 SOUR @S_LAA_B109_LEFEBVRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_GERLAISE_PELLETIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_GE_ANTOINE@",
+        "1 WIFE @I_LAA_B109_ANGELIQUE_PELLETIER@",
+        "1 MARR\n2 DATE 25 MAY 1709\n2 PLAC Trois-Rivières, Québec",
+        "1 SOUR @S_LAA_B109_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_PELLETIER_MORISSEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_FRANCOIS_PELLETIER@",
+        "1 WIFE @I_LAA_B109_MORISSEAU@",
+        "1 MARR\n2 DATE 26 SEP 1661\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B109_PELLETIER@",
+        "1 CHIL @I_LAA_B109_ANGELIQUE_PELLETIER@",
+        "1 CHIL @I352090809449@"
+      ]
+    },
+    {
+      "id": "F1962",
+      "kind": "FAM",
+      "before": "ad6edd4ca62446e3fa645c9da2ad9daedd89a69b7c6d07a2e16ca1fcb85d7dce",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE BEF 31 DEC 1736\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B109_FOUCAULT@",
+        "1 CHIL @I_LAA_B109_AGATHE@",
+        "1 CHIL @I_LAA_B109_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_COUTU_FOUCAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_PIERRE_COUTU@",
+        "1 WIFE @I_LAA_B109_AGATHE@",
+        "1 MARR\n2 DATE 26 MAY 1755\n2 PLAC Maskinongé, Québec",
+        "1 SOUR @S_LAA_B109_AGATHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_AUBIN_COURCHESNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_FRANCOIS_AUBIN@",
+        "1 WIFE @I_LAA_B109_GENEVIEVE@",
+        "1 MARR\n2 DATE 7 JUL 1760\n2 PLAC Maskinongé, Québec",
+        "1 SOUR @S_LAA_B109_GENEVIEVE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_ROBERGE_CYR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_AMEDEE_ROBERGE@",
+        "1 WIFE @I_LAA_B109_JEANNETTE_CYR@",
+        "1 MARR\n2 DATE 8 NOV 1938\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_B109_ROBERGE_CYR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_FOREST_ROBERGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_GILDAS_FOREST@",
+        "1 WIFE @I_LAA_B109_MARG_ROBERGE@",
+        "1 MARR\n2 DATE 14 JUL 1942\n2 PLAC Bonaventure, Québec",
+        "1 SOUR @S_LAA_B109_FOREST_ROBERGE@",
+        "1 CHIL @I_LAA_B109_ROLAND@",
+        "1 CHIL @I_LAA_B109_FRANCE@"
       ]
     },
     {
@@ -136829,6 +137172,16 @@
       "add": [
         "1 TITL GFAN family 4999, PRDH-RAB and Parchemin: Charles, son of Francois Boucher and Florence Gareman, born 4 April and baptized 7 April 1658 at Quebec, buried 10 August 1728 at Berthierville. His 7 May 1685 Sorel event is his marriage to Marguerite Agnes Pelletier, not a birth. His son Pierre, born 1695, is the documented Boucher who subsequently married Marie Dorothee Chretien (different generation).",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_NIVERVILLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec Répertoire du patrimoine culturel, Jean-Baptiste Boucher de Niverville (1673–1748), son of Pierre Boucher and Jeanne Crevier. DCB and GFAN 9499 corroborate. Wrong child of Charles Boucher and Marguerite Agnès Pelletier removed; actual parent household not connected to Tod’s tree.",
+        "1 WWW https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=23110&methode=consulter&type=pge"
       ]
     },
     {
@@ -159357,7 +159710,9 @@
       "drop": [],
       "add": [
         "1 TITL Maison patrimoniale Arsenault-Gallagher, La Ruelle / Musée acadien, pp.20,58; Denis J. Savard Dictionnaire généalogique des familles Arsenault (2000), family reconstruction; original registers uninspected. Portraits of Joseph Arsenault and Angèle Lucas on printed p58.",
-        "1 WWW https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+        "1 WWW https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59",
+        "1 _PHOTO @I_LAA_B98H_803928@",
+        "1 _PHOTO @I_LAA_B98H_803929@"
       ]
     },
     {
@@ -159658,6 +160013,16 @@
       "add": [
         "1 TITL NosOrigines 908147; Bonaventure marriage act 3, 1911 p5. Original registers uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=908147"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_PRATTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure cemetery photograph, Claudia Pratte 1891–1979, spouse Félix Roberge.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106612/"
       ]
     },
     {
@@ -160611,6 +160976,16 @@
       ]
     },
     {
+      "id": "S_LAA_B109_FOUCAULT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 86619, PRDH and parish baptism 10 May 1682, burial 12 Jan 1750; second relationship before 31 Dec 1736, two children Agathe and Geneviève. Original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=86620&pid=86619"
+      ]
+    },
+    {
       "id": "S_LAA_B107_LESAGE",
       "kind": "SOUR",
       "before": null,
@@ -160761,6 +161136,16 @@
       ]
     },
     {
+      "id": "S_LAA_B109_LEFEBVRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 242412, Archives Godbout / OFC p89; Caen St-Nicolas baptism 13 or 16 Nov 1639, marriage contract Paul Vachon 11 Oct 1674; original scan uninspected.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/lefebvre-2"
+      ]
+    },
+    {
       "id": "S_LAA_B108_GERLAISE",
       "kind": "SOUR",
       "before": null,
@@ -160778,6 +161163,16 @@
       "add": [
         "1 TITL NosOrigines 543205/543206, Louiseville death and burial #28953/#81910, marriage contract Claude Auber and named parents; original images uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_GERLAISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 9835, marriage Trois-Rivières 25 May 1709, marriage contract Jean Baptiste Pottier 24 May; no issue. Original uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9835"
       ]
     },
     {
@@ -160818,6 +161213,106 @@
       "add": [
         "1 TITL NosOrigines 772042/772043 parents Pierre and Luce; MesAieux Lemarquand family civil marriage index 1938 Paspébiac Wilfrid Lemarquand and Claire Castilloux; original uninspected.",
         "1 WWW https://www.mesaieux.com/family-names/lemarquand"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_PELLETIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN families 656 and 9835 (PRDH RAB and notarial references): François Pelletier and Marguerite Madeleine Morisseau married 26 Sep 1661 Québec; daughters Marie Angélique bapt 14 Oct 1662 and Marguerite Agnès bapt 30 Aug 1666, separate spouses. Original registers uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_AGATHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 218273, PRDH and Maskinongé parish marriage 26 May 1755, burial source 11 Nov 1761, named parents; original records uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=218273"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_GENEVIEVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 211641, PRDH and Maskinongé parish marriage 7 Jul 1760, named parents; original records uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=211641"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_ROBERGE_CYR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 908144 cites B37 1914 p12 and Bonaventure M12 1938 p20, named parents; original registers uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=908144"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_AMEDEE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure cemetery, Amédée-Gustave Roberge (1914–2004), named spouse and parents; blacksmith and garage owner.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106609/"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_JEANNETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure cemetery, Jeannette Cyr (1916–2007), spouse Amédée-Gustave Roberge.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106610/"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_FOREST_ROBERGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 479510, Bonaventure marriage 14 Jul 1942, parents Félix Roberge and Claudia Pratte, Abraham Forest and Elmire Damboise; registers uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=479510"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_FOREST_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL HG Division original funeral notice Gildas Forest, died 2 Sep 2019 Maria, names deceased spouse Marguerite and children Roland and France; former mayor, construction entrepreneur.",
+        "1 WWW https://www.hgdivision.com/fr/avis-de-deces/details/5325/gildas-forest"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_ROLAND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure cemetery, Roland Forest dates; death corroborated by father’s original obituary.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/107796/"
+      ]
+    },
+    {
+      "id": "S_LAA_B109_FRANCE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure cemetery, France Forest dates; death corroborated by father’s original obituary.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/107798/"
       ]
     },
     {
@@ -164103,6 +164598,14 @@
       "id": "F1966",
       "kind": "FAM",
       "before": "bc476df3f798fed86e582d5db399973567f9e0499c73609688846bf9dd697ec1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352090810007",
+      "kind": "INDI",
+      "before": "f722c540cf48ab78846763b1a78fb3155f814bc025e62c75d2f9bc344b2377db",
       "drop": [],
       "add": [],
       "retire": true

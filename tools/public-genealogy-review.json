@@ -12605,7 +12605,8 @@
       "id": "I352090809445",
       "take": [
         "BIRT",
-        "SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@"
+        "SOUR @S_LAA_BOUCHER_CHARLES_GFAN4999@",
+        "SOUR @S_LAA_B109_NIVERVILLE@"
       ],
       "drop": [
         "FAMS @F2366@",
@@ -30504,7 +30505,14 @@
       "id": "I_LAA_B99H_908147"
     },
     {
-      "id": "I_LAA_B99H_908148"
+      "id": "I_LAA_B99H_908148",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B109_PRATTE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B99H_2358119"
@@ -31093,7 +31101,8 @@
       ],
       "take": [
         "SOUR @S_LAA_B107_GERLAISE@",
-        "NOTE"
+        "NOTE",
+        "SOUR @S_LAA_B109_FOUCAULT@"
       ]
     },
     {
@@ -31253,7 +31262,9 @@
     {
       "id": "I_LAA_B108_TR_MADELEINE",
       "take": [
-        "SOUR @S_LAA_B108_TRUDEL@"
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B109_TRUDEL_LEFEBVRE@",
+        "SOUR @S_LAA_B109_LEFEBVRE@"
       ]
     },
     {
@@ -31415,7 +31426,9 @@
       "id": "I_LAA_B108_GE_ANTOINE",
       "take": [
         "SOUR @S_LAA_B108_GERLAISE@",
-        "SOUR @S_LAA_B108_GERLAISE2@"
+        "SOUR @S_LAA_B108_GERLAISE2@",
+        "FAMS @F_LAA_B109_GERLAISE_PELLETIER@",
+        "SOUR @S_LAA_B109_GERLAISE@"
       ]
     },
     {
@@ -31523,6 +31536,62 @@
         "SOUR @S_LAA_B108H_WIL@",
         "FAMS @F_LAA_B108H_WIL@"
       ]
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_LEFEBVRE"
+    },
+    {
+      "id": "I_LAA_B109_ANGELIQUE_PELLETIER"
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_PELLETIER"
+    },
+    {
+      "id": "I_LAA_B109_MORISSEAU"
+    },
+    {
+      "id": "I352090809449",
+      "take": [
+        "FAMC @F_LAA_B109_PELLETIER_MORISSEAU@",
+        "SOUR @S_LAA_B109_PELLETIER@",
+        "SOUR @S_LAA_B109_NIVERVILLE@"
+      ]
+    },
+    {
+      "id": "I350045288805",
+      "take": [
+        "SOUR @S_LAA_B109_FOUCAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B109_AGATHE"
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_COUTU"
+    },
+    {
+      "id": "I_LAA_B109_GENEVIEVE"
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_AUBIN"
+    },
+    {
+      "id": "I_LAA_B109_AMEDEE_ROBERGE"
+    },
+    {
+      "id": "I_LAA_B109_JEANNETTE_CYR"
+    },
+    {
+      "id": "I_LAA_B109_MARG_ROBERGE"
+    },
+    {
+      "id": "I_LAA_B109_GILDAS_FOREST"
+    },
+    {
+      "id": "I_LAA_B109_ROLAND"
+    },
+    {
+      "id": "I_LAA_B109_FRANCE"
     }
   ],
   "families": [
@@ -34616,7 +34685,8 @@
     {
       "id": "F2446",
       "drop": [
-        "CHIL @I350154896240@"
+        "CHIL @I350154896240@",
+        "CHIL @I352090810007@"
       ]
     },
     {
@@ -42276,7 +42346,11 @@
       "id": "F_LAA_B99H_480535"
     },
     {
-      "id": "F_LAA_B99H_908147"
+      "id": "F_LAA_B99H_908147",
+      "take": [
+        "CHIL @I_LAA_B109_AMEDEE_ROBERGE@",
+        "CHIL @I_LAA_B109_MARG_ROBERGE@"
+      ]
     },
     {
       "id": "F_LAA_B99H_2358119"
@@ -42419,7 +42493,8 @@
       "id": "F475",
       "take": [
         "CHIL @I_LAA_B106_CATHERINE@",
-        "SOUR @S_LAA_B106_MARSAN@"
+        "SOUR @S_LAA_B106_MARSAN@",
+        "CHIL @I_LAA_B109_PIERRE_COUTU@"
       ]
     },
     {
@@ -42663,6 +42738,39 @@
       "take": [
         "SOUR @S_LAA_B108H_WIL@"
       ]
+    },
+    {
+      "id": "F_LAA_B109_TRUDEL_LEFEBVRE"
+    },
+    {
+      "id": "F_LAA_B109_GERLAISE_PELLETIER"
+    },
+    {
+      "id": "F_LAA_B109_PELLETIER_MORISSEAU"
+    },
+    {
+      "id": "F1962",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B109_FOUCAULT@",
+        "CHIL @I_LAA_B109_AGATHE@",
+        "CHIL @I_LAA_B109_GENEVIEVE@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B109_COUTU_FOUCAULT"
+    },
+    {
+      "id": "F_LAA_B109_AUBIN_COURCHESNE"
+    },
+    {
+      "id": "F_LAA_B109_ROBERGE_CYR"
+    },
+    {
+      "id": "F_LAA_B109_FOREST_ROBERGE"
     }
   ],
   "retire": [
@@ -43006,7 +43114,8 @@
     "I350045287907",
     "F1964",
     "I350045287911",
-    "F1966"
+    "F1966",
+    "I352090810007"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -85105,6 +85214,151 @@
       "id": "I_LAA_B108H_CLAIRE",
       "sourceId": "S_LAA_B108H_WIL",
       "url": "https://www.mesaieux.com/family-names/lemarquand"
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_LEFEBVRE",
+      "sourceId": "S_LAA_B109_LEFEBVRE",
+      "url": "https://www.fichierorigine.com/fr/repertoire/lefebvre-2"
+    },
+    {
+      "id": "I_LAA_B108_TR_MADELEINE",
+      "sourceId": "S_LAA_B109_LEFEBVRE",
+      "url": "https://www.fichierorigine.com/fr/repertoire/lefebvre-2"
+    },
+    {
+      "id": "I_LAA_B109_ANGELIQUE_PELLETIER",
+      "sourceId": "S_LAA_B109_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+    },
+    {
+      "id": "I_LAA_B109_ANGELIQUE_PELLETIER",
+      "sourceId": "S_LAA_B109_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9835"
+    },
+    {
+      "id": "I_LAA_B108_GE_ANTOINE",
+      "sourceId": "S_LAA_B109_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9835"
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_PELLETIER",
+      "sourceId": "S_LAA_B109_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+    },
+    {
+      "id": "I_LAA_B109_MORISSEAU",
+      "sourceId": "S_LAA_B109_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+    },
+    {
+      "id": "I352090809449",
+      "sourceId": "S_LAA_B109_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+    },
+    {
+      "id": "I350045288805",
+      "sourceId": "S_LAA_B109_FOUCAULT",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=86620&pid=86619"
+    },
+    {
+      "id": "I350045287906",
+      "sourceId": "S_LAA_B109_FOUCAULT",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=86620&pid=86619"
+    },
+    {
+      "id": "I_LAA_B109_AGATHE",
+      "sourceId": "S_LAA_B109_AGATHE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=218273"
+    },
+    {
+      "id": "I_LAA_B109_PIERRE_COUTU",
+      "sourceId": "S_LAA_B109_AGATHE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=218273"
+    },
+    {
+      "id": "I_LAA_B109_GENEVIEVE",
+      "sourceId": "S_LAA_B109_GENEVIEVE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=211641"
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_AUBIN",
+      "sourceId": "S_LAA_B109_GENEVIEVE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=211641"
+    },
+    {
+      "id": "I_LAA_B99H_908148",
+      "sourceId": "S_LAA_B109_PRATTE",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106612/"
+    },
+    {
+      "id": "I_LAA_B109_AMEDEE_ROBERGE",
+      "sourceId": "S_LAA_B109_ROBERGE_CYR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=908144"
+    },
+    {
+      "id": "I_LAA_B109_AMEDEE_ROBERGE",
+      "sourceId": "S_LAA_B109_AMEDEE",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106609/"
+    },
+    {
+      "id": "I_LAA_B109_JEANNETTE_CYR",
+      "sourceId": "S_LAA_B109_ROBERGE_CYR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=908144"
+    },
+    {
+      "id": "I_LAA_B109_JEANNETTE_CYR",
+      "sourceId": "S_LAA_B109_JEANNETTE",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106610/"
+    },
+    {
+      "id": "I_LAA_B109_MARG_ROBERGE",
+      "sourceId": "S_LAA_B109_FOREST_ROBERGE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=479510"
+    },
+    {
+      "id": "I_LAA_B109_MARG_ROBERGE",
+      "sourceId": "S_LAA_B109_FOREST_OBIT",
+      "url": "https://www.hgdivision.com/fr/avis-de-deces/details/5325/gildas-forest"
+    },
+    {
+      "id": "I_LAA_B109_GILDAS_FOREST",
+      "sourceId": "S_LAA_B109_FOREST_ROBERGE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=479510"
+    },
+    {
+      "id": "I_LAA_B109_GILDAS_FOREST",
+      "sourceId": "S_LAA_B109_FOREST_OBIT",
+      "url": "https://www.hgdivision.com/fr/avis-de-deces/details/5325/gildas-forest"
+    },
+    {
+      "id": "I_LAA_B109_ROLAND",
+      "sourceId": "S_LAA_B109_ROLAND",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/107796/"
+    },
+    {
+      "id": "I_LAA_B109_ROLAND",
+      "sourceId": "S_LAA_B109_FOREST_OBIT",
+      "url": "https://www.hgdivision.com/fr/avis-de-deces/details/5325/gildas-forest"
+    },
+    {
+      "id": "I_LAA_B109_FRANCE",
+      "sourceId": "S_LAA_B109_FRANCE",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/107798/"
+    },
+    {
+      "id": "I_LAA_B109_FRANCE",
+      "sourceId": "S_LAA_B109_FOREST_OBIT",
+      "url": "https://www.hgdivision.com/fr/avis-de-deces/details/5325/gildas-forest"
+    },
+    {
+      "id": "I352090809445",
+      "sourceId": "S_LAA_B109_NIVERVILLE",
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=23110&methode=consulter&type=pge"
+    },
+    {
+      "id": "I352090809449",
+      "sourceId": "S_LAA_B109_NIVERVILLE",
+      "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=23110&methode=consulter&type=pge"
     }
   ],
   "historicalAliasEvidence": [
@@ -85533,6 +85787,14 @@
     {
       "id": "I_LAA_MESSING_HESSLING_MARY_C",
       "sourceId": "S_LAA_MESSING_EMMING_M"
+    },
+    {
+      "id": "I_LAA_B98H_803928",
+      "sourceId": "S_LAA_B108H_HOUSE"
+    },
+    {
+      "id": "I_LAA_B98H_803929",
+      "sourceId": "S_LAA_B108H_HOUSE"
     }
   ],
   "aliasMedia": [

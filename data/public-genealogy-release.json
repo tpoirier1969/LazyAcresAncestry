@@ -88508,7 +88508,9 @@
         "1 DEAT Y\n2 DATE 5 FEB 2005\n2 PLAC New Carlisle, Québec, Canada\n2 SOUR @S_LAA_B100H_900718@",
         "1 FAMS @F_LAA_B100H_900718@",
         "1 SOUR @S_LAA_B100H_900718@",
-        "1 SOUR @S_LAA_B100H_900718_2@"
+        "1 SOUR @S_LAA_B100H_900718_2@",
+        "1 FAMC @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@"
       ]
     },
     {
@@ -91202,7 +91204,8 @@
         "1 DEAT Y\n2 DATE 20 OCT 1973",
         "1 FAMC @F_LAA_B107H_THEO@",
         "1 SOUR @S_LAA_B108H_EDGAR@",
-        "1 FAMS @F_LAA_B108H_EDGAR@"
+        "1 FAMS @F_LAA_B108H_EDGAR@",
+        "1 SOUR @S_LAA_B112H_POST@"
       ]
     },
     {
@@ -91217,7 +91220,8 @@
         "1 DEAT Y\n2 DATE BET 1999 AND 2000",
         "1 SOUR @S_LAA_B108H_EMILIA@",
         "1 FAMS @F_LAA_B108H_EDGAR@",
-        "1 SOUR @S_LAA_B108H_EDGAR@"
+        "1 SOUR @S_LAA_B108H_EDGAR@",
+        "1 SOUR @S_LAA_B112H_POST@"
       ]
     },
     {
@@ -92134,6 +92138,444 @@
         "1 FAMC @F_LAA_B111H_RIVARD@",
         "1 SOUR @S_LAA_B111H_JOSEPH@",
         "1 SOUR @S_LAA_B111H_RIVARD@"
+      ]
+    },
+    {
+      "id": "I48570994994",
+      "kind": "INDI",
+      "before": "f4f619a52cc341e81d64c96c25e455fa0e68e96dc33179a6c1f1d9e00f065010",
+      "drop": [
+        "1 FAMC @F2447@",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B112_FOREST_PETITPAS@",
+        "1 SOUR @S_LAA_B112_FOREST_WHITE@",
+        "1 SOUR @S_LAA_B112_FOREST_MICHEL@",
+        "1 SOUR @S_LAA_B112_CHANTENAY1785@",
+        "1 SOUR @S_LAA_B112_FOREST_NAMESAKES@",
+        "1 SOUR @S_LAA_B112_LANDRY1745@",
+        "1 BIRT\n2 DATE ABT 1703\n2 PLAC Acadie",
+        "1 DEAT\n2 DATE BEF 3 FEB 1785"
+      ]
+    },
+    {
+      "id": "I48570996925",
+      "kind": "INDI",
+      "before": "868841eca668db33cf4a9e1a13c1fb93f77cf2aa0e6919d6d7062720d38954f4",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B112_FOREST_WHITE@",
+        "1 DEAT\n2 DATE BEF 2 JUL 1731",
+        "1 FAMS @F_LAA_B112_FOREST_PETITPAS@"
+      ]
+    },
+    {
+      "id": "I40538616190",
+      "kind": "INDI",
+      "before": "a7b83dc16e011459e9d61f287b1b803bcc032ab2607036ee82800f254c023c90",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B112_FOREST_MICHEL@",
+        "1 SOUR @S_LAA_B112_CHANTENAY1785@"
+      ]
+    },
+    {
+      "id": "I48571064175",
+      "kind": "INDI",
+      "before": "d5554689685c74d346c4f4f0c1d3e9159b89d20f3ec5e82b02d314b8382b297e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B112_FOREST_MICHEL@"
+      ]
+    },
+    {
+      "id": "I48571064174",
+      "kind": "INDI",
+      "before": "ae5b9de33d129f358b4cf6e652136aab5f9c951f3a40321fbde4e30f188760b0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B112_CHANTENAY1785@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_MARIE_PETITPAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Petitpas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT MAY 1669\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE BEF 29 OCT 1708",
+        "1 FAMC @F1850@",
+        "1 FAMS @F_LAA_B112_FOREST_PETITPAS@",
+        "1 SOUR @S_LAA_B112_PETITPAS@"
+      ]
+    },
+    {
+      "id": "I48570994976",
+      "kind": "INDI",
+      "before": "cd1b7f25093bd5b31ce4fcfe66a7b4295631971e984e993f120bcba7fa873334",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@",
+        "1 SOUR @S_LAA_B112_FOREST_BURIAL@",
+        "1 FAMS @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 BURI\n2 DATE 28 MAY 1747\n2 PLAC Port-Royal, Acadie"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_PIERRE_BASTARACHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bastarache dit Le Basque/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 JUL 1702\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE 7 MAY 1751\n2 PLAC Port-Royal, Acadie",
+        "1 FAMS @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bastarache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 NOV 1724\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE 21 MAR 1796",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@",
+        "1 SOUR @S_LAA_B112_NS_1027@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_DCB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Bastarache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 APR 1726\n2 PLAC Port-Royal, Acadie",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAR 1728\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE 6 MAR 1814",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@",
+        "1 SOUR @S_LAA_B112_NS_1666@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Bastarache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 FEB 1730\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE ABT JAN 1820",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@",
+        "1 SOUR @S_LAA_B112_NS_1746@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_DCB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 NOV 1731\n2 PLAC Port-Royal, Acadie",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_ISABELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 FEB 1734\n2 PLAC Port-Royal, Acadie",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_ROSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 MAY 1736\n2 PLAC Port-Royal, Acadie",
+        "1 DEAT\n2 DATE 12 AUG 1756",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@",
+        "1 SOUR @S_LAA_B112_NS_2156@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_NATHALIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nathalie /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 JUN 1738\n2 PLAC Port-Royal, Acadie",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_BASTARACHE_URSULE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Bastarache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 JUN 1744\n2 PLAC Port-Royal, Acadie",
+        "1 FAMC @F_LAA_B112_BASTARACHE_FOREST@",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "I350122432023",
+      "kind": "INDI",
+      "before": "350263d3f1f7159cfa3a8944e21e2cd9b59e7c0fddcad67b3bb3ec4b324943eb",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B112_THERESE_SGD@",
+        "1 BIRT\n2 DATE 16 MAR 1704\n2 PLAC Sorel, Québec",
+        "1 DEAT\n2 DATE 26 AUG 1742\n2 PLAC Sorel, Québec",
+        "1 BAPM\n2 DATE 16 MAR 1704\n2 PLAC Sorel, Québec",
+        "1 BURI\n2 DATE 27 AUG 1742\n2 PLAC Sorel, Québec",
+        "1 FAMS @F_LAA_B112_THERESE_CHILD@",
+        "1 SOUR @S_LAA_B112_JEREMIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_JEREMIE_LAVALLEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jérémie /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1731",
+        "1 BAPM\n2 DATE 9 JUL 1731\n2 PLAC Sorel, Québec",
+        "1 DEAT\n2 DATE 7 JAN 1797\n2 PLAC Sorel, Québec",
+        "1 FAMC @F_LAA_B112_THERESE_CHILD@",
+        "1 FAMS @F_LAA_B112_JEREMIE_DESROSIERS@",
+        "1 SOUR @S_LAA_B112_JEREMIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112_ELISABETH_DESROSIERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Desrosiers dit Dutremble/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 JUN 1730\n2 PLAC Montréal, Québec",
+        "1 DEAT\n2 DATE 30 AUG 1806\n2 PLAC Sorel, Québec",
+        "1 FAMS @F_LAA_B112_JEREMIE_DESROSIERS@",
+        "1 SOUR @S_LAA_B112_JEREMIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Marcellin Tarcissius /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 OCT 1911\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 23 NOV 1964\n2 PLAC Notre-Dame-des-Victoires, Québec, Canada",
+        "1 FAMC @F_LAA_B99H_480535@",
+        "1 FAMS @F_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LOUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_EILEEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna-Hélène (Eileen) /Dunn/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 NOV 1915\n2 PLAC Cap-des-Rosiers, Québec, Canada",
+        "1 DEAT\n2 DATE 8 FEB 2012",
+        "1 FAMC @F_LAA_B112H_DUNN@",
+        "1 FAMS @F_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_EILEEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise E. /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1948",
+        "1 DEAT\n2 DATE 7 NOV 2004",
+        "1 FAMC @F_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_EILEEN@",
+        "1 SOUR @S_LAA_B112H_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_ARTHUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur /Dunn/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 10 MAY 2018",
+        "1 FAMS @F_LAA_B112H_DUNN@",
+        "1 SOUR @S_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LLOYD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_LUCINDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucinda /Maloney/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 10 MAY 2018",
+        "1 FAMS @F_LAA_B112H_DUNN@",
+        "1 SOUR @S_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LLOYD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_LLOYD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lloyd /Dunn/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1933",
+        "1 DEAT\n2 DATE 10 MAY 2018",
+        "1 FAMC @F_LAA_B112H_DUNN@",
+        "1 SOUR @S_LAA_B112H_LLOYD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_WALTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walter /Lemire/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1888",
+        "1 DEAT\n2 DATE 1 FEB 1946\n2 PLAC Trois-Rivières, Québec, Canada",
+        "1 FAMS @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_AURORE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aurore /Forest/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 JAN 1891\n2 PLAC Baie-du-Febvre, Québec, Canada",
+        "1 DEAT\n2 DATE 18 MAY 1922\n2 PLAC Saint-Zéphirin-de-Courval, Québec, Canada",
+        "1 FAMS @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_AURORE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_YVONNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Yvonette /Lemire/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAY 1911\n2 PLAC Nicolet, Québec, Canada",
+        "1 DEAT\n2 DATE 8 MAY 1967",
+        "1 FAMC @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_LAURIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Laurier René /Lemire/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 SEP 1913\n2 PLAC Sainte-Monique, Québec, Canada",
+        "1 DEAT\n2 DATE 6 FEB 1960",
+        "1 FAMC @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B112H_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed infant /Lemire/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 JAN 1921\n2 PLAC Saint-Zéphirin-de-Courval, Québec, Canada",
+        "1 DEAT\n2 DATE 11 JAN 1921\n2 PLAC Saint-Zéphirin-de-Courval, Québec, Canada",
+        "1 FAMC @F_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@",
+        "1 SOUR @S_LAA_B112H_INFANT@"
       ]
     },
     {
@@ -125160,7 +125602,8 @@
         "1 WIFE @I_LAA_B99H_480536@",
         "1 MARR\n2 DATE 22 FEB 1909\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B99H_480535@",
         "1 SOUR @S_LAA_B99H_480535@",
-        "1 CHIL @I_LAA_B100H_900718@"
+        "1 CHIL @I_LAA_B100H_900718@",
+        "1 CHIL @I_LAA_B112H_LOUIS@"
       ]
     },
     {
@@ -126608,6 +127051,170 @@
         "1 CHIL @I_LAA_B111H_ADELE@",
         "1 CHIL @I_LAA_B111H_JOSEPH@",
         "1 SOUR @S_LAA_B111H_RIVARD@"
+      ]
+    },
+    {
+      "id": "F2447",
+      "kind": "FAM",
+      "before": "2e7131cb0c657370afcf6f8de299223b4f3c66eb07289bc40d80950268c800cd",
+      "drop": [
+        "1 CHIL @I48570994974@",
+        "1 CHIL @I48570994976@",
+        "1 CHIL @I48570994995@",
+        "1 CHIL @I48570994992@",
+        "1 CHIL @I48570994994@",
+        "1 CHIL @I48570991434@",
+        "1 CHIL @I48570996980@",
+        "1 CHIL @I48570994970@",
+        "1 CHIL @I48570994986@",
+        "1 CHIL @I48570994984@",
+        "1 CHIL @I48570994980@",
+        "1 CHIL @I48570994993@",
+        "1 CHIL @I48570994983@",
+        "1 CHIL @I48570994977@",
+        "1 CHIL @I48570994982@",
+        "1 CHIL @I48570994990@"
+      ],
+      "add": [
+        "1 CHIL @I48570994974@",
+        "1 CHIL @I48570994976@",
+        "1 CHIL @I48570994995@",
+        "1 CHIL @I48570994992@",
+        "1 CHIL @I48570991434@",
+        "1 CHIL @I48570996980@",
+        "1 CHIL @I48570994970@",
+        "1 CHIL @I48570994986@",
+        "1 CHIL @I48570994984@",
+        "1 CHIL @I48570994980@",
+        "1 CHIL @I48570994993@",
+        "1 CHIL @I48570994983@",
+        "1 CHIL @I48570994977@",
+        "1 CHIL @I48570994982@",
+        "1 CHIL @I48570994990@"
+      ]
+    },
+    {
+      "id": "F295",
+      "kind": "FAM",
+      "before": "f7c4aab1d2fbf68a3adabf011d451e06d297440023a5390a0a462e22eb38f149",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1722\n2 PLAC Acadie",
+        "1 SOUR @S_LAA_B112_FOREST_MICHEL@"
+      ]
+    },
+    {
+      "id": "F1850",
+      "kind": "FAM",
+      "before": "e94c95afb0cb0d13783515877ae5296604107f3a3e97ab78a0b5ca5e0936eb8e",
+      "drop": [
+        "1 CHIL @I40538616352@"
+      ],
+      "add": [
+        "1 CHIL @I40538616352@",
+        "1 CHIL @I_LAA_B112_MARIE_PETITPAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112_FOREST_PETITPAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570996925@",
+        "1 WIFE @I_LAA_B112_MARIE_PETITPAS@",
+        "1 CHIL @I48570994994@",
+        "1 MARR\n2 DATE ABT 1689\n2 PLAC Acadie",
+        "1 SOUR @S_LAA_B112_FOREST_WHITE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112_BASTARACHE_FOREST",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B112_PIERRE_BASTARACHE@",
+        "1 WIFE @I48570994976@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_PIERRE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_JEAN@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_ANNE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_MICHEL@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_MARGUERITE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_ISABELLE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_ROSE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_NATHALIE@",
+        "1 CHIL @I_LAA_B112_BASTARACHE_URSULE@",
+        "1 MARR\n2 DATE 19 JAN 1724\n2 PLAC Port-Royal, Acadie",
+        "1 SOUR @S_LAA_B112_BASTARACHE_CEA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112_THERESE_CHILD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I350122432023@",
+        "1 CHIL @I_LAA_B112_JEREMIE_LAVALLEE@",
+        "1 SOUR @S_LAA_B112_JEREMIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112_JEREMIE_DESROSIERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B112_JEREMIE_LAVALLEE@",
+        "1 WIFE @I_LAA_B112_ELISABETH_DESROSIERS@",
+        "1 MARR\n2 DATE 2 NOV 1754\n2 PLAC Sorel, Québec",
+        "1 SOUR @S_LAA_B112_JEREMIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112H_LOUIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B112H_LOUIS@",
+        "1 WIFE @I_LAA_B112H_EILEEN@",
+        "1 MARR\n2 DATE 29 JAN 1947\n2 PLAC Saint-Jacques, Montréal, Québec, Canada",
+        "1 CHIL @I_LAA_B112H_LOUISE@",
+        "1 SOUR @S_LAA_B112H_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112H_DUNN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B112H_ARTHUR@",
+        "1 WIFE @I_LAA_B112H_LUCINDA@",
+        "1 CHIL @I_LAA_B112H_EILEEN@",
+        "1 CHIL @I_LAA_B112H_LLOYD@",
+        "1 SOUR @S_LAA_B112H_LOUIS@",
+        "1 SOUR @S_LAA_B112H_LLOYD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B112H_LEMIRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B112H_WALTER@",
+        "1 WIFE @I_LAA_B112H_AURORE@",
+        "1 MARR\n2 DATE 27 JUN 1910\n2 PLAC La Visitation, Yamaska, Québec, Canada",
+        "1 CHIL @I_LAA_B112H_YVONNE@",
+        "1 CHIL @I_LAA_B100H_900719@",
+        "1 CHIL @I_LAA_B112H_LAURIER@",
+        "1 CHIL @I_LAA_B112H_INFANT@",
+        "1 SOUR @S_LAA_B112H_LEMIRE@"
       ]
     },
     {
@@ -161114,6 +161721,16 @@
       ]
     },
     {
+      "id": "S_LAA_B112H_LEMIRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionnaire genealogique des Lemire du Canada et des Etats-Unis, 2013 p2437, Walter Lemire and Aurore Forest family, marriage 27 Jun 1910 at La Visitation Yamaska, births/deaths of their four children and Walter; parish originals uninspected.",
+        "1 WWW https://archiv-histo.com/assets/plugins/kcf/files/OUTILS/2013%20-%20Dictionnaire%20g%C3%A9n%C3%A9alogique%20des%20Lemire%20du%20Canada%20et%20des%20%C3%89tats-Unis.pdf#page=2437"
+      ]
+    },
+    {
       "id": "S_LAA_B100H_1794322",
       "kind": "SOUR",
       "before": null,
@@ -162134,6 +162751,16 @@
       ]
     },
     {
+      "id": "S_LAA_B112H_POST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ville de Bonaventure cultural heritage inventory, item 25, third postal office at 233 chemin Thivierge operated by Edgar Arsenault and Emilia Arbour.",
+        "1 WWW https://villebonaventure.ca/a-propos/portrait-de-la-ville/amenagement-culturel-du-territoire/plus-au-nord/"
+      ]
+    },
+    {
       "id": "S_LAA_B108H_EMILIA",
       "kind": "SOUR",
       "before": null,
@@ -162585,6 +163212,216 @@
       "add": [
         "1 TITL NosOrigines 1171298, BMS2000 named-parent marriage and funeral card, death 25 Mar 1980 Thetford Mines. Birth reported in RootsWeb; exact birth not verified. Originals uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivard_Joseph-Dieudonne&pid=1171298"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_FOREST_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines family 111661 citing Stephen A. White, DGFA p.630: Michel Forest married Marie Petitpas, children include Marguerite spouse of Louis Michel; Michel died before 2 Jul 1731. Original records uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=111661"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_FOREST_MICHEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 300294 and 300295, reciprocal named parents Michel Forest and Marie Petitpas, spouse Louis Michel, circa 1722 union; original registers uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=300294"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_CHANTENAY1785",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chantenay Saint-Martin BMS 1785 image 12/98, marriage 3 Feb 1785: Anne Michel, widow of Jean Landry, daughter of deceased Louis Michel and Marguerite Forest; transcription with archival locator; original image uninspected.",
+        "1 WWW https://www.wikitree.com/wiki/Daigre-15"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_FOREST_NAMESAKES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SGQ L’Ancêtre vol31 no3 p25: 4 July 1774 notarial deed names Marguerite Forest 1740–1773 as daughter of Alexandre and Marie Babineau; burial 10 Sep 1773. Separate namesake. NosOrigines 1133474 identifies Joseph Landry remarriage 11 Jan 1745, not death of Louis Michel’s spouse.",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V31-N03.pdf#page=25"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_LANDRY1745",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1133474 and Grand Pré marriage register: Joseph Landry remarried 11 Jan 1745; that date is not the death of Marguerite Forest wife of Louis Michel. Original uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1133474"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_PETITPAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie Petitpas, White DGFA p630 and 1671 census of Port Royal: named parents Claude Petitpas and Catherine Bugaret, married Michel Forest about 1689. Original images uninspected.",
+        "1 WWW https://greenerpasture.com/Ancestors/Details/5621"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_BASTARACHE_CEA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Centre d’études acadiennes, La généalogie des trente-sept familles hôtesses des Retrouvailles 94, Bastarache p1: Pierre born 18 Jul 1702, married 19 Jan 1724 Marguerite daughter of René Forest and Françoise Dugas; nine children listed; father died 7 May 1751.",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-bastar.pdf#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_FOREST_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a p335, Port-Royal burial 28 May 1747, wife of Pierre Bastarache, died 27 May about age47; official archive transcription, original image uninspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2933"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_NS_1027",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives Port-Royal RG1 vol26 p212 baptism 9 Apr 1725, born 22 Nov 1724; godmother Françoise Dugast wife of René Forest. Official transcription names parents Pierre Bastarache and Marguerite Forest; image uninspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1027"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_BASTARACHE_DCB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Michel Bastarache dit Basque (1730–c1820), escape from exile in Carolina and return to Acadia with his brother Pierre, later settlement in New Brunswick; biography cites archival records.",
+        "1 WWW https://www.biographi.ca/en/bio/bastarache_michel_5E.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_NS_1666",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives Port-Royal RG1 vol26a p22 baptism 17 Apr 1728, born 13 Mar; godmother Elizabeth Forest daughter of René. Official transcription names parents Pierre Bastarache and Marguerite Forest; image uninspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1666"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_NS_1746",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives Port-Royal RG1 vol26a p54 baptism 8 Apr 1730, born 7 Feb. Official transcription names parents Pierre Bastarache and Marguerite Forest; image uninspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1746"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_NS_2156",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives Port-Royal RG1 vol26a p152 baptism 21 May 1736, born 20 May. Official transcription names parents Pierre Bastarache and Marguerite Forest; image uninspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2156"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_THERESE_SGD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société de généalogie de Drummondville, Jutras Lavallée family: Thérèse born/baptized 16 Mar 1704, died 26 Aug 1742, buried 27 Aug Sorel; parents Jean and Jeanne-Catherine Hus. Original register uninspected.",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_LAVALLEE-Jea.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B112_JEREMIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 83533 cites Sorel baptism 9 Jul 1731, mother Thérèse Lavallée, father unknown, named godparents Michel Pelletier and Jeanne Hus; marriage 2 Nov 1754 Elisabeth Desrosiers; death 7 Jan 1797. Original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=83533"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_LOUIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 925334/925335, marriage certificate dated 29 Jan 1947 Saint-Jacques Montreal names parents Daniel Arsenault/Amanda Bourdages and Arthur Dunn/Lucinda Maloney; five children named. Original certificate uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=925334"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_EILEEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux transcription of 2012 notice for Anna-Helene (Eileen) Dunn Arsenault, deceased 8 Feb 2012, widow of Louis and mother of deceased Louise.",
+        "1 WWW https://www.mesaieux.com/genealogy/eileen_dunn"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_LOUISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux published obituary excerpt Louise E. Arsenault 1948-7 Nov 2004 names mother Eileen Dunn and spouse; other living relatives omitted.",
+        "1 WWW https://www.mesaieux.com/genealogy/marie-louise_arseneau"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_LLOYD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Coopérative funéraire de l’Outaouais funeral notice Lloyd Dunn, 1933–10 May 2018, explicitly names deceased parents Arthur Dunn and Lucinda Maloney.",
+        "1 WWW https://www.cfo.coop/en/death-notices/lloyd-dunn-11225"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_AURORE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch profile 9VPH-WHP citing 1911 Canadian census and marriage of Walter and Aurore; death 18 May 1922, Saint-Zephirin-de-Courval. Original death register uninspected.",
+        "1 WWW https://ancestors.familysearch.org/en/9VPH-WHP/aurore-forest-1891-1922"
+      ]
+    },
+    {
+      "id": "S_LAA_B112H_INFANT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Societe de genealogie de Drummondville, Sepultures de St-Zephirin-de-Courval 1828–2006 p230, 11 Jan 1921 infant son of Walter Lemire and Aurore Forest. Original uninspected.",
+        "1 WWW https://sgdrummond.quebec/bases_de_donnees/cimetieres/images_cimetieres/Cimeti%C3%A8re%20de%20Saint-Z%C3%A9phirin/PDF/S%C3%A9pultures%20de%20St-Z%C3%A9phirin-de-Courval%201828-2006.pdf#page=230"
       ]
     },
     {

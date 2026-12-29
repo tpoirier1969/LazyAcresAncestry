@@ -21719,10 +21719,21 @@
       "id": "I_LAA_H270045_1607213"
     },
     {
-      "id": "I_LAA_H270045_464440"
+      "id": "I_LAA_H270045_464440",
+      "take": [
+        "OCCU",
+        "SOUR @S_LAA_B108H_HOUSE20@"
+      ]
     },
     {
-      "id": "I_LAA_H270045_464441"
+      "id": "I_LAA_H270045_464441",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B108H_HOUSE20@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_H270045_464659"
@@ -21824,7 +21835,11 @@
       "id": "I_LAA_H270145_2356351"
     },
     {
-      "id": "I_LAA_H270145_2356352"
+      "id": "I_LAA_H270145_2356352",
+      "take": [
+        "FAMC @F_LAA_B108H_ANGE@",
+        "SOUR @S_LAA_B108H_ANGE@"
+      ]
     },
     {
       "id": "I_LAA_H270145_2356339"
@@ -30324,10 +30339,16 @@
       "id": "I_LAA_B97H_2048433"
     },
     {
-      "id": "I_LAA_B98H_803928"
+      "id": "I_LAA_B98H_803928",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
     },
     {
-      "id": "I_LAA_B98H_803929"
+      "id": "I_LAA_B98H_803929",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
     },
     {
       "id": "I_LAA_B98H_913995"
@@ -31113,7 +31134,17 @@
     {
       "id": "I_LAA_B107_JEANTRUDEL",
       "take": [
-        "SOUR @S_LAA_B107_TRUDEL2@"
+        "SOUR @S_LAA_B107_TRUDEL2@",
+        "BIRT",
+        "DEAT",
+        "OCCU",
+        "IMMI",
+        "SOUR @S_LAA_B108_FO@",
+        "SOUR @S_LAA_B108_TRUDEL2@",
+        "FAMC @F_LAA_B108_TRUDEL_PARENT@"
+      ],
+      "drop": [
+        "BIRT"
       ]
     },
     {
@@ -31138,7 +31169,14 @@
       ]
     },
     {
-      "id": "I_LAA_B107H_FELIX"
+      "id": "I_LAA_B107H_FELIX",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B107H_CECILE"
@@ -31168,10 +31206,323 @@
       "id": "I_LAA_B107H_ANNE"
     },
     {
-      "id": "I_LAA_B107H_LUCE"
+      "id": "I_LAA_B107H_LUCE",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
     },
     {
       "id": "I_LAA_B107H_PIERRE"
+    },
+    {
+      "id": "I_LAA_B108_JEANTRUDEL_SR",
+      "take": [
+        "SOUR @S_LAA_B108_FO@",
+        "FAMS @F_LAA_B108_TRUDEL_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_MARGNOYER",
+      "take": [
+        "SOUR @S_LAA_B108_FO@",
+        "FAMS @F_LAA_B108_TRUDEL_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_PIERRE_1@",
+        "FAMS @F_LAA_B108_TR_PIERRE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_PIERRE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_2_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_PIERRE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MADELEINE",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_NICOLAS_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_NICOLAS_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_ANTOINE_1@",
+        "FAMS @F_LAA_B108_TR_ANTOINE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_ANTOINE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_2_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_ANTOINE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1665",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_PHILIPPE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_PHILIPPE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_JEAN1669_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_JEAN1669_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_MARGUERITE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_MARGUERITE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_FRANCOIS",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_JOSEPH_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH_1_S",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "FAMS @F_LAA_B108_TR_JOSEPH_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_CATHERINE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_PIERRE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MMADELEINE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@",
+        "FAMS @F_LAA_B108_GE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE_S",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "FAMS @F_LAA_B108_GE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@",
+        "FAMS @F_LAA_B108_GE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE_S",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "FAMS @F_LAA_B108_GE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_ANTOINE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JF",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "SOUR @S_LAA_B108_GERLAISE2@",
+        "FAMS @F_LAA_B108_GE_JF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JF_S",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@",
+        "FAMS @F_LAA_B108_GE_JF@"
+      ]
+    },
+    {
+      "id": "I350045288799",
+      "take": [
+        "OCCU",
+        "SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_LUCEINF",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_FELIXINF",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_ANGELIQUE",
+      "take": [
+        "SOUR @S_LAA_B108H_ANGE@",
+        "FAMS @F_LAA_B108H_ANGE@",
+        "SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_THEO1855",
+      "take": [
+        "SOUR @S_LAA_B108H_ANGE@",
+        "FAMS @F_LAA_B108H_ANGE@",
+        "SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_PHILIPPE",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_CLARISSE",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_LEON",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_GUSTAVE",
+      "take": [
+        "SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_EDGAR",
+      "take": [
+        "SOUR @S_LAA_B108H_EDGAR@",
+        "FAMS @F_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_EMILIA",
+      "take": [
+        "SOUR @S_LAA_B108H_EMILIA@",
+        "FAMS @F_LAA_B108H_EDGAR@",
+        "SOUR @S_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_WILFRID",
+      "take": [
+        "SOUR @S_LAA_B108H_WIL@",
+        "FAMS @F_LAA_B108H_WIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_CLAIRE",
+      "take": [
+        "SOUR @S_LAA_B108H_WIL@",
+        "FAMS @F_LAA_B108H_WIL@"
+      ]
     }
   ],
   "families": [
@@ -37932,7 +38283,12 @@
       "id": "F_LAA_H270045_864575"
     },
     {
-      "id": "F_LAA_H270045_464440"
+      "id": "F_LAA_H270045_464440",
+      "take": [
+        "CHIL @I_LAA_B108H_LUCEINF@",
+        "CHIL @I_LAA_B108H_FELIXINF@",
+        "CHIL @I_LAA_B108H_ANGELIQUE@"
+      ]
     },
     {
       "id": "F_LAA_H270045_464659"
@@ -41833,7 +42189,13 @@
       "id": "F_LAA_B97H_2048432_B"
     },
     {
-      "id": "F_LAA_B98H_803928"
+      "id": "F_LAA_B98H_803928",
+      "take": [
+        "CHIL @I_LAA_B108H_PHILIPPE@",
+        "CHIL @I_LAA_B108H_CLARISSE@",
+        "CHIL @I_LAA_B108H_LEON@",
+        "CHIL @I_LAA_B108H_GUSTAVE@"
+      ]
     },
     {
       "id": "F_LAA_B98H_913995"
@@ -42113,7 +42475,14 @@
       "take": [
         "CHIL @I_LAA_B107_MJOSEPHGERLAISE@",
         "MARR",
-        "SOUR @S_LAA_B107_GERLAISE@"
+        "SOUR @S_LAA_B107_GERLAISE@",
+        "CHIL @I_LAA_B108_GE_CATHERINE@",
+        "CHIL @I_LAA_B108_GE_PIERRE@",
+        "CHIL @I_LAA_B108_GE_MMADELEINE@",
+        "CHIL @I_LAA_B108_GE_MARGUERITE@",
+        "CHIL @I_LAA_B108_GE_JEANNE@",
+        "CHIL @I_LAA_B108_GE_ANTOINE@",
+        "CHIL @I_LAA_B108_GE_JF@"
       ],
       "drop": [
         "MARR"
@@ -42140,7 +42509,23 @@
     {
       "id": "F_LAA_B107_TRUDEL",
       "take": [
-        "SOUR @S_LAA_B107_TRUDEL2@"
+        "SOUR @S_LAA_B107_TRUDEL2@",
+        "MARR",
+        "SOUR @S_LAA_B108_FO@",
+        "SOUR @S_LAA_B108_TRUDEL@",
+        "CHIL @I_LAA_B108_TR_PIERRE@",
+        "CHIL @I_LAA_B108_TR_MADELEINE@",
+        "CHIL @I_LAA_B108_TR_NICOLAS@",
+        "CHIL @I_LAA_B108_TR_ANTOINE@",
+        "CHIL @I_LAA_B108_TR_JEAN1665@",
+        "CHIL @I_LAA_B108_TR_PHILIPPE@",
+        "CHIL @I_LAA_B108_TR_JEAN1669@",
+        "CHIL @I_LAA_B108_TR_MARGUERITE@",
+        "CHIL @I_LAA_B108_TR_FRANCOIS@",
+        "CHIL @I_LAA_B108_TR_JOSEPH@"
+      ],
+      "drop": [
+        "MARR"
       ]
     },
     {
@@ -42166,10 +42551,118 @@
       "id": "F_LAA_B107H_MARIE"
     },
     {
-      "id": "F_LAA_B107H_THEO"
+      "id": "F_LAA_B107H_THEO",
+      "take": [
+        "CHIL @I_LAA_B108H_EDGAR@"
+      ]
     },
     {
-      "id": "F_LAA_B107H_LUCE"
+      "id": "F_LAA_B107H_LUCE",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B108H_HOUSE@",
+        "CHIL @I_LAA_B108H_WILFRID@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TRUDEL_PARENT",
+      "take": [
+        "SOUR @S_LAA_B108_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PIERRE_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PIERRE_2",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_NICOLAS_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_ANTOINE_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_ANTOINE_2",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PHILIPPE_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_JEAN1669_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_MARGUERITE_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_JOSEPH_1",
+      "take": [
+        "SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_JEANNE",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_JF",
+      "take": [
+        "SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_ANGE",
+      "take": [
+        "SOUR @S_LAA_B108H_ANGE@",
+        "SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_EDGAR",
+      "take": [
+        "SOUR @S_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_WIL",
+      "take": [
+        "SOUR @S_LAA_B108H_WIL@"
+      ]
     }
   ],
   "retire": [
@@ -84297,6 +84790,321 @@
       "id": "I_LAA_B107H_PIERRE",
       "sourceId": "S_LAA_B107H_LUCEIDX",
       "url": "https://www.mesaieux.com/genealogy/luce_arsenault"
+    },
+    {
+      "id": "I_LAA_B107_JEANTRUDEL",
+      "sourceId": "S_LAA_B108_FO",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trudel"
+    },
+    {
+      "id": "I_LAA_B107_JEANTRUDEL",
+      "sourceId": "S_LAA_B108_TRUDEL2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=5076"
+    },
+    {
+      "id": "I_LAA_B108_JEANTRUDEL_SR",
+      "sourceId": "S_LAA_B108_FO",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trudel"
+    },
+    {
+      "id": "I_LAA_B108_MARGNOYER",
+      "sourceId": "S_LAA_B108_FO",
+      "url": "https://www.fichierorigine.com/fr/repertoire/trudel"
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_2_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_MADELEINE",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_2_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1665",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_FRANCOIS",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH_1_S",
+      "sourceId": "S_LAA_B108_TRUDEL",
+      "url": "https://www.francogene.com/triangulation/TRI0407.php"
+    },
+    {
+      "id": "I_LAA_B108_GE_CATHERINE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_CATHERINE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_PIERRE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_PIERRE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_MMADELEINE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_MMADELEINE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE_S",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE_S",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_ANTOINE",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_ANTOINE",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_JF",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B108_GE_JF",
+      "sourceId": "S_LAA_B108_GERLAISE2",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+    },
+    {
+      "id": "I_LAA_B108_GE_JF_S",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I350045288799",
+      "sourceId": "S_LAA_B108_GERLAISE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+    },
+    {
+      "id": "I_LAA_B107H_FELIX",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_H270045_464441",
+      "sourceId": "S_LAA_B108H_HOUSE20",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=21"
+    },
+    {
+      "id": "I_LAA_H270045_464440",
+      "sourceId": "S_LAA_B108H_HOUSE20",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=21"
+    },
+    {
+      "id": "I_LAA_B98H_803928",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B98H_803929",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_LUCEINF",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_FELIXINF",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_ANGELIQUE",
+      "sourceId": "S_LAA_B108H_ANGE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Angelique&pid=2030734"
+    },
+    {
+      "id": "I_LAA_B108H_THEO1855",
+      "sourceId": "S_LAA_B108H_ANGE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Angelique&pid=2030734"
+    },
+    {
+      "id": "I_LAA_H270145_2356352",
+      "sourceId": "S_LAA_B108H_ANGE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Angelique&pid=2030734"
+    },
+    {
+      "id": "I_LAA_B108H_ANGELIQUE",
+      "sourceId": "S_LAA_B108H_ANGEIDX",
+      "url": "https://www.mesaieux.com/genealogie/theophile_arsenault"
+    },
+    {
+      "id": "I_LAA_B108H_THEO1855",
+      "sourceId": "S_LAA_B108H_ANGEIDX",
+      "url": "https://www.mesaieux.com/genealogie/theophile_arsenault"
+    },
+    {
+      "id": "I_LAA_B108H_PHILIPPE",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_CLARISSE",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_LEON",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_GUSTAVE",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B107H_LUCE",
+      "sourceId": "S_LAA_B108H_HOUSE",
+      "url": "https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+    },
+    {
+      "id": "I_LAA_B108H_EDGAR",
+      "sourceId": "S_LAA_B108H_EDGAR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Edgar&pid=640933"
+    },
+    {
+      "id": "I_LAA_B108H_EMILIA",
+      "sourceId": "S_LAA_B108H_EMILIA",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/211023/"
+    },
+    {
+      "id": "I_LAA_B108H_EMILIA",
+      "sourceId": "S_LAA_B108H_EDGAR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Edgar&pid=640933"
+    },
+    {
+      "id": "I_LAA_B108H_WILFRID",
+      "sourceId": "S_LAA_B108H_WIL",
+      "url": "https://www.mesaieux.com/family-names/lemarquand"
+    },
+    {
+      "id": "I_LAA_B108H_CLAIRE",
+      "sourceId": "S_LAA_B108H_WIL",
+      "url": "https://www.mesaieux.com/family-names/lemarquand"
     }
   ],
   "historicalAliasEvidence": [

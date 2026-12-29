@@ -50146,7 +50146,8 @@
         "1 DEAT Y\n2 DATE 23 JUN 1907",
         "1 FAMC @F_LAA_H1545_LUCE0@",
         "1 FAMS @F_LAA_H270045_464440@",
-        "1 SOUR @S_LAA_H270045_464440@"
+        "1 SOUR @S_LAA_H270045_464440@",
+        "1 SOUR @S_LAA_B108H_HOUSE20@"
       ]
     },
     {
@@ -50158,9 +50159,10 @@
         "1 NAME Nabee /Bourdages/",
         "1 SEX F",
         "1 BIRT\n2 DATE 5 NOV 1826",
-        "1 DEAT Y",
+        "1 DEAT Y\n2 DATE JUL 1919\n2 PLAC Saint-Siméon, Québec, Canada",
         "1 FAMS @F_LAA_H270045_464440@",
-        "1 SOUR @S_LAA_H270045_464440@"
+        "1 SOUR @S_LAA_H270045_464440@",
+        "1 SOUR @S_LAA_B108H_HOUSE20@"
       ]
     },
     {
@@ -50653,7 +50655,9 @@
         "1 BIRT\n2 DATE 29 DEC 1883",
         "1 DEAT Y\n2 DATE 19 JAN 1980",
         "1 SOUR @S_LAA_H270145_2356351@",
-        "1 FAMS @F_LAA_H270145_2356351@"
+        "1 FAMS @F_LAA_H270145_2356351@",
+        "1 FAMC @F_LAA_B108H_ANGE@",
+        "1 SOUR @S_LAA_B108H_ANGE@"
       ]
     },
     {
@@ -87378,7 +87382,8 @@
         "1 DEAT Y\n2 DATE 7 JUN 1907\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
         "1 FAMC @F_LAA_H270045_464440@",
         "1 FAMS @F_LAA_B98H_803928@",
-        "1 SOUR @S_LAA_B98H_803928@"
+        "1 SOUR @S_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
       ]
     },
     {
@@ -87392,7 +87397,8 @@
         "1 BIRT\n2 DATE ABT 1848\n2 PLAC Rimouski, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
         "1 DEAT Y\n2 DATE 20 OCT 1924\n2 PLAC Bonaventure, Québec, Canada\n2 SOUR @S_LAA_B98H_803928@",
         "1 FAMS @F_LAA_B98H_803928@",
-        "1 SOUR @S_LAA_B98H_803928@"
+        "1 SOUR @S_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
       ]
     },
     {
@@ -90418,10 +90424,14 @@
       "add": [
         "1 NAME Jean /Trudel/",
         "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1629\n2 PLAC France",
         "1 BURI\n2 DATE 26 NOV 1699\n2 PLAC L’Ange-Gardien, Québec, Canada",
         "1 FAMS @F_LAA_B107_TRUDEL@",
-        "1 SOUR @S_LAA_B107_TRUDEL2@"
+        "1 SOUR @S_LAA_B107_TRUDEL2@",
+        "1 BIRT\n2 DATE ABT 1629\n2 PLAC Parfondeval, Orne, France",
+        "1 DEAT\n2 DATE 25 NOV 1699\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B108_FO@",
+        "1 SOUR @S_LAA_B108_TRUDEL2@",
+        "1 FAMC @F_LAA_B108_TRUDEL_PARENT@"
       ]
     },
     {
@@ -90457,10 +90467,11 @@
       "add": [
         "1 NAME Felix-Bonaventure /Arsenault/",
         "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1870",
+        "1 BIRT\n2 DATE 24 MAR 1869\n2 PLAC Bonaventure, Québec, Canada",
         "1 FAMC @F_LAA_H270045_464440@",
         "1 FAMS @F_LAA_B107H_FELIX@",
-        "1 SOUR @S_LAA_B107H_FELIX@"
+        "1 SOUR @S_LAA_B107H_FELIX@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
       ]
     },
     {
@@ -90603,7 +90614,8 @@
         "1 FAMC @F_LAA_B98H_803928@",
         "1 FAMS @F_LAA_B107H_LUCE@",
         "1 SOUR @S_LAA_B107H_LUCE@",
-        "1 SOUR @S_LAA_B107H_LUCEIDX@"
+        "1 SOUR @S_LAA_B107H_LUCEIDX@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
       ]
     },
     {
@@ -90619,6 +90631,612 @@
         "1 FAMS @F_LAA_B107H_LUCE@",
         "1 SOUR @S_LAA_B107H_LUCE@",
         "1 SOUR @S_LAA_B107H_LUCEIDX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_JEANTRUDEL_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Trudel/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 30 DEC 1652\n2 PLAC Courgeoût, Orne, France",
+        "1 SOUR @S_LAA_B108_FO@",
+        "1 FAMS @F_LAA_B108_TRUDEL_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_MARGNOYER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Noyer/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_FO@",
+        "1 FAMS @F_LAA_B108_TRUDEL_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 DEC 1657\n2 PLAC Québec",
+        "1 BAPM\n2 DATE 24 MAR 1658\n2 PLAC Québec",
+        "1 BURI\n2 DATE 31 AUG 1732",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_PIERRE_1@",
+        "1 FAMS @F_LAA_B108_TR_PIERRE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Lefrançois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_PIERRE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PIERRE_2_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Jacob/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_PIERRE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Trudel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JUN 1659\n2 PLAC Québec",
+        "1 BAPM\n2 DATE 13 JUL 1659\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 18 DEC 1700",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 APR 1662\n2 PLAC Château-Richer",
+        "1 BAPM\n2 DATE 12 APR 1662\n2 PLAC Château-Richer",
+        "1 DEAT\n2 DATE 7 APR 1729",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_NICOLAS_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_NICOLAS_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Letarte/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_NICOLAS_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 SEP 1663\n2 PLAC Château-Richer",
+        "1 BAPM\n2 DATE 16 SEP 1663\n2 PLAC Château-Richer",
+        "1 DEAT\n2 DATE 22 MAY 1701",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_ANTOINE_1@",
+        "1 FAMS @F_LAA_B108_TR_ANTOINE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Gariépy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_ANTOINE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_ANTOINE_2_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Tuillier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_ANTOINE_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1665",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 MAR 1665\n2 PLAC Château-Richer",
+        "1 BAPM\n2 DATE 14 MAR 1665\n2 PLAC Château-Richer",
+        "1 BURI\n2 DATE 24 DEC 1665",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAR 1667\n2 PLAC Château-Richer",
+        "1 BAPM\n2 DATE 1 APR 1667\n2 PLAC Château-Richer",
+        "1 DEAT\n2 DATE 5 SEP 1733",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_PHILIPPE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_PHILIPPE_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Gariépy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_PHILIPPE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JUN 1669\n2 PLAC Château-Richer",
+        "1 BAPM\n2 DATE 30 JUN 1669\n2 PLAC Château-Richer",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_JEAN1669_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JEAN1669_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Mathieu/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_JEAN1669_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Trudel/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 19 APR 1671\n2 PLAC L’Ange-Gardien",
+        "1 DEAT\n2 DATE 6 MAY 1701",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_MARGUERITE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_MARGUERITE_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Blondeau de Lafranchise/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_MARGUERITE_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Trudel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 APR 1673\n2 PLAC L’Ange-Gardien",
+        "1 BAPM\n2 DATE 23 APR 1673\n2 PLAC L’Ange-Gardien",
+        "1 DEAT\n2 DATE 4 NOV 1685",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Trudel/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 9 JAN 1676\n2 PLAC L’Ange-Gardien",
+        "1 FAMC @F_LAA_B107_TRUDEL@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_JOSEPH_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_TR_JOSEPH_1_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Ossan/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 FAMS @F_LAA_B108_TR_JOSEPH_1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Gerlaise dit Saint-Amand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1673",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gerlaise dit Saint-Amand/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 AUG 1677\n2 PLAC Sorel",
+        "1 BAPM\n2 DATE 26 SEP 1677\n2 PLAC Sorel",
+        "1 DEAT\n2 DATE 15 JAN 1678\n2 PLAC Sorel",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MMADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Gerlaise dit Saint-Amand/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 1 JAN 1679\n2 PLAC Sorel",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gerlaise dit Saint-Amand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1685",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@",
+        "1 FAMS @F_LAA_B108_GE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_MARGUERITE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Dulignon de Lamirande/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 FAMS @F_LAA_B108_GE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Gerlaise dit Saint-Amand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 1679 AND 1690",
+        "1 DEAT\n2 DATE BET 25 OCT 1771 AND 24 NOV 1771",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@",
+        "1 FAMS @F_LAA_B108_GE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JEANNE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Benoît dit Laforest/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 FAMS @F_LAA_B108_GE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Gerlaise dit Saint-Amand/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1669 AND 1685",
+        "1 BURI\n2 DATE 22 FEB 1762\n2 PLAC Louiseville",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean François /Gerlaise dit Saint-Amand/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1690",
+        "1 DEAT\n2 DATE 7 MAY 1759",
+        "1 FAMC @F2172@",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 SOUR @S_LAA_B108_GERLAISE2@",
+        "1 FAMS @F_LAA_B108_GE_JF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108_GE_JF_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Aubert/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B108_GERLAISE@",
+        "1 FAMS @F_LAA_B108_GE_JF@"
+      ]
+    },
+    {
+      "id": "I350045288799",
+      "kind": "INDI",
+      "before": "e297b0f293c4ae3451e696970c6a34c70b7f012901f3c71817d248b85832c499",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_LUCEINF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Luce /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 JAN 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_H270045_464440@",
+        "1 SOUR @S_LAA_B108H_HOUSE@",
+        "1 BURI\n2 DATE 18 OCT 1871\n2 PLAC Bonaventure, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_FELIXINF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Felix-Bonaventure /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 DEC 1866\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_H270045_464440@",
+        "1 SOUR @S_LAA_B108H_HOUSE@",
+        "1 BURI\n2 DATE 17 MAR 1868\n2 PLAC Bonaventure, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_ANGELIQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelique /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 MAR 1860\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_H270045_464440@",
+        "1 SOUR @S_LAA_B108H_ANGE@",
+        "1 FAMS @F_LAA_B108H_ANGE@",
+        "1 SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_THEO1855",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theophile /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 NOV 1855\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B108H_ANGE@",
+        "1 FAMS @F_LAA_B108H_ANGE@",
+        "1 SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_PHILIPPE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Philippe /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 SEP 1877\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_CLARISSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne-Clarisse /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 OCT 1882\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@",
+        "1 BURI\n2 DATE 28 JAN 1947\n2 PLAC Saint-Siméon, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_LEON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Leon-Frederic /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 OCT 1886\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_GUSTAVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Felix-Gustave /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 OCT 1888\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B98H_803928@",
+        "1 SOUR @S_LAA_B108H_HOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_EDGAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edgar /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 SEP 1902\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT Y\n2 DATE 20 OCT 1973",
+        "1 FAMC @F_LAA_B107H_THEO@",
+        "1 SOUR @S_LAA_B108H_EDGAR@",
+        "1 FAMS @F_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_EMILIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emilia /Arbour/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAR 1911\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT Y\n2 DATE BET 1999 AND 2000",
+        "1 SOUR @S_LAA_B108H_EMILIA@",
+        "1 FAMS @F_LAA_B108H_EDGAR@",
+        "1 SOUR @S_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_WILFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Wilfrid /Lemarquand/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 DEC 1896\n2 PLAC Paspébiac, Québec, Canada",
+        "1 FAMC @F_LAA_B107H_LUCE@",
+        "1 SOUR @S_LAA_B108H_WIL@",
+        "1 FAMS @F_LAA_B108H_WIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B108H_CLAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Claire /Castilloux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1900",
+        "1 SOUR @S_LAA_B108H_WIL@",
+        "1 FAMS @F_LAA_B108H_WIL@"
       ]
     },
     {
@@ -107249,7 +107867,10 @@
         "1 CHIL @I_LAA_B98H_1610421@",
         "1 CHIL @I_LAA_B98H_1610785@",
         "1 CHIL @I_LAA_B107H_FELIX@",
-        "1 SOUR @S_LAA_B107H_FELIX@"
+        "1 SOUR @S_LAA_B107H_FELIX@",
+        "1 CHIL @I_LAA_B108H_LUCEINF@",
+        "1 CHIL @I_LAA_B108H_FELIXINF@",
+        "1 CHIL @I_LAA_B108H_ANGELIQUE@"
       ]
     },
     {
@@ -123350,7 +123971,11 @@
         "1 SOUR @S_LAA_B107H_THEOIDX@",
         "1 CHIL @I_LAA_B107H_LUCE@",
         "1 SOUR @S_LAA_B107H_LUCE@",
-        "1 SOUR @S_LAA_B107H_LUCEIDX@"
+        "1 SOUR @S_LAA_B107H_LUCEIDX@",
+        "1 CHIL @I_LAA_B108H_PHILIPPE@",
+        "1 CHIL @I_LAA_B108H_CLARISSE@",
+        "1 CHIL @I_LAA_B108H_LEON@",
+        "1 CHIL @I_LAA_B108H_GUSTAVE@"
       ]
     },
     {
@@ -124372,7 +124997,14 @@
       "add": [
         "1 CHIL @I_LAA_B107_MJOSEPHGERLAISE@",
         "1 MARR\n2 DATE 1667\n2 PLAC Québec, Québec, Canada",
-        "1 SOUR @S_LAA_B107_GERLAISE@"
+        "1 SOUR @S_LAA_B107_GERLAISE@",
+        "1 CHIL @I_LAA_B108_GE_CATHERINE@",
+        "1 CHIL @I_LAA_B108_GE_PIERRE@",
+        "1 CHIL @I_LAA_B108_GE_MMADELEINE@",
+        "1 CHIL @I_LAA_B108_GE_MARGUERITE@",
+        "1 CHIL @I_LAA_B108_GE_JEANNE@",
+        "1 CHIL @I_LAA_B108_GE_ANTOINE@",
+        "1 CHIL @I_LAA_B108_GE_JF@"
       ]
     },
     {
@@ -124407,8 +125039,20 @@
         "1 HUSB @I_LAA_B107_JEANTRUDEL@",
         "1 WIFE @I350045305195@",
         "1 CHIL @I350045288801@",
-        "1 MARR\n2 DATE 19 NOV 1655\n2 PLAC Québec, Québec, Canada",
-        "1 SOUR @S_LAA_B107_TRUDEL2@"
+        "1 SOUR @S_LAA_B107_TRUDEL2@",
+        "1 MARR\n2 DATE BET 14 NOV 1655 AND 19 NOV 1655\n2 PLAC Notre-Dame-de-Québec, Canada",
+        "1 SOUR @S_LAA_B108_FO@",
+        "1 SOUR @S_LAA_B108_TRUDEL@",
+        "1 CHIL @I_LAA_B108_TR_PIERRE@",
+        "1 CHIL @I_LAA_B108_TR_MADELEINE@",
+        "1 CHIL @I_LAA_B108_TR_NICOLAS@",
+        "1 CHIL @I_LAA_B108_TR_ANTOINE@",
+        "1 CHIL @I_LAA_B108_TR_JEAN1665@",
+        "1 CHIL @I_LAA_B108_TR_PHILIPPE@",
+        "1 CHIL @I_LAA_B108_TR_JEAN1669@",
+        "1 CHIL @I_LAA_B108_TR_MARGUERITE@",
+        "1 CHIL @I_LAA_B108_TR_FRANCOIS@",
+        "1 CHIL @I_LAA_B108_TR_JOSEPH@"
       ]
     },
     {
@@ -124482,7 +125126,8 @@
         "1 WIFE @I_LAA_B107H_ANNE@",
         "1 MARR\n2 DATE 22 OCT 1901\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B107H_THEO@",
-        "1 SOUR @S_LAA_B107H_THEOIDX@"
+        "1 SOUR @S_LAA_B107H_THEOIDX@",
+        "1 CHIL @I_LAA_B108H_EDGAR@"
       ]
     },
     {
@@ -124493,9 +125138,205 @@
       "add": [
         "1 HUSB @I_LAA_B107H_PIERRE@",
         "1 WIFE @I_LAA_B107H_LUCE@",
-        "1 MARR\n2 DATE BET 1895 AND 1896\n2 PLAC Bonaventure, Québec, Canada",
+        "1 MARR\n2 DATE 25 FEB 1895\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B107H_LUCE@",
-        "1 SOUR @S_LAA_B107H_LUCEIDX@"
+        "1 SOUR @S_LAA_B107H_LUCEIDX@",
+        "1 SOUR @S_LAA_B108H_HOUSE@",
+        "1 CHIL @I_LAA_B108H_WILFRID@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TRUDEL_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_JEANTRUDEL_SR@",
+        "1 WIFE @I_LAA_B108_MARGNOYER@",
+        "1 CHIL @I_LAA_B107_JEANTRUDEL@",
+        "1 SOUR @S_LAA_B108_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PIERRE_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_PIERRE@",
+        "1 WIFE @I_LAA_B108_TR_PIERRE_1_S@",
+        "1 MARR\n2 DATE 26 FEB 1680\n2 PLAC Château-Richer",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PIERRE_2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_PIERRE@",
+        "1 WIFE @I_LAA_B108_TR_PIERRE_2_S@",
+        "1 MARR\n2 DATE 30 APR 1702\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_NICOLAS_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_NICOLAS@",
+        "1 WIFE @I_LAA_B108_TR_NICOLAS_1_S@",
+        "1 MARR\n2 DATE 11 JAN 1684\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_ANTOINE_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_ANTOINE@",
+        "1 WIFE @I_LAA_B108_TR_ANTOINE_1_S@",
+        "1 MARR\n2 DATE 19 FEB 1691\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_ANTOINE_2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_ANTOINE@",
+        "1 WIFE @I_LAA_B108_TR_ANTOINE_2_S@",
+        "1 MARR\n2 DATE 30 APR 1696\n2 PLAC Montréal",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_PHILIPPE_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_PHILIPPE@",
+        "1 WIFE @I_LAA_B108_TR_PHILIPPE_1_S@",
+        "1 MARR\n2 DATE 28 JAN 1696\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_JEAN1669_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_JEAN1669@",
+        "1 WIFE @I_LAA_B108_TR_JEAN1669_1_S@",
+        "1 MARR\n2 DATE 8 JAN 1691\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_MARGUERITE_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_MARGUERITE_1_S@",
+        "1 WIFE @I_LAA_B108_TR_MARGUERITE@",
+        "1 MARR\n2 DATE 10 JAN 1689\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_TR_JOSEPH_1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_TR_JOSEPH@",
+        "1 WIFE @I_LAA_B108_TR_JOSEPH_1_S@",
+        "1 MARR\n2 DATE 23 NOV 1693\n2 PLAC L’Ange-Gardien",
+        "1 SOUR @S_LAA_B108_TRUDEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_GE_MARGUERITE_S@",
+        "1 WIFE @I_LAA_B108_GE_MARGUERITE@",
+        "1 MARR\n2 DATE 1703\n2 PLAC Louiseville",
+        "1 SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_GE_JEANNE_S@",
+        "1 WIFE @I_LAA_B108_GE_JEANNE@",
+        "1 MARR\n2 DATE 20 AUG 1705\n2 PLAC Trois-Rivières",
+        "1 SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108_GE_JF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108_GE_JF@",
+        "1 WIFE @I_LAA_B108_GE_JF_S@",
+        "1 MARR\n2 DATE 23 JUN 1719\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B108_GERLAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_ANGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108H_THEO1855@",
+        "1 WIFE @I_LAA_B108H_ANGELIQUE@",
+        "1 MARR\n2 DATE 7 NOV 1882\n2 PLAC Bonaventure, Québec, Canada",
+        "1 CHIL @I_LAA_H270145_2356352@",
+        "1 SOUR @S_LAA_B108H_ANGE@",
+        "1 SOUR @S_LAA_B108H_ANGEIDX@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_EDGAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108H_EDGAR@",
+        "1 WIFE @I_LAA_B108H_EMILIA@",
+        "1 MARR\n2 DATE 19 SEP 1932\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B108H_EDGAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B108H_WIL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B108H_WILFRID@",
+        "1 WIFE @I_LAA_B108H_CLAIRE@",
+        "1 MARR\n2 DATE 14 JUL 1938\n2 PLAC Paspébiac, Québec, Canada",
+        "1 SOUR @S_LAA_B108H_WIL@"
       ]
     },
     {
@@ -142690,6 +143531,16 @@
       ]
     },
     {
+      "id": "S_LAA_B108H_HOUSE20",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Maison patrimoniale Arsenault-Gallagher, p20, 1861 and 1871 census and family history; Félix marine captain, inherited uncle’s property, sold 1900; Nabée died July 1919 Saint-Siméon.",
+        "1 WWW https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=21"
+      ]
+    },
+    {
       "id": "S_LAA_H270045_464659",
       "kind": "SOUR",
       "before": null,
@@ -142877,6 +143728,16 @@
       "add": [
         "1 TITL NosOrigines 2356351; St-Bonaventure baptism and marriage; Décès du Québec; original registers uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2356351"
+      ]
+    },
+    {
+      "id": "S_LAA_B108H_ANGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2030734/2030735; Les Registres de Bonaventure 1791–1900, FamilySearch 7 Nov 1882 marriage, named parents on both sides; original uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Angelique&pid=2030734"
       ]
     },
     {
@@ -158490,6 +159351,16 @@
       ]
     },
     {
+      "id": "S_LAA_B108H_HOUSE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Maison patrimoniale Arsenault-Gallagher, La Ruelle / Musée acadien, pp.20,58; Denis J. Savard Dictionnaire généalogique des familles Arsenault (2000), family reconstruction; original registers uninspected. Portraits of Joseph Arsenault and Angèle Lucas on printed p58.",
+        "1 WWW https://laruelle.ca/wp-content/uploads/2022/10/Maison_patrimoniale_Arsenault-Gallagher_La_Ruelle.pdf#page=59"
+      ]
+    },
+    {
       "id": "S_LAA_B98H_913995",
       "kind": "SOUR",
       "before": null,
@@ -159780,6 +160651,26 @@
       ]
     },
     {
+      "id": "S_LAA_B108_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine fiche 243992, DGFQ p1096, MSGCF v17 pp181–186; parent names, Parfondeval origin, 1699 death and probable 1655 arrival; marriage 19 Nov 1655; original images uninspected.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/trudel"
+      ]
+    },
+    {
+      "id": "S_LAA_B108_TRUDEL2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 5076/5077 with PRDH marriage 14 Nov 1655 and parish burial register #81910, named parents, eleven children; original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=5076"
+      ]
+    },
+    {
       "id": "S_LAA_B107H_FELIX",
       "kind": "SOUR",
       "before": null,
@@ -159857,6 +160748,76 @@
       "add": [
         "1 TITL MesAieux civil marriage index Pierre Lemarquand and Luce Arsenault, Bonaventure 1895; conflicts with compiled 1896, union confirmed, precise date unproved.",
         "1 WWW https://www.mesaieux.com/genealogy/luce_arsenault"
+      ]
+    },
+    {
+      "id": "S_LAA_B108_TRUDEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGene GFAN482/TRI0407 family register reconstruction, PRDH-RAB and Badeau contract dated 13 Nov 1655; marriage 14 Nov 1655, eleven children; original images uninspected.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0407.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B108_GERLAISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FrancoGene GFAN981, Jetté DGFQ, PRDH-RAB and Parchemin; nine named children of Jean Jacques and Jeanne Trudel; original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000981"
+      ]
+    },
+    {
+      "id": "S_LAA_B108_GERLAISE2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 543205/543206, Louiseville death and burial #28953/#81910, marriage contract Claude Auber and named parents; original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=543205"
+      ]
+    },
+    {
+      "id": "S_LAA_B108H_ANGEIDX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil marriage index, 1882 Bonaventure Théophile and Angélique Arsenault; original uninspected.",
+        "1 WWW https://www.mesaieux.com/genealogie/theophile_arsenault"
+      ]
+    },
+    {
+      "id": "S_LAA_B108H_EDGAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 640933/640934, exact named-parent family, 9 Sep 1902 baptism, BSQ death, 19 Sep 1932 marriage; original uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Arsenault_Edgar&pid=640933"
+      ]
+    },
+    {
+      "id": "S_LAA_B108H_EMILIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cimetieres du Quebec Bonaventure grave 211023, Marie-Rose-Amelia Arbour 9 Mar 1911, widow Edgar Arsenault, Quebec marriage returns, death year disputed 1999 or 2000.",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/211023/"
+      ]
+    },
+    {
+      "id": "S_LAA_B108H_WIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 772042/772043 parents Pierre and Luce; MesAieux Lemarquand family civil marriage index 1938 Paspébiac Wilfrid Lemarquand and Claire Castilloux; original uninspected.",
+        "1 WWW https://www.mesaieux.com/family-names/lemarquand"
       ]
     },
     {

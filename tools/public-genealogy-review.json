@@ -31592,6 +31592,166 @@
     },
     {
       "id": "I_LAA_B109_FRANCE"
+    },
+    {
+      "id": "I352090810010",
+      "take": [
+        "FAMC @F_LAA_B110_PIERRE_GAUDRY@",
+        "SOUR @S_LAA_B110_FR_MARIER@",
+        "DEAT",
+        "BURI",
+        "BAPM",
+        "FAMS @F_LAA_B110_FRANCOIS_MARIER@"
+      ],
+      "drop": [
+        "FAMC @F2446@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_HELENE_GAUDRY"
+    },
+    {
+      "id": "I352061115252",
+      "take": [
+        "FAMS @F_LAA_B110_PIERRE_GAUDRY@",
+        "SOUR @S_LAA_B110_GAUDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_THERESE_MARIER"
+    },
+    {
+      "id": "I_LAA_B110_CHARLES1685"
+    },
+    {
+      "id": "I_LAA_B110_FRANCOIS1686"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_JOLY"
+    },
+    {
+      "id": "I_LAA_B110_CHARLES1690"
+    },
+    {
+      "id": "I_LAA_B110_MARIE_HENAULT"
+    },
+    {
+      "id": "I_LAA_B110_MARIE1693"
+    },
+    {
+      "id": "I352090810013",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B110_MJOLY@",
+        "BURI",
+        "FAMS @F_LAA_B110_MARC_JOLY@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_MARC_JOLY"
+    },
+    {
+      "id": "I_LAA_B110_PIERRE_JOLY"
+    },
+    {
+      "id": "I_LAA_B110_TERILLON"
+    },
+    {
+      "id": "I_LAA_B110_ANTOINE_PIETTE"
+    },
+    {
+      "id": "I_LAA_B110_CHAUMEREAU"
+    },
+    {
+      "id": "I40538616360",
+      "take": [
+        "SOUR @S_LAA_B110_MARTIN@"
+      ]
+    },
+    {
+      "id": "I352484824678",
+      "take": [
+        "SOUR @S_LAA_B110_PIETTE_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_PIERRE_MANDEVILLE"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_MIGNERON"
+    },
+    {
+      "id": "I_LAA_B110_DOROTHEE_CHRETIEN"
+    },
+    {
+      "id": "I352090810000",
+      "take": [
+        "FAMS @F_LAA_B110_PIERRE_MIGNERON@",
+        "FAMS @F_LAA_B110_PIERRE_CHRETIEN@",
+        "SOUR @S_LAA_B110_MIGNERON@",
+        "SOUR @S_LAA_B110_CHRETIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_MADELEINE_MIGNERON"
+    },
+    {
+      "id": "I_LAA_B110_AMBROISE_MIGNERON"
+    },
+    {
+      "id": "I_LAA_B110_PEPIN"
+    },
+    {
+      "id": "I352090810004",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B110_JOSEPH@",
+        "FAMS @F_LAA_B110_JOSEPH_MIGNERON@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_MARIE_ANNE_MARTIN"
+    },
+    {
+      "id": "I352090810012",
+      "take": [
+        "FAMS @F_LAA_B110_MICHEL_MARTIN@",
+        "SOUR @S_LAA_B110_M_VICTOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B110_ALEXIS1706"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_MARTIN"
+    },
+    {
+      "id": "I_LAA_B110_ANGELE_CAOUETTE"
+    },
+    {
+      "id": "I_LAA_B110_ALFRED_ARBOUR"
+    },
+    {
+      "id": "I_LAA_B110_GILLES_ARBOUR"
+    },
+    {
+      "id": "I_LAA_B110_NICOLE_APPLEBY"
+    },
+    {
+      "id": "I_LAA_B110_ANDREE_ARBOUR"
+    },
+    {
+      "id": "I_LAA_B110_EMILIEN_ARSENAULT"
+    },
+    {
+      "id": "I_LAA_B110_SARTO_ARBOUR"
     }
   ],
   "families": [
@@ -34686,7 +34846,15 @@
       "id": "F2446",
       "drop": [
         "CHIL @I350154896240@",
-        "CHIL @I352090810007@"
+        "CHIL @I352090810007@",
+        "CHIL @I352090810010@"
+      ],
+      "take": [
+        "CHIL @I_LAA_B110_CHARLES1685@",
+        "CHIL @I_LAA_B110_FRANCOIS1686@",
+        "CHIL @I_LAA_B110_CHARLES1690@",
+        "CHIL @I_LAA_B110_MARIE1693@",
+        "CHIL @I_LAA_B110_ALEXIS1706@"
       ]
     },
     {
@@ -42623,7 +42791,10 @@
       "id": "F_LAA_B107H_ALEX"
     },
     {
-      "id": "F_LAA_B107H_MARIE"
+      "id": "F_LAA_B107H_MARIE",
+      "take": [
+        "CHIL @I_LAA_B110_ANGELE_CAOUETTE@"
+      ]
     },
     {
       "id": "F_LAA_B107H_THEO",
@@ -42771,6 +42942,73 @@
     },
     {
       "id": "F_LAA_B109_FOREST_ROBERGE"
+    },
+    {
+      "id": "F_LAA_B110_PIERRE_GAUDRY"
+    },
+    {
+      "id": "F_LAA_B110_FRANCOIS_MARIER"
+    },
+    {
+      "id": "F_LAA_B110_BOUCHER_JOLY"
+    },
+    {
+      "id": "F_LAA_B110_BOUCHER_HENAULT"
+    },
+    {
+      "id": "F_LAA_B110_MARC_JOLY"
+    },
+    {
+      "id": "F_LAA_B110_JOLY_TERILLON"
+    },
+    {
+      "id": "F2587",
+      "take": [
+        "CHIL @I_LAA_B110_ANTOINE_PIETTE@",
+        "WIFE",
+        "MARR",
+        "SOUR @S_LAA_B110_PIETTE_PARENTS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B110_PIETTE_BOUCHER"
+    },
+    {
+      "id": "F_LAA_B110_MANDEVILLE_BOUCHER"
+    },
+    {
+      "id": "F_LAA_B110_PIERRE_MIGNERON"
+    },
+    {
+      "id": "F_LAA_B110_PIERRE_CHRETIEN"
+    },
+    {
+      "id": "F_LAA_B110_MIGNERON_PEPIN"
+    },
+    {
+      "id": "F_LAA_B110_JOSEPH_MIGNERON"
+    },
+    {
+      "id": "F257",
+      "take": [
+        "CHIL @I_LAA_B110_MARIE_ANNE_MARTIN@",
+        "CHIL @I_LAA_B110_GENEVIEVE_MARTIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B110_MICHEL_MARTIN"
+    },
+    {
+      "id": "F_LAA_B110_ALEXIS_MARTIN"
+    },
+    {
+      "id": "F_LAA_B110_ARBOUR_CAOUETTE"
+    },
+    {
+      "id": "F_LAA_B110_GILLES_APPLEBY"
+    },
+    {
+      "id": "F_LAA_B110_ANDREE_ARSENAULT"
     }
   ],
   "retire": [
@@ -85359,6 +85597,221 @@
       "id": "I352090809449",
       "sourceId": "S_LAA_B109_NIVERVILLE",
       "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=23110&methode=consulter&type=pge"
+    },
+    {
+      "id": "I_LAA_B110_HELENE_GAUDRY",
+      "sourceId": "S_LAA_B110_GAUDRY",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=1315"
+    },
+    {
+      "id": "I352061115252",
+      "sourceId": "S_LAA_B110_GAUDRY",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=1315"
+    },
+    {
+      "id": "I352090810010",
+      "sourceId": "S_LAA_B110_FR_MARIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9498"
+    },
+    {
+      "id": "I_LAA_B110_THERESE_MARIER",
+      "sourceId": "S_LAA_B110_FR_MARIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9498"
+    },
+    {
+      "id": "I_LAA_B110_CHARLES1685",
+      "sourceId": "S_LAA_B110_BOUCHER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=4999"
+    },
+    {
+      "id": "I_LAA_B110_FRANCOIS1686",
+      "sourceId": "S_LAA_B110_FJOLY",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Genevieve&pid=81580"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_JOLY",
+      "sourceId": "S_LAA_B110_FJOLY",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Genevieve&pid=81580"
+    },
+    {
+      "id": "I_LAA_B110_CHARLES1690",
+      "sourceId": "S_LAA_B110_CHARLES",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=54431&pid=54432"
+    },
+    {
+      "id": "I_LAA_B110_MARIE_HENAULT",
+      "sourceId": "S_LAA_B110_CHARLES",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=54431&pid=54432"
+    },
+    {
+      "id": "I_LAA_B110_MARIE1693",
+      "sourceId": "S_LAA_B110_PIETTE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=821047&pid=63260"
+    },
+    {
+      "id": "I352090810013",
+      "sourceId": "S_LAA_B110_MJOLY",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Marc-Antoine&pid=66581"
+    },
+    {
+      "id": "I_LAA_B110_MARC_JOLY",
+      "sourceId": "S_LAA_B110_MJOLY",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Marc-Antoine&pid=66581"
+    },
+    {
+      "id": "I_LAA_B110_PIERRE_JOLY",
+      "sourceId": "S_LAA_B110_JOLY_PARENTS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Pierre&pid=33868"
+    },
+    {
+      "id": "I_LAA_B110_TERILLON",
+      "sourceId": "S_LAA_B110_JOLY_PARENTS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Joly_Pierre&pid=33868"
+    },
+    {
+      "id": "I_LAA_B110_ANTOINE_PIETTE",
+      "sourceId": "S_LAA_B110_PIETTE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=821047&pid=63260"
+    },
+    {
+      "id": "I_LAA_B110_CHAUMEREAU",
+      "sourceId": "S_LAA_B110_PIETTE_PARENTS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Piette_Jean&pid=54529"
+    },
+    {
+      "id": "I40538616360",
+      "sourceId": "S_LAA_B110_MARTIN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Piette_Marie&pid=84546"
+    },
+    {
+      "id": "I352484824678",
+      "sourceId": "S_LAA_B110_PIETTE_PARENTS",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Piette_Jean&pid=54529"
+    },
+    {
+      "id": "I_LAA_B110_PIERRE_MANDEVILLE",
+      "sourceId": "S_LAA_B110_MANDEVILLE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=1087811&pid=63260"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_MIGNERON",
+      "sourceId": "S_LAA_B110_MIGNERON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Migneron_Genevieve&pid=84484"
+    },
+    {
+      "id": "I_LAA_B110_DOROTHEE_CHRETIEN",
+      "sourceId": "S_LAA_B110_CHRETIEN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=5545&pid=5546"
+    },
+    {
+      "id": "I352090810000",
+      "sourceId": "S_LAA_B110_MIGNERON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Migneron_Genevieve&pid=84484"
+    },
+    {
+      "id": "I352090810000",
+      "sourceId": "S_LAA_B110_CHRETIEN",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=5545&pid=5546"
+    },
+    {
+      "id": "I_LAA_B110_MADELEINE_MIGNERON",
+      "sourceId": "S_LAA_B110_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Joseph&pid=24038"
+    },
+    {
+      "id": "I_LAA_B110_AMBROISE_MIGNERON",
+      "sourceId": "S_LAA_B110_MIGNERON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Migneron_Genevieve&pid=84484"
+    },
+    {
+      "id": "I_LAA_B110_PEPIN",
+      "sourceId": "S_LAA_B110_MIGNERON",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Migneron_Genevieve&pid=84484"
+    },
+    {
+      "id": "I352090810004",
+      "sourceId": "S_LAA_B110_JOSEPH",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Boucher_Joseph&pid=24038"
+    },
+    {
+      "id": "I_LAA_B110_MARIE_ANNE_MARTIN",
+      "sourceId": "S_LAA_B110_M_VICTOR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Marie-Anne&pid=84488"
+    },
+    {
+      "id": "I352090810012",
+      "sourceId": "S_LAA_B110_M_VICTOR",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Marie-Anne&pid=84488"
+    },
+    {
+      "id": "I_LAA_B110_ALEXIS1706",
+      "sourceId": "S_LAA_B110_ALEXIS",
+      "url": "https://mccurdyfamilylineage.com/ancestry/g2/p2743.htm"
+    },
+    {
+      "id": "I_LAA_B110_GENEVIEVE_MARTIN",
+      "sourceId": "S_LAA_B110_ALEXIS",
+      "url": "https://mccurdyfamilylineage.com/ancestry/g2/p2743.htm"
+    },
+    {
+      "id": "I_LAA_B110_ANGELE_CAOUETTE",
+      "sourceId": "S_LAA_B110_ARBOUR_CAOUETTE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920863"
+    },
+    {
+      "id": "I_LAA_B110_ANGELE_CAOUETTE",
+      "sourceId": "S_LAA_B110_ANGELE_CEM",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106947/"
+    },
+    {
+      "id": "I_LAA_B110_ALFRED_ARBOUR",
+      "sourceId": "S_LAA_B110_ARBOUR_CAOUETTE",
+      "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920863"
+    },
+    {
+      "id": "I_LAA_B110_ALFRED_ARBOUR",
+      "sourceId": "S_LAA_B110_ALFRED_CEM",
+      "url": "https://www.cimetieresduquebec.ca/gaspesie/bonaventure/photos/106948/"
+    },
+    {
+      "id": "I_LAA_B110_GILLES_ARBOUR",
+      "sourceId": "S_LAA_B110_GILLES",
+      "url": "https://hgdivision.com/fr/avis-de-deces/details/14820/gilles-arbour"
+    },
+    {
+      "id": "I_LAA_B110_NICOLE_APPLEBY",
+      "sourceId": "S_LAA_B110_NICOLE",
+      "url": "https://www.hthibodeau.com/en/obituaries/details/13788/nicole-appleby"
+    },
+    {
+      "id": "I_LAA_B110_NICOLE_APPLEBY",
+      "sourceId": "S_LAA_B110_NICOLE_MAYOR",
+      "url": "https://villenewrichmond.com/wp-content/uploads/2025/06/Informateur_juin-2025.pdf#page=17"
+    },
+    {
+      "id": "I_LAA_B110_ANDREE_ARBOUR",
+      "sourceId": "S_LAA_B110_ANDREE",
+      "url": "https://www.hthibodeau.com/en/obituaries/details/5559/andree-arbour"
+    },
+    {
+      "id": "I_LAA_B110_ANDREE_ARBOUR",
+      "sourceId": "S_LAA_B110_GILLES",
+      "url": "https://hgdivision.com/fr/avis-de-deces/details/14820/gilles-arbour"
+    },
+    {
+      "id": "I_LAA_B110_EMILIEN_ARSENAULT",
+      "sourceId": "S_LAA_B110_EMILIEN",
+      "url": "https://www.hthibodeau.com/en/obituaries/details/7630/m-emilien-arsenault-bonaventure"
+    },
+    {
+      "id": "I_LAA_B110_SARTO_ARBOUR",
+      "sourceId": "S_LAA_B110_ANDREE",
+      "url": "https://www.hthibodeau.com/en/obituaries/details/5559/andree-arbour"
+    },
+    {
+      "id": "I_LAA_B110_SARTO_ARBOUR",
+      "sourceId": "S_LAA_B110_GILLES",
+      "url": "https://hgdivision.com/fr/avis-de-deces/details/14820/gilles-arbour"
     }
   ],
   "historicalAliasEvidence": [

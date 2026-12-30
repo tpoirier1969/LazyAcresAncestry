@@ -95084,7 +95084,8 @@
         "1 BIRT\n2 DATE 8 NOV 1921",
         "1 DEAT\n2 DATE 7 MAY 2014",
         "1 SOUR @S_LAA_B118_LYDIA_CEM@",
-        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "1 FAMS @F_LAA_B119_BOUDREAUX_HEBERT@"
       ]
     },
     {
@@ -95098,7 +95099,8 @@
         "1 BIRT\n2 DATE ABT 1930",
         "1 DEAT\n2 DATE 22 SEP 2014",
         "1 SOUR @S_LAA_B118_ANNABELLE_OBIT@",
-        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "1 FAMS @F_LAA_B119_ANNABELLE_VICKNAIR_CHILD@"
       ]
     },
     {
@@ -95111,7 +95113,8 @@
         "1 SEX F",
         "1 DEAT\n2 DATE BEF 12 FEB 2025",
         "1 SOUR @S_LAA_B118_BARBARA_OBIT@",
-        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "1 FAMS @F_LAA_B119_ADAMS_HEBERT@"
       ]
     },
     {
@@ -95122,9 +95125,13 @@
       "add": [
         "1 NAME Barbara Ann /Hebert/",
         "1 SEX F",
-        "1 DEAT\n2 DATE BEF 12 FEB 2025",
         "1 SOUR @S_LAA_B118_BARBARA_OBIT@",
-        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "1 FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "1 DEAT\n2 DATE 5 JUL 2011",
+        "1 BIRT\n2 DATE 2 JAN 1936\n2 PLAC Thibodaux, Louisiana",
+        "1 SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "1 FAMS @F_LAA_B119_CLEMENT_HEBERT@",
+        "1 FAMS @F_LAA_B119_BARBARA_CLEMENT_CHILD@"
       ]
     },
     {
@@ -95206,6 +95213,151 @@
         "1 DEAT\n2 DATE 25 OCT 2010",
         "1 SOUR @S_LAA_B118_GINA_OBIT@",
         "1 FAMC @F_LAA_B118_HEBERT_LANDRY@"
+      ]
+    },
+    {
+      "id": "I40538616806",
+      "kind": "INDI",
+      "before": "3c9290d3d0c89d51687428fecbb7462570c5fef433132da53aab421db0fa0e8a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 29 SEP 1826\n2 PLAC Ohramäki, Kyyjärvi, Karstula, Finland",
+        "1 DEAT\n2 DATE 12 OCT 1858\n2 PLAC Kyyjärvi, Karstula, Finland",
+        "1 BURI\n2 DATE 17 OCT 1858\n2 PLAC Karstula, Finland",
+        "1 SOUR @S_LAA_B119_OHRAMAKI_RK@",
+        "1 SOUR @S_LAA_B119_ELIAS_DEATH@",
+        "1 SOUR @S_LAA_B119_MARRIAGE_1850@",
+        "1 SOUR @S_LAA_B119_ELIAS_FATHER_BIRTH@",
+        "1 BAPM\n2 DATE 8 OCT 1826\n2 PLAC Karstula, Finland"
+      ]
+    },
+    {
+      "id": "I40538616271",
+      "kind": "INDI",
+      "before": "1fd037da2422af8d7f410abd8be91fa7c741dd1d8a3e421d85a9149f4e1f6008",
+      "drop": [
+        "1 BIRT",
+        "1 BAPM"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 19 JUL 1855\n2 PLAC Ohramäki, Kyyjärvi, Karstula, Finland",
+        "1 BAPM\n2 DATE 20 JUL 1855\n2 PLAC Karstula, Finland",
+        "1 SOUR @S_LAA_B119_ELIAS_BIRTH@",
+        "1 SOUR @S_LAA_B119_OHRAMAKI_LK@"
+      ]
+    },
+    {
+      "id": "I40538616163",
+      "kind": "INDI",
+      "before": "60c2871c2c1079f2305567382248999d6f355df17c386946a4f85b76bfa182ac",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1 AUG 1823\n2 PLAC Kyyjärvi, Karstula, Finland",
+        "1 SOUR @S_LAA_B119_OHRAMAKI_RK@",
+        "1 SOUR @S_LAA_B119_MARRIAGE_1850@"
+      ]
+    },
+    {
+      "id": "I352256223206",
+      "kind": "INDI",
+      "before": "a4179e8f3358c92fc7484dc2a5542601b58311d1ece63ba1ba9a5dd0bf6f2452",
+      "drop": [
+        "1 FAMC @F276@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I352226176922",
+      "kind": "INDI",
+      "before": "6a4f6bddfd79805eb330a0ca62a2f717c15fc50174720103d66a436defed745b",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 6 SEP 1853\n2 PLAC Ohramäki, Kyyjärvi, Karstula, Finland",
+        "1 BAPM\n2 DATE 10 SEP 1853\n2 PLAC Karstula, Finland",
+        "1 DEAT\n2 DATE 2 SEP 1854\n2 PLAC Kyyjärvi, Karstula, Finland",
+        "1 BURI\n2 DATE 10 SEP 1854\n2 PLAC Karstula, Finland",
+        "1 SOUR @S_LAA_B119_MARIA_JOHANNA_BIRTH@",
+        "1 SOUR @S_LAA_B119_MARIA_JOHANNA_DEATH@",
+        "1 SOUR @S_LAA_B119_OHRAMAKI_LK_1850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_LENNUS_BOUDREAUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lennus Olezime L.O. /Boudreaux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAR 1921",
+        "1 DEAT\n2 DATE 12 JUL 2008",
+        "1 SOUR @S_LAA_B119_THIBODAUX@",
+        "1 SOUR @S_LAA_B119_LENNUS_OBIT@",
+        "1 FAMS @F_LAA_B119_BOUDREAUX_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_HAROLD_ADAMS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Harold Joseph /Adams/ Sr",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JAN 1923",
+        "1 DEAT\n2 DATE 23 NOV 2000",
+        "1 SOUR @S_LAA_B119_THIBODAUX@",
+        "1 FAMS @F_LAA_B119_ADAMS_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_FRANCIS_CLEMENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Francis Donald Wesley /Clement/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1927",
+        "1 DEAT\n2 DATE 2000",
+        "1 SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "1 SOUR @S_LAA_B119_CLEMENT_MARR@",
+        "1 FAMS @F_LAA_B119_CLEMENT_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_DENNIS_CLEMENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dennis /Clement/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1954",
+        "1 DEAT\n2 DATE 1972",
+        "1 SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "1 FAMC @F_LAA_B119_BARBARA_CLEMENT_CHILD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_RUDOLPH_VICKNAIR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolph Joseph /Vicknair/ Jr",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 23 SEP 2014",
+        "1 SOUR @S_LAA_B119_ANNABELLE@",
+        "1 FAMC @F_LAA_B119_ANNABELLE_VICKNAIR_CHILD@"
       ]
     },
     {
@@ -130848,6 +131000,75 @@
         "1 WIFE @I_LAA_B118_BARBARA_LANDRY@",
         "1 SOUR @S_LAA_B118_BARBARA_OBIT@",
         "1 CHIL @I_LAA_B118_GINA_HEBERT@"
+      ]
+    },
+    {
+      "id": "F276",
+      "kind": "FAM",
+      "before": "f7fe6fe757bd98778815aaba057a90c4879ae1e3f0a9a357d654a090c3774728",
+      "drop": [
+        "1 CHIL @I352256223206@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 1 DEC 1850\n2 PLAC Karstula, Finland\n2 SOUR @S_LAA_B119_MARRIAGE_1850@",
+        "1 SOUR @S_LAA_B119_MARRIAGE_1850@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_BOUDREAUX_HEBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B119_LENNUS_BOUDREAUX@",
+        "1 WIFE @I_LAA_B118_IRENE_HEBERT@",
+        "1 SOUR @S_LAA_B119_LENNUS_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_ADAMS_HEBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B119_HAROLD_ADAMS@",
+        "1 WIFE @I_LAA_B118_DORIS_HEBERT@",
+        "1 SOUR @S_LAA_B119_THIBODAUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_CLEMENT_HEBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B119_FRANCIS_CLEMENT@",
+        "1 WIFE @I_LAA_B118_BARBARA_ANN_HEBERT@",
+        "1 MARR\n2 DATE 6 JAN 1952\n2 PLAC Schriever, Louisiana",
+        "1 SOUR @S_LAA_B119_CLEMENT_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_BARBARA_CLEMENT_CHILD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B118_BARBARA_ANN_HEBERT@",
+        "1 SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "1 CHIL @I_LAA_B119_DENNIS_CLEMENT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_ANNABELLE_VICKNAIR_CHILD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B118_ANNABELLE_HEBERT@",
+        "1 SOUR @S_LAA_B119_ANNABELLE@",
+        "1 CHIL @I_LAA_B119_RUDOLPH_VICKNAIR@"
       ]
     },
     {
@@ -167860,6 +168081,16 @@
       ]
     },
     {
+      "id": "S_LAA_B119_BARBARA_CLEMENT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Falgout Funeral Homes original Barbara Ann Hebert Clement obituary, 2 Jan1936–5 Jul2011, predeceased husband and son",
+        "1 WWW https://www.falgoutfuneralhomes.com/obituaries/barbara-clement-26715"
+      ]
+    },
+    {
       "id": "S_LAA_B118_GINA_OBIT",
       "kind": "SOUR",
       "before": null,
@@ -167867,6 +168098,136 @@
       "add": [
         "1 TITL Houma Times Gina Blanchard obituary, 25 Oct 2010, parents and grandparents",
         "1 WWW https://houmatimes.com/obit/gina-blanchard/"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_OHRAMAKI_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula communion register 1850–1860 UK599–600 p145, original scan 291, Kyyjärvi 8 Ohramäki",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1850-1860_uk599-600/291.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_ELIAS_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original death register 1845–1871 UK601 scan24, entry131, Elias Eliasson age32",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/24.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_MARRIAGE_1850",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original marriage register UK601 scan12 entry17, Elias Eliasson Ohramäki and Maja Stina Mattsdotter Mäntyniemi",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_ELIAS_FATHER_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original birth register UK601 scan57, September1826: Elias born 29 Sep, baptized 8 Oct; communion register gives 28 Sep",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1817-1844_uk601/57.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_ELIAS_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original baptism register UK601 scan58 July1855 no2, parents Elias Eliasson and Maja Stina Mattsdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/58.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_OHRAMAKI_LK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original children register 1861–1872 MKO1–16 p282 scan150, first and second husbands’ children separately named",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/lastenkirja_1861-1872_mko1-16/150.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_MARIA_JOHANNA_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original baptism register UK601 scan49 September1853 no109, Maria Johanna born Sep6 and baptized Sep10, Elias Eliasson and Maja Mattsdotter, Kyyjärvi Ohramäki",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/49.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_MARIA_JOHANNA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original death register UK601 scan16 September1854 no3, Maria Johanna Eliasdotter aged one, Kyyjärvi8, died Sep2 buried Sep10",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/16.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_OHRAMAKI_LK_1850",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Karstula original children register 1846–1860 UK600 p221 scan223, four children of Elias and Maja Stina",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/lastenkirja_1846-1860_uk600/223.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_THIBODAUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LaGenWeb St Joseph cemetery transcription, exact kinship and vital dates",
+        "1 WWW https://www.lagenweb.org/lafourche/cemeteries/stjoseph-thibodaux.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_LENNUS_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Houma Times Lennus L.O. Boudreaux obituary, died 12 July 2008, spouse Irene H. Boudreaux",
+        "1 WWW https://houmatimes.com/obit/lennus-l-o-boudreaux/"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_CLEMENT_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch archival marriage certificate locator, 6 Jan1952 Schriever, image not inspected",
+        "1 WWW https://www.familysearch.org/en/memories/memory/124975626"
+      ]
+    },
+    {
+      "id": "S_LAA_B119_ANNABELLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Houma Today Annabelle Chaisson obituary, predeceased infant son Rudolph Joseph Vicknair Jr",
+        "1 WWW https://www.legacy.com/us/obituaries/houmatoday/name/annabelle-chaisson-obituary?id=6820429"
       ]
     },
     {

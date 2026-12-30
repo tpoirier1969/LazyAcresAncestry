@@ -33064,28 +33064,39 @@
       "id": "I_LAA_B118_IRENE_HEBERT",
       "take": [
         "SOUR @S_LAA_B118_LYDIA_CEM@",
-        "FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "FAMS @F_LAA_B119_BOUDREAUX_HEBERT@"
       ]
     },
     {
       "id": "I_LAA_B118_ANNABELLE_HEBERT",
       "take": [
         "SOUR @S_LAA_B118_ANNABELLE_OBIT@",
-        "FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "FAMS @F_LAA_B119_ANNABELLE_VICKNAIR_CHILD@"
       ]
     },
     {
       "id": "I_LAA_B118_DORIS_HEBERT",
       "take": [
         "SOUR @S_LAA_B118_BARBARA_OBIT@",
-        "FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "FAMS @F_LAA_B119_ADAMS_HEBERT@"
       ]
     },
     {
       "id": "I_LAA_B118_BARBARA_ANN_HEBERT",
       "take": [
         "SOUR @S_LAA_B118_BARBARA_OBIT@",
-        "FAMC @F_LAA_B118_HEBERT_GRANGER@"
+        "FAMC @F_LAA_B118_HEBERT_GRANGER@",
+        "DEAT",
+        "BIRT",
+        "SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "FAMS @F_LAA_B119_CLEMENT_HEBERT@",
+        "FAMS @F_LAA_B119_BARBARA_CLEMENT_CHILD@"
+      ],
+      "drop": [
+        "DEAT"
       ]
     },
     {
@@ -33129,6 +33140,106 @@
       "take": [
         "SOUR @S_LAA_B118_GINA_OBIT@",
         "FAMC @F_LAA_B118_HEBERT_LANDRY@"
+      ]
+    },
+    {
+      "id": "I40538616806",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B119_OHRAMAKI_RK@",
+        "SOUR @S_LAA_B119_ELIAS_DEATH@",
+        "SOUR @S_LAA_B119_MARRIAGE_1850@",
+        "SOUR @S_LAA_B119_ELIAS_FATHER_BIRTH@",
+        "BAPM"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538616271",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B119_ELIAS_BIRTH@",
+        "SOUR @S_LAA_B119_OHRAMAKI_LK@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I40538616163",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B119_OHRAMAKI_RK@",
+        "SOUR @S_LAA_B119_MARRIAGE_1850@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352256223206",
+      "drop": [
+        "FAMC @F276@"
+      ]
+    },
+    {
+      "id": "I352226176922",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B119_MARIA_JOHANNA_BIRTH@",
+        "SOUR @S_LAA_B119_MARIA_JOHANNA_DEATH@",
+        "SOUR @S_LAA_B119_OHRAMAKI_LK_1850@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_LENNUS_BOUDREAUX",
+      "take": [
+        "SOUR @S_LAA_B119_THIBODAUX@",
+        "SOUR @S_LAA_B119_LENNUS_OBIT@",
+        "FAMS @F_LAA_B119_BOUDREAUX_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_HAROLD_ADAMS",
+      "take": [
+        "SOUR @S_LAA_B119_THIBODAUX@",
+        "FAMS @F_LAA_B119_ADAMS_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_FRANCIS_CLEMENT",
+      "take": [
+        "SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "SOUR @S_LAA_B119_CLEMENT_MARR@",
+        "FAMS @F_LAA_B119_CLEMENT_HEBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_DENNIS_CLEMENT",
+      "take": [
+        "SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "FAMC @F_LAA_B119_BARBARA_CLEMENT_CHILD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B119_RUDOLPH_VICKNAIR",
+      "take": [
+        "SOUR @S_LAA_B119_ANNABELLE@",
+        "FAMC @F_LAA_B119_ANNABELLE_VICKNAIR_CHILD@"
       ]
     }
   ],
@@ -44925,6 +45036,50 @@
       "take": [
         "SOUR @S_LAA_B118_BARBARA_OBIT@",
         "CHIL @I_LAA_B118_GINA_HEBERT@"
+      ]
+    },
+    {
+      "id": "F276",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B119_MARRIAGE_1850@"
+      ],
+      "drop": [
+        "MARR",
+        "CHIL @I352256223206@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_BOUDREAUX_HEBERT",
+      "take": [
+        "SOUR @S_LAA_B119_LENNUS_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_ADAMS_HEBERT",
+      "take": [
+        "SOUR @S_LAA_B119_THIBODAUX@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_CLEMENT_HEBERT",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B119_CLEMENT_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_BARBARA_CLEMENT_CHILD",
+      "take": [
+        "SOUR @S_LAA_B119_BARBARA_CLEMENT@",
+        "CHIL @I_LAA_B119_DENNIS_CLEMENT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B119_ANNABELLE_VICKNAIR_CHILD",
+      "take": [
+        "SOUR @S_LAA_B119_ANNABELLE@",
+        "CHIL @I_LAA_B119_RUDOLPH_VICKNAIR@"
       ]
     }
   ],
@@ -89477,6 +89632,101 @@
       "id": "I_LAA_B118_GINA_HEBERT",
       "sourceId": "S_LAA_B118_GINA_OBIT",
       "url": "https://houmatimes.com/obit/gina-blanchard/"
+    },
+    {
+      "id": "I40538616806",
+      "sourceId": "S_LAA_B119_OHRAMAKI_RK",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1850-1860_uk599-600/291.htm"
+    },
+    {
+      "id": "I40538616806",
+      "sourceId": "S_LAA_B119_ELIAS_DEATH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/24.htm"
+    },
+    {
+      "id": "I40538616806",
+      "sourceId": "S_LAA_B119_MARRIAGE_1850",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/12.htm"
+    },
+    {
+      "id": "I40538616806",
+      "sourceId": "S_LAA_B119_ELIAS_FATHER_BIRTH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1817-1844_uk601/57.htm"
+    },
+    {
+      "id": "I40538616271",
+      "sourceId": "S_LAA_B119_ELIAS_BIRTH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/58.htm"
+    },
+    {
+      "id": "I40538616271",
+      "sourceId": "S_LAA_B119_OHRAMAKI_LK",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/lastenkirja_1861-1872_mko1-16/150.htm"
+    },
+    {
+      "id": "I40538616163",
+      "sourceId": "S_LAA_B119_OHRAMAKI_RK",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/rippikirja_1850-1860_uk599-600/291.htm"
+    },
+    {
+      "id": "I40538616163",
+      "sourceId": "S_LAA_B119_MARRIAGE_1850",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/vihityt_1845-1871_uk601/12.htm"
+    },
+    {
+      "id": "I352226176922",
+      "sourceId": "S_LAA_B119_MARIA_JOHANNA_BIRTH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/syntyneet_1845-1871_uk601/49.htm"
+    },
+    {
+      "id": "I352226176922",
+      "sourceId": "S_LAA_B119_MARIA_JOHANNA_DEATH",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1845-1871_uk601/16.htm"
+    },
+    {
+      "id": "I352226176922",
+      "sourceId": "S_LAA_B119_OHRAMAKI_LK_1850",
+      "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/lastenkirja_1846-1860_uk600/223.htm"
+    },
+    {
+      "id": "I_LAA_B119_LENNUS_BOUDREAUX",
+      "sourceId": "S_LAA_B119_THIBODAUX",
+      "url": "https://www.lagenweb.org/lafourche/cemeteries/stjoseph-thibodaux.html"
+    },
+    {
+      "id": "I_LAA_B119_LENNUS_BOUDREAUX",
+      "sourceId": "S_LAA_B119_LENNUS_OBIT",
+      "url": "https://houmatimes.com/obit/lennus-l-o-boudreaux/"
+    },
+    {
+      "id": "I_LAA_B119_HAROLD_ADAMS",
+      "sourceId": "S_LAA_B119_THIBODAUX",
+      "url": "https://www.lagenweb.org/lafourche/cemeteries/stjoseph-thibodaux.html"
+    },
+    {
+      "id": "I_LAA_B118_BARBARA_ANN_HEBERT",
+      "sourceId": "S_LAA_B119_BARBARA_CLEMENT",
+      "url": "https://www.falgoutfuneralhomes.com/obituaries/barbara-clement-26715"
+    },
+    {
+      "id": "I_LAA_B119_FRANCIS_CLEMENT",
+      "sourceId": "S_LAA_B119_BARBARA_CLEMENT",
+      "url": "https://www.falgoutfuneralhomes.com/obituaries/barbara-clement-26715"
+    },
+    {
+      "id": "I_LAA_B119_FRANCIS_CLEMENT",
+      "sourceId": "S_LAA_B119_CLEMENT_MARR",
+      "url": "https://www.familysearch.org/en/memories/memory/124975626"
+    },
+    {
+      "id": "I_LAA_B119_DENNIS_CLEMENT",
+      "sourceId": "S_LAA_B119_BARBARA_CLEMENT",
+      "url": "https://www.falgoutfuneralhomes.com/obituaries/barbara-clement-26715"
+    },
+    {
+      "id": "I_LAA_B119_RUDOLPH_VICKNAIR",
+      "sourceId": "S_LAA_B119_ANNABELLE",
+      "url": "https://www.legacy.com/us/obituaries/houmatoday/name/annabelle-chaisson-obituary?id=6820429"
     }
   ],
   "historicalAliasEvidence": [

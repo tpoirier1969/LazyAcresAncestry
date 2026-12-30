@@ -1079,6 +1079,7 @@
       "drop": [],
       "add": [
         "1 DEAT\n2 DATE BET 1939 AND 1945\n2 SOUR @S_LAA_KELA_DECEASED_1939_1945@",
+        "1 SOUR @S_LAA_B121_KEISARI@",
         "1 SOUR @S_LAA_KELA_DECEASED_1939_1945@"
       ]
     },
@@ -5354,7 +5355,8 @@
         "1 SOUR @S_LAA_GRONSKIS_JOZEF_NAUJIENOS_1941@",
         "1 BAPM\n2 DATE 14 NOV 1875\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1875_151@",
         "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1875_151@",
-        "1 SOUR @S_LAA_GRONSKIS_DARGIS_NAUJIENOS_1940@"
+        "1 SOUR @S_LAA_GRONSKIS_DARGIS_NAUJIENOS_1940@",
+        "1 SOUR @S_LAA_B121_DARGIS_1950@"
       ]
     },
     {
@@ -88888,7 +88890,8 @@
         "1 SOUR @S_LAA_GRONSKIS_STANLEY_NAUJIENOS_1937@",
         "1 SOUR @S_LAA_GRONSKIS_JOZEF_NAUJIENOS_1941@",
         "1 SOUR @S_LAA_GRONSKIS_DARGIS_NAUJIENOS_1940@",
-        "1 SOUR @S_LAA_B103D_BERNICE_DARGIS_1998@"
+        "1 SOUR @S_LAA_B103D_BERNICE_DARGIS_1998@",
+        "1 SOUR @S_LAA_B121_DARGIS_1950@"
       ]
     },
     {
@@ -95473,6 +95476,324 @@
         "1 DEAT\n2 DATE 31 JAN 1977",
         "1 SOUR @S_LAA_B120_FERLUS_GRANGER_NARRATIVE@",
         "1 FAMC @F_LAA_B120_FERLUS_EUGENIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_EDITHA_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Editha /Granger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 NOV 1890",
+        "1 FAMC @F_LAA_B117_MARIE_GUILLOT_GRANGER@",
+        "1 FAMS @F_LAA_B121_EDITHA_LUC@",
+        "1 SOUR @S_LAA_B121_TRAHAN1@",
+        "1 SOUR @S_LAA_B121_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_LUC_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luc Luke /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 DEC 1873\n2 PLAC Youngsville, Louisiana",
+        "1 DEAT\n2 DATE 19 MAY 1931",
+        "1 FAMS @F_LAA_B121_EDITHA_LUC@",
+        "1 SOUR @S_LAA_B121_BROUSSARD@",
+        "1 SOUR @S_LAA_B121_TRAHAN1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_DALLAS_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dallas Luc /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1907\n2 PLAC Lafayette, Louisiana",
+        "1 DEAT\n2 DATE JUL 1985",
+        "1 FAMC @F_LAA_B121_EDITHA_LUC@",
+        "1 SOUR @S_LAA_B121_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_GLADYS_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gladys Dee Do /Broussard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 JAN 1909\n2 PLAC Lafayette, Louisiana",
+        "1 DEAT\n2 DATE 5 OCT 1999",
+        "1 FAMC @F_LAA_B121_EDITHA_LUC@",
+        "1 SOUR @S_LAA_B121_BROUSSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_ANITA_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anita Nita Marie /Granger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1910",
+        "1 DEAT\n2 DATE 15 JUN 1969",
+        "1 FAMC @F_LAA_B117_EMMA_CORMIER_GRANGER@",
+        "1 FAMS @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_TRAHAN2@",
+        "1 SOUR @S_LAA_B121_ANITA_FS@",
+        "1 SOUR @S_LAA_B121_MARGARET@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_ALLEN_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Allen Joseph /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 AUG 1911",
+        "1 DEAT\n2 DATE 15 JAN 1985",
+        "1 FAMS @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_TRAHAN2@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_MARGARET@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_DESIRE_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Desire Shorty /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 SEP 1929",
+        "1 DEAT\n2 DATE 8 NOV 2000",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_HERMAN_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herman Ray /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1931",
+        "1 DEAT\n2 DATE 1 JAN 2014",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_AMOS_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amos John /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1932",
+        "1 DEAT\n2 DATE 1 OCT 1954",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_WILMA_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilma Rose /Ardoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 DEC 1934",
+        "1 DEAT\n2 DATE 2010",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_TRAHAN2@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_ALLEN_JR_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Allen Joseph Jr /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1938",
+        "1 DEAT\n2 DATE BEF 18 MAR 2013",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_LENESS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_LENESS_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Leness Batiste /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 JUL 1938",
+        "1 DEAT\n2 DATE 18 MAR 2013",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_MARGARET_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margaret Mary /Ardoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 DEC 1940",
+        "1 DEAT\n2 DATE 17 MAY 2016",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_EVELYNNA_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Evelynna Shorty /Ardoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUL 1942",
+        "1 DEAT\n2 DATE 19 MAR 2009",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_JOSEPH_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 OCT 1944",
+        "1 DEAT\n2 DATE 3 OCT 1944",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_GILFORD_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gilford Raymond /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1945",
+        "1 DEAT\n2 DATE 2021",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_ERNEST_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ernest James /Ardoin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JAN 1947",
+        "1 DEAT\n2 DATE 3 JUL 1998",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_MARY_ANN_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary Ann /Ardoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1951",
+        "1 DEAT\n2 DATE BEF 18 MAR 2013",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B121_ELIZABETH_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Ardoin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 AUG 1953",
+        "1 DEAT\n2 DATE 2 SEP 2022",
+        "1 FAMC @F_LAA_B121_ALLEN_ANITA@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I352507691871",
+      "kind": "INDI",
+      "before": "0deb21f9e04d9c89bddcfb64d5f4f81be5ba9ae26e4687dba49dba37189dd75f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B121_KEISARI@"
+      ]
+    },
+    {
+      "id": "I352507691865",
+      "kind": "INDI",
+      "before": "8bf4905d660790a33c0cefe26b5a654894f9bb71325499c9cfb010d3ba5ff3a4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B121_KEISARI@",
+        "1 SOUR @S_LAA_B121_SOINI_MARR@"
+      ]
+    },
+    {
+      "id": "I352507691866",
+      "kind": "INDI",
+      "before": "4ec95fbea1599601a28bcbe8b929b432e6f6b1c4d6a01697fb9e7c39c1b7e9a2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B121_KEISARI@",
+        "1 SOUR @S_LAA_B121_SOINI_MARR@"
       ]
     },
     {
@@ -130876,7 +131197,8 @@
         "1 HUSB @I_LAA_B117_DESIRE_GRANGER@",
         "1 WIFE @I_LAA_B117_EMMA_CORMIER@",
         "1 MARR\n2 DATE 5 JAN 1886\n2 PLAC Lafayette, Louisiana",
-        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 CHIL @I_LAA_B121_ANITA_GRANGER@"
       ]
     },
     {
@@ -130913,7 +131235,8 @@
         "1 WIFE @I_LAA_B117_MARIE_GUILLOT@",
         "1 MARR\n2 DATE 14 JUN 1880\n2 PLAC Youngsville, Louisiana",
         "1 SOUR @S_LAA_B117_CLAIRVILLE@",
-        "1 CHIL @I_LAA_B120_ANICET_GRANGER@"
+        "1 CHIL @I_LAA_B120_ANICET_GRANGER@",
+        "1 CHIL @I_LAA_B121_EDITHA_GRANGER@"
       ]
     },
     {
@@ -131212,6 +131535,61 @@
         "1 MARR\n2 DATE 7 JAN 1884\n2 PLAC Youngsville, Louisiana",
         "1 SOUR @S_LAA_B120_FERLUS_GRANGER_NARRATIVE@",
         "1 SOUR @S_LAA_B120_FERLUS_GRANGER_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B121_EDITHA_LUC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B121_LUC_BROUSSARD@",
+        "1 WIFE @I_LAA_B121_EDITHA_GRANGER@",
+        "1 CHIL @I_LAA_B121_DALLAS_BROUSSARD@",
+        "1 CHIL @I_LAA_B121_GLADYS_BROUSSARD@",
+        "1 MARR\n2 DATE 25 NOV 1905\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B121_BROUSSARD@",
+        "1 SOUR @S_LAA_B121_TRAHAN1@"
+      ]
+    },
+    {
+      "id": "F_LAA_B121_ALLEN_ANITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B121_ALLEN_ARDOIN@",
+        "1 WIFE @I_LAA_B121_ANITA_GRANGER@",
+        "1 CHIL @I_LAA_B121_DESIRE_ARDOIN@",
+        "1 CHIL @I_LAA_B121_HERMAN_ARDOIN@",
+        "1 CHIL @I_LAA_B121_AMOS_ARDOIN@",
+        "1 CHIL @I_LAA_B121_WILMA_ARDOIN@",
+        "1 CHIL @I_LAA_B121_ALLEN_JR_ARDOIN@",
+        "1 CHIL @I_LAA_B121_LENESS_ARDOIN@",
+        "1 CHIL @I_LAA_B121_MARGARET_ARDOIN@",
+        "1 CHIL @I_LAA_B121_EVELYNNA_ARDOIN@",
+        "1 CHIL @I_LAA_B121_JOSEPH_ARDOIN@",
+        "1 CHIL @I_LAA_B121_GILFORD_ARDOIN@",
+        "1 CHIL @I_LAA_B121_ERNEST_ARDOIN@",
+        "1 CHIL @I_LAA_B121_MARY_ANN_ARDOIN@",
+        "1 CHIL @I_LAA_B121_ELIZABETH_ARDOIN@",
+        "1 SOUR @S_LAA_B121_TRAHAN2@",
+        "1 SOUR @S_LAA_B121_ANITA_FS@",
+        "1 SOUR @S_LAA_B121_ALLEN_FS@",
+        "1 SOUR @S_LAA_B121_MARGARET@",
+        "1 SOUR @S_LAA_B121_ELIZABETH@",
+        "1 SOUR @S_LAA_B121_LENESS@"
+      ]
+    },
+    {
+      "id": "F1616",
+      "kind": "FAM",
+      "before": "cf3f2b016fe64e7c2cc707387a64f8448f7a67f7b922d93f4e4df0bfedc0e50d",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 29 MAR 1880\n2 PLAC Soini, Finland\n2 SOUR @S_LAA_B121_SOINI_MARR@"
       ]
     },
     {
@@ -131959,6 +132337,16 @@
       "drop": [],
       "add": [
         "1 WWW https://digihakemisto.net/aineisto/1045695837"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_KEISARI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keisarin sukuseura, Vilppu Keisarin suku IV, family table 529 index of persons born before 1912; lists Niilo Jalmari 24 Aug 1898, Johanna Antinaho 21 Mar 1854, Heikki 19 Jan 1850, Alvar 24 Dec 1896 and others. Full table and register originals not inspected.",
+        "1 WWW https://www.keisarinsukuseura.fi/Keisarikirjojen_henkilot_ennen1912.pdf#page=293"
       ]
     },
     {
@@ -135000,6 +135388,16 @@
       "add": [
         "1 TITL Naujienos, 8 June 1940, p6 — Chicago marriage licenses, Adolph Dargis and Bernice Gronskis",
         "1 WWW https://www.spauda.org/naujienos/archive/1940/1940-06-08-NAUJIENOS.pdf#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_DARGIS_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1950 U.S. Census, Chicago, Cook, IL, ED103-2055 sheet 17, May 23, lines 24, 25 and 27: Adolph Dargis age 37 born Indiana, wife Bernice age 33 born Illinois, widowed mother-in-law Elizabeth Gronskis age 71 born Lithuania, naturalized. NARA schedule 1442510.",
+        "1 WWW https://1950census.archives.gov/search/?scheduleId=1442510"
       ]
     },
     {
@@ -168421,6 +168819,96 @@
       "add": [
         "1 TITL FamilySearch LBTV-8F1; cited parish birth and marriage, original images uninspected; death 28 January 1944 Lafayette, Louisiana. Marriage year differs from parish index and university narrative.",
         "1 WWW https://ancestors.familysearch.org/en/LBTV-8F1/eugenie-bergeron-1868-1944"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_TRAHAN1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette, Coll. 544, Nicolas Trahan narrative part 1, p. 2992; underlying parish images not inspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2992"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_BROUSSARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette, Coll. 544, Francois Broussard narrative part 1, p. 1540; Youngsville chr. v1 p156 and Lafayette marriage v7 p365; original registers uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_1_Pages_1_to_4263.pdf#page=1540"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_TRAHAN2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette, Coll. 544, Nicolas Trahan narrative part 2, p. 2614; original parish images not inspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=2614"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_ANITA_FS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Anita Granger profile 9VCF-5L2, citing Louisiana Parish Marriages; original uninspected; date conflicts are retained as approximate.",
+        "1 WWW https://ancestors.familysearch.org/en/9VCF-5L2"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_MARGARET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Margaret Mary Quibodeaux funeral notice, Dignity Memorial, 17 May 2016; names Allen and Anita Granger Ardoin and siblings.",
+        "1 WWW https://www.dignitymemorial.com/obituaries/sulphur-la/margaret-quibodeaux-6933692"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_ELIZABETH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Elizabeth Ardoin funeral notice, Dignity Memorial, 2 Sep 2022; names parents Allen and Anita Granger Ardoin and siblings.",
+        "1 WWW https://www.dignitymemorial.com/obituaries/sulphur-la/Elizabeth-ardoin-10912662"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_LENESS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Leness Batiste Ardoin funeral notice, Dignity Memorial, 18 Mar 2013; names parents Allen and Anita Granger Ardoin and siblings.",
+        "1 WWW https://www.dignitymemorial.com/obituaries/sulphur-la/leness-ardoin-5466445"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_ALLEN_FS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Allen Joseph Ardoin profile LBTG-Q6R, cited vital and family timeline records; originals uninspected.",
+        "1 WWW https://ancestors.familysearch.org/en/LBTG-Q6R"
+      ]
+    },
+    {
+      "id": "S_LAA_B121_SOINI_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Soini parish marriages 1848–1886 UK327, scan 33, right page 1880 March 29: servant Henrik Eriksson Mäkelä age 30 and Johanna Fredriksdotter Antinaho age 26.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/soini/vihityt_1848-1886_uk327/33.htm"
       ]
     },
     {

@@ -12,6 +12,14 @@ const after=parseGedcomFamilies(afterText), before=parseGedcomFamilies(raw);
 assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter(e=>e.kind==='INDI'&&e.before===null).length-patch.entries.filter(e=>e.kind==='INDI'&&e.retire).length);
 assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length-patch.entries.filter(e=>e.kind==='FAM'&&e.retire).length);
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
+assert.equal(after.families.get('F_LAA_B148_DAVID_BUJOLD').husb,'I_LAA_H1445_CHICHE_2');
+assert.deepEqual(after.families.get('F_LAA_B148_DAVID_BUJOLD').children,['I_LAA_B148_571681','I_LAA_B148_2071709','I_LAA_B148_2071713','I_LAA_B148_904279','I_LAA_B148_482697','I_LAA_B148_1608054']);
+assert.deepEqual(after.families.get('F_LAA_B148_482696').children,[]);
+assert.equal(after.families.get('F_LAA_B148_904278').children.length,2);
+assert.equal(after.families.get('F_LAA_B148_1851901').children.length,2);
+assert.deepEqual(after.families.get('F_LAA_B148_SOFIA_ISRAEL').children,['I_LAA_B148_ISRAEL_ARGILLANDER_JR','I_LAA_B148_ANNA_ELISABET_ARGILLANDER','I_LAA_B148_HELENA_SOFIA_ARGILLANDER']);
+assert.deepEqual(after.individuals.get('I352330950284').famc,before.individuals.get('I352330950284').famc);
+
 assert.deepEqual(after.warnings,[]);
 const changedIds=new Set(patch.entries.map(r=>r.id));
 for(const [id,record] of before.individuals) if(!changedIds.has(id)) assert.deepEqual(after.individuals.get(id),record);

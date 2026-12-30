@@ -36431,14 +36431,20 @@
       "take": [
         "FAMC @F_LAA_B133_ALFRED_ADELINE@",
         "FAMS @F_LAA_B133_HENRY_SCHNEIDER@",
-        "SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+        "SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B133_ANASTASIA_SCHNEIDER",
       "take": [
-        "FAMS @F_LAA_B133_HENRY_SCHNEIDER@"
+        "FAMS @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "BIRT",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "SOUR @S_LAA_B135_LAVALLEE_1924_DIR@"
       ],
       "drop": []
     },
@@ -36495,7 +36501,9 @@
       "id": "I_LAA_B133_LAV_US_OCTAVIA",
       "take": [
         "FAMC @F_LAA_B133_ALFRED_ADELINE@",
-        "FAMS @F_LAA_B133_OCTAVIA_FRED@"
+        "FAMS @F_LAA_B133_OCTAVIA_FRED@",
+        "DEAT",
+        "SOUR @S_LAA_B135_OCTAVIE_VT_DEATH@"
       ],
       "drop": []
     },
@@ -36511,6 +36519,182 @@
       "id": "I_LAA_B133_FLORA_VILLEMAIRE",
       "take": [
         "FAMC @F_LAA_B133_OCTAVIA_FRED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156878539",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1446@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156878597",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "NAME Béatrix /d'Haraucourt/"
+      ],
+      "drop": [
+        "NAME Beatrix /de d'Haraucourt/"
+      ]
+    },
+    {
+      "id": "I350156879426",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1446@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156884145",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "DEAT",
+        "SOUR @S_LAA_B135_HARAUCOURT_1461@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350156886172",
+      "take": [
+        "NAME Catherine /de Chauffour/",
+        "SOUR @S_LAA_B135_HARAUCOURT_1461@"
+      ],
+      "drop": [
+        "NAME Catherine /de Chaffour/"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_ANDRE_HARAUCOURT",
+      "take": [
+        "FAMC @F1472@",
+        "FAMS @F_LAA_B135_ANDRE_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_MARGUERITE_FENETRANGE",
+      "take": [
+        "FAMS @F_LAA_B135_ANDRE_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_GRACE",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_NELLIE",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_WILLIAM",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_VERA",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_EUGENE",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1924_DIR@",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "SOUR @S_LAA_B135_EUGENE_PATENT_2577255@",
+        "SOUR @S_LAA_B135_EUGENE_PATENT_2661795@",
+        "SOUR @S_LAA_B135_EUGENE_1952_DIR@",
+        "SOUR @S_LAA_B135_DONALD_FUNERAL@",
+        "FAMS @F_LAA_B135_EUGENE_OLIVE@",
+        "SOUR @S_LAA_B135_OLIVE_FAMILY_DIR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_ARTHUR",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "SOUR @S_LAA_B135_LAVALLEE_1924_DIR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_GERTRUDE",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_EDWARD",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "SOUR @S_LAA_B135_LAVALLEE_1924_DIR@",
+        "FAMS @F_LAA_B135_EDWARD_GRACE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_HENRY_HAROLD",
+      "take": [
+        "FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_DONALD_LAV",
+      "take": [
+        "FAMC @F_LAA_B135_EUGENE_OLIVE@",
+        "DEAT",
+        "MILI Army veteran; Korean War service (combat not established)",
+        "FAMS @F_LAA_B135_DONALD_ANN@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_OLIVE_DROLETTE",
+      "take": [
+        "FAMS @F_LAA_B135_EUGENE_OLIVE@",
+        "SOUR @S_LAA_B135_OLIVE_FAMILY_DIR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_GRACE_CONNOLLY",
+      "take": [
+        "FAMS @F_LAA_B135_EDWARD_GRACE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B135_ANN_LANDERS",
+      "take": [
+        "FAMS @F_LAA_B135_DONALD_ANN@"
       ],
       "drop": []
     }
@@ -49494,11 +49678,64 @@
     },
     {
       "id": "F_LAA_B133_HENRY_SCHNEIDER",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B135_HENRY_GRACE@",
+        "SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "CHIL @I_LAA_B135_HENRY_NELLIE@",
+        "CHIL @I_LAA_B135_HENRY_WILLIAM@",
+        "CHIL @I_LAA_B135_HENRY_VERA@",
+        "CHIL @I_LAA_B135_HENRY_EUGENE@",
+        "CHIL @I_LAA_B135_HENRY_ARTHUR@",
+        "CHIL @I_LAA_B135_HENRY_GERTRUDE@",
+        "CHIL @I_LAA_B135_HENRY_EDWARD@",
+        "SOUR @S_LAA_B135_EDWARD_GRAVE@",
+        "CHIL @I_LAA_B135_HENRY_HAROLD@",
+        "SOUR @S_LAA_B135_HAROLD_SSDI@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B133_OCTAVIA_FRED",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1870",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "MARC",
+        "MARR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1472",
+      "take": [
+        "SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "CHIL @I_LAA_B135_ANDRE_HARAUCOURT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B135_ANDRE_MARGUERITE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B135_EUGENE_OLIVE",
+      "take": [
+        "WIFE @I_LAA_B135_OLIVE_DROLETTE@",
+        "SOUR @S_LAA_B135_OLIVE_SSDI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B135_EDWARD_GRACE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B135_DONALD_ANN",
       "take": [],
       "drop": []
     }

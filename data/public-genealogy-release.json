@@ -101845,7 +101845,9 @@
         "1 SOUR @S_LAA_B133_HENRY_ANCESTRY@",
         "1 FAMC @F_LAA_B133_ALFRED_ADELINE@",
         "1 FAMS @F_LAA_B133_HENRY_SCHNEIDER@",
-        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
       ]
     },
     {
@@ -101857,7 +101859,11 @@
         "1 NAME Anastasia /Schneider/",
         "1 SEX F",
         "1 SOUR @S_LAA_B133_HENRY_SCHNEIDER@",
-        "1 FAMS @F_LAA_B133_HENRY_SCHNEIDER@"
+        "1 FAMS @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 BIRT\n2 DATE ABT 1868\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1924_DIR@"
       ]
     },
     {
@@ -101962,7 +101968,9 @@
         "1 BIRT\n2 DATE ABT 1857\n2 PLAC Canada",
         "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
         "1 FAMC @F_LAA_B133_ALFRED_ADELINE@",
-        "1 FAMS @F_LAA_B133_OCTAVIA_FRED@"
+        "1 FAMS @F_LAA_B133_OCTAVIA_FRED@",
+        "1 DEAT\n2 DATE 29 JUL 1944\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B135_OCTAVIE_VT_DEATH@"
       ]
     },
     {
@@ -101990,6 +101998,281 @@
         "1 BIRT\n2 DATE ABT 1879\n2 PLAC Vermont, USA",
         "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
         "1 FAMC @F_LAA_B133_OCTAVIA_FRED@"
+      ]
+    },
+    {
+      "id": "I350156878539",
+      "kind": "INDI",
+      "before": "a2ef6a0d62ff68ff9028e264b4bedf2c1283e99c629dfb716ae7a025973cd16a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@"
+      ]
+    },
+    {
+      "id": "I350156878597",
+      "kind": "INDI",
+      "before": "cffd36afd42b838213785cb83abebc32c89bf44a7aa02b78d49b086d7164c30f",
+      "drop": [
+        "1 NAME Beatrix /de d'Haraucourt/"
+      ],
+      "add": [
+        "1 NAME Béatrix /d'Haraucourt/\n2 GIVN Béatrix\n2 SURN d'Haraucourt",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@"
+      ]
+    },
+    {
+      "id": "I350156879426",
+      "kind": "INDI",
+      "before": "fa576036dbb2dca38387aa85429a8afc2c663aa38f5d6b70d4c2a831a12d99ca",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@"
+      ]
+    },
+    {
+      "id": "I350156884145",
+      "kind": "INDI",
+      "before": "fbb5aa364d5a111e1f64b7d69f57daa889ab2c6f1c6ba0109eb132965f21931b",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "1 DEAT\n2 DATE AFT 18 AUG 1461",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@"
+      ]
+    },
+    {
+      "id": "I350156886172",
+      "kind": "INDI",
+      "before": "d2110a04c9763317b01803ff1580397987cdf551a89911c40f851e4723f66b45",
+      "drop": [
+        "1 NAME Catherine /de Chaffour/"
+      ],
+      "add": [
+        "1 NAME Catherine /de Chauffour/\n2 GIVN Catherine\n2 SURN de Chaffour",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_ANDRE_HARAUCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /de Haraucourt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "1 FAMC @F1472@",
+        "1 FAMS @F_LAA_B135_ANDRE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_MARGUERITE_FENETRANGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /de Fénétrange/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "1 FAMS @F_LAA_B135_ANDRE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_GRACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grace M /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1889\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_NELLIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nellie /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_WILLIAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William Henry /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1892\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_VERA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Veronica Vera /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1894\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_EUGENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugene V /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1895\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1924_DIR@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "1 SOUR @S_LAA_B135_EUGENE_PATENT_2577255@",
+        "1 SOUR @S_LAA_B135_EUGENE_PATENT_2661795@",
+        "1 SOUR @S_LAA_B135_EUGENE_1952_DIR@",
+        "1 SOUR @S_LAA_B135_DONALD_FUNERAL@",
+        "1 FAMS @F_LAA_B135_EUGENE_OLIVE@",
+        "1 SOUR @S_LAA_B135_OLIVE_FAMILY_DIR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_ARTHUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur J /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1897\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1924_DIR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_GERTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrude /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1899\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1919_DIR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_EDWARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward James /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1901\n2 PLAC Massachusetts, USA",
+        "1 DEAT\n2 DATE 1974",
+        "1 SOUR @S_LAA_B135_EDWARD_GRAVE@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1924_DIR@",
+        "1 FAMS @F_LAA_B135_EDWARD_GRACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_HENRY_HAROLD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wilbur Harold /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 FEB 1905\n2 PLAC Massachusetts, USA",
+        "1 DEAT\n2 DATE AUG 1968\n2 PLAC Cape May, New Jersey, USA",
+        "1 SOUR @S_LAA_B135_HAROLD_SSDI@",
+        "1 FAMC @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B135_LAVALLEE_1920_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_DONALD_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Donald V /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 DEC 1934\n2 PLAC Holyoke, Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_DONALD_FUNERAL@",
+        "1 FAMC @F_LAA_B135_EUGENE_OLIVE@",
+        "1 DEAT\n2 DATE 11 JAN 2019\n2 PLAC Danbury, Connecticut, USA",
+        "1 FAMS @F_LAA_B135_DONALD_ANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_OLIVE_DROLETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olive E. /Drolette/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 MAR 1902",
+        "1 DEAT\n2 DATE 9 NOV 1993",
+        "1 SOUR @S_LAA_B135_OLIVE_SSDI@",
+        "1 FAMS @F_LAA_B135_EUGENE_OLIVE@",
+        "1 SOUR @S_LAA_B135_OLIVE_FAMILY_DIR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_GRACE_CONNOLLY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grace Agnes /Connolly/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 JUL 1899",
+        "1 DEAT\n2 DATE OCT 1981\n2 PLAC Massachusetts, USA",
+        "1 SOUR @S_LAA_B135_GRACE_CONNOLLY@",
+        "1 FAMS @F_LAA_B135_EDWARD_GRACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B135_ANN_LANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ann P. /Landers/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 2015",
+        "1 SOUR @S_LAA_B135_DONALD_FUNERAL@",
+        "1 FAMS @F_LAA_B135_DONALD_ANN@"
       ]
     },
     {
@@ -139926,7 +140209,19 @@
         "1 HUSB @I_LAA_B133_HENRY_LAV@",
         "1 WIFE @I_LAA_B133_ANASTASIA_SCHNEIDER@",
         "1 MARR\n2 DATE 8 JUL 1884\n2 PLAC Saint-Joseph, Burlington, Vermont, USA",
-        "1 SOUR @S_LAA_B133_HENRY_SCHNEIDER@"
+        "1 SOUR @S_LAA_B133_HENRY_SCHNEIDER@",
+        "1 CHIL @I_LAA_B135_HENRY_GRACE@",
+        "1 SOUR @S_LAA_B135_HENRY_CENSUS_COMPILATION@",
+        "1 CHIL @I_LAA_B135_HENRY_NELLIE@",
+        "1 CHIL @I_LAA_B135_HENRY_WILLIAM@",
+        "1 CHIL @I_LAA_B135_HENRY_VERA@",
+        "1 CHIL @I_LAA_B135_HENRY_EUGENE@",
+        "1 CHIL @I_LAA_B135_HENRY_ARTHUR@",
+        "1 CHIL @I_LAA_B135_HENRY_GERTRUDE@",
+        "1 CHIL @I_LAA_B135_HENRY_EDWARD@",
+        "1 SOUR @S_LAA_B135_EDWARD_GRAVE@",
+        "1 CHIL @I_LAA_B135_HENRY_HAROLD@",
+        "1 SOUR @S_LAA_B135_HAROLD_SSDI@"
       ]
     },
     {
@@ -139939,6 +140234,74 @@
         "1 WIFE @I_LAA_B133_LAV_US_OCTAVIA@",
         "1 CHIL @I_LAA_B133_FLORA_VILLEMAIRE@",
         "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+      ]
+    },
+    {
+      "id": "F1870",
+      "kind": "FAM",
+      "before": "3f6495af171e91ecbf976a479a1d89363388e6a3612fe0fc0b3ce50ec5d056da",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "1 MARR\n2 DATE ABT 31 OCT 1446"
+      ]
+    },
+    {
+      "id": "F1472",
+      "kind": "FAM",
+      "before": "acc3cf711bceecc60e5cd3836d9281ee2ec1de7f07cf19c0a6ea926a9413fc8e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "1 CHIL @I_LAA_B135_ANDRE_HARAUCOURT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B135_ANDRE_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B135_ANDRE_HARAUCOURT@",
+        "1 WIFE @I_LAA_B135_MARGUERITE_FENETRANGE@",
+        "1 MARR\n2 DATE BEF 18 AUG 1461",
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@"
+      ]
+    },
+    {
+      "id": "F_LAA_B135_EUGENE_OLIVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B135_HENRY_EUGENE@",
+        "1 CHIL @I_LAA_B135_DONALD_LAV@",
+        "1 SOUR @S_LAA_B135_DONALD_FUNERAL@",
+        "1 WIFE @I_LAA_B135_OLIVE_DROLETTE@",
+        "1 SOUR @S_LAA_B135_OLIVE_SSDI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B135_EDWARD_GRACE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B135_HENRY_EDWARD@",
+        "1 WIFE @I_LAA_B135_GRACE_CONNOLLY@",
+        "1 MARR\n2 DATE BEF 1933",
+        "1 SOUR @S_LAA_B135_GRACE_CONNOLLY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B135_DONALD_ANN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B135_DONALD_LAV@",
+        "1 WIFE @I_LAA_B135_ANN_LANDERS@",
+        "1 SOUR @S_LAA_B135_DONALD_FUNERAL@"
       ]
     },
     {
@@ -179631,6 +179994,26 @@
       ]
     },
     {
+      "id": "S_LAA_B135_LAVALLEE_1920_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1920 U.S. census T625 roll699 ED25 sheet1A stamped268, Chicopee/Willimansett, Massachusetts, 20 Jan 1920, 985 Chicopee, dwelling5 family5 lines14–19: Anasthasia Lavalli widow 52 Vermont (parents Canada French); children William H 27 printer newspaper, Arthur J 22 machinist, Gertrude 20 government stenographer, Edward J 18 tool maker, Harold 14; children born Massachusetts, father Canada French. Evelyn Jones boarder, not child. Original visually inspected.",
+        "1 WWW https://archive.org/details/14thcensusofpopu699unit/page/n539/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_LAVALLEE_1919_DIR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chicopee city directory 1919 printed p1688 PDF page104: Anastasia widow of Henry, 985 Chicopee Willimansett; Arthur J machinist, Gertrude clerk Fisk Rubber Co, Eugene and William H noted USA (William explicitly “in USA”; service context, combat unverified). Original directory inspected.",
+        "1 WWW https://www.chicopeepubliclibrary.org/archives/files/original/ead0297938d0d8a786d27281f3fabd45.pdf#page=104"
+      ]
+    },
+    {
       "id": "S_LAA_B133_HENRY_SCHNEIDER",
       "kind": "SOUR",
       "before": null,
@@ -179641,6 +180024,26 @@
       ]
     },
     {
+      "id": "S_LAA_B135_LAVALLEE_1924_DIR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Chicopee directory 1924 p91: Anastasia widow of Henry household at 118 Adams Ave Willimansett, Arthur J machinist, Edward J clerk and Eugene V draftsman.",
+        "1 WWW https://www.chicopeepubliclibrary.org/archives/files/original/6e204496de42049b60ba38e78b803cef.pdf#page=91"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_OCTAVIE_VT_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vermont State Archives and Records Administration vital records index, Octavie Villemaire female 1944, record ID1441944202276: died 29 July 1944, father surname Lavallee; town entered Chittenden (Town of), filing/locality not independently verified. Index inspected; original certificate not inspected.",
+        "1 WWW https://secure.vermont.gov/VSARA/vitalrecords/search-tool.php"
+      ]
+    },
+    {
       "id": "S_LAA_B133_VILLEMAIRE_SINKERS",
       "kind": "SOUR",
       "before": null,
@@ -179648,6 +180051,126 @@
       "add": [
         "1 TITL La Grande Evening Observer, 15 June 1939 p2, contemporary syndicated newspaper story: Alfred F. Villemaire of Winooski, Vermont, operated fishing sinker manufacturing business for about 35 years in a shed behind his house. Original newspaper OCR; Winooski Fred in 1880 census is a promising match, not uniquely confirmed by the article alone.",
         "1 WWW https://oregonnews.uoregon.edu/lccn/2006260039/1939-06-15/ed-1/seq-2/ocr/"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_HARAUCOURT_1446",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Foundation for Medieval Genealogy MedLands Lorraine ref. 1021, Dom Villevieille (Passier) tome III p285: marriage contract 31 Oct 1446, names Edouard d’Aspremont son of Gobert and Béatrix d’Haraucourt daughter of Gérard. Actual ceremony date not independently established. Later inherited death date for Edouard conflicts with secondary reconstruction and remains unverified.",
+        "1 WWW https://fmg.ac/Projects/MedLands/LORRAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_HARAUCOURT_1461",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL CNRS IRHT Sigilla, original sealed charter AD57 7 F 17/1118, 18 Aug 1461: Gérard de Haraucourt, knight, seigneur of Louppy and Chauvirey, hereditary seneschal of Bar and Lorraine, and wife Catherine de Chauffour grant Louppy revenues to their son André and wife Marguerite de Fénétrange. The charter confirms Gérard survived the inherited 1449 death; does not establish Catherine as mother of Béatrix.",
+        "1 WWW https://sigilla.irht.cnrs.fr/A.php/94626"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_HENRY_CENSUS_COMPILATION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL McMahon–Trahan tree, Henry Lavallée and Anastasia, explicitly cites 1900 T623 reel650 ED519 p4A and 1920 ED25 p1A. 1920 original inspected separately; 1900 original inaccessible. Names Grace M, Nellie, William Henry, Veronica Vera, Eugene, Arthur, Gertrude, Edward, Wilbur Harold; precise birth and death dates are compilation claims unless independently supported.",
+        "1 WWW https://www.genealogieonline.nl/mcmahon-trahan-family-tree/I436.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_EUGENE_PATENT_2577255",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL US patent 2577255A, inventor Eugene V Lavallee, South Hadley MA, assigned Gilbert & Barker; filed 1949. 1952 Springfield-West Springfield-Chicopee directory independently names Eugene V with Olive E, commercial artist at Gilbert & Barker Manufacturing in South Hadley Falls.",
+        "1 WWW https://patents.google.com/patent/US2577255A/en"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_EUGENE_PATENT_2661795",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL US patent 2661795A, inventor Eugene V Lavallee of South Hadley, assigned Gilbert & Barker; filed 1952. Matching industrial employer and locality corroborate identity.",
+        "1 WWW https://patents.google.com/patent/US2661795A/en"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_EUGENE_1952_DIR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1952 Springfield-West Springfield-Chicopee and Longmeadow directory p308, Eugene V (Olive E) commercial artist Gilbert & Barker Manufacturing, South Hadley Falls.",
+        "1 WWW https://ldsgenealogy.com/MA/books/Springfield-West-Springfield-Chicopee-and-Longmeadow-directory-1952-part-308.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_DONALD_FUNERAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Curran-Jones funeral home obituary Donald V Lavallee, born Holyoke 7 Dec 1934, died 11 Jan 2019; parents Eugene V and Olive E; career PepsiCo International director reporting/analysis 25 years; honorably discharged U.S. Army, Korean War veteran; military honors at Notre Dame cemetery. Original funeral notice.",
+        "1 WWW https://www.curranjones.com/obituaries/donald-lavallee"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_OLIVE_FAMILY_DIR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chicopee 1931 directory printed p116 PDF page114 Eugene V and Olive E, draftsman, 118 Adams Ave with mother; 1933 directory also records spouses Eugene/Olive and Edward/Grace.",
+        "1 WWW https://www.chicopeepubliclibrary.org/archives/files/original/edef59527eef099e713aa7f805ad5a2e.pdf#page=114"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_EDWARD_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edward James Lavallee grave transcription, St Patrick Cemetery: 1901–1974, independent death corroboration; 1920 original census names Edward J in widowed Anastasia household.",
+        "1 WWW https://peoplelegacy.com/edward_james_lavallee-3m6A1f1"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_HAROLD_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived listing Harold Lavallee born 25 Feb 1905, died Aug 1968 Cape May NJ, matches family compilation and 1920 original census age 14. Exact death day not supplied, do not assume first of month.",
+        "1 WWW https://www.locateancestors.com/lavallee-born-in-1905/"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_OLIVE_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI-derived index Olive E Lavallee born 20 March 1902 died 9 Nov 1993, last residence South Hadley; Notre Dame Cemetery burial transcription 1902–1993 and 1931/1952 Chicopee directories identify Eugene spouse Olive E (née Drolette reported in directory).",
+        "1 WWW https://www.locateancestors.com/lavallee-born-in-1902/"
+      ]
+    },
+    {
+      "id": "S_LAA_B135_GRACE_CONNOLLY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SSDI transcription Grace Lavallee born 25 July 1899, died Oct 1981 Ware MA. Family daughter-contributed Edward James profile identifies Grace Agnes Connolly, and original 1933 Chicopee directory p102 identifies wife Grace A.",
+        "1 WWW https://www.ancientfaces.com/person/grace-lavallee-birth-1899-death-1981/4697698"
       ]
     },
     {

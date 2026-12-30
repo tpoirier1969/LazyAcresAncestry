@@ -3552,11 +3552,17 @@
     },
     {
       "id": "I352496894411",
-      "drop": [],
+      "drop": [
+        "NAME"
+      ],
       "take": [
         "SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
         "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
-        "SOUR @S_LAA_NJ_MARRIAGE_PORTELLA_OZALAS_1961_INDEX@"
+        "SOUR @S_LAA_NJ_MARRIAGE_PORTELLA_OZALAS_1961_INDEX@",
+        "NAME Constance Gail (Connie) /Ozalas Portella/",
+        "NAME Constance Gail /Ozalas/",
+        "SOUR @S_LAA_B143_CONSTANCE_YEARBOOK@",
+        "SOUR @S_LAA_B143_CONSTANCE_DIRECTORY@"
       ]
     },
     {
@@ -9975,7 +9981,9 @@
         "SOUR @S_LAA_RICHARD_BLANC_B1@",
         "SOUR @S_LAA_RICHARD_BLANC_BW@",
         "DEAT",
-        "SOUR @S_LAA_RICHARD_BLANC_B2@"
+        "SOUR @S_LAA_RICHARD_BLANC_B2@",
+        "SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@",
+        "SOUR @S_LAA_B143_HUGUETTE_ARCHIVE_1717@"
       ]
     },
     {
@@ -12397,8 +12405,11 @@
       "take": [
         "SOUR @S_LAA_BLANCHARD_ORIGIN_CORRECTION_WHITE@",
         "SOUR @S_LAA_BLANCHARD_ORIGIN_GFAN_84239@",
-        "SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@"
-      ]
+        "SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@",
+        "SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@",
+        "NOTE Older Hugette Poirier and Guillaume Blanchard pairing is a disputed historical family-tree attribution; White explains confusion with the later Huguette Gougeon. Existing portrait and separate identity retained; do not equate the two."
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_CLARENCE_HENRY_HOLDWICK_1908",
@@ -20049,7 +20060,15 @@
       "id": "I_LAA_H1345_P_PP"
     },
     {
-      "id": "I_LAA_H1345_P_AP"
+      "id": "I_LAA_H1345_P_AP",
+      "take": [
+        "FAMS @F_LAA_B143_ALEXIS_MARIE@",
+        "SOUR @S_LAA_B143_NOS_786452@",
+        "OCCU First mayor of Bonaventure, 1861–1875",
+        "FAMS @F_LAA_B143_ALEXIS_MARTHE@",
+        "SOUR @S_LAA_B143_MUSEE_MARTHE@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1345_P_AN"
@@ -20217,7 +20236,12 @@
       "id": "I_LAA_H1445_CHICHE_5"
     },
     {
-      "id": "I_LAA_H1445_CHICHE_6"
+      "id": "I_LAA_H1445_CHICHE_6",
+      "take": [
+        "SOUR @S_LAA_B143_NOS_806404@",
+        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1445_CHICHE_7"
@@ -39768,7 +39792,10 @@
         "SOUR @S_LAA_B142_AZELLUS_ASSEMBLY@",
         "OCCU Member of Québec Legislative Assembly, Berthier, 1948–1962",
         "SOUR @S_LAA_B142_AZELLUS_ELECTION_1960@",
-        "SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@"
+        "SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@",
+        "SOUR @S_LAA_B143_AZELLUS_OFFICIAL_BIO@",
+        "OCCU Agricultural breeder and exhibition judge; mayor 1933–1937 and county préfet 1935",
+        "NOTE Official National Assembly biography gives 29 Jan 1894 birth; cited parish repertory 30 Jan 1894. Original baptism not inspected; date discrepancy open."
       ],
       "drop": []
     },
@@ -39928,6 +39955,256 @@
         "BIRT",
         "DEAT"
       ]
+    },
+    {
+      "id": "I40538615510",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B143_HUGUETTE_ARCHIVE_1717@",
+        "SOUR @S_LAA_B143_HUGUETTE_LAC_1717@",
+        "SOUR @S_LAA_B143_HUGUETTE_TRANSCRIPT@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615075",
+      "take": [
+        "SOUR @S_LAA_B143_GUERIN_1767@",
+        "NOTE Name Jérôme Guérin in this older female inherited profile may reflect conflation with historical male Jérôme; no evidence verifies this woman’s actual name or relationship. Preserve photo/relations as disputed until identified."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_NINON_LAVALLEE",
+      "take": [
+        "FAMC @F_LAA_B142_AZELLUS@",
+        "SOUR @S_LAA_B143_NINON_THESIS@",
+        "OCCU Ranch exhibition organizer and vice-president"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615092",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@",
+        "SOUR @S_LAA_B143_JEANNE_BLANCHARD_MOUNTROYAL@",
+        "FAMS @F_LAA_B143_JEANNE_LEPRINCE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_JEAN_LEPRINCE",
+      "take": [
+        "FAMS @F_LAA_B143_JEANNE_LEPRINCE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_ELIZABETH_CHARLOTTE_ARSENAULT",
+      "take": [
+        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_AUGUSTIN_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_AUGUSTIN@",
+        "OCCU Fisherman"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_COUTURE",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B143_AUGUSTIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_PIERRE_PASTEUR_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_ANGELIQUE_BABIN",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_FRANCOIS_XAVIER_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_XAVIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_MARTHE_BERNARD",
+      "take": [
+        "FAMS @F_LAA_B143_XAVIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_POIRIER",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_ELISABETH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_HILARION_BOURDAGES",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B143_ELISABETH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_PHILIPPE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_PHILIPPE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARGUERITE_MONIA_MORRIS",
+      "take": [
+        "FAMS @F_LAA_B143_PHILIPPE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_CLAIRE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "FAMS @F_LAA_B143_ALEXIS_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_MARTHE_ARSENAULT",
+      "take": [
+        "FAMS @F_LAA_B143_ALEXIS_MARTHE@",
+        "SOUR @S_LAA_B143_MUSEE_MARTHE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_JOSEPH_POIRIER1844",
+      "take": [
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "FAMS @F_LAA_B143_JOSEPH_PIERRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_BABIN",
+      "take": [
+        "FAMS @F_LAA_B143_JOSEPH_PIERRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_CHARLOTTE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "FAMS @F_LAA_B143_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_SYLVESTRE_BUJOLD",
+      "take": [
+        "FAMS @F_LAA_B143_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_PHILIPPE_POIRIER1847",
+      "take": [
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "FAMS @F_LAA_B143_PHILIPPE1847@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_COUTURE",
+      "take": [
+        "FAMS @F_LAA_B143_PHILIPPE1847@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_MARIE_ROSE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "FAMS @F_LAA_B143_MARIE_ROSE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_FRANCOIS_HENRY",
+      "take": [
+        "FAMS @F_LAA_B143_MARIE_ROSE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_AUGUSTIN_POIRIER1855",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "FAMS @F_LAA_B143_AUGUSTIN1855@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_CAROLINE_BERNARD",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B143_AUGUSTIN1855@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_JOSEPH_PAMPHILE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "FAMS @F_LAA_B143_PAMPHILE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B143_CEDULIE_ARSENAULT",
+      "take": [
+        "FAMS @F_LAA_B143_PAMPHILE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -43755,7 +44032,8 @@
         "CHIL",
         "SOUR @S_LAA_BLANCHARD_ORIGIN_CORRECTION_WHITE@",
         "SOUR @S_LAA_BLANCHARD_ORIGIN_GFAN_84239@",
-        "SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@"
+        "SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@",
+        "SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@"
       ],
       "drop": [
         "CHIL"
@@ -54206,7 +54484,10 @@
     },
     {
       "id": "F_LAA_B142_AZELLUS",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B143_NINON_LAVALLEE@",
+        "SOUR @S_LAA_B143_NOS_1340223@"
+      ],
       "drop": []
     },
     {
@@ -54253,8 +54534,114 @@
       "take": [
         "SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
         "SOUR @S_LAA_B142_POIRIER_GFAN@",
-        "NOTE Traditional inherited parentage and marriage dates remain unverified; White and GFAN report parents of immigrant Jean Poirier unknown. Keep as explicitly uncertain, not documented descent."
+        "NOTE Traditional inherited parentage and marriage dates remain unverified; White and GFAN report parents of immigrant Jean Poirier unknown. Keep as explicitly uncertain, not documented descent.",
+        "SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@",
+        "NOTE Inherited purported marriage dates 1580 France, 1647 Port Royal (wrong New Brunswick locality), 1648 France conflict with generations. None verified for this alleged couple; 1647–48 estimates refer to the pioneer generation. No proven marriage date retained as fact."
       ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_JEANNE_LEPRINCE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_JB_POIRIER_ARSENAULT",
+      "take": [
+        "CHIL @I_LAA_B143_AUGUSTIN_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_1461253@",
+        "CHIL @I_LAA_B143_PIERRE_PASTEUR_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_1648411@",
+        "CHIL @I_LAA_B143_FRANCOIS_XAVIER_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_901172@",
+        "CHIL @I_LAA_B143_ELISABETH_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_1023081@",
+        "CHIL @I_LAA_B143_PHILIPPE_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_2159191@",
+        "CHIL @I_LAA_B143_MARIE_CLAIRE_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_786459@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_AUGUSTIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_PIERRE_PASTEUR",
+      "take": [
+        "CHIL @I_LAA_B143_JOSEPH_POIRIER1844@",
+        "SOUR @S_LAA_B143_NOS_901958@",
+        "CHIL @I_LAA_B143_MARIE_CHARLOTTE_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_2350467@",
+        "CHIL @I_LAA_B143_PHILIPPE_POIRIER1847@",
+        "SOUR @S_LAA_B143_NOS_2343125@",
+        "CHIL @I_LAA_B143_MARIE_ROSE_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_2344795@",
+        "CHIL @I_LAA_B143_AUGUSTIN_POIRIER1855@",
+        "SOUR @S_LAA_B143_NOS_2327413@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_XAVIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_ELISABETH",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_PHILIPPE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_ALEXIS_MARIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_ALEXIS_MARTHE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_JOSEPH_PIERRE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_CHARLOTTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_PHILIPPE1847",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_MARIE_ROSE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_AUGUSTIN1855",
+      "take": [
+        "CHIL @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
+        "SOUR @S_LAA_B143_NOS_482222@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B143_PAMPHILE",
+      "take": [],
       "drop": []
     }
   ],

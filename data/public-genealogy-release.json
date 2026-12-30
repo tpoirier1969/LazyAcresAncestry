@@ -5238,11 +5238,18 @@
       "id": "I352496894411",
       "kind": "INDI",
       "before": "f412af4a13a4c290ab4f748c33668751d6849aa2262b1352eaeab9086ced20fa",
-      "drop": [],
+      "drop": [
+        "1 NAME Constance 'Connie' /Ozalas Portella/",
+        "1 NAME Constance 'Connie' /Ozalas/"
+      ],
       "add": [
         "1 SOUR @S_LAA_OZALAS_JOHN_NARA_1950@",
         "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
-        "1 SOUR @S_LAA_NJ_MARRIAGE_PORTELLA_OZALAS_1961_INDEX@"
+        "1 SOUR @S_LAA_NJ_MARRIAGE_PORTELLA_OZALAS_1961_INDEX@",
+        "1 NAME Constance Gail (Connie) /Ozalas Portella/",
+        "1 NAME Constance Gail /Ozalas/",
+        "1 SOUR @S_LAA_B143_CONSTANCE_YEARBOOK@",
+        "1 SOUR @S_LAA_B143_CONSTANCE_DIRECTORY@"
       ]
     },
     {
@@ -12945,8 +12952,10 @@
         "1 BIRT\n2 DATE ABT 1650\n2 SOUR @S_LAA_RICHARD_BLANC_B1@",
         "1 SOUR @S_LAA_RICHARD_BLANC_B1@",
         "1 SOUR @S_LAA_RICHARD_BLANC_BW@",
-        "1 DEAT\n2 DATE BET 16 JAN 1714 AND 18 OCT 1717\n2 SOUR @S_LAA_RICHARD_BLANC_BW@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_B2@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_B2@",
+        "1 DEAT\n2 DATE BET 30 JAN 1715 AND 17 OCT 1717",
+        "1 SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@",
+        "1 SOUR @S_LAA_B143_HUGUETTE_ARCHIVE_1717@"
       ]
     },
     {
@@ -18907,7 +18916,8 @@
       "add": [
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_CORRECTION_WHITE@",
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_GFAN_84239@",
-        "1 SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@"
+        "1 SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@",
+        "1 SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@"
       ]
     },
     {
@@ -43160,7 +43170,11 @@
         "1 BIRT\n2 DATE 30 AUG 1815",
         "1 DEAT\n2 DATE 1 NOV 1908",
         "1 SOUR @S_LAA_H1345_PIERRE_BABIN@",
-        "1 FAMC @F_LAA_H1345_PIERRE@"
+        "1 FAMC @F_LAA_H1345_PIERRE@",
+        "1 FAMS @F_LAA_B143_ALEXIS_MARIE@",
+        "1 SOUR @S_LAA_B143_NOS_786452@",
+        "1 FAMS @F_LAA_B143_ALEXIS_MARTHE@",
+        "1 SOUR @S_LAA_B143_MUSEE_MARTHE@"
       ]
     },
     {
@@ -43784,7 +43798,9 @@
         "1 BIRT\n2 DATE 1789",
         "1 DEAT\n2 DATE 12 FEB 1825",
         "1 SOUR @S_LAA_H1445_CHICHE@",
-        "1 FAMC @F_LAA_H1445_CHICHE@"
+        "1 FAMC @F_LAA_H1445_CHICHE@",
+        "1 SOUR @S_LAA_B143_NOS_806404@",
+        "1 FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
       ]
     },
     {
@@ -107510,7 +107526,8 @@
         "1 FAMS @F_LAA_B142_AZELLUS@",
         "1 SOUR @S_LAA_B142_AZELLUS_ASSEMBLY@",
         "1 SOUR @S_LAA_B142_AZELLUS_ELECTION_1960@",
-        "1 SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@"
+        "1 SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@",
+        "1 SOUR @S_LAA_B143_AZELLUS_OFFICIAL_BIO@"
       ]
     },
     {
@@ -107779,6 +107796,436 @@
         "1 SOUR @S_LAA_B142_POIRIER_1671_ORIGINAL@",
         "1 SOUR @S_LAA_B142_POIRIER_TFCG@",
         "1 SOUR @S_LAA_B142_POIRIER_GFAN@"
+      ]
+    },
+    {
+      "id": "I40538615510",
+      "kind": "INDI",
+      "before": "d0c750d85dfb968a9ec5e750d74020b54a5059ef2927817b7288ddefc98c24c5",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1657\n2 PLAC Port Royal, Acadia",
+        "1 DEAT\n2 DATE 17 OCT 1717\n2 PLAC Port Royal, Acadia",
+        "1 BURI\n2 DATE 18 OCT 1717\n2 PLAC Saint-Jean-Baptiste, Port Royal, Acadia",
+        "1 SOUR @S_LAA_B143_HUGUETTE_ARCHIVE_1717@",
+        "1 SOUR @S_LAA_B143_HUGUETTE_LAC_1717@",
+        "1 SOUR @S_LAA_B143_HUGUETTE_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "I40538615075",
+      "kind": "INDI",
+      "before": "71d93e025419a114564466147b924282296ffade81b0c879a54f91529d6f7e38",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B143_GUERIN_1767@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_NINON_LAVALLEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ninon /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAR 1923",
+        "1 DEAT\n2 DATE 24 MAR 2015\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B143_NOS_1340223@",
+        "1 FAMC @F_LAA_B142_AZELLUS@",
+        "1 SOUR @S_LAA_B143_NINON_THESIS@"
+      ]
+    },
+    {
+      "id": "I40538615092",
+      "kind": "INDI",
+      "before": "ad160b5fa5b56436bd819d53701a12e963b18e869ea3bcdcc0992167c5b08701",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 3 JUL 1752 AND 15 FEB 1762",
+        "1 SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@",
+        "1 SOUR @S_LAA_B143_JEANNE_BLANCHARD_MOUNTROYAL@",
+        "1 FAMS @F_LAA_B143_JEANNE_LEPRINCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_JEAN_LEPRINCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /LePrince/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 15 FEB 1762",
+        "1 SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@",
+        "1 FAMS @F_LAA_B143_JEANNE_LEPRINCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_ELIZABETH_CHARLOTTE_ARSENAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth-Charlotte /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1787",
+        "1 DEAT\n2 DATE 18 FEB 1845\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_806403@",
+        "1 FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_AUGUSTIN_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 OCT 1812\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1461253@",
+        "1 BAPM\n2 DATE 4 NOV 1812\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_AUGUSTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_COUTURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /Couture/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JAN 1826\n2 PLAC Percé, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1461252@",
+        "1 BAPM\n2 DATE 27 JAN 1826\n2 PLAC Percé, Québec, Canada",
+        "1 FAMS @F_LAA_B143_AUGUSTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_PIERRE_PASTEUR_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Pasteur /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 MAY 1815\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1648411@",
+        "1 BAPM\n2 DATE 27 JUN 1815\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_ANGELIQUE_BABIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 NOV 1823\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1648412@",
+        "1 BAPM\n2 DATE 1 DEC 1823\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_FRANCOIS_XAVIER_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François-Xavier /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 OCT 1816\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 27 MAR 1857\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_901172@",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_XAVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_MARTHE_BERNARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Marthe /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 NOV 1816",
+        "1 DEAT\n2 DATE 28 NOV 1888",
+        "1 SOUR @S_LAA_B143_NOS_901173@",
+        "1 FAMS @F_LAA_B143_XAVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 15 AUG 1818\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 13 MAY 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1023081@",
+        "1 BURI\n2 DATE 15 MAY 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_HILARION_BOURDAGES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilarion /Bourdages/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 APR 1819\n2 PLAC Carleton, Québec",
+        "1 DEAT\n2 DATE 14 JUN 1878\n2 PLAC New Carlisle prison, Québec",
+        "1 SOUR @S_LAA_B143_NOS_1023080@",
+        "1 BAPM\n2 DATE 16 MAY 1819\n2 PLAC Carleton, Québec",
+        "1 BURI\n2 DATE 16 JUN 1878\n2 PLAC New Carlisle prison, Québec",
+        "1 FAMS @F_LAA_B143_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_PHILIPPE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Poirier/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 10 APR 1911\n2 PLAC Alpena, Michigan, United States",
+        "1 SOUR @S_LAA_B143_NOS_2159191@",
+        "1 BAPM\n2 DATE 30 APR 1822\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_PHILIPPE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARGUERITE_MONIA_MORRIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Monia /Morris/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1828\n2 PLAC Percé, Québec, Canada",
+        "1 DEAT\n2 DATE 20 SEP 1913\n2 PLAC Alpena, Michigan, United States",
+        "1 SOUR @S_LAA_B143_NOS_2159192@",
+        "1 FAMS @F_LAA_B143_PHILIPPE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_CLAIRE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Claire /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 AUG 1824\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 21 OCT 1870\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_786459@",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 FAMS @F_LAA_B143_ALEXIS_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_MARTHE_ARSENAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Marthe /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 MAY 1843\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 7 NOV 1923\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_786477@",
+        "1 FAMS @F_LAA_B143_ALEXIS_MARTHE@",
+        "1 SOUR @S_LAA_B143_MUSEE_MARTHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_JOSEPH_POIRIER1844",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 OCT 1844\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 16 NOV 1886\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_901958@",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 FAMS @F_LAA_B143_JOSEPH_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_ELISABETH_BABIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JAN 1845",
+        "1 SOUR @S_LAA_B143_NOS_901957@",
+        "1 FAMS @F_LAA_B143_JOSEPH_PIERRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_CHARLOTTE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Charlotte /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 AUG 1846\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 19 JAN 1910",
+        "1 SOUR @S_LAA_B143_NOS_2350467@",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 FAMS @F_LAA_B143_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_SYLVESTRE_BUJOLD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylvestre /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1840",
+        "1 SOUR @S_LAA_B143_NOS_2071970@",
+        "1 FAMS @F_LAA_B143_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_PHILIPPE_POIRIER1847",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 NOV 1847",
+        "1 SOUR @S_LAA_B143_NOS_2343125@",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 FAMS @F_LAA_B143_PHILIPPE1847@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_COUTURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Couture/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 AUG 1847",
+        "1 SOUR @S_LAA_B143_NOS_2343126@",
+        "1 FAMS @F_LAA_B143_PHILIPPE1847@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_MARIE_ROSE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAY 1853",
+        "1 SOUR @S_LAA_B143_NOS_2344795@",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 FAMS @F_LAA_B143_MARIE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_FRANCOIS_HENRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Henry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 SEP 1853",
+        "1 SOUR @S_LAA_B143_NOS_2344796@",
+        "1 FAMS @F_LAA_B143_MARIE_ROSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_AUGUSTIN_POIRIER1855",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 APR 1855\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 1 FEB 1942",
+        "1 SOUR @S_LAA_B143_NOS_2327413@",
+        "1 BAPM\n2 DATE 5 APR 1855\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 FAMS @F_LAA_B143_AUGUSTIN1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_CAROLINE_BERNARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Caroline /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JUL 1860\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 22 SEP 1938",
+        "1 SOUR @S_LAA_B143_NOS_2327414@",
+        "1 BAPM\n2 DATE 8 JUL 1860\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B143_AUGUSTIN1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_JOSEPH_PAMPHILE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Pamphile /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAY 1892\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 23 SEP 1943",
+        "1 SOUR @S_LAA_B143_NOS_482222@",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "1 FAMS @F_LAA_B143_PAMPHILE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B143_CEDULIE_ARSENAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Cédulie-Angelina /Arsenault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 OCT 1896\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 31 JUL 1976",
+        "1 SOUR @S_LAA_B143_NOS_482221@",
+        "1 FAMS @F_LAA_B143_PAMPHILE@"
       ]
     },
     {
@@ -114040,7 +114487,8 @@
       "add": [
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_CORRECTION_WHITE@",
         "1 SOUR @S_LAA_BLANCHARD_ORIGIN_GFAN_84239@",
-        "1 SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@"
+        "1 SOUR @S_LAA_BLANCHARD_OLDER_COUPLE_ARC_REVIEW@",
+        "1 SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@"
       ]
     },
     {
@@ -148093,7 +148541,9 @@
         "1 HUSB @I_LAA_B142_AZELLUS_LAV@",
         "1 WIFE @I_LAA_B142_EVA_DENIS@",
         "1 MARR\n2 DATE 21 JAN 1918\n2 PLAC Saint-Norbert, Québec",
-        "1 SOUR @S_LAA_B142_NOS_1340232@"
+        "1 SOUR @S_LAA_B142_NOS_1340232@",
+        "1 CHIL @I_LAA_B143_NINON_LAVALLEE@",
+        "1 SOUR @S_LAA_B143_NOS_1340223@"
       ]
     },
     {
@@ -148178,10 +148628,217 @@
       "id": "F598",
       "kind": "FAM",
       "before": "857126ce8d37e50951683bff1ec93cd09b618180d6e77fb632f103d21929425f",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
         "1 SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
-        "1 SOUR @S_LAA_B142_POIRIER_GFAN@"
+        "1 SOUR @S_LAA_B142_POIRIER_GFAN@",
+        "1 SOUR @S_LAA_B143_WHITE_1984_HUGUETTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_JEANNE_LEPRINCE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_JEAN_LEPRINCE@",
+        "1 WIFE @I40538615092@",
+        "1 MARR\n2 DATE 30 JAN 1715",
+        "1 SOUR @S_LAA_B143_JEANNE_BLANCHARD_1752@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_JB_POIRIER_ARSENAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1445_CHICHE_6@",
+        "1 WIFE @I_LAA_B143_ELIZABETH_CHARLOTTE_ARSENAULT@",
+        "1 MARR\n2 DATE 8 JAN 1810\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_806404@",
+        "1 CHIL @I_LAA_B143_AUGUSTIN_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_1461253@",
+        "1 CHIL @I_LAA_B143_PIERRE_PASTEUR_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_1648411@",
+        "1 CHIL @I_LAA_B143_FRANCOIS_XAVIER_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_901172@",
+        "1 CHIL @I_LAA_B143_ELISABETH_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_1023081@",
+        "1 CHIL @I_LAA_B143_PHILIPPE_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_2159191@",
+        "1 CHIL @I_LAA_B143_MARIE_CLAIRE_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_786459@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_AUGUSTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_AUGUSTIN_POIRIER@",
+        "1 WIFE @I_LAA_B143_ELISABETH_COUTURE@",
+        "1 MARR\n2 DATE 31 JAN 1843\n2 PLAC Percé, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1461252@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_PIERRE_PASTEUR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_PIERRE_PASTEUR_POIRIER@",
+        "1 WIFE @I_LAA_B143_ANGELIQUE_BABIN@",
+        "1 MARR\n2 DATE 9 JAN 1844\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1648412@",
+        "1 CHIL @I_LAA_B143_JOSEPH_POIRIER1844@",
+        "1 SOUR @S_LAA_B143_NOS_901958@",
+        "1 CHIL @I_LAA_B143_MARIE_CHARLOTTE_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_2350467@",
+        "1 CHIL @I_LAA_B143_PHILIPPE_POIRIER1847@",
+        "1 SOUR @S_LAA_B143_NOS_2343125@",
+        "1 CHIL @I_LAA_B143_MARIE_ROSE_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_2344795@",
+        "1 CHIL @I_LAA_B143_AUGUSTIN_POIRIER1855@",
+        "1 SOUR @S_LAA_B143_NOS_2327413@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_XAVIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_FRANCOIS_XAVIER_POIRIER@",
+        "1 WIFE @I_LAA_B143_MARIE_MARTHE_BERNARD@",
+        "1 MARR\n2 DATE 9 JAN 1844\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_901173@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_ELISABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_HILARION_BOURDAGES@",
+        "1 WIFE @I_LAA_B143_ELISABETH_POIRIER@",
+        "1 MARR\n2 DATE 15 JAN 1845\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_1023080@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_PHILIPPE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_PHILIPPE_POIRIER@",
+        "1 WIFE @I_LAA_B143_MARGUERITE_MONIA_MORRIS@",
+        "1 MARR\n2 DATE 3 OCT 1848\n2 PLAC Percé, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_2159192@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_ALEXIS_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1345_P_AP@",
+        "1 WIFE @I_LAA_B143_MARIE_CLAIRE_POIRIER@",
+        "1 MARR\n2 DATE 24 SEP 1845\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_786452@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_ALEXIS_MARTHE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1345_P_AP@",
+        "1 WIFE @I_LAA_B143_MARIE_MARTHE_ARSENAULT@",
+        "1 MARR\n2 DATE 16 SEP 1872\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_786477@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_JOSEPH_PIERRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_JOSEPH_POIRIER1844@",
+        "1 WIFE @I_LAA_B143_ELISABETH_BABIN@",
+        "1 MARR\n2 DATE 18 JAN 1870\n2 PLAC New Carlisle, Québec",
+        "1 SOUR @S_LAA_B143_NOS_901957@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_CHARLOTTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_SYLVESTRE_BUJOLD@",
+        "1 WIFE @I_LAA_B143_MARIE_CHARLOTTE_POIRIER@",
+        "1 MARR\n2 DATE 30 APR 1883\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_2071970@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_PHILIPPE1847",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_PHILIPPE_POIRIER1847@",
+        "1 WIFE @I_LAA_B143_MARIE_COUTURE@",
+        "1 MARR\n2 DATE 14 SEP 1880\n2 PLAC Percé, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_2343126@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_MARIE_ROSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_FRANCOIS_HENRY@",
+        "1 WIFE @I_LAA_B143_MARIE_ROSE_POIRIER@",
+        "1 MARR\n2 DATE 21 OCT 1879\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_2344796@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_AUGUSTIN1855",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_AUGUSTIN_POIRIER1855@",
+        "1 WIFE @I_LAA_B143_CAROLINE_BERNARD@",
+        "1 MARR\n2 DATE 29 SEP 1887\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_2327414@",
+        "1 CHIL @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
+        "1 SOUR @S_LAA_B143_NOS_482222@"
+      ]
+    },
+    {
+      "id": "F_LAA_B143_PAMPHILE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
+        "1 WIFE @I_LAA_B143_CEDULIE_ARSENAULT@",
+        "1 MARR\n2 DATE 1 JUL 1919\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B143_NOS_482221@"
       ]
     },
     {
@@ -151930,6 +152587,26 @@
       "add": [
         "1 TITL New Jersey original statewide 1961 marriage index — Louis C Portella / Constance Ozalas",
         "1 WWW https://archive.org/details/NJ_Marriage_Index_Grooms_1961_M-Z/page/n177/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_CONSTANCE_YEARBOOK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bloomsburg State Teachers College 1957 OBITER p40/PDF44 names Constance Gail Ozalas, portrait; directory PDF179 gives Palmerton PA. Original institutional yearbook image; existing family and census records corroborate identity.",
+        "1 WWW https://jetty.klnpa.org/_flysystem/fedora/2023-08/obiter1957bloo.pdf#page=44"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_CONSTANCE_DIRECTORY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1957 OBITER directory PDF179 identifies Constance Gail Ozalas, Palmerton, Pennsylvania.",
+        "1 WWW https://jetty.klnpa.org/_flysystem/fedora/2023-08/obiter1957bloo.pdf#page=179"
       ]
     },
     {
@@ -156020,6 +156697,26 @@
       ]
     },
     {
+      "id": "S_LAA_B143_JEANNE_BLANCHARD_1752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Larimer County Genealogical Society historical research reproduces 30 Jan1715 Jeanne Blanchard marriage to Jean LePrince, original notarial land transfer 3 July1752 signed as Jean Prince’s wife, son Jean marriage15 Feb1762 names both parents deceased. Death previously assigned Jan1715 is marriage, not death.",
+        "1 WWW https://lcgsco.org/jeanne-blanchard-c1681-1752-1762-perseverance-52-ancestors-484/"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_HUGUETTE_ARCHIVE_1717",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p360 ID1540, Saint-Jean-Baptiste Port Royal parish record by Justinien Durand, burial 18 October 1717 says death preceding day; exact death17 Oct and burial18 Oct.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1540"
+      ]
+    },
+    {
       "id": "S_LAA_RICHARD_BLANC_RF",
       "kind": "SOUR",
       "before": null,
@@ -159416,6 +160113,16 @@
       "add": [
         "1 TITL Source-specific compiled alternative older Guillaume/Huguette family based on Bona Arsenault p431 lists Jean and Marie, not either Jeanne. Older couple and claimed Marie remain disputed; do not infer death dates or change remaining ancestral ties without evidence.",
         "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I5070&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_WHITE_1984_HUGUETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Corrections aux Notes explicatives de Edmé Rameau de Saint-Père, Cahiers Société historique acadienne vol15 no2 p82, explicitly corrects confusion of inherited Huguette Poirier wife of Guillaume Blanchard with Huguette Gougeon daughter of Jeanne Chebrat and Antoine Gougeon; corroborated by 1671 census.",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/1502_total.pdf#page=82"
       ]
     },
     {
@@ -164826,6 +165533,26 @@
       ]
     },
     {
+      "id": "S_LAA_B143_NOS_786452",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alexis Poirier and Marie-Claire, cited register; first mayor Bonaventure 1861–75; NosOrigines 786452 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=786452"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_MUSEE_MARTHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Musée acadien du Québec, accession 1980.F.96 Juliette Gauthier Barrette collection, labeled portrait of Marie-Marthe Arsenault 1843–1923, second wife of Alexis Poirier, first mayor of Bonaventure.",
+        "1 WWW https://museeacadien.com/en/photographie/portrait-de-marie-marthe-arsenault/"
+      ]
+    },
+    {
       "id": "S_LAA_H1345_PIERRE_FLUET",
       "kind": "SOUR",
       "before": null,
@@ -164923,6 +165650,16 @@
       "add": [
         "1 TITL NosOrigines 482701/482702 citing PRDH family register and St-Grégoire burial S-21 #61222; original uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=482701"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_806404",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Baptiste Poirier and Elizabeth-Charlotte Arsenault family, Bona Arsenault Registres de Bonaventure 1791–1900; NosOrigines 806404 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=806404"
       ]
     },
     {
@@ -191444,6 +192181,16 @@
       ]
     },
     {
+      "id": "S_LAA_B143_AZELLUS_OFFICIAL_BIO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec National Assembly official biography identifies parents Joseph-Oscar Lavallée and Élodie Laporte, wife Eva Denis married21 Jan1918, cattle/sheep/horse breeder, agricultural merit1928, mayor1933–37 and county préfet1935, MNA1948–62; death30 Aug1976 Berthierville, burial1 Sep. Birth29 Jan1894 official vs 30 Jan parish repertory, conflicting day retained as note.",
+        "1 WWW https://www.assnat.qc.ca/en/deputes/lavallee-azellus-4035/biographie.html"
+      ]
+    },
+    {
       "id": "S_LAA_B142_NOS_1340232",
       "kind": "SOUR",
       "before": null,
@@ -191641,6 +192388,316 @@
       "add": [
         "1 TITL GFAN 84039 and 84042 record parents unknown and French locality uncertain; the inherited Martaizé/Loudun assertions are not established.",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84039"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_HUGUETTE_LAC_1717",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Library and Archives Canada reel C-1870 image205, original register, death and burial as recorded.",
+        "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c1870/205"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_HUGUETTE_TRANSCRIPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Larimer County Genealogical Society published translation of 1717 parish record and census evidence, Huguette Gougeon aged14 in 1671 and later age reports suggest ca1655–57.",
+        "1 WWW https://lcgsco.org/huguette-gougeon-c1655-1717-epidemics-and-upheaval-52-ancestors-486/"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_GUERIN_1767",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian declarations at Sauzon 1767, Claude Pitre testimony: wife Elizabeth Guérin daughter of Jérôme Guérin and Elisabeth Aucoin; that Jérôme son of another Jérôme who came from France and married Marie Blanchard. Historical male identity does not establish inherited female Jérôme/Mrs Poirier.",
+        "1 WWW https://www.acadian-home.org/declarations-BIM"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1340223",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ninon Lavallée, daughter of Azellus and Eva, parish repertory and death notice; NosOrigines 1340223 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340223"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NINON_THESIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL UQTR thesis interview, printed p312/PDF329, Ninon describes child participation in agricultural exhibits, later exhibition organizer/second vice-president, helped secure ten cattle breeds, stopped exhibiting 1998, names father Azellus.",
+        "1 WWW https://depot-e.uqtr.ca/id/eprint/1240/1/000139240.pdf#page=329"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_JEANNE_BLANCHARD_MOUNTROYAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mount Royal cited parish genealogy I9377, marriage and original event locators.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I9377&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_806403",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 806403 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=806403"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1461253",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1461253 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1461253"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1461252",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1461252 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1461252"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1648411",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1648411 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1648411"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1648412",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1648412 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1648412"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_901172",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 901172 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901172"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_901173",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 901173 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901173"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1023081",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1023081 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1023081"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_1023080",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1023080 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1023080"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2159191",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2159191 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2159191"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2159192",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2159192 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2159192"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_786459",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 786459 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=786459"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_786477",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 786477 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=786477"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_901958",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 901958 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901958"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_901957",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 901957 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901957"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2350467",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2350467 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2350467"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2071970",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2071970 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2071970"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2343125",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2343125 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2343125"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2343126",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2343126 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2343126"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2344795",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2344795 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2344795"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2344796",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2344796 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2344796"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2327413",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2327413 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2327413"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_2327414",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2327414 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2327414"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_482222",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 482222 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=482222"
+      ]
+    },
+    {
+      "id": "S_LAA_B143_NOS_482221",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 482221 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=482221"
       ]
     },
     {

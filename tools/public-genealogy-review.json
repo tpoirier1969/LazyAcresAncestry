@@ -577,7 +577,9 @@
         "DEAT"
       ],
       "take": [
-        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@",
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@"
       ]
     },
     {
@@ -621,7 +623,10 @@
       ],
       "take": [
         "DEAT",
-        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+        "SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@",
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
       ]
     },
     {
@@ -2031,7 +2036,8 @@
       ],
       "take": [
         "BURI",
-        "SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@"
+        "SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@",
+        "SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@"
       ]
     },
     {
@@ -7341,7 +7347,10 @@
         "BURI",
         "SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
         "SOUR @S_LAA_LAUKAA_KAUTTO_1737_1753_HOUSEHOLD@",
-        "SOUR @S_LAA_MORAS_PARENTAGE_REVIEW@"
+        "SOUR @S_LAA_MORAS_PARENTAGE_REVIEW@",
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@",
+        "NOTE Original 1693 Hauho baptism confirms lieutenant Moras had a son Johan; no forename or mother, so not proof of Anna’s father or link to Swedish noble Jürgen. F1210 parentage remains unverified."
       ]
     },
     {
@@ -17048,7 +17057,13 @@
       "take": [
         "SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@",
         "SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
-        "BIRT"
+        "BIRT",
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "NAME Murat Alekseyevich /Peresvetov/",
+        "NOTE Probable identification with historical Murat Alekseyevich Peresvetov, nickname Murat, baptismal name unknown. He was recorded in Novgorod in 1613/1614; royal land grants and service in Swedish Ingria. His documented paternal lineage is Aleksei Nevzorovich Peresvetov and Nevzor Fedorovich, not the traditional Philip. Current Riddarhuset still calls identity probable; conventional F613 remains disputed, not proven. Tod’s later Jöran/Anna Margareta bridge is separately unresolved.",
+        "NAME"
       ],
       "drop": [
         "BIRT",
@@ -17058,13 +17073,27 @@
     {
       "id": "I350037374926",
       "take": [
-        "SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@"
-      ]
+        "SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@",
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
+      ],
+      "drop": []
     },
     {
       "id": "I350037377260",
       "take": [
-        "SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@"
+        "SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "DEAT",
+        "NOTE 1616 marriage makes inherited c1606 birth implausible; actual birth unknown. The 1999 historical study of the original documents gives her death around 1642, not 1638.",
+        "BIRT"
+      ],
+      "drop": [
+        "DEAT",
+        "BIRT"
       ]
     },
     {
@@ -40707,6 +40736,39 @@
         "FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
       ],
       "drop": []
+    },
+    {
+      "id": "I350037376367",
+      "take": [
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B147_ALEXANDRIA_PERESVETOV",
+      "take": [
+        "FAMC @F1030@",
+        "NOTE Documented in 1640, exact birth and death unknown. Recorded as daughter of Murat and Agafia in cited study. Historical identity of father with conventional Per Philipsson is probable."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352206582546",
+      "take": [
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350101334568",
+      "take": [
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -40999,7 +41061,11 @@
       ],
       "take": [
         "SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
-        "MARR"
+        "MARR",
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "CHIL @I_LAA_B147_ALEXANDRIA_PERESVETOV@"
       ]
     },
     {
@@ -55286,6 +55352,31 @@
     {
       "id": "F_LAA_B145_XAVIER1856",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F613",
+      "take": [
+        "SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "SOUR @S_LAA_B147_LIND_2000@",
+        "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1210",
+      "take": [
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1211",
+      "take": [
+        "SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ],
       "drop": []
     }
   ],

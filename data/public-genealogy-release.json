@@ -983,7 +983,9 @@
         "1 DEAT"
       ],
       "add": [
-        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+        "1 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@",
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
       ]
     },
     {
@@ -1038,7 +1040,10 @@
         "1 DEAT"
       ],
       "add": [
-        "1 DEAT\n2 DATE BEF 17 FEB 1687\n2 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@"
+        "1 DEAT\n2 DATE BEF 17 FEB 1687\n2 SOUR @S_LAA_RIDDARHUSET_MORATH_559_2026@",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
       ]
     },
     {
@@ -3455,7 +3460,8 @@
       ],
       "add": [
         "1 BURI\n2 DATE ABT 29 APR 1939\n2 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@\n2 PLAC Detroit, Wayne, Michigan, USA",
-        "1 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@"
+        "1 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@",
+        "1 SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@"
       ]
     },
     {
@@ -9554,7 +9560,9 @@
         "1 BURI\n2 DATE 17 FEB 1765\n2 PLAC Laukaa, Finland\n2 SOUR @S_LAA_LAUKAA_MORAS_1765_DEATH@",
         "1 SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
         "1 SOUR @S_LAA_LAUKAA_KAUTTO_1737_1753_HOUSEHOLD@",
-        "1 SOUR @S_LAA_MORAS_PARENTAGE_REVIEW@"
+        "1 SOUR @S_LAA_MORAS_PARENTAGE_REVIEW@",
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
       ]
     },
     {
@@ -32991,9 +32999,15 @@
         "1 DEAT"
       ],
       "add": [
+        "1 NAME Pehr Philipsson /Pereswetoff-Morath/\n2 GIVN Pehr Philipsson\n2 SURN Pereswetoff-Morath",
+        "1 NAME Per Philipsson /Pereswetoff-Morath/\n2 GIVN Per Philipsson\n2 SURN Pereswetoff-Morath",
         "1 BIRT\n2 DATE BEF 1616\n2 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
         "1 SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@",
-        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@"
+        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "1 NAME Murat Alekseyevich /Peresvetov/"
       ]
     },
     {
@@ -33002,16 +33016,27 @@
       "before": "b4c8589777cadb1daa7cef19d7e241565cb3ddacaf0eef548e94b34ef5ee64ff",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@"
+        "1 SOUR @S_LAA_ELGENSTIERNA_PERESWETOFF_675@",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
       ]
     },
     {
       "id": "I350037377260",
       "kind": "INDI",
       "before": "f572132a2bc2e0d04bcc805e67b8a2c171e37bdfef8a2d4d4d5e2d06724c3f70",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@"
+        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "1 DEAT\n2 DATE ABT 1642\n2 PLAC Swedish Ingria",
+        "1 BIRT\n2 DATE BEF 1616"
       ]
     },
     {
@@ -108940,6 +108965,50 @@
       ]
     },
     {
+      "id": "I350037376367",
+      "kind": "INDI",
+      "before": "38b91cc991ce440a064fa64c92708053097b29f51b929fea48dee490b1d67a42",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B147_ALEXANDRIA_PERESVETOV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandria /Peresvetov/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1641",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 FAMC @F1030@"
+      ]
+    },
+    {
+      "id": "I352206582546",
+      "kind": "INDI",
+      "before": "b67f96dcf462b331856aad7757dae26ec7354d00ec299e200159421b5e11456e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ]
+    },
+    {
+      "id": "I350101334568",
+      "kind": "INDI",
+      "before": "cba210d19ad7dca82473adc7f67e964fd33182bf3786209dee6a78ca42296027",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -109411,7 +109480,11 @@
       ],
       "add": [
         "1 MARR\n2 DATE 1616\n2 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
-        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@"
+        "1 SOUR @S_LAA_RIDDARHUSET_AMINOFF_1616@",
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
+        "1 CHIL @I_LAA_B147_ALEXANDRIA_PERESVETOV@"
       ]
     },
     {
@@ -149738,6 +149811,37 @@
       ]
     },
     {
+      "id": "F613",
+      "kind": "FAM",
+      "before": "16c273781939ec94a870ff28513596b970fd681563e044d1d11ffedc1a9f6377",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_PERESVETOV_1999@",
+        "1 SOUR @S_LAA_B147_LIND_2000@",
+        "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@"
+      ]
+    },
+    {
+      "id": "F1210",
+      "kind": "FAM",
+      "before": "e948c722178beea264d817f9f8ae4b51beb1c98c4d77aa14e32101ef0aa04b9e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ]
+    },
+    {
+      "id": "F1211",
+      "kind": "FAM",
+      "before": "a0e03b859a8337ab757e87a76228b3367b2b7d3ead1a29887ed6d60391750190",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B147_HAUHO_MORAS_1693@",
+        "1 SOUR @S_LAA_B147_MORAS_VUORIMIES@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -150523,6 +150627,56 @@
       "drop": [],
       "add": [
         "1 TITL Riddarhuset, Pereswetoff-Morath no. 559, v1 (2026)"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_HAUHO_MORAS_1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hauho parish births 1692–1713 TK77–78 image7, right page March1693: 7 March baptism of lieutenant Moras’s son Johan, original entry gives only title and surname; mother not named. Does not identify the lieutenant with noble Jürgen.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/hauho/syntyneet-vihityt-kuolleet_1692-1713_tk77-78/7.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_MORAS_VUORIMIES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vuorimies, Genos 67 (1996) pp12–18,46–47, bibliographic record. Finnish Moras relationships remain uncertain: the baptism proves a lieutenant Moras, not that Anna Margareta’s father was the Swedish noble Jürgen. Separate F1210 and F1211 are not merged.",
+        "1 WWW https://kansalliskirjasto.finna.fi/Record/arto.012308022"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_PERESVETOV_1999",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alexander I. Peresvetov-Murat, Novgorod Historical Collection 7(17), 1999 pp365–378. Contemporary 1614 letter (Swedish State Archives Ockupationsarkivet från Novgorod 2:24), 1615 land grant, Finnish registers and 1652 charter identify Murat Alekseyevich Peresvetov of Rostov, husband of Agafia Fedorovna Amineva in 1616, father of Alexander and Alexandria. Murat died about 1641 and wife about 1642. Chart p378 gives father Aleksei Nevzorovich and grandfather Nevzor Fedorovich; identity with conventional Per Philipsson probable, ancestral connection to Tod remains disputed.",
+        "1 WWW https://norse.ulver.com/articles/peresvetov/bajors.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_LIND_2000",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL John H. Lind, The Ingrian Russian boyars in Sweden (2000), pp53–55 and English summary pp79–82. Earliest Riddarhuset genealogy named Morat as Alexander’s father; later genealogies introduced Per/Philip and unsupported prestigious ancestors. The conventional pedigree is historically disputed and not proven descent.",
+        "1 WWW https://www.academia.edu/24685661"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_RIDDARHUSET_CONFLICT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Minerva current 2026 pedigree no.559 pp1–2 expressly notes problems in early genealogies, still retains conventional Per son of Philip and describes identification with Murad as probable. Competing source, not proof of the Philip/Kalitin descent.",
+        "1 WWW https://minerva.riddarhuset.se/att/pereswetoff-morath/"
       ]
     },
     {
@@ -151902,6 +152056,16 @@
       "add": [
         "1 TITL Vilnis, 4 May 1939 p. 3 — probable Joseph Liepinaitis military funeral, 29 April 1939",
         "1 WWW https://www.spauda2.org/vilnis/archive/1939/1939-05-04-VILNIS.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B147_DIRVA_LIEPONAITIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dirva 26 May 1939 p2 reports an unnamed Lieponaitis died in April in Detroit. Corroborates existing Joseph chronology but given name and burial place absent, so identity is not independently established.",
+        "1 WWW https://www.spauda.org/dirva/archive/n1939/1939-05-26-DIRVA.pdf#page=2"
       ]
     },
     {

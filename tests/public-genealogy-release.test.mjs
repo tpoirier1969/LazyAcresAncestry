@@ -187,7 +187,7 @@ assert(after.individuals.get('I40538616525').rawLines.includes('2 DATE 7 Jul 174
 assert(after.individuals.get('I40538616458').rawLines.includes('2 DATE BEF 1749'));
 for(const group of before.individuals.get('I40538616525').fams) { if(group==='F557'){const prior=before.families.get(group), next=after.families.get(group);assert.equal(next.husb,prior.husb);assert.equal(next.wife,prior.wife);assert.deepEqual(next.children,prior.children);assert.equal(next.marriage.date,'ABT 1705');}else assert.deepEqual(after.families.get(group),before.families.get(group)); }
 assert.equal(after.families.get('F1029').husb,'I_LAA_ADOLF_WILHELM_VON_BECKER_1650');
-assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
+assert.deepEqual(after.families.get('F1030').children,['I350036586640','I_LAA_B147_ALEXANDRIA_PERESVETOV']);
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);

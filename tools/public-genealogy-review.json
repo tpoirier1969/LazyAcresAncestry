@@ -181,12 +181,18 @@
         "DEAT",
         "BAPM",
         "SOUR @S_LAA_B128_LAPORTE_FO@",
-        "SOUR @S_LAA_B128_LAPORTE_ESTHER@"
+        "SOUR @S_LAA_B128_LAPORTE_ESTHER@",
+        "SOUR @S_LAA_B151_LAPORTE_PERCHE@",
+        "BIRT",
+        "NOTE First documented in Québec 29 June 1653; exact arrival unknown.",
+        "SOUR @S_LAA_B151_LAPORTE_ADHEMAR@"
       ],
       "drop": [
         "FAMC",
         "FAMS",
-        "DEAT"
+        "DEAT",
+        "BIRT",
+        "EVEN"
       ]
     },
     {
@@ -2006,14 +2012,17 @@
       "id": "I352464367185",
       "drop": [
         "BIRT",
-        "NAME"
+        "NAME",
+        "BURI"
       ],
       "take": [
         "BIRT",
         "NAME",
         "SOUR @S_LAA_NARA_1950_DETROIT_SAMUELS@",
         "OCCU Machine-shop carpenter, automotive industry, 1950",
-        "NOTE 1950 Census, Detroit ED85-1340 sheet24 line10, citizenship Y; naturalized by 12 Apr1950, actual date unknown."
+        "NOTE 1950 Census, Detroit ED85-1340 sheet24 line10, citizenship Y; naturalized by 12 Apr1950, actual date unknown.",
+        "BURI",
+        "SOUR @S_LAA_B151_MTO_30B@"
       ],
       "dropGroupDigests": [
         "a4df7d5b831e100b528c9bacd476d8f801d8c2b060bf6544c1029f91e708df0e",
@@ -20322,7 +20331,13 @@
       ]
     },
     {
-      "id": "I_LAA_H1445_CHICHE_4"
+      "id": "I_LAA_H1445_CHICHE_4",
+      "take": [
+        "SOUR @S_LAA_B151_NOS_1503874@",
+        "FAMS @F_LAA_B151_JULIENNE_BOURG@",
+        "FAMS @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1445_CHICHE_5"
@@ -34582,10 +34597,16 @@
       "take": [
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_B128_LAPORTE_FO@"
+        "SOUR @S_LAA_B128_LAPORTE_FO@",
+        "BIRT",
+        "SOUR @S_LAA_B151_LAPORTE_NOCE@",
+        "SOUR @S_LAA_B151_LAPORTE_PERCHE@",
+        "SOUR @S_LAA_B151_LAPORTE_HUGUES@"
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BIRT",
+        "EVEN"
       ]
     },
     {
@@ -39760,9 +39781,13 @@
       "id": "I352464229895",
       "take": [
         "SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
-        "SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
+        "SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@",
+        "BURI",
+        "SOUR @S_LAA_B151_MTO_29B@"
       ],
-      "drop": []
+      "drop": [
+        "BURI"
+      ]
     },
     {
       "id": "I_LAA_B142_CLARA_LAV",
@@ -40918,7 +40943,8 @@
       "take": [
         "BAPM",
         "BURI",
-        "FAMS @F_LAA_B148_482696@"
+        "FAMS @F_LAA_B148_482696@",
+        "FAMS @F_LAA_B151_SERAPHIE_BOURQUE@"
       ],
       "drop": []
     },
@@ -40992,7 +41018,8 @@
     {
       "id": "I_LAA_B148_2030092",
       "take": [
-        "FAMS @F_LAA_B148_2030092@"
+        "FAMS @F_LAA_B148_2030092@",
+        "FAMC @F_LAA_B151_PIERRE_BOURG@"
       ],
       "drop": []
     },
@@ -41827,6 +41854,180 @@
         "FAMC @F923@",
         "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
         "NOTE Documented son age20 months on 26 Mar1644. No death or marriage proved."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1503875",
+      "take": [
+        "DEAT",
+        "FAMS @F_LAA_B151_JULIENNE_BOURG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1761458",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1503883",
+      "take": [
+        "FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "FAMS @F_LAA_B151_PIERRE_BOURG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2302680",
+      "take": [
+        "FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "FAMS @F_LAA_B151_UBALD_BOURQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_519341",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "FAMS @F_LAA_B151_SERAPHIE_BOURQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1503882",
+      "take": [
+        "FAMS @F_LAA_B151_PIERRE_BOURG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1503847",
+      "take": [
+        "FAMS @F_LAA_B151_UBALD_BOURQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2339139",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B151_SOPHIE_LEPAGE@",
+        "FAMS @F_LAA_B151_SOPHIE_DESGRES@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2339140",
+      "take": [
+        "FAMS @F_LAA_B151_SOPHIE_LEPAGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2340381",
+      "take": [
+        "FAMS @F_LAA_B151_SOPHIE_DESGRES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1968617",
+      "take": [
+        "FAMS @F_LAA_B151_GILBERT_FERLATTE@",
+        "SOUR @S_LAA_B151_GILBERT_MARR@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1968616",
+      "take": [
+        "FAMS @F_LAA_B151_GILBERT_FERLATTE@",
+        "SOUR @S_LAA_B151_GILBERT_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1375002",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B151_HUBERT_FERLATTE@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1375003",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B151_HUBERT_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1902434",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B151_MARGUERITE_FERLATTE@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1902433",
+      "take": [
+        "SOUR @S_LAA_B151_GILLIS_GRAVE@",
+        "FAMS @F_LAA_B151_MARGUERITE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2319978",
+      "take": [
+        "FAMS @F_LAA_B151_EUGENE_FERLATTE@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_2319977",
+      "take": [
+        "FAMS @F_LAA_B151_EUGENE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1598851",
+      "take": [
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1761436",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B151_JEAN_BAPTISTE_FERLATTE@",
+        "FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B151_1761437",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B151_JEAN_BAPTISTE_FERLATTE@"
       ],
       "drop": []
     }
@@ -56801,6 +57002,75 @@
       "id": "F838",
       "take": [
         "SOUR @S_LAA_B150_GIROUARD_WHITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_JULIENNE_BOURG",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_PIERRE_BOURG",
+      "take": [
+        "SOUR @S_LAA_B151_NOS_1503882@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_UBALD_BOURQUE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_SERAPHIE_BOURQUE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_SOPHIE_LEPAGE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_SOPHIE_DESGRES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_GILBERT_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_HUBERT_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_MARGUERITE_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_EUGENE_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_JEAN_BAPTISTE_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B151_JULIENNE_FERLATTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2559",
+      "take": [
+        "SOUR @S_LAA_B151_LAPORTE_HUGUES@"
       ],
       "drop": []
     }

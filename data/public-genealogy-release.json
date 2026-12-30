@@ -386,16 +386,21 @@
         "1 FAMC @F2519@",
         "1 FAMS @F45@",
         "1 FAMS @F44@",
+        "1 BIRT",
+        "1 EVEN",
         "1 DEAT"
       ],
       "add": [
         "1 FAMC @F53@",
         "1 FAMS @F44@",
         "1 SOUR @S_LAA_NOCE_LAPORTE_BAPTISM_1627@",
-        "1 DEAT\n2 DATE BEF 26 JAN 1702\n2 PLAC Contrecoeur, Québec, Canada",
         "1 BAPM\n2 DATE 5 MAR 1627\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 SOUR @S_LAA_B128_LAPORTE_FO@",
         "1 SOUR @S_LAA_B128_LAPORTE_ESTHER@",
+        "1 SOUR @S_LAA_B151_LAPORTE_PERCHE@",
+        "1 BIRT\n2 DATE ABT 1627\n2 PLAC Nocé, Orne, France",
+        "1 DEAT\n2 DATE BEF 25 MAR 1698",
+        "1 SOUR @S_LAA_B151_LAPORTE_ADHEMAR@",
         "1 NAME Jacques Laporte /Saint Georges/\n2 GIVN Jacques Laporte\n2 SURN Saint Georges"
       ]
     },
@@ -3423,14 +3428,17 @@
         "1 NAME James (Jim) Joseph  /Samuelis I. Samuels /",
         "1 NAME James J /Samuels/",
         "1 NAME Jim /Samuels/",
-        "1 BIRT"
+        "1 BIRT",
+        "1 BURI"
       ],
       "add": [
         "1 NAME James (Jim) Joseph  /Samuelis I. Samuels /\n2 GIVN James (Jim) Joseph \n2 SURN Samuelis I. Samuels ",
         "1 NAME James J /Samuels/\n2 GIVN James J\n2 SURN Samuels",
         "1 NAME Jim /Samuels/\n2 GIVN Jim\n2 SURN Samuels",
         "1 BIRT\n2 DATE 15 Mar 1893\n2 PLAC Lithuania",
+        "1 BURI\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne County, Michigan, USA",
         "1 SOUR @S_LAA_NARA_1950_DETROIT_SAMUELS@",
+        "1 SOUR @S_LAA_B151_MTO_30B@",
         "1 SOUR @S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION@",
         "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ],
@@ -43823,7 +43831,10 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1781",
         "1 SOUR @S_LAA_H1445_CHICHE@",
-        "1 FAMC @F_LAA_H1445_CHICHE@"
+        "1 FAMC @F_LAA_H1445_CHICHE@",
+        "1 SOUR @S_LAA_B151_NOS_1503874@",
+        "1 FAMS @F_LAA_B151_JULIENNE_BOURG@",
+        "1 FAMS @F_LAA_B151_JULIENNE_FERLATTE@"
       ]
     },
     {
@@ -98357,12 +98368,18 @@
       "kind": "INDI",
       "before": "ba74a48cc623df00adb66c35f55c57da6450a545892b1ef441c6aad5f5f55a6c",
       "drop": [
+        "1 BIRT",
+        "1 EVEN",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 9 OCT 1680\n2 PLAC Nocé, Orne, France",
         "1 BURI\n2 DATE 8 OCT 1680\n2 PLAC Nocé, Saint-Martin, Orne, France",
-        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 BIRT\n2 DATE ABT 1590",
+        "1 SOUR @S_LAA_B151_LAPORTE_NOCE@",
+        "1 SOUR @S_LAA_B151_LAPORTE_PERCHE@",
+        "1 SOUR @S_LAA_B151_LAPORTE_HUGUES@"
       ]
     },
     {
@@ -107324,10 +107341,14 @@
       "id": "I352464229895",
       "kind": "INDI",
       "before": "3b9c17e847d8d6530ad0267094800c5c4d5b8943dbe1a5994cb9efe0972d65bb",
-      "drop": [],
+      "drop": [
+        "1 BURI"
+      ],
       "add": [
+        "1 BURI\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne County, Michigan, USA",
         "1 SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
-        "1 SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
+        "1 SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@",
+        "1 SOUR @S_LAA_B151_MTO_29B@"
       ]
     },
     {
@@ -109215,7 +109236,8 @@
         "1 SOUR @S_LAA_B148_NOS_482696@",
         "1 BAPM\n2 DATE 16 JUN 1802\n2 PLAC Bonaventure, Québec, Canada",
         "1 BURI\n2 DATE 2 OCT 1880",
-        "1 FAMS @F_LAA_B148_482696@"
+        "1 FAMS @F_LAA_B148_482696@",
+        "1 FAMS @F_LAA_B151_SERAPHIE_BOURQUE@"
       ]
     },
     {
@@ -109354,7 +109376,8 @@
         "1 BIRT\n2 DATE 8 MAR 1844",
         "1 DEAT\n2 DATE 15 NOV 1915\n2 PLAC Caplan, Québec, Canada",
         "1 SOUR @S_LAA_B148_NOS_2030092@",
-        "1 FAMS @F_LAA_B148_2030092@"
+        "1 FAMS @F_LAA_B148_2030092@",
+        "1 FAMC @F_LAA_B151_PIERRE_BOURG@"
       ]
     },
     {
@@ -110738,6 +110761,319 @@
         "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
         "1 FAMC @F923@",
         "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1503875",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Urbain /Bourg/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 APR 1779\n2 PLAC Carleton, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1503875@",
+        "1 DEAT\n2 DATE BEF 31 JUL 1810",
+        "1 FAMS @F_LAA_B151_JULIENNE_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1761458",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Ferlatte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 NOV 1779\n2 PLAC Tracadie",
+        "1 DEAT\n2 DATE 4 APR 1837\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1761458@",
+        "1 BAPM\n2 DATE 21 JAN 1780\n2 PLAC Carleton, Québec, Canada",
+        "1 BURI\n2 DATE 6 APR 1837\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1503883",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Joseph /Bourg/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 JUL 1803\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1503883@",
+        "1 FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "1 FAMS @F_LAA_B151_PIERRE_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2302680",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ubald /Bourque/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAY 1805\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 12 OCT 1881\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2302680@",
+        "1 FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "1 FAMS @F_LAA_B151_UBALD_BOURQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_519341",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Séraphie /Bourque/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUL 1807\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 14 NOV 1856\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_519341@",
+        "1 BAPM\n2 DATE 16 AUG 1807\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B151_JULIENNE_BOURG@",
+        "1 FAMS @F_LAA_B151_SERAPHIE_BOURQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1503882",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 NOV 1803\n2 PLAC Carleton, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1503882@",
+        "1 FAMS @F_LAA_B151_PIERRE_BOURG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1503847",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucille /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 NOV 1795",
+        "1 SOUR @S_LAA_B151_NOS_1503847@",
+        "1 FAMS @F_LAA_B151_UBALD_BOURQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2339139",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Sophie /Ferlatte/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 6 NOV 1852\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2339139@",
+        "1 BAPM\n2 DATE 9 JUN 1811\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B151_SOPHIE_LEPAGE@",
+        "1 FAMS @F_LAA_B151_SOPHIE_DESGRES@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2339140",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Lepage/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 AUG 1805",
+        "1 DEAT\n2 DATE 7 OCT 1836",
+        "1 SOUR @S_LAA_B151_NOS_2339140@",
+        "1 FAMS @F_LAA_B151_SOPHIE_LEPAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2340381",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Jean /Desgres/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JAN 1809\n2 PLAC Notre-Dame, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2340381@",
+        "1 FAMS @F_LAA_B151_SOPHIE_DESGRES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1968617",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gilbert /Ferlatte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 AUG 1813\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 3 JUL 1900",
+        "1 SOUR @S_LAA_B151_NOS_1968617@",
+        "1 FAMS @F_LAA_B151_GILBERT_FERLATTE@",
+        "1 SOUR @S_LAA_B151_GILBERT_MARR@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1968616",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angèle (Marie-Angélique) /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1817",
+        "1 SOUR @S_LAA_B151_NOS_1968616@",
+        "1 FAMS @F_LAA_B151_GILBERT_FERLATTE@",
+        "1 SOUR @S_LAA_B151_GILBERT_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1375002",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hubert /Ferlatte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 APR 1815\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 11 JUN 1896",
+        "1 SOUR @S_LAA_B151_NOS_1375002@",
+        "1 BAPM\n2 DATE 13 APR 1815\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 13 JUN 1896\n2 PLAC Pointe-à-la-Croix, Québec, Canada",
+        "1 FAMS @F_LAA_B151_HUBERT_FERLATTE@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1375003",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucie (Louise) /Berthelot/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 JUN 1831",
+        "1 DEAT\n2 DATE 29 AUG 1854",
+        "1 SOUR @S_LAA_B151_NOS_1375003@",
+        "1 BAPM\n2 DATE 19 JUL 1831",
+        "1 BURI\n2 DATE 31 AUG 1854",
+        "1 FAMS @F_LAA_B151_HUBERT_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1902434",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Ferlatte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JAN 1817\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 6 JUL 1858",
+        "1 SOUR @S_LAA_B151_NOS_1902434@",
+        "1 BURI\n2 DATE 8 JUL 1858",
+        "1 FAMS @F_LAA_B151_MARGUERITE_FERLATTE@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1902433",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME James /Gillis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1808\n2 PLAC Prince Edward Island, Canada",
+        "1 DEAT\n2 DATE 1889",
+        "1 SOUR @S_LAA_B151_NOS_1902433@",
+        "1 SOUR @S_LAA_B151_GILLIS_GRAVE@",
+        "1 FAMS @F_LAA_B151_MARGUERITE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2319978",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugène /Ferlatte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 NOV 1818\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2319978@",
+        "1 FAMS @F_LAA_B151_EUGENE_FERLATTE@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_2319977",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolette /Gauthier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 OCT 1818",
+        "1 DEAT\n2 DATE 24 MAY 1847",
+        "1 SOUR @S_LAA_B151_NOS_2319977@",
+        "1 FAMS @F_LAA_B151_EUGENE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1598851",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Ferlatte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 JUN 1820\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 28 JUN 1820\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1598851@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1761436",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Ferlatte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAR 1823\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 14 JAN 1886\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1761436@",
+        "1 BAPM\n2 DATE 13 APR 1823\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 16 JAN 1886\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B151_JEAN_BAPTISTE_FERLATTE@",
+        "1 FAMC @F_LAA_B151_JULIENNE_FERLATTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B151_1761437",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aglaé /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JUN 1827\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 25 MAR 1895\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1761437@",
+        "1 BAPM\n2 DATE 1 JUL 1827\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 27 MAR 1895\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B151_JEAN_BAPTISTE_FERLATTE@"
       ]
     },
     {
@@ -152291,6 +152627,171 @@
       ]
     },
     {
+      "id": "F_LAA_B151_JULIENNE_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1503875@",
+        "1 WIFE @I_LAA_H1445_CHICHE_4@",
+        "1 CHIL @I_LAA_B151_1503883@",
+        "1 CHIL @I_LAA_B151_2302680@",
+        "1 CHIL @I_LAA_B151_519341@",
+        "1 MARR\n2 DATE 11 JAN 1802\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1503874@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_PIERRE_BOURG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1503883@",
+        "1 WIFE @I_LAA_B151_1503882@",
+        "1 CHIL @I_LAA_B148_2030092@",
+        "1 MARR\n2 DATE 5 SEP 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1503883@",
+        "1 SOUR @S_LAA_B151_NOS_1503882@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_UBALD_BOURQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_2302680@",
+        "1 WIFE @I_LAA_B151_1503847@",
+        "1 MARR\n2 DATE 9 SEP 1833\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2302680@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_SERAPHIE_BOURQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B148_482696@",
+        "1 WIFE @I_LAA_B151_519341@",
+        "1 MARR\n2 DATE 4 JAN 1841\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_519341@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_SOPHIE_LEPAGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_2339140@",
+        "1 WIFE @I_LAA_B151_2339139@",
+        "1 MARR\n2 DATE 9 JAN 1832\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2339139@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_SOPHIE_DESGRES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_2340381@",
+        "1 WIFE @I_LAA_B151_2339139@",
+        "1 MARR\n2 DATE 3 AUG 1837\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2340381@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_GILBERT_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1968617@",
+        "1 WIFE @I_LAA_B151_1968616@",
+        "1 MARR\n2 DATE 7 JAN 1840\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_GILBERT_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_HUBERT_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1375002@",
+        "1 WIFE @I_LAA_B151_1375003@",
+        "1 MARR\n2 DATE 12 MAY 1851\n2 PLAC Carleton, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1375002@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_MARGUERITE_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1902433@",
+        "1 WIFE @I_LAA_B151_1902434@",
+        "1 MARR\n2 DATE 7 AUG 1838\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_GILLIS_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_EUGENE_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_2319978@",
+        "1 WIFE @I_LAA_B151_2319977@",
+        "1 MARR\n2 DATE 31 AUG 1841\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_2319978@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_JEAN_BAPTISTE_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1761436@",
+        "1 WIFE @I_LAA_B151_1761437@",
+        "1 MARR\n2 DATE 8 JAN 1851\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1761436@"
+      ]
+    },
+    {
+      "id": "F_LAA_B151_JULIENNE_FERLATTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B151_1761458@",
+        "1 WIFE @I_LAA_H1445_CHICHE_4@",
+        "1 CHIL @I_LAA_B151_2339139@",
+        "1 CHIL @I_LAA_B151_1968617@",
+        "1 CHIL @I_LAA_B151_1375002@",
+        "1 CHIL @I_LAA_B151_1902434@",
+        "1 CHIL @I_LAA_B151_2319978@",
+        "1 CHIL @I_LAA_B151_1598851@",
+        "1 CHIL @I_LAA_B151_1761436@",
+        "1 MARR\n2 DATE 31 JUL 1810\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B151_NOS_1761458@"
+      ]
+    },
+    {
+      "id": "F2559",
+      "kind": "FAM",
+      "before": "085e20144f0d677f0cc144bdbf8aeefe7f5ca4624fe66eee6ac9683d811a7636",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B151_LAPORTE_HUGUES@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -152759,6 +153260,26 @@
       "add": [
         "1 TITL Fichier Origine Esther Coindriau 1115: distinct Jacques de Laporte buried 3 Sep 1663 age 48 at Ars-en-Ré; Renée baptized 23 Jan 1642. Not immigrant Jacques Laporte-St-Georges born 1627.",
         "1 WWW https://www.mesaieux.com/pioneer/esther_coindriau/1115_0_f"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_LAPORTE_PERCHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Perche historical association, Nocé baptism and notarial chronology; elder baker/innkeeper at Nocé, son first documented in Québec 29 June 1653; land grant 1655 and marriage 1657",
+        "1 WWW https://www.perche-quebec.com/perche/individus/laporte-jacques.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_LAPORTE_ADHEMAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Notary Adhémar, 25 March 1698 agreement referring to deceased Jacques Laporte, and 12 August 1698 estate inventory cited by historical account. Exact death unresolved; earlier than 25 March 1698 (conflicts with later Fichier Origine range).",
+        "1 WWW https://www.mesaieux.com/noms-de-familles/duchesne"
       ]
     },
     {
@@ -154515,6 +155036,16 @@
       "add": [
         "1 TITL Keturvalakiai parish 1928 marriage register, act 5 — Pranciškus Jokubynas, corroborated parents and birthplace",
         "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB+&title=Sakalauskas"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_MTO_30B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mount Elliott Cemetery Association official burial locator: James J Samuels, Mount Olivet Cemetery, Garden Mausoleum, Tier St. Therese, Lot 21–30, space 30B; no date supplied",
+        "1 WWW https://mtelliott.cemsites.com/grave/James-J-Samuels-21058117/"
       ]
     },
     {
@@ -169289,6 +169820,16 @@
       "add": [
         "1 TITL Apolline Poirier marriage 7 Jan1799 Bonaventure M1 film81038, death 11 Sep1813; NosOrigines 511740 cites named parish records; original not inspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=511740"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1503874",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Julienne Poirier, Bonaventure first marriage 11 January 1802 and second 31 July 1810 M25; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1503874"
       ]
     },
     {
@@ -190810,6 +191351,26 @@
       ]
     },
     {
+      "id": "S_LAA_B151_LAPORTE_NOCE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 2660: Jacques Laporte elder buried 8 October 1680 age 90 at Nocé, estimated birth circa 1590; baptism of immigrant 5 March 1627",
+        "1 WWW https://www.mesaieux.com/pioneer/jacques_laporte-st-georges/2660_0_m"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_LAPORTE_HUGUES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Jacques Lebeau, Chroniques Robert Roy p338: Hugues de La Porte presumed father of Jacques elder, not proven",
+        "1 WWW https://genealogieroy.ca/Livres/ChroniquesRobertRoy.pdf#page=338"
+      ]
+    },
+    {
       "id": "S_LAA_B129_LAPORTE_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -195670,6 +196231,16 @@
       ]
     },
     {
+      "id": "S_LAA_B151_MTO_29B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mount Elliott Cemetery Association official burial locator: Mary Samuels, Mount Olivet Cemetery, Garden Mausoleum, Tier St. Therese, Lot 21–30, space 29B; no date supplied",
+        "1 WWW https://mtelliott.cemsites.com/grave/Mary-Samuels-21058116/"
+      ]
+    },
+    {
       "id": "S_LAA_B142_NOS_1521050",
       "kind": "SOUR",
       "before": null,
@@ -197830,6 +198401,236 @@
       ]
     },
     {
+      "id": "S_LAA_B151_NOS_1503875",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Urbain Bourg and Julienne Poirier, Bonaventure marriage 11 January 1802; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1503875"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1761458",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Baptiste Ferlatte, Carleton baptism 21 January 1780 B263; Bonaventure remarriage 31 July 1810 M25; burial 6 April 1837 film 75301; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1761458"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1503883",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre-Joseph Bourg, Bonaventure family, marriage 5 September 1831; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1503883"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2302680",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ubald Bourque, Caplan burial S8 p8/11, Bonaventure marriage M9 p12/17; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2302680"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_519341",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marguerite-Séraphie Bourque, baptism 16 August 1807 B7 film 53665; Bonaventure death 14 November 1856 p13, marriage 4 January 1841 p1; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=519341"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1503882",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Louise /Goulet/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1503882"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1503847",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lucille /Bernard/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1503847"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2339139",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Sophie Ferlatte, baptism 9 June 1811, BAnQ death 6 November 1852, marriages 1832 and 1837; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2339139"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2339140",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Philippe /Lepage/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2339140"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2340381",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph-Jean /Desgres/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2340381"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1968617",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gilbert Ferlatte, Bonaventure marriage 7 January 1840; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1968617"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_GILBERT_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure parish marriage, 7 January 1840, register image 426/600, Gilbert Ferlatte son of Jean-Baptiste and Julienne, Angèle Poirier daughter of Pierre and Marguerite Bernard; record locator, image uninspected",
+        "1 WWW https://familysearch.org/ark:/61903/3:1:3QS7-8993-HSN6?cc=1321742&wc=HC3W-DP8%3A13628401%2C13628402%2C13686501"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1968616",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Angèle (Marie-Angélique) /Poirier/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1968616"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1375002",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hubert Ferlatte, 13 April 1815 baptism, parents Jean-Baptiste & Julienne; 1896 Presbyterian burial image 3/37; marriage M12 p10/29; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1375002"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1375003",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lucie Berthelot, baptism 19 July 1831 film 75301; burial 31 August 1854; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1375003"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1902434",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marguerite /Ferlatte/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1902434"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1902433",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL James /Gillis/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1902433"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_GILLIS_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Caplan cemetery transcription, James Gillis 1808–1889, wife Marguerite Ferlatte",
+        "1 WWW https://www.cimetieresduquebec.ca/gaspesie/caplan/photos/4618619/"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2319978",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Eugène /Ferlatte/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2319978"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_2319977",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nicolette /Gauthier/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2319977"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1598851",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Rose /Ferlatte/ family, vital events and marriage; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1598851"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1761436",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Baptiste Ferlatte, baptism B20 p6/16, burial S4 p3/24, marriage M1 p2/12, film 53665; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1761436"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_NOS_1761437",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aglaé Bernard, baptism B8 p6/14, burial S8 p8/25, film 53665; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1761437"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -198047,6 +198848,16 @@
       "add": [
         "1 TITL René Jetté/Stephen White DGFA pp1329–30 cited in Pierre Poirier profile, marriage estimate about1705 Beaubassin; inherited 1702 and 1708 unsupported as precise dates. 1714 household census names Pierre and Agnès with four sons.",
         "1 WWW https://www.werelate.org/wiki/Person%3APierre_Poirier_%281%29"
+      ]
+    },
+    {
+      "id": "S_LAA_B151_GILLIS_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux civil register index, James Gillis and Marguerite Ferlatte, 7 August 1838 Bonaventure",
+        "1 WWW https://www.mesaieux.com/genealogy/james_gillis"
       ]
     },
     {

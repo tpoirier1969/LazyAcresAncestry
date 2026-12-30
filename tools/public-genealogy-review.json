@@ -772,8 +772,10 @@
       "id": "I350039316063",
       "take": [
         "SOUR @S_LAA_RAYMOND_MOTIN_LA_TOUR_1653@",
-        "SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
-      ]
+        "SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@",
+        "SOUR @S_LAA_DEEP_LATOUR@"
+      ],
+      "drop": []
     },
     {
       "id": "I350057071739",
@@ -32847,7 +32849,8 @@
       "take": [
         "DEAT",
         "SOUR @S_LAA_B118_COUTU_FO@",
-        "SOUR @S_LAA_B118_ORVILLERS@"
+        "SOUR @S_LAA_B118_ORVILLERS@",
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
       ],
       "drop": [
         "DEAT"
@@ -34008,6 +34011,191 @@
     },
     {
       "id": "I_LAA_B126_ALCIDE_CLARK"
+    },
+    {
+      "id": "I350156877103",
+      "take": [
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156877220",
+      "take": [
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039316109",
+      "take": [
+        "SOUR @S_LAA_DEEP_LATOUR@",
+        "SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039316217",
+      "take": [
+        "SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057304805",
+      "take": [
+        "SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039316272",
+      "take": [
+        "SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158028113",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@",
+        "SOUR @S_LAA_DEEP_POHL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158028037",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027994",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027963",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027896",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027867",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027825",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027790",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027754",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027642",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@",
+        "FAMC",
+        "FAMS"
+      ],
+      "drop": [
+        "FAMC",
+        "FAMS"
+      ]
+    },
+    {
+      "id": "I350158027687",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@",
+        "FAMC",
+        "FAMS",
+        "BIRT"
+      ],
+      "drop": [
+        "FAMC",
+        "FAMS",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_DEEP_VULTUULF"
+    },
+    {
+      "id": "I350158027558",
+      "take": [
+        "SOUR @S_LAA_DEEP_AMAL_BRIDGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350158027061",
+      "take": [
+        "SOUR @S_LAA_DEEP_AMAL_BRIDGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350133288624",
+      "take": [
+        "SOUR @S_LAA_DEEP_ROBERT_I@",
+        "DEAT"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350133288828",
+      "take": [
+        "SOUR @S_LAA_DEEP_ROBERT_STRONG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350133288829",
+      "take": [
+        "SOUR @S_LAA_DEEP_ROBERT_STRONG@",
+        "FAMC"
+      ],
+      "drop": [
+        "DEAT",
+        "FAMC"
+      ]
+    },
+    {
+      "id": "I350039331805",
+      "take": [
+        "SOUR @S_LAA_DEEP_LOUIS_PIUS@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -34341,6 +34529,9 @@
       "id": "F890",
       "drop": [
         "CHIL @I350039315998@"
+      ],
+      "take": [
+        "SOUR @S_LAA_DEEP_LATOUR@"
       ]
     },
     {
@@ -45990,6 +46181,115 @@
     },
     {
       "id": "F_LAA_B126_ALCIDE_BERNICE"
+    },
+    {
+      "id": "F1317",
+      "take": [
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2982",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2995",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2999",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2988",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2986",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2994",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2993",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F3003",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F3006",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@",
+        "CHIL"
+      ],
+      "drop": [
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F3001",
+      "take": [
+        "SOUR @S_LAA_DEEP_GETICA79@",
+        "HUSB",
+        "CHIL"
+      ],
+      "drop": [
+        "HUSB",
+        "CHIL"
+      ]
+    },
+    {
+      "id": "F_LAA_DEEP_VULTUULF_VALARAVANS"
+    },
+    {
+      "id": "F3002",
+      "take": [
+        "SOUR @S_LAA_DEEP_AMAL_BRIDGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2324",
+      "take": [
+        "SOUR @S_LAA_DEEP_AMAL_BRIDGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2238",
+      "take": [
+        "SOUR @S_LAA_DEEP_ROBERT_I@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -46349,7 +46649,9 @@
     "I350022505636",
     "I350022505634",
     "I352460267506",
-    "F1583"
+    "F1583",
+    "I352460265920",
+    "F2984"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -90648,6 +90950,11 @@
       "id": "I_LAA_ELZBIETA_SAMOLIS_1876",
       "sourceId": "S_LAA_B121_DARGIS_1950",
       "url": "https://1950census.archives.gov/search/?scheduleId=1442510"
+    },
+    {
+      "id": "I350039331805",
+      "sourceId": "S_LAA_DEEP_LOUIS_PIUS",
+      "url": "https://fasg.org/projects/henryproject/data/louis000.htm"
     }
   ],
   "historicalAliasEvidence": [

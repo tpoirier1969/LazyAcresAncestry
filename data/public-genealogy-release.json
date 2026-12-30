@@ -97867,7 +97867,8 @@
         "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
         "1 SOUR @S_LAA_B130_SALAZAR_WEDDING@",
         "1 SOUR @S_LAA_B130_SALAZAR_1585@",
-        "1 DEAT\n2 DATE AFT 1585\n2 PLAC France"
+        "1 DEAT\n2 DATE AFT 1585\n2 PLAC France",
+        "1 SOUR @S_LAA_B141_SALAZAR_HECTOR_UNCERTAIN@"
       ]
     },
     {
@@ -97877,7 +97878,8 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@",
-        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "1 SOUR @S_LAA_B141_SALAZAR_HECTOR_UNCERTAIN@"
       ]
     },
     {
@@ -101089,7 +101091,8 @@
         "1 BIRT\n2 DATE 24 FEB 1909",
         "1 DEAT\n2 DATE 17 JUL 1975",
         "1 SOUR @S_LAA_B133_NOS_1148940@",
-        "1 FAMS @F_LAA_B133_HILAIRE_DORA@"
+        "1 FAMS @F_LAA_B133_HILAIRE_DORA@",
+        "1 FAMC @F_LAA_B141_FABIOLA@"
       ]
     },
     {
@@ -105948,7 +105951,8 @@
         "1 SOUR @S_LAA_B140_SALAZAR_HAROT@",
         "1 NAME Jacques dit Hector /de Salazar/",
         "1 FAMS @F1053@",
-        "1 DEAT\n2 DATE 1525\n2 PLAC Battle of Pavia, Lombardy, Italy"
+        "1 DEAT\n2 DATE 1525\n2 PLAC Battle of Pavia, Lombardy, Italy",
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
       ]
     },
     {
@@ -105992,7 +105996,9 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B140_SALAZAR_ANSELME@",
-        "1 SOUR @S_LAA_B140_SALAZAR_WIDOW@"
+        "1 SOUR @S_LAA_B140_SALAZAR_WIDOW@",
+        "1 FAMC @F_LAA_B141_SAINTSIMON_VACQUERIE@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
       ]
     },
     {
@@ -106526,6 +106532,727 @@
         "1 SOUR @S_LAA_B140_NOS_1236328@",
         "1 BAPM\n2 DATE 30 NOV 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
         "1 FAMC @F_LAA_B140_CUTHBERT_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_LUCENA_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucéna /Marcoux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 MAY 1878\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1487365@",
+        "1 BAPM\n2 DATE 26 MAY 1878\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B140_VALERIE@",
+        "1 FAMS @F_LAA_B141_LUCENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_PIERRE_NORBERT_OLIVIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Norbert /Olivier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JUN 1873\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 27 DEC 1952\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1487366@",
+        "1 BAPM\n2 DATE 2 JUN 1873\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B141_LUCENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_FABIOLA_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise Fabia (Fabiola) /Marcoux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 JUL 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 26 MAY 1951\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1148942@",
+        "1 BAPM\n2 DATE 1 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B140_VALERIE@",
+        "1 FAMS @F_LAA_B141_FABIOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_FRANK_PERIGORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François (Frank) /Périgord/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 MAR 1878\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 AUG 1951\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1148941@",
+        "1 BURI\n2 DATE 17 AUG 1951\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B141_FABIOLA@",
+        "1 SOUR @S_LAA_B141_PERIGORD_MAYOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GEORGIANA_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georgiana /Marcoux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 OCT 1882\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 20 AUG 1961\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1307822@",
+        "1 BAPM\n2 DATE 7 OCT 1882\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B140_VALERIE@",
+        "1 FAMS @F_LAA_B141_GEORGIANA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_UBALD_LINCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ubald /Lincourt/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 JUN 1933\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1307821@",
+        "1 BAPM\n2 DATE 1 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B141_GEORGIANA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ANNETTE_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose-Anna (Annette) /Marcoux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 MAR 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 APR 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1474809@",
+        "1 BAPM\n2 DATE 11 MAR 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 25 APR 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B140_VALERIE@",
+        "1 FAMS @F_LAA_B141_ANNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ARMAND_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Armand /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 NOV 1888\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 3 FEB 1973\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1474808@",
+        "1 BAPM\n2 DATE 2 NOV 1888\n2 PLAC Saint-Norbert, Québec",
+        "1 BURI\n2 DATE 6 FEB 1973\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B141_ANNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_SIMONNE_LINCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Jeanne Simone (Simonne) /Lincourt/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 NOV 1903\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 5 FEB 1937\n2 PLAC Île Dupas, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1501576@",
+        "1 BAPM\n2 DATE 8 NOV 1903\n2 PLAC Saint-Barthélemy, Québec",
+        "1 BURI\n2 DATE 8 FEB 1937\n2 PLAC Île Dupas, Québec",
+        "1 FAMC @F_LAA_B141_GEORGIANA@",
+        "1 FAMS @F_LAA_B141_SIMONNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ANTONIO_DEGRANDPRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonio /Degrandpré/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1899",
+        "1 DEAT\n2 DATE 24 NOV 1980\n2 PLAC Île Dupas, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1501575@",
+        "1 BURI\n2 DATE 27 NOV 1980\n2 PLAC Île Dupas, Québec",
+        "1 FAMS @F_LAA_B141_SIMONNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GERALD_LINCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gérald /Lincourt/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1905",
+        "1 DEAT\n2 DATE 12 SEP 1960\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1307814@",
+        "1 BURI\n2 DATE 16 SEP 1960\n2 PLAC Saint-Barthélemy, Québec",
+        "1 FAMC @F_LAA_B141_GEORGIANA@",
+        "1 FAMS @F_LAA_B141_GERALD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ARMANDINE_CLEMENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucie-Armandine /Clément/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 APR 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 DEC 2002\n2 PLAC Château de Berthierville, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1307813@",
+        "1 BAPM\n2 DATE 7 APR 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B141_GERALD@",
+        "1 SOUR @S_LAA_B141_ARMANDINE_CLEMENT_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ALINE_LINCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aline /Lincourt/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 MAY 1907\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 9 OCT 1982\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1587981@",
+        "1 BAPM\n2 DATE 12 MAY 1907\n2 PLAC Saint-Barthélemy, Québec",
+        "1 BURI\n2 DATE 12 OCT 1982\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B141_GEORGIANA@",
+        "1 FAMS @F_LAA_B141_ALINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_HYACINTHE_MOUSSEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hyacinthe /Mousseau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 DEC 1899",
+        "1 DEAT\n2 DATE 31 AUG 1989\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1587980@",
+        "1 BAPM\n2 DATE 15 DEC 1899",
+        "1 BURI\n2 DATE 4 SEP 1989\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B141_ALINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_LAURETTE_PERIGORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurette /Périgord/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUL 1907\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 19 SEP 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1413252@",
+        "1 BAPM\n2 DATE 7 JUL 1907\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 22 SEP 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B141_FABIOLA@",
+        "1 FAMS @F_LAA_B141_LAURETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ANATOLE_MIREAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anatole /Mireault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1900",
+        "1 DEAT\n2 DATE 26 NOV 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1413253@",
+        "1 BURI\n2 DATE 30 NOV 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B141_LAURETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_CLAIRE_LINCOURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire /Lincourt/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1910",
+        "1 DEAT\n2 DATE 28 JUN 1983\n2 PLAC Tracy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1637219@",
+        "1 FAMC @F_LAA_B141_GEORGIANA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ROLLAND_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rolland /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 MAY 1922\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 DEC 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1492934@",
+        "1 BAPM\n2 DATE 14 MAY 1922\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 20 DEC 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B141_ANNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_DONATIEN_PERIGORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Jacques-Georges-Donatien /Périgord/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 JUN 1902\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 8 MAY 1969\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1623248@",
+        "1 BAPM\n2 DATE 28 JUN 1902\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B141_FABIOLA@",
+        "1 FAMS @F_LAA_B141_DONATIEN_SAUVAGEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_MARCEL_PERIGORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marcel-Hugolin /Périgord/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JUN 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 12 FEB 1969\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1623242@",
+        "1 BAPM\n2 DATE 25 JUN 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 15 FEB 1969\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B141_FABIOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_CLAUDE_SALAZAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /de Salazar/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@",
+        "1 FAMC @F1053@",
+        "1 FAMS @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_JACQUES_DESCHAMPS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Deschamps/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@",
+        "1 FAMS @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_POMELA_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pomela /Marcoux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 APR 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 24 AUG 1944\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1105844@",
+        "1 FAMC @F_LAA_B140_VALERIE@",
+        "1 FAMS @F_LAA_B141_POMELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_CHARLES_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 APR 1872\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 MAY 1949\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1105843@",
+        "1 FAMS @F_LAA_B141_POMELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_OLIVAIN_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Alfred-Olivain /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 APR 1900\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 20 JUL 1977\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B141_NOS_2284404@",
+        "1 BAPM\n2 DATE 3 APR 1900\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 22 JUL 1977\n2 PLAC Montréal, Québec",
+        "1 FAMC @F_LAA_B141_POMELA@",
+        "1 FAMS @F_LAA_B141_OLIVAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ALMA_CHANTELOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Cécile-Thérèse-Alma /Chantelois/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 FEB 1904\n2 PLAC Saint-Médard Station-du-Côteau, Québec",
+        "1 DEAT\n2 DATE 14 AUG 2000\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B141_NOS_2284403@",
+        "1 BAPM\n2 DATE 28 FEB 1904\n2 PLAC Saint-Médard Station-du-Côteau, Québec",
+        "1 FAMS @F_LAA_B141_OLIVAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_JEANNE_ARC_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne-d’Arc /Denis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 NOV 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 JUN 1928\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592242@",
+        "1 BAPM\n2 DATE 22 NOV 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 11 JUN 1928\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMC @F_LAA_B141_POMELA@",
+        "1 FAMS @F_LAA_B141_JEANNE_ARC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_CLEOPHAS_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cléophas /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 AUG 1893",
+        "1 DEAT\n2 DATE 9 MAR 1959\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592243@",
+        "1 BAPM\n2 DATE 11 AUG 1893",
+        "1 BURI\n2 DATE 12 MAR 1959\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMS @F_LAA_B141_JEANNE_ARC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_EDMOUR_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Edmour-Benoit-Germain /Denis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 FEB 1918\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 MAR 1984\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592217@",
+        "1 BAPM\n2 DATE 22 FEB 1918\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 13 MAR 1984\n2 PLAC Berthierville, Québec",
+        "1 FAMC @F_LAA_B141_ANNETTE@",
+        "1 FAMS @F_LAA_B141_EDMOUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ISABELLE_MARTINEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Martineau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 JUN 1914",
+        "1 DEAT\n2 DATE 18 DEC 1963\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592218@",
+        "1 FAMS @F_LAA_B141_EDMOUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GABRIELLE_SAUVAGEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabrielle-Hortense /Sauvageau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1905",
+        "1 DEAT\n2 DATE BEF 28 SEP 1959",
+        "1 SOUR @S_LAA_B141_NOS_1623249@",
+        "1 FAMS @F_LAA_B141_DONATIEN_SAUVAGEAU@"
+      ]
+    },
+    {
+      "id": "I350057304812",
+      "kind": "INDI",
+      "before": "50d29bf538d32442461b1a16326d0f70aa0d0c1606d4eb933c353a30fd153f29",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B141_FRANCOIS_SALAZAR_JETTE@",
+        "1 SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "1 SOUR @S_LAA_B141_FRANCOIS_1547_DONATION@",
+        "1 DEAT\n2 DATE 9 APR 1548\n2 PLAC Paris, France",
+        "1 FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_MARIE_ROUVROY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de Rouvroy de Saint-Simon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_FRANCOIS_SALAZAR_JETTE@",
+        "1 FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "1 FAMC @F_LAA_B141_SAINTSIMON_VACQUERIE@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "1 FAMS @F_LAA_B141_MARIE_KARUEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_FRANCOIS_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François II /de Salazar/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "1 FAMC @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 DEAT\n2 DATE BEF 27 SEP 1587",
+        "1 FAMS @F_LAA_B141_FRANCOIS_CROIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ANTOINE_SALAZAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /de Salazar/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "1 FAMC @F_LAA_B141_FRANCOIS_SAINTSIMON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_LOUISE_CROIX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /de la Croix/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMS @F_LAA_B141_FRANCOIS_CROIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_LOUISE_SALAZAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /de Salazar/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "1 FAMS @F_LAA_B141_ROBERT_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_MARGUERITE_SALAZAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /de Salazar/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "1 FAMS @F_LAA_B141_GUILLAUME_MIREMONT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_MARIE_SALAZAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de Salazar/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "1 FAMS @F_LAA_B141_LOUIS_PICOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ROBERT_DESCHAMPS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /des Champs/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMC @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "1 FAMS @F_LAA_B141_ROBERT_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GUILLAUME_MIREMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Miremont/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMS @F_LAA_B141_GUILLAUME_MIREMONT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_LOUIS_PICOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Picot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 FAMS @F_LAA_B141_LOUIS_PICOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GUILLAUME_SAINTSIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Saint-Simon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "1 FAMS @F_LAA_B141_SAINTSIMON_VACQUERIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_MARIE_VACQUERIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de la Vacquerie/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "1 FAMS @F_LAA_B141_SAINTSIMON_VACQUERIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_GUY_KARUEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guy /de Karuel/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "1 FAMS @F_LAA_B141_MARIE_KARUEL@"
+      ]
+    },
+    {
+      "id": "I350057304810",
+      "kind": "INDI",
+      "before": "8c53015ef8b418547ee1a409dade999d77f7c19376d5aa52814b73fa6c43d8be",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B141_SUZANNE_RELIGIEUSE@"
+      ]
+    },
+    {
+      "id": "I350057304804",
+      "kind": "INDI",
+      "before": "3718c141c053de69888c8f673d7b9f6a43a628bb7be5eb26678d8f7971acdf50",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 1502 AND 1545",
+        "1 SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
+        "1 SOUR @S_LAA_B141_HELENE_COURSON@",
+        "1 SOUR @S_LAA_B141_HELENE_CHASTELLUX@",
+        "1 FAMS @F_LAA_B141_HELENE_MARBURY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_JEAN_MARBURY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Marbury/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
+        "1 FAMS @F_LAA_B141_HELENE_MARBURY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_ERARD_MARBURY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Érard /de Marbury/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
+        "1 FAMC @F_LAA_B141_HELENE_MARBURY@"
+      ]
+    },
+    {
+      "id": "I352464229895",
+      "kind": "INDI",
+      "before": "3b9c17e847d8d6530ad0267094800c5c4d5b8943dbe1a5994cb9efe0972d65bb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
+        "1 SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
       ]
     },
     {
@@ -146136,7 +146863,9 @@
         "1 SOUR @S_LAA_B140_SALAZAR_ANSELME@",
         "1 SOUR @S_LAA_B140_SALAZAR_WIDOW@",
         "1 CHIL @I_LAA_B140_JEANNE_SALAZAR@",
-        "1 SOUR @S_LAA_B140_SALAZAR_GENEALOGY@"
+        "1 SOUR @S_LAA_B140_SALAZAR_GENEALOGY@",
+        "1 CHIL @I_LAA_B141_CLAUDE_SALAZAR@",
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
       ]
     },
     {
@@ -146226,7 +146955,17 @@
         "1 HUSB @I_LAA_B140_NOE_MARCOUX@",
         "1 WIFE @I_LAA_B140_VALERIE_LAV@",
         "1 MARR\n2 DATE 2 FEB 1875\n2 PLAC Saint-Norbert, Québec",
-        "1 SOUR @S_LAA_B140_NOS_1149033@"
+        "1 SOUR @S_LAA_B140_NOS_1149033@",
+        "1 CHIL @I_LAA_B141_LUCENA_MARCOUX@",
+        "1 SOUR @S_LAA_B141_NOS_1487365@",
+        "1 CHIL @I_LAA_B141_FABIOLA_MARCOUX@",
+        "1 SOUR @S_LAA_B141_NOS_1148942@",
+        "1 CHIL @I_LAA_B141_GEORGIANA_MARCOUX@",
+        "1 SOUR @S_LAA_B141_NOS_1307822@",
+        "1 CHIL @I_LAA_B141_ANNETTE_MARCOUX@",
+        "1 SOUR @S_LAA_B141_NOS_1474809@",
+        "1 CHIL @I_LAA_B141_POMELA_MARCOUX@",
+        "1 SOUR @S_LAA_B141_NOS_1105844@"
       ]
     },
     {
@@ -146389,6 +147128,304 @@
         "1 WIFE @I_LAA_B140_CAMILLA_GAREAU@",
         "1 MARR\n2 DATE 29 JUN 1957\n2 PLAC Saint-Félix-de-Valois, Québec",
         "1 SOUR @S_LAA_B140_NOS_1601556@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_LUCENA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_PIERRE_NORBERT_OLIVIER@",
+        "1 WIFE @I_LAA_B141_LUCENA_MARCOUX@",
+        "1 MARR\n2 DATE 25 JUN 1895\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1487366@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_FABIOLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_FRANK_PERIGORD@",
+        "1 WIFE @I_LAA_B141_FABIOLA_MARCOUX@",
+        "1 MARR\n2 DATE 11 JAN 1898\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1148941@",
+        "1 CHIL @I_LAA_B141_LAURETTE_PERIGORD@",
+        "1 SOUR @S_LAA_B141_NOS_1413252@",
+        "1 CHIL @I_LAA_B133_DORA_PERIGORD@",
+        "1 SOUR @S_LAA_B133_NOS_1148940@",
+        "1 CHIL @I_LAA_B141_DONATIEN_PERIGORD@",
+        "1 SOUR @S_LAA_B141_NOS_1623248@",
+        "1 CHIL @I_LAA_B141_MARCEL_PERIGORD@",
+        "1 SOUR @S_LAA_B141_NOS_1623242@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_GEORGIANA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_UBALD_LINCOURT@",
+        "1 WIFE @I_LAA_B141_GEORGIANA_MARCOUX@",
+        "1 MARR\n2 DATE 14 JAN 1902\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1307821@",
+        "1 CHIL @I_LAA_B141_SIMONNE_LINCOURT@",
+        "1 SOUR @S_LAA_B141_NOS_1501576@",
+        "1 CHIL @I_LAA_B141_GERALD_LINCOURT@",
+        "1 SOUR @S_LAA_B141_NOS_1307814@",
+        "1 CHIL @I_LAA_B141_ALINE_LINCOURT@",
+        "1 SOUR @S_LAA_B141_NOS_1587981@",
+        "1 CHIL @I_LAA_B141_CLAIRE_LINCOURT@",
+        "1 SOUR @S_LAA_B141_NOS_1637219@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_ANNETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_ARMAND_DENIS@",
+        "1 WIFE @I_LAA_B141_ANNETTE_MARCOUX@",
+        "1 MARR\n2 DATE 7 FEB 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1474808@",
+        "1 CHIL @I_LAA_B141_ROLLAND_DENIS@",
+        "1 SOUR @S_LAA_B141_NOS_1492934@",
+        "1 CHIL @I_LAA_B141_EDMOUR_DENIS@",
+        "1 SOUR @S_LAA_B141_NOS_1592217@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_SIMONNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_ANTONIO_DEGRANDPRE@",
+        "1 WIFE @I_LAA_B141_SIMONNE_LINCOURT@",
+        "1 MARR\n2 DATE 5 OCT 1921\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1501575@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_GERALD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_GERALD_LINCOURT@",
+        "1 WIFE @I_LAA_B141_ARMANDINE_CLEMENT@",
+        "1 MARR\n2 DATE 22 OCT 1938\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1307813@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_ALINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_HYACINTHE_MOUSSEAU@",
+        "1 WIFE @I_LAA_B141_ALINE_LINCOURT@",
+        "1 MARR\n2 DATE 1 OCT 1924\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1587980@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_LAURETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_ANATOLE_MIREAULT@",
+        "1 WIFE @I_LAA_B141_LAURETTE_PERIGORD@",
+        "1 MARR\n2 DATE 5 SEP 1933\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1413253@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_CLAUDE_DESCHAMPS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_JACQUES_DESCHAMPS@",
+        "1 WIFE @I_LAA_B141_CLAUDE_SALAZAR@",
+        "1 MARR\n2 DATE 22 FEB 1535",
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@",
+        "1 CHIL @I_LAA_B141_ROBERT_DESCHAMPS@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_POMELA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_CHARLES_DENIS@",
+        "1 WIFE @I_LAA_B141_POMELA_MARCOUX@",
+        "1 MARR\n2 DATE 28 AUG 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B141_NOS_1105843@",
+        "1 CHIL @I_LAA_B141_OLIVAIN_DENIS@",
+        "1 SOUR @S_LAA_B141_NOS_2284404@",
+        "1 CHIL @I_LAA_B141_JEANNE_ARC_DENIS@",
+        "1 SOUR @S_LAA_B141_NOS_1592242@",
+        "1 SOUR @S_LAA_B141_DENIS_MARCOUX_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_OLIVAIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_OLIVAIN_DENIS@",
+        "1 WIFE @I_LAA_B141_ALMA_CHANTELOIS@",
+        "1 MARR\n2 DATE 1 JUN 1929\n2 PLAC Sainte-Cécile, Montréal, Québec",
+        "1 SOUR @S_LAA_B141_NOS_2284403@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_JEANNE_ARC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_CLEOPHAS_DENIS@",
+        "1 WIFE @I_LAA_B141_JEANNE_ARC_DENIS@",
+        "1 MARR\n2 DATE 23 JAN 1917\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592243@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_EDMOUR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_EDMOUR_DENIS@",
+        "1 WIFE @I_LAA_B141_ISABELLE_MARTINEAU@",
+        "1 MARR\n2 DATE 1 OCT 1947\n2 PLAC Saint-François-Xavier, Rivière-du-Loup, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1592218@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_DONATIEN_SAUVAGEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_DONATIEN_PERIGORD@",
+        "1 WIFE @I_LAA_B141_GABRIELLE_SAUVAGEAU@",
+        "1 MARR\n2 DATE 21 AUG 1930\n2 PLAC Montréal Cathedral, Québec",
+        "1 SOUR @S_LAA_B141_NOS_1623249@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_FRANCOIS_SAINTSIMON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350057304812@",
+        "1 WIFE @I_LAA_B141_MARIE_ROUVROY@",
+        "1 MARR\n2 DATE ABT 19 JUN 1521",
+        "1 SOUR @S_LAA_B141_FRANCOIS_SALAZAR_JETTE@",
+        "1 CHIL @I_LAA_B141_FRANCOIS_II@",
+        "1 SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "1 CHIL @I_LAA_B141_ANTOINE_SALAZAR@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_FRANCOIS_CROIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_FRANCOIS_II@",
+        "1 WIFE @I_LAA_B141_LOUISE_CROIX@",
+        "1 MARR\n2 DATE ABT 17 JUL 1551",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "1 CHIL @I_LAA_B141_LOUISE_SALAZAR@",
+        "1 CHIL @I_LAA_B141_MARGUERITE_SALAZAR@",
+        "1 CHIL @I_LAA_B141_MARIE_SALAZAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_ROBERT_LOUISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_ROBERT_DESCHAMPS@",
+        "1 WIFE @I_LAA_B141_LOUISE_SALAZAR@",
+        "1 MARR\n2 DATE ABT 27 SEP 1587\n2 PLAC Saint-Just, France",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_GUILLAUME_MIREMONT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_GUILLAUME_MIREMONT@",
+        "1 WIFE @I_LAA_B141_MARGUERITE_SALAZAR@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_LOUIS_PICOT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_LOUIS_PICOT@",
+        "1 WIFE @I_LAA_B141_MARIE_SALAZAR@",
+        "1 SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_SAINTSIMON_VACQUERIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_GUILLAUME_SAINTSIMON@",
+        "1 WIFE @I_LAA_B141_MARIE_VACQUERIE@",
+        "1 CHIL @I350057072238@",
+        "1 CHIL @I_LAA_B141_MARIE_ROUVROY@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_MARIE_KARUEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_GUY_KARUEL@",
+        "1 WIFE @I_LAA_B141_MARIE_ROUVROY@",
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B141_HELENE_MARBURY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B141_JEAN_MARBURY@",
+        "1 WIFE @I350057304804@",
+        "1 MARR\n2 DATE AFT 1502",
+        "1 SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
+        "1 SOUR @S_LAA_B141_HELENE_COURSON@",
+        "1 CHIL @I_LAA_B141_ERARD_MARBURY@"
       ]
     },
     {
@@ -184451,6 +185488,16 @@
       ]
     },
     {
+      "id": "S_LAA_B141_SALAZAR_HECTOR_UNCERTAIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited Jetté p613 and Turquois MSGCF38(4) discussed in Mount Royal I6225, explicitly allows younger Hector to be a son of François’s brother rather than François; no firm first name for father. Existing Christian-to-Hector bridge not established by specific original evidence.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I6225&tree=godbout"
+      ]
+    },
+    {
       "id": "S_LAA_DEEP_GETICA79",
       "kind": "SOUR",
       "before": null,
@@ -188621,6 +189668,16 @@
       ]
     },
     {
+      "id": "S_LAA_B141_SALAZAR_CLAUDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Christian Taillard and Philippe Béchu, Bulletin Monumental 161(2), 2003 pp127–150, identifies Claude de Salazar, daughter of Jacques dit Hector killed at Pavia and Jeanne de Saint-Simon, married Jacques Deschamps 22 Feb1535. Scholarly sourced history.",
+        "1 WWW https://www.persee.fr/doc/bulmo_0007-473x_2003_num_161_2_1185"
+      ]
+    },
+    {
       "id": "S_LAA_B140_SALAZAR_JETTE",
       "kind": "SOUR",
       "before": null,
@@ -188638,6 +189695,16 @@
       "add": [
         "1 TITL Historical château record 1527 royal donation identifies Jeanne Rouvroy widow of Jacques de Salazart seigneur de Marcilly, corroborates widowhood and husband.",
         "1 WWW https://www.chateau-fort-manoir-chateau.eu/chateaux-marne-chateau-a-bethon-chateau-de-bethon.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Le Grand Dictionnaire Historique printed p252, Swiss digitized historical edition, daughters of Guillaume Saint-Simon and Marie de la Vacquerie: Jeanne married Jacques de Sallazar (killed at Pavia old-style 1524) and Marie married 19 Jun1521 François baron de Saint-Just, later Guy de Karuel.",
+        "1 WWW https://www.e-rara.ch/download/pdf/28397085.pdf#page=51"
       ]
     },
     {
@@ -188981,6 +190048,416 @@
       ]
     },
     {
+      "id": "S_LAA_B141_NOS_1487365",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1487365 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1487365"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1487366",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1487366 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1487366"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1148942",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1148942 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1148942"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1148941",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1148941 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1148941"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_PERIGORD_MAYOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Cuthbert official June 2021 municipal bulletin p36 labeled historical portrait Frank Périgord, mayor 1919–1924; portrait source, not copied.",
+        "1 WWW https://st-cuthbert.qc.ca/wp-content/uploads/2021/07/ca-mchicotte-juin-2021.pdf#page=36"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1307822",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1307822 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1307822"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1307821",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1307821 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1307821"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1474809",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1474809 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1474809"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1474808",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1474808 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1474808"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1501576",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1501576 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1501576"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1501575",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1501575 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1501575"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1307814",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1307814 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1307814"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1307813",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1307813 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1307813"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_ARMANDINE_CLEMENT_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux published obituary indexed for Armandine Clément, spouse-linked death 4 Dec 2002.",
+        "1 WWW https://www.mesaieux.com/genealogie/armandine_clement"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1587981",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1587981 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1587981"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1587980",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1587980 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1587980"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1413252",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1413252 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1413252"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1413253",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1413253 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1413253"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1637219",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1637219 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1637219"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1492934",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1492934 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1492934"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1623248",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1623248 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1623248"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1623242",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1623242 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1623242"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_LEBLANT_SALAZAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Le Blant, 1958, RHAF vol11 no4 p568 n15, BnF Pièces originales 2610 art Salazar, François II and Louise de la Croix contract 17 July1551. Daughter Louise married Robert des Champs by contract 27 Sep1587 at Saint-Just, father late. Names Robert as son of Claude de Salazar and Jacques des Champs; other daughter Marguerite wife Guillaume de Miremont, and daughter Marie wife Louis Picot.",
+        "1 WWW https://www.erudit.org/fr/revues/haf/1958-v11-n4-haf2021/301863ar.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1105844",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1105844 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1105844"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1105843",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1105843 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1105843"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_2284404",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2284404 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2284404"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_2284403",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2284403 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2284403"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1592242",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1592242 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1592242"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1592243",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1592243 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1592243"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1592217",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1592217 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1592217"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1592218",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1592218 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1592218"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_NOS_1623249",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1623249 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1623249"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_FRANCOIS_SALAZAR_JETTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mount Royal cited genealogy I6980 cites Père Anselme vol4 p408, Huguet 1932 vol44 p17, Couillard-Després 1930 p119, Jetté pp612–613: François son Hector/Hélène, marriage contract 19 Jun1521 Marie de Rouvroy de Saint-Simon, death 9 Apr1548 Paris. Competing 1518 tomb transcription is inconsistent with the marriage contract; original death not inspected.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I6980&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_FRANCOIS_HAROT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Harot, Academia Heráldica 1910 p269, François son Hector and Hélène; wife Marie de Saint-Simon; children François II, Antoine seigneur de Clestres/Claules and unnamed daughter, distinguished from Jacques dit Hector.",
+        "1 WWW https://www.buitrago.org/images/stories/Historia/DOCUMENTACI%C3%93N%20HIST%C3%93RICA%20ORIGINAL%20YO%20ANTERIOR%20A%201940/21_a-_Academia_herldica_10-1910_Poblaciones_espaolas_Buitrago_II_Pg_271_Manuel_Cortina_y_de_la_Vega.pdf#page=13"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_FRANCOIS_1547_DONATION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paris insinuations no2485 fol56/67v, published notarial transcription 4 Aug1547, François de Salazar knight/baron de Saint-Just living Paris, donates tabellionnage to Raymond d’Albinet. Likely the senior François, but same-name son warrants caution.",
+        "1 WWW https://www.famillesparisiennes.org/public/books/insinuations/res-insinuations%20-%200337.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_SUZANNE_RELIGIEUSE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Printed genealogy extract transcribed on WikiTree G2G, citing 15 Jan1493 inheritance settlement, identifies François and Suzanne (religieuse) as children of Hector/Hélène; Harot independently names unnamed daughter. Original source uninspected.",
+        "1 WWW https://www.wikitree.com/g2g/808022/translation-and-profile-validation"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_HELENE_MARBURY_QUANTIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Max Quantin, Bulletin de la Société des sciences historiques de l’Yonne vol38 (1884) pp446–447, as precisely cited by Mount Royal genealogy I6256 and I9816: Jean de Marbury homage in 1520; son Érard homage in 1545 for one-third Courson inherited on Hélène’s death. Original homage not inspected. This proves first spouse death 1499 inherited is incompatible with second marriage.",
+        "1 WWW https://mount-royal.ca/heritage/getperson.php?personID=I6256&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_HELENE_COURSON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Courson-les-Carrières local history confirms Hélène’s second marriage to Jean de Marbury, child Érard and 1545 homage; corroborates family and succession.",
+        "1 WWW https://www.auxpaysdemesancetres.com/pages/region-bourgogne/yonne-89/courson-les-carrieres.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_HELENE_CHASTELLUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mémoires Vivantes Chastellux family history confirms spouses Hector de Salazar and Jean de Marbury.",
+        "1 WWW https://www.memoiresvivantes.org/population-genealogie-chastellux-famille-beauvoir.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_PANOVIAI_LOCATOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lithuanian Folklore Archive locality record explicitly identifies former Panovių village in Slavikai district, Šakiai county, now Panoviai Kudirkos Naumiestis. This is a geographic match to inherited Panovial/Sakiai; not a personal birth record.",
+        "1 WWW https://tautosakos-rankrastynas.lt/lt/irasas/36279"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_SLAVIKAI_ARCHIVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL LVIA Catholic parish register inventory p166 (PDF p167) lists Slavikai births in 1887 LVIA1236/3/999, 1893 LVIA1236/3/1000, and then 1922–30; 1897 not in listed holdings. Original baptism not found; inherited date and birthplace retained.",
+        "1 WWW https://lvia.archyvai.lrv.lt/media/viesa/saugykla/2023/12/_L7Y_tBXbXA.pdf#page=167"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -189178,6 +190655,16 @@
       "add": [
         "1 TITL Lafayette Parish marriage index, Ferlus Granger and Eugenie Bergeron, 7 January 1884 Youngsville. Original parish image uninspected.",
         "1 WWW https://ahgp.org/la/LaMarriages/lafayette1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B141_DENIS_MARCOUX_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique de Drummondville, Claude Jutras marriage index, Pomela Marcoux and Charles Denis. Their children cited separately in parish BMS.",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_0D0607.html"
       ]
     },
     {

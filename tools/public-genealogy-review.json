@@ -34127,7 +34127,8 @@
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
         "SOUR @S_LAA_B130_SALAZAR_WEDDING@",
         "SOUR @S_LAA_B130_SALAZAR_1585@",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_B141_SALAZAR_HECTOR_UNCERTAIN@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
@@ -34140,7 +34141,8 @@
       "id": "I350057304805",
       "take": [
         "SOUR @S_LAA_DEEP_SALAZAR_DGO@",
-        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "SOUR @S_LAA_B141_SALAZAR_HECTOR_UNCERTAIN@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
@@ -36029,7 +36031,8 @@
     {
       "id": "I_LAA_B133_DORA_PERIGORD",
       "take": [
-        "FAMS @F_LAA_B133_HILAIRE_DORA@"
+        "FAMS @F_LAA_B133_HILAIRE_DORA@",
+        "FAMC @F_LAA_B141_FABIOLA@"
       ],
       "drop": []
     },
@@ -38826,7 +38829,8 @@
         "SOUR @S_LAA_B140_SALAZAR_HAROT@",
         "NAME Jacques dit Hector /de Salazar/",
         "FAMS @F1053@",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
       ],
       "drop": [
         "FAMC @F1142@",
@@ -38863,7 +38867,9 @@
       "id": "I350057072238",
       "take": [
         "SOUR @S_LAA_B140_SALAZAR_ANSELME@",
-        "SOUR @S_LAA_B140_SALAZAR_WIDOW@"
+        "SOUR @S_LAA_B140_SALAZAR_WIDOW@",
+        "FAMC @F_LAA_B141_SAINTSIMON_VACQUERIE@",
+        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
       ],
       "drop": []
     },
@@ -39173,6 +39179,446 @@
       "take": [
         "BAPM",
         "FAMC @F_LAA_B140_CUTHBERT_FAFARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_LUCENA_MARCOUX",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B140_VALERIE@",
+        "FAMS @F_LAA_B141_LUCENA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_PIERRE_NORBERT_OLIVIER",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B141_LUCENA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_FABIOLA_MARCOUX",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B140_VALERIE@",
+        "FAMS @F_LAA_B141_FABIOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_FRANK_PERIGORD",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B141_FABIOLA@",
+        "OCCU Farmer",
+        "SOUR @S_LAA_B141_PERIGORD_MAYOR@",
+        "OCCU Mayor of Saint-Cuthbert, 1919–1924"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GEORGIANA_MARCOUX",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B140_VALERIE@",
+        "FAMS @F_LAA_B141_GEORGIANA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_UBALD_LINCOURT",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B141_GEORGIANA@",
+        "OCCU Hotelier"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ANNETTE_MARCOUX",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B140_VALERIE@",
+        "FAMS @F_LAA_B141_ANNETTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ARMAND_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B141_ANNETTE@",
+        "OCCU Farmer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_SIMONNE_LINCOURT",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_GEORGIANA@",
+        "FAMS @F_LAA_B141_SIMONNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ANTONIO_DEGRANDPRE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B141_SIMONNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GERALD_LINCOURT",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B141_GEORGIANA@",
+        "FAMS @F_LAA_B141_GERALD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ARMANDINE_CLEMENT",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B141_GERALD@",
+        "SOUR @S_LAA_B141_ARMANDINE_CLEMENT_OBIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ALINE_LINCOURT",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_GEORGIANA@",
+        "FAMS @F_LAA_B141_ALINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_HYACINTHE_MOUSSEAU",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B141_ALINE@",
+        "OCCU Farmer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_LAURETTE_PERIGORD",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_FABIOLA@",
+        "FAMS @F_LAA_B141_LAURETTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ANATOLE_MIREAULT",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B141_LAURETTE@",
+        "OCCU Restaurateur and hotelier"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_CLAIRE_LINCOURT",
+      "take": [
+        "FAMC @F_LAA_B141_GEORGIANA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ROLLAND_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_ANNETTE@",
+        "OCCU Farmer and sacristan"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_DONATIEN_PERIGORD",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B141_FABIOLA@",
+        "FAMS @F_LAA_B141_DONATIEN_SAUVAGEAU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_MARCEL_PERIGORD",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_FABIOLA@",
+        "OCCU Chauffeur"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_CLAUDE_SALAZAR",
+      "take": [
+        "FAMC @F1053@",
+        "FAMS @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_JACQUES_DESCHAMPS",
+      "take": [
+        "FAMS @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "OCCU Captain of Reims and bailli of Rethelois",
+        "SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_POMELA_MARCOUX",
+      "take": [
+        "FAMC @F_LAA_B140_VALERIE@",
+        "FAMS @F_LAA_B141_POMELA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_CHARLES_DENIS",
+      "take": [
+        "FAMS @F_LAA_B141_POMELA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_OLIVAIN_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_POMELA@",
+        "FAMS @F_LAA_B141_OLIVAIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ALMA_CHANTELOIS",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B141_OLIVAIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_JEANNE_ARC_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_POMELA@",
+        "FAMS @F_LAA_B141_JEANNE_ARC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_CLEOPHAS_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B141_JEANNE_ARC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_EDMOUR_DENIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B141_ANNETTE@",
+        "FAMS @F_LAA_B141_EDMOUR@",
+        "OCCU Postmaster"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ISABELLE_MARTINEAU",
+      "take": [
+        "FAMS @F_LAA_B141_EDMOUR@",
+        "OCCU Stenographer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GABRIELLE_SAUVAGEAU",
+      "take": [
+        "FAMS @F_LAA_B141_DONATIEN_SAUVAGEAU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057304812",
+      "take": [
+        "SOUR @S_LAA_B141_FRANCOIS_SALAZAR_JETTE@",
+        "SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "SOUR @S_LAA_B141_FRANCOIS_1547_DONATION@",
+        "DEAT",
+        "NOTE Death 9 Apr1548 reported by specific cited genealogical scholarship; 1518 in modern tomb transcription conflicts with 1521 marriage contract. Original tomb unresolved; 1547 notarial same-name record consistent but identity not certain.",
+        "FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_MARIE_ROUVROY",
+      "take": [
+        "FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "FAMC @F_LAA_B141_SAINTSIMON_VACQUERIE@",
+        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "FAMS @F_LAA_B141_MARIE_KARUEL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_FRANCOIS_II",
+      "take": [
+        "FAMC @F_LAA_B141_FRANCOIS_SAINTSIMON@",
+        "SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "DEAT",
+        "FAMS @F_LAA_B141_FRANCOIS_CROIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ANTOINE_SALAZAR",
+      "take": [
+        "FAMC @F_LAA_B141_FRANCOIS_SAINTSIMON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_LOUISE_CROIX",
+      "take": [
+        "FAMS @F_LAA_B141_FRANCOIS_CROIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_LOUISE_SALAZAR",
+      "take": [
+        "FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "FAMS @F_LAA_B141_ROBERT_LOUISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_MARGUERITE_SALAZAR",
+      "take": [
+        "FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "FAMS @F_LAA_B141_GUILLAUME_MIREMONT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_MARIE_SALAZAR",
+      "take": [
+        "FAMC @F_LAA_B141_FRANCOIS_CROIX@",
+        "FAMS @F_LAA_B141_LOUIS_PICOT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ROBERT_DESCHAMPS",
+      "take": [
+        "FAMC @F_LAA_B141_CLAUDE_DESCHAMPS@",
+        "FAMS @F_LAA_B141_ROBERT_LOUISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GUILLAUME_MIREMONT",
+      "take": [
+        "FAMS @F_LAA_B141_GUILLAUME_MIREMONT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_LOUIS_PICOT",
+      "take": [
+        "FAMS @F_LAA_B141_LOUIS_PICOT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GUILLAUME_SAINTSIMON",
+      "take": [
+        "FAMS @F_LAA_B141_SAINTSIMON_VACQUERIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_MARIE_VACQUERIE",
+      "take": [
+        "FAMS @F_LAA_B141_SAINTSIMON_VACQUERIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_GUY_KARUEL",
+      "take": [
+        "FAMS @F_LAA_B141_MARIE_KARUEL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057304810",
+      "take": [
+        "SOUR @S_LAA_B141_SUZANNE_RELIGIEUSE@",
+        "OCCU Religious sister"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057304804",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
+        "SOUR @S_LAA_B141_HELENE_COURSON@",
+        "SOUR @S_LAA_B141_HELENE_CHASTELLUX@",
+        "FAMS @F_LAA_B141_HELENE_MARBURY@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B141_JEAN_MARBURY",
+      "take": [
+        "OCCU Knight and seigneur of Morvilliers, Coulanges, Courson and Val-de-Mercy",
+        "FAMS @F_LAA_B141_HELENE_MARBURY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B141_ERARD_MARBURY",
+      "take": [
+        "FAMC @F_LAA_B141_HELENE_MARBURY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352464229895",
+      "take": [
+        "SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
+        "SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
       ],
       "drop": []
     }
@@ -53078,7 +53524,9 @@
         "SOUR @S_LAA_B140_SALAZAR_ANSELME@",
         "SOUR @S_LAA_B140_SALAZAR_WIDOW@",
         "CHIL @I_LAA_B140_JEANNE_SALAZAR@",
-        "SOUR @S_LAA_B140_SALAZAR_GENEALOGY@"
+        "SOUR @S_LAA_B140_SALAZAR_GENEALOGY@",
+        "CHIL @I_LAA_B141_CLAUDE_SALAZAR@",
+        "SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
       ],
       "drop": [
         "HUSB @I350039316234@",
@@ -53125,7 +53573,18 @@
     },
     {
       "id": "F_LAA_B140_VALERIE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B141_LUCENA_MARCOUX@",
+        "SOUR @S_LAA_B141_NOS_1487365@",
+        "CHIL @I_LAA_B141_FABIOLA_MARCOUX@",
+        "SOUR @S_LAA_B141_NOS_1148942@",
+        "CHIL @I_LAA_B141_GEORGIANA_MARCOUX@",
+        "SOUR @S_LAA_B141_NOS_1307822@",
+        "CHIL @I_LAA_B141_ANNETTE_MARCOUX@",
+        "SOUR @S_LAA_B141_NOS_1474809@",
+        "CHIL @I_LAA_B141_POMELA_MARCOUX@",
+        "SOUR @S_LAA_B141_NOS_1105844@"
+      ],
       "drop": []
     },
     {
@@ -53199,6 +53658,161 @@
     {
       "id": "F_LAA_B140_CUTHBERT_GAREAU",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_LUCENA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_FABIOLA",
+      "take": [
+        "CHIL @I_LAA_B141_LAURETTE_PERIGORD@",
+        "SOUR @S_LAA_B141_NOS_1413252@",
+        "CHIL @I_LAA_B133_DORA_PERIGORD@",
+        "SOUR @S_LAA_B133_NOS_1148940@",
+        "CHIL @I_LAA_B141_DONATIEN_PERIGORD@",
+        "SOUR @S_LAA_B141_NOS_1623248@",
+        "CHIL @I_LAA_B141_MARCEL_PERIGORD@",
+        "SOUR @S_LAA_B141_NOS_1623242@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_GEORGIANA",
+      "take": [
+        "CHIL @I_LAA_B141_SIMONNE_LINCOURT@",
+        "SOUR @S_LAA_B141_NOS_1501576@",
+        "CHIL @I_LAA_B141_GERALD_LINCOURT@",
+        "SOUR @S_LAA_B141_NOS_1307814@",
+        "CHIL @I_LAA_B141_ALINE_LINCOURT@",
+        "SOUR @S_LAA_B141_NOS_1587981@",
+        "CHIL @I_LAA_B141_CLAIRE_LINCOURT@",
+        "SOUR @S_LAA_B141_NOS_1637219@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_ANNETTE",
+      "take": [
+        "CHIL @I_LAA_B141_ROLLAND_DENIS@",
+        "SOUR @S_LAA_B141_NOS_1492934@",
+        "CHIL @I_LAA_B141_EDMOUR_DENIS@",
+        "SOUR @S_LAA_B141_NOS_1592217@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_SIMONNE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_GERALD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_ALINE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_LAURETTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_CLAUDE_DESCHAMPS",
+      "take": [
+        "CHIL @I_LAA_B141_ROBERT_DESCHAMPS@",
+        "SOUR @S_LAA_B141_LEBLANT_SALAZAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_POMELA",
+      "take": [
+        "CHIL @I_LAA_B141_OLIVAIN_DENIS@",
+        "SOUR @S_LAA_B141_NOS_2284404@",
+        "CHIL @I_LAA_B141_JEANNE_ARC_DENIS@",
+        "SOUR @S_LAA_B141_NOS_1592242@",
+        "SOUR @S_LAA_B141_DENIS_MARCOUX_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_OLIVAIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_JEANNE_ARC",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_EDMOUR",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_DONATIEN_SAUVAGEAU",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_FRANCOIS_SAINTSIMON",
+      "take": [
+        "CHIL @I_LAA_B141_FRANCOIS_II@",
+        "SOUR @S_LAA_B141_FRANCOIS_HAROT@",
+        "CHIL @I_LAA_B141_ANTOINE_SALAZAR@",
+        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_FRANCOIS_CROIX",
+      "take": [
+        "CHIL @I_LAA_B141_LOUISE_SALAZAR@",
+        "SOUR @S_LAA_B141_LEBLANT_SALAZAR@",
+        "CHIL @I_LAA_B141_MARGUERITE_SALAZAR@",
+        "CHIL @I_LAA_B141_MARIE_SALAZAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_ROBERT_LOUISE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_GUILLAUME_MIREMONT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_LOUIS_PICOT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_SAINTSIMON_VACQUERIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_MARIE_KARUEL",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B141_HELENE_MARBURY",
+      "take": [
+        "SOUR @S_LAA_B141_HELENE_COURSON@",
+        "CHIL @I_LAA_B141_ERARD_MARBURY@"
+      ],
       "drop": []
     }
   ],

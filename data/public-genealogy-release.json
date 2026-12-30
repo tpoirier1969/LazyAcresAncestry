@@ -103838,9 +103838,10 @@
         "1 NAME Helena M /Jessman/",
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1896",
-        "1 DEAT\n2 DATE JUL 1985",
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
-        "1 FAMC @F_LAA_B137_JESSMAN@"
+        "1 FAMC @F_LAA_B137_JESSMAN@",
+        "1 DEAT\n2 DATE 27 JUL 1985",
+        "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@"
       ]
     },
     {
@@ -103851,10 +103852,13 @@
       "add": [
         "1 NAME Katherine /Jessman/",
         "1 SEX F",
-        "1 BIRT\n2 DATE 1900",
-        "1 DEAT\n2 DATE 1987",
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
-        "1 FAMC @F_LAA_B137_JESSMAN@"
+        "1 FAMC @F_LAA_B137_JESSMAN@",
+        "1 NAME Katherine /Gordon/",
+        "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
+        "1 BIRT\n2 DATE 10 MAR 1900",
+        "1 DEAT\n2 DATE 23 DEC 1987",
+        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@"
       ]
     },
     {
@@ -103865,10 +103869,13 @@
       "add": [
         "1 NAME Amelia Mildred /Jessman/",
         "1 SEX F",
-        "1 BIRT\n2 DATE 1 JUN 1901",
         "1 DEAT\n2 DATE 10 JUL 1973",
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
-        "1 FAMC @F_LAA_B137_JESSMAN@"
+        "1 FAMC @F_LAA_B137_JESSMAN@",
+        "1 FAMS @F_LAA_B139_AMELIA_HULTS@",
+        "1 SOUR @S_LAA_B139_HULTS_OBIT@",
+        "1 BIRT\n2 DATE 1901",
+        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@"
       ]
     },
     {
@@ -103998,7 +104005,8 @@
         "1 FAMS @F2605@",
         "1 NAME Marie /Coudot/",
         "1 SOUR @S_LAA_B138_LATOUR_1609_ARCHIVE@",
-        "1 SOUR @S_LAA_B138_LATOUR_DCB@"
+        "1 SOUR @S_LAA_B138_LATOUR_DCB@",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE@"
       ]
     },
     {
@@ -104007,7 +104015,10 @@
       "before": "b180e31cebc265bded75db2864ef3960601f847597bd68310271820ddb9b2180",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B138_LATOUR_1609_ARCHIVE@"
+        "1 SOUR @S_LAA_B138_LATOUR_1609_ARCHIVE@",
+        "1 BURI\n2 DATE 6 APR 1609\n2 PLAC Saint-Innocent cemetery, Paris, France",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE@",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE_BNF@"
       ]
     },
     {
@@ -104032,7 +104043,11 @@
         "1 NAME Guillaume /Turgis/",
         "1 SEX M",
         "1 SOUR @S_LAA_B138_LATOUR_INVENTORY@",
-        "1 FAMC @F2605@"
+        "1 FAMC @F2605@",
+        "1 SOUR @S_LAA_B139_GUILLAUME_LABORDE@",
+        "1 SOUR @S_LAA_B139_GUILLAUME_1637@",
+        "1 FAMS @F_LAA_B139_GUILLAUME_DUBOIS@",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE_BNF@"
       ]
     },
     {
@@ -104095,7 +104110,8 @@
         "1 SEX F",
         "1 SOUR @S_LAA_B138_LATOUR_INVENTORY@",
         "1 FAMC @F2605@",
-        "1 FAMS @F_LAA_B138_TURGIS_ROGERE@"
+        "1 FAMS @F_LAA_B138_TURGIS_ROGERE@",
+        "1 SOUR @S_LAA_B139_SAUCISSE_1626@"
       ]
     },
     {
@@ -104107,7 +104123,10 @@
         "1 NAME Antoine /Saulsisse/",
         "1 SEX M",
         "1 SOUR @S_LAA_B138_LATOUR_INVENTORY@",
-        "1 FAMS @F_LAA_B138_TURGIS_ROGERE@"
+        "1 FAMS @F_LAA_B138_TURGIS_ROGERE@",
+        "1 DEAT\n2 DATE BEF 7 FEB 1626\n2 PLAC Paris, France",
+        "1 SOUR @S_LAA_B139_SAUCISSE_1626@",
+        "1 FAMS @F_LAA_B139_ANTOINE_SAUCISSE_CHILD@"
       ]
     },
     {
@@ -104900,6 +104919,1018 @@
         "1 SEX M",
         "1 SOUR @S_LAA_B138_WENCPAL_1940@",
         "1 FAMS @F_LAA_B138_SALOMIA_WENCPAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_TURGIS_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Turgis/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE@",
+        "1 FAMC @F2605@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_TURGIS_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Turgis/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE@",
+        "1 FAMC @F2605@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Dubois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B139_GUILLAUME_LABORDE@",
+        "1 SOUR @S_LAA_B139_GUILLAUME_1637@",
+        "1 FAMS @F_LAA_B139_GUILLAUME_DUBOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_TURGIS_LAMBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lambert /Turgis/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B139_GUILLAUME_LABORDE@",
+        "1 BAPM\n2 DATE 24 SEP 1596\n2 PLAC Saint-Eustache, Paris, France",
+        "1 FAMC @F_LAA_B139_GUILLAUME_DUBOIS@",
+        "1 SOUR @S_LAA_B139_TURGIS_BAPT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_TURGIS_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Turgis/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B139_GUILLAUME_LABORDE@",
+        "1 BAPM\n2 DATE 18 OCT 1603\n2 PLAC Saint-Eustache, Paris, France",
+        "1 FAMC @F_LAA_B139_GUILLAUME_DUBOIS@",
+        "1 SOUR @S_LAA_B139_TURGIS_BAPT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LUCIUS_HULTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucius E. (Lutie) /Hults/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 8 SEP 1955\n2 PLAC Marion County, Illinois",
+        "1 SOUR @S_LAA_B139_HULTS_OBIT@",
+        "1 FAMS @F_LAA_B139_AMELIA_HULTS@",
+        "1 BIRT\n2 DATE ABT 1893\n2 PLAC Alma Township, Illinois",
+        "1 SOUR @S_LAA_B139_HULTS_MIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ALBERTINE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albertine /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 FEB 1883\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1311166@",
+        "1 BAPM\n2 DATE 12 FEB 1883\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_LAV1841@",
+        "1 FAMS @F_LAA_B139_ALBERTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_CUTHBERT_BEAUFORT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cuthbert /Beaufort/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 JAN 1962\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1311165@",
+        "1 BAPM\n2 DATE 14 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 11 JAN 1962\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B139_ALBERTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_JOSEPH_OCTAVE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Octave-Édouard /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 FEB 1890\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 5 APR 1942\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1929434@",
+        "1 BAPM\n2 DATE 8 FEB 1890\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 8 APR 1942\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B138_JOSEPH_LAVALLEE@",
+        "1 FAMS @F_LAA_B139_JOSEPH_OCTAVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_ANTOINETTE_DUTEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Antoinette /Duteau-Degrandpré/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 NOV 1889\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 26 NOV 1964\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1929435@",
+        "1 BAPM\n2 DATE 3 NOV 1889\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 30 NOV 1964\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B139_JOSEPH_OCTAVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_JOSEPH_CHAMPAGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Champagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 JAN 1893\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE BEF 29 APR 1944",
+        "1 SOUR @S_LAA_B139_NOS_1491752@",
+        "1 BAPM\n2 DATE 25 JAN 1893\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMC @F_LAA_B138_ELOISE_ROUSSEAU@",
+        "1 FAMS @F_LAA_B139_JOSEPH_CHAMPAGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_ROSA_BOURGEAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rosa /Bourgeault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 DEC 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1491753@",
+        "1 BAPM\n2 DATE 1 DEC 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_JOSEPH_CHAMPAGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_GEORGE_ANTOINE_BEAUGRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George-Antoine /Beaugrand-Champagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 MAY 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1574755@",
+        "1 BAPM\n2 DATE 24 MAY 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B138_MARGUERITE_BOURG@",
+        "1 FAMS @F_LAA_B139_GEORGE_ANTOINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LOUISE_FONTAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Fontaine/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1890",
+        "1 SOUR @S_LAA_B139_NOS_1574756@",
+        "1 FAMS @F_LAA_B139_GEORGE_ANTOINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_ANNE_COURCHESNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne /Courchesne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 AUG 1885\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1490781@",
+        "1 BAPM\n2 DATE 14 AUG 1885\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B132_OLIVINE_BRISSETTE@",
+        "1 FAMS @F_LAA_B139_MARIE_ANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_EUGENE_BONIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugène-Zotique /Bonin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1884",
+        "1 SOUR @S_LAA_B139_NOS_1490782@",
+        "1 FAMS @F_LAA_B139_MARIE_ANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LOUIS_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 APR 1844\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 25 JUL 1914\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1086870@",
+        "1 BAPM\n2 DATE 28 APR 1844\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 28 JUL 1914\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 FAMS @F_LAA_B139_LOUIS_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_PHILOMENE_DAUPHIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomène /Dauphin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 MAR 1844",
+        "1 DEAT\n2 DATE 26 MAR 1933\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1086869@",
+        "1 FAMS @F_LAA_B139_LOUIS_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_EMELIE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Émélie /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 JAN 1848\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 2 JAN 1881\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_2015584@",
+        "1 BAPM\n2 DATE 1 JAN 1848\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 5 JAN 1881\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 FAMS @F_LAA_B139_EMELIE_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_CHARLES_DOLPHIS_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Dolphis /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 MAR 1843\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 21 MAY 1893\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_2015583@",
+        "1 BAPM\n2 DATE 9 MAR 1843\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 24 MAY 1893\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B139_EMELIE_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_JOSEPH_LAV1850",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 APR 1850\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 10 AUG 1914\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1098989@",
+        "1 BAPM\n2 DATE 25 APR 1850\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 FAMS @F_LAA_B139_JOSEPH_LAV1850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_CLEOPHEE_MANEGRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cléophée-Sophie /Manègre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 OCT 1850\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 13 DEC 1940\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1098988@",
+        "1 FAMS @F_LAA_B139_JOSEPH_LAV1850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_GENEVIEVE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAY 1852\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 28 JUL 1929\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_782830@",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 FAMS @F_LAA_B139_GENEVIEVE_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_DENIS_FAFARD1847",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denis /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 NOV 1847",
+        "1 DEAT\n2 DATE 2 MAY 1918\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_782829@",
+        "1 FAMS @F_LAA_B139_GENEVIEVE_LAV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_PAUL_OLIVIER_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul-Olivier /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JUN 1857\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1464920@",
+        "1 BAPM\n2 DATE 12 JUN 1857\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 FAMS @F_LAA_B139_PAUL_OLIVIER@",
+        "1 FAMS @F_LAA_B139_PAUL_OLIVIER_BRISARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_PHILOMENE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Philomène-Amélina /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 APR 1852\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 5 MAR 1877\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1464921@",
+        "1 BAPM\n2 DATE 12 APR 1852\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 8 MAR 1877\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_PAUL_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ELISABETH_BRISARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /Brisard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 DEC 1853\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1464930@",
+        "1 BAPM\n2 DATE 15 DEC 1853\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_PAUL_OLIVIER_BRISARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_JEANNE_MANCE_BEAUFORT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne-Mance /Beaufort/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAY 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 SEP 1983\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1310141@",
+        "1 BAPM\n2 DATE 13 MAY 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 20 SEP 1983\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B139_ALBERTINE@",
+        "1 FAMS @F_LAA_B139_JEANNE_MANCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ALPHONSE_AUBUCHON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphonse /Aubuchon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 AUG 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 13 OCT 1993\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1310140@",
+        "1 BAPM\n2 DATE 23 AUG 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_JEANNE_MANCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_CHARLES_SAUCISSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Saucisse/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B139_SAUCISSE_1626@",
+        "1 FAMC @F_LAA_B139_ANTOINE_SAUCISSE_CHILD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_DAMIEN_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Damien-Denis /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 NOV 1872\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 5 OCT 1932\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1108478@",
+        "1 BAPM\n2 DATE 25 NOV 1872\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 10 OCT 1932\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_GENEVIEVE_LAV@",
+        "1 FAMS @F_LAA_B139_DAMIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_PARMELIA_MARCHAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Parmélia (Marie-Anne Valentine) /Marchand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 JUL 1871\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 DEC 1944\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1108479@",
+        "1 BAPM\n2 DATE 27 JUL 1871\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 11 DEC 1944\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_DAMIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_HORACE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Alphonse-Horace /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUN 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 12 MAR 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119741@",
+        "1 BAPM\n2 DATE 17 JUN 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 16 MAR 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_GENEVIEVE_LAV@",
+        "1 FAMS @F_LAA_B139_HORACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_DONALDA_MARCHAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne-Donalda /Marchand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1873\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 NOV 1968\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119742@",
+        "1 BURI\n2 DATE 28 NOV 1968\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_HORACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ROMEO_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roméo /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 DEC 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 30 JUL 1989\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119743@",
+        "1 BURI\n2 DATE 2 AUG 1989\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_HORACE@",
+        "1 FAMS @F_LAA_B139_ROMEO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_IMELDA_SYLVESTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Imelda /Sylvestre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUL 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 DEC 1982\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119744@",
+        "1 BURI\n2 DATE 7 DEC 1982\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_ROMEO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_AURORE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aurore /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUL 1895\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 20 JAN 1979\n2 PLAC Joliette, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1040093@",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_AURORE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ROSARIO_DRAINVILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosario /Drainville/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 OCT 1891\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 FEB 1980\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1040092@",
+        "1 BAPM\n2 DATE 14 OCT 1891\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 28 FEB 1980\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_AURORE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_JEANNETTE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeannette /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 APR 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 APR 1996\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1060089@",
+        "1 BAPM\n2 DATE 9 APR 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_JEANNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LUCIEN_DAUPHIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucien /Dauphin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 NOV 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 OCT 1969\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1025323@",
+        "1 BAPM\n2 DATE 26 NOV 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 25 OCT 1969\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_JEANNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_REGIS_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Régis /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 JUL 1879\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 27 AUG 1959\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1499308@",
+        "1 BAPM\n2 DATE 9 JUL 1879\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 31 AUG 1959\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "1 FAMS @F_LAA_B139_REGIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_ANNE_VADNAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne (Marianne) /Vadnais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 DEC 1888\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 27 AUG 1959",
+        "1 SOUR @S_LAA_B139_NOS_1499309@",
+        "1 BAPM\n2 DATE 4 DEC 1888\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_REGIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LUCILLE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucille /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 MAR 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 12 JUN 1996\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1352248@",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_LUCILLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_PHILIPPE_MOREL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Morel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JUN 1899\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1352247@",
+        "1 FAMS @F_LAA_B139_LUCILLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_PHILIBERT_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philibert /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 SEP 1898\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 8 JUL 1990\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119464@",
+        "1 BAPM\n2 DATE 6 SEP 1898\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 10 JUL 1990\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_PHILIBERT@",
+        "1 FAMS @F_LAA_B139_PHILIBERT_HETU@",
+        "1 FAMS @F_LAA_B139_PHILIBERT_LACOURSE@",
+        "1 SOUR @S_LAA_B139_PHILIBERT_TAXI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ALMA_DUFAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne-Alma /Dufault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 DEC 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 2 FEB 1964\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119465@",
+        "1 BAPM\n2 DATE 3 DEC 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 6 FEB 1964\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_PHILIBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LUCIE_ANNA_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite Lucie (Lucie-Anna) /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 NOV 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 NOV 1965\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1521678@",
+        "1 BAPM\n2 DATE 13 NOV 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_LUCIE_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_BERTRAND_VADNAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertrand /Vadnais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 NOV 1904\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 AUG 1972\n2 PLAC Saint-Jérôme, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1521677@",
+        "1 BAPM\n2 DATE 3 NOV 1904\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_LUCIE_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LOUIS_PHILIPPE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Philippe /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 SEP 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 15 JUL 1987\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1601053@",
+        "1 BAPM\n2 DATE 11 SEP 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 18 JUL 1987\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_LOUIS_PHILIPPE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARIE_BERTHE_DRAINVILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Berthe /Drainville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 AUG 1909\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 3 MAY 1981\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1601054@",
+        "1 BAPM\n2 DATE 11 AUG 1909\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 6 MAY 1981\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_LOUIS_PHILIPPE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_SYLVA_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylva /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 10 JUL 1983\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601137@",
+        "1 BAPM\n2 DATE 26 JAN 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 13 JUL 1983\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_SYLVA@",
+        "1 FAMS @F_LAA_B139_SYLVA_DUDEMAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ANGELINA_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelina /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1908",
+        "1 DEAT\n2 DATE 4 MAR 1968\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601138@",
+        "1 BURI\n2 DATE 7 MAR 1968\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B139_SYLVA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_BERTRAND_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertrand /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 OCT 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 JAN 1984\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1600743@",
+        "1 BAPM\n2 DATE 4 OCT 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 10 JAN 1984\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_BERTRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ANNETTE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Annette /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 NOV 1917",
+        "1 DEAT\n2 DATE 24 JAN 1984\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1600742@",
+        "1 BAPM\n2 DATE 12 NOV 1917",
+        "1 BURI\n2 DATE 27 JAN 1984\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_BERTRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_GERMAIN_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germain /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 JUL 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 18 MAR 1975\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1229801@",
+        "1 BURI\n2 DATE 22 MAR 1975\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@",
+        "1 FAMS @F_LAA_B139_GERMAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_THERESE_ROBERGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Roberge/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1918\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 1 JUL 2021\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1229802@",
+        "1 BAPM\n2 DATE 8 MAY 1918\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B139_GERMAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_LAURETTE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurette /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAY 1907\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 MAR 1988\n2 PLAC Sainte-Béatrix, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1032321@",
+        "1 BAPM\n2 DATE 19 MAY 1907\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 28 MAR 1988\n2 PLAC Sainte-Béatrix, Québec",
+        "1 FAMC @F_LAA_B139_HORACE@",
+        "1 FAMS @F_LAA_B139_LAURETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_MARCELLIN_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marcellin /Marcoux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 AUG 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 JAN 1998\n2 PLAC Sainte-Béatrix, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1032320@",
+        "1 BAPM\n2 DATE 4 AUG 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 17 JAN 1998\n2 PLAC Sainte-Béatrix, Québec",
+        "1 FAMS @F_LAA_B139_LAURETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_EXERINA_HETU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Exérina /Hétu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 SEP 1903\n2 PLAC Saint-Damien-de-Brandon, Québec",
+        "1 DEAT\n2 DATE 25 MAY 1976\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1601593@",
+        "1 BAPM\n2 DATE 7 SEP 1903\n2 PLAC Saint-Damien-de-Brandon, Québec",
+        "1 FAMS @F_LAA_B139_PHILIBERT_HETU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_FLORENCE_LACOURSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florence /Lacourse/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAR 1904\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 4 APR 1990\n2 PLAC Saint-Charles-Borromée, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1777279@",
+        "1 BAPM\n2 DATE 15 MAR 1904\n2 PLAC Saint-Barthélemy, Québec",
+        "1 FAMS @F_LAA_B139_PHILIBERT_LACOURSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_BLANDINE_DUDEMAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Blandine /Dudemaine/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1915",
+        "1 DEAT\n2 DATE 8 APR 1981\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601141@",
+        "1 BURI\n2 DATE 11 APR 1981\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B139_SYLVA_DUDEMAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ROBERTA_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roberta /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUL 1907\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 27 APR 1994\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1228102@",
+        "1 FAMC @F_LAA_B139_DAMIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_EMILIEN_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emilien /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 DEC 1914\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 5 SEP 1989\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1147135@",
+        "1 BURI\n2 DATE 8 SEP 1989\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_DAMIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ROSE_ALDA_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose-Alda /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 NOV 1904\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 27 JUN 1979\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1293811@",
+        "1 BAPM\n2 DATE 9 NOV 1904\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 30 JUN 1979\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_HORACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ELIANE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Éliane /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 APR 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 10 MAR 2004\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1228053@",
+        "1 FAMC @F_LAA_B139_HORACE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B139_ANDREA_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andréa /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 AUG 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 23 JUL 2017\n2 PLAC Joliette, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1295710@",
+        "1 BAPM\n2 DATE 31 AUG 1911\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B139_HORACE@",
+        "1 SOUR @S_LAA_B139_ANDREA_FAFARD_OBIT@"
       ]
     },
     {
@@ -142019,7 +143050,17 @@
         "1 HUSB @I_LAA_B130_LAV_PAUL1819@",
         "1 WIFE @I_LAA_B131_LAV_GENEVIEVE_GILBERT@",
         "1 MARR\n2 DATE 15 MAY 1843\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B131_LAV_GENEVIEVE_GILBERT@"
+        "1 SOUR @S_LAA_B131_LAV_GENEVIEVE_GILBERT@",
+        "1 CHIL @I_LAA_B139_LOUIS_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1086870@",
+        "1 CHIL @I_LAA_B139_EMELIE_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_2015584@",
+        "1 CHIL @I_LAA_B139_JOSEPH_LAV1850@",
+        "1 SOUR @S_LAA_B139_NOS_1098989@",
+        "1 CHIL @I_LAA_B139_GENEVIEVE_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_782830@",
+        "1 CHIL @I_LAA_B139_PAUL_OLIVIER_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1464920@"
       ]
     },
     {
@@ -142143,7 +143184,9 @@
         "1 CHIL @I_LAA_B138_JOSEPH_LAVALLEE@",
         "1 SOUR @S_LAA_B138_NOS_1247245@",
         "1 CHIL @I_LAA_B138_ALICE_LAVALLEE@",
-        "1 SOUR @S_LAA_B138_NOS_1521623@"
+        "1 SOUR @S_LAA_B138_NOS_1521623@",
+        "1 CHIL @I_LAA_B139_ALBERTINE_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1311166@"
       ]
     },
     {
@@ -142342,7 +143385,9 @@
         "1 HUSB @I_LAA_B132_BRISSETTE_JOSEPH@",
         "1 WIFE @I_LAA_B132_CABANA_OLIVINE@",
         "1 MARR\n2 DATE 27 JAN 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B132_NOS_1150900@"
+        "1 SOUR @S_LAA_B132_NOS_1150900@",
+        "1 CHIL @I_LAA_B139_MARIE_ANNE_COURCHESNE@",
+        "1 SOUR @S_LAA_B139_NOS_1490781@"
       ]
     },
     {
@@ -143640,7 +144685,11 @@
         "1 CHIL @I_LAA_B138_TURGIS_GENEVIEVE@",
         "1 CHIL @I_LAA_B138_TURGIS_ROGERE@",
         "1 CHIL @I_LAA_B138_TURGIS_PERRETTE@",
-        "1 CHIL @I_LAA_B138_TURGIS_ADRIEN@"
+        "1 CHIL @I_LAA_B138_TURGIS_ADRIEN@",
+        "1 MARR\n2 DATE BEF 12 FEB 1576\n2 PLAC Paris, France",
+        "1 SOUR @S_LAA_B139_TURGIS_LABORDE@",
+        "1 CHIL @I_LAA_B139_TURGIS_MARIE@",
+        "1 CHIL @I_LAA_B139_TURGIS_MARGUERITE@"
       ]
     },
     {
@@ -143796,7 +144845,9 @@
         "1 HUSB @I_LAA_B138_CHAMPAGNE_PIERRE@",
         "1 WIFE @I_LAA_B138_MARGUERITE_BOURG@",
         "1 MARR\n2 DATE 27 JUL 1875\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B138_NOS_1161262@"
+        "1 SOUR @S_LAA_B138_NOS_1161262@",
+        "1 CHIL @I_LAA_B139_GEORGE_ANTOINE_BEAUGRAND@",
+        "1 SOUR @S_LAA_B139_NOS_1574755@"
       ]
     },
     {
@@ -143820,7 +144871,9 @@
         "1 HUSB @I_LAA_B138_CHAMPAGNE_OCTAVIEN@",
         "1 WIFE @I_LAA_B138_ELOISE_ROUSSEAU@",
         "1 MARR\n2 DATE 8 FEB 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B138_NOS_1458857@"
+        "1 SOUR @S_LAA_B138_NOS_1458857@",
+        "1 CHIL @I_LAA_B139_JOSEPH_CHAMPAGNE@",
+        "1 SOUR @S_LAA_B139_NOS_1491752@"
       ]
     },
     {
@@ -143888,7 +144941,9 @@
         "1 CHIL @I_LAA_B138_LAVDESC_BERTHE@",
         "1 SOUR @S_LAA_B138_NOS_1598930@",
         "1 CHIL @I_LAA_B138_LAVDESC_LUCIEN@",
-        "1 SOUR @S_LAA_B138_NOS_1247247@"
+        "1 SOUR @S_LAA_B138_NOS_1247247@",
+        "1 CHIL @I_LAA_B139_JOSEPH_OCTAVE_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1929434@"
       ]
     },
     {
@@ -144014,6 +145069,431 @@
         "1 HUSB @I_LAA_B138_JOSEPH_WENCPAL@",
         "1 WIFE @I_LAA_B137_SALOMIA_BRAZIS@",
         "1 SOUR @S_LAA_B138_WENCPAL_1940@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_GUILLAUME_DUBOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B138_TURGIS_GUILLAUME@",
+        "1 WIFE @I_LAA_B139_MARIE_DUBOIS@",
+        "1 MARR\n2 DATE BEF 1596\n2 PLAC Paris, France",
+        "1 SOUR @S_LAA_B139_GUILLAUME_LABORDE@",
+        "1 CHIL @I_LAA_B139_TURGIS_LAMBERT@",
+        "1 CHIL @I_LAA_B139_TURGIS_THOMAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_AMELIA_HULTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_LUCIUS_HULTS@",
+        "1 WIFE @I_LAA_B137_JESSMAN_AMELIA@",
+        "1 MARR\n2 DATE BET 23 MAR 1946 AND 8 SEP 1955",
+        "1 SOUR @S_LAA_B139_HULTS_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_ALBERTINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_CUTHBERT_BEAUFORT@",
+        "1 WIFE @I_LAA_B139_ALBERTINE_LAV@",
+        "1 MARR\n2 DATE 5 FEB 1907\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1311165@",
+        "1 CHIL @I_LAA_B139_JEANNE_MANCE_BEAUFORT@",
+        "1 SOUR @S_LAA_B139_NOS_1310141@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_JOSEPH_OCTAVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_JOSEPH_OCTAVE_LAV@",
+        "1 WIFE @I_LAA_B139_MARIE_ANTOINETTE_DUTEAU@",
+        "1 MARR\n2 DATE 15 OCT 1919\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1929435@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_JOSEPH_CHAMPAGNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_JOSEPH_CHAMPAGNE@",
+        "1 WIFE @I_LAA_B139_MARIE_ROSA_BOURGEAULT@",
+        "1 MARR\n2 DATE 14 JAN 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1491753@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_GEORGE_ANTOINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_GEORGE_ANTOINE_BEAUGRAND@",
+        "1 WIFE @I_LAA_B139_LOUISE_FONTAINE@",
+        "1 MARR\n2 DATE 17 NOV 1942\n2 PLAC Nativity BVM, Willimansett, Massachusetts",
+        "1 SOUR @S_LAA_B139_NOS_1574756@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_MARIE_ANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_EUGENE_BONIN@",
+        "1 WIFE @I_LAA_B139_MARIE_ANNE_COURCHESNE@",
+        "1 MARR\n2 DATE 8 JAN 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1490782@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_LOUIS_LAV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_LOUIS_LAV@",
+        "1 WIFE @I_LAA_B139_PHILOMENE_DAUPHIN@",
+        "1 MARR\n2 DATE 25 JUL 1864\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1086869@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_EMELIE_LAV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_CHARLES_DOLPHIS_LAV@",
+        "1 WIFE @I_LAA_B139_EMELIE_LAV@",
+        "1 MARR\n2 DATE 4 APR 1864\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_2015583@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_JOSEPH_LAV1850",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_JOSEPH_LAV1850@",
+        "1 WIFE @I_LAA_B139_CLEOPHEE_MANEGRE@",
+        "1 MARR\n2 DATE 24 FEB 1873\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1098988@",
+        "1 CHIL @I_LAA_B139_REGIS_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1499308@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_GENEVIEVE_LAV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_DENIS_FAFARD1847@",
+        "1 WIFE @I_LAA_B139_GENEVIEVE_LAV@",
+        "1 MARR\n2 DATE 15 JAN 1872\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_782829@",
+        "1 CHIL @I_LAA_B139_DAMIEN_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1108478@",
+        "1 CHIL @I_LAA_B139_HORACE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1119741@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_PAUL_OLIVIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PAUL_OLIVIER_LAV@",
+        "1 WIFE @I_LAA_B139_MARIE_PHILOMENE_GOULET@",
+        "1 MARR\n2 DATE 28 FEB 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1464921@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_PAUL_OLIVIER_BRISARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PAUL_OLIVIER_LAV@",
+        "1 WIFE @I_LAA_B139_ELISABETH_BRISARD@",
+        "1 MARR\n2 DATE 17 FEB 1879\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1464930@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_JEANNE_MANCE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_ALPHONSE_AUBUCHON@",
+        "1 WIFE @I_LAA_B139_JEANNE_MANCE_BEAUFORT@",
+        "1 MARR\n2 DATE 15 MAY 1939\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1310140@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_ANTOINE_SAUCISSE_CHILD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B138_ANTOINE_SAULSISSE@",
+        "1 CHIL @I_LAA_B139_CHARLES_SAUCISSE@",
+        "1 SOUR @S_LAA_B139_SAUCISSE_1626@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_DAMIEN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_DAMIEN_FAFARD@",
+        "1 WIFE @I_LAA_B139_PARMELIA_MARCHAND@",
+        "1 MARR\n2 DATE 10 JAN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1108479@",
+        "1 CHIL @I_LAA_B139_AURORE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1040093@",
+        "1 CHIL @I_LAA_B139_JEANNETTE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1060089@",
+        "1 CHIL @I_LAA_B139_LUCILLE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1352248@",
+        "1 CHIL @I_LAA_B139_PHILIBERT_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1119464@",
+        "1 CHIL @I_LAA_B139_LUCIE_ANNA_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1521678@",
+        "1 CHIL @I_LAA_B139_LOUIS_PHILIPPE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1601053@",
+        "1 CHIL @I_LAA_B139_SYLVA_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1601137@",
+        "1 CHIL @I_LAA_B139_BERTRAND_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1600743@",
+        "1 CHIL @I_LAA_B139_GERMAIN_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1229801@",
+        "1 CHIL @I_LAA_B139_ROBERTA_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1228102@",
+        "1 CHIL @I_LAA_B139_EMILIEN_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1147135@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_HORACE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_HORACE_FAFARD@",
+        "1 WIFE @I_LAA_B139_DONALDA_MARCHAND@",
+        "1 MARR\n2 DATE 12 JAN 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119742@",
+        "1 CHIL @I_LAA_B139_ROMEO_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1119743@",
+        "1 CHIL @I_LAA_B139_LAURETTE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1032321@",
+        "1 CHIL @I_LAA_B139_ROSE_ALDA_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1293811@",
+        "1 CHIL @I_LAA_B139_ELIANE_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1228053@",
+        "1 CHIL @I_LAA_B139_ANDREA_FAFARD@",
+        "1 SOUR @S_LAA_B139_NOS_1295710@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_ROMEO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_ROMEO_FAFARD@",
+        "1 WIFE @I_LAA_B139_IMELDA_SYLVESTRE@",
+        "1 MARR\n2 DATE 3 JAN 1928\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119744@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_AURORE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_ROSARIO_DRAINVILLE@",
+        "1 WIFE @I_LAA_B139_AURORE_FAFARD@",
+        "1 MARR\n2 DATE 11 JAN 1916\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1040092@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_JEANNETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_LUCIEN_DAUPHIN@",
+        "1 WIFE @I_LAA_B139_JEANNETTE_FAFARD@",
+        "1 MARR\n2 DATE 16 JAN 1937\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1025323@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_REGIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_REGIS_LAV@",
+        "1 WIFE @I_LAA_B139_MARIE_ANNE_VADNAIS@",
+        "1 MARR\n2 DATE 7 JAN 1908\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1499309@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_LUCILLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PHILIPPE_MOREL@",
+        "1 WIFE @I_LAA_B139_LUCILLE_FAFARD@",
+        "1 MARR\n2 DATE 10 JAN 1922\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1352247@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_PHILIBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PHILIBERT_FAFARD@",
+        "1 WIFE @I_LAA_B139_ALMA_DUFAULT@",
+        "1 MARR\n2 DATE 20 OCT 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1119465@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_LUCIE_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_BERTRAND_VADNAIS@",
+        "1 WIFE @I_LAA_B139_LUCIE_ANNA_FAFARD@",
+        "1 MARR\n2 DATE 15 JAN 1929\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1521677@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_LOUIS_PHILIPPE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_LOUIS_PHILIPPE_FAFARD@",
+        "1 WIFE @I_LAA_B139_MARIE_BERTHE_DRAINVILLE@",
+        "1 MARR\n2 DATE 4 AUG 1937\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1601054@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_SYLVA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_SYLVA_FAFARD@",
+        "1 WIFE @I_LAA_B139_ANGELINA_LAV@",
+        "1 MARR\n2 DATE 30 DEC 1939\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601138@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_BERTRAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_BERTRAND_FAFARD@",
+        "1 WIFE @I_LAA_B139_ANNETTE_FAFARD@",
+        "1 MARR\n2 DATE 19 JUN 1946\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1600742@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_GERMAIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_GERMAIN_FAFARD@",
+        "1 WIFE @I_LAA_B139_THERESE_ROBERGE@",
+        "1 MARR\n2 DATE 16 AUG 1939\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1229802@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_LAURETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_MARCELLIN_MARCOUX@",
+        "1 WIFE @I_LAA_B139_LAURETTE_FAFARD@",
+        "1 MARR\n2 DATE 10 AUG 1935\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B139_NOS_1032320@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_PHILIBERT_HETU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PHILIBERT_FAFARD@",
+        "1 WIFE @I_LAA_B139_EXERINA_HETU@",
+        "1 MARR\n2 DATE 20 JUN 1964\n2 PLAC Saint-Damien-de-Brandon, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601593@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_PHILIBERT_LACOURSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_PHILIBERT_FAFARD@",
+        "1 WIFE @I_LAA_B139_FLORENCE_LACOURSE@",
+        "1 MARR\n2 DATE 11 APR 1977\n2 PLAC Notre-Dame-des-Prairies, Joliette, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1777279@"
+      ]
+    },
+    {
+      "id": "F_LAA_B139_SYLVA_DUDEMAINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B139_SYLVA_FAFARD@",
+        "1 WIFE @I_LAA_B139_BLANDINE_DUDEMAINE@",
+        "1 MARR\n2 DATE 11 MAY 1974\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B139_NOS_1601141@"
       ]
     },
     {
@@ -184926,6 +186406,36 @@
       ]
     },
     {
+      "id": "S_LAA_B139_HELENA_JESSMAN_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL In re Estate of Helena Jessman, 197 Ill App3d414 (1990), original published appellate decision, died 27 July 1985 aged90, sister Katherine Jessman also Katherine Gordon deceased by suit; other will beneficiaries not relatives.",
+        "1 WWW https://www.leagle.com/decision/1990611197illapp3d4141562"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_JESSMAN_EVERGREEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Historical Society 2023 Evergreen Cemetery register p47, Mildred Amelia Jessman Hults died 10 July1973 Vandalia Hospital; twin John Peter Jr, birth date 1 June1901 per transcriber conflicts with other Hults source 3 June1901. Katherine born10 Mar1900 died23 Dec1987, married George B Gordon 1969; survived stepdaughter, no biological daughter proven.",
+        "1 WWW https://www.kinmundyhistoricalsociety.org/Cemeteries/Cem%20-%20Evergreen.pdf#page=47"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_HULTS_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Historical Society Hults genealogy, transcribed obituary 15 September 1955: Lucius E Lutie Hults b11 May1892 Alma Twp, died8 Sep1955 Marion County, wife Amelia Jessman. Amelia birth on this compilation conflicting with existing June1901 date; no change.",
+        "1 WWW https://kinmundyhistoricalsociety.org/Stephen%20Frakes%20collection/Family%20Genealogies/Hults%20Family%20by%20Stephen%20Frakes%20-%20modified.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B137_UBALDINE_TOPONYMIE",
       "kind": "SOUR",
       "before": null,
@@ -185046,6 +186556,26 @@
       ]
     },
     {
+      "id": "S_LAA_B139_TURGIS_LABORDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 115538, cited Fichier Laborde Paris parish artisans, Guyon Turgis buried 6 April 1609 Saint-Innocent cemetery, marriage to Marie Condot before 12 Feb1576. Additional daughters recorded as Marie and Marguerite; not identified in 1609 inventory. Specific cited compilation, original uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=115538"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_TURGIS_LABORDE_BNF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bibliothèque nationale de France, Fichier Laborde, NAF12192 vol155 cards63249–63656, Trei–Turgi; manuscript extracts from Paris parish records destroyed 1871. Scan not accessible during review.",
+        "1 WWW https://gallica.bnf.fr/ark:/12148/btv1b10000667j/f1.item"
+      ]
+    },
+    {
       "id": "S_LAA_B138_GUEDON_1615",
       "kind": "SOUR",
       "before": null,
@@ -185063,6 +186593,36 @@
       "add": [
         "1 TITL Familles Parisiennes transcription of 1609 probate inventory, same archival reference, death 5 April 1609; children also Rogère wife of Antoine Saulsisse, Perrette wife of Jacques Bocquet, Adrien age20. Original scan uninspected.",
         "1 WWW https://famillesparisiennes.org/patro/tu.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_GUILLAUME_LABORDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 212760 cites Fichier Laborde: Guillaume Turgis master mason, married Marie Dubois before 1596; sons Lambert baptized 24 Sep1596 and Thomas 18 Oct1603 Saint-Eustache, Paris. Original uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=212760"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_GUILLAUME_1637",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Transcription of notarial act MC/ET/II/154, 17 Jan1637, Guillaume Turgis master mason and wife Marie Dubois. Original uninspected.",
+        "1 WWW https://gw.geneanet.org/henrene?lang=en&n=dubois&oc=14&p=marie"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_SAUCISSE_1626",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Familles Parisiennes estate index rows293–294 7 Feb1626 names deceased Antoine Saucisse, Paris bourgeois, widow Rogère Turgis and son Charles, writer. Original inventory uninspected; Charles maternity not established.",
+        "1 WWW https://famillesparisiennes.org/patro/sau.html"
       ]
     },
     {
@@ -185513,6 +187073,636 @@
       "add": [
         "1 TITL Illinois Courts Commission order, In re Louis W. Kizas N.R.1174, Cook County associate judge resigned effective 30 September 1967. Official order.",
         "1 WWW https://www.illinoiscourtscommission.gov/Resources/c6d574c0-f5b1-44ab-8b2e-b21c4c714be9/N.R.%201174%20In%20re%20Kizas.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_TURGIS_BAPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Familles Parisiennes parish extracts, 24 Sep1596 Lambert baptism at Saint-Eustache, godmother Rogère Turgis daughter of Guion master mason; separate baptism Thomas 18 Oct1603.",
+        "1 WWW https://famillesparisiennes.org/patro/tu.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_HULTS_MIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Evergreen Cemetery compiled transcription p399; marker Illinois Pvt US Army World War I, birth 11 May1893 vs draft card 11 May1894 and genealogy 1892. No combat established.",
+        "1 WWW https://www.yumpu.com/en/document/view/54212375/evergreen-cemetery"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1311166",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1311166 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1311166"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1311165",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1311165 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1311165"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1929434",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1929434 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1929434"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1929435",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1929435 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1929435"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1491752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1491752 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1491752"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1491753",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1491753 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1491753"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1574755",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1574755 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1574755"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1574756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1574756 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1574756"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1490781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1490781 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1490781"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1490782",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1490782 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1490782"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1086870",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1086870 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1086870"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1086869",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1086869 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1086869"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_2015584",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 2015584 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015584"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_2015583",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 2015583 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2015583"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1098989",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1098989 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1098989"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1098988",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1098988 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1098988"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_782830",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 782830 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=782830"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_782829",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 782829 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=782829"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1464920",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1464920 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1464920"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1464921",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1464921 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1464921"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1464930",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1464930 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1464930"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1310141",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1310141 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1310141"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1310140",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1310140 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1310140"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1108478",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1108478 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1108478"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1108479",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1108479 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1108479"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119741",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119741 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119741"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119742 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119742"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119743 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119743"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119744",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119744 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119744"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1040093",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1040093 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1040093"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1040092",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1040092 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1040092"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1060089",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1060089 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1060089"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1025323",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1025323 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1025323"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1499308",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1499308 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1499308"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1499309",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1499309 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1499309"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1352248",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1352248 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1352248"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1352247",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1352247 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1352247"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119464",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119464 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119464"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_PHILIBERT_TAXI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Cuthbert municipal bulletin September 2012 p20 identifies Philibert Fafard among local taxi operators.",
+        "1 WWW https://st-cuthbert.qc.ca/wp-content/uploads/2021/05/septembre-2012-compressed.pdf#page=20"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1119465",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1119465 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119465"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1521678",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1521678 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1521678"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1521677",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1521677 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1521677"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601053",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601053 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601053"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601054",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601054 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601054"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601137",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601137 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601137"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601138",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601138 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601138"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1600743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1600743 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1600743"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1600742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1600742 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1600742"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1229801",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1229801 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1229801"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1229802",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1229802 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1229802"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1032321",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1032321 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1032321"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1032320",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1032320 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1032320"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601593",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601593 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601593"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1777279",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1777279 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1777279"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1601141",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1601141 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1601141"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1228102",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1228102 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1228102"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1147135",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1147135 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1147135"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1293811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1293811 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1293811"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1228053",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1228053 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1228053"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_NOS_1295710",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec family parish and civil records as cited; NosOrigines 1295710 cited parish/vital compilation, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1295710"
+      ]
+    },
+    {
+      "id": "S_LAA_B139_ANDREA_FAFARD_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original obituary Andréa Fafard died 23 July 2017 aged105, Joliette; burial 19 August Saint-Cuthbert.",
+        "1 WWW https://www.inmemoriam.ca/voir-annonce-2274699-andrea-fafard.html"
       ]
     },
     {

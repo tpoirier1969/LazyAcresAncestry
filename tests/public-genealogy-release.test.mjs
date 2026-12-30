@@ -19,6 +19,15 @@ assert.equal(after.families.get('F_LAA_B148_904278').children.length,2);
 assert.equal(after.families.get('F_LAA_B148_1851901').children.length,2);
 assert.deepEqual(after.families.get('F_LAA_B148_SOFIA_ISRAEL').children,['I_LAA_B148_ISRAEL_ARGILLANDER_JR','I_LAA_B148_ANNA_ELISABET_ARGILLANDER','I_LAA_B148_HELENA_SOFIA_ARGILLANDER']);
 assert.deepEqual(after.individuals.get('I352330950284').famc,before.individuals.get('I352330950284').famc);
+assert(!after.families.has('F1191'));
+assert(!after.families.has('F1738'));
+assert(!after.families.has('F1839'));
+for(const id of ['I350142664673','I350142664674','I352460268071','I352460268087','I352460268574','I352460268629','I40539172038']) assert(!after.individuals.has(id));
+assert(patch.aliases.some(([from,to])=>from==='I40539172038'&&to==='I40539172040'));
+assert.equal(after.families.get('F_LAA_B149_BAILLON_MARLE').children[0],'I_LAA_B149_CATHERINE_BAILLON');
+assert(after.families.get('F_LAA_B149_FABIEN_GAUTHIER').children.includes('I_LAA_H1645_ZOE_W'));
+assert.deepEqual(after.families.get('F_LAA_H1645_ZOE').children,['I_LAA_H2245_1610428', 'I_LAA_H2245_1610563', 'I_LAA_H2245_1611240', 'I_LAA_H2245_1612247', 'I_LAA_H2245_1612873', 'I_LAA_H2245_2346007', 'I_LAA_H2245_2365245']);
+
 
 assert.deepEqual(after.warnings,[]);
 const changedIds=new Set(patch.entries.map(r=>r.id));

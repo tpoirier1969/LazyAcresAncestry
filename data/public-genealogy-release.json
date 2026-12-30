@@ -43767,10 +43767,13 @@
       "add": [
         "1 NAME Fabien /Poirier/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 15 APR 1775",
-        "1 DEAT\n2 DATE 4 JUN 1852",
         "1 SOUR @S_LAA_H1445_CHICHE@",
-        "1 FAMC @F_LAA_H1445_CHICHE@"
+        "1 FAMC @F_LAA_H1445_CHICHE@",
+        "1 SOUR @S_LAA_B149_NOS_920565@",
+        "1 BIRT\n2 DATE 15 APR 1775\n2 PLAC Carleton, Québec, Canada",
+        "1 DEAT\n2 DATE 4 JUN 1852\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_FABIEN_DROUIN@",
+        "1 FAMS @F_LAA_B149_FABIEN_GAUTHIER@"
       ]
     },
     {
@@ -44948,10 +44951,12 @@
       "add": [
         "1 NAME Joseph /Poirier/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 21 FEB 1822",
-        "1 DEAT Y\n2 DATE 27 JUN 1905",
         "1 FAMS @F_LAA_H1645_ZOE@",
-        "1 SOUR @S_LAA_H1645_2321403@"
+        "1 SOUR @S_LAA_H1645_2321403@",
+        "1 SOUR @S_LAA_B149_NOS_2321402@",
+        "1 BIRT\n2 DATE 21 FEB 1822\n2 PLAC Saint-Bonaventure-de-Hamilton, Québec, Canada",
+        "1 DEAT\n2 DATE 27 JUN 1905\n2 PLAC Saint-Charles-de-Caplan, Québec, Canada",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@"
       ]
     },
     {
@@ -104958,7 +104963,10 @@
         "1 SOUR @S_LAA_B138_WENCPAL_1940@",
         "1 SOUR @S_LAA_B137_SALOMIA_OBIT@",
         "1 SOUR @S_LAA_B138_KIZAS_JUDGE@",
-        "1 FAMC @F_LAA_B138_SALOMIA_KIZAS_CHILDREN@"
+        "1 FAMC @F_LAA_B138_SALOMIA_KIZAS_CHILDREN@",
+        "1 SOUR @S_LAA_B149_KIZAS_ATTORNEY@",
+        "1 SOUR @S_LAA_B149_KIZAS_JUSTICE@",
+        "1 SOUR @S_LAA_B149_KIZAS_JUDGE@"
       ]
     },
     {
@@ -109888,6 +109896,532 @@
         "1 FAMS @F_LAA_B148_SOFIA_ISRAEL@",
         "1 SOUR @S_LAA_B148_ARGILLANDER_STUDY@",
         "1 SOUR @S_LAA_B148_ARGILLANDER_ASSOC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_920566",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Gauthier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1778",
+        "1 DEAT\n2 DATE 6 APR 1871\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920566@",
+        "1 BURI\n2 DATE 8 APR 1871\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B149_FABIEN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_1598206",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1800\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 3 APR 1816",
+        "1 SOUR @S_LAA_B149_NOS_1598206@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_1597825",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanne /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JUN 1812\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 22 JUN 1812",
+        "1 SOUR @S_LAA_B149_NOS_1597825@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_1598312",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nazaire /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 OCT 1816\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_1598312@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_602436",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Apolline /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 OCT 1801\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 15 JUL 1868",
+        "1 SOUR @S_LAA_B149_NOS_602436@",
+        "1 BURI\n2 DATE 15 JUL 1868\n2 PLAC Caplan, Québec, Canada",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_602435@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_920621",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dorothée /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 AUG 1803\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920621@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_920862@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_654221",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 NOV 1804\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 23 FEB 1829",
+        "1 SOUR @S_LAA_B149_NOS_654221@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_511805@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_920591",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Flavien /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 FEB 1806\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920591@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_920592@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_922446",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1810",
+        "1 DEAT\n2 DATE 13 MAR 1883",
+        "1 SOUR @S_LAA_B149_NOS_922446@",
+        "1 BAPM\n2 DATE 13 JUN 1810\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 16 MAR 1883\n2 PLAC Caplan, Québec, Canada",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_922445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_2029319",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 NOV 1813\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 30 NOV 1875",
+        "1 SOUR @S_LAA_B149_NOS_2029319@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_2029320@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_2319118",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 JUN 1815\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 6 DEC 1903",
+        "1 SOUR @S_LAA_B149_NOS_2319118@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_2319119@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_1460352",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adèle /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 NOV 1819\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 24 MAR 1855",
+        "1 SOUR @S_LAA_B149_NOS_1460352@",
+        "1 FAMC @F_LAA_B149_FABIEN_GAUTHIER@",
+        "1 FAMS @F_LAA_B149_1460351@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_602435",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAY 1796",
+        "1 DEAT\n2 DATE 4 MAY 1871",
+        "1 SOUR @S_LAA_B149_NOS_602435@",
+        "1 BAPM\n2 DATE 19 JUN 1796",
+        "1 FAMS @F_LAA_B149_602435@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_920862",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel-Magloire /Boutin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 FEB 1792\n2 PLAC Saint-François-de-la-Rivière-du-Sud, Québec, Canada",
+        "1 DEAT\n2 DATE 4 DEC 1870\n2 PLAC Grande-Rivière, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920862@",
+        "1 BAPM\n2 DATE 2 FEB 1792\n2 PLAC Saint-François-de-la-Rivière-du-Sud, Québec, Canada",
+        "1 BURI\n2 DATE 6 DEC 1870\n2 PLAC Grande-Rivière, Québec, Canada",
+        "1 FAMS @F_LAA_B149_920862@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_511805",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques-Triphon /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 OCT 1800",
+        "1 SOUR @S_LAA_B149_NOS_511805@",
+        "1 BAPM\n2 DATE 5 OCT 1800",
+        "1 FAMS @F_LAA_B149_511805@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_920592",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reine /LeBlanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 MAY 1824\n2 PLAC Anse-Sainte-Hélène, Québec, Canada",
+        "1 DEAT\n2 DATE 13 FEB 1911",
+        "1 SOUR @S_LAA_B149_NOS_920592@",
+        "1 BAPM\n2 DATE 13 JUN 1824\n2 PLAC Carleton, Québec, Canada",
+        "1 FAMS @F_LAA_B149_920592@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_922445",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 MAR 1808",
+        "1 DEAT\n2 DATE 17 JUN 1880\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_922445@",
+        "1 BAPM\n2 DATE 26 DEC 1808",
+        "1 BURI\n2 DATE 19 JUN 1880\n2 PLAC Caplan, Québec, Canada",
+        "1 FAMS @F_LAA_B149_922445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_2029320",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Albert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1845\n2 PLAC New Brunswick, Canada",
+        "1 SOUR @S_LAA_B149_NOS_2029320@",
+        "1 FAMS @F_LAA_B149_2029320@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_2319119",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Janvier /Henry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JAN 1818",
+        "1 DEAT\n2 DATE 24 APR 1888",
+        "1 SOUR @S_LAA_B149_NOS_2319119@",
+        "1 FAMS @F_LAA_B149_2319119@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_1460351",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raphaël-Raoul /Pritchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 NOV 1811",
+        "1 DEAT\n2 DATE 13 JAN 1901",
+        "1 SOUR @S_LAA_B149_NOS_1460351@",
+        "1 BAPM\n2 DATE 23 FEB 1812\n2 PLAC Carleton, Québec, Canada",
+        "1 FAMS @F_LAA_B149_1460351@"
+      ]
+    },
+    {
+      "id": "I40539172030",
+      "kind": "INDI",
+      "before": "27bd26ddb4f35db82fe6b93cd6cbe96509c931c9ca2c5014ebe4d200cc249ae2",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1602\n2 PLAC Fribourg, Switzerland",
+        "1 BURI\n2 DATE 15 OCT 1669\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 SOUR @S_LAA_B149_MIVILLE_JACQUES_BAPTISM@",
+        "1 SOUR @S_LAA_B149_PIERRE_MIVILLE_HLS@",
+        "1 SOUR @S_LAA_B149_MIVILLE_GODPARENTS@"
+      ]
+    },
+    {
+      "id": "I40539172034",
+      "kind": "INDI",
+      "before": "8aacf2cafac17a9e3365021b214c967bfefb94c0c197d3e936438a969d71e57d",
+      "drop": [
+        "1 FAMC @F1191@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1607\n2 PLAC Saint-Germain, Saintonge, France",
+        "1 BURI\n2 DATE 11 OCT 1676\n2 PLAC Lévis, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 SOUR @S_LAA_B149_MAUGIS_PARENTAGE@",
+        "1 SOUR @S_LAA_B149_MIVILLE_JACQUES_BAPTISM@",
+        "1 SOUR @S_LAA_B149_BAILLON_ACGS@"
+      ]
+    },
+    {
+      "id": "I40539172044",
+      "kind": "INDI",
+      "before": "d05991f4d38b0430d3877e539fca19a7bcabce245af25e962def4067b1ebba90",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1632\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 BAPM\n2 DATE 13 DEC 1632\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 DEAT\n2 DATE 5 SEP 1702\n2 PLAC Québec (Hôtel-Dieu), Nouvelle-France"
+      ]
+    },
+    {
+      "id": "I40538616203",
+      "kind": "INDI",
+      "before": "1c5ee84eabd826fdb779e39d62d83df8bdcab62f2b886877ea1396e41063f11b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1634\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 BAPM\n2 DATE 16 MAY 1634\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 BURI\n2 DATE 24 NOV 1711\n2 PLAC Rivière-Ouelle, Nouvelle-France"
+      ]
+    },
+    {
+      "id": "I40539172043",
+      "kind": "INDI",
+      "before": "484eb3217cc1bbb2cbb6f16d4aff255bd40a07050a03d60d5221b5489623db1a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1636\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 BAPM\n2 DATE 18 NOV 1636\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 DEAT\n2 DATE AFT 16 SEP 1708\n2 PLAC Château-Richer, Nouvelle-France",
+        "1 FAMS @F_LAA_B149_MADELEINE_CAUCHON@"
+      ]
+    },
+    {
+      "id": "I40539172041",
+      "kind": "INDI",
+      "before": "4ff0a3689d509060db7279fa0b9611fd1c8afa52487976fada2cb355b62e0177",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1630",
+        "1 DEAT\n2 DATE BEF 12 NOV 1635",
+        "1 BURI\n2 DATE 11 NOV 1635\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@"
+      ]
+    },
+    {
+      "id": "I40539172040",
+      "kind": "INDI",
+      "before": "f1bb28d8b708b20189c909a67b94b330e7f6dc034b5664df34815dbcaeb8dcbf",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Aimée /Miville/",
+        "1 NAME Martine Aimee /Miville/",
+        "1 BIRT\n2 DATE ABT 1635\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 BAPM\n2 DATE 12 AUG 1635\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 DEAT\n2 DATE 9 DEC 1713\n2 PLAC Sainte-Anne-de-Beaupré, Nouvelle-France",
+        "1 BURI\n2 DATE 10 DEC 1713\n2 PLAC Sainte-Anne-de-Beaupré, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@",
+        "1 FAMS @F_LAA_B149_AIMEE_GIGUERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_ROBERT_GIGUERE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /Giguère/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1616\n2 PLAC Tourouvre, Orne, France",
+        "1 DEAT\n2 DATE AUG 1709\n2 PLAC Sainte-Anne-de-Beaupré, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_GIGUERE_FO@",
+        "1 BAPM\n2 DATE 9 MAR 1616\n2 PLAC Tourouvre (St-Aubin), Orne, France",
+        "1 FAMS @F_LAA_B149_AIMEE_GIGUERE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_JEAN_CAUCHON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Cauchon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1627\n2 PLAC Dieppe, France",
+        "1 DEAT\n2 DATE 2 SEP 1693\n2 PLAC Château-Richer, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_CAUCHON_FO@",
+        "1 FAMC @F1716@",
+        "1 FAMS @F_LAA_B149_MADELEINE_CAUCHON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_CATHERINE_BAILLON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /de Baillon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1645\n2 PLAC Les Layes, Yvelines, France",
+        "1 DEAT\n2 DATE 30 JAN 1688\n2 PLAC Rivière-Ouelle, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_BAILLON_FO@",
+        "1 SOUR @S_LAA_B149_BAILLON_ACGS@",
+        "1 FAMS @F_LAA_B149_JACQUES_BAILLON@",
+        "1 FAMC @F_LAA_B149_BAILLON_MARLE@"
+      ]
+    },
+    {
+      "id": "I40539172035",
+      "kind": "INDI",
+      "before": "f3d0ff02c0dea1b307a4ecdc91631ea01b7d0e040312155de59af1eec4a535c6",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 2 MAY 1639\n2 PLAC Hiers (Saint-Hilaire), Charente-Maritime, France",
+        "1 BURI\n2 DATE 28 JAN 1688\n2 PLAC Rivière-Ouelle, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_MIVILLE_JACQUES_BAPTISM@",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@",
+        "1 FAMS @F_LAA_B149_JACQUES_BAILLON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_ALPHONSE_BAILLON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphonse /de Baillon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 5 OCT 1648 AND 23 NOV 1648",
+        "1 SOUR @S_LAA_B149_BAILLON_FO@",
+        "1 FAMS @F_LAA_B149_BAILLON_MARLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_LOUISE_MARLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /de Marle/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1612",
+        "1 DEAT\n2 DATE BEF 22 FEB 1680",
+        "1 SOUR @S_LAA_B149_BAILLON_FO@",
+        "1 BAPM\n2 DATE 14 NOV 1612\n2 PLAC Gometz-la-Ville, France",
+        "1 BURI\n2 DATE 21 FEB 1680\n2 PLAC Les Layes, France",
+        "1 FAMS @F_LAA_B149_BAILLON_MARLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B149_ANTOINE_POULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Paulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1655",
+        "1 SOUR @S_LAA_B149_SUZANNE_FO@",
+        "1 NAME Antoine /Poulet/",
+        "1 FAMS @F_LAA_B149_SUZANNE_POULET@"
+      ]
+    },
+    {
+      "id": "I40539172037",
+      "kind": "INDI",
+      "before": "910f578d2744efd42df89d722d4982d874aedf27f2d2f206505e84ffa10307a4",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 24 JAN 1640\n2 PLAC Hiers (Saint-Hilaire), Charente-Maritime, France",
+        "1 BURI\n2 DATE 30 AUG 1675\n2 PLAC Sainte-Famille, Île d’Orléans, Nouvelle-France",
+        "1 SOUR @S_LAA_B149_SUZANNE_FO@",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 FAMS @F_LAA_B149_SUZANNE_POULET@"
       ]
     },
     {
@@ -151055,6 +151589,221 @@
       ]
     },
     {
+      "id": "F_LAA_B149_FABIEN_GAUTHIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1445_CHICHE_1@",
+        "1 WIFE @I_LAA_B149_920566@",
+        "1 CHIL @I_LAA_B149_1598206@",
+        "1 CHIL @I_LAA_B149_1597825@",
+        "1 CHIL @I_LAA_B149_1598312@",
+        "1 CHIL @I_LAA_B149_602436@",
+        "1 CHIL @I_LAA_B149_920621@",
+        "1 CHIL @I_LAA_B149_654221@",
+        "1 CHIL @I_LAA_B149_920591@",
+        "1 CHIL @I_LAA_B149_922446@",
+        "1 CHIL @I_LAA_B149_2029319@",
+        "1 CHIL @I_LAA_B149_2319118@",
+        "1 CHIL @I_LAA_B149_1460352@",
+        "1 CHIL @I_LAA_H1645_ZOE_W@",
+        "1 MARR\n2 DATE 7 JAN 1799\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920565@",
+        "1 SOUR @S_LAA_B149_NOS_920566@",
+        "1 SOUR @S_LAA_B149_NOS_2321402@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_602435",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_602435@",
+        "1 WIFE @I_LAA_B149_602436@",
+        "1 MARR\n2 DATE 28 SEP 1824\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_602435@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_920862",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_920862@",
+        "1 WIFE @I_LAA_B149_920621@",
+        "1 MARR\n2 DATE 4 FEB 1823\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920862@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_511805",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_511805@",
+        "1 WIFE @I_LAA_B149_654221@",
+        "1 MARR\n2 DATE 9 JAN 1826\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_511805@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_920592",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_920591@",
+        "1 WIFE @I_LAA_B149_920592@",
+        "1 MARR\n2 DATE 13 JAN 1846\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_920592@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_922445",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_922445@",
+        "1 WIFE @I_LAA_B149_922446@",
+        "1 MARR\n2 DATE 7 JAN 1833\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_922445@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_2029320",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_2029319@",
+        "1 WIFE @I_LAA_B149_2029320@",
+        "1 MARR\n2 DATE 8 JAN 1867\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_2029320@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_2319119",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_2319119@",
+        "1 WIFE @I_LAA_B149_2319118@",
+        "1 MARR\n2 DATE 27 NOV 1845\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_2319119@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_1460351",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_1460351@",
+        "1 WIFE @I_LAA_B149_1460352@",
+        "1 MARR\n2 DATE 6 AUG 1844\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B149_NOS_1460351@"
+      ]
+    },
+    {
+      "id": "F1994",
+      "kind": "FAM",
+      "before": "a5ed0357c950b5b50d0ae128ba8f3d1152df3231022f7ea211c4ae2dc01ccf87",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B149_MIVILLE_GODPARENTS@"
+      ]
+    },
+    {
+      "id": "F2336",
+      "kind": "FAM",
+      "before": "73fc57261df21ff0b13181c20e4259847921d8df2bbb3626752859ed9a2fcbdf",
+      "drop": [
+        "1 CHIL @I40539172038@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1631\n2 PLAC Brouage (Notre-Dame), Charente-Maritime, France",
+        "1 SOUR @S_LAA_B149_MIVILLE_DNA_STUDY@",
+        "1 SOUR @S_LAA_B149_MIVILLE_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_AIMEE_GIGUERE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_ROBERT_GIGUERE@",
+        "1 WIFE @I40539172040@",
+        "1 MARR\n2 DATE 2 JUL 1652\n2 PLAC Québec (Notre-Dame), Québec, Canada",
+        "1 SOUR @S_LAA_B149_GIGUERE_FO@"
+      ]
+    },
+    {
+      "id": "F1716",
+      "kind": "FAM",
+      "before": "b211eacc7b547034753797fb80ce472ee3069faacfb01a2f5d56285a89ad0bb7",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B149_JEAN_CAUCHON@",
+        "1 SOUR @S_LAA_B149_CAUCHON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_MADELEINE_CAUCHON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_JEAN_CAUCHON@",
+        "1 WIFE @I40539172043@",
+        "1 MARR\n2 DATE 20 NOV 1652\n2 PLAC Québec (Notre-Dame), Québec, Canada",
+        "1 SOUR @S_LAA_B149_CAUCHON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_JACQUES_BAILLON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40539172035@",
+        "1 WIFE @I_LAA_B149_CATHERINE_BAILLON@",
+        "1 MARR\n2 DATE 12 NOV 1669\n2 PLAC Québec (Notre-Dame), Québec, Canada",
+        "1 SOUR @S_LAA_B149_BAILLON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_BAILLON_MARLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_ALPHONSE_BAILLON@",
+        "1 WIFE @I_LAA_B149_LOUISE_MARLE@",
+        "1 CHIL @I_LAA_B149_CATHERINE_BAILLON@",
+        "1 SOUR @S_LAA_B149_BAILLON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B149_SUZANNE_POULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B149_ANTOINE_POULET@",
+        "1 WIFE @I40539172037@",
+        "1 MARR\n2 DATE 12 APR 1655\n2 PLAC Québec (Notre-Dame), Québec, Canada",
+        "1 SOUR @S_LAA_B149_SUZANNE_FO@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -167996,6 +168745,26 @@
       ]
     },
     {
+      "id": "S_LAA_B149_NOS_920565",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fabien Poirier, PRDH 1775 birth Carleton, Bona Arsenault death 4 Jun1852, marriage 7 Jan1799 Bonaventure M2 film81038; NosOrigines 920565 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920565"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_FABIEN_DROUIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Genealogie Québec Drouin index lists 1775 birth/baptism Baie-des-Chaleurs and 1799 Bonaventure marriage, specific PRDH citation retained.",
+        "1 WWW https://www.genealogiequebec.com/en/genealogy/poirier/fabien"
+      ]
+    },
+    {
       "id": "S_LAA_B148_NOS_482699",
       "kind": "SOUR",
       "before": null,
@@ -168223,6 +168992,16 @@
       "add": [
         "1 TITL NosOrigines 2321403; BAnQ Saint-Bonaventure-de-Hamilton birth, marriage 17 Jan 1854; spouse death Saint-Charles-de-Caplan; source-cited family reconstruction, original images uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2321403"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_2321402",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BAnQ records identify Joseph Poirier, son of Fabien and Angélique, 21 Feb1822 Saint-Bonaventure-de-Hamilton birth, 27 Jun1905 Saint-Charles-de-Caplan death, spouse Marie-Zoe Arbour; NosOrigines 2321402 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2321402"
       ]
     },
     {
@@ -192894,6 +193673,36 @@
       ]
     },
     {
+      "id": "S_LAA_B149_KIZAS_ATTORNEY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1937 Newberry Library Foreign Language Press Survey, Record Books of Lithuanian Lawyers no.15, lists Louis W. Kizas as an attorney Chicago area.",
+        "1 WWW https://flps.newberry.org/id/5423970_1_1524"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_KIZAS_JUSTICE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Naujienos 23 Dec1954 p5 identifies Louis W. Kizas as Cook County justice of the peace.",
+        "1 WWW https://www.spauda.org/naujienos/archive/1954/1954-12-23-NAUJIENOS-LITERATURA.pdf#page=5"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_KIZAS_JUDGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1961 Illinois Supreme Court 21 Ill.2d 224 identifies Louis W. Kizas as Cicero town court judge.",
+        "1 WWW https://openjurist.org/21/ill2d/224/people-ex-rel-town-court-of-cicero-v-harrington-2148005"
+      ]
+    },
+    {
       "id": "S_LAA_B139_TURGIS_BAPT",
       "kind": "SOUR",
       "before": null,
@@ -196001,6 +196810,316 @@
       "add": [
         "1 TITL Original Viitasaari death/burial UK594 image58 right line8: discharged corporal Israel Argillander aged 66 died 12 Feb1779, buried 28 Feb1779. Birth estimate circa1713.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/viitasaari/kuolleet_1731-1780_uk594/58.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_920566",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure burial 8 Apr1871 widow of Fabien; competing birth 1778 and burial age102, exact birth unverified; NosOrigines 920566 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920566"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_1598206",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FS parish death index; NosOrigines 1598206 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1598206"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_1597825",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FS birth/death indexes; NosOrigines 1597825 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1597825"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_1598312",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FS birth index; NosOrigines 1598312 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1598312"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_602436",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BMS2000 #4133096 and Caplan burial; no exact death day; NosOrigines 602436 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=602436"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_920621",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure 4 Feb1823 marriage; NosOrigines 920621 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920621"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_654221",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure 9 Jan1826 marriage; NosOrigines 654221 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=654221"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_920591",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL M4 film81038 13 Jan1846 marriage; NosOrigines 920591 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920591"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_922446",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Baptism #75301, Caplan S3 p2, marriage 7 Jan1833; NosOrigines 922446 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=922446"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_2029319",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure 8 Jan1867 marriage; NosOrigines 2029319 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2029319"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_2319118",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BAnQ/FS 27 Nov1845 marriage; NosOrigines 2319118 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2319118"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_1460352",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL M17 fol8 6 Aug1844 wedding; NosOrigines 1460352 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1460352"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_602435",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BMS2000#4048975, BAnQ Bonaventure marriage; NosOrigines 602435 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=602435"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_920862",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL film81038 birth/death/burial and marriage; NosOrigines 920862 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920862"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_511805",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL B7 film81038 and marriage; NosOrigines 511805 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=511805"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_920592",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL M4 film81038 and S9 film75301; NosOrigines 920592 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=920592"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_922445",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL B16 p38 and Caplan S4 p5; NosOrigines 922445 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=922445"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_2029320",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Census estimate and Bonaventure marriage; NosOrigines 2029320 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2029320"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_2319119",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BAnQ/FS vital and marriage records; NosOrigines 2319119 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2319119"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_NOS_1460351",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Carleton B15 fol12, M17 fol8; NosOrigines 1460351 cites specific parish/civil registers; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1460351"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_MIVILLE_DNA_STUDY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene TRI0036, cites Fonds Denis Amyot, MSGCF and PRDH-RAB genealogy: 1667 census approximate births Pierre c1602 and Charlotte c1607, burial age for Charlotte conflicts; documented baptisms and deaths for six immigrant children.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0036.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_MIVILLE_JACQUES_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original AD17 Hiers Saint-Hilaire baptism 2 May1639, Jacques son Pierre Miville of Swiss origin and Charlotte Mongis of Brouage; Isaac Miville and Salomé Lomène are godparents, not labeled biological grandparents.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/242942.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_PIERRE_MIVILLE_HLS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Historical Dictionary of Switzerland 28 Oct2021: Pierre Miville Swiss origin, member of French military guard under Richelieu, 1649 immigration and land grant, no named parent bridge.",
+        "1 WWW https://hls-dhs-dss.ch/fr/articles/044376/2021-10-28/"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_MIVILLE_GODPARENTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Ancêtre vol14 n6 (1988) p204 cites original 1639 Jacques baptism and godparents Isaac/Salomé; relationship to Pierre is not stated. Raymond Ouimet raises alternative brother hypothesis. Inherited F1994 parents remain unverified.",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V14-N06.pdf#page=4"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_MAUGIS_PARENTAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie Québec Stemma record2683 expressly says Charlotte is not daughter of Alphonse Maugis and Louise de Meril, citing prior genealogical corrections; no verified parents.",
+        "1 WWW https://www.genealogie.quebec/stemma4web/info/2683"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_BAILLON_ACGS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL René Jetté et al., American-Canadian Genealogist issue82 v25 no4 1999 p175–176, identifies Catherine de Baillon and parents Alphonse de Baillon/Louise de Marle distinct from Jacques Miville’s parents Pierre and Charlotte.",
+        "1 WWW https://acgs.org/wp-content/uploads/2019/08/ACGS_Baillon_1999.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_MIVILLE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 242942 (DGFQ p817, MSGCF v25 p183), AD17 original Jacques baptism and cited Miville sibling baptisms/child Gabriel burial.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/miville/-deschenes/-deschenes"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_GIGUERE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241775 Robert Giguère born/baptized 9 Mar1616 Tourouvre, died August1709 Sainte-Anne-de-Beaupré, marriage Aimée Miville 2 Jul1652 Québec.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/giguere"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_CAUCHON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 240745 Jean Cauchon circa1627, died2 Sep1693 Château-Richer, son Jean Cauchon and Marguerite Cointerel; married Madeleine Miville 20 Nov1652.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/cauchon/"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_BAILLON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 240172 updated 7 Sep2026: Catherine Fille du roi c1645, died 30 Jan1688 Rivière-Ouelle, married Jacques 12 Nov1669; parents Alphonse de Baillon and Louise de Marle, marriage contract 5 Nov1639 Paris; father death between 5 Oct and 23 Nov1648; mother baptized 14 Nov1612 and buried 21 Feb1680.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/baillon-de"
+      ]
+    },
+    {
+      "id": "S_LAA_B149_SUZANNE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 242947 Suzanne born/baptized24 Jan1640 Hiers Saint-Hilaire, died29 Aug1675, marriage Antoine Paulet/Poulet 12 Apr1655.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/miville-4"
       ]
     },
     {
@@ -199643,6 +200762,86 @@
       "retire": true
     },
     {
+      "id": "F1191",
+      "kind": "FAM",
+      "before": "36984dddcfd89a7b34c145b14dda46b2238666c151a66c35699a76ed4d3c7c55",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1738",
+      "kind": "FAM",
+      "before": "85fb6c07754d9fcf1d41a2e1a5425ead309bd545996f8b84b889d27990315747",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1839",
+      "kind": "FAM",
+      "before": "a13b70a584ed819130327ee9a4d93d8854a515032183549bc9ff638eab22f9e7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350142664673",
+      "kind": "INDI",
+      "before": "7fbb0e537f7bf88e51010cc4211ac6deaebe512a150a71ed3cd65c6c509069bc",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350142664674",
+      "kind": "INDI",
+      "before": "454b9b2575ec97caba603a114efe6f4cc9d1bded3d004d8479e5cc1cd35d40e0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460268071",
+      "kind": "INDI",
+      "before": "5cc4bc448e60df0974bff18cb5065a191619061490f104f2025d05782bbd0049",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460268087",
+      "kind": "INDI",
+      "before": "23aba87f4ff1ac1f4da5f7187c81810ab7046c8fa2bbe6d480758268bc7e4cbe",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460268574",
+      "kind": "INDI",
+      "before": "d1e5c62440a01e8d059264b56107cd8a4d31e59908265c7275b8a65bb07633a0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352460268629",
+      "kind": "INDI",
+      "before": "354cf5c263dab40088db0196d8542f10570d58cea40503c948b2fd8b57e72799",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539172038",
+      "kind": "INDI",
+      "before": "dbd19720b261aa63d262735f682df7306b9d5797ea9af26112a06dd693abcc5b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -200145,6 +201344,10 @@
     [
       "I350185298373",
       "I_LAA_H1045_APW"
+    ],
+    [
+      "I40539172038",
+      "I40539172040"
     ]
   ],
   "aliasHistoricalYears": [

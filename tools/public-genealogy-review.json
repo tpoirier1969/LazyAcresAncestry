@@ -35035,7 +35035,8 @@
       "take": [
         "SOUR @S_LAA_B130_ROUCY_CHARTERS@",
         "SOUR @S_LAA_B130_ROUCY_1154@",
-        "SOUR @S_LAA_B130_ROUCY_FMG@"
+        "SOUR @S_LAA_B130_ROUCY_FMG@",
+        "SOUR @S_LAA_B166_ROUCY_ALBERIC@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_ROUCY_CHARTERS@",
@@ -35174,7 +35175,9 @@
         "SOUR @S_LAA_B130_ROUCY_1154@",
         "SOUR @S_LAA_B130_ROUCY_FMG@",
         "DEAT",
-        "BURI"
+        "BURI",
+        "SOUR @S_LAA_B166_RICHILDE_1154@",
+        "SOUR @S_LAA_B166_ROUCY_ALBERIC@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_ROUCY_1154@",
@@ -35903,7 +35906,8 @@
       "take": [
         "SOUR @S_LAA_B132_ROUCY_ESPENCE@",
         "NAME Nicolas /de Roucy/ seigneur de Manre et de Termes",
-        "SOUR @S_LAA_B133_ROUCY_CONTRACT@"
+        "SOUR @S_LAA_B133_ROUCY_CONTRACT@",
+        "SOUR @S_LAA_B166_ROUCY_1487@"
       ],
       "drop": []
     },
@@ -36162,7 +36166,8 @@
       "id": "I350156877795",
       "take": [
         "SOUR @S_LAA_B133_DUBOIS_MEDLANDS@",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_B166_ROUCY_1487@"
       ],
       "drop": []
     },
@@ -46907,7 +46912,8 @@
         "DEAT",
         "SOUR @S_LAA_B165_OTTO@",
         "SOUR @S_LAA_B165_MATHILDA@",
-        "_LAA_ALIAS @I350147383799@"
+        "_LAA_ALIAS @I350147383799@",
+        "SOUR @S_LAA_B166_MATHILDE@"
       ],
       "drop": []
     },
@@ -47225,23 +47231,35 @@
     {
       "id": "I_LAA_B165_MATTS_TALUS",
       "take": [
-        "FAMS @F_LAA_B165_MATTS_TALUS@"
+        "FAMS @F_LAA_B165_MATTS_TALUS@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B166_KRAPU_RK1788@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B165_ANNA_PEHRSDOTTER",
       "take": [
-        "FAMS @F_LAA_B165_MATTS_TALUS@"
+        "FAMS @F_LAA_B165_MATTS_TALUS@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B166_KRAPU_RK1788@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B165_THOMAS_TALUS",
       "take": [
         "BAPM",
         "SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
-        "FAMC @F_LAA_B165_MATTS_TALUS@"
+        "FAMC @F_LAA_B165_MATTS_TALUS@",
+        "FAMS @F_LAA_B166_BEATA_PONNIKAS@",
+        "FAMS @F_LAA_B166_MARIA_PIRKOLA@"
       ],
       "drop": []
     },
@@ -47277,14 +47295,324 @@
     {
       "id": "I_LAA_B165_MARIA_OLOF_KRAPU",
       "take": [
-        "FAMC @F_LAA_B165_OLOF_LISA@"
+        "FAMC @F_LAA_B165_OLOF_LISA@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "SOUR @S_LAA_B166_MARIA_OLOF_BAPTISM@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "FAMS @F_LAA_B166_MARIA_ELIAS@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B165_JOHAN_PELANDER",
       "take": [
         "FAMS @F_LAA_B165_BRITHA_PELANDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157650357",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B166_LIUDOLF@",
+        "_LAA_ALIAS @I352460265991@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157650386",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B166_ODA@",
+        "FAMC @F_LAA_B166_BILLUNG_AEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352238502987",
+      "take": [
+        "FAMC @F2483@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B166_OTTO_ILLUSTRIOUS@"
+      ],
+      "drop": [
+        "FAMC @F2617@"
+      ]
+    },
+    {
+      "id": "I352238503012",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B166_HADWIG@",
+        "NOTE Proposed father Heinrich inferred circumstantially, not proven by contemporary records."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_BILLUNG",
+      "take": [
+        "FAMS @F_LAA_B166_BILLUNG_AEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_AEDA",
+      "take": [
+        "FAMS @F_LAA_B166_BILLUNG_AEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_BRUNO",
+      "take": [
+        "FAMC @F2483@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_HATHUMOD",
+      "take": [
+        "FAMC @F2483@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_GERBERGA",
+      "take": [
+        "FAMC @F2483@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_CHRISTINA",
+      "take": [
+        "FAMC @F2483@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ENDA",
+      "take": [
+        "FAMC @F2483@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_THANKMAR_SENIOR",
+      "take": [
+        "FAMC @F1038@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_LIUDOLF_JUNIOR",
+      "take": [
+        "FAMC @F1038@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ODA_OTTO",
+      "take": [
+        "FAMC @F1038@",
+        "FAMS @F_LAA_B166_ODA_ZWENTIBOLD@",
+        "FAMS @F_LAA_B166_ODA_GERHARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ZWENTIBOLD",
+      "take": [
+        "FAMS @F_LAA_B166_ODA_ZWENTIBOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_GERHARD",
+      "take": [
+        "FAMS @F_LAA_B166_ODA_GERHARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_REINHILD",
+      "take": [
+        "FAMS @F2612@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_THANKMAR_HENRY",
+      "take": [
+        "FAMC @F1046@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352238503339",
+      "take": [
+        "SOUR @S_LAA_B166_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157026574",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B166_LIUTGARD@",
+        "NOTE First marriage to Ludwig III is documented. Proposed later marriage to Burchard is disputed by modern genealogical scholarship.",
+        "FAMS @F_LAA_B166_LUDWIG_LIUTGARD@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B166_LISA_OLOF_KRAPU",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B165_OLOF_LISA@",
+        "FAMS @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ERIK_MUICKULA",
+      "take": [
+        "FAMS @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ERIK_ERIK",
+      "take": [
+        "FAMC @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_OLOF_ERIK",
+      "take": [
+        "FAMC @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ANNA_ERIK",
+      "take": [
+        "FAMC @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_LISA_ERIK",
+      "take": [
+        "FAMC @F_LAA_B166_LISA_ERIK_MUICKULA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ELIAS_TALUS",
+      "take": [
+        "FAMS @F_LAA_B166_MARIA_ELIAS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_MARIA_ELIAS",
+      "take": [
+        "FAMC @F_LAA_B166_MARIA_ELIAS@",
+        "FAMS @F_LAA_B166_CARL_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_CARL_JOHAN_KRAPU",
+      "take": [
+        "FAMS @F_LAA_B166_CARL_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ANNA_CARL",
+      "take": [
+        "FAMC @F_LAA_B166_CARL_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_JOHAN_CARL",
+      "take": [
+        "FAMC @F_LAA_B166_CARL_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ERIK_TALUS",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B165_MATTS_TALUS@",
+        "SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "FAMS @F_LAA_B166_ERIK_ANNA_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_ANNA_NISKALA",
+      "take": [
+        "FAMS @F_LAA_B166_ERIK_ANNA_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_MATTS_ERIK_TALUS",
+      "take": [
+        "FAMC @F_LAA_B166_ERIK_ANNA_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_BEATA_PONNIKAS",
+      "take": [
+        "FAMS @F_LAA_B166_BEATA_PONNIKAS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_MARIA_PIRKOLA",
+      "take": [
+        "FAMS @F_LAA_B166_MARIA_PIRKOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_MARIA_THOMAS",
+      "take": [
+        "FAMC @F_LAA_B166_MARIA_PIRKOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_LUDWIG_III",
+      "take": [
+        "FAMS @F_LAA_B166_LUDWIG_LIUTGARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B166_LUDWIG_JUNIOR",
+      "take": [
+        "FAMC @F_LAA_B166_LUDWIG_LIUTGARD@"
       ],
       "drop": []
     }
@@ -59711,7 +60039,10 @@
         "CHIL @I_LAA_B130_ROUCY_EBLES@",
         "CHIL @I_LAA_B130_ROUCY_CLEMENCE@",
         "CHIL @I_LAA_B130_ROUCY_SIBYLLE@",
-        "CHIL @I_LAA_B130_ROUCY_SARA@"
+        "CHIL @I_LAA_B130_ROUCY_SARA@",
+        "SOUR @S_LAA_B166_RICHILDE_1154@",
+        "NOTE Richilde’s claimed sisterhood to Emperor Conrad is qualified in Alberic; the chronicle explicitly names Hugues junior and Wichard as her children. 1154 donation establishes spouse but not all child relationships.",
+        "SOUR @S_LAA_B166_ROUCY_ALBERIC@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_ROUCY_CHARTERS@",
@@ -59727,7 +60058,8 @@
     {
       "id": "F381",
       "take": [
-        "SOUR @S_LAA_B130_ROUCY_CHARTERS@"
+        "SOUR @S_LAA_B130_ROUCY_CHARTERS@",
+        "SOUR @S_LAA_B166_ROUCY_ALBERIC@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_ROUCY_CHARTERS@"
@@ -63789,7 +64121,8 @@
     {
       "id": "F1737",
       "take": [
-        "NOTE Wife Liutgard and her proposed second marriage to Burchard I’s father are unverified. Contemporary evidence identifies Burchard II’s father but does not establish his mother."
+        "NOTE Wife Liutgard and her proposed second marriage to Burchard I’s father are unverified. Contemporary evidence identifies Burchard II’s father but does not establish his mother.",
+        "SOUR @S_LAA_B166_LIUTGARD@"
       ],
       "drop": []
     },
@@ -63850,19 +64183,132 @@
     },
     {
       "id": "F_LAA_B165_MATTS_TALUS",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B166_ERIK_TALUS@",
+        "SOUR @S_LAA_B166_ERIK_TALUS_BAPTISM@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B165_OLOF_LISA",
       "take": [
         "SOUR @S_LAA_B165_OLD_KRAPU_PROBATE@",
-        "SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@"
+        "SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@",
+        "CHIL @I_LAA_B166_LISA_OLOF_KRAPU@",
+        "SOUR @S_LAA_B166_LISA_OLOF_BAPTISM@"
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B165_BRITHA_PELANDER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2483",
+      "take": [
+        "CHIL @I352238502987@",
+        "SOUR @S_LAA_B166_LIUDOLF@",
+        "SOUR @S_LAA_B166_ODA@",
+        "CHIL @I_LAA_B166_BRUNO@",
+        "CHIL @I_LAA_B166_HATHUMOD@",
+        "CHIL @I_LAA_B166_GERBERGA@",
+        "CHIL @I_LAA_B166_CHRISTINA@",
+        "CHIL @I_LAA_B166_ENDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2620",
+      "take": [
+        "SOUR @S_LAA_B166_HADWIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_BILLUNG_AEDA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1038",
+      "take": [
+        "CHIL @I_LAA_B166_THANKMAR_SENIOR@",
+        "SOUR @S_LAA_B166_OTTO_ILLUSTRIOUS@",
+        "CHIL @I_LAA_B166_LIUDOLF_JUNIOR@",
+        "CHIL @I_LAA_B166_ODA_OTTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_ODA_ZWENTIBOLD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_ODA_GERHARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2612",
+      "take": [
+        "WIFE @I_LAA_B166_REINHILD@",
+        "SOUR @S_LAA_B166_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1046",
+      "take": [
+        "CHIL @I_LAA_B166_THANKMAR_HENRY@",
+        "SOUR @S_LAA_B165_HENRY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1169",
+      "take": [
+        "SOUR @S_LAA_B166_ROUCY_1487@",
+        "NOTE Unverified inherited parent link; the 1487 seigneurial convention identifies Guillaume but does not prove Nicolas II is his son."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_LISA_ERIK_MUICKULA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_MARIA_ELIAS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_CARL_MARIA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_ERIK_ANNA_TALUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_BEATA_PONNIKAS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_MARIA_PIRKOLA",
+      "take": [
+        "CHIL @I_LAA_B166_MARIA_THOMAS@",
+        "SOUR @S_LAA_B166_KRAPU_RK1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B166_LUDWIG_LIUTGARD",
       "take": [],
       "drop": []
     }
@@ -64287,7 +64733,9 @@
     "I352459908391",
     "I352459908405",
     "I352287067227",
-    "F1926"
+    "F1926",
+    "I352460265991",
+    "F2617"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -64359,7 +64807,8 @@
     "I350147383799",
     "I352459908391",
     "I352459908405",
-    "I352287067227"
+    "I352287067227",
+    "I352460265991"
   ],
   "retainAliasRecords": [
     {

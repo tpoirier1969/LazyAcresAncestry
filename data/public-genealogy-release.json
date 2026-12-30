@@ -98226,7 +98226,9 @@
       "before": "468215eaa147cb9b152632e24960054bb5bea8b329fb4fcb8bf4947607ee1aa4",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_DEEP_LOUIS_PIUS@"
+        "1 SOUR @S_LAA_DEEP_LOUIS_PIUS@",
+        "1 FAMS @F_LAA_B159_LOUIS_JUDITH@",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
       ]
     },
     {
@@ -115326,7 +115328,8 @@
         "1 DEAT\n2 DATE 21 MAY 1858\n2 PLAC Soini, Finland",
         "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
         "1 FAMS @F_LAA_B158_TUOMAS_MARIA@",
-        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@"
+        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
       ]
     },
     {
@@ -115513,6 +115516,550 @@
         "1 BIRT\n2 DATE 8 DEC 1848\n2 PLAC Laasala, Soini, Finland",
         "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
         "1 FAMC @F_LAA_B158_TAAVETTI_HELENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_BERENGARIO_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Berengario /of Italy/ I, King and Emperor",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 840 AND 845",
+        "1 DEAT\n2 DATE 7 APR 924\n2 PLAC Verona, Italy",
+        "1 SOUR @S_LAA_B159_BERENGARIO_I@",
+        "1 FAMS @F_LAA_B159_BERENGARIO_BERTILA@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_BERTILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertila /of Spoleto/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BET 910 AND 915",
+        "1 SOUR @S_LAA_B159_BERTILA@",
+        "1 FAMS @F_LAA_B159_BERENGARIO_BERTILA@"
+      ]
+    },
+    {
+      "id": "I352545055714",
+      "kind": "INDI",
+      "before": "36f3b67258ab096c05b2c1a694749342a53249a4dc1f443479fc12c7974c023e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B159_BERENGARIO_BERTILA@",
+        "1 BIRT\n2 DATE ABT 876",
+        "1 DEAT\n2 DATE AFT 26 JAN 913",
+        "1 SOUR @S_LAA_B159_GISELA_ITALY@",
+        "1 SOUR @S_LAA_B159_GISLA_IVREA@",
+        "1 SOUR @S_LAA_B159_BERTILA@"
+      ]
+    },
+    {
+      "id": "I350147384210",
+      "kind": "INDI",
+      "before": "6ea1be8273ea98526d98e8e1474667a128b6906cbb6fa9dcf00bbf681ca7160a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_GISELA_ITALY@",
+        "1 SOUR @S_LAA_B159_ANSCAR_II@"
+      ]
+    },
+    {
+      "id": "I350147384162",
+      "kind": "INDI",
+      "before": "d59da8eb454b55e10ffa3b6e26f58993d7c4f3eaa2c37494a0fde2fdbf4cce3c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_GISELA_ITALY@",
+        "1 SOUR @S_LAA_B159_ANSCAR_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_EBERHARD_FRIULI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eberhard /of Friuli/ Duke",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 865 AND 866",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMS @F_LAA_B159_EBERHARD_GISELA@",
+        "1 FAMC @F2697@",
+        "1 SOUR @S_LAA_B159_HUNROCH_TERNOS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_GISELA_CAROLINGIAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 819 AND 822",
+        "1 DEAT\n2 DATE AFT 1 JUL 874",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 FAMS @F_LAA_B159_EBERHARD_GISELA@",
+        "1 FAMC @F_LAA_B159_LOUIS_JUDITH@",
+        "1 SOUR @S_LAA_B159_JUDITH_EMPRESS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_EBERHARD_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eberhard /of Friuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 837",
+        "1 DEAT\n2 DATE BEF 20 JUN 840",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ENGELTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Engeltrude /of Friuli/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 837 AND 840",
+        "1 DEAT\n2 DATE AFT 2 APR 870",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_HUNROCH_FRIULI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hunroch /of Friuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 20 JUN 840",
+        "1 DEAT\n2 DATE AFT 1 JUL 874",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ADALARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalard /of Friuli/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1 JUL 874",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_RUDOLF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolf /of Friuli/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 5 JAN 892",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_HEILWIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heilwig /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 894",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_GILLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gilla /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1000",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_JUDITH_FRIULI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 863",
+        "1 SOUR @S_LAA_B159_EBERHARD@",
+        "1 FAMC @F_LAA_B159_EBERHARD_GISELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_JUDITH_WELF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /Welf/ Empress",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 19 APR 843\n2 PLAC Tours, France",
+        "1 SOUR @S_LAA_B159_JUDITH_EMPRESS@",
+        "1 FAMS @F_LAA_B159_LOUIS_JUDITH@",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_CHARLES_BALD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Carolingian/ II the Bald",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JUN 823",
+        "1 DEAT\n2 DATE 6 OCT 877",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 FAMC @F_LAA_B159_LOUIS_JUDITH@"
+      ]
+    },
+    {
+      "id": "I350147384549",
+      "kind": "INDI",
+      "before": "850a78c7b820759f7fb14f01e468776fdad94c5739744c03bc8239f25e3f9228",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_HUNROCH_TERNOS@"
+      ]
+    },
+    {
+      "id": "I350147384475",
+      "kind": "INDI",
+      "before": "c9218b4b9e3441a78d732089a9641e7d39fff7e3c3bcbab01de1c4576fb5d3ff",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_HUNROCH_TERNOS@",
+        "1 SOUR @S_LAA_B159_ANSCAR_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ANSCAR_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anscar /of Ivrea/ II",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 940\n2 PLAC Spoleto, Italy",
+        "1 SOUR @S_LAA_B159_ANSCAR_II@",
+        "1 FAMC @F1944@"
+      ]
+    },
+    {
+      "id": "I350147384254",
+      "kind": "INDI",
+      "before": "4ab49ab593e90307d111dd33278b3d6b7c33da78d79122268845834e0dee65b2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_ANSCAR_II@"
+      ]
+    },
+    {
+      "id": "I350147384305",
+      "kind": "INDI",
+      "before": "400cff0abe4595f9185ade9dbb2a72d216e87b0c005cc004f56df5c6c4dea8f0",
+      "drop": [
+        "1 NAME Margrave Boniface /Tuscany/",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 1 DEC 898 AND MAR 902",
+        "1 SOUR @S_LAA_B159_ANSCAR_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antti Heikinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT JUN 1764\n2 PLAC Keuruu, Kivijärvi, Finland",
+        "1 DEAT\n2 DATE 23 FEB 1832\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 SOUR @S_LAA_B159_ANTTI_DEATH@",
+        "1 BURI\n2 DATE 26 FEB 1832\n2 PLAC Soini, Finland",
+        "1 FAMS @F_LAA_B159_ANTTI_SUSANNA@",
+        "1 FAMC @F_LAA_B159_HEIKKI_BRITA@",
+        "1 SOUR @S_LAA_B159_KEURUU_1763@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_SUSANNA_LAUKKONEN_1763",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Juhontytär /Lill-Laukkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1763\n2 PLAC Lehtimäki, Finland",
+        "1 DEAT\n2 DATE 3 OCT 1847\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 SOUR @S_LAA_B159_SUSANNA_DEATH@",
+        "1 FAMS @F_LAA_B159_ANTTI_SUSANNA@",
+        "1 FAMC @F_LAA_B159_JUHO_MARIA@",
+        "1 SOUR @S_LAA_B159_ALAJARVI_1757@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_MARIA_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Antintytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 DEC 1785\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 13 DEC 1855\n2 PLAC Hautamäki, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_KAISA_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kaisa Antintytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 APR 1787\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 8 OCT 1854\n2 PLAC Vahanka, Karstula, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_HEIKKI_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heikki Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JUL 1792\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 8 FEB 1853\n2 PLAC Mesiäislehto, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_MATTI_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matti Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUN 1793\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 10 JUN 1793\n2 PLAC Keuruu, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_LIISA_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liisa Antintytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 AUG 1795\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 26 FEB 1875\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ANTTI_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antti Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAR 1798\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 16 JUL 1798\n2 PLAC Keuruu, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ERKKI_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erkki Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAR 1798\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 13 NOV 1874\n2 PLAC Niemenaho, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_TAAVETTI_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Taavetti (Daavid) Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 SEP 1800\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 1 OCT 1877\n2 PLAC Källi, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_ANNA_BRITA_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Brita Antintytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 AUG 1803\n2 PLAC Keuruu, Finland",
+        "1 DEAT\n2 DATE 12 FEB 1855\n2 PLAC Pöntinen, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_KUSTAA_ANTTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kustaa Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1805\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 9 AUG 1838\n2 PLAC Tallbacka, Alajärvi, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMC @F_LAA_B159_ANTTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_HEIKKI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henric Andersson /Raitamäki/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B159_KEURUU_1763@",
+        "1 FAMS @F_LAA_B159_HEIKKI_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_BRITA_KIERROIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Jöransdotter /Kierrois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B159_KEURUU_1763@",
+        "1 FAMS @F_LAA_B159_HEIKKI_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_JUHO_LAUKKONEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juho Yrjönpoika /Lill-Laukkonen Autio/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 MAR 1734\n2 PLAC Lehtimäki, Finland",
+        "1 DEAT\n2 DATE 19 OCT 1773\n2 PLAC Autio, Lehtimäki, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMS @F_LAA_B159_JUHO_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_MARIA_KEISARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Paavontytär /Keisari/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 MAY 1738\n2 PLAC Keisari, Soini, Finland",
+        "1 DEAT\n2 DATE 14 JUN 1809\n2 PLAC Vilumäki, Soini, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@",
+        "1 FAMS @F_LAA_B159_JUHO_MARIA@",
+        "1 FAMC @F_LAA_B159_PAAVO_SUSANNA@",
+        "1 SOUR @S_LAA_B159_KEISARI_TABLE6@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_PAAVO_KEISARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paavo Erkinpoika /Mulikka Keisari/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 APR 1704\n2 PLAC Pääjärvi, Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 27 MAR 1776\n2 PLAC Kuninkaanjoki, Soini, Finland",
+        "1 SOUR @S_LAA_B159_KEISARI_TABLE6@",
+        "1 FAMS @F_LAA_B159_PAAVO_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B159_SUSANNA_KEISARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Erkintytär /Keisari/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 FEB 1708\n2 PLAC Keisari, Soini, Finland",
+        "1 DEAT\n2 DATE 4 MAY 1783\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B159_KEISARI_TABLE6@",
+        "1 FAMS @F_LAA_B159_PAAVO_SUSANNA@"
       ]
     },
     {
@@ -158957,6 +159504,154 @@
       ]
     },
     {
+      "id": "F_LAA_B159_BERENGARIO_BERTILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_BERENGARIO_I@",
+        "1 WIFE @I_LAA_B159_BERTILA@",
+        "1 CHIL @I352545055714@",
+        "1 MARR\n2 DATE BET 880 AND 890",
+        "1 SOUR @S_LAA_B159_GISELA_ITALY@"
+      ]
+    },
+    {
+      "id": "F1953",
+      "kind": "FAM",
+      "before": "d79bc499be67e1f98766b53849e4a2aca58ad4987ce5e6878e3440de1e3e4721",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_GISELA_ITALY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_EBERHARD_GISELA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_EBERHARD_FRIULI@",
+        "1 WIFE @I_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 CHIL @I_LAA_B159_BERENGARIO_I@",
+        "1 CHIL @I_LAA_B159_EBERHARD_INFANT@",
+        "1 CHIL @I_LAA_B159_ENGELTRUDE@",
+        "1 CHIL @I_LAA_B159_HUNROCH_FRIULI@",
+        "1 CHIL @I_LAA_B159_ADALARD@",
+        "1 CHIL @I_LAA_B159_RUDOLF@",
+        "1 CHIL @I_LAA_B159_HEILWIG@",
+        "1 CHIL @I_LAA_B159_GILLA@",
+        "1 CHIL @I_LAA_B159_JUDITH_FRIULI@",
+        "1 MARR\n2 DATE ABT 836",
+        "1 SOUR @S_LAA_B159_EBERHARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_LOUIS_JUDITH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331805@",
+        "1 WIFE @I_LAA_B159_JUDITH_WELF@",
+        "1 CHIL @I_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 CHIL @I_LAA_B159_CHARLES_BALD@",
+        "1 MARR\n2 DATE 819",
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+      ]
+    },
+    {
+      "id": "F2697",
+      "kind": "FAM",
+      "before": "9af07bfc10868e88c882be79978ba7a4a623900e7b8dff7fd5d3e279ae313630",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B159_EBERHARD_FRIULI@",
+        "1 SOUR @S_LAA_B159_HUNROCH_TERNOS@"
+      ]
+    },
+    {
+      "id": "F1944",
+      "kind": "FAM",
+      "before": "7b41c85a4496b87d5028890b55c4c651b544fd43eb0ceeecc930a66a4d3fa7c2",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B159_ANSCAR_II@",
+        "1 SOUR @S_LAA_B159_ANSCAR_II@"
+      ]
+    },
+    {
+      "id": "F1769",
+      "kind": "FAM",
+      "before": "b2dc196dece54d7d57faaa2364f9a21432797715c703bcb3a24f5d922718d853",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B159_ANSCAR_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_ANTTI_SUSANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_ANTTI_RAITAMAKI@",
+        "1 WIFE @I_LAA_B159_SUSANNA_LAUKKONEN_1763@",
+        "1 CHIL @I_LAA_B158_TUOMAS_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_MARIA_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_KAISA_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_HEIKKI_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_MATTI_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_LIISA_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_ANTTI_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_ERKKI_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_TAAVETTI_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_ANNA_BRITA_ANTTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B159_KUSTAA_ANTTI_RAITAMAKI@",
+        "1 MARR\n2 DATE 26 DEC 1784\n2 PLAC Lehtimäki, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_HEIKKI_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_HEIKKI_RAITAMAKI@",
+        "1 WIFE @I_LAA_B159_BRITA_KIERROIS@",
+        "1 CHIL @I_LAA_B159_ANTTI_RAITAMAKI@",
+        "1 MARR\n2 DATE 4 APR 1763\n2 PLAC Keuruu, Finland",
+        "1 SOUR @S_LAA_B159_RAITAMAKI_TABLE583@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_JUHO_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_JUHO_LAUKKONEN@",
+        "1 WIFE @I_LAA_B159_MARIA_KEISARI@",
+        "1 CHIL @I_LAA_B159_SUSANNA_LAUKKONEN_1763@",
+        "1 MARR\n2 DATE 30 OCT 1757\n2 PLAC Alajärvi, Finland",
+        "1 SOUR @S_LAA_B159_ALAJARVI_1757@"
+      ]
+    },
+    {
+      "id": "F_LAA_B159_PAAVO_SUSANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_PAAVO_KEISARI@",
+        "1 WIFE @I_LAA_B159_SUSANNA_KEISARI@",
+        "1 CHIL @I_LAA_B159_MARIA_KEISARI@",
+        "1 MARR\n2 DATE 20 MAR 1726\n2 PLAC Lappajärvi, Finland",
+        "1 SOUR @S_LAA_B159_KEISARI_TABLE6@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -197588,6 +198283,16 @@
       ]
     },
     {
+      "id": "S_LAA_B159_GISELA_CAROLINGIAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Gisela, Cysoing Cartulary no.6 p11, her own memorial charter names father Emperor Louis, mother Judith and brother Charles; charter 1 July 874 no.5 confirms alive. Birth between 819 and 822, marriage c.836.",
+        "1 WWW https://fasg.org/projects/henryproject/data/gisel000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B128_ORIGO",
       "kind": "SOUR",
       "before": null,
@@ -206815,6 +207520,156 @@
       "add": [
         "1 TITL Soini parish marriages UK327 scan7 p.4 original: 21 October 1798, Lehtimäki, Matts Henriksson Katajamäki and Susanna Johansdotter Laukkonen. Birth date varies in compiled trees; retained approximate year.",
         "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/vihityt_1793-1847_uk327/7.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_BERENGARIO_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Berengario I, Cartulaire de Cysoing no.1 pp1–5, no.6 p11 and Monza necrology: son of Eberhard and Gisela, death 7 April 924 Verona. Gisela and Bertha named daughters; Bertila attested wife, maternity probable.",
+        "1 WWW https://fasg.org/projects/henryproject/data/beren001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_EBERHARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Eberhard, citing joint testament c.863–64 Cart. Cysoing no.1 pp1–5 and Gisela memorial charter no.6 p11: married Gisela, children Eberhard, Engeltrude, Hunroch, Berengario, Adalard, Rudolf, Heilwig, Gilla, Judith. Father Hunroch; identity with count of Ternois reasonably certain, mother unknown.",
+        "1 WWW https://fasg.org/projects/henryproject/data/eberh000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_BERTILA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Bertila, royal diplomas 890–910; daughter of Suppo, wife of Berengario I, died between last attestation 27 July 910 and his December 915 coronation. Children attributed by chronology, not explicit motherhood.",
+        "1 WWW https://fasg.org/projects/henryproject/data/berti000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_GISELA_ITALY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Gisela of Italy, citing Liudprand Antapodosis II.33, II.56 and V.4: daughter of Berengario I, wife of Adalberto, mother of Berengario II. Bertila is probable but not explicitly named as her mother.",
+        "1 WWW https://fasg.org/projects/henryproject/data/gisel001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_GISLA_IVREA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani, Gisla, citing royal diploma 26 January 913, Liutprand and other medieval sources; last living context, later remarriage of Adalbert. Exact birth and death uncertain.",
+        "1 WWW https://www.treccani.it/enciclopedia/gisla_(Dizionario-Biografico)/"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_ANSCAR_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani, Anscario, citations to royal diploma 5 Dec 924, Asti transaction May 933, June 936 purchase and spring 940 death; documented son of Adalbert and Ermengarde, half-brother of Berengario II.",
+        "1 WWW https://www.treccani.it/enciclopedia/anscario_res-7b9ebb04-87e6-11dc-8e9d-0016357eee51_%28Dizionario-Biografico%29/"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_HUNROCH_TERNOS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Hunroch of Ternois; Sedulius Scottus Carmina II.67 names Eberhard as son; identification of same Hunroch as count of Ternois reasonably certain, not directly proved. Existing Amadeus parentage unverified.",
+        "1 WWW https://fasg.org/projects/henryproject/data/hunro000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_JUDITH_EMPRESS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Judith, citing Annales regni Francorum 819 and other contemporary sources: wife of Louis the Pious (married 819), daughter of Welf, died 19 April 843.",
+        "1 WWW https://fasg.org/projects/henryproject/data/judit003.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_ANSCAR_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani, Anscario I, identifies distinct marquis of Ivrea, not Boniface of Tuscany; death between 1 December 898 and March 902; maternal identity unproven.",
+        "1 WWW https://www.treccani.it/enciclopedia/anscario_%28Dizionario-Biografico%29/"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_RAITAMAKI_TABLE583",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Asko Vuorinen, Antti Mulikka and His Descendants (2016), pp158–161 Tables583/584/587/592/593/596–599: Antti and Susanna Raitamäki and eleven children; compiled original registers not all viewed.",
+        "1 WWW https://abcdocz.com/doc/4988001/antti-mulikka-and-his-descendants"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_ANTTI_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini deaths UK327 scan6 p3 original: retired farmer Anders Henriksson Raitamäki age 67y8m11d died 23 Feb 1832 buried 26 Feb.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/kuolleet_1830-1885_uk327/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_KEURUU_1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Keuruu parish marriages UK395 scan8, 4 April 1763 original: Henric Andersson Raitamäki and Brita Jöransdotter Kierrois. Household UK388 scan57 supports Anders Pålsson, wife Maria, son Henric and his wife Brita.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/keuruu/vihityt_1751-1785_uk395/8.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_SUSANNA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini deaths UK327 scan12 1847, widow Susanna Johansdotter Raitamäki, age 84, 3 October 1847; original reading probable. Compiled 1838 death conflicts; 1847 primary preferred.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/kuolleet_1830-1885_uk327/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_ALAJARVI_1757",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alajärvi parish marriages UK83 scan7 p3 original: 30 October 1757 Johan Jöransson Lill-Laukkonen and Maria Påvelsdotter Keisari. Vuorinen Table444 p133 supports their daughter Susanna.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/alajarvi/vihityt_1754-1850_uk83/7.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B159_KEISARI_TABLE6",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vuorinen, Antti Mulikka and His Descendants, pp44–45 Table6: Paavo and Susanna Keisari, Maria born 1738, one of fifteen children; Table5 cites estate inventory. Earlier Mulikka connection uncertain.",
+        "1 WWW https://abcdocz.com/doc/4988001/antti-mulikka-and-his-descendants"
       ]
     },
     {

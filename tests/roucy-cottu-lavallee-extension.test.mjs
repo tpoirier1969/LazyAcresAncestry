@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {readFileSync,readdirSync} from 'node:fs';
+import {applyPublicGenealogyRelease,gedcomBlocks,gedcomHeader} from '../src/public-genealogy-release.js';
+import {reconcileGedcom} from '../src/gedcom-reconciliation.js';
+import {parseGedcomFamilies,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
+const base=reconcileGedcom(readFileSync(readdirSync(new URL('..',import.meta.url)).find(p=>p.endsWith('.ged')),'utf8'));
+const txt=await applyPublicGenealogyRelease(base,JSON.parse(readFileSync(new URL('../data/public-genealogy-release.json',import.meta.url),'utf8')));
+const x=parseGedcomFamilies(txt), blocks=new Map(gedcomBlocks(txt).map(b=>[gedcomHeader(b)?.[1],b]));
+assert.deepEqual(validateGedcomFamilyGraph(x),[]);
+assert.equal(x.families.get('F624').children.length,6);assert.equal(x.families.get('F_LAA_B130_ROUCY_GUISCARD_MAREUIL').children.length,6);
+assert.equal(x.individuals.get('I350156907853').death.date,'BEF 1154');
+assert.equal(x.individuals.get('I350057304795').birth.date,'ABT 1431');assert.equal(x.individuals.get('I350057304795').death.date,'11 FEB 1519');
+assert.equal(x.individuals.get('I350134402839').birth.date,'ABT 1645');
+assert.equal(x.families.get('F_LAA_B130_LAV_LOUIS_SYLVESTRE').children.length,10);assert(x.families.get('F_LAA_B130_LAV_JB_BEAUGRAND').children.includes('I_LAA_H0545H_1271054'));
+assert(x.families.get('F_LAA_B118_COTTU_CARPENTIER').children.includes('I_LAA_B130_COTTU_ANTOINE'));
+assert.match(blocks.get('S_LAA_B130_SALAZAR_UNNAMED'),/unverified/);assert.match(blocks.get('S_LAA_B130_ROUCY_GISELBERT_DISPUTED'),/speculative/i);
+console.log('Roucy, Cottu, Lavallée and Boucher validated',x.individuals.size,x.families.size);

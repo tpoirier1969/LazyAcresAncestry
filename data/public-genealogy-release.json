@@ -72549,7 +72549,8 @@
         "1 BIRT\n2 DATE 31 AUG 1824\n2 PLAC Berthier, Québec, Canada\n2 SOUR @S_LAA_H0545H_1271055@",
         "1 DEAT\n2 DATE 6 SEP 1902\n2 PLAC Saint-Damien-de-Brandon, Québec, Canada\n2 SOUR @S_LAA_H0545H_1271055@",
         "1 FAMS @F_LAA_H0545H_1271055@",
-        "1 SOUR @S_LAA_H0545H_1271055@"
+        "1 SOUR @S_LAA_H0545H_1271055@",
+        "1 FAMC @F_LAA_B130_LAV_JB_BEAUGRAND@"
       ]
     },
     {
@@ -91398,7 +91399,8 @@
         "1 DEAT\n2 DATE 20 JAN 1792\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
         "1 FAMC @F475@",
         "1 SOUR @S_LAA_B109_AGATHE@",
-        "1 FAMS @F_LAA_B109_COUTU_FOUCAULT@"
+        "1 FAMS @F_LAA_B109_COUTU_FOUCAULT@",
+        "1 FAMS @F_LAA_B130_COUTU_FLEURY@"
       ]
     },
     {
@@ -94743,7 +94745,8 @@
         "1 BAPM\n2 DATE 22 SEP 1670\n2 PLAC Orvillers, Oise, France",
         "1 BURI\n2 DATE 17 MAR 1744\n2 PLAC Orvillers, Oise, France",
         "1 FAMC @F1411@",
-        "1 FAMS @F_LAA_B118_COTTU_CARPENTIER@"
+        "1 FAMS @F_LAA_B118_COTTU_CARPENTIER@",
+        "1 SOUR @S_LAA_B130_COTTU_1698@"
       ]
     },
     {
@@ -94756,7 +94759,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1699",
         "1 SOUR @S_LAA_B118_COUTU_FO@",
-        "1 FAMS @F_LAA_B118_COTTU_CARPENTIER@"
+        "1 FAMS @F_LAA_B118_COTTU_CARPENTIER@",
+        "1 SOUR @S_LAA_B130_COTTU_1698@"
       ]
     },
     {
@@ -97821,9 +97825,15 @@
       "id": "I350039316217",
       "kind": "INDI",
       "before": "9c631c3e614b4e1b4d6db32ff7c500bbceb4d2071364abe4e7f39894671f3af2",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@",
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "1 SOUR @S_LAA_B130_SALAZAR_WEDDING@",
+        "1 SOUR @S_LAA_B130_SALAZAR_1585@",
+        "1 DEAT\n2 DATE AFT 1585\n2 PLAC France"
       ]
     },
     {
@@ -97832,7 +97842,8 @@
       "before": "0ea8f8b0dada77cea0e60604ef2d528e004eca082e1b162ba4c5785482393685",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@",
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
       ]
     },
     {
@@ -98656,6 +98667,911 @@
         "1 BIRT\n2 DATE ABT 1679\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
         "1 FAMS @F_LAA_B129_CHARLES_CHAUMIER@"
+      ]
+    },
+    {
+      "id": "I350057304795",
+      "kind": "INDI",
+      "before": "367ab5cc4feaebeb90437972e844b8bc84fef647ecc73b356213e59fefdfcbf1",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1431\n2 PLAC Saint-Maurice-Thizouaille, Yonne, France",
+        "1 DEAT\n2 DATE 11 FEB 1519\n2 PLAC Hôtel de Sens, Paris, France",
+        "1 SOUR @S_LAA_B130_SALAZAR_ARCHIVES@",
+        "1 SOUR @S_LAA_B130_SALAZAR_FAMILY@",
+        "1 SOUR @S_LAA_B130_SALAZAR_HIERARCHY@"
+      ]
+    },
+    {
+      "id": "I350057072239",
+      "kind": "INDI",
+      "before": "8940758c5a33d8c3597e281d031017acb5a9523bba0afbcbbb857f6267c7473b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_SALAZAR_WEDDING@"
+      ]
+    },
+    {
+      "id": "I350156907433",
+      "kind": "INDI",
+      "before": "fef2a560e811c0122ba9526c8b728e88a5297967175637422fb2be4311064820",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@"
+      ]
+    },
+    {
+      "id": "I350156908302",
+      "kind": "INDI",
+      "before": "2b78c449f23352430d8d8c36397efd99b5b12194cbc7ef2ccf2a9d3e4568fff7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I350156906447",
+      "kind": "INDI",
+      "before": "99a075a614e4fe267c3a0f0d98b9cf19a4df02bd7d698ac0da0acb22b93cddaf",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I350156906291",
+      "kind": "INDI",
+      "before": "bb98ad7488b27ac094ee06c6f5a9ccb8ec9e65d8ba4ef24b1d59552e8edb12be",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I350156906338",
+      "kind": "INDI",
+      "before": "6ba319ac3b8b591969464a672c34df86c0929c448197cd0c78a937dfe5762030",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": []
+    },
+    {
+      "id": "I350156906853",
+      "kind": "INDI",
+      "before": "ae2a2e889601d47b25c253e2fc0d8afde8c4ec5bdc9bccba94b38f96d0d4e2e3",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": []
+    },
+    {
+      "id": "I_LAA_B130_COTTU_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Cottu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 DEC 1704\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 DEAT\n2 DATE 7 DEC 1792\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 SOUR @S_LAA_B130_COTTU_1704@",
+        "1 FAMC @F_LAA_B118_COTTU_CARPENTIER@",
+        "1 FAMS @F_LAA_B130_COTTU_GRUNY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_GRUNY_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gruny/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAR 1705\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 DEAT\n2 DATE 2 MAY 1775\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 SOUR @S_LAA_B130_COTTU_1704@",
+        "1 FAMS @F_LAA_B130_COTTU_GRUNY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_COTTU_NICOLAS_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas Antoine /Cottu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE JAN 1730",
+        "1 DEAT\n2 DATE 10 JUN 1808",
+        "1 SOUR @S_LAA_B130_COTTU_1787@",
+        "1 FAMC @F_LAA_B130_COTTU_GRUNY@",
+        "1 SOUR @S_LAA_B130_COTTU_1747@",
+        "1 FAMS @F_LAA_B130_COTTU_CAUCHOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_COTTU_MARIE_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite Joachim /Cottu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 NOV 1747\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 DEAT\n2 DATE 17 FEB 1833\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 SOUR @S_LAA_B130_COTTU_1747@",
+        "1 FAMC @F_LAA_B130_COTTU_GRUNY@",
+        "1 SOUR @S_LAA_B130_COTTU_1704@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_CAUCHOIS_MARIE_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Cauchois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_COTTU_1787@",
+        "1 FAMS @F_LAA_B130_COTTU_CAUCHOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_COTTU_JEAN_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Louis /Cottu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1758",
+        "1 DEAT\n2 DATE 28 MAR 1798",
+        "1 SOUR @S_LAA_B130_COTTU_1787@",
+        "1 FAMC @F_LAA_B130_COTTU_CAUCHOIS@",
+        "1 FAMS @F_LAA_B130_COTTU_FAVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_FAVIER_MARIE_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Favier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 SEP 1765\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE AFT 1798",
+        "1 SOUR @S_LAA_B130_COTTU_1787@",
+        "1 FAMS @F_LAA_B130_COTTU_FAVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_COTTU_HONORINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Constance Honorine /Cottu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 DEC 1792\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE 27 JAN 1866\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@",
+        "1 FAMC @F_LAA_B130_COTTU_FAVIER@",
+        "1 FAMS @F_LAA_B130_COTTU_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_COTTU_FRANCOIS_PASCAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François Pascal /Cottu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 SEP 1797\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1787@",
+        "1 FAMC @F_LAA_B130_COTTU_FAVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_FOURNIER_PIERRE_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre François /Fournier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 APR 1794\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE 20 NOV 1872\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@",
+        "1 FAMS @F_LAA_B130_COTTU_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_FOURNIER_EMILIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne Honorine Emilie /Fournier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 SEP 1814\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE 18 AUG 1893\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@",
+        "1 FAMC @F_LAA_B130_COTTU_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_FOURNIER_PASCAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François Pascal /Fournier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 SEP 1817\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE 18 APR 1898\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@",
+        "1 FAMC @F_LAA_B130_COTTU_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_FOURNIER_GABRIEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Gabriel /Fournier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 AUG 1820\n2 PLAC Rollot, Somme, France",
+        "1 DEAT\n2 DATE 13 NOV 1858\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@",
+        "1 FAMC @F_LAA_B130_COTTU_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I350156907603",
+      "kind": "INDI",
+      "before": "f7c0ba6673c54813c1eae79e86b0222e825a1bde5190161d58bf23c2c51d6c83",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@"
+      ]
+    },
+    {
+      "id": "I350156907853",
+      "kind": "INDI",
+      "before": "33f0030dfbf1894d1f56dbb330cdcf2ba39e24cfaa6c95e748d47054733244f1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 DEAT\n2 DATE BEF 1154",
+        "1 BURI\n2 PLAC Valroy, France"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_GUISCARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert Guiscard /de Roucy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 1180 AND 1182",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F624@",
+        "1 FAMS @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_EBLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ebles /de Roucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F624@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_CLEMENCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clémence /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F624@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_SIBYLLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sibylle /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F624@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_SARA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sara Agnès /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F624@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /de Mareuil/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMS @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_RAOUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raoul /de Roucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Roucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_EBLES_CANON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ebles /de Roucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /de Roucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_EUSTACHIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustachie /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_ROUCY_BEATRICE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Béatrice /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 FAMC @F_LAA_B130_ROUCY_GUISCARD_MAREUIL@"
+      ]
+    },
+    {
+      "id": "I350157014955",
+      "kind": "INDI",
+      "before": "933ba8dfe1a45eeecfaa31946c13493db228b5773ea33102dce3a2be7494f7d5",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_STAUFEN_NDB@",
+        "1 BIRT\n2 DATE ABT 1050"
+      ]
+    },
+    {
+      "id": "I352545065634",
+      "kind": "INDI",
+      "before": "1e84fba12908f2a5f08c640ae0b5b72cb9019d3407903386e421c099c4c90567",
+      "drop": [
+        "1 NAME Conrad III /of Hohenstaufen/"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_CONRAD_KING@",
+        "1 NAME Conrad III /of Hohenstaufen/\n2 GIVN Conrad\n2 SURN von Hohenstaufen"
+      ]
+    },
+    {
+      "id": "I350147383473",
+      "kind": "INDI",
+      "before": "655309f77d728851b50d7546391dbc447a6f0a95f86af21619c9497e68b05e78",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_HENRY@",
+        "1 DEAT\n2 DATE 10 MAY 967",
+        "1 BURI\n2 PLAC Saint-Rémi, Reims, France"
+      ]
+    },
+    {
+      "id": "I350156977163",
+      "kind": "INDI",
+      "before": "47331a99acd73404d21fab31eda39e0e02362e6b461f58de29c74856b9bafc17",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+      ]
+    },
+    {
+      "id": "I350156977375",
+      "kind": "INDI",
+      "before": "78ae79e8dfaaf378c4a2d5f86ec60ff1d4ffd4e1b50f16c166973c0c04553c32",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+      ]
+    },
+    {
+      "id": "I350134402839",
+      "kind": "INDI",
+      "before": "5449041c7c70f813282f54f4f0ce4a25c994f6a60ff77e863c527a53020ad020",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1645\n2 PLAC Québec, New France",
+        "1 SOUR @S_LAA_B130_BOUCHER_CENSUS@",
+        "1 SOUR @S_LAA_B130_BOUCHER_1667@",
+        "1 SOUR @S_LAA_B130_BOUCHER_1666_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_JB1776",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 JAN 1776\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 15 JUN 1816\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JEAN_BAPTISTE@",
+        "1 FAMC @F202@",
+        "1 FAMS @F_LAA_B130_LAV_JB_COUTU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_FRANCOISE_COUTU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Coutu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1778",
+        "1 DEAT\n2 DATE 18 JUL 1841",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JEAN_BAPTISTE@",
+        "1 FAMC @F_LAA_B130_COUTU_FLEURY@",
+        "1 FAMS @F_LAA_B130_LAV_JB_COUTU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_FRANCOISE_FLEURY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Fleury/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1747",
+        "1 DEAT\n2 DATE 13 JUL 1798\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_COUTU_FLEURY@",
+        "1 FAMS @F_LAA_B130_COUTU_FLEURY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_JB1802",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 OCT 1802\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 30 JAN 1865",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1802@",
+        "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_JB_BEAUGRAND@",
+        "1 FAMS @F_LAA_B130_LAV_JB_HOULE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_EMMANUEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emmanuel /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 JAN 1805\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
+        "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_LOUIS_GONZAGUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Gonzague /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 DEC 1806\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS_GONZAGUE@",
+        "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_GONZAGUE_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_PAUL1808",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 DEC 1808\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_PAUL1808@",
+        "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_PAUL_CHAPUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_CATHERINE1815",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Lavallée/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B130_LAVALLEE_CATHERINE1815@",
+        "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_GILBERT_CATHERINE@",
+        "1 BIRT\n2 DATE ABT 1811",
+        "1 SOUR @S_LAA_B130_CATHERINE_1811@",
+        "1 SOUR @S_LAA_B130_LAVALLEE_FS_9K27K4C@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_ANGELE_BEAUGRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angèle /Beaugrand-Champagne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1797",
+        "1 DEAT\n2 DATE 5 AUG 1832",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1802@",
+        "1 FAMS @F_LAA_B130_LAV_JB_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_MADELEINE_HOULE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Houle/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1787",
+        "1 DEAT\n2 DATE 21 JUL 1861",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1802@",
+        "1 FAMS @F_LAA_B130_LAV_JB_HOULE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_JOSEPHTE_DESROCHERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josephte /Desrochers/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 NOV 1806\n2 PLAC Saint-Paul, Joliette, Québec, Canada",
+        "1 DEAT\n2 DATE 18 JAN 1854\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
+        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_SERAPHINE_CHAMPAGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Séraphine /Champagne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1830",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
+        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_CATHERINE_BEAUGRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Beaugrand-Champagne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 MAR 1808",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS_GONZAGUE@",
+        "1 FAMS @F_LAA_B130_LAV_GONZAGUE_BEAUGRAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_HELENE_CHAPUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène /Chaput-Maurice/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 JUL 1808",
+        "1 SOUR @S_LAA_B130_LAVALLEE_PAUL1808@",
+        "1 FAMS @F_LAA_B130_LAV_PAUL_CHAPUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_JOSEPH_GILBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Gilbert-Comtois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1813",
+        "1 SOUR @S_LAA_B130_LAVALLEE_CATHERINE1815@",
+        "1 FAMS @F_LAA_B130_LAV_GILBERT_CATHERINE@"
+      ]
+    },
+    {
+      "id": "I40538615960",
+      "kind": "INDI",
+      "before": "53308e30a54748848d2273390f4ef1c37685f45372975f005b20bed38b04171b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1785@",
+        "1 DEAT\n2 DATE 3 SEP 1866\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 FAMS @F_LAA_B130_LAV_LOUIS_COUTU@",
+        "1 FAMS @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_MARGUERITE_COUTU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Coutu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 OCT 1794\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 8 JAN 1815\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1785@",
+        "1 FAMS @F_LAA_B130_LAV_LOUIS_COUTU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_MARIE_GENEVIEVE_SYLVESTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Geneviève /Sylvestre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 SEP 1799",
+        "1 DEAT\n2 DATE 28 SEP 1872",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1785@",
+        "1 FAMS @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_CATHERINE1817",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 MAR 1817",
+        "1 SOUR @S_LAA_B130_LAVALLEE_CATHERINE1817@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_FRANCOIS1818",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 OCT 1818",
+        "1 DEAT\n2 DATE 16 APR 1885",
+        "1 SOUR @S_LAA_B130_LAVALLEE_FRANCOIS1818@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_PAUL1819",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1819",
+        "1 DEAT\n2 DATE 1 MAR 1898",
+        "1 SOUR @S_LAA_B130_LAVALLEE_PAUL1819@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_LOUIS1821",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 NOV 1821",
+        "1 DEAT\n2 DATE 1 DEC 1892\n2 PLAC Saint-Norbert, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1821@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_JB1823",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 AUG 1823",
+        "1 DEAT\n2 DATE 10 JAN 1899\n2 PLAC Saint-Norbert, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1823@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_GENEVIEVE1825",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 SEP 1825",
+        "1 DEAT\n2 DATE 28 SEP 1884",
+        "1 SOUR @S_LAA_B130_LAVALLEE_GENEVIEVE1825@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_EMILIE1828",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Émilie /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 17 MAR 1828",
+        "1 DEAT\n2 DATE 26 JUN 1901\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMILIE1828@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_OLIVE1832",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olive /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1832",
+        "1 DEAT\n2 DATE 3 APR 1908",
+        "1 SOUR @S_LAA_B130_LAVALLEE_OLIVE1832@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_OCTAVE1835",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Octave /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 SEP 1835",
+        "1 SOUR @S_LAA_B130_LAVALLEE_OCTAVE1835@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B130_LAV_ALFRED1838",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfred /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 OCT 1838",
+        "1 DEAT\n2 DATE 15 JAN 1905",
+        "1 SOUR @S_LAA_B130_LAVALLEE_ALFRED1838@",
+        "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@"
       ]
     },
     {
@@ -134174,7 +135090,9 @@
         "1 HUSB @I_LAA_B118_NICOLAS_COTTU@",
         "1 WIFE @I_LAA_B118_ANNE_CARPENTIER@",
         "1 MARR\n2 DATE 4 FEB 1698\n2 PLAC Orvillers, Oise, France",
-        "1 SOUR @S_LAA_B118_COUTU_FO@"
+        "1 SOUR @S_LAA_B118_COUTU_FO@",
+        "1 SOUR @S_LAA_B130_COTTU_1698@",
+        "1 CHIL @I_LAA_B130_COTTU_ANTOINE@"
       ]
     },
     {
@@ -135239,7 +136157,8 @@
       "before": "0bbe805e8f1c5107b89f138eb6f0429f951cbfb852bf57dc3c8c77ca250c22cb",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@"
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@",
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
       ]
     },
     {
@@ -135248,7 +136167,8 @@
       "before": "3e5b0eca9ba1a7cf5979d016db94e7bbd26f3926506da2f2c012efbaa9e9939b",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@"
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@",
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
       ]
     },
     {
@@ -135347,6 +136267,320 @@
         "1 WIFE @I_LAA_B129_CATHERINE_LAPORTE@",
         "1 MARR\n2 DATE 21 JUN 1707\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F1142",
+      "kind": "FAM",
+      "before": "84a52b50bfc50958a0e74017138dc5088a31f4039b67b8aa0d266960357c8b66",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+      ]
+    },
+    {
+      "id": "F1442",
+      "kind": "FAM",
+      "before": "d2b97c585e0f50283fc175838828619b8f8fe550058bbab19e44759d99433c1d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+      ]
+    },
+    {
+      "id": "F1054",
+      "kind": "FAM",
+      "before": "d7eb688f84a36afaaf45bc5b366c1828f6fffdf0d749943ea2d6d05225e30704",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B130_SALAZAR_WEDDING@",
+        "1 MARR\n2 DATE ABT 1560\n2 PLAC France"
+      ]
+    },
+    {
+      "id": "F624",
+      "kind": "FAM",
+      "before": "8ceea144cbd1c15a6cd406b36b7da5b81c7e2c87e89bc4efc1fcebd65a9a6081",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@",
+        "1 SOUR @S_LAA_B130_ROUCY_1154@",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@",
+        "1 CHIL @I_LAA_B130_ROUCY_GUISCARD@",
+        "1 CHIL @I_LAA_B130_ROUCY_EBLES@",
+        "1 CHIL @I_LAA_B130_ROUCY_CLEMENCE@",
+        "1 CHIL @I_LAA_B130_ROUCY_SIBYLLE@",
+        "1 CHIL @I_LAA_B130_ROUCY_SARA@"
+      ]
+    },
+    {
+      "id": "F381",
+      "kind": "FAM",
+      "before": "9cbb4ea75fafbd0dbf57f3f7e9be3d3cbca61b14e82995153b6adb1d08b50fa5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_COTTU_GRUNY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_COTTU_ANTOINE@",
+        "1 WIFE @I_LAA_B130_GRUNY_MARGUERITE@",
+        "1 CHIL @I_LAA_B130_COTTU_NICOLAS_ANTOINE@",
+        "1 CHIL @I_LAA_B130_COTTU_MARIE_MARGUERITE@",
+        "1 MARR\n2 DATE 6 JAN 1727\n2 PLAC Orvillers-Sorel, Oise, France",
+        "1 SOUR @S_LAA_B130_COTTU_1704@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_COTTU_CAUCHOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_COTTU_NICOLAS_ANTOINE@",
+        "1 WIFE @I_LAA_B130_CAUCHOIS_MARIE_LOUISE@",
+        "1 CHIL @I_LAA_B130_COTTU_JEAN_LOUIS@",
+        "1 SOUR @S_LAA_B130_COTTU_1787@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_COTTU_FAVIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_COTTU_JEAN_LOUIS@",
+        "1 WIFE @I_LAA_B130_FAVIER_MARIE_CATHERINE@",
+        "1 CHIL @I_LAA_B130_COTTU_HONORINE@",
+        "1 CHIL @I_LAA_B130_COTTU_FRANCOIS_PASCAL@",
+        "1 MARR\n2 DATE 30 JAN 1787\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1787@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_COTTU_FOURNIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_FOURNIER_PIERRE_FRANCOIS@",
+        "1 WIFE @I_LAA_B130_COTTU_HONORINE@",
+        "1 CHIL @I_LAA_B130_FOURNIER_EMILIE@",
+        "1 CHIL @I_LAA_B130_FOURNIER_PASCAL@",
+        "1 CHIL @I_LAA_B130_FOURNIER_GABRIEL@",
+        "1 MARR\n2 DATE 24 NOV 1813\n2 PLAC Rollot, Somme, France",
+        "1 SOUR @S_LAA_B130_COTTU_1813@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_ROUCY_GUISCARD_MAREUIL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_ROUCY_GUISCARD@",
+        "1 WIFE @I_LAA_B130_ROUCY_ELISABETH@",
+        "1 CHIL @I_LAA_B130_ROUCY_RAOUL@",
+        "1 CHIL @I_LAA_B130_ROUCY_JEAN@",
+        "1 CHIL @I_LAA_B130_ROUCY_EBLES_CANON@",
+        "1 CHIL @I_LAA_B130_ROUCY_RICHARD@",
+        "1 CHIL @I_LAA_B130_ROUCY_EUSTACHIE@",
+        "1 CHIL @I_LAA_B130_ROUCY_BEATRICE@",
+        "1 MARR\n2 DATE BEF 1154",
+        "1 SOUR @S_LAA_B130_ROUCY_FMG@"
+      ]
+    },
+    {
+      "id": "F738",
+      "kind": "FAM",
+      "before": "ba46d78ecec62e50402cb29b49b8939aa1dfbeae22c6651398d068fac41d1638",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_STAUFEN_NDB@"
+      ]
+    },
+    {
+      "id": "F2004",
+      "kind": "FAM",
+      "before": "904aca6b6bc57a5e8a9acb135eed004d83cfbd9c6511f69743a76e38c27b3ddc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_HENRY@"
+      ]
+    },
+    {
+      "id": "F2938",
+      "kind": "FAM",
+      "before": "4e5bc28cd46e1e116636cf880cb78d6a13b5e03a0c182679a0d2eeaa4556d61e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+      ]
+    },
+    {
+      "id": "F202",
+      "kind": "FAM",
+      "before": "f62cd99e16985572ebede573a018f844cf71b607cf1e70289ee782a1a31d5b3f",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B130_LAV_JB1776@",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_COUTU_FLEURY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B109_PIERRE_COUTU@",
+        "1 WIFE @I_LAA_B130_LAV_FRANCOISE_FLEURY@",
+        "1 CHIL @I_LAA_B130_LAV_FRANCOISE_COUTU@",
+        "1 MARR\n2 DATE 9 APR 1764\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B130_COUTU_FLEURY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_JB_COUTU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_JB1776@",
+        "1 WIFE @I_LAA_B130_LAV_FRANCOISE_COUTU@",
+        "1 CHIL @I_LAA_B130_LAV_JB1802@",
+        "1 CHIL @I_LAA_B130_LAV_EMMANUEL@",
+        "1 CHIL @I_LAA_B130_LAV_LOUIS_GONZAGUE@",
+        "1 CHIL @I_LAA_B130_LAV_PAUL1808@",
+        "1 CHIL @I_LAA_B130_LAV_CATHERINE1815@",
+        "1 MARR\n2 DATE 12 OCT 1801\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JEAN_BAPTISTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_JB_BEAUGRAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_JB1802@",
+        "1 WIFE @I_LAA_B130_LAV_ANGELE_BEAUGRAND@",
+        "1 CHIL @I_LAA_H0545H_1271054@",
+        "1 MARR\n2 DATE 1 JUL 1823\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1802@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_JB_HOULE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_JB1802@",
+        "1 WIFE @I_LAA_B130_LAV_MADELEINE_HOULE@",
+        "1 MARR\n2 DATE 15 AUG 1837\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_JB1802@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_EMMANUEL_DESROCHERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_EMMANUEL@",
+        "1 WIFE @I_LAA_B130_LAV_JOSEPHTE_DESROCHERS@",
+        "1 MARR\n2 DATE 25 JAN 1831\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_EMMANUEL@",
+        "1 WIFE @I_LAA_B130_LAV_SERAPHINE_CHAMPAGNE@",
+        "1 MARR\n2 DATE 12 FEB 1855\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_GONZAGUE_BEAUGRAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_LOUIS_GONZAGUE@",
+        "1 WIFE @I_LAA_B130_LAV_CATHERINE_BEAUGRAND@",
+        "1 MARR\n2 DATE 11 AUG 1829\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS_GONZAGUE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_PAUL_CHAPUT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_PAUL1808@",
+        "1 WIFE @I_LAA_B130_LAV_HELENE_CHAPUT@",
+        "1 MARR\n2 DATE 10 AUG 1830\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_PAUL1808@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_GILBERT_CATHERINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B130_LAV_JOSEPH_GILBERT@",
+        "1 WIFE @I_LAA_B130_LAV_CATHERINE1815@",
+        "1 MARR\n2 DATE 8 SEP 1835\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_CATHERINE1815@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_LOUIS_COUTU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615960@",
+        "1 WIFE @I_LAA_B130_LAV_MARGUERITE_COUTU@",
+        "1 MARR\n2 DATE 22 FEB 1813\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1785@"
+      ]
+    },
+    {
+      "id": "F_LAA_B130_LAV_LOUIS_SYLVESTRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615960@",
+        "1 WIFE @I_LAA_B130_LAV_MARIE_GENEVIEVE_SYLVESTRE@",
+        "1 CHIL @I_LAA_B130_LAV_CATHERINE1817@",
+        "1 CHIL @I_LAA_B130_LAV_FRANCOIS1818@",
+        "1 CHIL @I_LAA_B130_LAV_PAUL1819@",
+        "1 CHIL @I_LAA_B130_LAV_LOUIS1821@",
+        "1 CHIL @I_LAA_B130_LAV_JB1823@",
+        "1 CHIL @I_LAA_B130_LAV_GENEVIEVE1825@",
+        "1 CHIL @I_LAA_B130_LAV_EMILIE1828@",
+        "1 CHIL @I_LAA_B130_LAV_OLIVE1832@",
+        "1 CHIL @I_LAA_B130_LAV_OCTAVE1835@",
+        "1 CHIL @I_LAA_B130_LAV_ALFRED1838@",
+        "1 MARR\n2 DATE 3 JUN 1816\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B130_LAVALLEE_LOUIS1785@"
       ]
     },
     {
@@ -172399,6 +173633,16 @@
       ]
     },
     {
+      "id": "S_LAA_B130_COTTU_1698",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Baillet cites Oise 3E483/2 BMS image 64/174 marriage 4 Feb 1698 and 3E483/1 image 56/136 birth register; date of Nicolas’s death or burial differs by one day from Fichier Origine (18 vs 17 March 1744). No change to existing dates pending scan.",
+        "1 WWW https://genealogie.baillet.org/g/p/g09/4622-1a1b1b1c1a1a1a1a1a1b1a%2B232,cottu,nicolas.php"
+      ]
+    },
+    {
       "id": "S_LAA_B118_CHARPENTIER",
       "kind": "SOUR",
       "before": null,
@@ -173249,6 +174493,36 @@
       ]
     },
     {
+      "id": "S_LAA_B130_SALAZAR_UNNAMED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129124 citing René Jetté, Traité de généalogie; the intermediate son of Hector and Hélène and father of younger Hector is unnamed, wife also unidentified. Inherited name Christian and exact filiation are unverified research hypothesis.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129124"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_SALAZAR_WEDDING",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 129123 citing Jetté: Hector de Salazar and Antoinette de Courcelles married about 1560 in France; daughter Marie married Claude Turgis. DGO differs by about five years, original uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=129123"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_SALAZAR_1585",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA p.1431, Jetté Traité p.613, Turquois MSGCF 38(4), 1987 p.279, as cited: younger Hector reportedly died after 1585; inherited 1569 death unsupported. 18 Jan 1585 baptism names Antoinette wife of Hector; original not viewed.",
+        "1 WWW https://www.mount-royal.ca/heritage/getperson.php?personID=I6225&tree=godbout"
+      ]
+    },
+    {
       "id": "S_LAA_DEEP_GETICA79",
       "kind": "SOUR",
       "before": null,
@@ -173416,6 +174690,376 @@
       "add": [
         "1 TITL FMG Medieval Lands, du Bois reconstruction: earlier relationships through Henri I and Jean are uncertain, and Marguerite de Roye descent is not substantiated; distinguish documented people from a continuous proven pedigree.",
         "1 WWW https://fmg.ac/Projects/MedLands/champorret.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_SALAZAR_ARCHIVES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL French National Archives and Yonne archive authority identify Étienne-Tristan de Salazar (ca. 1431–1519), archbishop of Sens. Birth at Saint-Maurice-Thizouaille separately sourced.",
+        "1 WWW https://francearchives.gouv.fr/fr/facomponent/53359732f37c989e12721a56d4a247dc3ee4d5e7"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_SALAZAR_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Terres et seigneurs en Donziais, de Salazar, rev 1, 8 May 2025 p. 13: Tristan ca. 1431 at Saint-Maurice-Thizouaille, death in Paris 1519; historical family reconstruction with source citations.",
+        "1 WWW https://www.terres-et-seigneurs-en-donziais.fr/wp-content/uploads/2024/05/de-Salazar.pdf#page=13"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_SALAZAR_HIERARCHY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hierarchia Catholica II pp. 189, 235 records death 11 Feb 1519 (modern year); archbishop of Sens. Earlier sources use 1518 old style.",
+        "1 WWW https://catholic-hierarchy.org/bishop/bsalazt.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_ROUCY_CHARTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands FMG Champagne Porcien Rethel Grandpré, refs 555–571: 1154 charter names Hugues among the sons of Count Hugues; 1170 charter names Hugues brother of Count; Alberic identifies Ebles as his son. Mother de Curia Landonis, Eva from Europäische Stammtafeln only, not charter proof. Later Henri I–Jean II descent remains disputed reconstruction.",
+        "1 WWW https://fmg.ac/Projects/MedLands/champorret.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_ROUCY_1154",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godefroid Kurth, Chartes de l’Abbaye de Saint-Hubert en Ardenne (1903), charter XCII pp.117–118, 1154, edited original text inspected: Count Hugues names his deceased wife Richildis, sons Robert Wiscard, Ebles, Hugues, daughters Clémence, Sibylle and Sara called Agnès; Robert’s wife Elisabeth.",
+        "1 WWW https://archive.org/details/chartesdelabbaye00abba/page/117/mode/2up"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_ROUCY_FMG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Medieval Lands Northern France Laon Coucy Roucy, refs 528–552: Richilde wife of Hugues, Robert called Guiscard documented son of both in 1147 charter; 1154 and later grants name siblings, Robert’s wife Elisabeth and six children. Original edited 1154 text read; remaining originals not inspected.",
+        "1 WWW https://fmg.ac/Projects/MedLands/nfralaoncou.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_COTTU_1704",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ludovic Baillet cites Archives de l’Oise 3E483/2 BMS 1693–1706 image 145/174 for Antoine Cottu birth 3 Dec 1704, 3E483/3 image 147/195 marriage 6 Jan 1727, 3E483/7 image 120/176 death 7 Dec 1792; parents Nicolas Cottu and Anne Charpentier. Originals not inspected.",
+        "1 WWW https://genealogie.baillet.org/g/p/g08/4622-1a1b1b1c1a1a1a1a1a1b1a%2B116,cottu,antoine.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_COTTU_1787",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited transcription of parish marriage 30 Jan 1787 at Rollot: Jean Louis Cottu son of miller Nicolas and Marie Louise Cauchois of Orvillers, married Marie Catherine Favier with grandfather Antoine attending; dates and children from Baillet compilation, original uninspected.",
+        "1 WWW https://genealogie.baillet.org/g/p/g08/682-1c1a1a1b1e1a%2B22,cottu,jean.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_COTTU_1747",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ludovic Baillet cites Archives de l’Oise 3E483/5 BMS 1747–1762 image 10/175 and 5MI1945 NMD 1824–1852 image 226/676: Marie Marguerite Joachim Cottu, born 22 Nov 1747, died 17 Feb 1833, parents Antoine and Marguerite Gruny; original images not inspected.",
+        "1 WWW https://genealogie.baillet.org/g/p/g07/1280-1a1b1a1a1b1a1a1a1a%2B53,cottu,marie.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_COTTU_1813",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Baillet transcription of Rollot civil marriage 24 Nov 1813: daughter of deceased Jean Louis Cottu and Marie Catherine Favier, marries Pierre François Fournier; dates and children from register-based compilation, originals not inspected.",
+        "1 WWW https://genealogie.baillet.org/g/p/g07/682-1c1a1a1b1e1a%2B11,cottu,marie.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_STAUFEN_NDB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Neue Deutsche Biographie Friedrich I. von Staufen: born about 1050, duke of Swabia from 1079; death 1105 or 1106 in catalog, burial Lorch. Father’s earlier origin disputed; exact birth location unestablished.",
+        "1 WWW https://www.deutsche-biographie.de/ppn118693530.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_CONRAD_KING",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Neue Deutsche Biographie Konrad III: king (1138–1152), not crowned Holy Roman Emperor; died 15 Feb 1152 at Bamberg. Imperial style in letters does not establish coronation.",
+        "1 WWW https://www.deutsche-biographie.de/sfz70405.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_ROUCY_HENRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Renaud/Ragenold of Roucy: Flodoard Annales, necrology of Reims and epitaph, 10 May 967, buried Saint-Rémi de Reims; birth and parents unknown. Relationship to Alberada indirectly supported, not a direct marriage record.",
+        "1 WWW https://fasg.org/projects/henryproject/data/ragen000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_ROUCY_GISELBERT_DISPUTED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project and FMG: Ebles I’s parents not established; speculative Giselbert connection is not a documented relationship. Competing proposals via Ermentrude and her descendants remain unproved.",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen101.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_BOUCHER_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1666 Sillery census transcription, Benoist age 21 in François Boucher/Florence household; 1667 Petit Cap-de-la-Madeleine age 22, another Cap-Rouge enumeration age 23. Supports birth circa 1645, not exact year; inherited 1644/1645 both possible and specific birthplace uncertain. Original census images not inspected.",
+        "1 WWW https://www.eirenicon.com/1666/home/habittants-des-sillery/"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_BOUCHER_1667",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1667 census transcription p.9, Benoist Boucher age 22 in household, consistent with circa 1645 birth. Other enumeration age 23; exact birth not established.",
+        "1 WWW https://www.eirenicon.com/1666/wp-content/uploads/2021/06/1667.pdf#page=9"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_BOUCHER_1666_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1666 census of New France, Sillery manuscript p.98, COL G1 460/1, visually read: Benoist Boucher age 21 in household of François Boucher and Florence Garman. Age supports circa 1645, not exact birth date.",
+        "1 WWW https://data2.collectionscanada.ca/champlain/france4/DAFCAOM03_G1_460_47V.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_JEAN_BAPTISTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1271224, cited parish register/repertory: Jean-Baptiste Lavallée (20 Jan 1776–15 Jun 1816) and Françoise Coutu marriage 12 Oct 1801, Berthier children; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1271224"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_COUTU_FLEURY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 218268 citing PRDH: Pierre-Daniel-Louis Coutu and Françoise Fleury marriage 9 Apr 1764; their daughter Françoise married Jean-Baptiste Lavallée; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Coutu_Pierre-Daniel-Louis&pid=218268"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_JB1802",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1271214, cited parish register/repertory: Jean-Baptiste Lavallée, child of Jean-Baptiste and Françoise; spouse and parish register events; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1271214"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_EMMANUEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 2098056, cited parish register/repertory: Emmanuel Lavallée, child of Jean-Baptiste and Françoise; spouse and parish register events; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2098056"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_LOUIS_GONZAGUE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1591648, cited parish register/repertory: Louis-Gonzague Lavallée, child of Jean-Baptiste and Françoise; spouse and parish register events; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1591648"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_PAUL1808",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1433112, cited parish register/repertory: Paul Lavallée, child of Jean-Baptiste and Françoise; spouse and parish register events; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1433112"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_CATHERINE1815",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1665349, cited parish register/repertory: Catherine Lavallée, child of Jean-Baptiste and Françoise; spouse and parish register events; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1665349"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_CATHERINE_1811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux vital index: Catherine Lavalle baptism 1811 Berthierville (parent names unexposed); FamilySearch 9K27-K4C names Catherine 1811–1883 among Jean-Baptiste and Françoise children, NosOrigines gives circa 1815. Approximate 1811 preferred; original uninspected.",
+        "1 WWW https://www.mesaieux.com/genealogy/catherine_lavalle"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_FS_9K27K4C",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch 9K27-K4C cites Québec parish registers and corroborates Jean-Baptiste and Françoise household, Catherine 1811; discrepancy with NosOrigines circa 1815 retained. Original index not independently inspected.",
+        "1 WWW https://ancestors.familysearch.org/en/9K27-K4C/jean-baptiste-lavall%C3%A9e-1776-1816"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_LOUIS1785",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1120772, cited parish register/repertory: Louis Lavallée and two spouses Marguerite Coutu (1813) and Marie-Geneviève Sylvestre (1816); ten children identified with Sylvestre; Louis died 3 Sep 1866, buried 5 Sep; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1120772"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_CATHERINE1817",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1231171, cited parish register/repertory: Catherine Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1231171"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_FRANCOIS1818",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1193940, cited parish register/repertory: François Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1193940"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_PAUL1819",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1119722, cited parish register/repertory: Paul Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1119722"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_LOUIS1821",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1149352, cited parish register/repertory: Louis Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1149352"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_JB1823",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1236025, cited parish register/repertory: Jean-Baptiste Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1236025"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_GENEVIEVE1825",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1458512, cited parish register/repertory: Geneviève Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1458512"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_EMILIE1828",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1026403, cited parish register/repertory: Émilie Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1026403"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_OLIVE1832",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 713787, cited parish register/repertory: Olive Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=713787"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_OCTAVE1835",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1340249, cited parish register/repertory: Octave Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340249"
+      ]
+    },
+    {
+      "id": "S_LAA_B130_LAVALLEE_ALFRED1838",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1247214, cited parish register/repertory: Alfred Lavallée, child of Louis and Marie-Geneviève Sylvestre, cited parish repertory; original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1247214"
       ]
     },
     {

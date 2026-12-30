@@ -2310,7 +2310,8 @@
       ],
       "add": [
         "1 DEAT\n2 DATE BET 1539 AND 1561",
-        "1 SOUR @S_LAA_RAMSAY_SJUNDBY_394@"
+        "1 SOUR @S_LAA_RAMSAY_SJUNDBY_394@",
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
       ]
     },
     {
@@ -23694,7 +23695,9 @@
         "1 BIRT\n2 DATE 5 FEB 1774\n2 SOUR @S_LAA_FOREST1736_ANNE@",
         "1 DEAT\n2 DATE 19 MAY 1817\n2 SOUR @S_LAA_FOREST1736_ANNE@",
         "1 SOUR @S_LAA_FOREST1736_ANNE@",
-        "1 FAMS @F_LAA_FOREST1736_JEAN_POIRIER@"
+        "1 FAMS @F_LAA_FOREST1736_JEAN_POIRIER@",
+        "1 FAMC @F_LAA_B167_POIRIER_JEAN@",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@"
       ]
     },
     {
@@ -121015,7 +121018,8 @@
         "1 DEAT\n2 DATE 26 JAN 1333",
         "1 SOUR @S_LAA_B168_CRAON_OBIT@",
         "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
-        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@",
+        "1 FAMC @F_LAA_B169_MAURICE_MATHILDE@"
       ]
     },
     {
@@ -121030,7 +121034,8 @@
         "1 DEAT\n2 DATE 15 DEC 1310",
         "1 SOUR @S_LAA_B168_CRAON_OBIT@",
         "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
-        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@",
+        "1 FAMC @F_LAA_B169_GUILLAUME_ALIX@"
       ]
     },
     {
@@ -121302,16 +121307,27 @@
       "add": [
         "1 BIRT\n2 DATE 6 SEP 1754",
         "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
-        "1 FAMS @F_LAA_B168_JOHAN_CARIN@"
+        "1 FAMS @F_LAA_B168_JOHAN_CARIN@",
+        "1 SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "1 DEAT\n2 DATE 12 OCT 1824\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1820@",
+        "1 FAMS @F_LAA_B169_CARIN_STEN_CHILD@",
+        "1 SOUR @S_LAA_B169_CAISA_DEATH@"
       ]
     },
     {
       "id": "I350161490611",
       "kind": "INDI",
       "before": "0224046fdd27729033102e25f14088c736e1ff92304c5c23b15746197dfae667",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "1 DEAT\n2 DATE BET 1787 AND 1795",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1788@"
       ]
     },
     {
@@ -121472,6 +121488,569 @@
         "1 BIRT\n2 DATE 14 DEC 1797\n2 PLAC Paavola, Finland",
         "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
         "1 FAMC @F_LAA_B168_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARIE_ANNE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 NOV 1773",
+        "1 DEAT\n2 DATE 25 JUL 1844",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_SCHOLASTIQUE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Scholastique /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1775",
+        "1 DEAT\n2 DATE 8 MAR 1858",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_CHARLES_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 SEP 1778",
+        "1 DEAT\n2 DATE 8 MAY 1846",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 SEP 1780",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_JOSEPH_AMIRAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Benjamin /Amirault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 AUG 1773",
+        "1 DEAT\n2 DATE 17 AUG 1832",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_JB_MIREAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Mireault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1774",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_RACHEL_MIREAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rachel /Mireault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1775",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ANNE_BELEC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Marie /Bélec/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 AUG 1771",
+        "1 DEAT\n2 DATE 8 JUN 1818",
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@",
+        "1 FAMC @F_LAA_B167_BELEC_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ANGELIQUE_BELEC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Bélec/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1775",
+        "1 DEAT\n2 DATE 28 MAY 1846",
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@",
+        "1 FAMC @F_LAA_B167_BELEC_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_JOSEPH_AMABLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1781",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_AMABLE_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amable /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 JAN 1787",
+        "1 DEAT\n2 DATE 3 NOV 1851",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARGUERITE_AMABLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1791",
+        "1 DEAT\n2 DATE 18 APR 1817",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_JB_AMABLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 JUN 1794",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARGUERITE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 AUG 1772",
+        "1 DEAT\n2 DATE 20 SEP 1842",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ANASTASIE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anastasie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1775",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_SCHOLASTIQUE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Scholastique /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUN 1779",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARIE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 MAR 1781",
+        "1 DEAT\n2 DATE 14 MAR 1844",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "I350161490720",
+      "kind": "INDI",
+      "before": "73071f8c2f529edbba4fc9f0a4e4e021953289151c76ae99818f727f575d3ba5",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1711",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 SOUR @S_LAA_B169_ALAVIESKA_1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_OLOF_LARS_1782",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Larsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 NOV 1782\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 31 MAR 1783\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 FAMC @F1949@",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_OLOF_LARS_1786",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Larsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE SEP 1786\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 15 NOV 1786\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 FAMC @F1949@",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARIA_CARIN_STEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Carinsdotter /Sten/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 DEC 1774",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 NAME Carin Carinsdotter /Sten/",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1788@",
+        "1 FAMC @F_LAA_B169_CARIN_STEN_CHILD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_OLOF_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Jacobsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 SEP 1761\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 8 FEB 1765\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B169_OLOF_JACOB_BAPTISM@",
+        "1 BAPM\n2 DATE 20 SEP 1761\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B169_OLOF_JACOB_DEATH@",
+        "1 FAMC @F1886@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MAURICE_V",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice V /de Craon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1276",
+        "1 DEAT\n2 DATE 11 FEB 1293",
+        "1 SOUR @S_LAA_B169_CRAON_ANCESTORS@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMS @F_LAA_B169_MAURICE_MATHILDE@",
+        "1 FAMC @F_LAA_B169_MAURICE_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MATHILDE_BERTHOUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde Mahaut /Berthout/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1276",
+        "1 DEAT\n2 DATE 28 SEP 1306",
+        "1 SOUR @S_LAA_B169_CRAON_ANCESTORS@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMS @F_LAA_B169_MAURICE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_JEANNE_CRAON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Craon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1293",
+        "1 DEAT\n2 DATE 25 AUG 1312",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMC @F_LAA_B169_MAURICE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MARIE_CRAON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /de Craon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1293",
+        "1 DEAT\n2 DATE 21 AUG 1322",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMC @F_LAA_B169_MAURICE_MATHILDE@",
+        "1 FAMS @F_LAA_B169_ROBERT_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_CRAON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /de Craon/ Dame de Clisson",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1293",
+        "1 DEAT\n2 DATE 30 JUL 1350",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT2@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMC @F_LAA_B169_MAURICE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_MAURICE_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice IV /de Craon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1250",
+        "1 DEAT\n2 DATE BEF 27 MAY 1250",
+        "1 SOUR @S_LAA_B169_CRAON_ANGOULEME@",
+        "1 FAMS @F_LAA_B169_MAURICE_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_LUSIGNAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /de Lusignan/ de la Marche",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1250",
+        "1 DEAT\n2 DATE 14 JAN 1300",
+        "1 SOUR @S_LAA_B169_CRAON_ANGOULEME@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMS @F_LAA_B169_MAURICE_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ROBERT_BEAUMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Beaumont/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1322",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 FAMS @F_LAA_B169_ROBERT_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_GUILLAUME_SAINTEMAURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Sainte-Maure/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1300",
+        "1 DEAT\n2 DATE BEF 24 AUG 1300",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
+        "1 FAMS @F_LAA_B169_GUILLAUME_ALIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_ALIX_THOUARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alix /de Thouars/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1278",
+        "1 DEAT\n2 DATE BEF 29 APR 1315",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
+        "1 FAMS @F_LAA_B169_GUILLAUME_ALIX@",
+        "1 FAMC @F_LAA_B169_SAVARY_AGNES@",
+        "1 FAMS @F_LAA_B169_GEOFFROY_ALIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_SAVARY_THOUARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Savary /de Thouars/ Vicomte",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1278",
+        "1 DEAT\n2 DATE BEF 25 JUL 1278",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
+        "1 FAMS @F_LAA_B169_SAVARY_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_AGNES_PONS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /de Pons/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1278",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
+        "1 FAMS @F_LAA_B169_SAVARY_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_GEOFFROY_CHATEAUBRIANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy VIII /de Châteaubriant/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1315",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
+        "1 FAMS @F_LAA_B169_GEOFFROY_ALIX@"
+      ]
+    },
+    {
+      "id": "I350182027546",
+      "kind": "INDI",
+      "before": "33b61d8a1a06d4959e6462ec1ec3ac924d5a0ee826ce219aeffdacd05a9472d0",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_DF4531@",
+        "1 SOUR @S_LAA_B169_RAGVALD_VAHAKANGAS@",
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@",
+        "1 BIRT\n2 DATE BEF 1476",
+        "1 DEAT\n2 DATE BET 1494 AND 1501",
+        "1 SOUR @S_LAA_B169_DONSBY_SINIVAARA@"
+      ]
+    },
+    {
+      "id": "I350182027547",
+      "kind": "INDI",
+      "before": "1f8f07f10a72f7670aa34f278a91673c453ca9cd77a1b12b81a6ed8b130426ef",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1500",
+        "1 SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ]
+    },
+    {
+      "id": "I352166198349",
+      "kind": "INDI",
+      "before": "aeae484fa20184f4556e291ea696bbd0eba5752f49b69bbd5af19e93ddc6b635",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ]
+    },
+    {
+      "id": "I352166198365",
+      "kind": "INDI",
+      "before": "571ac2efbe373d210d6739a006f0faae2fa50cf358f6b97d48f56f3ed81b37ff",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ]
+    },
+    {
+      "id": "I352166198369",
+      "kind": "INDI",
+      "before": "359da15bb2ac278f5855b158205a36b46333b6ee85cf47c1879ede87622bd1ff",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ]
+    },
+    {
+      "id": "I352166198371",
+      "kind": "INDI",
+      "before": "b0f06cd5cfbc4de34571f6b40e8c07bddaf2db9c41d5e2acd546225c3dcf99bd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
       ]
     },
     {
@@ -166456,7 +167035,11 @@
         "1 HUSB @I_LAA_B167_CHARLES_MARTIN@",
         "1 WIFE @I_LAA_B167_ROBICHAUD_THERESE@",
         "1 MARR\n2 DATE 20 JUL 1772\n2 PLAC L’Assomption, Québec",
-        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@"
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 CHIL @I_LAA_B169_MARIE_ANNE_MARTIN@",
+        "1 CHIL @I_LAA_B169_SCHOLASTIQUE_MARTIN@",
+        "1 CHIL @I_LAA_B169_CHARLES_MARTIN@",
+        "1 CHIL @I_LAA_B169_ISABELLE_MARTIN@"
       ]
     },
     {
@@ -166468,7 +167051,10 @@
         "1 HUSB @I_LAA_B167_AMIRAULT_JB@",
         "1 WIFE @I_LAA_B167_MODESTE_MARTIN@",
         "1 MARR\n2 DATE 5 NOV 1770\n2 PLAC L’Assomption, Québec",
-        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@"
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 CHIL @I_LAA_B169_JOSEPH_AMIRAULT@",
+        "1 CHIL @I_LAA_B169_JB_MIREAULT@",
+        "1 CHIL @I_LAA_B169_RACHEL_MIREAULT@"
       ]
     },
     {
@@ -166492,7 +167078,9 @@
         "1 HUSB @I_LAA_B167_BELEC_JB@",
         "1 WIFE @I_LAA_B167_ANNE_MARTIN@",
         "1 MARR\n2 DATE 24 SEP 1770\n2 PLAC L’Assomption, Québec",
-        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@"
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@",
+        "1 CHIL @I_LAA_B169_ANNE_BELEC@",
+        "1 CHIL @I_LAA_B169_ANGELIQUE_BELEC@"
       ]
     },
     {
@@ -166504,7 +167092,11 @@
         "1 HUSB @I_LAA_B167_AMABLE_MARTIN@",
         "1 WIFE @I_LAA_B167_GIROUARD_ANASTASIE@",
         "1 MARR\n2 DATE 27 JAN 1772\n2 PLAC L’Assomption, Québec",
-        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@"
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 CHIL @I_LAA_B169_JOSEPH_AMABLE@",
+        "1 CHIL @I_LAA_B169_AMABLE_JR@",
+        "1 CHIL @I_LAA_B169_MARGUERITE_AMABLE@",
+        "1 CHIL @I_LAA_B169_JB_AMABLE@"
       ]
     },
     {
@@ -166516,7 +167108,12 @@
         "1 HUSB @I_LAA_B167_POIRIER_JEAN@",
         "1 WIFE @I_LAA_B167_NATHALIE_MARTIN@",
         "1 MARR\n2 DATE 27 AUG 1770\n2 PLAC L’Assomption, Québec",
-        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@"
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 CHIL @I_LAA_B169_MARGUERITE_POIRIER@",
+        "1 CHIL @I_LAA_B169_ANASTASIE_POIRIER@",
+        "1 CHIL @I_LAA_B169_SCHOLASTIQUE_POIRIER@",
+        "1 CHIL @I_LAA_B169_MARIE_POIRIER@",
+        "1 CHIL @I_LAA_FOREST1736_ANNE_POIRIER_1774@"
       ]
     },
     {
@@ -166829,7 +167426,11 @@
         "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
         "1 CHIL @I_LAA_B168_JACOB_LARS@",
         "1 CHIL @I_LAA_B168_ANNA_LARS@",
-        "1 CHIL @I_LAA_B168_LARS_LARS@"
+        "1 CHIL @I_LAA_B168_LARS_LARS@",
+        "1 SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "1 CHIL @I_LAA_B169_OLOF_LARS_1782@",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "1 CHIL @I_LAA_B169_OLOF_LARS_1786@"
       ]
     },
     {
@@ -166869,6 +167470,132 @@
         "1 CHIL @I_LAA_B168_MARIA_HOCKA@",
         "1 CHIL @I_LAA_B168_LISA_HOCKA@",
         "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_CARIN_STEN_CHILD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I350116821267@",
+        "1 CHIL @I_LAA_B169_MARIA_CARIN_STEN@",
+        "1 SOUR @S_LAA_B169_PAAVOLA_1781@"
+      ]
+    },
+    {
+      "id": "F1886",
+      "kind": "FAM",
+      "before": "adb699052fcf1c557fc7569991a62630a2fd201e0e0c5ec5826f8315a965620f",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B169_OLOF_JACOB@",
+        "1 SOUR @S_LAA_B169_OLOF_JACOB_BAPTISM@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_MAURICE_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_MAURICE_V@",
+        "1 WIFE @I_LAA_B169_MATHILDE_BERTHOUT@",
+        "1 CHIL @I_LAA_B168_AMAURY_III@",
+        "1 CHIL @I_LAA_B169_JEANNE_CRAON@",
+        "1 CHIL @I_LAA_B169_MARIE_CRAON@",
+        "1 CHIL @I_LAA_B169_ISABELLE_CRAON@",
+        "1 MARR\n2 DATE JAN 1276",
+        "1 SOUR @S_LAA_B169_CRAON_ANCESTORS@",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_MAURICE_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_MAURICE_IV@",
+        "1 WIFE @I_LAA_B169_ISABELLE_LUSIGNAN@",
+        "1 CHIL @I_LAA_B169_MAURICE_V@",
+        "1 SOUR @S_LAA_B169_CRAON_ANGOULEME@",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_ROBERT_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_ROBERT_BEAUMONT@",
+        "1 WIFE @I_LAA_B169_MARIE_CRAON@",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_GUILLAUME_ALIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_GUILLAUME_SAINTEMAURE@",
+        "1 WIFE @I_LAA_B169_ALIX_THOUARS@",
+        "1 CHIL @I_LAA_B168_ISABELLE_ST_MAURE@",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_SAVARY_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_SAVARY_THOUARS@",
+        "1 WIFE @I_LAA_B169_AGNES_PONS@",
+        "1 CHIL @I_LAA_B169_ALIX_THOUARS@",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B169_GEOFFROY_ALIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B169_GEOFFROY_CHATEAUBRIANT@",
+        "1 WIFE @I_LAA_B169_ALIX_THOUARS@",
+        "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F577",
+      "kind": "FAM",
+      "before": "eaf1fb6aa19c124f0741dc900e33d896660a09b596665bf211cdb25b0b7cc891",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_DF4531@",
+        "1 SOUR @S_LAA_B169_RAGVALD_VAHAKANGAS@",
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ]
+    },
+    {
+      "id": "F2037",
+      "kind": "FAM",
+      "before": "43aab17b21868af2af3af627ce5c430544e7db56986d7f663b0a83c0f96f28b8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_DONSBY_SINIVAARA@"
+      ]
+    },
+    {
+      "id": "F2165",
+      "kind": "FAM",
+      "before": "9e03a6cba36a21647e3896b246288a8a2bb84c4ec14d19c3d4b1acd3334d880c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
       ]
     },
     {
@@ -168617,6 +169344,16 @@
       "drop": [],
       "add": [
         "1 TITL Jully Ramsay, Frälsesläkter i Finland intill stora ofreden, p. 394, Sjundby",
+        "1 WWW https://runeberg.org/frfinl/0412.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_RAGVALD_RAMSAY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jully Ramsay Frälsesläkter i Finland (1909) p394 marks Jöns-to-Ragvald parentage with question mark, published traditional pedigree.",
         "1 WWW https://runeberg.org/frfinl/0412.html"
       ]
     },
@@ -180370,6 +181107,16 @@
       "add": [
         "1 TITL NosOrigines Joseph Forest, names parents Jean-Baptiste Forest and Anne Poirier with birth/death years",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2062187"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_POIRIER_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 325726, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=325726"
       ]
     },
     {
@@ -216263,16 +217010,6 @@
       ]
     },
     {
-      "id": "S_LAA_B167_MARTIN_POIRIER_JEAN",
-      "kind": "SOUR",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 TITL NosOrigines register-citing family 325726, named spouses and dates; originals not independently inspected.",
-        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=325726"
-      ]
-    },
-    {
       "id": "S_LAA_B167_NS_1625",
       "kind": "SOUR",
       "before": null,
@@ -216520,6 +217257,146 @@
       "add": [
         "1 TITL Paavola RK1805 p131–132 source-specific transcription for Ansama households and move from Lumijoki1811; original img135 faded, not every line independently readable.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1805"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_ANSAMA_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola marriage 1756–1786 MKO2–3 img22 p25 second-last act: Lars Jacobsson Ansama from Luohua, Catharina Olofsdotter Sten from Pehkola, 2 Dec1777.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vihityt_1756-1786_mko2-3/22.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_PAAVOLA_1820",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1820 p176 source-specific transcription, Carin Sten died12 Oct1824; moved from Kuopio1813.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1820"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_CAISA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola deaths MKO4–8 img30 p62 October row12: widow Caisa Ansama died12 Oct1824 age70y1mo, fits birth6 Sep1754.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/kuolleet_1808-1871_mko4-8/30.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_PAAVOLA_1781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1781 pp113,122 source-specific transcription; two infants Olof, earlier out-of-wedlock daughter and older Sten family; original dates not independently read.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1781"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_PAAVOLA_1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1788 p120 source-specific transcription, divergent given-name and infant date; household chronology.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_ALAVIESKA_1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska RK1788 source-specific transcription confirms Olof Pehrsson death25 Dec1788 and later household; birthplace and death place not independently confirmed.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=alavieska_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_OLOF_JACOB_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola births 1755–1786 MKO3–7 img27 p51 Sep birth19 baptism20, Olof/Olaus, parents Jacob Larsson Ansamaa and Carin Andersdr.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1755-1786_mko3-7/27.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_OLOF_JACOB_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola residents list 1763–1775 p79 entry88, son Olof Jacobsson born19 Sep1761 died8 Feb1765.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1763-1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_CRAON_ANCESTORS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Anjou refs310–316, charter8Jan1275 O.S. payments to Mahaud and Maurice spouse, 1Feb1292 O.S. Maurice testament names wife and children; 22Jun1305 marriage contract names son Amauri.",
+        "1 WWW https://fmg.ac/Projects/MedLands/anjounob.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_CRAON_ANGOULEME",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Angouleme refs825–826 identifies Isabelle de Lusignan/la Marche and Maurice IV marriage and descent.",
+        "1 WWW https://fmg.ac/Projects/MedLands/ANGOULEME.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_SAINTEMAURE_CHARTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Poitou west refs1331–1333; 29Apr1315 charter identifies deceased Alix as Amaury III mother-in-law; 25Jul1278 charter names Alix parents Savary and Agnès de Pons.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_RAGVALD_DF4531",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Diplomatarium Fennicum 4531, 16 Jan1494, Siuntio land boundary judgment names Rauald Jönson amongst jurors; parentage not stated. FMU V pp434–435.",
+        "1 WWW https://df.narc.fi/document/4531"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_RAGVALD_VAHAKANGAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Tapio Vähäkangas Genos70 (1999) pp92–109,137–138 rejects Ramsay’s proposed noble father Jöns Dyniusson; quoted with original source references. Parentage remains disputed, not established.",
+        "1 WWW https://enges.org/gene/main.php?s=6182"
+      ]
+    },
+    {
+      "id": "S_LAA_B169_DONSBY_SINIVAARA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dönsby source-citing genealogy (2019), cites Kerkkonen Karis socken III and FMU: Ragvald documented 1476 and1492, pre1501 death; Anna property transaction1501; Jöns ennobled22Nov1467. Parent attribution disputed by Vähäkangas.",
+        "1 WWW https://juhasinivaara.fi/ralssis/ralssidon.htm"
       ]
     },
     {

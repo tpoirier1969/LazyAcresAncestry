@@ -1462,7 +1462,8 @@
       "id": "I350036566677",
       "take": [
         "DEAT",
-        "SOUR @S_LAA_RAMSAY_SJUNDBY_394@"
+        "SOUR @S_LAA_RAMSAY_SJUNDBY_394@",
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
       ],
       "drop": [
         "DEAT"
@@ -14180,7 +14181,12 @@
       "id": "I_LAA_FOREST1736_FRANCOISE_THERIAULT_1764"
     },
     {
-      "id": "I_LAA_FOREST1736_ANNE_POIRIER_1774"
+      "id": "I_LAA_FOREST1736_ANNE_POIRIER_1774",
+      "take": [
+        "FAMC @F_LAA_B167_POIRIER_JEAN@",
+        "SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_FOREST1736_MARGUERITE_PETITOT_1794"
@@ -48234,7 +48240,8 @@
       "id": "I_LAA_B168_AMAURY_III",
       "take": [
         "BURI",
-        "FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+        "FAMS @F_LAA_B168_AMAURY_ISABELLE@",
+        "FAMC @F_LAA_B169_MAURICE_MATHILDE@"
       ],
       "drop": []
     },
@@ -48242,7 +48249,8 @@
       "id": "I_LAA_B168_ISABELLE_ST_MAURE",
       "take": [
         "BURI",
-        "FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+        "FAMS @F_LAA_B168_AMAURY_ISABELLE@",
+        "FAMC @F_LAA_B169_GUILLAUME_ALIX@"
       ],
       "drop": []
     },
@@ -48428,16 +48436,29 @@
         "BIRT",
         "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
         "FAMS @F_LAA_B168_JOHAN_CARIN@",
-        "NOTE Later union with Johan Andersson Höckä is documented by Paavola RK1805; exact first husband death and remarriage dates are uncertain."
+        "NOTE Later union with Johan Andersson Höckä is documented by Paavola RK1805; exact first husband death and remarriage dates are uncertain.",
+        "SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "DEAT",
+        "SOUR @S_LAA_B169_PAAVOLA_1820@",
+        "RESI",
+        "FAMS @F_LAA_B169_CARIN_STEN_CHILD@",
+        "SOUR @S_LAA_B169_CAISA_DEATH@"
       ],
       "drop": []
     },
     {
       "id": "I350161490611",
       "take": [
-        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "DEAT",
+        "SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "SOUR @S_LAA_B169_PAAVOLA_1788@",
+        "NOTE Inherited circa1794 death is unverified; youngest first-union daughter born March1788, later spouse’s daughter born Feb1795. Broad interval only."
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B168_JACOB_LARS",
@@ -48523,6 +48544,338 @@
       "id": "I_LAA_B168_LISA_HOCKA",
       "take": [
         "FAMC @F_LAA_B168_JOHAN_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARIE_ANNE_MARTIN",
+      "take": [
+        "FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_SCHOLASTIQUE_MARTIN",
+      "take": [
+        "FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_CHARLES_MARTIN",
+      "take": [
+        "FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_MARTIN",
+      "take": [
+        "FAMC @F_LAA_B167_ROBICHAUD_THERESE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_JOSEPH_AMIRAULT",
+      "take": [
+        "FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_JB_MIREAULT",
+      "take": [
+        "FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_RACHEL_MIREAULT",
+      "take": [
+        "FAMC @F_LAA_B167_AMIRAULT_JB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ANNE_BELEC",
+      "take": [
+        "FAMC @F_LAA_B167_BELEC_JB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ANGELIQUE_BELEC",
+      "take": [
+        "FAMC @F_LAA_B167_BELEC_JB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_JOSEPH_AMABLE",
+      "take": [
+        "FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_AMABLE_JR",
+      "take": [
+        "FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARGUERITE_AMABLE",
+      "take": [
+        "FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_JB_AMABLE",
+      "take": [
+        "FAMC @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARGUERITE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ANASTASIE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_SCHOLASTIQUE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARIE_POIRIER",
+      "take": [
+        "FAMC @F_LAA_B167_POIRIER_JEAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350161490720",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "SOUR @S_LAA_B169_ALAVIESKA_1788@",
+        "RESI",
+        "NOTE Birth year differs in records: inherited1712 versus 1710 in Paavola RK1781. Approximate only; death place not independently confirmed."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B169_OLOF_LARS_1782",
+      "take": [
+        "FAMC @F1949@",
+        "SOUR @S_LAA_B169_PAAVOLA_1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_OLOF_LARS_1786",
+      "take": [
+        "FAMC @F1949@",
+        "SOUR @S_LAA_B169_PAAVOLA_1788@",
+        "NOTE First register gives 13 September, later one 18 September; exact day unverified."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARIA_CARIN_STEN",
+      "take": [
+        "NAME Carin Carinsdotter /Sten/",
+        "SOUR @S_LAA_B169_PAAVOLA_1788@",
+        "FAMC @F_LAA_B169_CARIN_STEN_CHILD@",
+        "NOTE Earlier communion record explicitly out of wedlock; later record calls her Carin, same date. No father asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_OLOF_JACOB",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_B169_OLOF_JACOB_DEATH@",
+        "FAMC @F1886@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MAURICE_V",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B169_MAURICE_MATHILDE@",
+        "FAMC @F_LAA_B169_MAURICE_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MATHILDE_BERTHOUT",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B169_MAURICE_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_JEANNE_CRAON",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B169_MAURICE_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MARIE_CRAON",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B169_MAURICE_MATHILDE@",
+        "FAMS @F_LAA_B169_ROBERT_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_CRAON",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B169_MAURICE_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_MAURICE_IV",
+      "take": [
+        "FAMS @F_LAA_B169_MAURICE_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ISABELLE_LUSIGNAN",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B169_MAURICE_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ROBERT_BEAUMONT",
+      "take": [
+        "FAMS @F_LAA_B169_ROBERT_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_GUILLAUME_SAINTEMAURE",
+      "take": [
+        "FAMS @F_LAA_B169_GUILLAUME_ALIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_ALIX_THOUARS",
+      "take": [
+        "FAMS @F_LAA_B169_GUILLAUME_ALIX@",
+        "FAMC @F_LAA_B169_SAVARY_AGNES@",
+        "FAMS @F_LAA_B169_GEOFFROY_ALIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_SAVARY_THOUARS",
+      "take": [
+        "FAMS @F_LAA_B169_SAVARY_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_AGNES_PONS",
+      "take": [
+        "FAMS @F_LAA_B169_SAVARY_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B169_GEOFFROY_CHATEAUBRIANT",
+      "take": [
+        "FAMS @F_LAA_B169_GEOFFROY_ALIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350182027546",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_DF4531@",
+        "SOUR @S_LAA_B169_RAGVALD_VAHAKANGAS@",
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@",
+        "RESI",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "NOTE Inherited about1470 birth conflicts with juror role in1476; no exact birth proved. Original 1494 charter and later cited reconstruction give death interval only."
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350182027547",
+      "take": [
+        "DEAT",
+        "RESI",
+        "SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@",
+        "NOTE Recorded land purchase in1501, not death. Inherited parentage not established; sources differ between Jöns and Henrik as possible father."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352166198349",
+      "take": [
+        "SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@",
+        "RESI",
+        "NOTE 22 Nov1467 was the royal nobility grant, not a documented death date. Death unknown."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352166198365",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352166198369",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352166198371",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
       ],
       "drop": []
     }
@@ -65286,12 +65639,23 @@
     },
     {
       "id": "F_LAA_B167_ROBICHAUD_THERESE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B169_MARIE_ANNE_MARTIN@",
+        "SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "CHIL @I_LAA_B169_SCHOLASTIQUE_MARTIN@",
+        "CHIL @I_LAA_B169_CHARLES_MARTIN@",
+        "CHIL @I_LAA_B169_ISABELLE_MARTIN@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B167_AMIRAULT_JB",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B169_JOSEPH_AMIRAULT@",
+        "SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "CHIL @I_LAA_B169_JB_MIREAULT@",
+        "CHIL @I_LAA_B169_RACHEL_MIREAULT@"
+      ],
       "drop": []
     },
     {
@@ -65301,17 +65665,34 @@
     },
     {
       "id": "F_LAA_B167_BELEC_JB",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B169_ANNE_BELEC@",
+        "SOUR @S_LAA_B167_MARTIN_BELEC_JB@",
+        "CHIL @I_LAA_B169_ANGELIQUE_BELEC@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B167_GIROUARD_ANASTASIE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B169_JOSEPH_AMABLE@",
+        "SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "CHIL @I_LAA_B169_AMABLE_JR@",
+        "CHIL @I_LAA_B169_MARGUERITE_AMABLE@",
+        "CHIL @I_LAA_B169_JB_AMABLE@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B167_POIRIER_JEAN",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B169_MARGUERITE_POIRIER@",
+        "SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "CHIL @I_LAA_B169_ANASTASIE_POIRIER@",
+        "CHIL @I_LAA_B169_SCHOLASTIQUE_POIRIER@",
+        "CHIL @I_LAA_B169_MARIE_POIRIER@",
+        "CHIL @I_LAA_FOREST1736_ANNE_POIRIER_1774@"
+      ],
       "drop": []
     },
     {
@@ -65489,7 +65870,11 @@
         "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
         "CHIL @I_LAA_B168_JACOB_LARS@",
         "CHIL @I_LAA_B168_ANNA_LARS@",
-        "CHIL @I_LAA_B168_LARS_LARS@"
+        "CHIL @I_LAA_B168_LARS_LARS@",
+        "SOUR @S_LAA_B169_ANSAMA_MARRIAGE@",
+        "CHIL @I_LAA_B169_OLOF_LARS_1782@",
+        "SOUR @S_LAA_B169_PAAVOLA_1781@",
+        "CHIL @I_LAA_B169_OLOF_LARS_1786@"
       ],
       "drop": []
     },
@@ -65506,6 +65891,78 @@
     {
       "id": "F_LAA_B168_JOHAN_CARIN",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_CARIN_STEN_CHILD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1886",
+      "take": [
+        "CHIL @I_LAA_B169_OLOF_JACOB@",
+        "SOUR @S_LAA_B169_OLOF_JACOB_BAPTISM@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_MAURICE_MATHILDE",
+      "take": [
+        "SOUR @S_LAA_B168_CRAON_OBIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_MAURICE_ISABELLE",
+      "take": [
+        "SOUR @S_LAA_B168_CRAON_OBIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_ROBERT_MARIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_GUILLAUME_ALIX",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_SAVARY_AGNES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B169_GEOFFROY_ALIX",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F577",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_DF4531@",
+        "SOUR @S_LAA_B169_RAGVALD_VAHAKANGAS@",
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@",
+        "NOTE Traditional parent attribution explicitly queried by Ramsay 1909 and rejected by Vähäkangas 1999. Original DF4531 proves Ragvald in 1494, not his parents. This connection is disputed."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2037",
+      "take": [
+        "SOUR @S_LAA_B169_DONSBY_SINIVAARA@",
+        "NOTE Anna’s inherited parentage is uncertain; cited genealogy marks it with question mark, no proven father/mother."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2165",
+      "take": [
+        "SOUR @S_LAA_B169_RAGVALD_RAMSAY@"
+      ],
       "drop": []
     }
   ],

@@ -53533,10 +53533,13 @@
       "add": [
         "1 NAME Marie Anne /Prévost/",
         "1 SEX F",
-        "1 BIRT\n2 DATE BEF 23 NOV 1718",
-        "1 DEAT\n2 DATE AFT 23 NOV 1718",
+        "1 BIRT\n2 DATE ABT 1695",
+        "1 DEAT\n2 DATE 21 SEP 1767\n2 PLAC Saint-Sulpice, Québec",
         "1 SOUR @S_LAA_H0745H_GFAN10513@",
-        "1 FAMS @F_LAA_H0745H_PREVOST@"
+        "1 FAMS @F_LAA_H0745H_PREVOST@",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@",
+        "1 BURI\n2 DATE 22 SEP 1767\n2 PLAC Saint-Sulpice, Québec"
       ]
     },
     {
@@ -54038,7 +54041,9 @@
         "1 DEAT\n2 DATE 1 SEP 1765\n2 PLAC Saint-Sulpice, Québec, Canada",
         "1 SOUR @S_LAA_H0845H_GFAN12821@",
         "1 SOUR @S_LAA_H0845H_ANNE@",
-        "1 FAMS @F_LAA_H0845H_PROVOST@"
+        "1 FAMS @F_LAA_H0845H_PROVOST@",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
       ]
     },
     {
@@ -97447,6 +97452,326 @@
       ]
     },
     {
+      "id": "I352460267498",
+      "kind": "INDI",
+      "before": "7360f381723e9addcfdd65d3352023a593f18ad55a5afa176512188f66914e5c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 12 JUN 1677\n2 PLAC St Michel, Quebec, Canada",
+        "1 DEAT\n2 DATE BEF 22 FEB 1745\n2 PLAC Repentigny, Quebec, Canada",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 BAPM\n2 DATE 13 JUN 1677\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 21 FEB 1745\n2 PLAC Repentigny, Québec",
+        "1 SOUR @S_LAA_B126_GFAN7380@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I352460267443",
+      "kind": "INDI",
+      "before": "14f4290b6b435373c7256aaa880ec973da9b7e4692b0d6fa24394383c4ee7b14",
+      "drop": [
+        "1 FAMS @F1582@",
+        "1 FAMS @F1583@"
+      ],
+      "add": [
+        "1 FAMS @F1582@",
+        "1 BAPM\n2 DATE 6 JAN 1669\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 5 JUN 1711\n2 PLAC Sainte-Foy, Québec",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I40538616621",
+      "kind": "INDI",
+      "before": "8856a6bc2da706be593620949521f7690c8320f4b00aa5295a8858aefa31af60",
+      "drop": [
+        "1 FAMC @F1582@",
+        "1 FAMC @F1583@"
+      ],
+      "add": [
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_IGNACE_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace /Bonhomme de Beaupré/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1647\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 21 APR 1711\n2 PLAC Sainte-Foy, Québec",
+        "1 BURI\n2 DATE 22 APR 1711\n2 PLAC Sainte-Foy, Québec",
+        "1 FAMS @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_AGNES_MORIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /Morin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JAN 1641\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 30 AUG 1687\n2 PLAC Québec, Québec",
+        "1 BAPM\n2 DATE 21 JAN 1641\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 31 AUG 1687\n2 PLAC Québec, Québec",
+        "1 FAMC @F1809@",
+        "1 FAMS @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_CATHERINE1671_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Bonhomme de Beaupré/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 NOV 1671\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 14 JUL 1747\n2 PLAC Québec, Québec",
+        "1 BAPM\n2 DATE 24 NOV 1671\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 15 JUL 1747\n2 PLAC Québec, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_ANNE_FELICITE_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Félicité /Bonhomme de Beaupré/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 OCT 1673\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE BEF 18 FEB 1757",
+        "1 BAPM\n2 DATE 8 OCT 1673\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 17 FEB 1757\n2 PLAC Neuville, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_ANNE_AGNES_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Agnès /Bonhomme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JUN 1675\n2 PLAC Québec, Québec",
+        "1 BAPM\n2 DATE 21 JUN 1675\n2 PLAC Québec, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_IGNACE1678_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace /Bonhomme/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 OCT 1678\n2 PLAC Québec, Québec",
+        "1 BAPM\n2 DATE 18 OCT 1678\n2 PLAC Québec, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_JEAN_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Bonhomme/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 OCT 1680\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 26 DEC 1702\n2 PLAC Sainte-Foy, Québec",
+        "1 BAPM\n2 DATE 26 OCT 1680\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 27 DEC 1702\n2 PLAC Sainte-Foy, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_IGNACE1682_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace /Bonhomme/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 SEP 1682\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 13 MAR 1755\n2 PLAC Terrebonne, Québec",
+        "1 BAPM\n2 DATE 29 SEP 1682\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 14 MAR 1755\n2 PLAC Terrebonne, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_NOEL_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Bonhomme de Beaupré/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 NOV 1684\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 28 MAY 1755\n2 PLAC L’Ancienne-Lorette, Québec",
+        "1 BAPM\n2 DATE 13 NOV 1684\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 29 MAY 1755\n2 PLAC L’Ancienne-Lorette, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_MARIE_MADELEINE_BONHOMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Bonhomme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 30 OCT 1685\n2 PLAC Québec, Québec",
+        "1 DEAT\n2 DATE 13 MAR 1733\n2 PLAC Québec, Québec",
+        "1 BAPM\n2 DATE 29 OCT 1685\n2 PLAC Québec, Québec",
+        "1 BURI\n2 DATE 14 MAR 1733\n2 PLAC Québec, Québec",
+        "1 FAMC @F_LAA_B126_IGNACE_AGNES@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_NOEL_PROVOST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Provost/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1713",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_MADELEINE_PROVOST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Provost/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1697",
+        "1 DEAT\n2 DATE BEF 8 FEB 1759",
+        "1 BURI\n2 DATE 7 FEB 1759\n2 PLAC Repentigny, Québec",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_MARGUERITE_PROVOST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Provost/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1704",
+        "1 DEAT\n2 DATE 27 NOV 1736\n2 PLAC Varennes, Québec",
+        "1 BURI\n2 DATE 28 NOV 1736\n2 PLAC Varennes, Québec",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_CHARLES_PROVOST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Prévost/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1713",
+        "1 FAMC @F1582@",
+        "1 SOUR @S_LAA_B126_GFAN7380@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_HYPOLITE_BERGERON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hypolite /Bergeron/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAR 1887\n2 PLAC Lafayette Parish, Louisiana",
+        "1 FAMC @F_LAA_B117_SIMEON_BERGERON_GRANGER@",
+        "1 FAMS @F_LAA_B126_HYPOLITE_LAURA@",
+        "1 SOUR @S_LAA_B126_TRAHAN2992@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_LAURA_BLANCHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Laura /Blanchard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 DEC 1888\n2 PLAC Lafayette, Louisiana",
+        "1 DEAT\n2 DATE 15 MAR 1970\n2 PLAC Lafayette Parish, Louisiana",
+        "1 FAMS @F_LAA_B126_HYPOLITE_LAURA@",
+        "1 SOUR @S_LAA_B126_TRAHAN2152@",
+        "1 SOUR @S_LAA_B126_TRAHAN2992@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_BERNICE_BERGERON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernice B. /Bergeron/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAY 1916",
+        "1 DEAT\n2 DATE 27 JUN 2005",
+        "1 FAMC @F_LAA_B126_HYPOLITE_LAURA@",
+        "1 FAMS @F_LAA_B126_ALCIDE_BERNICE@",
+        "1 SOUR @S_LAA_B126_TRAHAN2082@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_ALCIDE_CLARK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alcide /Clark/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 AUG 1913",
+        "1 DEAT\n2 DATE 16 JUL 1988",
+        "1 FAMS @F_LAA_B126_ALCIDE_BERNICE@",
+        "1 SOUR @S_LAA_B126_TRAHAN2082@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -132873,7 +133198,9 @@
         "1 HUSB @I_LAA_B117_SIMEON_BERGERON@",
         "1 WIFE @I_LAA_B117_ADELINE_GRANGER@",
         "1 MARR\n2 DATE 13 DEC 1883\n2 PLAC Youngsville, Louisiana",
-        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 CHIL @I_LAA_B126_HYPOLITE_BERGERON@",
+        "1 SOUR @S_LAA_B126_TRAHAN2992@"
       ]
     },
     {
@@ -133612,6 +133939,84 @@
         "1 MARR\n2 DATE 3 APR 1899\n2 PLAC Abbeville, Louisiana",
         "1 SOUR @S_LAA_B125_BROUSSARD2981@",
         "1 SOUR @S_LAA_B125_BROUSSARD2642@"
+      ]
+    },
+    {
+      "id": "F1582",
+      "kind": "FAM",
+      "before": "3685cd6b1b2d8084cae4aa966b6ab37e83a7b0fce7b5b643255c8d9641028b83",
+      "drop": [
+        "1 CHIL @I40538616621@"
+      ],
+      "add": [
+        "1 CHIL @I40538616621@",
+        "1 MARR\n2 DATE 1695\n2 PLAC Québec, Québec",
+        "1 SOUR @S_LAA_B126_GFAN7380@",
+        "1 CHIL @I_LAA_H0745H_PREVOST@",
+        "1 CHIL @I_LAA_H0845H_PROVOST@",
+        "1 CHIL @I_LAA_B126_NOEL_PROVOST@",
+        "1 CHIL @I_LAA_B126_MADELEINE_PROVOST@",
+        "1 CHIL @I_LAA_B126_MARGUERITE_PROVOST@",
+        "1 CHIL @I_LAA_B126_CHARLES_PROVOST@"
+      ]
+    },
+    {
+      "id": "F1809",
+      "kind": "FAM",
+      "before": "e13b4f70baa6066f494e4c5ec1814cb973eb19b7498d16811d47ff3383261e46",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B126_AGNES_MORIN@",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "F_LAA_B126_IGNACE_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B126_IGNACE_BONHOMME@",
+        "1 WIFE @I_LAA_B126_AGNES_MORIN@",
+        "1 CHIL @I352460267498@",
+        "1 CHIL @I_LAA_B126_CATHERINE1671_BONHOMME@",
+        "1 CHIL @I_LAA_B126_ANNE_FELICITE_BONHOMME@",
+        "1 CHIL @I_LAA_B126_ANNE_AGNES_BONHOMME@",
+        "1 CHIL @I_LAA_B126_IGNACE1678_BONHOMME@",
+        "1 CHIL @I_LAA_B126_JEAN_BONHOMME@",
+        "1 CHIL @I_LAA_B126_IGNACE1682_BONHOMME@",
+        "1 CHIL @I_LAA_B126_NOEL_BONHOMME@",
+        "1 CHIL @I_LAA_B126_MARIE_MADELEINE_BONHOMME@",
+        "1 MARR\n2 DATE 12 JAN 1671\n2 PLAC Québec, Québec",
+        "1 SOUR @S_LAA_B126_GFAN1305@"
+      ]
+    },
+    {
+      "id": "F_LAA_B126_HYPOLITE_LAURA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B126_HYPOLITE_BERGERON@",
+        "1 WIFE @I_LAA_B126_LAURA_BLANCHARD@",
+        "1 CHIL @I_LAA_B126_BERNICE_BERGERON@",
+        "1 MARR\n2 DATE 18 NOV 1905\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B126_TRAHAN2992@",
+        "1 SOUR @S_LAA_B126_TRAHAN2152@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B126_ALCIDE_BERNICE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B126_ALCIDE_CLARK@",
+        "1 WIFE @I_LAA_B126_BERNICE_BERGERON@",
+        "1 MARR\n2 DATE 18 NOV 1933",
+        "1 SOUR @S_LAA_B126_TRAHAN2082@",
+        "1 SOUR @S_LAA_B126_BERNICE_OBIT@"
       ]
     },
     {
@@ -153016,6 +153421,16 @@
       ]
     },
     {
+      "id": "S_LAA_B126_GFAN7380",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 7380, PRDH-RAB and Parchemin: Provost–Bonhomme household, 23 October 1695 Chambalon contract, parish baptism and burial; originals uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=7380"
+      ]
+    },
+    {
       "id": "S_LAA_ST_ALBERTUS_TWINS_18970606",
       "kind": "SOUR",
       "before": null,
@@ -171384,6 +171799,56 @@
       ]
     },
     {
+      "id": "S_LAA_B126_GFAN1305",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 1305, PRDH-RAB and Parchemin: Ignace Bonhomme and Agnès Morin family, Quebec parish registers; originals uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1305"
+      ]
+    },
+    {
+      "id": "S_LAA_B126_TRAHAN2992",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll544 Trahan narrative part1 p2992: Simeon Bergeron and Adeline Granger children, Hypolite birth and 1905 marriage; original scans uninspected",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2992"
+      ]
+    },
+    {
+      "id": "S_LAA_B126_BERNICE_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Reproduced Bernice Bergeron Clark obituary, 27 June 2005, names parents Hypolite and Laura and husband Alcide",
+        "1 WWW https://www.mesaieux.com/genealogy/j.-b_bergeron"
+      ]
+    },
+    {
+      "id": "S_LAA_B126_TRAHAN2152",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll544 Trahan narrative part1 p2152 Laura Blanchard birth, death and parents; original scans uninspected",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2152"
+      ]
+    },
+    {
+      "id": "S_LAA_B126_TRAHAN2082",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll544 Trahan narrative part2 p2082, Bernice Bergeron and Alcide Clark birth, marriage and family; original scans uninspected",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=2082"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -174803,6 +175268,22 @@
       "retire": true
     },
     {
+      "id": "I352460267506",
+      "kind": "INDI",
+      "before": "81ecfb09259efc1185faf11a71596990e3c47ef5552a777172a727ec238108b1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1583",
+      "kind": "FAM",
+      "before": "e70a50a917ea96d3fa1a31a413e059f9b566fac69802b96ec49ab23e76d3ed75",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -174868,6 +175349,11 @@
       "I350039396149",
       "I350039331800",
       "O90"
+    ],
+    [
+      "I352460267506",
+      "I352460267498",
+      "O1958"
     ]
   ],
   "aliases": [
@@ -175234,6 +175720,10 @@
     [
       "I350022505634",
       "I40538615322"
+    ],
+    [
+      "I352460267506",
+      "I352460267498"
     ]
   ],
   "aliasHistoricalYears": [

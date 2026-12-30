@@ -22886,7 +22886,18 @@
       "id": "I_LAA_H0745H_PREVOST",
       "take": [
         "SOUR @S_LAA_H0745H_GFAN10513@",
-        "FAMS @F_LAA_H0745H_PREVOST@"
+        "FAMS @F_LAA_H0745H_PREVOST@",
+        "FAMC",
+        "SOUR",
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ],
+      "drop": [
+        "FAMC",
+        "BIRT",
+        "DEAT",
+        "BURI"
       ]
     },
     {
@@ -23018,7 +23029,14 @@
       "id": "I_LAA_H0845H_ANNE"
     },
     {
-      "id": "I_LAA_H0845H_PROVOST"
+      "id": "I_LAA_H0845H_PROVOST",
+      "take": [
+        "FAMC",
+        "SOUR"
+      ],
+      "drop": [
+        "FAMC"
+      ]
     },
     {
       "id": "I_LAA_H0945R_DEGUISE"
@@ -33894,6 +33912,102 @@
     },
     {
       "id": "I_LAA_B125_MARGUERITE_COLUMBIA_HEBERT"
+    },
+    {
+      "id": "I352460267498",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BAPM",
+        "BURI",
+        "FAMC",
+        "SOUR"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "FAMC",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I352460267443",
+      "take": [
+        "FAMS",
+        "BAPM",
+        "BURI",
+        "SOUR"
+      ],
+      "drop": [
+        "FAMS",
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I40538616621",
+      "take": [
+        "FAMC",
+        "SOUR"
+      ],
+      "drop": [
+        "FAMC"
+      ]
+    },
+    {
+      "id": "I_LAA_B126_IGNACE_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_AGNES_MORIN"
+    },
+    {
+      "id": "I_LAA_B126_CATHERINE1671_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_ANNE_FELICITE_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_ANNE_AGNES_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_IGNACE1678_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_JEAN_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_IGNACE1682_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_NOEL_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_MARIE_MADELEINE_BONHOMME"
+    },
+    {
+      "id": "I_LAA_B126_NOEL_PROVOST"
+    },
+    {
+      "id": "I_LAA_B126_MADELEINE_PROVOST"
+    },
+    {
+      "id": "I_LAA_B126_MARGUERITE_PROVOST"
+    },
+    {
+      "id": "I_LAA_B126_CHARLES_PROVOST"
+    },
+    {
+      "id": "I_LAA_B126_HYPOLITE_BERGERON"
+    },
+    {
+      "id": "I_LAA_B126_LAURA_BLANCHARD"
+    },
+    {
+      "id": "I_LAA_B126_BERNICE_BERGERON"
+    },
+    {
+      "id": "I_LAA_B126_ALCIDE_CLARK"
     }
   ],
   "families": [
@@ -45557,8 +45671,11 @@
       "id": "F_LAA_B117_SIMEON_BERGERON_GRANGER",
       "take": [
         "MARR",
-        "SOUR @S_LAA_B117_CLAIRVILLE@"
-      ]
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "CHIL",
+        "SOUR"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_B117_MARIE_GUILLOT_GRANGER",
@@ -45844,6 +45961,35 @@
     },
     {
       "id": "F_LAA_B125_COLUMBIA_ELISA"
+    },
+    {
+      "id": "F1582",
+      "take": [
+        "CHIL",
+        "MARR",
+        "SOUR"
+      ],
+      "drop": [
+        "CHIL",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1809",
+      "take": [
+        "CHIL",
+        "SOUR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B126_IGNACE_AGNES"
+    },
+    {
+      "id": "F_LAA_B126_HYPOLITE_LAURA"
+    },
+    {
+      "id": "F_LAA_B126_ALCIDE_BERNICE"
     }
   ],
   "retire": [
@@ -46201,7 +46347,9 @@
     "F1236",
     "I350022561768",
     "I350022505636",
-    "I350022505634"
+    "I350022505634",
+    "I352460267506",
+    "F1583"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -91019,6 +91167,11 @@
       "from": "I350039396149",
       "to": "I350039331800",
       "objectId": "O90"
+    },
+    {
+      "from": "I352460267506",
+      "to": "I352460267498",
+      "objectId": "O1958"
     }
   ]
 }

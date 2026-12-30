@@ -50005,6 +50005,72 @@
         "FAMC @F_LAA_B172_THOMAS_BRITA@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B173_MATTS_STARK",
+      "take": [
+        "OCCU Soldier",
+        "SOUR @S_LAA_B173_MERIJARVI_1781@",
+        "FAMS @F_LAA_B173_MARIA_STARK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B173_MATTS_INFANT",
+      "take": [
+        "FAMC @F_LAA_B173_MARIA_STARK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352179270463",
+      "take": [
+        "NAME Lisa Mattsdotter /Stårck/",
+        "SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "SOUR @S_LAA_B173_MERIJARVI_1795@",
+        "SOUR @S_LAA_B173_MERIJARVI_ORIG@",
+        "FAMC @F_LAA_B173_MARIA_STARK@",
+        "FAMS @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": [
+        "FAMC @F158@"
+      ]
+    },
+    {
+      "id": "I40538616877",
+      "take": [
+        "FAMS @F_LAA_B173_MARIA_STARK@",
+        "SOUR @S_LAA_B173_MERIJARVI_1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B173_ANDERS_OLLILA",
+      "take": [
+        "FAMS @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_GRETA",
+      "take": [
+        "FAMC @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_MARIA",
+      "take": [
+        "FAMC @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -66727,7 +66793,8 @@
       "id": "F1169",
       "take": [
         "SOUR @S_LAA_B166_ROUCY_1487@",
-        "NOTE Unverified inherited parent link; the 1487 seigneurial convention identifies Guillaume but does not prove Nicolas II is his son."
+        "NOTE Unverified inherited parent link; the 1487 seigneurial convention identifies Guillaume but does not prove Nicolas II is his son.",
+        "SOUR @S_LAA_B173_ROUCY_NICOLAS_I@"
       ],
       "drop": []
     },
@@ -67428,7 +67495,9 @@
         "CHIL @I_LAA_B172_TAKALO_CARIN@",
         "CHIL @I_LAA_B172_TAKALO_ERIK@"
       ],
-      "drop": []
+      "drop": [
+        "CHIL @I352179270463@"
+      ]
     },
     {
       "id": "F_LAA_B172_THOMAS_SUSANNA",
@@ -67437,6 +67506,18 @@
     },
     {
       "id": "F_LAA_B172_THOMAS_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B173_MARIA_STARK",
+      "take": [
+        "SOUR @S_LAA_B173_MERIJARVI_1795@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B173_LISA_OLLILA",
       "take": [],
       "drop": []
     }

@@ -252,6 +252,10 @@ assert(!after.individuals.has('I352166197889'));
 assert(after.families.get('F830').children.includes('I352166197875'));
 assert(!after.families.get('F830').children.includes('I352166197880'));
 assert.deepEqual(after.families.get('F_LAA_B171_MAGNUS_SECOND').children,['I352166197880','I352166197884']);
+assert(!after.families.get('F158').children.includes('I352179270463'));
+assert(after.families.get('F_LAA_B173_MARIA_STARK').children.includes('I352179270463'));
+assert.equal(after.families.get('F_LAA_B173_MARIA_STARK').wife,'I40538616877');
+assert.equal(after.families.get('F_LAA_B173_LISA_OLLILA').wife,'I352179270463');
 // White’s 1671/1686 census analysis refutes Rameau’s invented parent family.
 assert(!after.families.has('F2409'));
 assert.deepEqual(after.families.get('F2411').children,before.families.get('F2411').children);

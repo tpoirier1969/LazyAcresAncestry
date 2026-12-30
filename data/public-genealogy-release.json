@@ -123892,6 +123892,113 @@
       ]
     },
     {
+      "id": "I_LAA_B173_MATTS_STARK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Johansson /Stårck Koskela/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 OCT 1760\n2 PLAC Haapavesi",
+        "1 DEAT\n2 DATE 7 SEP 1789",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1781@",
+        "1 FAMS @F_LAA_B173_MARIA_STARK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B173_MATTS_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Stårck/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1788\n2 PLAC Merijärvi",
+        "1 DEAT\n2 DATE 15 APR 1790\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "1 FAMC @F_LAA_B173_MARIA_STARK@"
+      ]
+    },
+    {
+      "id": "I352179270463",
+      "kind": "INDI",
+      "before": "ed24a88d452e1b96c3f1aae6fe2fd8f75154a2b0ddff32259ad9910edd29610e",
+      "drop": [
+        "1 FAMC @F158@"
+      ],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Stårck/",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1795@",
+        "1 SOUR @S_LAA_B173_MERIJARVI_ORIG@",
+        "1 FAMC @F_LAA_B173_MARIA_STARK@",
+        "1 FAMS @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
+      "id": "I40538616877",
+      "kind": "INDI",
+      "before": "7eeff79e6359c6f67b2e1f4ce0afadb82452f208d940b3c12f8c430c7ade9dfd",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B173_MARIA_STARK@",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B173_ANDERS_OLLILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Mattsson /Ollila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 DEC 1786\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1811@",
+        "1 FAMS @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_GRETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Greta Lisa /Ollila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 AUG 1811\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1811@",
+        "1 FAMC @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Ollila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 SEP 1814\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1811@",
+        "1 FAMC @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B173_OLLILA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts /Ollila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 DEC 1816\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1811@",
+        "1 FAMC @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -168753,7 +168860,8 @@
       "before": "e4eeb431021342c1b196506de8109d4ba152c6ce9b44eaa185894516067a0ba6",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B166_ROUCY_1487@"
+        "1 SOUR @S_LAA_B166_ROUCY_1487@",
+        "1 SOUR @S_LAA_B173_ROUCY_NICOLAS_I@"
       ]
     },
     {
@@ -170067,7 +170175,9 @@
       "id": "F158",
       "kind": "FAM",
       "before": "76e61552496c641f15342b674e5605c3968ea084c3d0d2e00fb844e3bd5406a8",
-      "drop": [],
+      "drop": [
+        "1 CHIL @I352179270463@"
+      ],
       "add": [
         "1 CHIL @I_LAA_B172_TAKALO_ANNA@",
         "1 SOUR @S_LAA_B172_MERIJARVI_1781@",
@@ -170100,6 +170210,36 @@
         "1 CHIL @I_LAA_B172_HORN_ELIAS@",
         "1 MARR\n2 DATE 9 NOV 1788\n2 PLAC Merijärvi",
         "1 SOUR @S_LAA_B172_THOMAS_HORN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B173_MARIA_STARK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B173_MATTS_STARK@",
+        "1 WIFE @I40538616877@",
+        "1 CHIL @I_LAA_B173_MATTS_INFANT@",
+        "1 CHIL @I352179270463@",
+        "1 MARR\n2 DATE 17 DEC 1787\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1795@"
+      ]
+    },
+    {
+      "id": "F_LAA_B173_LISA_OLLILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B173_ANDERS_OLLILA@",
+        "1 WIFE @I352179270463@",
+        "1 CHIL @I_LAA_B173_OLLILA_GRETA@",
+        "1 CHIL @I_LAA_B173_OLLILA_MARIA@",
+        "1 CHIL @I_LAA_B173_OLLILA_MATTS@",
+        "1 MARR\n2 DATE 26 MAY 1811\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B173_MERIJARVI_1811@"
       ]
     },
     {
@@ -220775,6 +220915,56 @@
       ]
     },
     {
+      "id": "S_LAA_B173_MERIJARVI_1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1788 p67 cited register transcription: Matts Johansson Stårck Koskela b3Oct1760 Haapavesi d7Sep1789; wife Maria Larsdotter married17Dec1787; son Matts 24Oct1788–15Apr1790; daughter Lisa 27Nov1789 posthumous.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B173_MERIJARVI_1781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1781 p42 cited transcription: Matts Johansson Stårck, Haapavesi RK1781 p8, spouse Maria Larsdotter marriage17Dec1787.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781"
+      ]
+    },
+    {
+      "id": "S_LAA_B173_MERIJARVI_1795",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1795 p38 cited transcription explicitly names Lisa Mattsdotter Stårck, Maria Larsdotter’s daughter by prior union; same DOB 27Nov1789; second husband Johan married30Dec1793.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1795"
+      ]
+    },
+    {
+      "id": "S_LAA_B173_MERIJARVI_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original register locator Merijärvi RK1788–1810 IK335–336 p38 scan121; original image unavailable for independent inspection.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/121.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B173_MERIJARVI_1811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1811 p74 cited transcription names Lisa Mattsdotter Stårck/Ollila and husband Anders Mattsson b13Dec1786; marriage26May1811, children Greta Lisa, Maria and Matts.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1811"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -221072,6 +221262,16 @@
       "add": [
         "1 TITL Alavieska probate index Lisa Mattsdotter Krapula September1760, names Johan, Olof, Maria, Anna, Brita; cited inventory 3 Nov1760.",
         "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_alavieska_ao.pdf#page=21"
+      ]
+    },
+    {
+      "id": "S_LAA_B173_ROUCY_NICOLAS_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aubert de La Chesnaye-Desbois Dictionnaire de la noblesse vol8 1863 col107–108, PDF p62 names Jacqueline daughter of Nicolas de Roucy, seigneur Manre/Termes/Possesse, and Barbe de Salazar. Distinct documented household, no proof that Nicolas II was son of Guillaume.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/ad/Aubert_-_Dictionnaire_de_la_noblesse%2C_1863%2C_volume_8.pdf#page=62"
       ]
     },
     {

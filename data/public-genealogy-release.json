@@ -1858,11 +1858,12 @@
       ],
       "add": [
         "1 FAMC @F1871@",
-        "1 BAPM\n2 DATE 1613\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
         "1 DEAT Y\n2 DATE (date unknown)",
         "1 BURI\n2 DATE 21 SEP 1617\n2 PLAC Saint-Jean de Mortagne, Orne, France",
         "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
-        "1 SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@"
+        "1 SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@",
+        "1 BAPM\n2 DATE 15 MAR 1613\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1870,11 +1871,15 @@
       "kind": "INDI",
       "before": "e63d33bb1e8da1ff277c5237d660e78a0d30e8670b90f4ee95e8e87e04fa9bfb",
       "drop": [
-        "1 FAMC @F1913@"
+        "1 FAMC @F1913@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F1871@",
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 BIRT\n2 DATE ABT 1611\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 BAPM\n2 DATE 8 NOV 1611\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1882,11 +1887,15 @@
       "kind": "INDI",
       "before": "de95ca026b53d3665739f7b9f46012bd10314d5b954b2502ddb24193410a7582",
       "drop": [
-        "1 FAMC @F1913@"
+        "1 FAMC @F1913@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F1871@",
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 BIRT\n2 DATE ABT 1615\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 BAPM\n2 DATE 15 AUG 1615\n2 PLAC Saint-Jean de Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1894,11 +1903,15 @@
       "kind": "INDI",
       "before": "70381ceeadfaad4a42e182e3865566451b6636464f6321243c9bda11de748aea",
       "drop": [
-        "1 FAMC @F1913@"
+        "1 FAMC @F1913@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F1871@",
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 BIRT\n2 DATE ABT 1620\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 BAPM\n2 DATE 11 MAY 1620\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1906,11 +1919,15 @@
       "kind": "INDI",
       "before": "353f7679e53017157b77a88e3430c8e1d67c346082a6ee439fe250e179f35219",
       "drop": [
-        "1 FAMC @F1913@"
+        "1 FAMC @F1913@",
+        "1 BIRT"
       ],
       "add": [
         "1 FAMC @F1871@",
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "1 BIRT\n2 DATE ABT 1622\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 BAPM\n2 DATE 15 JAN 1622\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1979,6 +1996,7 @@
       "add": [
         "1 DEAT\n2 DATE 29 MAR 1671\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
         "1 BURI\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@",
         "1 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@"
       ]
     },
@@ -1989,6 +2007,8 @@
       "drop": [],
       "add": [
         "1 BURI\n2 DATE 16 DEC 1627\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France\n2 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@",
+        "1 SOUR @S_LAA_B154_BARIL_NOTARIES@",
         "1 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@"
       ]
     },
@@ -112679,6 +112699,254 @@
       ]
     },
     {
+      "id": "I_LAA_B154_PIERRE_MALET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Malet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "1 FAMS @F_LAA_B154_MALET_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_JACQUELINE_LIGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacqueline /Liger/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "1 FAMS @F_LAA_B154_MALET_LIGER@",
+        "1 FAMS @F_LAA_B154_NOE_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_LIENARDE_MALET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liénarde /Malet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "1 BAPM\n2 DATE 19 SEP 1609\n2 PLAC Courgeoût, Orne, France",
+        "1 FAMC @F_LAA_B154_MALET_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_ETIENNE_MALET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /Malet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "1 BAPM\n2 DATE 5 JUL 1613\n2 PLAC Courgeoût, Orne, France",
+        "1 FAMC @F_LAA_B154_MALET_LIGER@"
+      ]
+    },
+    {
+      "id": "I352061115661",
+      "kind": "INDI",
+      "before": "a4c134bd3e1cb1a30fd82f22b189d734f96e8c828639c947b89a87117072514d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B154_MALET_LIGER@",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "1 SOUR @S_LAA_B154_MARIN_SECOND@",
+        "1 BIRT\n2 DATE ABT 1604\n2 PLAC Courgeoût, Orne, France",
+        "1 BURI\n2 DATE 25 AUG 1687\n2 PLAC Château-Richer, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_MATHRY_NOE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathry /Noé/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 11 FEB 1601\n2 PLAC Courgeoût, Orne, France",
+        "1 SOUR @S_LAA_B154_GODBOUT_LIGER@",
+        "1 BURI\n2 DATE 10 FEB 1601\n2 PLAC Courgeoût, Orne, France",
+        "1 FAMS @F_LAA_B154_NOE_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_BARBE_NOE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Noé/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_LIGER@",
+        "1 BAPM\n2 DATE 13 APR 1596\n2 PLAC Courgeoût, Orne, France",
+        "1 FAMC @F_LAA_B154_NOE_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_JEAN_NOE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Noé/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 2 JAN 1616\n2 PLAC Courgeoût, Orne, France",
+        "1 SOUR @S_LAA_B154_GODBOUT_LIGER@",
+        "1 BAPM\n2 DATE 18 JAN 1600\n2 PLAC Courgeoût, Orne, France",
+        "1 BURI\n2 DATE 1 JAN 1616\n2 PLAC Courgeoût, Orne, France",
+        "1 FAMC @F_LAA_B154_NOE_LIGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_JEAN_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Baril/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 17 SEP 1610",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BURI\n2 DATE 16 SEP 1610\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 FAMS @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_RAOULLINE_CRESTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raoulline /Creste/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 5 FEB 1616",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BURI\n2 DATE 4 FEB 1616\n2 PLAC Saint-Jean de Mortagne, Orne, France",
+        "1 FAMS @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_DENYSE_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denyse /Baril/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BAPM\n2 DATE ABT FEB 1577\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_FRANCOIS_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Baril/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BAPM\n2 DATE 5 DEC 1578\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_MARGUERITE_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Baril/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BAPM\n2 DATE 16 OCT 1580\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_RENEE_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /Baril/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 BAPM\n2 DATE 4 NOV 1582\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_CATHERINE_BARIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Baril/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 FAMS @F_LAA_B154_BARIL_SERAYE@",
+        "1 FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_JEAN_SERAYE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Seraye/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@",
+        "1 FAMS @F_LAA_B154_BARIL_SERAYE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_MARIE_BOUCHER_1625",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Boucher/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B154_MARIN_FO@",
+        "1 BAPM\n2 DATE 8 JUN 1625\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 FAMC @F1871@"
+      ]
+    },
+    {
+      "id": "I352061115663",
+      "kind": "INDI",
+      "before": "4341d971dc368b0cc4d0b48af1b2bc029ec2c3d59302748af487f9f1c0671319",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 BAPM\n2 DATE 29 AUG 1630\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 SOUR @S_LAA_B154_MARIN_SECOND@"
+      ]
+    },
+    {
+      "id": "I352061115658",
+      "kind": "INDI",
+      "before": "f4e90b0495c7835bd2a735e0e81cc40b7fb76a0fa69c90166c4ed58c33dcf9a0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -113553,7 +113821,9 @@
         "1 CHIL @I352061115685@",
         "1 CHIL @I352061115670@",
         "1 CHIL @I352061115667@",
-        "1 MARR\n2 DATE 7 FEB 1611\n2 PLAC Saint-Jean, Mortagne-au-Perche, Orne, France\n2 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@"
+        "1 MARR\n2 DATE 7 FEB 1611\n2 PLAC Saint-Jean, Mortagne-au-Perche, Orne, France\n2 SOUR @S_LAA_ORNE_MARIN_JULIENNE_1611_1627@",
+        "1 CHIL @I_LAA_B154_MARIE_BOUCHER_1625@",
+        "1 SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -155007,6 +155277,80 @@
       ]
     },
     {
+      "id": "F_LAA_B154_MALET_LIGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B154_PIERRE_MALET@",
+        "1 WIFE @I_LAA_B154_JACQUELINE_LIGER@",
+        "1 CHIL @I352061115661@",
+        "1 CHIL @I_LAA_B154_LIENARDE_MALET@",
+        "1 CHIL @I_LAA_B154_ETIENNE_MALET@",
+        "1 SOUR @S_LAA_B154_GODBOUT_MALLET@"
+      ]
+    },
+    {
+      "id": "F_LAA_B154_NOE_LIGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B154_MATHRY_NOE@",
+        "1 WIFE @I_LAA_B154_JACQUELINE_LIGER@",
+        "1 CHIL @I_LAA_B154_BARBE_NOE@",
+        "1 CHIL @I_LAA_B154_JEAN_NOE@",
+        "1 SOUR @S_LAA_B154_GODBOUT_LIGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B154_BARIL_SERAYE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B154_JEAN_SERAYE@",
+        "1 WIFE @I_LAA_B154_CATHERINE_BARIL@",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B154_BARIL_CRESTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B154_JEAN_BARIL@",
+        "1 WIFE @I_LAA_B154_RAOULLINE_CRESTE@",
+        "1 CHIL @I352039502604@",
+        "1 CHIL @I_LAA_B154_DENYSE_BARIL@",
+        "1 CHIL @I_LAA_B154_FRANCOIS_BARIL@",
+        "1 CHIL @I_LAA_B154_MARGUERITE_BARIL@",
+        "1 CHIL @I_LAA_B154_RENEE_BARIL@",
+        "1 CHIL @I_LAA_B154_CATHERINE_BARIL@",
+        "1 MARR\n2 DATE 27 MAR 1576\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 SOUR @S_LAA_B154_GODBOUT_BARIL@"
+      ]
+    },
+    {
+      "id": "F464",
+      "kind": "FAM",
+      "before": "1ca315bff35b3803a7d8dd4e8d8c18ac4bea44fc601868d76d3874274ca6bdbc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+      ]
+    },
+    {
+      "id": "F2495",
+      "kind": "FAM",
+      "before": "e626202afd0a360e84bdaf24fb23c1b8a2e5a11bc5819a91c33dedfc129dd8cd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -156444,6 +156788,16 @@
       ]
     },
     {
+      "id": "S_LAA_B154_MARIN_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 587, Marin Boucher first marriage Julienne Baril 7 Feb 1611 and first marriage children’s parish baptisms, second union before 29 Aug 1630; images uninspected",
+        "1 WWW https://www.mesaieux.com/pionnier/marin_boucher/587_0_m"
+      ]
+    },
+    {
       "id": "S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622",
       "kind": "SOUR",
       "before": null,
@@ -156504,6 +156858,16 @@
       ]
     },
     {
+      "id": "S_LAA_B154_MARIN_GODBOUT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout Vieilles familles pp37–40: documentary distinction between Gaspard and Marin Boucher, relationship mentioned in 1638 notarial records but exact degree unestablished; Marin parentage not proven",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=40"
+      ]
+    },
+    {
       "id": "S_LAA_ORNE_MARIN_JULIENNE_1611_1627",
       "kind": "SOUR",
       "before": null,
@@ -156511,6 +156875,16 @@
       "add": [
         "1 TITL Orne registers: Boucher–Baril marriage, 7 February 1611; Julienne Baril burial, 16 December 1627 (Fichier Origine 240491)",
         "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/240491.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B154_BARIL_NOTARIES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archival research Boucher–Marin–Julienne Baril p4, cited 1576 marriage and estate evidence; early parish and notarial records",
+        "1 WWW https://dubuc-landry.ca/autres/Boucher-Marin-Julienne-Baril.pdf#page=4"
       ]
     },
     {
@@ -201613,6 +201987,46 @@
       "add": [
         "1 TITL GFAN TRI0072: second marriage children Marin Boucher and Perrine Mallet, Françoise baptism22 Jun1636 Quebec, death18 Apr1711",
         "1 WWW https://www.francogene.com/triangulation/TRI0072.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B154_GODBOUT_MALLET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archange Godbout, Vieilles familles de France en Nouvelle-France, p132: Perrine Malet confirmation 2 February 1660 names parents Pierre Malet and Jacqueline Liger of Courgeoût; notary Leblond 3 Dec 1610 Pierre laboureur Launay; siblings Liénarde and Étienne baptism; published archival scholarship",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=132"
+      ]
+    },
+    {
+      "id": "S_LAA_B154_MARIN_SECOND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN TRI0072, second union, Perrine confirmation names parents, Louis Marin baptism 29 Aug 1630, death 18 Dec 1700 Hôtel-Dieu Québec; original images uninspected",
+        "1 WWW https://www.francogene.com/triangulation/TRI0072.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B154_GODBOUT_LIGER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout Vieilles familles p140: Jacqueline Liger widow of Mathry Noé, buried 10 Feb 1601, children Barbe and Jean, Jean buried 1 Jan 1616; named dated archival records",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=140"
+      ]
+    },
+    {
+      "id": "S_LAA_B154_GODBOUT_BARIL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout Vieilles familles pp23–24: Jean Baril, merchant La Barre, m27 Mar 1576 Raoulline Creste, daughter Adrian Creste, documented children’s baptisms and parents burials",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=24"
       ]
     },
     {

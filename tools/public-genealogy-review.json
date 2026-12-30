@@ -1141,7 +1141,8 @@
       "drop": [
         "FAMC @F1913@",
         "BIRT",
-        "DEAT"
+        "DEAT",
+        "BAPM"
       ],
       "take": [
         "FAMC @F1871@",
@@ -1149,47 +1150,64 @@
         "DEAT",
         "BURI",
         "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
-        "SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@"
+        "SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
       "id": "I352061115694",
       "drop": [
-        "FAMC @F1913@"
+        "FAMC @F1913@",
+        "BIRT"
       ],
       "take": [
         "FAMC @F1871@",
-        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
       "id": "I352061115685",
       "drop": [
-        "FAMC @F1913@"
+        "FAMC @F1913@",
+        "BIRT"
       ],
       "take": [
         "FAMC @F1871@",
-        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
       "id": "I352061115670",
       "drop": [
-        "FAMC @F1913@"
+        "FAMC @F1913@",
+        "BIRT"
       ],
       "take": [
         "FAMC @F1871@",
-        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
       "id": "I352061115667",
       "drop": [
-        "FAMC @F1913@"
+        "FAMC @F1913@",
+        "BIRT"
       ],
       "take": [
         "FAMC @F1871@",
-        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@"
+        "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ]
     },
     {
@@ -1237,14 +1255,19 @@
       ],
       "take": [
         "DEAT",
-        "BURI"
+        "BURI",
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "NOTE Marin’s relationship to Gaspard Boucher is documented in 1638 records but precise kinship and parentage are not proven. Neither inherited pair of parents independently establishes this lineage."
       ]
     },
     {
       "id": "I352039502604",
       "take": [
-        "BURI"
-      ]
+        "BURI",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@",
+        "SOUR @S_LAA_B154_BARIL_NOTARIES@"
+      ],
+      "drop": []
     },
     {
       "id": "I48574657967",
@@ -43004,6 +43027,168 @@
       "drop": [
         "BIRT"
       ]
+    },
+    {
+      "id": "I_LAA_B154_PIERRE_MALET",
+      "take": [
+        "FAMS @F_LAA_B154_MALET_LIGER@",
+        "SOUR @S_LAA_B154_GODBOUT_MALLET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_JACQUELINE_LIGER",
+      "take": [
+        "FAMS @F_LAA_B154_MALET_LIGER@",
+        "FAMS @F_LAA_B154_NOE_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_LIENARDE_MALET",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_MALET_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_ETIENNE_MALET",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_MALET_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352061115661",
+      "take": [
+        "FAMC @F_LAA_B154_MALET_LIGER@",
+        "SOUR @S_LAA_B154_GODBOUT_MALLET@",
+        "SOUR @S_LAA_B154_MARIN_SECOND@",
+        "BIRT",
+        "BURI",
+        "CONF",
+        "NOTE Confirmation register names parents Pierre Malet and Jacqueline Liger; precise birth date unestablished. Inherited death day 24 August is a cited inference, burial 25 August documented."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B154_MATHRY_NOE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B154_NOE_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_BARBE_NOE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_NOE_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_JEAN_NOE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B154_NOE_LIGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_JEAN_BARIL",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_RAOULLINE_CRESTE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_DENYSE_BARIL",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_FRANCOIS_BARIL",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_MARGUERITE_BARIL",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_RENEE_BARIL",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_CATHERINE_BARIL",
+      "take": [
+        "FAMS @F_LAA_B154_BARIL_SERAYE@",
+        "FAMC @F_LAA_B154_BARIL_CRESTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_JEAN_SERAYE",
+      "take": [
+        "FAMS @F_LAA_B154_BARIL_SERAYE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B154_MARIE_BOUCHER_1625",
+      "take": [
+        "BAPM",
+        "FAMC @F1871@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352061115663",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B154_MARIN_SECOND@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352061115658",
+      "take": [
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "NOTE Same Marin as the first marriage household; the inherited parent claim conflicts with the other record, identity consolidation awaits dependency verification."
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -43569,7 +43754,9 @@
         "CHIL @I352061115685@",
         "CHIL @I352061115670@",
         "CHIL @I352061115667@",
-        "MARR"
+        "MARR",
+        "CHIL @I_LAA_B154_MARIE_BOUCHER_1625@",
+        "SOUR @S_LAA_B154_MARIN_FO@"
       ],
       "drop": [
         "MARR"
@@ -58347,6 +58534,40 @@
       "id": "F1460",
       "take": [
         "SOUR @S_LAA_B153_CHAUDILLON_DCB@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B154_MALET_LIGER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B154_NOE_LIGER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B154_BARIL_SERAYE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B154_BARIL_CRESTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F464",
+      "take": [
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2495",
+      "take": [
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@"
       ],
       "drop": []
     }

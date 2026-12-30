@@ -123016,7 +123016,11 @@
         "1 SOUR @S_LAA_B171_SALOINEN@",
         "1 FAMS @F_LAA_B171_MOYKKYLA@",
         "1 SOUR @S_LAA_B171_ISAK_DEATH@",
-        "1 BURI\n2 DATE 9 SEP 1753\n2 PLAC Vihanti"
+        "1 BURI\n2 DATE 9 SEP 1753\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B172_SALO_KO72@",
+        "1 NAME Isak Jacobsson /Luckarila/",
+        "1 SOUR @S_LAA_B172_SALOINEN_10@",
+        "1 SOUR @S_LAA_B172_SALOINEN_26@"
       ]
     },
     {
@@ -123035,7 +123039,9 @@
         "1 DEAT\n2 DATE 11 MAY 1767\n2 PLAC Vihanti",
         "1 SOUR @S_LAA_B171_VIHANTI_1765@",
         "1 SOUR @S_LAA_B171_WALBORG_DEATH@",
-        "1 BURI\n2 DATE 22 MAY 1767\n2 PLAC Vihanti"
+        "1 BURI\n2 DATE 22 MAY 1767\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B172_SALOINEN_10@",
+        "1 SOUR @S_LAA_B172_SALOINEN_26@"
       ]
     },
     {
@@ -123050,7 +123056,10 @@
         "1 SOUR @S_LAA_B171_VIHANTI_TR@",
         "1 SOUR @S_LAA_B171_VIHANTI_RK@",
         "1 FAMC @F_LAA_B171_MOYKKYLA@",
-        "1 FAMS @F_LAA_B171_ASUNMAA@"
+        "1 FAMS @F_LAA_B171_ASUNMAA@",
+        "1 SOUR @S_LAA_B172_SALO_KO72@",
+        "1 SOUR @S_LAA_B172_SALOINEN_10@",
+        "1 SOUR @S_LAA_B172_SALOINEN_26@"
       ]
     },
     {
@@ -123066,7 +123075,9 @@
         "1 SOUR @S_LAA_B171_VIHANTI_RK@",
         "1 SOUR @S_LAA_B171_VIHANTI_1758@",
         "1 SOUR @S_LAA_B171_SALOINEN@",
-        "1 SOUR @S_LAA_B171_VIHANTI_M@"
+        "1 SOUR @S_LAA_B171_VIHANTI_M@",
+        "1 SOUR @S_LAA_B172_SALO_KO72@",
+        "1 SOUR @S_LAA_B172_SALOINEN_26@"
       ]
     },
     {
@@ -123079,7 +123090,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 22 MAY 1727",
         "1 SOUR @S_LAA_B171_VIHANTI_TR@",
-        "1 FAMS @F_LAA_B171_ASUNMAA@"
+        "1 FAMS @F_LAA_B171_ASUNMAA@",
+        "1 SOUR @S_LAA_B172_SALO_KO72@"
       ]
     },
     {
@@ -123171,7 +123183,10 @@
       "add": [
         "1 SOUR @S_LAA_B171_HAGSTROM@",
         "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
-        "1 FAMS @F_LAA_B171_MAGNUS_SECOND@"
+        "1 FAMS @F_LAA_B171_MAGNUS_SECOND@",
+        "1 SOUR @S_LAA_B172_PALMSTIERNA@",
+        "1 FAMS @F_LAA_B172_MAGNUS_BESK@",
+        "1 FAMS @F_LAA_B172_MAGNUS_OLSSON@"
       ]
     },
     {
@@ -123250,6 +123265,8 @@
         "1 BURI\n2 DATE 27 NOV 1647",
         "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
         "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 FAMS @F_LAA_B172_DANIEL_MARLA@",
+        "1 FAMS @F_LAA_B172_DANIEL_KATARINA@",
         "1 NAME Daniel Magni /Schillerus/\n2 GIVN Daniel Magni\n2 SURN Schillerus"
       ]
     },
@@ -123262,7 +123279,8 @@
       ],
       "add": [
         "1 DEAT\n2 DATE 1654",
-        "1 SOUR @S_LAA_B171_ELGENSTIERNA_CARL@"
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA_CARL@",
+        "1 FAMS @F_LAA_B172_CARL_EBBA@"
       ]
     },
     {
@@ -123496,7 +123514,9 @@
         "1 BIRT\n2 DATE BEF 1744",
         "1 SOUR @S_LAA_B171_SALOINEN_1738@",
         "1 FAMC @F_LAA_B171_MOYKKYLA@",
-        "1 FAMS @F_LAA_B171_PIJKMAN@"
+        "1 FAMS @F_LAA_B171_PIJKMAN@",
+        "1 SOUR @S_LAA_B172_SALOINEN_10@",
+        "1 SOUR @S_LAA_B172_SALOINEN_30@"
       ]
     },
     {
@@ -123509,7 +123529,366 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1744",
         "1 SOUR @S_LAA_B171_SALOINEN@",
-        "1 FAMS @F_LAA_B171_PIJKMAN@"
+        "1 FAMS @F_LAA_B171_PIJKMAN@",
+        "1 SOUR @S_LAA_B172_SALOINEN_30@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_SIMON_PIJKMAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Simonsson /Pijkman/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 OCT 1746\n2 PLAC Raahe",
+        "1 SOUR @S_LAA_B172_SALOINEN_1751@",
+        "1 FAMC @F_LAA_B171_PIJKMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_ABRAHAM_KULE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Abraham /Kule/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1600",
+        "1 DEAT\n2 DATE 1619",
+        "1 SOUR @S_LAA_B172_CARIN_MARR@",
+        "1 FAMS @F_LAA_B172_CARIN_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I352166197895",
+      "kind": "INDI",
+      "before": "ca565ae5322dbaf87f2f90027bcc90bbaa9a0a720d2e422edda0f9b82f1aa387",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B172_CARIN_ABRAHAM@",
+        "1 FAMS @F_LAA_B172_CARIN_SIGGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_SIGGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigge /Christoffersson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1556",
+        "1 DEAT\n2 DATE 3 MAY 1643\n2 PLAC Eskilstuna",
+        "1 SOUR @S_LAA_B172_CARIN_MARR@",
+        "1 FAMS @F_LAA_B172_CARIN_SIGGE@",
+        "1 FAMS @F_LAA_B172_SIGGE_EBBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_MARLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Märla /Svensdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1602",
+        "1 DEAT\n2 DATE 7 AUG 1603",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_DANIEL_MARLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_KATARINA_JONS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katarina /Jönsdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 DEC 1579\n2 PLAC Nyköping",
+        "1 DEAT\n2 DATE BET 1641 AND 1642",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_DANIEL_KATARINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_EBBA_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ebba /Andersdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1598",
+        "1 DEAT\n2 DATE 7 DEC 1625",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_SIGGE_EBBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_EBBA_SIGGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ebba /Siggesdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 SEP 1598",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMC @F_LAA_B172_SIGGE_EBBA@",
+        "1 FAMS @F_LAA_B172_CARL_EBBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_SAMUEL_SCHILLERUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Samuel /Schillerus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 APR 1618\n2 PLAC Strängnäs",
+        "1 DEAT\n2 DATE 12 DEC 1665\n2 PLAC Stockholm",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 NAME Samuel /Schillerfelt/",
+        "1 FAMC @F_LAA_B172_CARL_EBBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_DAUGHTER_BESK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unknown daughter /Månsdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1614",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_BESK@",
+        "1 FAMC @F_LAA_B172_MAGNUS_BESK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_BESK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sven /Besk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1614",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_BESK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_DAUGHTER_OLSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unknown daughter /Månsdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1614",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_OLSSON@",
+        "1 FAMC @F_LAA_B172_MAGNUS_OLSSON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_OLSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Måns /Olsson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1614",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@",
+        "1 FAMS @F_LAA_B172_OLSSON@"
+      ]
+    },
+    {
+      "id": "I352464244533",
+      "kind": "INDI",
+      "before": "6960e76f515d0bdad1c5ca4dcfe53a907cb58d7223a323e39eea4bdb81d1c66b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B172_ANNA_SZOSTEK_1906@"
+      ]
+    },
+    {
+      "id": "I352464244515",
+      "kind": "INDI",
+      "before": "f762b855d4698893a6183b2ac2722d92108d664dece8e8b83c391368ffb1f10e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B172_ANNA_SZOSTEK_1906@"
+      ]
+    },
+    {
+      "id": "I40538616024",
+      "kind": "INDI",
+      "before": "e06de045d4215965a70b15f11cc0a79d528a9adda966d97266a97773d2c99761",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_ELSILA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Eliasson /Elsilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAR 1760\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_ELIAS_ELSILA_LANGILA@",
+        "1 NAME Thomas Eliasson /Horn/",
+        "1 DEAT\n2 DATE 2 NOV 1800\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMS @F_LAA_B172_THOMAS_SUSANNA@",
+        "1 FAMS @F_LAA_B172_THOMAS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_ELSILA_HEMMING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hemming Eliasson /Elsilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 FEB 1763\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 16 JUL 1763\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_ELIAS_ELSILA_LANGILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_ELSILA_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Eliasdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 MAY 1764\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 18 JAN 1765\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_ELIAS_ELSILA_LANGILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_TAKALO_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Larsdotter /Takalo-Eilola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1771\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_MERIJARVI_1781@",
+        "1 FAMC @F158@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_TAKALO_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Larsdotter /Takalo-Eilola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JAN 1774\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_MERIJARVI_1781@",
+        "1 FAMC @F158@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_TAKALO_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Larsson /Takalo-Eilola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 FEB 1779\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B172_MERIJARVI_1781@",
+        "1 FAMC @F158@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_SUSANNA_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Mattsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1783",
+        "1 DEAT\n2 DATE 18 MAR 1784",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMS @F_LAA_B172_THOMAS_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_BRITA_MERENOJA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Johansdotter /Merenoja/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 MAR 1761\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 8 SEP 1800\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMS @F_LAA_B172_THOMAS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_HORN_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Thomasson /Horn/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 FEB 1790\n2 PLAC Haapavesi",
+        "1 DEAT\n2 DATE 2 MAR 1793\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMC @F_LAA_B172_THOMAS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_HORN_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Thomasson /Horn/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 MAY 1792\n2 PLAC Haapavesi",
+        "1 DEAT\n2 DATE 4 MAR 1793\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMC @F_LAA_B172_THOMAS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B172_HORN_ELIAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elias Thomasson /Horn/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 SEP 1794\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@",
+        "1 FAMC @F_LAA_B172_THOMAS_BRITA@"
       ]
     },
     {
@@ -169423,7 +169802,10 @@
         "1 CHIL @I_LAA_B171_MARIA_MOYKKYLA@",
         "1 SOUR @S_LAA_B171_VIHANTI_RK@",
         "1 CHIL @I_LAA_B171_CARIN_HIITOLA@",
-        "1 SOUR @S_LAA_B171_SALOINEN_1738@"
+        "1 SOUR @S_LAA_B171_SALOINEN_1738@",
+        "1 SOUR @S_LAA_B172_SALO_KO72@",
+        "1 SOUR @S_LAA_B172_SALOINEN_10@",
+        "1 SOUR @S_LAA_B172_SALOINEN_26@"
       ]
     },
     {
@@ -169465,7 +169847,8 @@
         "1 CHIL @I_LAA_B171_ASUNMAA_BERTIL@",
         "1 SOUR @S_LAA_B171_VIHANTI_1758@",
         "1 CHIL @I_LAA_B171_ASUNMAA_THOMAS@",
-        "1 SOUR @S_LAA_B171_VIHANTI_1765@"
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 SOUR @S_LAA_B172_SALO_KO72@"
       ]
     },
     {
@@ -169488,7 +169871,8 @@
       ],
       "add": [
         "1 SOUR @S_LAA_B171_HAGSTROM@",
-        "1 SOUR @S_LAA_B171_ELGENSTIERNA@"
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 SOUR @S_LAA_B172_PALMSTIERNA@"
       ]
     },
     {
@@ -169547,7 +169931,175 @@
         "1 HUSB @I_LAA_B171_SIMON_PIJKMAN@",
         "1 WIFE @I_LAA_B171_CARIN_HIITOLA@",
         "1 MARR\n2 DATE ABT 1744\n2 PLAC Saloinen",
-        "1 SOUR @S_LAA_B171_SALOINEN@"
+        "1 SOUR @S_LAA_B171_SALOINEN@",
+        "1 SOUR @S_LAA_B172_SALOINEN_30@",
+        "1 CHIL @I_LAA_B172_SIMON_PIJKMAN@",
+        "1 SOUR @S_LAA_B172_SALOINEN_1751@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_CARIN_ABRAHAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_ABRAHAM_KULE@",
+        "1 WIFE @I352166197895@",
+        "1 SOUR @S_LAA_B172_CARIN_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_CARIN_SIGGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_SIGGE@",
+        "1 WIFE @I352166197895@",
+        "1 SOUR @S_LAA_B172_CARIN_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_DANIEL_MARLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197875@",
+        "1 WIFE @I_LAA_B172_MARLA@",
+        "1 MARR\n2 DATE 1602",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_DANIEL_KATARINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197875@",
+        "1 WIFE @I_LAA_B172_KATARINA_JONS@",
+        "1 MARR\n2 DATE 1606",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_SIGGE_EBBA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_SIGGE@",
+        "1 WIFE @I_LAA_B172_EBBA_ANDERS@",
+        "1 CHIL @I_LAA_B172_EBBA_SIGGE@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_CARL_EBBA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197870@",
+        "1 WIFE @I_LAA_B172_EBBA_SIGGE@",
+        "1 CHIL @I_LAA_B172_SAMUEL_SCHILLERUS@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_BESK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_BESK@",
+        "1 WIFE @I_LAA_B172_DAUGHTER_BESK@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_MAGNUS_BESK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197859@",
+        "1 CHIL @I_LAA_B172_DAUGHTER_BESK@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_OLSSON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_OLSSON@",
+        "1 WIFE @I_LAA_B172_DAUGHTER_OLSSON@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_MAGNUS_OLSSON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197859@",
+        "1 CHIL @I_LAA_B172_DAUGHTER_OLSSON@",
+        "1 SOUR @S_LAA_B172_SCHILLERUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_ELIAS_ELSILA_LANGILA",
+      "kind": "FAM",
+      "before": "43c7076b17e2d17d5d38ab84a9f136fa9141d750563b51cfa66eee95c2a4062b",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B172_ELSILA_THOMAS@",
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "1 CHIL @I_LAA_B172_ELSILA_HEMMING@",
+        "1 CHIL @I_LAA_B172_ELSILA_CARIN@"
+      ]
+    },
+    {
+      "id": "F158",
+      "kind": "FAM",
+      "before": "76e61552496c641f15342b674e5605c3968ea084c3d0d2e00fb844e3bd5406a8",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B172_TAKALO_ANNA@",
+        "1 SOUR @S_LAA_B172_MERIJARVI_1781@",
+        "1 CHIL @I_LAA_B172_TAKALO_CARIN@",
+        "1 CHIL @I_LAA_B172_TAKALO_ERIK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_THOMAS_SUSANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_ELSILA_THOMAS@",
+        "1 WIFE @I_LAA_B172_SUSANNA_TALUS@",
+        "1 MARR\n2 DATE 18 DEC 1783\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B172_THOMAS_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B172_ELSILA_THOMAS@",
+        "1 WIFE @I_LAA_B172_BRITA_MERENOJA@",
+        "1 CHIL @I_LAA_B172_HORN_THOMAS@",
+        "1 CHIL @I_LAA_B172_HORN_JOHAN@",
+        "1 CHIL @I_LAA_B172_HORN_ELIAS@",
+        "1 MARR\n2 DATE 9 NOV 1788\n2 PLAC Merijärvi",
+        "1 SOUR @S_LAA_B172_THOMAS_HORN@"
       ]
     },
     {
@@ -220003,6 +220555,36 @@
       ]
     },
     {
+      "id": "S_LAA_B172_SALO_KO72",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Salo/Siikajoki 1752 court KO a:72 pp465–466 images466–467, p1303–1304 images1216–1217: Bertill Möyckynen and wife Maria Isaksdotter, sister Anna Isaksdotter, father Isak Jacobsson; hereditary Luckarila farm exchanged for Möyckylä No12. Indexed original court excerpts; original images not independently inspected.",
+        "1 WWW https://digihakemisto.net/aineisto/653229435"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_SALOINEN_10",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saloinen communion VA1–2 image10: 1738–44 p10 Hiitola household: Isak, wife Walborg, daughters Carin/Maria",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saloinen/rippikirja_1738-1751_va1-2/10.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_SALOINEN_26",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saloinen communion VA1–2 image26: 1745–51 p26 Hiitola household: Isak, wife Walborg, daughters Maria and Anna",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saloinen/rippikirja_1738-1751_va1-2/26.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B171_VIHANTI_1758",
       "kind": "SOUR",
       "before": null,
@@ -220040,6 +220622,16 @@
       "add": [
         "1 TITL Original Vihanti marriages IK399–400 image99 p193: 11 Jan1753 Anders Mattsson and maiden Anna Isaksdotter Möykkylä",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1751-1785_ik399-400/99.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_PALMSTIERNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Swedish House of Nobility, Palmstierna SAK2025: Magnus Petri Nicopensis (d1614) oldest securely established ancestor; earlier Kula arms/pedigree traditional, not proven.",
+        "1 WWW https://minerva.riddarhuset.se/att/palmstierna/"
       ]
     },
     {
@@ -220100,6 +220692,86 @@
       "add": [
         "1 TITL Saloinen RK1738 p10 Vähä-orava names Carin Isaksdotter daughter of Isak and Walborg; RK1745 p30 wife of Simon Pijkman moved from p10.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=saloinen_rk1738"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_SALOINEN_30",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saloinen communion VA1–2 image30: 1745–51 p30 soldier Simon Pijkman and wife Carin",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saloinen/rippikirja_1738-1751_va1-2/30.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_SALOINEN_1751",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saloinen RK1751 p42 cited transcription: Simon Simonsson Pijkman born 3 Oct1746 Raahe, son of Simon and Carin",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=saloinen_rk1751"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_CARIN_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hagström Strengnäs stifts herdaminne III p452: Carin Månsdotter, wife of Abraham Kule then Sigge Christoffersson; Hagström II p359 identifies parentage and estate partition.",
+        "1 WWW https://runeberg.org/strherd/3/0458.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_SCHILLERUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VII pp16–17: Daniel married Märla Svensdotter 1602 and Katarina Jönsdotter 1606; Carl married Ebba Siggesdotter, Sigge’s first-wife daughter; Samuel Schillerus born 18Apr1618, died 12Dec1665.",
+        "1 WWW https://runeberg.org/elgenst/7/0033.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_ANNA_SZOSTEK_1906",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA death index5251989 Kalisz773/3/103 scan19: Anna Szostek, spouse Wawrzyn/Lorenz Izydorczyk, age89, Żerków 1906; original scan not inspected. Corroborates year and spouse, not exact date.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962552#scan19"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_PYHAJOKI_1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1763 p127 cited transcription, Lisa Hemmingsdotter Langila 28Aug1736 vs inherited25Aug; first union Elias children Thomas, Hemming, Carin; father death29Mar1764 permits posthumous Carin.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_THOMAS_HORN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ilpo Kojola military history compilation p3: Thomas Eliasson Horn/Hörn, soldier; drowned 2 Nov1800 Haapavesi. Marriages in Merijärvi 1783 and 1788; family moved 1789 Haapavesi. Service, not proof of combat.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Netti-Kirja/Ruodut/PK_088_.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B172_MERIJARVI_1781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1781 p27 cited transcription, Lisa Hemmingsdotter Langila, wife and children Anna, Carin, Erik. Existing Lisa 1789 child not verified.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781"
       ]
     },
     {

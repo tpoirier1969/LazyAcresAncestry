@@ -118574,7 +118574,8 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
-        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@"
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 FAMC @F_LAA_B165_OLOF_LISA@"
       ]
     },
     {
@@ -118584,7 +118585,831 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
-        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@"
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OTTO_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto I the Great // Holy Roman Emperor",
+        "1 SEX M",
+        "1 BIRT\n2 DATE NOV 912",
+        "1 DEAT\n2 DATE 7 MAY 973\n2 PLAC Memleben, East Francia",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 FAMC @F989@",
+        "1 FAMS @F_LAA_B165_OTTO_EADGYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_EADGYTH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadgyth /of Wessex/ Queen of Germany",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 26 JAN 946",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 BURI\n2 PLAC Magdeburg",
+        "1 FAMS @F_LAA_B165_OTTO_EADGYTH@",
+        "1 FAMC @F_LAA_B165_EDWARD_AELFFLAED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_LIUDOLF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liudolf // Duke of Swabia",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 930",
+        "1 DEAT\n2 DATE 6 SEP 957\n2 PLAC Italy",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 BURI\n2 PLAC St Alban, Mainz",
+        "1 FAMC @F_LAA_B165_OTTO_EADGYTH@",
+        "1 FAMS @F_LAA_B165_LIUDOLF_ITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_EDWARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadweard the Elder // King of the Anglo-Saxons",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 872",
+        "1 DEAT\n2 DATE 17 JUL 924\n2 PLAC Farndon, Mercia",
+        "1 SOUR @S_LAA_B165_EDWARD@",
+        "1 BURI\n2 PLAC Winchester",
+        "1 FAMS @F_LAA_B165_EDWARD_AELFFLAED@",
+        "1 FAMC @F_LAA_B165_ALFRED_EALHSWITH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_AELFFLAED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ælfflæd //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE ABT 918",
+        "1 SOUR @S_LAA_B165_EDWARD@",
+        "1 FAMS @F_LAA_B165_EDWARD_AELFFLAED@",
+        "1 FAMC @F_LAA_B165_AELFFLAED_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ALFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfred the Great // King of Wessex",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 849\n2 PLAC Wantage, Wessex",
+        "1 DEAT\n2 DATE 26 OCT 899",
+        "1 SOUR @S_LAA_B165_ALFRED@",
+        "1 BURI\n2 PLAC Winchester",
+        "1 FAMS @F_LAA_B165_ALFRED_EALHSWITH@",
+        "1 FAMC @F_LAA_B165_AETHELWULF_OSBURH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_EALHSWITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ealhswith //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BET 902 AND 903",
+        "1 SOUR @S_LAA_B165_EALHSWITH@",
+        "1 FAMS @F_LAA_B165_ALFRED_EALHSWITH@",
+        "1 FAMC @F_LAA_B165_EALHSWITH_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_AETHELWULF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelwulf // King of Wessex",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 858",
+        "1 SOUR @S_LAA_B165_AETHELWULF@",
+        "1 FAMS @F_LAA_B165_AETHELWULF_OSBURH@",
+        "1 FAMC @F_LAA_B165_ECGBEORHT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OSBURH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Osburh //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B165_OSBURH@",
+        "1 FAMS @F_LAA_B165_AETHELWULF_OSBURH@",
+        "1 FAMC @F_LAA_B165_OSLAC@",
+        "1 BIRT\n2 DATE BEF 849"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OSLAC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Oslac //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B165_OSBURH@",
+        "1 FAMS @F_LAA_B165_OSLAC@",
+        "1 BIRT\n2 DATE BEF 849"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ECGBEORHT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ecgbeorht // King of Wessex",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 839",
+        "1 SOUR @S_LAA_B165_EGBERT@",
+        "1 FAMS @F_LAA_B165_ECGBEORHT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_GISELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B165_REGINLINDE@",
+        "1 FAMS @F_LAA_B165_GISELA@",
+        "1 BIRT\n2 DATE BEF 911"
+      ]
+    },
+    {
+      "id": "I352238502965",
+      "kind": "INDI",
+      "before": "34075131daf71a00760f0704d11861beda50b9424a022203535c15d870985397",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 2 JUL 936",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 BIRT\n2 DATE ABT 876",
+        "1 BURI\n2 PLAC Quedlinburg",
+        "1 SOUR @S_LAA_B165_HENRY@",
+        "1 NAME Henri Ier /dit L'Oiseleur/\n2 GIVN Henri Ier\n2 SURN dit L'Oiseleur"
+      ]
+    },
+    {
+      "id": "I352238503211",
+      "kind": "INDI",
+      "before": "f15a4fe6f0d4dfe42897dbb5220e92d33b3d855352fc4a3d2ba491a0c74e724d",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE 14 MAR 968",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 SOUR @S_LAA_B165_MATHILDA@",
+        "1 NAME Mathilde /de Ringelheim/\n2 GIVN Mathilde\n2 SURN de Ringelheim"
+      ]
+    },
+    {
+      "id": "I350157019341",
+      "kind": "INDI",
+      "before": "9ddb57a43ef0b9cc51b27337bf4ee70119a837ed7bbc41de7cf3b2a85b68f8c3",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B165_OTTO_EADGYTH@",
+        "1 NAME Liutgarde /of Saxony/",
+        "1 SOUR @S_LAA_B165_OTTO@"
+      ]
+    },
+    {
+      "id": "I350157026349",
+      "kind": "INDI",
+      "before": "a112333cbf2c84631f93160b9da95bae9cf9dc70e9ed15c15a853b231c64e2b1",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 29 APR 958\n2 PLAC Ufenau, Lake Zürich",
+        "1 BURI\n2 PLAC Einsiedeln",
+        "1 SOUR @S_LAA_B165_REGINLINDE@",
+        "1 FAMC @F_LAA_B165_GISELA@",
+        "1 FAMS @F_LAA_B165_HERMANN_REGINLINDE@"
+      ]
+    },
+    {
+      "id": "I350157019232",
+      "kind": "INDI",
+      "before": "8fa4ed6fa1f935a92436b216eb4bb78a1277d3427fcb262b539bc1285cfb824a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_HICHA@"
+      ]
+    },
+    {
+      "id": "I350157022120",
+      "kind": "INDI",
+      "before": "794265d73099ebc9632d55234fca3108fdda96027081fff67b9173083173cd1e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_HICHA@"
+      ]
+    },
+    {
+      "id": "I350147383555",
+      "kind": "INDI",
+      "before": "5959b5e015f059d012d1b83194b20f518101825fed8c3a64c5862f41b67b321a",
+      "drop": [
+        "1 FAMC @F2079@"
+      ],
+      "add": [
+        "1 FAMC @F989@",
+        "1 SOUR @S_LAA_B165_HENRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_HEINRICH_BAVARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heinrich I // Duke of Bavaria",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 919 AND 922",
+        "1 DEAT\n2 DATE 1 NOV 955",
+        "1 SOUR @S_LAA_B165_HENRY@",
+        "1 FAMC @F989@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_BRUNO_COLOGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bruno // Archbishop of Cologne",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 925",
+        "1 DEAT\n2 DATE BET 10 OCT 965 AND 11 OCT 965",
+        "1 SOUR @S_LAA_B165_HENRY@",
+        "1 FAMC @F989@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_AETHELRED_MUCIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelred Mucil // Ealdorman",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 868",
+        "1 SOUR @S_LAA_B165_EALHSWITH@",
+        "1 FAMS @F_LAA_B165_EALHSWITH_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_EADBURH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadburh //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 868",
+        "1 SOUR @S_LAA_B165_EALHSWITH@",
+        "1 FAMS @F_LAA_B165_EALHSWITH_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_AETHELHELM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelhelm // Ealdorman",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 901",
+        "1 SOUR @S_LAA_B165_EDWARD@",
+        "1 FAMS @F_LAA_B165_AELFFLAED_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_HERMANN_SWABIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermann I // Duke of Swabia",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 926",
+        "1 DEAT\n2 DATE 10 DEC 949",
+        "1 SOUR @S_LAA_B165_REGINLINDE@",
+        "1 BURI\n2 PLAC Reichenau",
+        "1 FAMS @F_LAA_B165_HERMANN_REGINLINDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ITA_SWABIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ita /of Swabia/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 932 AND 934",
+        "1 DEAT\n2 DATE 986",
+        "1 SOUR @S_LAA_B165_REGINLINDE@",
+        "1 FAMC @F_LAA_B165_HERMANN_REGINLINDE@",
+        "1 FAMS @F_LAA_B165_LIUDOLF_ITA@"
+      ]
+    },
+    {
+      "id": "I352464242894",
+      "kind": "INDI",
+      "before": "36c3843a77e0b052c05debffc523a0939e45a2d0f91732ec159b746fb62e3542",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_YAGLEY_DYSARZ_ASZYK_BURIAL_REFERENCES@"
+      ]
+    },
+    {
+      "id": "I352287066719",
+      "kind": "INDI",
+      "before": "5e48fc8eea1e3929d1b26c2351d96047bbb3bd167dca79b0a9f526e0bb5013fd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "I352287066469",
+      "kind": "INDI",
+      "before": "7388c07d4e5b0530b6a1fd8b67be36c4ca0e0fc0f579f7a8b83d755be25e2fcf",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 NAME Stina Jonasdotter /Wirpelä/",
+        "1 BIRT\n2 DATE ABT 1759",
+        "1 SOUR @S_LAA_B165_STINA_RK1775@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 NAME Christina /Johansdotter/\n2 GIVN Christina\n2 SURN Johansdotter",
+        "1 NAME Christina Jonasdotter /Wirpela I. Nissila/\n2 GIVN Christina Jonasdotter\n2 SURN Wirpela I. Nissila"
+      ]
+    },
+    {
+      "id": "I40538616296",
+      "kind": "INDI",
+      "before": "c19654f390b924e7fbaa11ebec61171abf1fdc781c717876e3ddecbaa2a41278",
+      "drop": [
+        "1 FAMC @F1926@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F1398@"
+      ]
+    },
+    {
+      "id": "I352199685369",
+      "kind": "INDI",
+      "before": "bf797b6ee56bee237f55e35c5ee4aca2a584d8dba1942d5e98963159b7ec7730",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Pehrsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 MAR 1791\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "1 FAMC @F1398@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_PEHR_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Pehrsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 JAN 1794\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "1 FAMC @F1398@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 FAMS @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MATTS_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Johansson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 AUG 1749\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_MATTHIAS_KRAPU@",
+        "1 FAMC @F1880@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 BAPM\n2 DATE 3 SEP 1749\n2 PLAC Alavieska, Finland",
+        "1 FAMS @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_SIMON_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Johansson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 FEB 1763\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_SIMON_KRAPU@",
+        "1 FAMC @F1880@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 BAPM\n2 DATE 22 FEB 1763\n2 PLAC Alavieska, Finland",
+        "1 FAMS @F_LAA_B165_MARIA_WEDENOJA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Johansson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 16 DEC 1763",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 FAMC @F1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ANNA_NIEMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Påhlsdotter /Niemi/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 DEC 1746\n2 PLAC Sievi, Finland",
+        "1 DEAT\n2 DATE 10 NOV 1819\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMS @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Matsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 AUG 1776\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ANNA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Mattsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 APR 1778\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_LISA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUL 1779\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MARIA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 MAY 1781\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_WALBORG_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Mattsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAR 1784\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MARIA_WEDENOJA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Gabrielsdotter /Wedenoja/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 NOV 1777\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMS @F_LAA_B165_MARIA_WEDENOJA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ANNA_LISA_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Lisa Simonsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 OCT 1803\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OLOF_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Simonsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 APR 1805\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MARIA_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Simonsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 MAR 1808\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_BRITA_JYLKKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Magdalena Johansdotter /Jylkkä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 DEC 1795\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMS @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PEHR2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Pehrsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JUL 1815\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_FREDRICA_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fredrica Pehrsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JAN 1817\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MATTS_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Pehrsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JUL 1818\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_CHRISTINA_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christina Pehrsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1819\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_CARL_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Pehrsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 NOV 1821\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMC @F_LAA_B165_BRITA_JYLKKA@",
+        "1 DEAT\n2 DATE 12 MAY 1824\n2 PLAC Alavieska, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MATTS_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1740",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_BAPTISM@",
+        "1 FAMS @F_LAA_B165_MATTS_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_ANNA_PEHRSDOTTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Pehrsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1740",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_BAPTISM@",
+        "1 FAMS @F_LAA_B165_MATTS_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_THOMAS_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Mattsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 DEC 1740\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 17 OCT 1824\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_BAPTISM@",
+        "1 BAPM\n2 DATE 14 DEC 1740\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "1 FAMC @F_LAA_B165_MATTS_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OLOF_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Sigfridsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1720",
+        "1 DEAT\n2 DATE BEF 1736",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 FAMS @F_LAA_B165_OLOF_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_LISA_METSAELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Metsälä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1697",
+        "1 DEAT\n2 DATE 12 SEP 1760\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 FAMS @F_LAA_B165_OLOF_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_BRITHA_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Britha Olofsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 MAY 1721",
+        "1 DEAT\n2 DATE 21 SEP 1794",
+        "1 SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@",
+        "1 FAMC @F_LAA_B165_OLOF_LISA@",
+        "1 FAMS @F_LAA_B165_BRITHA_PELANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_OLOF_OLOF_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olof Olofsson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1760",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 FAMC @F_LAA_B165_OLOF_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_MARIA_OLOF_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Olofsdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1735",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 FAMC @F_LAA_B165_OLOF_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PELANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Pelander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1744",
+        "1 SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@",
+        "1 FAMS @F_LAA_B165_BRITHA_PELANDER@"
       ]
     },
     {
@@ -162975,7 +163800,315 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_B162_LISA_TALUS_KRAPU@",
-        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@"
+        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "1 CHIL @I_LAA_B165_MATTS_KRAPU@",
+        "1 SOUR @S_LAA_B165_MATTHIAS_KRAPU@",
+        "1 CHIL @I_LAA_B165_SIMON_KRAPU@",
+        "1 SOUR @S_LAA_B165_SIMON_KRAPU@",
+        "1 CHIL @I_LAA_B165_JOHAN_KRAPU@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ]
+    },
+    {
+      "id": "F989",
+      "kind": "FAM",
+      "before": "568b7b4c376f02d057dac0ac729f427941378974e62564796ddc8e34b1e0a56c",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B165_OTTO_I@",
+        "1 SOUR @S_LAA_B165_OTTO@",
+        "1 MARR\n2 DATE ABT 909",
+        "1 SOUR @S_LAA_B165_HENRY@",
+        "1 SOUR @S_LAA_B165_MATHILDA@",
+        "1 CHIL @I350147383555@",
+        "1 CHIL @I_LAA_B165_HEINRICH_BAVARIA@",
+        "1 CHIL @I_LAA_B165_BRUNO_COLOGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_OTTO_EADGYTH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_OTTO_I@",
+        "1 WIFE @I_LAA_B165_EADGYTH@",
+        "1 CHIL @I350157019341@",
+        "1 CHIL @I_LAA_B165_LIUDOLF@",
+        "1 MARR\n2 DATE 930",
+        "1 SOUR @S_LAA_B165_OTTO@"
+      ]
+    },
+    {
+      "id": "F2471",
+      "kind": "FAM",
+      "before": "a7a8a9b2592c53b15c54b89c16ee286fe79c2677c4c290a8d0e85802bf924b53",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 947",
+        "1 SOUR @S_LAA_B165_OTTO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_EDWARD_AELFFLAED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_EDWARD@",
+        "1 WIFE @I_LAA_B165_AELFFLAED@",
+        "1 CHIL @I_LAA_B165_EADGYTH@",
+        "1 MARR\n2 DATE BEF 901",
+        "1 SOUR @S_LAA_B165_EDWARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_ALFRED_EALHSWITH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_ALFRED@",
+        "1 WIFE @I_LAA_B165_EALHSWITH@",
+        "1 CHIL @I_LAA_B165_EDWARD@",
+        "1 MARR\n2 DATE 868",
+        "1 SOUR @S_LAA_B165_ALFRED@",
+        "1 SOUR @S_LAA_B165_EALHSWITH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_AETHELWULF_OSBURH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_AETHELWULF@",
+        "1 WIFE @I_LAA_B165_OSBURH@",
+        "1 CHIL @I_LAA_B165_ALFRED@",
+        "1 SOUR @S_LAA_B165_AETHELWULF@",
+        "1 SOUR @S_LAA_B165_ALFRED@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_OSLAC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_OSLAC@",
+        "1 CHIL @I_LAA_B165_OSBURH@",
+        "1 SOUR @S_LAA_B165_OSBURH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_ECGBEORHT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_ECGBEORHT@",
+        "1 CHIL @I_LAA_B165_AETHELWULF@",
+        "1 SOUR @S_LAA_B165_EGBERT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_GISELA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B165_GISELA@",
+        "1 CHIL @I350157026349@",
+        "1 SOUR @S_LAA_B165_REGINLINDE@"
+      ]
+    },
+    {
+      "id": "F1759",
+      "kind": "FAM",
+      "before": "621f7c62f1cdb04defefcda2a1dba2769f402fbb528aab4031f1dd7278c83900",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE BEF 911",
+        "1 SOUR @S_LAA_B165_REGINLINDE@",
+        "1 SOUR @S_LAA_B165_HICHA@"
+      ]
+    },
+    {
+      "id": "F875",
+      "kind": "FAM",
+      "before": "3b7547454d1921e5ae9ad70eb6f3e8a370b58ae0ad761b5cc5b92a6777e2d4b5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_HICHA@"
+      ]
+    },
+    {
+      "id": "F1737",
+      "kind": "FAM",
+      "before": "399e5ffe56379f8726de91ab8d3c3ef9c1a1a9a7fc73a7e2907d324d0014248f",
+      "drop": [],
+      "add": []
+    },
+    {
+      "id": "F_LAA_B165_EALHSWITH_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_AETHELRED_MUCIL@",
+        "1 WIFE @I_LAA_B165_EADBURH@",
+        "1 CHIL @I_LAA_B165_EALHSWITH@",
+        "1 SOUR @S_LAA_B165_EALHSWITH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_AELFFLAED_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_AETHELHELM@",
+        "1 CHIL @I_LAA_B165_AELFFLAED@",
+        "1 SOUR @S_LAA_B165_EDWARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_HERMANN_REGINLINDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_HERMANN_SWABIA@",
+        "1 WIFE @I350157026349@",
+        "1 CHIL @I_LAA_B165_ITA_SWABIA@",
+        "1 MARR\n2 DATE AFT 926",
+        "1 SOUR @S_LAA_B165_REGINLINDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_LIUDOLF_ITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_LIUDOLF@",
+        "1 WIFE @I_LAA_B165_ITA_SWABIA@",
+        "1 MARR\n2 DATE BET 947 AND 948",
+        "1 SOUR @S_LAA_B165_REGINLINDE@"
+      ]
+    },
+    {
+      "id": "F1398",
+      "kind": "FAM",
+      "before": "357682ea1525def0ddb78df2fccd8be066003be28362246a30f4a887af1c30f4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 CHIL @I40538616296@",
+        "1 MARR\n2 DATE 6 DEC 1781\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "1 CHIL @I_LAA_B165_JOHAN_PEHR@",
+        "1 CHIL @I_LAA_B165_PEHR_PEHR@"
+      ]
+    },
+    {
+      "id": "F1568",
+      "kind": "FAM",
+      "before": "827af3b48a2650ec985cbdfdcc65013de64dc4e8eded66560f23bbc32f54f0c7",
+      "drop": [
+        "1 CHIL @I352287067227@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_B165_ANNA_NIEMI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_MATTS_KRAPU@",
+        "1 WIFE @I_LAA_B165_ANNA_NIEMI@",
+        "1 CHIL @I_LAA_B165_JOHAN_MATTS@",
+        "1 CHIL @I_LAA_B165_ANNA_MATTS@",
+        "1 CHIL @I_LAA_B165_LISA_MATTS@",
+        "1 CHIL @I_LAA_B165_MARIA_MATTS@",
+        "1 CHIL @I_LAA_B165_WALBORG_MATTS@",
+        "1 MARR\n2 DATE 30 NOV 1774\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_MARIA_WEDENOJA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_SIMON_KRAPU@",
+        "1 WIFE @I_LAA_B165_MARIA_WEDENOJA@",
+        "1 CHIL @I_LAA_B165_ANNA_LISA_SIMON@",
+        "1 CHIL @I_LAA_B165_OLOF_SIMON@",
+        "1 CHIL @I_LAA_B165_MARIA_SIMON@",
+        "1 MARR\n2 DATE 21 DEC 1801\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_BRITA_JYLKKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_PEHR_PEHR@",
+        "1 WIFE @I_LAA_B165_BRITA_JYLKKA@",
+        "1 CHIL @I_LAA_B165_JOHAN_PEHR2@",
+        "1 CHIL @I_LAA_B165_FREDRICA_PEHR@",
+        "1 CHIL @I_LAA_B165_MATTS_PEHR@",
+        "1 CHIL @I_LAA_B165_CHRISTINA_PEHR@",
+        "1 CHIL @I_LAA_B165_CARL_PEHR@",
+        "1 MARR\n2 DATE 27 MAR 1815\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_MATTS_TALUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_MATTS_TALUS@",
+        "1 WIFE @I_LAA_B165_ANNA_PEHRSDOTTER@",
+        "1 CHIL @I_LAA_B165_THOMAS_TALUS@",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_BAPTISM@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_OLOF_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_OLOF_KRAPU@",
+        "1 WIFE @I_LAA_B165_LISA_METSAELA@",
+        "1 CHIL @I352287682838@",
+        "1 CHIL @I_LAA_B165_BRITHA_KRAPU@",
+        "1 CHIL @I_LAA_B165_OLOF_OLOF_KRAPU@",
+        "1 CHIL @I_LAA_B165_MARIA_OLOF_KRAPU@",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU_PROBATE@",
+        "1 SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_BRITHA_PELANDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_JOHAN_PELANDER@",
+        "1 WIFE @I_LAA_B165_BRITHA_KRAPU@",
+        "1 MARR\n2 DATE 30 OCT 1744\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@"
       ]
     },
     {
@@ -211850,6 +212983,226 @@
       ]
     },
     {
+      "id": "S_LAA_B165_TALUS_THOMAS_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska probate index Salo Eclll:3 p653, 26 Oct1825 Thomas died17 Oct1824, names deceased sister Walborg, her husband Johan Krapu and five children. Establishes sibling relation, exact Walborg birth not inspected.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_alavieska_ao.pdf#page=40"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_OTTO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Otto I: Widukind II.41 p84, Hrosvitha MGH SS4:316, Regino continuation s.a.930, 936 and 947; original chronicles cited.",
+        "1 WWW https://fasg.org/projects/henryproject/data/otto0001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_EDWARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Eadweard the Elder: family and spouse evidence including Cart. Sax.2:234 no589, Æthelweard prologue 2 and William of Malmesbury.",
+        "1 WWW https://fasg.org/projects/henryproject/data/edwar001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_ALFRED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Alfred: Asser 1 and 75, Anglo-Saxon Chronicle, Alfred’s will Cart.Sax.2:176–189.",
+        "1 WWW https://fasg.org/projects/henryproject/data/aelfr000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_EALHSWITH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Ealhswith: Asser and Anglo-Saxon Chronicle, marriage 868 and death 902 or 903.",
+        "1 WWW https://fasg.org/projects/henryproject/data/ealhs000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_AETHELWULF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Æthelwulf: Asser, charter and Anglo-Saxon Chronicle evidence.",
+        "1 WWW https://fasg.org/projects/henryproject/data/aethe001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_OSBURH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Osburh: Asser’s Life of Alfred c2 identifies father Oslac.",
+        "1 WWW https://fasg.org/projects/henryproject/data/osbur000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_EGBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Ecgbeorht: charter 19 Nov 838 Cart.Sax.1:586 no419 names father and son; earlier parentage disputed.",
+        "1 WWW https://fasg.org/projects/henryproject/data/egber000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_REGINLINDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thomas Zotz, Neue Deutsche Biographie 21 (2003), pp267–268, charter MGH D O I no193 p274 dated 29 Apr 958; mother Gisela, spouses Burchard I and Hermann I.",
+        "1 WWW https://www.deutsche-biographie.de/gnd136195172.html#ndbcontent"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_HENRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Heinrich I: Vita Mathildis Antiquior c4 MGH SS10:576, Widukind I.30–31, 1043 Siegfried Görze letter documents five children.",
+        "1 WWW https://fasg.org/projects/henryproject/data/heinr001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_MATHILDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Mathilde: named marriage and children, documentary medieval sources.",
+        "1 WWW https://fasg.org/projects/henryproject/data/mathi003.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_HICHA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hansmartin Decker-Hauff 1955 pp257–259, Pfäfers litany identification of Werner and Hicha as Conrad’s parents is a hypothesis, not demonstrated filiation.",
+        "1 WWW https://www.mgh-bibliothek.de/dokumente/a/a136880.pdf#page=27"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_KRAPU_RK1801",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Alavieska communion book 1801–1810 MKO8–12 image68 p131–132: one Pehr Johansson Krapu (1759) and wife Stina Jonasdr (1760 here), daughters Anna 1783 and Lisa 1788, son Pehr 1794.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/rippikirja_1801-1810_mko8-12/68.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_KRAPU_RK1801_TRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-specific Alavieska communion book 1801 p66–67 transcription, includes dates and marriages not independently read in original.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=alavieska_rk1801"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_STINA_RK1775",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki communion 1775–1780 MKO33–39 image12 printed p11, Nissilä household, unmarried Chirstin Jonasdr dated 22 Dec 1759.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1775-1780_mko33-39/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_KRAPU_RK1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-specific Alavieska communion 1788 p51 transcription, spouse and sons, original not independently inspected.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=alavieska_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_KRAPU_RK1818",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-specific Alavieska communion 1818 pp86–87 transcription, Pehr family and wife’s birth estimate.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=alavieska_rk1818"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_MATTHIAS_KRAPU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Alavieska birth 1723–1781 MKO1–8 image64 p127 act16: Matthias 29 Aug1749 baptized3 Sep, Johan Olofsson and Walborg Mattsdotter Krapu.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/64.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_SIMON_KRAPU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Alavieska birth 1723–1781 MKO1–8 image137 p273 act6: Simon born20 Feb1763 baptized22 Feb, Johan Olofsson and Walborg Mattsdotter Krapu.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/137.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_TALUS_THOMAS_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Alavieska MKO1–8 image34 p68 act18: Thomas born13 Dec1740 baptized14 Dec, parents Matts Mattsson Talus and Anna Pehrsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/34.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_OLD_KRAPU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Juhani Myllylä 1 Mar2014, citing Anneli Santtila Esivanhempia 1700-luvulta and Alavieska probate: Johan Olofsson Krapu (d20 Aug1813) and parents Olof Sigfridsson and Lisa Mattsdotter.",
+        "1 WWW https://suku.genealogia.fi/archive/index.php/t-30361.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_BRITHA_KRAPU_MILITARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Military family research PK_026 p2 names Britha Olofsdotter Krapu, parents Olof Sigfridsson and Lisa Mattsdotter Metsälä.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Netti-Kirja/Ruodut/PK_026_.pdf#page=2"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -212127,6 +213480,16 @@
       "add": [
         "1 TITL Medieval Lands Northern France & Flemish Nobility: Lambert d’Ardres names Mabilia daughter of Baudouin II, wife of Jan de Cysoing, not Gaucher; exact identity of isolated inherited Mabilia unproven",
         "1 WWW https://fmg.ac/Projects/MedLands/NORTHERN%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B165_OLD_KRAPU_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska probate index Lisa Mattsdotter Krapula September1760, names Johan, Olof, Maria, Anna, Brita; cited inventory 3 Nov1760.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_alavieska_ao.pdf#page=21"
       ]
     },
     {
@@ -215813,6 +217176,62 @@
       "retire": true
     },
     {
+      "id": "I350147383783",
+      "kind": "INDI",
+      "before": "a06c797000365e4bc24ecc367a4592034bf2583db89ca2b5c6fa98288c7dc459",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350147383799",
+      "kind": "INDI",
+      "before": "2bbca4549d152ec708e78e8ede1b274562c88a0eb0276c94176c4d372adbae37",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2079",
+      "kind": "FAM",
+      "before": "b7ba89960f509887070a8195a6c8d9165f9cfaaa704ad78c16595de2f33feed1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459908391",
+      "kind": "INDI",
+      "before": "4f5d4654fc31c011113ea7ff9921963c6c690d165ebe1941cc83a28506a63bbe",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352459908405",
+      "kind": "INDI",
+      "before": "1adcf6920b0b12712d57fe8d46289558c07c75b6a44743f10990bc1585f083e5",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352287067227",
+      "kind": "INDI",
+      "before": "6946e6af5a2a7669e9f10d6fad53183b25da393e6083d533c0367dc7fb9a18b0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1926",
+      "kind": "FAM",
+      "before": "427a030e88062f7ccdc4477ca1045fc05d17bcb930f5df7afb1e47ab222a7119",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -216361,6 +217780,26 @@
     [
       "I350126027944",
       "I352043530423"
+    ],
+    [
+      "I350147383783",
+      "I352238502965"
+    ],
+    [
+      "I350147383799",
+      "I352238503211"
+    ],
+    [
+      "I352459908391",
+      "I352287066719"
+    ],
+    [
+      "I352459908405",
+      "I352287066469"
+    ],
+    [
+      "I352287067227",
+      "I352287066469"
     ]
   ],
   "aliasHistoricalYears": [

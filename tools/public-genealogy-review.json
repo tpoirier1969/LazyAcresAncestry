@@ -46767,7 +46767,8 @@
       "id": "I352287682838",
       "take": [
         "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
-        "SOUR @S_LAA_B164_KRAPU_PROBATE@"
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "FAMC @F_LAA_B165_OLOF_LISA@"
       ],
       "drop": []
     },
@@ -46775,7 +46776,515 @@
       "id": "I352287682851",
       "take": [
         "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "NOTE Brother Thomas Mattsson Talus’s 1825 probate names Walborg and her husband Johan Krapu. His baptism names father Matts Mattsson Talus and mother Anna Pehrsdotter; Walborg’s own birth record is needed to establish the precise shared-parent relationship. No unsupported parent link asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OTTO_I",
+      "take": [
+        "FAMC @F989@",
+        "FAMS @F_LAA_B165_OTTO_EADGYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_EADGYTH",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B165_OTTO_EADGYTH@",
+        "FAMC @F_LAA_B165_EDWARD_AELFFLAED@",
+        "NOTE Edward’s daughter is documented by medieval narratives; attribution of her mother Ælfflæd rests on later accounts, not a contemporary birth record."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_LIUDOLF",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B165_OTTO_EADGYTH@",
+        "FAMS @F_LAA_B165_LIUDOLF_ITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_EDWARD",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B165_EDWARD_AELFFLAED@",
+        "FAMC @F_LAA_B165_ALFRED_EALHSWITH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_AELFFLAED",
+      "take": [
+        "FAMS @F_LAA_B165_EDWARD_AELFFLAED@",
+        "FAMC @F_LAA_B165_AELFFLAED_FATHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ALFRED",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B165_ALFRED_EALHSWITH@",
+        "FAMC @F_LAA_B165_AETHELWULF_OSBURH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_EALHSWITH",
+      "take": [
+        "FAMS @F_LAA_B165_ALFRED_EALHSWITH@",
+        "FAMC @F_LAA_B165_EALHSWITH_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_AETHELWULF",
+      "take": [
+        "FAMS @F_LAA_B165_AETHELWULF_OSBURH@",
+        "FAMC @F_LAA_B165_ECGBEORHT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OSBURH",
+      "take": [
+        "RESI",
+        "FAMS @F_LAA_B165_AETHELWULF_OSBURH@",
+        "FAMC @F_LAA_B165_OSLAC@",
+        "BIRT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OSLAC",
+      "take": [
+        "RESI",
+        "FAMS @F_LAA_B165_OSLAC@",
+        "BIRT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ECGBEORHT",
+      "take": [
+        "FAMS @F_LAA_B165_ECGBEORHT@",
+        "NOTE Later pedigree suggesting Ealhmund of Kent as father is uncertain; not established by the contemporary charter evidence."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_GISELA",
+      "take": [
+        "RESI",
+        "FAMS @F_LAA_B165_GISELA@",
+        "BIRT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352238502965",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B165_OTTO@",
+        "BIRT",
+        "BURI",
+        "SOUR @S_LAA_B165_HENRY@",
+        "_LAA_ALIAS @I350147383783@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352238503211",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B165_OTTO@",
+        "SOUR @S_LAA_B165_MATHILDA@",
+        "_LAA_ALIAS @I350147383799@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157019341",
+      "take": [
+        "FAMC @F_LAA_B165_OTTO_EADGYTH@",
+        "NAME Liutgarde /of Saxony/",
+        "SOUR @S_LAA_B165_OTTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157026349",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B165_REGINLINDE@",
+        "FAMC @F_LAA_B165_GISELA@",
+        "FAMS @F_LAA_B165_HERMANN_REGINLINDE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350157019232",
+      "take": [
+        "SOUR @S_LAA_B165_HICHA@",
+        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157022120",
+      "take": [
+        "SOUR @S_LAA_B165_HICHA@",
+        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147383555",
+      "take": [
+        "FAMC @F989@",
+        "SOUR @S_LAA_B165_HENRY@"
+      ],
+      "drop": [
+        "FAMC @F2079@"
+      ]
+    },
+    {
+      "id": "I_LAA_B165_HEINRICH_BAVARIA",
+      "take": [
+        "FAMC @F989@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_BRUNO_COLOGNE",
+      "take": [
+        "FAMC @F989@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_AETHELRED_MUCIL",
+      "take": [
+        "FAMS @F_LAA_B165_EALHSWITH_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_EADBURH",
+      "take": [
+        "FAMS @F_LAA_B165_EALHSWITH_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_AETHELHELM",
+      "take": [
+        "FAMS @F_LAA_B165_AELFFLAED_FATHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_HERMANN_SWABIA",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B165_HERMANN_REGINLINDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ITA_SWABIA",
+      "take": [
+        "FAMC @F_LAA_B165_HERMANN_REGINLINDE@",
+        "FAMS @F_LAA_B165_LIUDOLF_ITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352464242894",
+      "take": [
+        "SOUR @S_LAA_YAGLEY_DYSARZ_ASZYK_BURIAL_REFERENCES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287066719",
+      "take": [
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "_LAA_ALIAS @I352459908391@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287066469",
+      "take": [
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "_LAA_ALIAS @I352459908405@",
+        "SOUR @S_440194833@",
+        "_LAA_ALIAS @I352287067227@",
+        "NAME Stina Jonasdotter /Wirpelä/",
+        "BIRT",
+        "SOUR @S_LAA_B165_STINA_RK1775@",
+        "SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "NOTE Conflicting birth entries: derivative 22 Dec1758, unmarried original 22 Dec1759, married original year1760, imported 10 Feb1760. Exact baptism not inspected; identity supported by one original household, common parents and identical death date for three duplicate profiles."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I40538616296",
+      "take": [
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "FAMC @F1398@"
+      ],
+      "drop": [
+        "FAMC @F1926@"
+      ]
+    },
+    {
+      "id": "I352199685369",
+      "take": [
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PEHR",
+      "take": [
+        "FAMC @F1398@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_PEHR_PEHR",
+      "take": [
+        "FAMC @F1398@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "FAMS @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MATTS_KRAPU",
+      "take": [
+        "FAMC @F1880@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "BAPM",
+        "FAMS @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_SIMON_KRAPU",
+      "take": [
+        "FAMC @F1880@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "BAPM",
+        "FAMS @F_LAA_B165_MARIA_WEDENOJA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_KRAPU",
+      "take": [
+        "FAMC @F1880@",
         "SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ANNA_NIEMI",
+      "take": [
+        "FAMS @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_MATTS",
+      "take": [
+        "FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ANNA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_LISA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MARIA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_WALBORG_MATTS",
+      "take": [
+        "FAMC @F_LAA_B165_ANNA_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MARIA_WEDENOJA",
+      "take": [
+        "FAMS @F_LAA_B165_MARIA_WEDENOJA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ANNA_LISA_SIMON",
+      "take": [
+        "FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OLOF_SIMON",
+      "take": [
+        "FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MARIA_SIMON",
+      "take": [
+        "FAMC @F_LAA_B165_MARIA_WEDENOJA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_BRITA_JYLKKA",
+      "take": [
+        "FAMS @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PEHR2",
+      "take": [
+        "FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_FREDRICA_PEHR",
+      "take": [
+        "FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MATTS_PEHR",
+      "take": [
+        "FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_CHRISTINA_PEHR",
+      "take": [
+        "FAMC @F_LAA_B165_BRITA_JYLKKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_CARL_PEHR",
+      "take": [
+        "FAMC @F_LAA_B165_BRITA_JYLKKA@",
+        "DEAT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MATTS_TALUS",
+      "take": [
+        "FAMS @F_LAA_B165_MATTS_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_ANNA_PEHRSDOTTER",
+      "take": [
+        "FAMS @F_LAA_B165_MATTS_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_THOMAS_TALUS",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "FAMC @F_LAA_B165_MATTS_TALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OLOF_KRAPU",
+      "take": [
+        "FAMS @F_LAA_B165_OLOF_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_LISA_METSAELA",
+      "take": [
+        "FAMS @F_LAA_B165_OLOF_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_BRITHA_KRAPU",
+      "take": [
+        "FAMC @F_LAA_B165_OLOF_LISA@",
+        "FAMS @F_LAA_B165_BRITHA_PELANDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_OLOF_OLOF_KRAPU",
+      "take": [
+        "FAMC @F_LAA_B165_OLOF_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_MARIA_OLOF_KRAPU",
+      "take": [
+        "FAMC @F_LAA_B165_OLOF_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B165_JOHAN_PELANDER",
+      "take": [
+        "FAMS @F_LAA_B165_BRITHA_PELANDER@"
       ],
       "drop": []
     }
@@ -63188,8 +63697,173 @@
       "id": "F1880",
       "take": [
         "CHIL @I_LAA_B162_LISA_TALUS_KRAPU@",
-        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@"
+        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "CHIL @I_LAA_B165_MATTS_KRAPU@",
+        "SOUR @S_LAA_B165_MATTHIAS_KRAPU@",
+        "CHIL @I_LAA_B165_SIMON_KRAPU@",
+        "SOUR @S_LAA_B165_SIMON_KRAPU@",
+        "CHIL @I_LAA_B165_JOHAN_KRAPU@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F989",
+      "take": [
+        "CHIL @I_LAA_B165_OTTO_I@",
+        "SOUR @S_LAA_B165_OTTO@",
+        "MARR",
+        "SOUR @S_LAA_B165_HENRY@",
+        "SOUR @S_LAA_B165_MATHILDA@",
+        "CHIL @I350147383555@",
+        "CHIL @I_LAA_B165_HEINRICH_BAVARIA@",
+        "CHIL @I_LAA_B165_BRUNO_COLOGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_OTTO_EADGYTH",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2471",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B165_OTTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_EDWARD_AELFFLAED",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_ALFRED_EALHSWITH",
+      "take": [
+        "SOUR @S_LAA_B165_EALHSWITH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_AETHELWULF_OSBURH",
+      "take": [
+        "SOUR @S_LAA_B165_ALFRED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_OSLAC",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_ECGBEORHT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_GISELA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1759",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B165_REGINLINDE@",
+        "SOUR @S_LAA_B165_HICHA@",
+        "NOTE The NDB documentary reconstruction lists Burchard and Bertha and Gisela as children, not Hicha; Hicha relationship remains an unverified published hypothesis."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F875",
+      "take": [
+        "SOUR @S_LAA_B165_HICHA@",
+        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1737",
+      "take": [
+        "NOTE Wife Liutgard and her proposed second marriage to Burchard I’s father are unverified. Contemporary evidence identifies Burchard II’s father but does not establish his mother."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_EALHSWITH_PARENTS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_AELFFLAED_FATHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_HERMANN_REGINLINDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_LIUDOLF_ITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1398",
+      "take": [
+        "SOUR @S_LAA_B165_KRAPU_RK1801@",
+        "SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "CHIL @I40538616296@",
+        "MARR",
+        "SOUR @S_LAA_B165_KRAPU_RK1788@",
+        "CHIL @I_LAA_B165_JOHAN_PEHR@",
+        "CHIL @I_LAA_B165_PEHR_PEHR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1568",
+      "take": [],
+      "drop": [
+        "CHIL @I352287067227@"
+      ]
+    },
+    {
+      "id": "F_LAA_B165_ANNA_NIEMI",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_MARIA_WEDENOJA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_BRITA_JYLKKA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_MATTS_TALUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_OLOF_LISA",
+      "take": [
+        "SOUR @S_LAA_B165_OLD_KRAPU_PROBATE@",
+        "SOUR @S_LAA_B165_BRITHA_KRAPU_MILITARY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B165_BRITHA_PELANDER",
+      "take": [],
       "drop": []
     }
   ],
@@ -63606,7 +64280,14 @@
     "I352484822399",
     "F46",
     "I350126027944",
-    "F1721"
+    "F1721",
+    "I350147383783",
+    "I350147383799",
+    "F2079",
+    "I352459908391",
+    "I352459908405",
+    "I352287067227",
+    "F1926"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -63673,7 +64354,12 @@
     "I352484823467",
     "I352484823493",
     "I352484822399",
-    "I350126027944"
+    "I350126027944",
+    "I350147383783",
+    "I350147383799",
+    "I352459908391",
+    "I352459908405",
+    "I352287067227"
   ],
   "retainAliasRecords": [
     {

@@ -6,9 +6,10 @@ const idPattern = /^[IFS][A-Za-z0-9_]{0,90}$/;
 const head = /^0 @([IFS][A-Za-z0-9_]{0,90})@ (INDI|FAM|SOUR)$/;
 const privateMarker = /(?:[IFN]_LAA_PRIVATE_|_LAA_(?:PRIVATE|PROVENANCE|RESEARCH_SOURCE))/;
 // Keep a finite review budget while allowing sustained sourced genealogy corrections.
-export const MAX_REVIEWED_RECORDS = 16384;
+export const MAX_REVIEWED_RECORDS = 32768;
 const MAX_GROUPS_PER_RECORD = 512;
-export const MAX_REVIEWED_CHARACTERS = 4_000_000;
+export const MAX_REVIEWED_CHARACTERS = 8_000_000;
+const MAX_ALIAS_MEDIA = 16384;
 const fail = () => { throw Error('Invalid or stale public genealogy release'); };
 export const gedcomBlocks = text => text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n').trimEnd().split(/\n(?=0 )/);
 export const gedcomGroups = block => block.split(/\n(?=1 )/);
@@ -125,7 +126,7 @@ export async function applyPublicGenealogyRelease(text, release) {
   // pointer already present in the immutable public source record and an
   // existing public object. Never accept arbitrary object IDs or crop changes.
   const media = release.aliasMedia ?? [];
-  if (!Array.isArray(media) || media.length > MAX_REVIEWED_RECORDS) fail();
+  if (!Array.isArray(media) || media.length > MAX_ALIAS_MEDIA) fail();
   const mediaPairs = new Set(), aliasMap = new Map(aliases);
   const sourceBlocks = gedcomBlocks(text);
   const objects = new Set(sourceBlocks.map(b=>/^0 @(O[A-Za-z0-9_]{0,90})@ OBJE$/.exec(b.split('\n')[0])?.[1]).filter(Boolean));

@@ -8,10 +8,16 @@ const txt=await applyPublicGenealogyRelease(base,JSON.parse(readFileSync(new URL
 const x=parseGedcomFamilies(txt),blocks=new Map(gedcomBlocks(txt).map(b=>[gedcomHeader(b)?.[1],b]));assert.deepEqual(validateGedcomFamilyGraph(x),[]);
 assert.deepEqual(x.families.get('F_LAA_B131_ANTON_SAMOLIS').children,['I352475670230','I_LAA_B131_HELENA_SAMOLIS']);
 assert.deepEqual(x.families.get('F_LAA_B131_KAZIMIERZ_KOZLOWSKI').children,['I352475670210','I_LAA_B131_ANNA_KOZLOWSKA']);
-assert.equal(x.families.get('F2072').children.length,4);assert.match(blocks.get('F2072'),/2 DATE 22 OCT 1874/);
+for(const id of ['I352464367185','I352475672143','I_LAA_ELZBIETA_SAMOLIS_1876','I_LAA_JURGIS_SAMOLIS_1880','I_LAA_B133_IGNATIUS_SAMOLIS']) assert(x.families.get('F2072').children.includes(id));assert.match(blocks.get('F2072'),/2 DATE 22 OCT 1874/);
 assert.equal(x.individuals.get('I_LAA_B131_ELZBIETA_BRAZIS').birth.date,'17 FEB 1879');
 assert.equal(x.individuals.get('I_LAA_B131_MARTHA_ZEWNIA').birth.date,'20 FEB 1879');
 assert.match(blocks.get('F_LAA_B131_MARTHA_SZUNTO'),/2 DATE 20 FEB 1911/);
 assert.match(blocks.get('S_LAA_B131_KLOVAINIAI_1875_14'),/frame0045/);
 assert.equal([...x.families.keys()].filter(k=>k.startsWith('F_LAA_B131_LAV_')).length,14);
+assert.equal(x.individuals.get('I_LAA_B133_IGNATIUS_SAMOLIS').birth.date,'15 APR 1882');
+assert.equal(x.individuals.get('I_LAA_B133_JAN_BRAZIS').birth.date,'29 MAY 1880');
+assert.equal(x.individuals.get('I_LAA_B133_SIMON_BRAZIS').birth.date,'11 OCT 1883');
+assert(x.families.get('F_LAA_B131_BRAZIS_KOZLOWSKA').children.includes('I_LAA_B133_SIMON_BRAZIS'));
+assert.equal(x.families.get('F_LAA_B133_SIMON_ANNA').marriage.date,'1 MAY 1911');
+assert.equal(x.families.get('F_LAA_B133_JAKUBAITIS_KVEDAR').children[0],'I_LAA_B133_ANNA_JAKUBAITIS');
 console.log('Samolis, Brazis, and Lavallée family validation',x.individuals.size,x.families.size);

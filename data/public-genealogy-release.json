@@ -98494,10 +98494,15 @@
       "kind": "INDI",
       "before": "cd90049631f28234c5d562c84817b275157728ba2536ce45bebbd4ca76ddc9a4",
       "drop": [
+        "1 NAME Josse /du Bois/ seigneur de Maure et Termes",
         "1 BIRT"
       ],
       "add": [
-        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+        "1 NAME Josse /du Bois/ seigneur de Manre et Termes\n2 GIVN Josse\n2 SURN du Bois",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 SOUR @S_LAA_B133_DUBOIS_MEDLANDS@",
+        "1 BIRT\n2 DATE AFT 1365",
+        "1 DEAT\n2 DATE AFT 1403"
       ]
     },
     {
@@ -99559,7 +99564,8 @@
         "1 SOUR @S_LAA_B130_LAVALLEE_EMILIE1828@",
         "1 FAMC @F_LAA_B130_LAV_LOUIS_SYLVESTRE@",
         "1 SOUR @S_LAA_B131_LAV_HILAIRE_CHARON@",
-        "1 FAMS @F_LAA_B131_LAV_HILAIRE_CHARON@"
+        "1 FAMS @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
       ]
     },
     {
@@ -99759,7 +99765,8 @@
         "1 BIRT\n2 DATE 22 SEP 1824\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
         "1 DEAT\n2 DATE 28 FEB 1905\n2 PLAC Saint-Cuthbert, Québec, Canada",
         "1 SOUR @S_LAA_B131_LAV_HILAIRE_CHARON@",
-        "1 FAMS @F_LAA_B131_LAV_HILAIRE_CHARON@"
+        "1 FAMS @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
       ]
     },
     {
@@ -100225,7 +100232,8 @@
         "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
         "1 BURI\n2 DATE 3 FEB 1941\n2 PLAC Saint-Cuthbert, Québec, Canada",
         "1 FAMS @F_LAA_B132_ANSELME_DENIS@",
-        "1 SOUR @S_LAA_B132_CABANA_FARM@"
+        "1 SOUR @S_LAA_B132_CABANA_FARM@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
       ]
     },
     {
@@ -100239,7 +100247,8 @@
         "1 BIRT\n2 DATE 17 JUL 1872\n2 PLAC Saint-Norbert, Québec, Canada",
         "1 DEAT\n2 DATE 5 JAN 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
         "1 SOUR @S_LAA_B132_NOS_1018851@",
-        "1 FAMS @F_LAA_B132_ANSELME_DENIS@"
+        "1 FAMS @F_LAA_B132_ANSELME_DENIS@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
       ]
     },
     {
@@ -100355,7 +100364,8 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
-        "1 NAME Nicolas /de Roucy/ seigneur de Manre et de Termes"
+        "1 NAME Nicolas /de Roucy/ seigneur de Manre et de Termes",
+        "1 SOUR @S_LAA_B133_ROUCY_CONTRACT@"
       ]
     },
     {
@@ -100369,7 +100379,8 @@
         "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
         "1 DEAT\n2 DATE AFT 24 NOV 1567",
         "1 NAME Louise /d’Espence/",
-        "1 FAMS @F_LAA_B132_LOUISE_MARINS@"
+        "1 FAMS @F_LAA_B132_LOUISE_MARINS@",
+        "1 SOUR @S_LAA_B133_ROUCY_CONTRACT@"
       ]
     },
     {
@@ -100540,7 +100551,1445 @@
         "1 NAME Napoléon-Louis /Lussier/",
         "1 SEX M",
         "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
-        "1 FAMS @F_LAA_B132_AMANDA_LUSSIER@"
+        "1 FAMS @F_LAA_B132_AMANDA_LUSSIER@",
+        "1 BIRT\n2 DATE 1874",
+        "1 DEAT\n2 DATE 15 JAN 1944\n2 PLAC Sorel, Québec",
+        "1 BURI\n2 DATE 18 JAN 1944\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 SOUR @S_LAA_B133_LUSSIER_NAPOLEON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_IGNATIUS_SAMOLIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignatius /Samolis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 APR 1882\n2 PLAC Žvirgždžiūnai, Lithuania",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1882_40@",
+        "1 BAPM\n2 DATE 18 APR 1882\n2 PLAC Klovainiai, Lithuania",
+        "1 FAMC @F2072@"
+      ]
+    },
+    {
+      "id": "I352460266182",
+      "kind": "INDI",
+      "before": "ac89bf30e161db7e9e7bf7b4b06bfd0f082e8bb653e27e91361e06b28b8251c1",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Yolande /Jouvenel des Ursins/",
+        "1 DEAT\n2 DATE 27 DEC 1552",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAUDE_TOIGNEL_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude II /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 27 AUG 1533",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F2877@",
+        "1 FAMC @F_LAA_B133_CLAUDE_I_MOULIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_CLAUDE_F",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Toignel d’Espence/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1510",
+        "1 DEAT\n2 DATE 1561",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@",
+        "1 FAMS @F_LAA_B133_CLAUDE_PROISY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_CLAUDE_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Toignel d’Espence/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1511",
+        "1 DEAT\n2 DATE 1571",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1575",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_NICOLAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1550",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1552",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne Odette /Toignel d’Espence/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 1571",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Toignel d’Espence/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_TOIGNEL_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Toignel d’Espence/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMC @F2877@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LOUIS_PROISY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /de Proisy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1571",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F_LAA_B133_CLAUDE_PROISY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAUDE_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude I /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1483",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F_LAA_B133_CLAUDE_I_MOULIN@",
+        "1 FAMC @F_LAA_B133_JEAN_II_TUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_JACQUELINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacqueline /Du Moulin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F_LAA_B133_CLAUDE_I_MOULIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_JEAN_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean II /Toignel d’Espence/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1463",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F_LAA_B133_JEAN_II_TUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_COLETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Colette /Le Tur/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 FAMS @F_LAA_B133_JEAN_II_TUR@"
+      ]
+    },
+    {
+      "id": "I350156877795",
+      "kind": "INDI",
+      "before": "5d859f4c1c0cce12e9d588e95d26b7d4839961c2199b4ea23241d961a8bb1c87",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B133_DUBOIS_MEDLANDS@",
+        "1 DEAT\n2 DATE AFT 27 JAN 1501"
+      ]
+    },
+    {
+      "id": "I350156878253",
+      "kind": "INDI",
+      "before": "7c980762bc617b2d07cd153cbb2b3ec48579af1e67bdfecec6672b6d923aa8e0",
+      "drop": [
+        "1 NAME Antoine /du Bois/ seigneur de Maure et de Termes"
+      ],
+      "add": [
+        "1 NAME Antoine /du Bois/ seigneur de Manre et de Termes\n2 GIVN Antoine\n2 SURN du Bois",
+        "1 SOUR @S_LAA_B133_DUBOIS_MEDLANDS@",
+        "1 DEAT\n2 DATE BET 19 MAY 1479 AND 18 MAY 1482"
+      ]
+    },
+    {
+      "id": "I350156878487",
+      "kind": "INDI",
+      "before": "ec981cfd206cf44968faba1dad95ce9de7abf052ba324e44f0cce83accb7e24e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B133_DUBOIS_MEDLANDS@",
+        "1 DEAT\n2 DATE AFT 18 MAY 1482"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_HELENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène-Palma /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 FEB 1891\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 19 MAR 1966\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1019230@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 17 FEB 1891\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 22 MAR 1966\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_HELENE_CHARLES@",
+        "1 FAMS @F_LAA_B133_HELENE_OCTAVIEN@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_ANTOINETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Alice Antoinette /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAR 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 21 JUN 1984\n2 PLAC Mont Sainte-Anne, Lachine, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1019232@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 15 MAR 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Arsène Chrisologue /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JAN 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 23 FEB 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1018657@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 26 JAN 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 27 FEB 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_JOSEPH_AURORE@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_LUCIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucien /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 FEB 1896\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 18 AUG 1956\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1338280@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 14 FEB 1896\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_LUCIEN_LAURA@",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_WILFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Wilfrid Alexandre /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 SEP 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 26 JAN 1964",
+        "1 SOUR @S_LAA_B133_NOS_1019325@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 12 SEP 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 30 JAN 1964\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_CABANA_CENSUS_1901@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_HILAIRE_INF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilaire /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAR 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 DEC 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1019326@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_FLORESTINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Florestine /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 OCT 1901\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 DEC 1930\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1019327@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BURI\n2 DATE 15 DEC 1930\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_MARIE_ANGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Ange /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JUN 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 12 DEC 1981\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1019328@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 20 JUN 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 15 DEC 1981\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_ANGE_AVILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_HILAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilaire /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 MAY 1905\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 19 AUG 1975\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1148939@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 8 MAY 1905\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 22 AUG 1975\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_HILAIRE_DORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_THERESE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse Eglantine /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JAN 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 23 OCT 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1019331@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BURI\n2 DATE 27 OCT 1986\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JEANNETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeannette /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 SEP 1915\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 MAY 2004\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1019334@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 BAPM\n2 DATE 1 OCT 1915\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_JEANNETTE_RENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CHARLES_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Marcoux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 NOV 1891",
+        "1 DEAT\n2 DATE 4 OCT 1937",
+        "1 SOUR @S_LAA_B133_NOS_1055820@",
+        "1 FAMS @F_LAA_B133_HELENE_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_OCTAVIEN_MARCOUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Octavien-Ulderic /Marcoux/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 JUL 1886",
+        "1 DEAT\n2 DATE 16 APR 1971",
+        "1 SOUR @S_LAA_B133_NOS_1023555@",
+        "1 FAMS @F_LAA_B133_HELENE_OCTAVIEN@",
+        "1 FAMS @F_LAA_B133_OCTAVIEN_AURORE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_AURORE_DAUPHIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aurore /Dauphin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 AUG 1893\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 23 JAN 1947\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1018658@",
+        "1 FAMS @F_LAA_B133_JOSEPH_AURORE@",
+        "1 FAMS @F_LAA_B133_OCTAVIEN_AURORE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAURA_ASSELIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laura /Asselin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1900\n2 PLAC Rhode Island, USA",
+        "1 DEAT\n2 DATE 5 OCT 1987\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1338281@",
+        "1 FAMS @F_LAA_B133_LUCIEN_LAURA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_AVILA_TOUPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Odilon Avila /Toupin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAY 1899",
+        "1 DEAT\n2 DATE 8 OCT 1990",
+        "1 SOUR @S_LAA_B133_NOS_1041133@",
+        "1 FAMS @F_LAA_B133_ANGE_AVILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_DORA_PERIGORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dora /Perigord/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 FEB 1909",
+        "1 DEAT\n2 DATE 17 JUL 1975",
+        "1 SOUR @S_LAA_B133_NOS_1148940@",
+        "1 FAMS @F_LAA_B133_HILAIRE_DORA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_RENE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JUL 1911",
+        "1 DEAT\n2 DATE 30 JUN 1989\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1032324@",
+        "1 FAMS @F_LAA_B133_JEANNETTE_RENE@",
+        "1 FAMC @F_LAA_B133_FAFARD_AUGUSTINE_PIETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_JAN_BRAZIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Brazis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 MAY 1880\n2 PLAC Kolungiai, Lithuania",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1880_61@",
+        "1 BAPM\n2 DATE 5 JUN 1880\n2 PLAC Klovainiai, Lithuania",
+        "1 FAMC @F_LAA_B131_BRAZIS_KOZLOWSKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_CELANIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célanire /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 DEC 1847\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 27 NOV 1889\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142481@",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 BURI\n2 DATE 30 NOV 1889\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_CELANIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_CLAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 NOV 1849\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 28 OCT 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_175799@",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 FAMS @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CALIXTE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Caliste (Calixte) /Fafard-Delorme/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 JAN 1846\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 8 DEC 1931\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142480@",
+        "1 FAMS @F_LAA_B133_CELANIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_DENIS_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denis /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAY 1842\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 28 MAY 1937\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_175798@",
+        "1 FAMS @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FAFARD_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne (Anna) /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 SEP 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 DEC 1948\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1206749@",
+        "1 FAMC @F_LAA_B133_CELANIRE_FAFARD@",
+        "1 BURI\n2 DATE 13 DEC 1948\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FAFARD_NORBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph (Norbert) /Fafard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B133_NOS_1373479@",
+        "1 FAMC @F_LAA_B133_CELANIRE_FAFARD@",
+        "1 BAPM\n2 DATE 26 MAY 1878\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 23 JUN 1942\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_FAFARD_COULOMBE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FAFARD_MARIE_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAY 1883\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 15 JUL 1955\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142462@",
+        "1 FAMC @F_LAA_B133_CELANIRE_FAFARD@",
+        "1 BAPM\n2 DATE 15 MAY 1883\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 18 JUL 1955\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_FAFARD_CHENEVERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FAFARD_DESIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Désiré-Calixte /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JAN 1887\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 OCT 1958\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1148931@",
+        "1 FAMC @F_LAA_B133_CELANIRE_FAFARD@",
+        "1 BAPM\n2 DATE 13 JAN 1887\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 10 OCT 1958\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_FAFARD_AUGUSTINE_PIETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FAFARD_CUTHBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cuthbert-Onésime /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 NOV 1884\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 3 FEB 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1293699@",
+        "1 FAMC @F_LAA_B133_CELANIRE_FAFARD@",
+        "1 BAPM\n2 DATE 23 NOV 1884\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CAUMARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Napoléon-André /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 OCT 1869\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 3 SEP 1942\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1206749@",
+        "1 FAMS @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_COULOMBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dalvina (Delvina) /Coulombe/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUN 1878\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 5 JUL 1967\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1373479@",
+        "1 FAMS @F_LAA_B133_FAFARD_COULOMBE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CHENEVERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Chenevert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1881\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 JUN 1948\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142462@",
+        "1 FAMS @F_LAA_B133_FAFARD_CHENEVERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_AUGUSTINE_PIETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Augustine-Germina /Piette/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 FEB 1892\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 13 MAY 1955\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1148931@",
+        "1 FAMS @F_LAA_B133_FAFARD_AUGUSTINE_PIETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_ALEXIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Alexis /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 JAN 1869\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 JAN 1945",
+        "1 SOUR @S_LAA_B133_NOS_1077785@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 BURI\n2 DATE 17 JAN 1945\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B133_MATHILDA_GERVAIS@",
+        "1 FAMS @F_LAA_B133_CLARA_DUBORD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_VICTOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Victor /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JAN 1870\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 20 JUL 1946",
+        "1 SOUR @S_LAA_B133_NOS_175800@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 FAMS @F_LAA_B133_HERMINIE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_ADRIENNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adrienne /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAR 1878\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 FEB 1951\n2 PLAC Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1077709@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 BURI\n2 DATE 26 FEB 1951\n2 PLAC Berthier, Québec",
+        "1 FAMS @F_LAA_B133_FELIX_BOIVIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_JULIANA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juliana /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 AUG 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1077797@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 FAMS @F_LAA_B133_CUTHBERT_FISETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Geneviève Émilie /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 APR 1871\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 27 FEB 1919",
+        "1 SOUR @S_LAA_B133_NOS_1077791@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_MARIE_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne Célanire /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 JAN 1873\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 JAN 1900",
+        "1 SOUR @S_LAA_B133_NOS_1077789@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_EMILIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emilia /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JAN 1875\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 19 JAN 1966",
+        "1 SOUR @S_LAA_B133_NOS_1077790@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_INFANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed child /Fafard/",
+        "1 SEX U",
+        "1 BIRT\n2 DATE 11 MAR 1877\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 MAR 1877",
+        "1 SOUR @S_LAA_B133_NOS_1077707@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_CLARA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clara-Claire /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 JUL 1882\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 28 NOV 1889",
+        "1 SOUR @S_LAA_B133_NOS_1077794@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 BURI\n2 DATE 30 NOV 1889\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_DAVID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cuthbert-David /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAR 1884\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 NOV 1962",
+        "1 SOUR @S_LAA_B133_NOS_1077471@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_GUSTAVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustave Léon /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAR 1886\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 12 JUN 1970",
+        "1 SOUR @S_LAA_B133_NOS_1077703@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_OLIVINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Marguerite Olivine /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1888\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 24 NOV 1968",
+        "1 SOUR @S_LAA_B133_NOS_1077793@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_ODILON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphonse-Odilon /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JAN 1890\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 16 AUG 1962",
+        "1 SOUR @S_LAA_B133_NOS_1293698@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@",
+        "1 BURI\n2 DATE 20 AUG 1962\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLAIREF_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Philippe /Fafard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 JUN 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1077705@",
+        "1 FAMC @F_LAA_B133_CLAIRE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_MATHILDA_GERVAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilda /Gervais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 NOV 1874\n2 PLAC Berthier, Québec",
+        "1 DEAT\n2 DATE 17 FEB 1922",
+        "1 SOUR @S_LAA_B133_NOS_1077786@",
+        "1 FAMS @F_LAA_B133_MATHILDA_GERVAIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CLARA_DUBORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clara (Emma Clarence) /Dubord-Clermont/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 FEB 1877\n2 PLAC Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1077785@",
+        "1 FAMS @F_LAA_B133_CLARA_DUBORD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_HERMINIE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Herminie /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 APR 1874",
+        "1 DEAT\n2 DATE 11 MAY 1956",
+        "1 SOUR @S_LAA_B133_NOS_175800@",
+        "1 FAMS @F_LAA_B133_HERMINIE_FAFARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FELIX_BOIVIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Félix /Boivin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 DEC 1876\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 5 MAY 1955",
+        "1 SOUR @S_LAA_B133_NOS_1077709@",
+        "1 FAMS @F_LAA_B133_FELIX_BOIVIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CUTHBERT_FISETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cuthbert /Fisette/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 NOV 1879",
+        "1 SOUR @S_LAA_B133_NOS_1077797@",
+        "1 FAMS @F_LAA_B133_CUTHBERT_FISETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_SIMON_BRAZIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Brazis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 OCT 1883\n2 PLAC Kolungiai, Lithuania",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1883_101@",
+        "1 BAPM\n2 DATE 23 OCT 1883\n2 PLAC Klovainiai, Lithuania",
+        "1 FAMC @F_LAA_B131_BRAZIS_KOZLOWSKA@",
+        "1 FAMS @F_LAA_B133_SIMON_ANNA@",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ANNA_JAKUBAITIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Jakubaitis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@",
+        "1 FAMS @F_LAA_B133_SIMON_ANNA@",
+        "1 FAMC @F_LAA_B133_JAKUBAITIS_KVEDAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_STANISLAW_JAKUBAITIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisław /Jakubaitis/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@",
+        "1 FAMS @F_LAA_B133_JAKUBAITIS_KVEDAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ANNA_KVEDAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Kvedar/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@",
+        "1 FAMS @F_LAA_B133_JAKUBAITIS_KVEDAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_ALEXIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis-Hilaire-Alexandre /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 AUG 1852\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1150903@",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 SOUR @S_LAA_B133_CABANA_NOTARY@",
+        "1 SOUR @S_LAA_B133_CABANA_HOUSE@",
+        "1 FAMS @F_LAA_B133_ALEXIS_ANGELINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ANGELINA_DESAULNIERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelina /Desaulniers/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JAN 1849\n2 PLAC Saint-Paul, Joliette, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1150904@",
+        "1 FAMS @F_LAA_B133_ALEXIS_ANGELINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JOSEPH_ALEX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Alexandre /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 JAN 1891\n2 PLAC Joliette, Québec",
+        "1 DEAT\n2 DATE 12 FEB 1970\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B133_NOS_2127692@",
+        "1 FAMC @F_LAA_B133_ALEXIS_ANGELINA@",
+        "1 FAMS @F_LAA_B133_JOSEPH_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_MARIE_LAURETTE_OLIVIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Laurette /Olivier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 AUG 1897\n2 PLAC Berthier, Québec",
+        "1 DEAT\n2 DATE 16 JUN 1989\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B133_NOS_2127693@",
+        "1 FAMS @F_LAA_B133_JOSEPH_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_PAUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul-Émile-Lucien /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 FEB 1892\n2 PLAC Joliette, Québec",
+        "1 DEAT\n2 DATE 22 FEB 1894\n2 PLAC Joliette, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1253560@",
+        "1 FAMC @F_LAA_B133_ALEXIS_ANGELINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JEAN_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Jacques /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1921",
+        "1 DEAT\n2 DATE 14 APR 1921\n2 PLAC Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1615441@",
+        "1 BURI\n2 DATE 15 APR 1921\n2 PLAC Berthier, Québec",
+        "1 FAMC @F_LAA_B133_JOSEPH_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_DAVID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 MAY 1854\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1536046@",
+        "1 BAPM\n2 DATE 26 MAY 1854\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 FAMS @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ELISE_REMILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élise /Rémillard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1855\n2 PLAC Canada",
+        "1 DEAT\n2 DATE 20 SEP 1928\n2 PLAC Hartford, Connecticut, USA",
+        "1 SOUR @S_LAA_B133_NOS_1536047@",
+        "1 FAMS @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JAH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Alexis-Hilaire /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 JAN 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1267946@",
+        "1 BAPM\n2 DATE 3 JAN 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Baptiste /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1879\n2 PLAC USA",
+        "1 SOUR @S_LAA_B133_NOS_1269069@",
+        "1 FAMC @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_LAURENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurent /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1881\n2 PLAC USA",
+        "1 SOUR @S_LAA_B133_NOS_1269070@",
+        "1 FAMC @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_ELISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élise /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1883\n2 PLAC USA",
+        "1 SOUR @S_LAA_B133_NOS_1269071@",
+        "1 FAMC @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_CABANA_JOSEPH2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1887\n2 PLAC USA",
+        "1 SOUR @S_LAA_B133_NOS_1269072@",
+        "1 FAMC @F_LAA_B133_DAVID_ELISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_ALFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Alfred /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 DEC 1831",
+        "1 DEAT\n2 DATE 22 SEP 1897\n2 PLAC Chicopee, Massachusetts, USA",
+        "1 SOUR @S_LAA_B133_NOS_595916@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "1 FAMS @F_LAA_B133_ALFRED_ADELINE@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_A@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ADELINE_BOUCHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adeline /Boucher/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUL 1834",
+        "1 DEAT\n2 DATE 6 OCT 1899\n2 PLAC Holyoke, Massachusetts, USA",
+        "1 SOUR @S_LAA_B133_NOS_595915@",
+        "1 FAMS @F_LAA_B133_ALFRED_ADELINE@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_A@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_HENRY_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henry William /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1859\n2 PLAC Berthier, Québec",
+        "1 DEAT\n2 DATE ABT 1916",
+        "1 SOUR @S_LAA_B133_HENRY_ANCESTRY@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@",
+        "1 FAMS @F_LAA_B133_HENRY_SCHNEIDER@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_ANASTASIA_SCHNEIDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anastasia /Schneider/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B133_HENRY_SCHNEIDER@",
+        "1 FAMS @F_LAA_B133_HENRY_SCHNEIDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_LUCY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucy /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1856\n2 PLAC Canada",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_A@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_ALFRED2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfred /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1858\n2 PLAC Canada",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_A@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_CELIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Celia /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1864\n2 PLAC Canada",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_TREFFLEY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Treffley /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1866\n2 PLAC Canada",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_AMANDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amanda /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1871\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_IDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ida /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1875\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1877\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_LAV_US_OCTAVIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Octavia /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1857\n2 PLAC Canada",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_ALFRED_ADELINE@",
+        "1 FAMS @F_LAA_B133_OCTAVIA_FRED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FRED_VILLEMAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fred /Villemaire/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1858\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMS @F_LAA_B133_OCTAVIA_FRED@",
+        "1 SOUR @S_LAA_B133_VILLEMAIRE_SINKERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B133_FLORA_VILLEMAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Flora /Villemaire/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1879\n2 PLAC Vermont, USA",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 FAMC @F_LAA_B133_OCTAVIA_FRED@"
       ]
     },
     {
@@ -102489,7 +103938,9 @@
         "1 CHIL @I_LAA_JURGIS_SAMOLIS_1880@",
         "1 SOUR @S_LAA_KLOVAINIAI_BAPTISM_1880_47@",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1874_23@",
-        "1 MARR\n2 DATE 22 OCT 1874\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_B131_KLOVAINIAI_1874_23@"
+        "1 MARR\n2 DATE 22 OCT 1874\n2 PLAC Klovainiai, Lithuania\n2 SOUR @S_LAA_B131_KLOVAINIAI_1874_23@",
+        "1 CHIL @I_LAA_B133_IGNATIUS_SAMOLIS@",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1882_40@"
       ]
     },
     {
@@ -137487,7 +138938,9 @@
         "1 CHIL @I_LAA_B132_LAV_AZILDA@",
         "1 SOUR @S_LAA_B132_NOS_2132416@",
         "1 CHIL @I_LAA_B132_LAV_TREFLE@",
-        "1 SOUR @S_LAA_B132_NOS_2189502@"
+        "1 SOUR @S_LAA_B132_NOS_2189502@",
+        "1 CHIL @I_LAA_B133_LAV_ALFRED@",
+        "1 SOUR @S_LAA_B133_NOS_595916@"
       ]
     },
     {
@@ -137719,7 +139172,15 @@
         "1 CHIL @I_LAA_B132_CABANA_NOHEMIE@",
         "1 SOUR @S_LAA_B132_NOS_1112980@",
         "1 CHIL @I_LAA_B132_CABANA_CUTHBERT@",
-        "1 SOUR @S_LAA_B132_NOS_1112979@"
+        "1 SOUR @S_LAA_B132_NOS_1112979@",
+        "1 CHIL @I_LAA_B133_CABANA_CELANIRE@",
+        "1 SOUR @S_LAA_B133_NOS_1142481@",
+        "1 CHIL @I_LAA_B133_CABANA_CLAIRE@",
+        "1 SOUR @S_LAA_B133_NOS_175799@",
+        "1 CHIL @I_LAA_B133_CABANA_ALEXIS@",
+        "1 SOUR @S_LAA_B133_NOS_1150903@",
+        "1 CHIL @I_LAA_B133_CABANA_DAVID@",
+        "1 SOUR @S_LAA_B133_NOS_1536046@"
       ]
     },
     {
@@ -137836,7 +139297,11 @@
         "1 CHIL @I_LAA_B131_ELZBIETA_BRAZIS@",
         "1 MARR\n2 DATE 17 JUN 1875\n2 PLAC Klovainiai, Lithuania",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1875_14@",
-        "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_17@"
+        "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_17@",
+        "1 CHIL @I_LAA_B133_JAN_BRAZIS@",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1880_61@",
+        "1 CHIL @I_LAA_B133_SIMON_BRAZIS@",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1883_101@"
       ]
     },
     {
@@ -137916,7 +139381,29 @@
         "1 MARR\n2 DATE 11 FEB 1890\n2 PLAC Saint-Norbert, Québec, Canada",
         "1 SOUR @S_LAA_B132_NOS_1018851@",
         "1 CHIL @I_LAA_B97H_1148934_S@",
-        "1 SOUR @S_LAA_B132_NOS_1148933@"
+        "1 SOUR @S_LAA_B132_NOS_1148933@",
+        "1 CHIL @I_LAA_B133_CABANA_HELENE@",
+        "1 SOUR @S_LAA_B133_NOS_1019230@",
+        "1 CHIL @I_LAA_B133_CABANA_ANTOINETTE@",
+        "1 SOUR @S_LAA_B133_NOS_1019232@",
+        "1 CHIL @I_LAA_B133_CABANA_JOSEPH@",
+        "1 SOUR @S_LAA_B133_NOS_1018657@",
+        "1 CHIL @I_LAA_B133_CABANA_LUCIEN@",
+        "1 SOUR @S_LAA_B133_NOS_1338280@",
+        "1 CHIL @I_LAA_B133_CABANA_WILFRID@",
+        "1 SOUR @S_LAA_B133_NOS_1019325@",
+        "1 CHIL @I_LAA_B133_CABANA_HILAIRE_INF@",
+        "1 SOUR @S_LAA_B133_NOS_1019326@",
+        "1 CHIL @I_LAA_B133_CABANA_FLORESTINE@",
+        "1 SOUR @S_LAA_B133_NOS_1019327@",
+        "1 CHIL @I_LAA_B133_CABANA_MARIE_ANGE@",
+        "1 SOUR @S_LAA_B133_NOS_1019328@",
+        "1 CHIL @I_LAA_B133_CABANA_HILAIRE@",
+        "1 SOUR @S_LAA_B133_NOS_1148939@",
+        "1 CHIL @I_LAA_B133_CABANA_THERESE@",
+        "1 SOUR @S_LAA_B133_NOS_1019331@",
+        "1 CHIL @I_LAA_B133_CABANA_JEANNETTE@",
+        "1 SOUR @S_LAA_B133_NOS_1019334@"
       ]
     },
     {
@@ -137956,7 +139443,8 @@
       "add": [
         "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
         "1 MARR\n2 DATE BEF 5 SEP 1553",
-        "1 CHIL @I_LAA_B132_MADELEINE_ROUCY@"
+        "1 CHIL @I_LAA_B132_MADELEINE_ROUCY@",
+        "1 SOUR @S_LAA_B133_ROUCY_CONTRACT@"
       ]
     },
     {
@@ -137995,6 +139483,462 @@
         "1 WIFE @I_LAA_B132_LAV_AMANDA@",
         "1 MARR\n2 DATE 12 OCT 1896\n2 PLAC Saint-Pierre, Sorel, Québec, Canada",
         "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F2877",
+      "kind": "FAM",
+      "before": "9867bf474b141d4eeb77e6fb46450dd419365533e6a7ef7372e0295d016ac7bf",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CLAUDE_TOIGNEL_II@",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_CLAUDE_F@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_CLAUDE_M@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_FRANCOIS@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_NICOLAS@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_ANTOINE@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_JEANNE@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_JEAN@",
+        "1 CHIL @I_LAA_B133_TOIGNEL_CHARLES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CLAUDE_PROISY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_LOUIS_PROISY@",
+        "1 WIFE @I_LAA_B133_TOIGNEL_CLAUDE_F@",
+        "1 MARR\n2 DATE 1526",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CLAUDE_I_MOULIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CLAUDE_I@",
+        "1 WIFE @I_LAA_B133_JACQUELINE@",
+        "1 CHIL @I_LAA_B133_CLAUDE_TOIGNEL_II@",
+        "1 MARR\n2 DATE 1475",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_JEAN_II_TUR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_JEAN_II@",
+        "1 WIFE @I_LAA_B133_COLETTE@",
+        "1 CHIL @I_LAA_B133_CLAUDE_I@",
+        "1 MARR\n2 DATE 1416",
+        "1 SOUR @S_LAA_B133_ESPENCE_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F1189",
+      "kind": "FAM",
+      "before": "474b31c2e7626f20630f10a1a0545ccb220b98ea11cef92aadb0dbbc86a71ec7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B133_DUBOIS_MEDLANDS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_HELENE_CHARLES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CHARLES_MARCOUX@",
+        "1 WIFE @I_LAA_B133_CABANA_HELENE@",
+        "1 MARR\n2 DATE 6 FEB 1912\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1055820@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_HELENE_OCTAVIEN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_OCTAVIEN_MARCOUX@",
+        "1 WIFE @I_LAA_B133_CABANA_HELENE@",
+        "1 MARR\n2 DATE 18 NOV 1947\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1023555@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_JOSEPH_AURORE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_JOSEPH@",
+        "1 WIFE @I_LAA_B133_AURORE_DAUPHIN@",
+        "1 MARR\n2 DATE 16 JAN 1917\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1018658@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_OCTAVIEN_AURORE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_OCTAVIEN_MARCOUX@",
+        "1 WIFE @I_LAA_B133_AURORE_DAUPHIN@",
+        "1 MARR\n2 DATE 31 AUG 1921\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1023555@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_LUCIEN_LAURA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_LUCIEN@",
+        "1 WIFE @I_LAA_B133_LAURA_ASSELIN@",
+        "1 MARR\n2 DATE JAN 1918\n2 PLAC Sainte-Anne-de-Sabrevois, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1338281@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_ANGE_AVILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_AVILA_TOUPIN@",
+        "1 WIFE @I_LAA_B133_CABANA_MARIE_ANGE@",
+        "1 MARR\n2 DATE 7 FEB 1928\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1041133@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_HILAIRE_DORA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_HILAIRE@",
+        "1 WIFE @I_LAA_B133_DORA_PERIGORD@",
+        "1 MARR\n2 DATE 4 JAN 1933\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1148940@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_JEANNETTE_RENE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_RENE_FAFARD@",
+        "1 WIFE @I_LAA_B133_CABANA_JEANNETTE@",
+        "1 MARR\n2 DATE 13 MAY 1936\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1032324@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CELANIRE_FAFARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CALIXTE_FAFARD@",
+        "1 WIFE @I_LAA_B133_CABANA_CELANIRE@",
+        "1 MARR\n2 DATE 31 JAN 1871\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142480@",
+        "1 CHIL @I_LAA_B133_FAFARD_ANNA@",
+        "1 SOUR @S_LAA_B133_NOS_1206749@",
+        "1 CHIL @I_LAA_B133_FAFARD_NORBERT@",
+        "1 SOUR @S_LAA_B133_NOS_1373479@",
+        "1 CHIL @I_LAA_B133_FAFARD_MARIE_LOUISE@",
+        "1 SOUR @S_LAA_B133_NOS_1142462@",
+        "1 CHIL @I_LAA_B133_FAFARD_DESIRE@",
+        "1 SOUR @S_LAA_B133_NOS_1148931@",
+        "1 CHIL @I_LAA_B133_FAFARD_CUTHBERT@",
+        "1 SOUR @S_LAA_B133_NOS_1293699@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CLAIRE_FAFARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_DENIS_FAFARD@",
+        "1 WIFE @I_LAA_B133_CABANA_CLAIRE@",
+        "1 MARR\n2 DATE 24 FEB 1868\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_175798@",
+        "1 CHIL @I_LAA_B133_CLAIREF_ALEXIS@",
+        "1 SOUR @S_LAA_B133_NOS_1077785@",
+        "1 CHIL @I_LAA_B133_CLAIREF_VICTOR@",
+        "1 SOUR @S_LAA_B133_NOS_175800@",
+        "1 CHIL @I_LAA_B133_CLAIREF_ADRIENNE@",
+        "1 SOUR @S_LAA_B133_NOS_1077709@",
+        "1 CHIL @I_LAA_B133_CLAIREF_JULIANA@",
+        "1 SOUR @S_LAA_B133_NOS_1077797@",
+        "1 CHIL @I_LAA_B133_CLAIREF_MARIA@",
+        "1 SOUR @S_LAA_B133_NOS_1077791@",
+        "1 CHIL @I_LAA_B133_CLAIREF_MARIE_ANNE@",
+        "1 SOUR @S_LAA_B133_NOS_1077789@",
+        "1 CHIL @I_LAA_B133_CLAIREF_EMILIA@",
+        "1 SOUR @S_LAA_B133_NOS_1077790@",
+        "1 CHIL @I_LAA_B133_CLAIREF_INFANT@",
+        "1 SOUR @S_LAA_B133_NOS_1077707@",
+        "1 CHIL @I_LAA_B133_CLAIREF_CLARA@",
+        "1 SOUR @S_LAA_B133_NOS_1077794@",
+        "1 CHIL @I_LAA_B133_CLAIREF_DAVID@",
+        "1 SOUR @S_LAA_B133_NOS_1077471@",
+        "1 CHIL @I_LAA_B133_CLAIREF_GUSTAVE@",
+        "1 SOUR @S_LAA_B133_NOS_1077703@",
+        "1 CHIL @I_LAA_B133_CLAIREF_OLIVINE@",
+        "1 SOUR @S_LAA_B133_NOS_1077793@",
+        "1 CHIL @I_LAA_B133_CLAIREF_ODILON@",
+        "1 SOUR @S_LAA_B133_NOS_1293698@",
+        "1 CHIL @I_LAA_B133_CLAIREF_LOUIS@",
+        "1 SOUR @S_LAA_B133_NOS_1077705@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_FAFARD_CAUMARTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CAUMARTIN@",
+        "1 WIFE @I_LAA_B133_FAFARD_ANNA@",
+        "1 MARR\n2 DATE 26 JAN 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1206749@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_FAFARD_COULOMBE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_FAFARD_NORBERT@",
+        "1 WIFE @I_LAA_B133_COULOMBE@",
+        "1 MARR\n2 DATE 3 FEB 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1373479@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_FAFARD_CHENEVERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CHENEVERT@",
+        "1 WIFE @I_LAA_B133_FAFARD_MARIE_LOUISE@",
+        "1 MARR\n2 DATE 16 JAN 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1142462@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_FAFARD_AUGUSTINE_PIETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_FAFARD_DESIRE@",
+        "1 WIFE @I_LAA_B133_AUGUSTINE_PIETTE@",
+        "1 MARR\n2 DATE 28 JUN 1910\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1148931@",
+        "1 CHIL @I_LAA_B133_RENE_FAFARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_MATHILDA_GERVAIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CLAIREF_ALEXIS@",
+        "1 WIFE @I_LAA_B133_MATHILDA_GERVAIS@",
+        "1 MARR\n2 DATE 8 OCT 1895\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1077786@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CLARA_DUBORD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CLAIREF_ALEXIS@",
+        "1 WIFE @I_LAA_B133_CLARA_DUBORD@",
+        "1 MARR\n2 DATE 16 JUN 1930\n2 PLAC Immaculée-Conception, Montréal, Québec",
+        "1 SOUR @S_LAA_B133_NOS_1077785@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_HERMINIE_FAFARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CLAIREF_VICTOR@",
+        "1 WIFE @I_LAA_B133_HERMINIE_FAFARD@",
+        "1 MARR\n2 DATE 17 JAN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_175800@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_FELIX_BOIVIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_FELIX_BOIVIN@",
+        "1 WIFE @I_LAA_B133_CLAIREF_ADRIENNE@",
+        "1 MARR\n2 DATE 23 OCT 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1077709@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_CUTHBERT_FISETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CUTHBERT_FISETTE@",
+        "1 WIFE @I_LAA_B133_CLAIREF_JULIANA@",
+        "1 MARR\n2 DATE 16 JAN 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B133_NOS_1077797@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_SIMON_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_SIMON_BRAZIS@",
+        "1 WIFE @I_LAA_B133_ANNA_JAKUBAITIS@",
+        "1 MARR\n2 DATE 1 MAY 1911\n2 PLAC Klovainiai, Lithuania",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_JAKUBAITIS_KVEDAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_STANISLAW_JAKUBAITIS@",
+        "1 WIFE @I_LAA_B133_ANNA_KVEDAR@",
+        "1 CHIL @I_LAA_B133_ANNA_JAKUBAITIS@",
+        "1 SOUR @S_LAA_B133_KLOVAINIAI_1911_18@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_ALEXIS_ANGELINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_ALEXIS@",
+        "1 WIFE @I_LAA_B133_ANGELINA_DESAULNIERS@",
+        "1 MARR\n2 DATE 22 MAY 1888",
+        "1 SOUR @S_LAA_B133_NOS_1150904@",
+        "1 CHIL @I_LAA_B133_CABANA_JOSEPH_ALEX@",
+        "1 SOUR @S_LAA_B133_NOS_2127692@",
+        "1 CHIL @I_LAA_B133_CABANA_PAUL@",
+        "1 SOUR @S_LAA_B133_NOS_1253560@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_JOSEPH_OLIVIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_JOSEPH_ALEX@",
+        "1 WIFE @I_LAA_B133_MARIE_LAURETTE_OLIVIER@",
+        "1 MARR\n2 DATE 25 SEP 1917\n2 PLAC Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_2127693@",
+        "1 CHIL @I_LAA_B133_CABANA_JEAN_JACQUES@",
+        "1 SOUR @S_LAA_B133_NOS_1615441@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_DAVID_ELISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_CABANA_DAVID@",
+        "1 WIFE @I_LAA_B133_ELISE_REMILLARD@",
+        "1 MARR\n2 DATE 10 AUG 1875\n2 PLAC Lowell, Massachusetts, USA",
+        "1 SOUR @S_LAA_B133_NOS_1536047@",
+        "1 CHIL @I_LAA_B133_CABANA_JAH@",
+        "1 SOUR @S_LAA_B133_NOS_1267946@",
+        "1 CHIL @I_LAA_B133_CABANA_JB@",
+        "1 SOUR @S_LAA_B133_NOS_1269069@",
+        "1 CHIL @I_LAA_B133_CABANA_LAURENT@",
+        "1 SOUR @S_LAA_B133_NOS_1269070@",
+        "1 CHIL @I_LAA_B133_CABANA_ELISE@",
+        "1 SOUR @S_LAA_B133_NOS_1269071@",
+        "1 CHIL @I_LAA_B133_CABANA_JOSEPH2@",
+        "1 SOUR @S_LAA_B133_NOS_1269072@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_ALFRED_ADELINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_LAV_ALFRED@",
+        "1 WIFE @I_LAA_B133_ADELINE_BOUCHER@",
+        "1 MARR\n2 DATE 27 FEB 1854\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B133_NOS_595915@",
+        "1 CHIL @I_LAA_B133_HENRY_LAV@",
+        "1 SOUR @S_LAA_B133_HENRY_ANCESTRY@",
+        "1 CHIL @I_LAA_B133_LAV_US_LUCY@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_A@",
+        "1 CHIL @I_LAA_B133_LAV_US_ALFRED2@",
+        "1 CHIL @I_LAA_B133_LAV_US_CELIA@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@",
+        "1 CHIL @I_LAA_B133_LAV_US_TREFFLEY@",
+        "1 CHIL @I_LAA_B133_LAV_US_AMANDA@",
+        "1 CHIL @I_LAA_B133_LAV_US_IDA@",
+        "1 CHIL @I_LAA_B133_LAV_US_ANNA@",
+        "1 CHIL @I_LAA_B133_LAV_US_OCTAVIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_HENRY_SCHNEIDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_HENRY_LAV@",
+        "1 WIFE @I_LAA_B133_ANASTASIA_SCHNEIDER@",
+        "1 MARR\n2 DATE 8 JUL 1884\n2 PLAC Saint-Joseph, Burlington, Vermont, USA",
+        "1 SOUR @S_LAA_B133_HENRY_SCHNEIDER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B133_OCTAVIA_FRED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B133_FRED_VILLEMAIRE@",
+        "1 WIFE @I_LAA_B133_LAV_US_OCTAVIA@",
+        "1 CHIL @I_LAA_B133_FLORA_VILLEMAIRE@",
+        "1 SOUR @S_LAA_B133_ALFRED_CENSUS_1880_B@"
       ]
     },
     {
@@ -176157,6 +178101,16 @@
       ]
     },
     {
+      "id": "S_LAA_B133_DUBOIS_MEDLANDS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Foundation for Medieval Genealogy, MedLands Champagne, ch4.A refs648–655: Guillaume knighted 30 May 1484, restored Roucy name by judgment 11 Jan 1485, documented alive 27 Jan 1501. Antoine alive 19 May 1479, widow Jeanne issued proxy to Guillaume 18 May 1482; Josse minor June 1385 and alive 1403. Marriage of Josse and Étiennette cited by Moret, only conjectured by Anselme.",
+        "1 WWW https://fmg.ac/Projects/MedLands/champorret.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B130_SALAZAR_ARCHIVES",
       "kind": "SOUR",
       "before": null,
@@ -176617,6 +178571,16 @@
       ]
     },
     {
+      "id": "S_LAA_B133_CABANA_CENSUS_1901",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1901 Canada census LAC T-6514, Québec district142 Berthier ED E Saint-Cuthbert div1 page10, 23–24 April, lines37–45, dwelling92 families102–103: Hilaire Cabana, farmer, wife Émilie Lavallée, son Anselme farmer, wife Ludivina Denis, children Hélène, Antoinette, Joseph, Lucien, Wilfrid. Census gives variant spellings/dates (Hilaire 22 Sep 1823, Émilie 16 Mar 1827, Ludivina 16 Jul 1872, Joseph 24 Jan 1894, Lucien 14 Feb 1896); parish repertory dates retained. Original schedule inspected.",
+        "1 WWW https://data2.collectionscanada.ca/1901/z/z003/jpg/z000128040.jpg"
+      ]
+    },
+    {
       "id": "S_LAA_B130_LAVALLEE_OLIVE1832",
       "kind": "SOUR",
       "before": null,
@@ -176967,6 +178931,16 @@
       ]
     },
     {
+      "id": "S_LAA_B133_ROUCY_CONTRACT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie protestante en Picardie transcription, citing Père Anselme 1733 volume VII p870: identifies Nicolas de Roucy and Louise de Toignel marriage contract 3 March 1544, conflicting with 1524 marriage reported by Poncet/Lallement; 1553 succession establishes marriage. Original contract not inspected.",
+        "1 WWW https://www.roelly.org/~pro_picards/prop/pag476.php"
+      ]
+    },
+    {
       "id": "S_LAA_B132_CHARLES_ROUCY",
       "kind": "SOUR",
       "before": null,
@@ -176974,6 +178948,706 @@
       "add": [
         "1 TITL Les Ayvelles municipal newsletter October 2016 p9, heraldic fireplace plate: Charles de Roucy (seigneur de Châtel, Termes, Apremont-sur-Aire), son of Nicolas and Louise, married Philippes de Hautoy. Historically held chamberlain and infantry colonel posts; no combat evidence asserted.",
         "1 WWW https://lesayvelles.fr/wp-content/uploads/2021/09/LTUA47-2016-10.pdf#page=9"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_LUSSIER_NAPOLEON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique Drummond, Lussier Eusebe family: son Napoléon-Louis born 1874, died 15 Jan 1944 Sorel, burial 18 Jan Saint-Pierre; spouse Amanda Lavallée.",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_LUSSIER-Eus.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_KLOVAINIAI_1882_40",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Klovainiai baptism LVIA 1412/1/11 frame0122 act40: Ignatius Samolis born 15 April 1882, baptized 18 April; son of Jan and Julia née Kozłowska, married, Žvirgždžiūnai. Original visually inspected; calendar not normalized.",
+        "1 WWW https://gimin.es/en/kadras/1412_1_11/0122"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_ESPENCE_SUCCESSION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Olivier Poncet, Claude d’Espence, le notaire et la mort, pp 287–289, 318–319. BnF fr.27551 PO1067 dossier24672 fol3–5v succession names parents Claude II Toignel d’Espence (knight, governor Sainte-Menehould by 1514; died 27 Aug 1533) and Yolande Jouvenel des Ursins (died 27 Dec 1552). Siblings documented by family chart and 1553 estate; Yolande parentage uncertain. No proof of conjectural Coutu paternal bridge.",
+        "1 WWW https://www.academia.edu/122364829/Un_autre_catholicisme_au_temps_des_R%C3%A9formes_Claude_d_Espence_et_la_th%C3%A9ologie_humaniste_%C3%A0_Paris_au_XVIe_si%C3%A8cle_%C3%89tudes_originales_publications_d_in%C3%A9dits_catalogues_de_ses_%C3%A9ditions_anciennes"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019230",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1019230 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_HELENE&pid=1019230"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019232",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Sister of Sainte-Anne; mortuary card; nosOrigines 1019232 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_ANTOINETTE&pid=1019232"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1018657",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1018657 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_JOSEPH&pid=1018657"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1338280",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1338280 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_LUCIEN&pid=1338280"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019325",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Roman Catholic priest; burial index corroborated, conflicting death place omitted; nosOrigines 1019325 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_WILFRID&pid=1019325"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019326",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1019326 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_HILAIRE_INF&pid=1019326"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019327",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Sister of Sainte-Anne; nosOrigines 1019327 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_FLORESTINE&pid=1019327"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019328",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1019328 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_MARIE_ANGE&pid=1019328"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1148939",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1148939 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_HILAIRE&pid=1148939"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019331",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1019331 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_THERESE&pid=1019331"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1019334",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anselme Cabana and Ludivina Denis. Parish repertoire or mortuary/obituary record.; nosOrigines 1019334 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_JEANNETTE&pid=1019334"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1055820",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Charles /Marcoux/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1055820 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Marcoux_CHARLES_MARCOUX&pid=1055820"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1023555",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Octavien-Ulderic /Marcoux/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1023555 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Marcoux_OCTAVIEN_MARCOUX&pid=1023555"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1018658",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Aurore /Dauphin/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1018658 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Dauphin_AURORE_DAUPHIN&pid=1018658"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1338281",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Laura /Asselin/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1338281 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Asselin_LAURA_ASSELIN&pid=1338281"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1041133",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Joseph Odilon Avila /Toupin/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1041133 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Toupin_AVILA_TOUPIN&pid=1041133"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1148940",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for Dora /Perigord/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1148940 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Perigord_DORA_PERIGORD&pid=1148940"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1032324",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage and vital dates for René /Fafard/; cited spouse of child of Anselme Cabana and Ludivina Denis; nosOrigines 1032324 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_RENE_FAFARD&pid=1032324"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_KLOVAINIAI_1880_61",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Klovainiai baptism LVIA 1412/1/11 frame0085 act61: Jan Brazis born 29 May 1880, baptized 5 June; son of Kazimierz and Anna née Kozłowska, lawful spouses, village Koliniai/Kolungiai. Original visually inspected; calendar not normalized.",
+        "1 WWW https://gimin.es/en/kadras/1412_1_11/0085"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1142481",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hilaire Alexis Charon-Cabana and Émilie Lavallée daughter; St-Cuthbert parish repertoire; nosOrigines 1142481 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_CELANIRE&pid=1142481"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_175799",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hilaire Alexis Charon-Cabana and Émilie Lavallée daughter; St-Cuthbert parish repertoire; nosOrigines 175799 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_CLAIRE&pid=175799"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1142480",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre Caliste Fafard-Delorme, farmer, St-Cuthbert parish repertoire: born 21 January 1846 died 8 Dec 1931 buried 11 Dec; married Célanire 31 Jan 1871; nosOrigines 1142480 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_Calixte&pid=1142480"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_175798",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Denis Fafard, A. Rémillard St-Cuthbert parish synthesis, born 25 May 1842 died 28 May 1937, married Claire 24 Feb 1868; nosOrigines 175798 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_Denis&pid=175798"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1206749",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Célanire Cabana and Calixte Fafard; Saint-Cuthbert parish repertory.; nosOrigines 1206749 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_ANNA&pid=1206749"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1373479",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Célanire Cabana and Calixte Fafard; Saint-Cuthbert parish repertory.; nosOrigines 1373479 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_NORBERT&pid=1373479"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1142462",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Célanire Cabana and Calixte Fafard; Saint-Cuthbert parish repertory.; nosOrigines 1142462 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_MARIE_LOUISE&pid=1142462"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1148931",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Célanire Cabana and Calixte Fafard; Saint-Cuthbert parish repertory.; nosOrigines 1148931 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_DESIRE&pid=1148931"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1293699",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Célanire Cabana and Calixte Fafard; Saint-Cuthbert parish repertory.; nosOrigines 1293699 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_CUTHBERT&pid=1293699"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077785",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. farmer; nosOrigines 1077785 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_ALEXIS&pid=1077785"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_175800",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 175800 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_VICTOR&pid=175800"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077709",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077709 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_ADRIENNE&pid=1077709"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077797",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077797 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_JULIANA&pid=1077797"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077791",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Sister Marie-Claire-d’Assise; nosOrigines 1077791 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_MARIA&pid=1077791"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077789",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Sister Marie-Flavien; nosOrigines 1077789 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_MARIE_ANNE&pid=1077789"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077790",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Sister Marie-Humbeline; nosOrigines 1077790 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_EMILIA&pid=1077790"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077707",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077707 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_INFANT&pid=1077707"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077794",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077794 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_CLARA&pid=1077794"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077471",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Catholic priest ordained 29 June 1908; Rome 1909–12 doctorate theology/philosophy; nosOrigines 1077471 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_DAVID&pid=1077471"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077703",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077703 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_GUSTAVE&pid=1077703"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077793",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Sister Marie-Cuthbert; nosOrigines 1077793 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_OLIVINE&pid=1077793"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1293698",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. Catholic priest ordained 8 July 1917 (duplicate conflicting Victor parentage impossible); nosOrigines 1293698 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_ODILON&pid=1293698"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077705",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Claire Cabana and Denis Fafard; Saint-Cuthbert parish repertory. ; nosOrigines 1077705 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Fafard_LOUIS&pid=1077705"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1077786",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mathilda Gervais; parish repertory, marriage Joseph-Alexis Fafard.; nosOrigines 1077786 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Gervais_Mathilda&pid=1077786"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_KLOVAINIAI_1883_101",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Klovainiai baptism LVIA 1412/1/11 frame0156 act101: Simon (Симеонъ) Brazis born 11 October 1883, baptized 23 October, Kolungiai, parents Kazimierz and Anna née Kozłowska. Marginal marriage annotation 11 May 1911; spouse spelling to be verified from marriage act. Two contemporary obituary references name Simonas as brother of Salomia and Karolina; their parentage is not yet established by their own records.",
+        "1 WWW https://gimin.es/en/kadras/1412_1_11/0156"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_KLOVAINIAI_1911_18",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Klovainiai marriage LVIA 1412/1/19 frame0014 act18, 1 May 1911 as recorded (not 11 May): Simon Brazis bachelor 27 Koliniai, son Kazimierz and Anna née Kozłowska; Anna Jakubaitis maiden 20, village Ožel… uncertain, daughter Stanisław and Anna née Kvedar (Кведаровъ; provisional transliteration). Witnesses Dominik and Józef Jakubaitis, relationship unspecified. Original inspected.",
+        "1 WWW https://gimin.es/en/kadras/1412_1_19/0014"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1150903",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alexis-Hilaire-Alexandre Cabana, son of Hilaire Alexis and Émilie Lavallée, born 3 Aug 1852; marriage Angelina Desaulniers 22 May 1888. Notary, Joliette 1879–1916, BAnQ CN605-S90.; nosOrigines 1150903 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Alexis-Hilaire-Alexandre&pid=1150903"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_CABANA_NOTARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Institut Drouin microfilm inventory Notaires A-G p42 lists Hilaire-Alexandre Cabana, Joliette practice 1879–1916, BAnQ fonds CN605-S90. Municipal heritage record independently names his home.",
+        "1 WWW https://institutdrouin.com/microfilms/MF-Notaires-A-G.pdf#page=42"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_CABANA_HOUSE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ville de Joliette municipal heritage inventory, Maison Hilaire-Alexandre-Cabana, 67 rue Saint-Charles-Borromée Sud.",
+        "1 WWW https://www.joliette.ca/carte-interactive/culture-et-patrimoine/patrimoine-bati/maison-hilaire-alexandre-cabana"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1150904",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Angelina Desaulniers born/baptized 16 Jan 1849 St-Paul Joliette, married 22 May 1888 Alexis-Hilaire-Alexandre Cabana, parish index.; nosOrigines 1150904 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Desaulniers_Angelina&pid=1150904"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_2127692",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph-Alexandre Cabana son of Alexis and Angelina, born 16 Jan 1891 bap17 Joliette St-Charles, died 12 Feb 1970 Montréal SGCF rg m6984; married 25 Sep 1917 Berthier; nosOrigines 2127692 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Joseph-Alexandre&pid=2127692"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_2127693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Laurette Olivier: born and baptized 7 Aug 1897 Berthier, died 16 Jun 1989 Montréal SGCF rg m6984, married 25 Sep 1917 Berthier; nosOrigines 2127693 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Olivier_Marie-Laurette&pid=2127693"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1253560",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul-Emile-Lucien Cabana son of Alexis and Angelina, born/baptized 8 Feb 1892 died 22 Feb 1894 Joliette St-Charles; nosOrigines 1253560 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Paul-Emile-Lucien&pid=1253560"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1615441",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-Jacques Cabana died 14 Apr 1921, buried 15 Apr Berthier age 3 months, son of Joseph-Alexandre and Marie-Laurette; nosOrigines 1615441 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Jean-Jacques&pid=1615441"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1536046",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL David Cabana (Cavanaugh), son of Hilaire and Émilie, b25May1854 bap26 St-Cuthbert parish repertory; married Élise Rémillard 10 Aug 1875 Lowell Massachusetts citation. Their family enumerated back in Québec 1891; crossing dates not established.; nosOrigines 1536046 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_David&pid=1536046"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1536047",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Élise Rémillard, Canada birth about 1855 (1891 St-Cuthbert census), died 20 Sept 1928 Hartford Connecticut; married David Cabana 10 Aug 1875 Lowell Massachusetts.; nosOrigines 1536047 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Remillard_Elise&pid=1536047"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1267946",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph-Alexis-Hilaire Cabana son of David/Élise born/baptized 3 Jan 1876 St-Cuthbert parish, godparents Hilaire and Émilie Cabana; nosOrigines 1267946 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Joseph-Alexis-Hilaire&pid=1267946"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1269069",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL David Cabana and Élise Rémillard child, 1891 St-Cuthbert census gave U.S. birth, age-derived approximate year; exact crossing not established.; nosOrigines 1269069 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_JB&pid=1269069"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1269070",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL David Cabana and Élise Rémillard child, 1891 St-Cuthbert census gave U.S. birth, age-derived approximate year; exact crossing not established.; nosOrigines 1269070 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_LAURENT&pid=1269070"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1269071",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL David Cabana and Élise Rémillard child, 1891 St-Cuthbert census gave U.S. birth, age-derived approximate year; exact crossing not established.; nosOrigines 1269071 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_ELISE&pid=1269071"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_1269072",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL David Cabana and Élise Rémillard child, 1891 St-Cuthbert census gave U.S. birth, age-derived approximate year; exact crossing not established.; nosOrigines 1269072 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_JOSEPH2&pid=1269072"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_595916",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alfred Lavallée, Emmanuel and Josephte Desrochers son, b17 Dec 1831, d22 Sep 1897 Chicopee Massachusetts railroad accident, marriage 27 Feb 1854 Berthier M6; source cites Massachusetts vital records and parish repertoires; original not inspected.; nosOrigines 595916 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Alfred&pid=595916"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_ALFRED_CENSUS_1880_A",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1880 U.S. census, Vermont Chittenden Winooski village, NARA T9 roll1343 ED73 page28 lines47–50, dwelling172 family263, 14 June: Alfred Lavalli 49 Canada lumberyard worker, wife Adeline 45 Canada keeping house; daughters/sons Lucy 24 Canada dressmaker, Alfred 22 Canada wool mill; continues page29. Original inspected.",
+        "1 WWW https://archive.org/details/10thcensus1343unit/page/n327/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_ALFRED_CENSUS_1880_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1880 U.S. census, Vermont Chittenden Winooski village, NARA T9 roll1343 ED73 page29 lines1–9, continuation dwelling172 family263: Henry 20 Canada lumberyard worker, Celia 16 Canada wool mill, Treffley 14 Canada school, Amanda 9 Vermont, Ida 5 Vermont, Anna 3 Vermont; Fred Vilmaire son-in-law 22 Vermont wool mill, Octavia daughter 23 Canada, granddaughter Flora 1 Vermont. Approximate family migration 1866–1871; exact crossing not established. Original inspected.",
+        "1 WWW https://archive.org/details/10thcensus1343unit/page/n328/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_NOS_595915",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Adeline Boucher, born and baptized 27 July 1834, died 6 Oct 1899 Holyoke Massachusetts; marriage Alfred Lavallée 27 Feb 1854 M6; cited state vital records/parish.; nosOrigines 595915 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Boucher_Adeline&pid=595915"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_HENRY_ANCESTRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL AncientFaces family collaborator identifies Henry William Lavallee born 1859 (6 April reported by independent family compilation) and parents Louis Alfred and Adeline, died 1916 vs 1917 in Geneanet compilation. Precise date withheld.",
+        "1 WWW https://www.ancientfaces.com/person/henry-william-lavallee-birth-1859-death-1916/146663811"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_HENRY_SCHNEIDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vermont French-Canadian Genealogical Society parish marriage index query Lavallee/Schneider, entries55753 and58859 St Joseph Burlington, 31469 Colchester. Compiled cited church date 8 July 1884, not original.",
+        "1 WWW https://www.vtgenlib.org/store/records/MAR-ID495.php?type=twosurname&surname=Lavallee&givenname=Schneider&Search=Search"
+      ]
+    },
+    {
+      "id": "S_LAA_B133_VILLEMAIRE_SINKERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Grande Evening Observer, 15 June 1939 p2, contemporary syndicated newspaper story: Alfred F. Villemaire of Winooski, Vermont, operated fishing sinker manufacturing business for about 35 years in a shed behind his house. Original newspaper OCR; Winooski Fred in 1880 census is a promising match, not uniquely confirmed by the article alone.",
+        "1 WWW https://oregonnews.uoregon.edu/lccn/2006260039/1939-06-15/ed-1/seq-2/ocr/"
       ]
     },
     {

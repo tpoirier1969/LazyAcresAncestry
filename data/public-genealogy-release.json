@@ -87277,7 +87277,9 @@
         "1 BIRT\n2 DATE 24 DEC 1911\n2 PLAC Saint-Cuthbert, Berthier, Québec, Canada\n2 SOUR @S_LAA_B97H_1148934@",
         "1 DEAT\n2 DATE 15 FEB 1998\n2 PLAC Sorel, Québec, Canada\n2 SOUR @S_LAA_B97H_1148934@",
         "1 FAMS @F_LAA_B97H_1148934@",
-        "1 SOUR @S_LAA_B97H_1148934@"
+        "1 SOUR @S_LAA_B97H_1148934@",
+        "1 FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "1 SOUR @S_LAA_B132_NOS_1148933@"
       ]
     },
     {
@@ -97819,7 +97821,8 @@
       "before": "0fb928ec2cb6ad5825110eab33aa12c9e6e927bc567072f9fbaf0077c3fa7acd",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@"
+        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@"
       ]
     },
     {
@@ -99172,15 +99175,6 @@
       ]
     },
     {
-      "id": "I350156977375",
-      "kind": "INDI",
-      "before": "78ae79e8dfaaf378c4a2d5f86ec60ff1d4ffd4e1b50f16c166973c0c04553c32",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
-      ]
-    },
-    {
       "id": "I350134402839",
       "kind": "INDI",
       "before": "5449041c7c70f813282f54f4f0ce4a25c994f6a60ff77e863c527a53020ad020",
@@ -99266,7 +99260,9 @@
         "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
         "1 FAMC @F_LAA_B130_LAV_JB_COUTU@",
         "1 FAMS @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
-        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@"
+        "1 FAMS @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@",
+        "1 DEAT\n2 DATE 1862\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_EMMANUEL_BURIAL@"
       ]
     },
     {
@@ -99924,7 +99920,8 @@
         "1 BAPM\n2 DATE 21 FEB 1879\n2 PLAC Klovainiai, Lithuania",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_19@",
         "1 FAMC @F_LAA_B131_IGNATIUS_HELENA@",
-        "1 FAMS @F_LAA_B131_MARTHA_SZUNTO@"
+        "1 FAMS @F_LAA_B131_MARTHA_SZUNTO@",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@"
       ]
     },
     {
@@ -99936,7 +99933,10 @@
         "1 NAME Tomasz /Szunto/",
         "1 SEX M",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_19@",
-        "1 FAMS @F_LAA_B131_MARTHA_SZUNTO@"
+        "1 FAMS @F_LAA_B131_MARTHA_SZUNTO@",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@",
+        "1 BIRT\n2 DATE ABT 1877",
+        "1 FAMC @F_LAA_B132_JAN_SZUNTO@"
       ]
     },
     {
@@ -99978,6 +99978,569 @@
         "1 BAPM\n2 DATE 19 FEB 1879\n2 PLAC Klovainiai, Lithuania",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_17@",
         "1 FAMC @F_LAA_B131_BRAZIS_KOZLOWSKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_JAN_SZUNTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan /Szunto/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@",
+        "1 FAMS @F_LAA_B132_JAN_SZUNTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CATHERINE_SZUNTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Šimkūnas/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@",
+        "1 FAMS @F_LAA_B132_JAN_SZUNTO@"
+      ]
+    },
+    {
+      "id": "I350149113646",
+      "kind": "INDI",
+      "before": "ae0706bb1542180920ccf69307f638272fc67677dca97c6f860e233be6b6ff7c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 991",
+        "1 BURI\n2 PLAC Saint-Rémi de Reims, France",
+        "1 NAME Giselbert /de Roucy and Reims/ Count of",
+        "1 FAMS @F2938@",
+        "1 SOUR @S_LAA_B132_GISELBERT_ROUCY@",
+        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@",
+        "1 NAME Giselbert /de Roucy and Reims/ Count of\n2 GIVN Giselbert\n2 SURN de Roucy and Reims"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_GENEVIEVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 JAN 1833\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1536711@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise-Eugénie /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUN 1835\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 22 MAY 1838\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1536712@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_PHILOMENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomène /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 AUG 1838\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 3 SEP 1839\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1536713@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_FLAVIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emmanuel-Flavien /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1839\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 15 JUN 1840\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1536714@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_OCTAVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Octave /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 AUG 1847\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 DEAT\n2 DATE 12 OCT 1847\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1536715@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_AZILDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Geneviève-Azilda /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAR 1842\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2132416@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "1 FAMS @F_LAA_B132_AZILDA_DUBORD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_TREFLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Trèfle-Emmanuel /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 DEC 1843\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2189502@",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "1 FAMS @F_LAA_B132_TREFLE_CHAP@",
+        "1 FAMS @F_LAA_B132_TREFLE_BOURDELAIS@",
+        "1 SOUR @S_LAA_B132_TREFLE_DRUMMOND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_ALPHEE_DUBORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alphée /Dubord-Lafontaine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAY 1834\n2 PLAC Champlain, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2132415@",
+        "1 FAMS @F_LAA_B132_AZILDA_DUBORD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_AMANDA_CHAP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Amanda /Chapdelaine/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1848",
+        "1 SOUR @S_LAA_B132_NOS_2189503@",
+        "1 FAMS @F_LAA_B132_TREFLE_CHAP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_JOSEPHINE_BOURDELAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joséphine /Bourdelais/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_TREFLE_DRUMMOND@",
+        "1 FAMS @F_LAA_B132_TREFLE_BOURDELAIS@",
+        "1 NAME Marie-Louise-Joséphine /Bourdelais/",
+        "1 BIRT\n2 DATE 12 JAN 1848\n2 PLAC Saint-Aimé, Massueville, Québec",
+        "1 BAPM\n2 DATE 13 JAN 1848\n2 PLAC Saint-Aimé, Massueville, Québec",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_CELINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célina /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1860",
+        "1 DEAT\n2 DATE 3 JAN 1920\n2 PLAC Sorel, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2097999@",
+        "1 BURI\n2 DATE 5 JAN 1920\n2 PLAC Notre-Dame-du-Perpétuel-Secours, Sorel, Québec",
+        "1 FAMC @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@",
+        "1 FAMS @F_LAA_B132_CELINA_COURCHESNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_ALCIDE_COURCHESNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine Alcide /Courchesne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 NOV 1858\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 DEAT\n2 DATE 13 OCT 1929\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 SOUR @S_LAA_B132_NOS_2097998@",
+        "1 BAPM\n2 DATE 15 NOV 1858\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 BURI\n2 DATE 15 OCT 1929\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 FAMS @F_LAA_B132_CELINA_COURCHESNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_OSCAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Oscar /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JUL 1865",
+        "1 DEAT\n2 DATE 3 JAN 1921",
+        "1 SOUR @S_LAA_B132_NOS_1112982@",
+        "1 BURI\n2 DATE 7 JAN 1921\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 SOUR @S_LAA_B132_CABANA_CLERGY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_ANSELME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anselme /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 APR 1867",
+        "1 DEAT\n2 DATE 31 JAN 1941",
+        "1 SOUR @S_LAA_B132_NOS_1018850@",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 BURI\n2 DATE 3 FEB 1941\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B132_ANSELME_DENIS@",
+        "1 SOUR @S_LAA_B132_CABANA_FARM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LUDIVINA_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ludivina /Denis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JUL 1872\n2 PLAC Saint-Norbert, Québec, Canada",
+        "1 DEAT\n2 DATE 5 JAN 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1018851@",
+        "1 FAMS @F_LAA_B132_ANSELME_DENIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_OLIVINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Olivine Georgia /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAR 1862\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 JUN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1150899@",
+        "1 BAPM\n2 DATE 20 MAR 1862\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 BURI\n2 DATE 19 JUN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B132_OLIVINE_BRISSETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_EMERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Émérite /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 MAY 1856\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 1 FEB 1857\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1112977@",
+        "1 BAPM\n2 DATE 31 MAY 1856\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_MERRIT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Merrit /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 DEC 1857\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1112981@",
+        "1 BAPM\n2 DATE 13 DEC 1857\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_AMELINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amélina /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAY 1860\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1112978@",
+        "1 BAPM\n2 DATE 6 MAY 1860\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_NOHEMIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nohémie /Cabana/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 FEB 1864\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 1 JAN 1866\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1112980@",
+        "1 BAPM\n2 DATE 22 FEB 1864\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_CABANA_CUTHBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cuthbert /Cabana/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 OCT 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 APR 1875\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1112979@",
+        "1 BAPM\n2 DATE 20 OCT 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_BRISSETTE_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Japhet Onésime /Brissette-Courchesne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 NOV 1860\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 NOV 1942\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1150900@",
+        "1 BAPM\n2 DATE 18 NOV 1860\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 17 NOV 1942\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B132_OLIVINE_BRISSETTE@"
+      ]
+    },
+    {
+      "id": "I350156877624",
+      "kind": "INDI",
+      "before": "4720499f4fade8f4637dc55bfda926916893806038594b60fa3b95b996c87606",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 NAME Nicolas /de Roucy/ seigneur de Manre et de Termes"
+      ]
+    },
+    {
+      "id": "I350156877673",
+      "kind": "INDI",
+      "before": "d896fc1d7c485a921ab7fe69bfd22bc02fc8f39893f6b83eb5edc95b1369e52d",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 DEAT\n2 DATE AFT 24 NOV 1567",
+        "1 NAME Louise /d’Espence/",
+        "1 FAMS @F_LAA_B132_LOUISE_MARINS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_MADELEINE_ROUCY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /de Roucy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 FAMC @F1190@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_ANTOINE_MARINS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /des Marins/ seigneur de Montgenoust",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 FAMS @F_LAA_B132_LOUISE_MARINS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_SUZANNE_MARINS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Suzanne /des Marins/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_JEAN_MARINS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /des Marins/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LOUIS_MARINS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /des Marins/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ]
+    },
+    {
+      "id": "I352549398525",
+      "kind": "INDI",
+      "before": "88dc743dbe8eb3f8a34024ea3cc646c90fe3ab8135e63b8f7d8f128eb6d854c5",
+      "drop": [
+        "1 NAME Chalres De /Roucy/"
+      ],
+      "add": [
+        "1 NAME Charles /de Roucy/\n2 GIVN Charles\n2 SURN de Roucy",
+        "1 SOUR @S_LAA_B132_CHARLES_ROUCY@",
+        "1 FAMS @F_LAA_B132_CHARLES_HAUTOY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_PHILIPPES_HAUTOY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippes /de Hautoy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_CHARLES_ROUCY@",
+        "1 FAMS @F_LAA_B132_CHARLES_HAUTOY@"
+      ]
+    },
+    {
+      "id": "I350022505629",
+      "kind": "INDI",
+      "before": "6f0f180b21f9bc542630d5ceb3986b78cc0b7881c2f04470412bbcc1b85b5568",
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Joseph /Cottu de la Valtrie/",
+        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "1 NAME Marie-Joseph /Cottu de la Valtrie/\n2 GIVN Marie-Joseph\n2 SURN Cottu de la Valtrie"
+      ]
+    },
+    {
+      "id": "I350022505631",
+      "kind": "INDI",
+      "before": "966a8a00841cca4c876ea8429fc2dfffc8e129c5a70bc7e785e7c35f4c7cec3b",
+      "drop": [],
+      "add": [
+        "1 NAME Etienne /Cottu de la Valtrie/",
+        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "1 NAME Etienne /Cottu de la Valtrie/\n2 GIVN Etienne\n2 SURN Cottu de la Valtrie"
+      ]
+    },
+    {
+      "id": "I350022505640",
+      "kind": "INDI",
+      "before": "c175e9eff25a21b12ae3e3fe816c09cd680cbd16d7d0223a4d2c2e2f20707305",
+      "drop": [],
+      "add": [
+        "1 NAME François /Cottu de la Valtrie/",
+        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "1 NAME François /Cottu de la Valtrie/\n2 GIVN François\n2 SURN Cottu de la Valtrie"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_SOPHRONIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise-Exedile-Sophronie /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 FEB 1876\n2 PLAC Saint-Michel-d’Yamaska, Québec, Canada",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "1 BAPM\n2 DATE 5 FEB 1876\n2 PLAC Saint-Michel-d’Yamaska, Québec, Canada",
+        "1 FAMC @F_LAA_B132_TREFLE_BOURDELAIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_LAURA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Anne-Laura /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 SEP 1877\n2 PLAC Saint-Michel-d’Yamaska, Québec, Canada",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "1 BAPM\n2 DATE 24 SEP 1877\n2 PLAC Saint-Michel-d’Yamaska, Québec, Canada",
+        "1 FAMC @F_LAA_B132_TREFLE_BOURDELAIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_AMANDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amanda /Lavallée/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "1 FAMC @F_LAA_B132_TREFLE_CHAP@",
+        "1 FAMS @F_LAA_B132_AMANDA_LUSSIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_NAPOLEON_LUSSIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Napoléon-Louis /Lussier/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "1 FAMS @F_LAA_B132_AMANDA_LUSSIER@"
       ]
     },
     {
@@ -136827,9 +137390,13 @@
       "id": "F2938",
       "kind": "FAM",
       "before": "4e5bc28cd46e1e116636cf880cb78d6a13b5e03a0c182679a0d2eeaa4556d61e",
-      "drop": [],
+      "drop": [
+        "1 HUSB @I350156977375@"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+        "1 HUSB @I350149113646@",
+        "1 SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@",
+        "1 SOUR @S_LAA_B132_GISELBERT_ROUCY@"
       ]
     },
     {
@@ -136906,7 +137473,21 @@
         "1 HUSB @I_LAA_B130_LAV_EMMANUEL@",
         "1 WIFE @I_LAA_B130_LAV_JOSEPHTE_DESROCHERS@",
         "1 MARR\n2 DATE 25 JAN 1831\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@"
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
+        "1 CHIL @I_LAA_B132_LAV_GENEVIEVE@",
+        "1 SOUR @S_LAA_B132_NOS_1536711@",
+        "1 CHIL @I_LAA_B132_LAV_LOUISE@",
+        "1 SOUR @S_LAA_B132_NOS_1536712@",
+        "1 CHIL @I_LAA_B132_LAV_PHILOMENE@",
+        "1 SOUR @S_LAA_B132_NOS_1536713@",
+        "1 CHIL @I_LAA_B132_LAV_FLAVIEN@",
+        "1 SOUR @S_LAA_B132_NOS_1536714@",
+        "1 CHIL @I_LAA_B132_LAV_OCTAVE@",
+        "1 SOUR @S_LAA_B132_NOS_1536715@",
+        "1 CHIL @I_LAA_B132_LAV_AZILDA@",
+        "1 SOUR @S_LAA_B132_NOS_2132416@",
+        "1 CHIL @I_LAA_B132_LAV_TREFLE@",
+        "1 SOUR @S_LAA_B132_NOS_2189502@"
       ]
     },
     {
@@ -136918,7 +137499,9 @@
         "1 HUSB @I_LAA_B130_LAV_EMMANUEL@",
         "1 WIFE @I_LAA_B130_LAV_SERAPHINE_CHAMPAGNE@",
         "1 MARR\n2 DATE 12 FEB 1855\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@"
+        "1 SOUR @S_LAA_B130_LAVALLEE_EMMANUEL@",
+        "1 CHIL @I_LAA_B132_LAV_CELINA@",
+        "1 SOUR @S_LAA_B132_NOS_2097999@"
       ]
     },
     {
@@ -137120,7 +137703,23 @@
         "1 HUSB @I_LAA_B131_LAV_HILAIRE_CHARON@",
         "1 WIFE @I_LAA_B130_LAV_EMILIE1828@",
         "1 MARR\n2 DATE 15 FEB 1847\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B131_LAV_HILAIRE_CHARON@"
+        "1 SOUR @S_LAA_B131_LAV_HILAIRE_CHARON@",
+        "1 CHIL @I_LAA_B132_CABANA_OSCAR@",
+        "1 SOUR @S_LAA_B132_NOS_1112982@",
+        "1 CHIL @I_LAA_B132_CABANA_ANSELME@",
+        "1 SOUR @S_LAA_B132_NOS_1018850@",
+        "1 CHIL @I_LAA_B132_CABANA_OLIVINE@",
+        "1 SOUR @S_LAA_B132_NOS_1150899@",
+        "1 CHIL @I_LAA_B132_CABANA_EMERITE@",
+        "1 SOUR @S_LAA_B132_NOS_1112977@",
+        "1 CHIL @I_LAA_B132_CABANA_MERRIT@",
+        "1 SOUR @S_LAA_B132_NOS_1112981@",
+        "1 CHIL @I_LAA_B132_CABANA_AMELINA@",
+        "1 SOUR @S_LAA_B132_NOS_1112978@",
+        "1 CHIL @I_LAA_B132_CABANA_NOHEMIE@",
+        "1 SOUR @S_LAA_B132_NOS_1112980@",
+        "1 CHIL @I_LAA_B132_CABANA_CUTHBERT@",
+        "1 SOUR @S_LAA_B132_NOS_1112979@"
       ]
     },
     {
@@ -137222,7 +137821,8 @@
         "1 HUSB @I_LAA_B131_TOMASZ_SZUNTO@",
         "1 WIFE @I_LAA_B131_MARTHA_ZEWNIA@",
         "1 MARR\n2 DATE 20 FEB 1911\n2 PLAC Klovainiai, Lithuania",
-        "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_19@"
+        "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_19@",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@"
       ]
     },
     {
@@ -137237,6 +137837,164 @@
         "1 MARR\n2 DATE 17 JUN 1875\n2 PLAC Klovainiai, Lithuania",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1875_14@",
         "1 SOUR @S_LAA_B131_KLOVAINIAI_1879_17@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_JAN_SZUNTO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_JAN_SZUNTO@",
+        "1 WIFE @I_LAA_B132_CATHERINE_SZUNTO@",
+        "1 CHIL @I_LAA_B131_TOMASZ_SZUNTO@",
+        "1 SOUR @S_LAA_B132_KLOVAINIAI_1911_15@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_AZILDA_DUBORD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_ALPHEE_DUBORD@",
+        "1 WIFE @I_LAA_B132_LAV_AZILDA@",
+        "1 MARR\n2 DATE 29 APR 1867\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2132415@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_TREFLE_CHAP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_LAV_TREFLE@",
+        "1 WIFE @I_LAA_B132_AMANDA_CHAP@",
+        "1 MARR\n2 DATE MAY 1868\n2 PLAC Sorel, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_2189503@",
+        "1 SOUR @S_LAA_B132_TREFLE_DRUMMOND@",
+        "1 CHIL @I_LAA_B132_LAV_AMANDA@",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_TREFLE_BOURDELAIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_LAV_TREFLE@",
+        "1 WIFE @I_LAA_B132_JOSEPHINE_BOURDELAIS@",
+        "1 MARR\n2 DATE 16 FEB 1874\n2 PLAC Saint-Pierre, Sorel, Québec, Canada",
+        "1 SOUR @S_LAA_B132_TREFLE_DRUMMOND@",
+        "1 CHIL @I_LAA_B132_LAV_SOPHRONIE@",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "1 CHIL @I_LAA_B132_LAV_LAURA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_CELINA_COURCHESNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_ALCIDE_COURCHESNE@",
+        "1 WIFE @I_LAA_B132_LAV_CELINA@",
+        "1 MARR\n2 DATE 26 JUL 1887\n2 PLAC Saint-Pierre, Sorel, Québec",
+        "1 SOUR @S_LAA_B132_NOS_2097998@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_ANSELME_DENIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_CABANA_ANSELME@",
+        "1 WIFE @I_LAA_B132_LUDIVINA_DENIS@",
+        "1 MARR\n2 DATE 11 FEB 1890\n2 PLAC Saint-Norbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1018851@",
+        "1 CHIL @I_LAA_B97H_1148934_S@",
+        "1 SOUR @S_LAA_B132_NOS_1148933@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_OLIVINE_BRISSETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_BRISSETTE_JOSEPH@",
+        "1 WIFE @I_LAA_B132_CABANA_OLIVINE@",
+        "1 MARR\n2 DATE 27 JAN 1880\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B132_NOS_1150900@"
+      ]
+    },
+    {
+      "id": "F1289",
+      "kind": "FAM",
+      "before": "49a8edf46bb0a9c9ff61fc4def93ff1445b57c3133cbfa8743a202b32c473817",
+      "drop": [
+        "1 CHIL @I352549398529@",
+        "1 CHIL @I352549398530@",
+        "1 CHIL @I352549398532@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "1 MARR\n2 DATE 25 JAN 1583\n2 PLAC Soissons, Aisne, France"
+      ]
+    },
+    {
+      "id": "F1190",
+      "kind": "FAM",
+      "before": "821696e6b8568f6db5f72c9299024a09ee0a0d823895aa242f18a812e6ead788",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "1 MARR\n2 DATE BEF 5 SEP 1553",
+        "1 CHIL @I_LAA_B132_MADELEINE_ROUCY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_LOUISE_MARINS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_ANTOINE_MARINS@",
+        "1 WIFE @I350156877673@",
+        "1 CHIL @I_LAA_B132_SUZANNE_MARINS@",
+        "1 CHIL @I_LAA_B132_JEAN_MARINS@",
+        "1 CHIL @I_LAA_B132_LOUIS_MARINS@",
+        "1 MARR\n2 DATE BEF 24 NOV 1567",
+        "1 SOUR @S_LAA_B132_ROUCY_ESPENCE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_CHARLES_HAUTOY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352549398525@",
+        "1 WIFE @I_LAA_B132_PHILIPPES_HAUTOY@",
+        "1 SOUR @S_LAA_B132_CHARLES_ROUCY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_AMANDA_LUSSIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B132_NAPOLEON_LUSSIER@",
+        "1 WIFE @I_LAA_B132_LAV_AMANDA@",
+        "1 MARR\n2 DATE 12 OCT 1896\n2 PLAC Saint-Pierre, Sorel, Québec, Canada",
+        "1 SOUR @S_LAA_B132_TREFLE_CHILDREN@"
       ]
     },
     {
@@ -171321,6 +172079,16 @@
       ]
     },
     {
+      "id": "S_LAA_B132_NOS_1148933",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Louis-Marie Cabana, son of Anselme Cabana and Ludivina Denis; same birth 24 Dec 1911, death 15 Feb 1998, marriage to Ernestine Piette 13 May 1936.; NosOrigines 1148933 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Louis-Marie&pid=1148933"
+      ]
+    },
+    {
       "id": "S_LAA_B97H_1415734",
       "kind": "SOUR",
       "before": null,
@@ -175169,6 +175937,16 @@
       ]
     },
     {
+      "id": "S_LAA_B132_ROUCY_ESPENCE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Olivier Poncet, Claude d’Espence, le notaire et la mort, pp 288–289, 294–295, 305, 319. Lallement 1907 p103 gives marriage 1524 (another compiled genealogy gives contract 22 May 1544); BnF fr.27551 PO1067 dossier24672 fol3–5v, 5 Sept 1553 estate confirms Nicolas de Roucy, seigneur de Manre and Termes, and Louise d’Espence married. 24 Nov 1567 rent transaction identifies Louise and second husband Antoine des Marins. Claude’s 1571 will explicitly names daughter Madeleine of deceased Nicolas and Louise; second union children Suzanne, Jean and Louis des Marins. Jeanne’s parentage remains an unconfirmed inherited tradition. Original archival excerpts published in scholarly chapter. ",
+        "1 WWW https://www.academia.edu/122364829/Un_autre_catholicisme_au_temps_des_R%C3%A9formes_Claude_d_Espence_et_la_th%C3%A9ologie_humaniste_%C3%A0_Paris_au_XVIe_si%C3%A8cle_%C3%89tudes_originales_publications_d_in%C3%A9dits_catalogues_de_ses_%C3%A9ditions_anciennes"
+      ]
+    },
+    {
       "id": "S_LAA_DEEP_SALAZAR_DGO",
       "kind": "SOUR",
       "before": null,
@@ -175589,6 +176367,16 @@
       ]
     },
     {
+      "id": "S_LAA_B132_EMMANUEL_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux Berthierville burial index, Joseph-Emmanuel Lavallée 1862; corroborating household compilation names Séraphine Champagne. Exact day not verified.",
+        "1 WWW https://www.mesaieux.com/genealogy/joseph_lavallee"
+      ]
+    },
+    {
       "id": "S_LAA_B130_LAVALLEE_LOUIS_GONZAGUE",
       "kind": "SOUR",
       "before": null,
@@ -175899,6 +176687,16 @@
       ]
     },
     {
+      "id": "S_LAA_B132_KLOVAINIAI_1911_15",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Klovainiai marriage LVIA 1412/1/19 frame0013 act15, 20 February 1911 as recorded: Tomasz Szunto (Томаша Шунты), bachelor 34 from Riga, son of Jan and Catherine née Šimkūnas (provisional transliteration); Martha, 30, from Žvirgždžiūnai, daughter of Ignatius and Helena née Samolis, surname Жаунисовъ (probably Žiaunys; spelling unconfirmed). Witness Zygmunt Samolis, identity not established. Original visually inspected; bride age differs from exact 1879 baptism.",
+        "1 WWW https://gimin.es/en/kadras/1412_1_19/0013"
+      ]
+    },
+    {
       "id": "S_LAA_B131_KLOVAINIAI_1879_17",
       "kind": "SOUR",
       "before": null,
@@ -175906,6 +176704,276 @@
       "add": [
         "1 TITL Original Klovainiai baptism LVIA1412/1/11 frame0060 act17 fol59: Elżbieta born 17 Feb 1879, baptized 19 Feb, daughter Kazimierz and Anna née Kozłowska Brazis, village Kolungiai; godfather Józef Brazis. Original visually inspected, dates as written.",
         "1 WWW https://gimin.es/en/kadras/1412_1_11/0060"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_GISELBERT_ROUCY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL The Henry Project, Renaud/Ragenold of Roucy, Children and Commentary: acts of Council of Reims 991 (MGH SS 3:661) identify Bruno’s only brother count Giselbert; Saint-Rémi epitaph (Moranvillé 1922 p34), death 19 April not long after 991, associated with Saint-Rémi burial. Renaud/Alberada marriage supported indirectly, debated. Ebles I parentage remains disputed; not established by the council record.",
+        "1 WWW https://fasg.org/projects/henryproject/data/ragen000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1536711",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; reported death dates conflict and are withheld; NosOrigines 1536711 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Geneviève&pid=1536711"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1536712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 1536712 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Louise-Eugénie&pid=1536712"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1536713",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 1536713 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Philomène&pid=1536713"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1536714",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 1536714 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Emmanuel-Flavien&pid=1536714"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1536715",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 1536715 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Octave&pid=1536715"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2132416",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 2132416 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Marie-Geneviève-Azilda&pid=2132416"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2189502",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Emmanuel Lavallée and Josephte Desrochers at Berthier; NosOrigines 2189502 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Joseph-Trèfle-Emmanuel&pid=2189502"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_TREFLE_DRUMMOND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique de Drummond, C. Jutras, Lavallée Emmanuel lines 66–74: Joseph-Trèfle-Emmanuel son of Emmanuel and Josephte Desrochers; first marriage May 1868 Sorel (23 May vs 25 May in NosOrigines); second marriage Josephine Bourdelais 16 February 1874 Saint-Pierre Sorel.",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_LAVALLEE-Emm.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2132415",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alphée Dubord-Lafontaine born Champlain, marriage 29 April 1867 Berthierville to Marie-Geneviève-Azilda Lavallée; NosOrigines 2132415 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Dubord-Lafontaine_Alphee&pid=2132415"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2189503",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Amanda Chapdelaine wife of Joseph-Trèfle-Emmanuel Lavallée; marriage in May 1868, Sorel; 23 and 25 May conflict; NosOrigines 2189503 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Chapdelaine_Marie-Amanda&pid=2189503"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_TREFLE_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique de Drummond, C. Jutras, Lavallée Trèfle: Marie-Louise-Joséphine Bourdelais born 12 Jan 1848 baptised 13 Jan St-Aimé Massueville, marriage 16 Feb 1874 Saint-Pierre Sorel; daughters Marie-Louise-Exedile-Sophronie 4 Feb 1876 bap 5 Feb and Marie-Anne-Laura 24 Sep 1877 b/bap, Saint-Michel-d’Yamaska; Amanda from first union married Napoléon-Louis Lussier 12 Oct 1896 Saint-Pierre. Parish reference, original scans not inspected.",
+        "1 WWW https://sgdrummond.quebec/cjutras/CJ_LAVALLEE-Tre.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2097999",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Célina Lavallée child of Emmanuel and Séraphine Champagne, died 3 Jan 1920, buried 5 Jan Notre-Dame-du-Perpétuel-Secours Sorel S-2, married 26 July 1887 Saint-Pierre Sorel M-36; NosOrigines 2097999 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Lavallee_Celina&pid=2097999"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_2097998",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Antoine Alcide Courchesne, tinsmith/plumber, birth and baptism Saint-Pierre Sorel B-338, died/buried S-113, marriage M-36; NosOrigines 2097998 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Courchesne_Antoine-Alcide&pid=2097998"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112982",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph-Oscar Cabana son of Hilaire Alexis Charon-Cabana and Émilie Lavallée; priest, birth and death, burial Saint-Cuthbert; NosOrigines 1112982 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Joseph-Oscar&pid=1112982"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_CABANA_CLERGY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL J.-B.-A. Allaire, Dictionnaire biographique du clergé canadien-français vol. 2 p97: Joseph-A. Cabana, birth 2 July 1865, ordained priest 17 March 1889; vicar Saint-Lin 1889–90, seminary Joliette 1890–92, Saint-Vincent-de-Paul 1892–93, Laprairie 1893–94, Saint-Joseph Montréal 1894–98, Saint-Charles Montréal 1898–1903, pastor Sainte-Marguerite-du-Lac-Masson 1903–04.",
+        "1 WWW https://bibnum2.banq.qc.ca/bna/numtxt/196581-2.pdf#page=105"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1018850",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anselme Cabana son of Hilaire Alexis and Émilie, farmer, birth 7 Apr 1867, death 31 Jan 1941, burial 3 Feb Saint-Cuthbert; married 11 February 1890 Saint-Norbert; NosOrigines 1018850 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_Anselme&pid=1018850"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_CABANA_FARM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Municipalité de Saint-Cuthbert bulletin Juin 2012 p22 citing parish history: Anselme Cabana, agricultural silver medal 1908 and gold medal 1918.",
+        "1 WWW https://st-cuthbert.qc.ca/wp-content/uploads/2021/05/juin-2012-compressed.pdf#page=22"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1018851",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ludivina Denis, birth and baptism St-Norbert, death 5 Jan 1959, burial 8 Jan St-Cuthbert, marriage 11 Feb 1890; NosOrigines 1018851 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Denis_Ludivina&pid=1018851"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1150899",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1150899 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_OLIVINE&pid=1150899"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112977",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1112977 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_EMERITE&pid=1112977"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112981",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1112981 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_MERRIT&pid=1112981"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112978",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1112978 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_AMELINA&pid=1112978"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112980",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1112980 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_NOHEMIE&pid=1112980"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1112979",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Hilaire Alexis Charon-Cabana and Émilie Lavallée; Saint-Cuthbert parish repertoire; NosOrigines 1112979 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Cabana_CUTHBERT&pid=1112979"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_NOS_1150900",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Joseph Japhet Onésime Brissette-Courchesne, Saint-Cuthbert parish repertoire, spouse Marie-Olivine Georgia Cabana m27 Jan 1880; NosOrigines 1150900 parish/vital compilation; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/Genealogie_Canada_Children.aspx?genealogie=Brissette-Courchesne_Joseph&pid=1150900"
+      ]
+    },
+    {
+      "id": "S_LAA_B132_CHARLES_ROUCY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Ayvelles municipal newsletter October 2016 p9, heraldic fireplace plate: Charles de Roucy (seigneur de Châtel, Termes, Apremont-sur-Aire), son of Nicolas and Louise, married Philippes de Hautoy. Historically held chamberlain and infantry colonel posts; no combat evidence asserted.",
+        "1 WWW https://lesayvelles.fr/wp-content/uploads/2021/09/LTUA47-2016-10.pdf#page=9"
       ]
     },
     {
@@ -179448,6 +180516,38 @@
       "retire": true
     },
     {
+      "id": "I350156977375",
+      "kind": "INDI",
+      "before": "78ae79e8dfaaf378c4a2d5f86ec60ff1d4ffd4e1b50f16c166973c0c04553c32",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352549398529",
+      "kind": "INDI",
+      "before": "f8f61f33a1dd76149d2571dc5ac9af007a5e060312671ad2d309df88c219792e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352549398530",
+      "kind": "INDI",
+      "before": "17765eed99682bd6fc05b77ec4c7e15764877b47035fcdd77e82c1807b18819a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352549398532",
+      "kind": "INDI",
+      "before": "8e79132884af45856a4011a16b75cb79e12bb317a89a4ad8ef555070fdffc17a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -179916,6 +181016,22 @@
     [
       "I40539090804",
       "I40538615918"
+    ],
+    [
+      "I350156977375",
+      "I350149113646"
+    ],
+    [
+      "I352549398529",
+      "I350022505629"
+    ],
+    [
+      "I352549398530",
+      "I350022505631"
+    ],
+    [
+      "I352549398532",
+      "I350022505640"
     ]
   ],
   "aliasHistoricalYears": [

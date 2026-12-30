@@ -30384,7 +30384,12 @@
       "id": "I_LAA_B97H_1148934"
     },
     {
-      "id": "I_LAA_B97H_1148934_S"
+      "id": "I_LAA_B97H_1148934_S",
+      "take": [
+        "FAMC @F_LAA_B132_ANSELME_DENIS@",
+        "SOUR @S_LAA_B132_NOS_1148933@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_B97H_1415734"
@@ -34079,7 +34084,8 @@
     {
       "id": "I350156877220",
       "take": [
-        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "SOUR @S_LAA_B132_ROUCY_ESPENCE@"
       ],
       "drop": []
     },
@@ -34954,15 +34960,6 @@
       ]
     },
     {
-      "id": "I350156977375",
-      "take": [
-        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
-      ],
-      "drop": [
-        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
-      ]
-    },
-    {
       "id": "I350134402839",
       "take": [
         "BIRT",
@@ -34999,7 +34996,10 @@
     },
     {
       "id": "I_LAA_B130_LAV_EMMANUEL",
-      "take": [],
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B132_EMMANUEL_BURIAL@"
+      ],
       "drop": []
     },
     {
@@ -35315,12 +35315,18 @@
     },
     {
       "id": "I_LAA_B131_MARTHA_ZEWNIA",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B132_KLOVAINIAI_1911_15@"
+      ],
       "drop": []
     },
     {
       "id": "I_LAA_B131_TOMASZ_SZUNTO",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B132_KLOVAINIAI_1911_15@",
+        "BIRT",
+        "FAMC @F_LAA_B132_JAN_SZUNTO@"
+      ],
       "drop": []
     },
     {
@@ -35336,6 +35342,354 @@
     {
       "id": "I_LAA_B131_ELZBIETA_BRAZIS",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_JAN_SZUNTO",
+      "take": [
+        "FAMS @F_LAA_B132_JAN_SZUNTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CATHERINE_SZUNTO",
+      "take": [
+        "FAMS @F_LAA_B132_JAN_SZUNTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350149113646",
+      "take": [
+        "DEAT",
+        "BURI",
+        "NAME Giselbert /de Roucy and Reims/ Count of",
+        "FAMS @F2938@",
+        "_LAA_ALIAS @I350156977375@",
+        "NOTE Another theory gives Ebles I’s father as Ebles de Poitiers; descent through F2938 is disputed.",
+        "SOUR @S_LAA_B132_GISELBERT_ROUCY@",
+        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_LAV_GENEVIEVE",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_LOUISE",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_PHILOMENE",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_FLAVIEN",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_OCTAVE",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_AZILDA",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "FAMS @F_LAA_B132_AZILDA_DUBORD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_TREFLE",
+      "take": [
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_DESROCHERS@",
+        "FAMS @F_LAA_B132_TREFLE_CHAP@",
+        "FAMS @F_LAA_B132_TREFLE_BOURDELAIS@",
+        "SOUR @S_LAA_B132_TREFLE_DRUMMOND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_ALPHEE_DUBORD",
+      "take": [
+        "FAMS @F_LAA_B132_AZILDA_DUBORD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_AMANDA_CHAP",
+      "take": [
+        "FAMS @F_LAA_B132_TREFLE_CHAP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_JOSEPHINE_BOURDELAIS",
+      "take": [
+        "FAMS @F_LAA_B132_TREFLE_BOURDELAIS@",
+        "NAME Marie-Louise-Joséphine /Bourdelais/",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B132_TREFLE_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_CELINA",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE@",
+        "FAMS @F_LAA_B132_CELINA_COURCHESNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_ALCIDE_COURCHESNE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B132_CELINA_COURCHESNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_OSCAR",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "SOUR @S_LAA_B132_CABANA_CLERGY@",
+        "OCCU Roman Catholic priest"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_ANSELME",
+      "take": [
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "BURI",
+        "FAMS @F_LAA_B132_ANSELME_DENIS@",
+        "SOUR @S_LAA_B132_CABANA_FARM@",
+        "OCCU Farmer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LUDIVINA_DENIS",
+      "take": [
+        "FAMS @F_LAA_B132_ANSELME_DENIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_OLIVINE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@",
+        "BURI",
+        "FAMS @F_LAA_B132_OLIVINE_BRISSETTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_EMERITE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_MERRIT",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_AMELINA",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_NOHEMIE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_CABANA_CUTHBERT",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B131_LAV_HILAIRE_CHARON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_BRISSETTE_JOSEPH",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B132_OLIVINE_BRISSETTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156877624",
+      "take": [
+        "SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "NAME Nicolas /de Roucy/ seigneur de Manre et de Termes"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156877673",
+      "take": [
+        "SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "DEAT",
+        "NAME Louise /d’Espence/",
+        "FAMS @F_LAA_B132_LOUISE_MARINS@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_MADELEINE_ROUCY",
+      "take": [
+        "FAMC @F1190@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_ANTOINE_MARINS",
+      "take": [
+        "FAMS @F_LAA_B132_LOUISE_MARINS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_SUZANNE_MARINS",
+      "take": [
+        "FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_JEAN_MARINS",
+      "take": [
+        "FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LOUIS_MARINS",
+      "take": [
+        "FAMC @F_LAA_B132_LOUISE_MARINS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352549398525",
+      "take": [
+        "NAME Charles /de Roucy/",
+        "SOUR @S_LAA_B132_CHARLES_ROUCY@",
+        "FAMS @F_LAA_B132_CHARLES_HAUTOY@"
+      ],
+      "drop": [
+        "NAME Chalres De /Roucy/"
+      ]
+    },
+    {
+      "id": "I_LAA_B132_PHILIPPES_HAUTOY",
+      "take": [
+        "FAMS @F_LAA_B132_CHARLES_HAUTOY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350022505629",
+      "take": [
+        "NAME Marie-Joseph /Cottu de la Valtrie/",
+        "_LAA_ALIAS @I352549398529@",
+        "NOTE Duplicate inherited sixteenth-century Cottu profile was copied from Canadian immigrant household; retain original accession and alias.",
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350022505631",
+      "take": [
+        "NAME Etienne /Cottu de la Valtrie/",
+        "_LAA_ALIAS @I352549398530@",
+        "NOTE Duplicate inherited sixteenth-century Cottu profile was copied from Canadian immigrant household; retain original accession and alias.",
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350022505640",
+      "take": [
+        "NAME François /Cottu de la Valtrie/",
+        "_LAA_ALIAS @I352549398532@",
+        "NOTE Duplicate inherited sixteenth-century Cottu profile was copied from Canadian immigrant household; retain original accession and alias.",
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_SOPHRONIE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B132_TREFLE_BOURDELAIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_LAURA",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B132_TREFLE_BOURDELAIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_LAV_AMANDA",
+      "take": [
+        "FAMC @F_LAA_B132_TREFLE_CHAP@",
+        "FAMS @F_LAA_B132_AMANDA_LUSSIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B132_NAPOLEON_LUSSIER",
+      "take": [
+        "FAMS @F_LAA_B132_AMANDA_LUSSIER@"
+      ],
       "drop": []
     }
   ],
@@ -47738,10 +48092,13 @@
     {
       "id": "F2938",
       "take": [
-        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@",
+        "HUSB @I350149113646@",
+        "SOUR @S_LAA_B132_GISELBERT_ROUCY@"
       ],
       "drop": [
-        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@"
+        "SOUR @S_LAA_B130_ROUCY_GISELBERT_DISPUTED@",
+        "HUSB @I350156977375@"
       ]
     },
     {
@@ -47777,12 +48134,30 @@
     },
     {
       "id": "F_LAA_B130_LAV_EMMANUEL_DESROCHERS",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B132_LAV_GENEVIEVE@",
+        "SOUR @S_LAA_B132_NOS_1536711@",
+        "CHIL @I_LAA_B132_LAV_LOUISE@",
+        "SOUR @S_LAA_B132_NOS_1536712@",
+        "CHIL @I_LAA_B132_LAV_PHILOMENE@",
+        "SOUR @S_LAA_B132_NOS_1536713@",
+        "CHIL @I_LAA_B132_LAV_FLAVIEN@",
+        "SOUR @S_LAA_B132_NOS_1536714@",
+        "CHIL @I_LAA_B132_LAV_OCTAVE@",
+        "SOUR @S_LAA_B132_NOS_1536715@",
+        "CHIL @I_LAA_B132_LAV_AZILDA@",
+        "SOUR @S_LAA_B132_NOS_2132416@",
+        "CHIL @I_LAA_B132_LAV_TREFLE@",
+        "SOUR @S_LAA_B132_NOS_2189502@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B130_LAV_EMMANUEL_CHAMPAGNE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B132_LAV_CELINA@",
+        "SOUR @S_LAA_B132_NOS_2097999@"
+      ],
       "drop": []
     },
     {
@@ -47862,7 +48237,24 @@
     },
     {
       "id": "F_LAA_B131_LAV_HILAIRE_CHARON",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B132_CABANA_OSCAR@",
+        "SOUR @S_LAA_B132_NOS_1112982@",
+        "CHIL @I_LAA_B132_CABANA_ANSELME@",
+        "SOUR @S_LAA_B132_NOS_1018850@",
+        "CHIL @I_LAA_B132_CABANA_OLIVINE@",
+        "SOUR @S_LAA_B132_NOS_1150899@",
+        "CHIL @I_LAA_B132_CABANA_EMERITE@",
+        "SOUR @S_LAA_B132_NOS_1112977@",
+        "CHIL @I_LAA_B132_CABANA_MERRIT@",
+        "SOUR @S_LAA_B132_NOS_1112981@",
+        "CHIL @I_LAA_B132_CABANA_AMELINA@",
+        "SOUR @S_LAA_B132_NOS_1112978@",
+        "CHIL @I_LAA_B132_CABANA_NOHEMIE@",
+        "SOUR @S_LAA_B132_NOS_1112980@",
+        "CHIL @I_LAA_B132_CABANA_CUTHBERT@",
+        "SOUR @S_LAA_B132_NOS_1112979@"
+      ],
       "drop": []
     },
     {
@@ -47902,11 +48294,99 @@
     },
     {
       "id": "F_LAA_B131_MARTHA_SZUNTO",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B132_KLOVAINIAI_1911_15@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B131_BRAZIS_KOZLOWSKA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_JAN_SZUNTO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_AZILDA_DUBORD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_TREFLE_CHAP",
+      "take": [
+        "SOUR @S_LAA_B132_TREFLE_DRUMMOND@",
+        "CHIL @I_LAA_B132_LAV_AMANDA@",
+        "SOUR @S_LAA_B132_TREFLE_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_TREFLE_BOURDELAIS",
+      "take": [
+        "CHIL @I_LAA_B132_LAV_SOPHRONIE@",
+        "SOUR @S_LAA_B132_TREFLE_CHILDREN@",
+        "CHIL @I_LAA_B132_LAV_LAURA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_CELINA_COURCHESNE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_ANSELME_DENIS",
+      "take": [
+        "CHIL @I_LAA_B97H_1148934_S@",
+        "SOUR @S_LAA_B132_NOS_1148933@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_OLIVINE_BRISSETTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1289",
+      "take": [
+        "SOUR @S_LAA_DEEP_COUTU_SPEC@",
+        "MARR",
+        "NOTE Traditional date only; original French marriage not inspected; 1682 and 1679–1690 Québec and 1691 events removed as copied from later Canadian immigrant household."
+      ],
+      "drop": [
+        "MARR",
+        "CHIL @I352549398529@",
+        "CHIL @I352549398530@",
+        "CHIL @I352549398532@"
+      ]
+    },
+    {
+      "id": "F1190",
+      "take": [
+        "SOUR @S_LAA_B132_ROUCY_ESPENCE@",
+        "MARR",
+        "CHIL @I_LAA_B132_MADELEINE_ROUCY@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B132_LOUISE_MARINS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_CHARLES_HAUTOY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B132_AMANDA_LUSSIER",
       "take": [],
       "drop": []
     }
@@ -48281,7 +48761,11 @@
     "I40539090812",
     "F45",
     "F2475",
-    "F2519"
+    "F2519",
+    "I350156977375",
+    "I352549398529",
+    "I352549398530",
+    "I352549398532"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -48338,7 +48822,11 @@
     "I352129622782",
     "I352129622783",
     "I352287070064",
-    "I350036570645"
+    "I350036570645",
+    "I350156977375",
+    "I352549398529",
+    "I352549398530",
+    "I352549398532"
   ],
   "retainAliasRecords": [
     {

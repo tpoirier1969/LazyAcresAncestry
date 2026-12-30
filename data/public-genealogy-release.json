@@ -22842,8 +22842,11 @@
       "id": "I350183791185",
       "kind": "INDI",
       "before": "41e7da6f56f7b2bc33787db0a5533f6000165555bac7c2cf21a1c6fb46d7ed37",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
+        "1 DEAT\n2 DATE 15 NOV 1914\n2 PLAC Paroisse St-Charles Borromée , Joliette, Québec, Canada",
         "1 SOUR @S_LAA_MALO_DESC_NOE_GRANDMAISON@",
         "1 SOUR @S_LAA_MALO_DESC_NOE_CIVIL@",
         "1 FAMS @F_LAA_MALO_DESC_NOE_DESHAIES@"
@@ -51344,10 +51347,12 @@
       "kind": "INDI",
       "before": "a3b9e2c65649af8044e3672b9e43169121eaa384245a55f79acb1013ae7a0807",
       "drop": [
-        "1 BIRT"
+        "1 BIRT",
+        "1 DEAT"
       ],
       "add": [
         "1 BIRT\n2 DATE ABT 1604\n2 PLAC Saint-Leonard-des-Parcs, Orne, France\n2 SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@",
+        "1 DEAT\n2 DATE 14 JUL 1684\n2 PLAC Beauport,,Quebec,Canada",
         "1 BURI\n2 DATE 15 JUL 1684\n2 PLAC Beauport, Quebec\n2 SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@",
         "1 SOUR @S_LAA_NOEL_LANGLOIS_FO_24011@",
         "1 SOUR @S_LAA_NOEL_LANGLOIS_LOISEAU@",
@@ -95475,7 +95480,8 @@
         "1 BIRT\n2 DATE 18 NOV 1901\n2 PLAC Lafayette, Louisiana",
         "1 DEAT\n2 DATE 31 JAN 1977",
         "1 SOUR @S_LAA_B120_FERLUS_GRANGER_NARRATIVE@",
-        "1 FAMC @F_LAA_B120_FERLUS_EUGENIE@"
+        "1 FAMC @F_LAA_B120_FERLUS_EUGENIE@",
+        "1 FAMS @F_LAA_B123_PIERRE_EMELIE@"
       ]
     },
     {
@@ -95962,7 +95968,9 @@
         "1 BIRT\n2 DATE 2 MAY 1925",
         "1 DEAT\n2 DATE 16 MAY 2011",
         "1 FAMC @F_LAA_B122_THEOMINE_DESIKA@",
-        "1 SOUR @S_LAA_B122_GERTIE@"
+        "1 SOUR @S_LAA_B122_GERTIE@",
+        "1 FAMS @F_LAA_B123_JOSEPH_RANSONET_GERTIE@",
+        "1 FAMS @F_LAA_B123_EDDIE_EDLER_GERTIE@"
       ]
     },
     {
@@ -96107,7 +96115,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 21 APR 1881\n2 PLAC Lafayette, Louisiana",
         "1 FAMC @F_LAA_B117_MARIE_GUILLOT_GRANGER@",
-        "1 SOUR @S_LAA_B122_TRAHAN1@"
+        "1 SOUR @S_LAA_B122_TRAHAN1@",
+        "1 FAMS @F_LAA_B123_HENRI_PAULINE@"
       ]
     },
     {
@@ -96133,7 +96142,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 11 SEP 1896\n2 PLAC Lafayette, Louisiana",
         "1 FAMC @F_LAA_B117_MARIE_GUILLOT_GRANGER@",
-        "1 SOUR @S_LAA_B122_TRAHAN1@"
+        "1 SOUR @S_LAA_B122_TRAHAN1@",
+        "1 FAMS @F_LAA_B123_ALPHEUS_EVELLA@"
       ]
     },
     {
@@ -96159,6 +96169,644 @@
       "add": [
         "1 DEAT\n2 DATE 26 JAN 1949\n2 PLAC Eloise, Wayne, Michigan, United States\n2 SOUR @S_LAA_B122_WILMEY_INDEX@",
         "1 SOUR @S_LAA_B122_WILMEY_INDEX@"
+      ]
+    },
+    {
+      "id": "I352004481864",
+      "kind": "INDI",
+      "before": "c700596eed144b1404305483ea311026fbe7248c6b268edd38cedb07d0360abe",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 21 JUL 1911\n2 PLAC Newport News, Independent Cities, Virginia, USA"
+      ]
+    },
+    {
+      "id": "I352544976935",
+      "kind": "INDI",
+      "before": "df7b66cb36dde34aa9dca633640fa9fea0e69b722ba77d10b5d94b081c6ab478",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 17 FEB 1915\n2 PLAC Montreal, Quebec, Canada",
+        "1 DEAT\n2 DATE 25 OCT 1989\n2 PLAC Windsor, Essex, Ontario, Canada"
+      ]
+    },
+    {
+      "id": "I40539187689",
+      "kind": "INDI",
+      "before": "a030f92586bc1cd68b8a6e6619d0c67ba4823bd2e382079fd563514086c799c5",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 4 NOV 1740\n2 PLAC Port Royal,Acadia,Nova Scotia,Canada"
+      ]
+    },
+    {
+      "id": "I40539171379",
+      "kind": "INDI",
+      "before": "0aa2d4799822ddd6198dcd2e3601522777d2f8568e5594c1682d795566f4fe81",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 27 MAR 1673\n2 PLAC Lauzon,,Quebec,Canada",
+        "1 DEAT\n2 DATE 11 MAR 1717\n2 PLAC Ste-Anne,Lapocatiere,Quebec,Canada"
+      ]
+    },
+    {
+      "id": "I352483999033",
+      "kind": "INDI",
+      "before": "38d6ea0298056d55538cb7ec42a2973359779ea26e112f0ac8ca731f20529f91",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 14 APR 1836\n2 PLAC Andreis,,,Italy"
+      ]
+    },
+    {
+      "id": "I40538615942",
+      "kind": "INDI",
+      "before": "97e2e7902257538f3c72a33f5ac4efa45276cc509d7712aff634e7c3a84e9a7e",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 10 MAR 2012\n2 PLAC Robbinsdale, Minnesota, USA"
+      ]
+    },
+    {
+      "id": "I352048871225",
+      "kind": "INDI",
+      "before": "beeb71e16dcb6af94c7008507cf67306577737ffc5b2517f3d516f2f16301835",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 25 JAN 1645\n2 PLAC Litslena Uppsala län"
+      ]
+    },
+    {
+      "id": "I40567205952",
+      "kind": "INDI",
+      "before": "0fda340525762aef3cc376e84381c82b56010ede8de538402ce5bcdb923ca57e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1 DEC 1922\n2 PLAC Ishpeming, Marquette, Michigan, USA",
+        "1 DEAT\n2 DATE 14 FEB 2001\n2 PLAC Stockton, San Joaquin, California, USA"
+      ]
+    },
+    {
+      "id": "I40569435441",
+      "kind": "INDI",
+      "before": "cec15d5b0c9096b740dfa5b8253a7e6fd3084e072bc82a13197bae998d90fec0",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 26 NOV 1900\n2 PLAC New York, United States"
+      ]
+    },
+    {
+      "id": "I48574664501",
+      "kind": "INDI",
+      "before": "c65ed459fbe8882b9c165150f584154a294ba39ed851a52d5db09740bfabfd77",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 7 DEC 1687\n2 PLAC Chateau-Richer, Quebec, Canada"
+      ]
+    },
+    {
+      "id": "I352460269363",
+      "kind": "INDI",
+      "before": "8aa8566e1f47fceefc2580525c218608a47380a86187e3a60172c675b9fa69a9",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 11 NOV 1630\n2 PLAC St Marguerite,Rouen,Normandie,France",
+        "1 DEAT\n2 DATE 8 APR 1718\n2 PLAC St Sulpice,,Quebec,Canada"
+      ]
+    },
+    {
+      "id": "I352284817834",
+      "kind": "INDI",
+      "before": "3d8306635006b01f8588a844b60e45e48ac6a5f0dd6024630857f740f7dc120a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 6 OCT 1861\n2 PLAC Trolleberg Mosseryd Nässjö"
+      ]
+    },
+    {
+      "id": "I350036436303",
+      "kind": "INDI",
+      "before": "39af51a9432914a5538e35ad6b8d0c0a1022ffd20eae7edbc97e12261e6f9184",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 31 JAN 1658"
+      ]
+    },
+    {
+      "id": "I40538616302",
+      "kind": "INDI",
+      "before": "e6b2f746c058bea9f41ef1bcc21af5471e0eb2a0e765c49034805ee90299d5f8",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 25 SEP 1962\n2 PLAC Denver Colorado"
+      ]
+    },
+    {
+      "id": "I40538616303",
+      "kind": "INDI",
+      "before": "9b804adcf5a9a0b114e95610da8b846137d5ec33a9ebbc63a94693ff049daab0",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 27 JUL 1930\n2 PLAC South Dakota, USA",
+        "1 DEAT\n2 DATE 14 AUG 1990\n2 PLAC Denver Colorado"
+      ]
+    },
+    {
+      "id": "I352483999052",
+      "kind": "INDI",
+      "before": "0330652dadf8d6416129798db116a0d92b36550cc58abe08d32dfa8832c435e3",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 13 NOV 1788\n2 PLAC Andreis,,,Italy"
+      ]
+    },
+    {
+      "id": "I48574664504",
+      "kind": "INDI",
+      "before": "b8580de50cbb92ee18d5c0c92996c42030c1e5670846bc20eabebcf50742781c",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 23 DEC 1655\n2 PLAC Quebec, Quebec, Canada",
+        "1 DEAT\n2 DATE 1 JUN 1692\n2 PLAC Chateau Richer, Montmorency, Quebec, Canada"
+      ]
+    },
+    {
+      "id": "I48587632708",
+      "kind": "INDI",
+      "before": "01a3eaddfe414ffe42c1e4b1253b2d17f3df70edd65b2703ff5d461607b87c8c",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 29 JUL 1779\n2 PLAC Rochefort,Aunis,,France"
+      ]
+    },
+    {
+      "id": "I350136856804",
+      "kind": "INDI",
+      "before": "c564beecba52591556495608d1decae5de776fc3386bb64c708afe952425d5a6",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 3 NOV 1647\n2 PLAC Clermont Creans, La Fleche, Maine, USA"
+      ]
+    },
+    {
+      "id": "I48571061199",
+      "kind": "INDI",
+      "before": "90fd93a7dd7c3c1905c201f43e327466f9e4981262e3c836d6a174c64aae8983",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 1 DEC 1939\n2 PLAC Lewiston, ME"
+      ]
+    },
+    {
+      "id": "I40538616099",
+      "kind": "INDI",
+      "before": "09e99b115d2fa1b5fd70d1c1b5102b92106744cfae77c179811eeffb991b190e",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 17 JAN 2016\n2 PLAC Iron Mountain, Dickinson, Michigan, USA"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_EDWARD_RANSONET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward Irvin Rookie /Ransonet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1948",
+        "1 DEAT\n2 DATE 2015",
+        "1 FAMC @F_LAA_B122_IRVIN_ALIDA@",
+        "1 SOUR @S_LAA_B123_ALIDA@",
+        "1 SOUR @S_LAA_B123_PETER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_JOSEPH_RANSONET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Ransonet/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 16 MAY 2011",
+        "1 FAMS @F_LAA_B123_JOSEPH_RANSONET_GERTIE@",
+        "1 SOUR @S_LAA_B123_GERTIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_EDDIE_EDLER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eddie Jr /Edler/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 16 MAY 2011",
+        "1 FAMS @F_LAA_B123_EDDIE_EDLER_GERTIE@",
+        "1 SOUR @S_LAA_B123_GERTIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_HENRI_SONNIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri /Sonnier/",
+        "1 SEX M",
+        "1 FAMS @F_LAA_B123_HENRI_PAULINE@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_PIERRE_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Whitney /Trahan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JAN 1898\n2 PLAC Maurice, Louisiana",
+        "1 DEAT\n2 DATE 7 APR 1973",
+        "1 FAMS @F_LAA_B123_PIERRE_EMELIE@",
+        "1 SOUR @S_LAA_B123_TRAHAN3242@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_EDITH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_EDITH_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edith /Trahan/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1921",
+        "1 DEAT\n2 DATE 29 JUN 2008",
+        "1 FAMC @F_LAA_B123_PIERRE_EMELIE@",
+        "1 FAMS @F_LAA_B123_ELMO_EDITH@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_EDITH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ELMO_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elmo Pappy /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 MAR 1916\n2 PLAC Scott, Louisiana",
+        "1 DEAT\n2 DATE 1985",
+        "1 FAMS @F_LAA_B123_ELMO_EDITH@",
+        "1 SOUR @S_LAA_B123_EDITH@",
+        "1 SOUR @S_LAA_B123_ELMO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_CHESTER_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Chester J. /Trahan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1930",
+        "1 DEAT\n2 DATE 1995",
+        "1 FAMC @F_LAA_B123_PIERRE_EMELIE@",
+        "1 FAMS @F_LAA_B123_CHESTER_ANNETTE@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_CAROLYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ANNETTE_THERIOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Annette /Theriot/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 28 DEC 2024",
+        "1 FAMS @F_LAA_B123_CHESTER_ANNETTE@",
+        "1 SOUR @S_LAA_B123_CAROLYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_JUDITH_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith Ann Judy /Trahan/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 APR 1950\n2 PLAC Lafayette, Louisiana",
+        "1 DEAT\n2 DATE 1984",
+        "1 FAMC @F_LAA_B123_CHESTER_ANNETTE@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_CAROLYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_CAROLYN_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carolyn /Trahan/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUL 1963",
+        "1 DEAT\n2 DATE 28 DEC 2024",
+        "1 FAMC @F_LAA_B123_CHESTER_ANNETTE@",
+        "1 SOUR @S_LAA_B123_CAROLYN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_LEE_TRAHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lee James /Trahan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 SEP 1933\n2 PLAC Scott, Louisiana",
+        "1 DEAT\n2 DATE 16 SEP 2011",
+        "1 FAMC @F_LAA_B123_PIERRE_EMELIE@",
+        "1 FAMS @F_LAA_B123_LEE_BETTY@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_BETTY_FRUGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Betty Maria /Fruge/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 NOV 1918\n2 PLAC Eunice, Louisiana",
+        "1 DEAT\n2 DATE 7 JUN 2012",
+        "1 FAMS @F_LAA_B123_LEE_BETTY@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_CHARLES_BROUSSARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Gabriel /Broussard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 JUL 1943",
+        "1 DEAT\n2 DATE 14 NOV 2020",
+        "1 FAMC @F_LAA_B123_ELMO_EDITH@",
+        "1 SOUR @S_LAA_B123_EDITH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_MATHILDE_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /Hebert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 FEB 1887\n2 PLAC Youngsville, Louisiana",
+        "1 FAMC @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ZULINA_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zulina /Hebert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 MAR 1889\n2 PLAC Youngsville, Louisiana",
+        "1 FAMC @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ROSE_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rose /Hebert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 FEB 1891",
+        "1 FAMC @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 FAMS @F_LAA_B123_THEOPHILE_ROSE@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_HELEN_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helen /Hebert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 JUN 1893\n2 PLAC Lafayette, Louisiana",
+        "1 FAMC @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_BERNARD_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /Hebert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 FEB 1897\n2 PLAC Lafayette, Louisiana",
+        "1 FAMC @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_THEOPHILE_CLARK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theophile /Clark/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 JAN 1889",
+        "1 DEAT\n2 DATE NOV 1975",
+        "1 FAMS @F_LAA_B123_THEOPHILE_ROSE@",
+        "1 SOUR @S_LAA_B123_CLARK@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_EVELLA_VICE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Evella /Vice/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 9 JUL 2020",
+        "1 FAMS @F_LAA_B123_ALPHEUS_EVELLA@",
+        "1 SOUR @S_LAA_B123_MABEL@",
+        "1 SOUR @S_LAA_B123_WILLIS@",
+        "1 SOUR @S_LAA_B123_ROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_JC_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul J C /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 MAR 1932",
+        "1 DEAT\n2 DATE 6 MAR 1968",
+        "1 FAMC @F_LAA_B123_ALPHEUS_EVELLA@",
+        "1 SOUR @S_LAA_B123_JC@",
+        "1 SOUR @S_LAA_B123_MINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_MABEL_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mabel /Granger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JAN 1929",
+        "1 DEAT\n2 DATE 9 JUL 2020",
+        "1 FAMC @F_LAA_B123_ALPHEUS_EVELLA@",
+        "1 FAMS @F_LAA_B123_ADOLPH_MABEL@",
+        "1 SOUR @S_LAA_B123_MABEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ADOLPH_BERTRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adolph /Bertrand/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 9 JUL 2020",
+        "1 FAMS @F_LAA_B123_ADOLPH_MABEL@",
+        "1 SOUR @S_LAA_B123_MABEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_WILLIS_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Willis G. /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 FEB 1923\n2 PLAC Lafayette Parish, Louisiana",
+        "1 DEAT\n2 DATE 12 APR 2021",
+        "1 FAMC @F_LAA_B123_ALPHEUS_EVELLA@",
+        "1 SOUR @S_LAA_B123_WILLIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_ROY_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roy /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1928",
+        "1 DEAT\n2 DATE 6 MAR 2015",
+        "1 FAMC @F_LAA_B123_ALPHEUS_EVELLA@",
+        "1 FAMS @F_LAA_B123_ROY_EUNICE@",
+        "1 SOUR @S_LAA_B123_ROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_EUNICE_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eunice /Hebert/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 6 MAR 2015",
+        "1 FAMS @F_LAA_B123_ROY_EUNICE@",
+        "1 SOUR @S_LAA_B123_ROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B123_RONALD_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ronald Wayne /Granger/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 6 MAR 2015",
+        "1 FAMC @F_LAA_B123_ROY_EUNICE@",
+        "1 SOUR @S_LAA_B123_ROY@"
       ]
     },
     {
@@ -131619,7 +132267,12 @@
         "1 HUSB @I_LAA_B117_VOLZIE_HEBERT@",
         "1 WIFE @I_LAA_B117_ALIDA_GRANGER@",
         "1 MARR\n2 DATE 29 JAN 1886\n2 PLAC Lafayette, Louisiana",
-        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 CHIL @I_LAA_B123_MATHILDE_HEBERT@",
+        "1 CHIL @I_LAA_B123_ZULINA_HEBERT@",
+        "1 CHIL @I_LAA_B123_ROSE_HEBERT@",
+        "1 CHIL @I_LAA_B123_HELEN_HEBERT@",
+        "1 CHIL @I_LAA_B123_BERNARD_HEBERT@"
       ]
     },
     {
@@ -132038,7 +132691,153 @@
         "1 WIFE @I_LAA_B122_ALIDA_LELEUX@",
         "1 CHIL @I_LAA_B122_PETER_RANSONET@",
         "1 SOUR @S_LAA_B122_ALIDA@",
-        "1 SOUR @S_LAA_B122_PETER@"
+        "1 SOUR @S_LAA_B122_PETER@",
+        "1 CHIL @I_LAA_B123_EDWARD_RANSONET@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_JOSEPH_RANSONET_GERTIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_JOSEPH_RANSONET@",
+        "1 WIFE @I_LAA_B122_GERTIE_LELEUX@",
+        "1 SOUR @S_LAA_B123_GERTIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_EDDIE_EDLER_GERTIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_EDDIE_EDLER@",
+        "1 WIFE @I_LAA_B122_GERTIE_LELEUX@",
+        "1 SOUR @S_LAA_B123_GERTIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_HENRI_PAULINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_HENRI_SONNIER@",
+        "1 WIFE @I_LAA_B122_MARIE_PAULINE_GRANGER@",
+        "1 MARR\n2 DATE 29 SEP 1898\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_PIERRE_EMELIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_PIERRE_TRAHAN@",
+        "1 WIFE @I_LAA_B120_EMELIE_GRANGER@",
+        "1 CHIL @I_LAA_B123_EDITH_TRAHAN@",
+        "1 CHIL @I_LAA_B123_CHESTER_TRAHAN@",
+        "1 CHIL @I_LAA_B123_LEE_TRAHAN@",
+        "1 MARR\n2 DATE 1917\n2 PLAC Lafayette Parish, Louisiana",
+        "1 SOUR @S_LAA_B123_TRAHAN3242@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_EDITH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_CHESTER_ANNETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_CHESTER_TRAHAN@",
+        "1 WIFE @I_LAA_B123_ANNETTE_THERIOT@",
+        "1 CHIL @I_LAA_B123_JUDITH_TRAHAN@",
+        "1 CHIL @I_LAA_B123_CAROLYN_TRAHAN@",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@",
+        "1 SOUR @S_LAA_B123_CAROLYN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_ELMO_EDITH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_ELMO_BROUSSARD@",
+        "1 WIFE @I_LAA_B123_EDITH_TRAHAN@",
+        "1 CHIL @I_LAA_B123_CHARLES_BROUSSARD@",
+        "1 SOUR @S_LAA_B123_EDITH@",
+        "1 SOUR @S_LAA_B123_ELMO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_LEE_BETTY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_LEE_TRAHAN@",
+        "1 WIFE @I_LAA_B123_BETTY_FRUGE@",
+        "1 MARR\n2 DATE 1957",
+        "1 SOUR @S_LAA_B123_TRAHAN1536@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_THEOPHILE_ROSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_THEOPHILE_CLARK@",
+        "1 WIFE @I_LAA_B123_ROSE_HEBERT@",
+        "1 MARR\n2 DATE 7 JAN 1909",
+        "1 SOUR @S_LAA_B123_CLARK@",
+        "1 SOUR @S_LAA_B123_TRAHAN2992@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_ALPHEUS_EVELLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B122_ALPHEUS_GRANGER@",
+        "1 WIFE @I_LAA_B123_EVELLA_VICE@",
+        "1 CHIL @I_LAA_B123_JC_GRANGER@",
+        "1 CHIL @I_LAA_B123_MABEL_GRANGER@",
+        "1 CHIL @I_LAA_B123_WILLIS_GRANGER@",
+        "1 CHIL @I_LAA_B123_ROY_GRANGER@",
+        "1 SOUR @S_LAA_B123_JC@",
+        "1 SOUR @S_LAA_B123_MABEL@",
+        "1 SOUR @S_LAA_B123_WILLIS@",
+        "1 SOUR @S_LAA_B123_ROY@",
+        "1 SOUR @S_LAA_B123_MINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_ADOLPH_MABEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_ADOLPH_BERTRAND@",
+        "1 WIFE @I_LAA_B123_MABEL_GRANGER@",
+        "1 SOUR @S_LAA_B123_MABEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B123_ROY_EUNICE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B123_ROY_GRANGER@",
+        "1 WIFE @I_LAA_B123_EUNICE_HEBERT@",
+        "1 CHIL @I_LAA_B123_RONALD_GRANGER@",
+        "1 SOUR @S_LAA_B123_ROY@"
       ]
     },
     {
@@ -169468,6 +170267,156 @@
       "add": [
         "1 TITL Detroit Public Library Burton Historical Collection, Wayne County Death Records Index 1945-49, p389, Albert Wilney 26 Jan 1949, Eloise, age 65, box107 file20; original record not inspected.",
         "1 WWW https://d2qp1eesgvzzix.cloudfront.net/uploads/files/Wayne-County-Deaths-1945-49.pdf#page=389"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_ALIDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FamilySearch Alida Leleux profile LTLV-CRV, record-index citations; original uninspected.",
+        "1 WWW https://ancestors.familysearch.org/en/LTLV-CRV"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_PETER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Peter Ransonet funeral notice 13 Mar 2016; parents Irvin and Alida, deceased brother Edward.",
+        "1 WWW https://www.friouxfunerals.com/obituaries/5989137"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_GERTIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Gertie Leleux Ransonet Edler funeral notice 16 May 2011, names deceased first and second husbands; stepchildren distinct.",
+        "1 WWW https://www.friouxfunerals.com/obituaries/5990730"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_TRAHAN2992",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Lafayette Coll. 544 Trahan narrative part 1 p2992, exact named parents; original parish records uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=2992"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_TRAHAN3242",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Trahan narrative part 1 p3242, Emelie Granger and Pierre Whitney Trahan; original records uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=3242"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_TRAHAN1536",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Trahan narrative part 2 pp1535–1536, Emelie Granger descendants; original vital records uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=1536"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_EDITH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Trahan narrative part 2 pp2215–2216 reproduces Edith Trahan Broussard obituary; exact original obituary text unavailable.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=2215"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_ELMO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Francois Broussard narrative part 2 p674, exact Elmo birth; original records uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Broussard_Narrative_Report_for_Francois_Broussard_Part_2_Pages_4264_to_8526.pdf#page=674"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_CAROLYN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Carolyn Trahan Guidry funeral notice 28 Dec 2024 names deceased parents Chester J. Trahan and Annette Theriot, deceased sister Judy.",
+        "1 WWW https://www.tributearchive.com/obituaries/34061145/carolyn-trahan-guidry"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_CLARK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Trahan narrative part 2 p170 Rose Hebert/Theophile Clark family, original parish records uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=170"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_MABEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Mabel Bertrand funeral notice 9 Jul2020 names parents Alpheus Granger and Evella Vice, deceased spouse Adolph Bertrand.",
+        "1 WWW https://www.friouxfunerals.com/obituaries/mabel-bertrand"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_WILLIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Willis Granger funeral notice 12 Apr2021 names parents Alpheus and Evella, identifies 14-child household.",
+        "1 WWW https://www.friouxfunerals.com/obituaries/willis-granger"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_ROY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Roy Granger funeral notice 6 Mar2015 names parents Alpheus and Evella Vice, deceased wife and son.",
+        "1 WWW https://www.legacy.com/us/obituaries/name/roy-granger-obituary?pid=179320126"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_JC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ULL Coll.544 Trahan narrative part 2 p1494, J C Granger son of Alpheus and Evella Vice, exact dates; original vital certs uninspected.",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_2_Pages_6350_to_12705.pdf#page=1494"
+      ]
+    },
+    {
+      "id": "S_LAA_B123_MINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1968 Cargill publication p18 identifies Paul J C Granger and parents Mr/Mrs Alpheus Granger, wife Joyce Trahan.",
+        "1 WWW https://waterfrontonline.blog/wp-content/uploads/2020/12/cargillissueonbelleisland.pdf#page=18"
       ]
     },
     {

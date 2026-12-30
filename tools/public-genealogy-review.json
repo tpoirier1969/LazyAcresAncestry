@@ -510,7 +510,9 @@
         "SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@",
         "DEAT",
         "SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
-        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "SOUR @S_LAA_B145_BERNARD_REFUGEE_CENSUS@",
+        "RESI"
       ],
       "drop": [
         "DEAT"
@@ -3568,7 +3570,10 @@
         "NAME Constance Gail (Connie) /Ozalas Portella/",
         "NAME Constance Gail /Ozalas/",
         "SOUR @S_LAA_B143_CONSTANCE_YEARBOOK@",
-        "SOUR @S_LAA_B143_CONSTANCE_DIRECTORY@"
+        "SOUR @S_LAA_B143_CONSTANCE_DIRECTORY@",
+        "SOUR @S_LAA_B145_CONSTANCE_ALUMNI@",
+        "OCCU Business curriculum teacher in 1958",
+        "RESI"
       ]
     },
     {
@@ -19527,7 +19532,14 @@
       "id": "I_LAA_H1045_AP"
     },
     {
-      "id": "I_LAA_H1045_APW"
+      "id": "I_LAA_H1045_APW",
+      "take": [
+        "_LAA_ALIAS @I350185298373@",
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@",
+        "SOUR @S_440194833@",
+        "NOTE Former duplicate profile Marguerite Girouard had unsupported birth c1737 and death1769 plus erroneous union to Jean Baptiste. Documented wife of Pierre dit Pierrot in family restored. No unsupported precise dates transferred."
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1045_AJ"
@@ -21861,7 +21873,12 @@
       "id": "I_LAA_H270045_464761"
     },
     {
-      "id": "I_LAA_H270045_464763"
+      "id": "I_LAA_H270045_464763",
+      "take": [
+        "FAMC @F_LAA_B143_XAVIER@",
+        "SOUR @S_LAA_B145_NOS_464763@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H270045_461424"
@@ -40025,9 +40042,14 @@
     {
       "id": "I_LAA_B143_ELIZABETH_CHARLOTTE_ARSENAULT",
       "take": [
-        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B143_AUGUSTIN_POIRIER",
@@ -40075,9 +40097,15 @@
       "id": "I_LAA_B143_FRANCOIS_XAVIER_POIRIER",
       "take": [
         "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
-        "FAMS @F_LAA_B143_XAVIER@"
+        "FAMS @F_LAA_B143_XAVIER@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@",
+        "OCCU Farmer"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B143_MARIE_MARTHE_BERNARD",
@@ -40185,7 +40213,9 @@
       "id": "I_LAA_B143_MARIE_ROSE_POIRIER",
       "take": [
         "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
-        "FAMS @F_LAA_B143_MARIE_ROSE@"
+        "FAMS @F_LAA_B143_MARIE_ROSE@",
+        "BAPM",
+        "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@"
       ],
       "drop": []
     },
@@ -40238,7 +40268,9 @@
         "SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
         "SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
         "NOTE Former assigned spouse René Aucoin in F200 belonged with a different Madeleine Michel, daughter of François and Marie-Anne Léger; this woman’s mother was Marguerite Meunier. No proven family connection to René. Inherited association retired, archival original retained.",
-        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "SOUR @S_LAA_B145_BERNARD_REFUGEE_CENSUS@",
+        "RESI"
       ],
       "drop": [
         "DEAT",
@@ -40249,7 +40281,9 @@
       "id": "I_LAA_B144_STANISLAS_POIRIER",
       "take": [
         "BAPM",
-        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "DEAT",
+        "SOUR @S_LAA_B145_STANISLAS_CEMETERY@"
       ],
       "drop": []
     },
@@ -40265,7 +40299,10 @@
       "id": "I_LAA_B144_EUPHROSINE_POIRIER",
       "take": [
         "BAPM",
-        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@"
       ],
       "drop": []
     },
@@ -40332,7 +40369,10 @@
     {
       "id": "I_LAA_B144_JEANNE_PAQUET",
       "take": [
-        "FAMS @F_LAA_B144_JAPHET_PAQUET@"
+        "FAMS @F_LAA_B144_JAPHET_PAQUET@",
+        "BIRT",
+        "SOUR @S_LAA_B145_JAPHET_PAQUET_ORIGINAL@",
+        "FAMC @F_LAA_B145_PAQUET_DAIGLE@"
       ],
       "drop": []
     },
@@ -40394,6 +40434,177 @@
         "FAMC @F_LAA_B144_SIMON_MADELEINE@"
       ],
       "drop": []
+    },
+    {
+      "id": "I40538615262",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "SOUR @S_LAA_B145_AGNES_CORMIER_1750@",
+        "SOUR @S_LAA_B145_AGNES_BAPTISM@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B145_MARIE_MADELEINE_POIRIER",
+      "take": [
+        "BURI",
+        "SOUR @S_LAA_B145_MARIE_MADELEINE_LEFEBVRE@",
+        "FAMC @F199@",
+        "FAMS @F_LAA_B145_MADELEINE_LEFEBVRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_AUGUSTIN_LEFEBVRE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B145_MADELEINE_LEFEBVRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_MADELEINE_LEFEBVRE",
+      "take": [
+        "FAMC @F_LAA_B145_MADELEINE_LEFEBVRE@",
+        "FAMS @F_LAA_B145_MADELEINE_FOURNIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_PIERRE_FOURNIER",
+      "take": [
+        "FAMS @F_LAA_B145_MADELEINE_FOURNIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_AUGUSTIN_LEFEBVRE1777",
+      "take": [
+        "FAMC @F_LAA_B145_MADELEINE_LEFEBVRE@",
+        "FAMS @F_LAA_B145_AUGUSTIN_MERCIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_CATHERINE_MERCIER",
+      "take": [
+        "FAMS @F_LAA_B145_AUGUSTIN_MERCIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_MARIE_ROSE_I_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_LEVI_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_JEAN_JOSEPH_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_JOHNNY_PAQUET",
+      "take": [
+        "FAMS @F_LAA_B145_PAQUET_DAIGLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_MARIE_DAIGLE",
+      "take": [
+        "FAMS @F_LAA_B145_PAQUET_DAIGLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_GUILLAUME_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_XAVIER@",
+        "FAMS @F_LAA_B145_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_ANASTASIE_BABIN",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B145_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_XAVIER_POIRIER1856",
+      "take": [
+        "FAMC @F_LAA_B143_XAVIER@",
+        "FAMS @F_LAA_B145_XAVIER1856@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_JULIE_BABIN",
+      "take": [
+        "FAMS @F_LAA_B145_XAVIER1856@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B145_SYLVESTRE_POIRIER",
+      "take": [
+        "OCCU Farmer",
+        "FAMC @F_LAA_B143_XAVIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350185298375",
+      "take": [
+        "FAMC @F_LAA_H1045_AP@",
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@"
+      ],
+      "drop": [
+        "FAMC @F591@"
+      ]
+    },
+    {
+      "id": "I350185298374",
+      "take": [
+        "FAMC @F_LAA_H1045_AP@",
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@"
+      ],
+      "drop": [
+        "FAMC @F591@"
+      ]
+    },
+    {
+      "id": "I40538616452",
+      "take": [
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@"
+      ],
+      "drop": [
+        "FAMS @F591@"
+      ]
     }
   ],
   "families": [
@@ -40529,7 +40740,10 @@
         "SOUR @S_LAA_B144_MADELEINE_MICHEL_DGFA@",
         "NOTE Inherited marriage 1743 conflicts with earlier children; White estimates c1732. Exact ceremony and location unproved.",
         "SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
-        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "SOUR @S_LAA_B145_BERNARD_REFUGEE_CENSUS@",
+        "CHIL @I_LAA_B145_MARIE_MADELEINE_POIRIER@",
+        "SOUR @S_LAA_B145_MARIE_MADELEINE_LEFEBVRE@"
       ],
       "drop": [
         "MARR",
@@ -46363,7 +46577,13 @@
       "id": "F_LAA_MATHURIN_CHEBRAT_1619"
     },
     {
-      "id": "F_LAA_H1045_AP"
+      "id": "F_LAA_H1045_AP",
+      "take": [
+        "CHIL @I350185298375@",
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@",
+        "CHIL @I350185298374@"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_H1045_AM"
@@ -54786,13 +55006,26 @@
         "SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
         "CHIL @I_LAA_B144_JEAN_LOUIS_POIRIER@",
         "CHIL @I_LAA_B144_EUPHROSINE_POIRIER@",
-        "CHIL @I_LAA_B144_PIERRE_BONAVENTURE_POIRIER@"
+        "CHIL @I_LAA_B144_PIERRE_BONAVENTURE_POIRIER@",
+        "CHIL @I_LAA_B145_MARIE_ROSE_I_POIRIER@",
+        "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@",
+        "CHIL @I_LAA_B145_LEVI_POIRIER@",
+        "CHIL @I_LAA_B145_JEAN_JOSEPH_POIRIER@"
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B143_XAVIER",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_H270045_464763@",
+        "SOUR @S_LAA_B145_NOS_464763@",
+        "CHIL @I_LAA_B145_GUILLAUME_POIRIER@",
+        "SOUR @S_LAA_B145_NOS_2325685@",
+        "CHIL @I_LAA_B145_XAVIER_POIRIER1856@",
+        "SOUR @S_LAA_B145_NOS_2344645@",
+        "CHIL @I_LAA_B145_SYLVESTRE_POIRIER@",
+        "SOUR @S_LAA_B145_NOS_1608531@"
+      ],
       "drop": []
     },
     {
@@ -54886,7 +55119,9 @@
         "CHIL @I_LAA_B144_ANNETTE_JAPHET@",
         "SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
         "CHIL @I_LAA_B144_BERNARDOISE_POIRIER@",
-        "SOUR @S_LAA_B144_BERNARDOISE@"
+        "SOUR @S_LAA_B144_BERNARDOISE@",
+        "MARR",
+        "SOUR @S_LAA_B145_JAPHET_PAQUET_ORIGINAL@"
       ],
       "drop": []
     },
@@ -54901,6 +55136,41 @@
         "CHIL @I_LAA_B144_MARGARET_HEBERT@",
         "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_MADELEINE_LEFEBVRE",
+      "take": [
+        "CHIL @I_LAA_B145_MADELEINE_LEFEBVRE@",
+        "SOUR @S_LAA_B145_NOS_978101@",
+        "CHIL @I_LAA_B145_AUGUSTIN_LEFEBVRE1777@",
+        "SOUR @S_LAA_B145_NOS_978093@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_MADELEINE_FOURNIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_AUGUSTIN_MERCIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_PAQUET_DAIGLE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_GUILLAUME",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B145_XAVIER1856",
+      "take": [],
       "drop": []
     }
   ],
@@ -55282,7 +55552,9 @@
     "I350039316234",
     "I350129302057",
     "F200",
-    "I40574925314"
+    "I40574925314",
+    "I350185298373",
+    "F591"
   ],
   "retainAliasNames": [
     "I40539090803",

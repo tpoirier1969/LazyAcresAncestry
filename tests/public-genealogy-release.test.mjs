@@ -96,7 +96,7 @@ for(const family of ['F2194','F199']){
   const old=before.families.get(family), now=after.families.get(family);
   assert.equal(old.husb,now.husb);
   assert.equal(old.wife,now.wife);
-  assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children.filter(id=>family!=='F199'||id!=='I40574925314'));
+  assert.deepEqual(now.children.filter(id=>!['I_LAA_MARIE_POIRIER_BERNARD_1748','I_LAA_B145_MARIE_MADELEINE_POIRIER'].includes(id)),old.children.filter(id=>family!=='F199'||id!=='I40574925314'));
 }
 assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD_1748'));
 assert(patch.aliases.some(([from,to])=>from==='I40574925314'&&to==='I40538616486'));
@@ -104,6 +104,12 @@ assert(!after.individuals.has('I40574925314'));
 assert(!after.individuals.has('I350129302057'));
 assert(!after.families.has('F200'));
 assert(after.families.get('F_LAA_B144_SIMON_MADELEINE').wife==='I40538616486');
+assert(!after.families.has('F591'));
+assert(!after.individuals.has('I350185298373'));
+assert(patch.aliases.some(([from,to])=>from==='I350185298373'&&to==='I_LAA_H1045_APW'));
+assert.deepEqual(after.families.get('F_LAA_H1045_AP').children,['I350185298375','I350185298374']);
+assert(after.families.get('F199').children.includes('I_LAA_B145_MARIE_MADELEINE_POIRIER'));
+
 assert(patch.aliases.some(([from,to])=>from==='I40539090803'&&to==='I40538615919'));
 const retiredIds=['I40539090801','I40539090802','I40539090803'];
 for(const id of retiredIds) assert(!after.individuals.has(id));

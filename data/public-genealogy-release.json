@@ -23805,10 +23805,15 @@
       "before": "65287a386e494059c1ee4a4786c0760e7d68c994653aefa379a4ab9168d3ebc5",
       "drop": [
         "1 FAMS @F1267@",
+        "1 BIRT",
+        "1 BAPM",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 4 OCT 1767\n2 SOUR @S_LAA_F1369_JEANNE@",
+        "1 BIRT\n2 DATE 26 JUL 1709\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 26 JUL 1709\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_JEANNE_GIROUARD@",
         "1 SOUR @S_LAA_F1369_JEANNE@"
       ]
     },
@@ -116192,7 +116197,9 @@
         "1 FAMS @F_LAA_B160_GABRIEL_LISA@",
         "1 BIRT\n2 DATE 1792",
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
-        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@"
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 DEAT\n2 DATE 1860\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_LISA_DEATH@"
       ]
     },
     {
@@ -116207,7 +116214,9 @@
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
         "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "1 SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@"
       ]
     },
     {
@@ -116325,9 +116334,10 @@
       "add": [
         "1 NAME Carl Gustaf Ericsson /Uusitalo Mäkelä/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1844\n2 PLAC Soini, Finland",
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
-        "1 FAMC @F1764@"
+        "1 FAMC @F1764@",
+        "1 BIRT\n2 DATE 1845\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@"
       ]
     },
     {
@@ -116368,7 +116378,9 @@
       "add": [
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
         "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "1 SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@"
       ]
     },
     {
@@ -116473,6 +116485,534 @@
         "1 BIRT\n2 DATE 1840\n2 PLAC Soini, Finland",
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
         "1 FAMC @F_LAA_B160_MARIA_UNNAMED_FATHER@"
+      ]
+    },
+    {
+      "id": "I350119607259",
+      "kind": "INDI",
+      "before": "2ba01db4adaf01f4f8eebe7dc4f14542b8905bd206c65348975c022e983e09d7",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 1574",
+        "1 SOUR @S_LAA_B161_RIGA_ALMANAC@",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@"
+      ]
+    },
+    {
+      "id": "I352048613870",
+      "kind": "INDI",
+      "before": "940f5b9d80bb9537cfd5913eb63a977d81b86e5538a7e9a8c58dbad4222a0e93",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_RIGA_ALMANAC@"
+      ]
+    },
+    {
+      "id": "I350119607258",
+      "kind": "INDI",
+      "before": "04b774798d079f0a7b9c5c44e71b5fb0627983cb9ec8c510ef10364f21267c7f",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B161_RIGA_ALMANAC@",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "1 DEAT\n2 DATE BET JUN 1593 AND JUN 1594\n2 PLAC Riga, Latvia",
+        "1 FAMS @F_LAA_B161_STOPIUS_DROBE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_ANNA_DROBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Drobe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "1 FAMC @F_LAA_B161_HELMICH_DROBE@",
+        "1 FAMS @F_LAA_B161_STOPIUS_DROBE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_HELMICH_DROBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helmich /Drobe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "1 FAMS @F_LAA_B161_HELMICH_DROBE@"
+      ]
+    },
+    {
+      "id": "I352330950535",
+      "kind": "INDI",
+      "before": "642de64611fc49a4e6550f91746cdbd3b7b0ca29236db55b27715c6d826e00f3",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS@",
+        "1 NAME Wendula /Stopia/\n2 GIVN Wendula\n2 SURN Stopia"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_FRIEDRICH_BURING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Friedrich /Büring/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_FRIEDRICH_BURING_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I352330950527",
+      "kind": "INDI",
+      "before": "50412458f62ebf679f4c0c407bee3e012c3c6f8224973ebcbd91d345f28979ac",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_FRIEDRICH_BURING_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MATTHIAS_GOTSCHALK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matthias /Gotschalk/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I352330950530",
+      "kind": "INDI",
+      "before": "b9edb4dd97b166aea7555780772f254b322aaf804fb46a712e042ff61996dc70",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_CASPAR_WILKEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Caspar /Wilken/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_CASPAR_WILKEN_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I352330950531",
+      "kind": "INDI",
+      "before": "e38916afa420b2211ceea0d3d62e515328a6c46f3f706345ee765cd24f36bd0a",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_CASPAR_WILKEN_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_HERMANN_WITTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermann /Witte/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_HERMANN_WITTE_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I352330950533",
+      "kind": "INDI",
+      "before": "7414bac1097735d79ac4db6dfc17cef9cdbb38151622754bcd34f9db9a3c84cf",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_HERMANN_WITTE_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MELCHIOR_SPENKHAUSEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Melchior /Spenkhausen/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_CATHARINA_LEMCHEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina /Lemchen/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I350119607260",
+      "kind": "INDI",
+      "before": "373069e853b0701f1d0ec08c2449e94e681aa09fc476c3a68b889dd67cbe699e",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_ANNA_DICKENBERCH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Dickenberch/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "1 FAMS @F_LAA_B161_ANNA_DICKENBERCH_STOPIUS@"
+      ]
+    },
+    {
+      "id": "I352330950536",
+      "kind": "INDI",
+      "before": "48ad73abe0b678ae0d44f8c3961632bd57249fe5ae27eb7f5e0644ec96f6e4d1",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_ANNA_DICKENBERCH_STOPIUS@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I350117771137",
+      "kind": "INDI",
+      "before": "7c65a6c5a4fb9c3be82be822ec5ca1836d2a34c83d89f91bccbc397f32c27ac1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "I350039315688",
+      "kind": "INDI",
+      "before": "a821897a48e1b11ae2fba8545a94e3e9db148721b2928cf98fd05cb0ac4021a4",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 16 MAR 1707\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 7 MAY 1707\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MARIE_ANNE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I350039315682",
+      "kind": "INDI",
+      "before": "5ce1eb4d4f4f09ddcae5ed2feaa62ccce1082b1a6dcd0ee628a9f7d77171738e",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 16 JAN 1705\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 11 APR 1705\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_LOUIS_GIROUARD@",
+        "1 FAMS @F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD@",
+        "1 SOUR @S_LAA_B161_MARIE_JOSEPH_BL@"
+      ]
+    },
+    {
+      "id": "I350039315689",
+      "kind": "INDI",
+      "before": "c929d63d26199cb9897931fdd7c1a1a9865672d2c3034486c8b99aaf6bd5ef42",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 11 JUN 1716\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 11 JUN 1716\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MARIE_JOSEPHE_GIROUARD@",
+        "1 FAMS @F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD@",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_CLAUDE@",
+        "1 FAMS @F_LAA_B161_THOMAS_JEANSON_GIROUARD@",
+        "1 SOUR @S_LAA_B161_THOMAS_JEANSON@"
+      ]
+    },
+    {
+      "id": "I350039315686",
+      "kind": "INDI",
+      "before": "7c95607ec774267afd3ea2a7acf4e060f35b62d59d0876b696d747db063f417d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1 NOV 1718\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 2 NOV 1718\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_PIERRE_GIROUARD@",
+        "1 FAMS @F_LAA_B161_JEANNE_MARTIN_GIROUARD@",
+        "1 SOUR @S_LAA_B161_JEANNE_MARTIN@"
+      ]
+    },
+    {
+      "id": "I350039315681",
+      "kind": "INDI",
+      "before": "8111f052cfebc50c2f781e94ebfc9058307972278617dc87424e399a24f67d41",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 24 JAN 1721\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 24 JAN 1721\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_CECILE_GIROUARD@",
+        "1 FAMS @F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD@",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_FRANCOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MARGUERITE_GIROUARD_1713",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Girouard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 FEB 1713\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MARGUERITE_1713@",
+        "1 BAPM\n2 DATE 16 FEB 1713\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F1305@",
+        "1 FAMS @F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD@",
+        "1 SOUR @S_LAA_B161_ALEXANDRE_GUILLEBO@"
+      ]
+    },
+    {
+      "id": "I40538615080",
+      "kind": "INDI",
+      "before": "afbe93e4ac3d2bf30da779a7e49c8a33a8620e92bd0fc395daa8949e4bc57d2f",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_MADELEINE_CHARLES_BL@",
+        "1 SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+      ]
+    },
+    {
+      "id": "I350039315683",
+      "kind": "INDI",
+      "before": "38cdf65a4f4b8947145bf8eac21ca9ce8d1e821ed272359737bb37dfaf42534d",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B161_MADELEINE_CHARLES_BL@",
+        "1 SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MARIE_JOSEPH_BL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Blanchard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1707",
+        "1 SOUR @S_LAA_B161_MARIE_JOSEPH_BL@",
+        "1 FAMS @F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_JEANNE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Martin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_JEANNE_MARTIN@",
+        "1 FAMS @F_LAA_B161_JEANNE_MARTIN_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_ALEXANDRE_GUILLEBO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre /Guillebo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1708",
+        "1 SOUR @S_LAA_B161_ALEXANDRE_GUILLEBO@",
+        "1 FAMS @F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_LOUIS_DUGAS_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Dugas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1704",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_CLAUDE@",
+        "1 FAMS @F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_THOMAS_JEANSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Jeanson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1719",
+        "1 SOUR @S_LAA_B161_THOMAS_JEANSON@",
+        "1 FAMS @F_LAA_B161_THOMAS_JEANSON_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_LOUIS_DUGAS_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Dugas/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_FRANCOIS@",
+        "1 FAMS @F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD@"
+      ]
+    },
+    {
+      "id": "I350039315692",
+      "kind": "INDI",
+      "before": "662f6761a6d8a010c2db660d6d971298611263af1efc0b541643f527c8f6d3dd",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 2 AUG 1711\n2 PLAC Port-Royal, Acadia",
+        "1 BAPM\n2 DATE 14 FEB 1712\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MARGUERITE_1711@"
+      ]
+    },
+    {
+      "id": "I350039315684",
+      "kind": "INDI",
+      "before": "6c6f30eea73d95b52cd0c2aa67328f6f0b0be4bc092a79e7be83155bb71860d9",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_MARIE_GIROUARD_BURIAL@"
+      ]
+    },
+    {
+      "id": "I48570960681",
+      "kind": "INDI",
+      "before": "73afa1b884509676db63dbffeeddc07db237728400647431e57a576938d77d7f",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 5 NOV 1863\n2 PLAC Saint-Paul-de-Joliette, Québec, Canada",
+        "1 BURI\n2 DATE 7 NOV 1863\n2 PLAC Saint-Paul-de-Joliette, Québec, Canada",
+        "1 SOUR @S_LAA_B161_JOSEPH_FOREST@",
+        "1 FAMS @F_LAA_B161_JOSEPH_FOREST_NADON@",
+        "1 SOUR @S_LAA_B161_MARIE_NADON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MARIE_NADON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Nadon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_MARIE_NADON@",
+        "1 FAMS @F_LAA_B161_JOSEPH_FOREST_NADON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_CHRISTIAN_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christian Ericsson /Uusitalo Mäkelä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1854\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "1 FAMC @F1764@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_TIMOTHEUS_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Timotheus Ericsson /Uusitalo Mäkelä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1857\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "1 FAMC @F1764@",
+        "1 SOUR @S_LAA_B161_TIMOTHEUS_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MATTS_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Ericsson /Uusitalo Mäkelä/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "1 FAMC @F1764@",
+        "1 BIRT\n2 DATE 7 JAN 1860\n2 PLAC Soini, Finland",
+        "1 BAPM\n2 DATE 8 JAN 1860\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_MATTS_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MATHILDA_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilda Ericsdotter /Uusitalo Mäkelä/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "1 FAMC @F1764@",
+        "1 BIRT\n2 DATE FEB 1862\n2 PLAC Soini, Finland",
+        "1 BAPM\n2 DATE FEB 1862\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B161_MATHILDA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I48570960684",
+      "kind": "INDI",
+      "before": "8a6420c98a64015ef8dcccf67e0cb420c7b833eb2b4b771aea44b2e3b96825d8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_JOSEPH_FOREST@"
       ]
     },
     {
@@ -160134,7 +160674,13 @@
         "1 CHIL @I_LAA_B160_ERIC_ERIC_UUSITALO@",
         "1 CHIL @I_LAA_B160_MARIA_LOVISA_ERIC_UUSITALO@",
         "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "1 CHIL @I_LAA_B161_CHRISTIAN_ERIC_UUSITALO@",
+        "1 SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "1 CHIL @I_LAA_B161_TIMOTHEUS_ERIC_UUSITALO@",
+        "1 CHIL @I_LAA_B161_MATTS_ERIC_UUSITALO@",
+        "1 CHIL @I_LAA_B161_MATHILDA_ERIC_UUSITALO@",
+        "1 SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@"
       ]
     },
     {
@@ -160173,6 +160719,246 @@
         "1 WIFE @I_LAA_B160_MARIA_GABRIEL_UUSITALO@",
         "1 CHIL @I_LAA_B160_ERIC_MARIA_SON@",
         "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@"
+      ]
+    },
+    {
+      "id": "F3023",
+      "kind": "FAM",
+      "before": "e1fea298781d8fac6d4495a5577dac939e4dee34020bd5727597c8daf99271fc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_RIGA_ALMANAC@"
+      ]
+    },
+    {
+      "id": "F2526",
+      "kind": "FAM",
+      "before": "eb89957b25ceb997546121c9ca8faa1f48c7b3ebdde9dab29a5a272747d2a378",
+      "drop": [
+        "1 CHIL @I352330950528@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_HELMICH_DROBE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_HELMICH_DROBE@",
+        "1 CHIL @I_LAA_B161_ANNA_DROBE@",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_STOPIUS_DROBE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350119607258@",
+        "1 WIFE @I_LAA_B161_ANNA_DROBE@",
+        "1 MARR\n2 DATE 17 JAN 1563\n2 PLAC Riga, Latvia",
+        "1 SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_FRIEDRICH_BURING_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_FRIEDRICH_BURING@",
+        "1 WIFE @I352330950527@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_MATTHIAS_GOTSCHALK@",
+        "1 WIFE @I352330950530@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_CASPAR_WILKEN_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_CASPAR_WILKEN@",
+        "1 WIFE @I352330950531@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_HERMANN_WITTE_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_HERMANN_WITTE@",
+        "1 WIFE @I352330950533@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_MELCHIOR_SPENKHAUSEN@",
+        "1 WIFE @I352330950535@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350119607260@",
+        "1 WIFE @I_LAA_B161_CATHARINA_LEMCHEN@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_ANNA_DICKENBERCH_STOPIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352330950536@",
+        "1 WIFE @I_LAA_B161_ANNA_DICKENBERCH@",
+        "1 SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ]
+    },
+    {
+      "id": "F1305",
+      "kind": "FAM",
+      "before": "ac102eb164230fa56ebc052eb1698dbb9282d4f18f32460b996f91495b9fbbbd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B161_JEANNE_GIROUARD@",
+        "1 CHIL @I_LAA_B161_MARGUERITE_GIROUARD_1713@",
+        "1 SOUR @S_LAA_B161_MARGUERITE_1713@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_MADELEINE_CHARLES_BL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538615080@",
+        "1 WIFE @I350039315683@",
+        "1 MARR\n2 DATE 3 JAN 1718\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039315682@",
+        "1 WIFE @I_LAA_B161_MARIE_JOSEPH_BL@",
+        "1 MARR\n2 DATE 20 OCT 1727\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_MARIE_JOSEPH_BL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_JEANNE_MARTIN_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039315686@",
+        "1 WIFE @I_LAA_B161_JEANNE_MARTIN@",
+        "1 MARR\n2 DATE 30 SEP 1743\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_JEANNE_MARTIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_ALEXANDRE_GUILLEBO@",
+        "1 WIFE @I_LAA_B161_MARGUERITE_GIROUARD_1713@",
+        "1 MARR\n2 DATE 1 FEB 1734\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_ALEXANDRE_GUILLEBO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_LOUIS_DUGAS_CLAUDE@",
+        "1 WIFE @I350039315689@",
+        "1 MARR\n2 DATE 27 OCT 1734\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_CLAUDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_THOMAS_JEANSON_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_THOMAS_JEANSON@",
+        "1 WIFE @I350039315689@",
+        "1 MARR\n2 DATE 8 JAN 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_THOMAS_JEANSON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B161_LOUIS_DUGAS_FRANCOIS@",
+        "1 WIFE @I350039315681@",
+        "1 MARR\n2 DATE 14 FEB 1740\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B161_LOUIS_DUGAS_FRANCOIS@"
+      ]
+    },
+    {
+      "id": "F775",
+      "kind": "FAM",
+      "before": "97ad4767a0f147298f23aa0188a9276ae5841c149c679f3ca53d15dfebf051ca",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 2 AUG 1791\n2 PLAC L’Assomption, Québec, Canada",
+        "1 SOUR @S_LAA_B161_JOSEPH_FOREST@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_JOSEPH_FOREST_NADON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I48570960681@",
+        "1 WIFE @I_LAA_B161_MARIE_NADON@",
+        "1 MARR\n2 DATE 30 MAY 1842\n2 PLAC Saint-Thomas-de-Joliette, Québec, Canada",
+        "1 SOUR @S_LAA_B161_MARIE_NADON@"
       ]
     },
     {
@@ -173665,6 +174451,16 @@
       "add": [
         "1 TITL NosOrigines 112761 citing Stephen White and PRDH; exact death date unknown, before 4 October 1767",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=112761"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_JEANNE_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p86 original baptism 26 July 1709, Jeanne, daughter of Alexandre Girouard and Marie Le Borgne.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=294"
       ]
     },
     {
@@ -208297,6 +209093,16 @@
       ]
     },
     {
+      "id": "S_LAA_B161_LISA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini deaths UK327 scan17 p25 original: Lisa Ericsdotter Uusitalo died in 1860, age67; exact day not sufficiently legible.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/kuolleet_1830-1885_uk327/17.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH",
       "kind": "SOUR",
       "before": null,
@@ -208304,6 +209110,26 @@
       "add": [
         "1 TITL Soini births UK327 scan6 p2 original: Maria Lovisa born 27 February 1852 baptized 29 February, Uusitalo p134, Eric Gabrielsson and Clara Gustafsdotter.",
         "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_SOINI_UUSITALO_1855_62",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini communion book UK326 scan122 p118 original family moved 1856 p69, Carl Gustaf born1845, Christian1854; widow Lisa Ericsdotter death notation 1860 not yet original confirmed.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1855-1862_uk326/122.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_SOINI_MAKELA_1855_62",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini communion book UK326 scan73 p69 Kuninkaanjoki Mäkelä original: Eric and Clara’s children including Christian1854, Timotheus1857, Matts1860, Mathilda1862. Carl Gustaf born1845.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1855-1862_uk326/73.htm"
       ]
     },
     {
@@ -208324,6 +209150,236 @@
       "add": [
         "1 TITL Soini communion book UK326 scan137 p135 original: elder brother Henric Gabrielsson and wife Lisa Ericsdotter, children; Maria Gabrielsdotter and Eric Henricsson household with children.",
         "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1848-1854_uk326/137.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_RIGA_ALMANAC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL A. Feuereisen, Der älteste Rigasche Almanach und die ersten Kalendermacher in Riga, Rigascher Almanach 1929 p.100: Dr Zacharias Stopius married Anna Ignower, daughter of Riga burgher Hans Ingenover, on 31 October 1574; records office and estates.",
+        "1 WWW https://dom.lndb.lv/data/obj/file/265275.pdf#page=100"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_STOPIUS_PADEL_BROTZE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Släkten Stopius i Riga, cited Jürgen and Caspar Padel diary (published 1886), Latvian Academic Library Brotze vol1 BM01030B and Feuereisen 1929. Two marriages: Anna Drobe 17 Jan 1563 and Anna Ingenover 31 Oct 1574; eight children named in chart after Brotze, but attribution of children to specific wife is uncertain. Death between June 1593 and June 1594.",
+        "1 WWW https://genealogi.sjolunds.se/stopius.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_STOPIUS_CHART",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stopius family chart based on cited Brotze manuscript BM01030B: eight children, one Wendula/Vendula, spouses named. Mother not independently verified for each child.",
+        "1 WWW https://genealogi.sjolunds.se/stopiustree.gif"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARIE_ANNE_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p58 original: Marie Anne Girouard born 16 March 1707 baptized 7 May 1707, parents Alexandre and Marie Le Borgne; inherited 1843 death is not credible.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=186"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_LOUIS_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p29 original: Louis Girouard born 16 January 1705 baptized 11 April 1705, parents Alexandre and Marie Le Borgne.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=83"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARIE_JOSEPH_BL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 20 OCT 1727: Louis Girouard and Marie Joseph Blanchard, daughter of Antoine and Elizabeth Terriau.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1636"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARIE_JOSEPHE_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p142 original: Marie Josephe Girouard born and baptized 11 June 1716.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=612"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_LOUIS_DUGAS_CLAUDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 27 OCT 1734: Marie Josephe Girouard and Louis Dugas, son of deceased Claude and Marguerite Bourg.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2035"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_THOMAS_JEANSON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 8 JAN 1742: Widow Marie Josephe Girouard and Thomas Jeanson, son of deceased Guillaume and Elizabeth Corporon.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2526"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_PIERRE_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p160 original Pierre born 1 Nov 1718 baptized 2 Nov, Alexandre Girouard and Marie Le Borgne.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=739"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_JEANNE_MARTIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 30 SEP 1743: Pierre Girouard and Jeanne Martin, daughter of Charles and Jeanne Comeau.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2652"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_CECILE_GIROUARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p176 original Cécile born and baptized 24 Jan 1721, Alexandre Girouard and Marie Le Borgne.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=850"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_LOUIS_DUGAS_FRANCOIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 14 FEB 1740: Cécile Girouard and Louis Dugas, son of François and Claire Bourg (distinct from Louis son of Claude).",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2405"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARGUERITE_1713",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p117 original Marguerite Girouard born15 Feb 1713 bap16 Feb, Alexandre Girouard and Marie Le Borgne, distinct from 1711 child.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=447"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_ALEXANDRE_GUILLEBO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives original parish marriage 1 FEB 1734: Marguerite Girouard and Alexandre Guillebo, son of Charles and Anne Bourg.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1985"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MADELEINE_GIROUARD_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p320 original marriage 3 Jan 1718 Madeleine Girouard and Charles Blanchard (deceased parents Guillaume and Huguette identified).",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1332"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARGUERITE_1711",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 original Marguerite born 2 Aug 1711, baptized 14 Feb 1712, distinct older sister; later child born 1713.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=397"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARIE_GIROUARD_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26 p349 original 1709 Marie Girouard burial age 11, parents not named; inherited death attribution uncertain; distinct eldest Marie reportedly married in 1711.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1456"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_JOSEPH_FOREST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 112717 register-citing compiled genealogy gives Joseph Forest death 5 Nov 1863 age94, burial7 Nov St-Paul de Joliette; first wife died 19 Mar1840, remarried 30 May1842. Original scans not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Forest_Joseph&pid=112717"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MARIE_NADON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1547764 citing Saint-Thomas-de-Joliette repertory 1841–1992: Marie Nadon daughter Joachim Nadon and Thérèse Deveau/Jolicoeur, second marriage to Joseph Forest 30 May 1842. Original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Nadon_Marie&pid=1547764"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_TIMOTHEUS_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan35 p60 first row original: Timotheus 1857, Erik Gabrielsson Mäkelä and Clara Gustafsdotter; probable April29/May3, exact day withheld.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/35.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MATTS_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan42 p75 original: Matts born7 Jan1860 baptized8 Jan1860, Erik Gabrielsson Mäkelä and Clara Gustafsdotter, household69.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/42.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B161_MATHILDA_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan49 p89 original: Mathilda born and baptized February1862, household69, Erik Gabrielsson Mäkelä and Clara Gustafsdotter. Exact day not asserted.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/49.htm"
       ]
     },
     {
@@ -212216,6 +213272,14 @@
       "retire": true
     },
     {
+      "id": "I352330950528",
+      "kind": "INDI",
+      "before": "e5f4f0268ec58260bd0f3ed266810494bea478a66bb274ec7b1e40caea66c115",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -212734,6 +213798,10 @@
     [
       "I352061115675",
       "I352061115679"
+    ],
+    [
+      "I352330950528",
+      "I352330950535"
     ]
   ],
   "aliasHistoricalYears": [

@@ -14204,11 +14204,16 @@
     {
       "id": "I48570991437",
       "take": [
-        "DEAT"
+        "DEAT",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_JEANNE_GIROUARD@"
       ],
       "drop": [
         "DEAT",
-        "FAMS @F1267@"
+        "FAMS @F1267@",
+        "BIRT",
+        "BAPM"
       ]
     },
     {
@@ -45233,7 +45238,9 @@
         "FAMS @F_LAA_B160_GABRIEL_LISA@",
         "BIRT",
         "SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
-        "SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@"
+        "SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "DEAT",
+        "SOUR @S_LAA_B161_LISA_DEATH@"
       ],
       "drop": []
     },
@@ -45246,7 +45253,9 @@
         "SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
         "SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
         "SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@",
+        "SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@"
       ],
       "drop": []
     },
@@ -45312,9 +45321,13 @@
     {
       "id": "I_LAA_B160_CARL_GUSTAF_ERIC_UUSITALO",
       "take": [
-        "FAMC @F1764@"
+        "FAMC @F1764@",
+        "BIRT",
+        "SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B160_ERIC_ERIC_UUSITALO",
@@ -45345,7 +45358,9 @@
       "take": [
         "SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
         "SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@",
+        "SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@"
       ],
       "drop": []
     },
@@ -45402,6 +45417,391 @@
       "id": "I_LAA_B160_ERIC_MARIA_SON",
       "take": [
         "FAMC @F_LAA_B160_MARIA_UNNAMED_FATHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119607259",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B161_RIGA_ALMANAC@",
+        "SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "NOTE Inherited 1535 and father 1525 cannot both be accurate; published marriage documents name father Hans. Birth date unknown; another pedigree gives 1554 without original citation. Retained only before-marriage bound."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352048613870",
+      "take": [
+        "SOUR @S_LAA_B161_RIGA_ALMANAC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119607258",
+      "take": [
+        "SOUR @S_LAA_B161_RIGA_ALMANAC@",
+        "SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "DEAT",
+        "FAMS @F_LAA_B161_STOPIUS_DROBE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_ANNA_DROBE",
+      "take": [
+        "FAMC @F_LAA_B161_HELMICH_DROBE@",
+        "FAMS @F_LAA_B161_STOPIUS_DROBE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_HELMICH_DROBE",
+      "take": [
+        "FAMS @F_LAA_B161_HELMICH_DROBE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950535",
+      "take": [
+        "_LAA_ALIAS @I352330950528@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@",
+        "FAMS @F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_FRIEDRICH_BURING",
+      "take": [
+        "FAMS @F_LAA_B161_FRIEDRICH_BURING_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950527",
+      "take": [
+        "FAMS @F_LAA_B161_FRIEDRICH_BURING_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_MATTHIAS_GOTSCHALK",
+      "take": [
+        "FAMS @F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950530",
+      "take": [
+        "FAMS @F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_CASPAR_WILKEN",
+      "take": [
+        "FAMS @F_LAA_B161_CASPAR_WILKEN_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950531",
+      "take": [
+        "FAMS @F_LAA_B161_CASPAR_WILKEN_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_HERMANN_WITTE",
+      "take": [
+        "FAMS @F_LAA_B161_HERMANN_WITTE_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950533",
+      "take": [
+        "FAMS @F_LAA_B161_HERMANN_WITTE_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_MELCHIOR_SPENKHAUSEN",
+      "take": [
+        "FAMS @F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_CATHARINA_LEMCHEN",
+      "take": [
+        "FAMS @F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350119607260",
+      "take": [
+        "FAMS @F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_ANNA_DICKENBERCH",
+      "take": [
+        "FAMS @F_LAA_B161_ANNA_DICKENBERCH_STOPIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352330950536",
+      "take": [
+        "FAMS @F_LAA_B161_ANNA_DICKENBERCH_STOPIUS@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350117771137",
+      "take": [
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039315688",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_MARIE_ANNE_GIROUARD@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350039315682",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_LOUIS_GIROUARD@",
+        "FAMS @F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD@",
+        "SOUR @S_LAA_B161_MARIE_JOSEPH_BL@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350039315689",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_MARIE_JOSEPHE_GIROUARD@",
+        "FAMS @F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD@",
+        "SOUR @S_LAA_B161_LOUIS_DUGAS_CLAUDE@",
+        "FAMS @F_LAA_B161_THOMAS_JEANSON_GIROUARD@",
+        "SOUR @S_LAA_B161_THOMAS_JEANSON@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350039315686",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_PIERRE_GIROUARD@",
+        "FAMS @F_LAA_B161_JEANNE_MARTIN_GIROUARD@",
+        "SOUR @S_LAA_B161_JEANNE_MARTIN@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350039315681",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_CECILE_GIROUARD@",
+        "FAMS @F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD@",
+        "SOUR @S_LAA_B161_LOUIS_DUGAS_FRANCOIS@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MARGUERITE_GIROUARD_1713",
+      "take": [
+        "BAPM",
+        "FAMC @F1305@",
+        "FAMS @F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD@",
+        "SOUR @S_LAA_B161_ALEXANDRE_GUILLEBO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615080",
+      "take": [
+        "FAMS @F_LAA_B161_MADELEINE_CHARLES_BL@",
+        "SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039315683",
+      "take": [
+        "FAMS @F_LAA_B161_MADELEINE_CHARLES_BL@",
+        "SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_MARIE_JOSEPH_BL",
+      "take": [
+        "FAMS @F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_JEANNE_MARTIN",
+      "take": [
+        "FAMS @F_LAA_B161_JEANNE_MARTIN_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_ALEXANDRE_GUILLEBO",
+      "take": [
+        "FAMS @F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_LOUIS_DUGAS_CLAUDE",
+      "take": [
+        "FAMS @F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_THOMAS_JEANSON",
+      "take": [
+        "FAMS @F_LAA_B161_THOMAS_JEANSON_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_LOUIS_DUGAS_FRANCOIS",
+      "take": [
+        "FAMS @F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039315692",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_MARGUERITE_1711@"
+      ],
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I350039315684",
+      "take": [
+        "SOUR @S_LAA_B161_MARIE_GIROUARD_BURIAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I48570960681",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B161_JOSEPH_FOREST@",
+        "FAMS @F_LAA_B161_JOSEPH_FOREST_NADON@",
+        "SOUR @S_LAA_B161_MARIE_NADON@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MARIE_NADON",
+      "take": [
+        "FAMS @F_LAA_B161_JOSEPH_FOREST_NADON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_CHRISTIAN_ERIC_UUSITALO",
+      "take": [
+        "FAMC @F1764@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_TIMOTHEUS_ERIC_UUSITALO",
+      "take": [
+        "FAMC @F1764@",
+        "SOUR @S_LAA_B161_TIMOTHEUS_BIRTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B161_MATTS_ERIC_UUSITALO",
+      "take": [
+        "FAMC @F1764@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_MATTS_BIRTH@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B161_MATHILDA_ERIC_UUSITALO",
+      "take": [
+        "FAMC @F1764@",
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B161_MATHILDA_BIRTH@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I48570960684",
+      "take": [
+        "SOUR @S_LAA_B161_JOSEPH_FOREST@"
       ],
       "drop": []
     }
@@ -61452,7 +61852,13 @@
         "CHIL @I_LAA_B160_ERIC_ERIC_UUSITALO@",
         "CHIL @I_LAA_B160_MARIA_LOVISA_ERIC_UUSITALO@",
         "SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
-        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+        "SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@",
+        "CHIL @I_LAA_B161_CHRISTIAN_ERIC_UUSITALO@",
+        "SOUR @S_LAA_B161_SOINI_MAKELA_1855_62@",
+        "CHIL @I_LAA_B161_TIMOTHEUS_ERIC_UUSITALO@",
+        "CHIL @I_LAA_B161_MATTS_ERIC_UUSITALO@",
+        "CHIL @I_LAA_B161_MATHILDA_ERIC_UUSITALO@",
+        "SOUR @S_LAA_B161_SOINI_UUSITALO_1855_62@"
       ],
       "drop": []
     },
@@ -61468,6 +61874,127 @@
     },
     {
       "id": "F_LAA_B160_MARIA_UNNAMED_FATHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F3023",
+      "take": [
+        "SOUR @S_LAA_B161_RIGA_ALMANAC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2526",
+      "take": [
+        "SOUR @S_LAA_B161_STOPIUS_PADEL_BROTZE@",
+        "SOUR @S_LAA_B161_STOPIUS_CHART@"
+      ],
+      "drop": [
+        "CHIL @I352330950528@"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_HELMICH_DROBE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_STOPIUS_DROBE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_FRIEDRICH_BURING_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_MATTHIAS_GOTSCHALK_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_CASPAR_WILKEN_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_HERMANN_WITTE_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_MELCHIOR_SPENKHAUSEN_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_CATHARINA_LEMCHEN_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_ANNA_DICKENBERCH_STOPIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1305",
+      "take": [
+        "SOUR @S_LAA_B161_JEANNE_GIROUARD@",
+        "CHIL @I_LAA_B161_MARGUERITE_GIROUARD_1713@",
+        "SOUR @S_LAA_B161_MARGUERITE_1713@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_MADELEINE_CHARLES_BL",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_MARIE_JOSEPH_BL_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_JEANNE_MARTIN_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_ALEXANDRE_GUILLEBO_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_LOUIS_DUGAS_CLAUDE_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_THOMAS_JEANSON_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B161_LOUIS_DUGAS_FRANCOIS_GIROUARD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F775",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B161_JOSEPH_FOREST@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B161_JOSEPH_FOREST_NADON",
       "take": [],
       "drop": []
     }
@@ -61877,7 +62404,8 @@
     "I350137279594",
     "I350147785192",
     "F2879",
-    "I350157057288"
+    "I350157057288",
+    "I352330950528"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -61939,7 +62467,8 @@
     "I352549398529",
     "I352549398530",
     "I352549398532",
-    "I352061115658"
+    "I352061115658",
+    "I352330950528"
   ],
   "retainAliasRecords": [
     {

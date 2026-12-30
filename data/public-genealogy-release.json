@@ -98308,7 +98308,9 @@
         "1 BIRT\n2 DATE 16 OCT 1643\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 BAPM\n2 DATE 16 OCT 1643\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 FAMC @F53@",
-        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_CLAUDE_LALOY@"
       ]
     },
     {
@@ -98322,7 +98324,9 @@
         "1 BIRT\n2 DATE 8 APR 1646\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 BAPM\n2 DATE 8 APR 1646\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 FAMC @F53@",
-        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_SASLOT_LOUYSE@"
       ]
     },
     {
@@ -98336,7 +98340,9 @@
         "1 BIRT\n2 DATE 2 SEP 1650\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 BAPM\n2 DATE 2 SEP 1650\n2 PLAC Nocé, Saint-Martin, Orne, France",
         "1 FAMC @F53@",
-        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_GUYOT_MARIE@"
       ]
     },
     {
@@ -98378,6 +98384,278 @@
         "1 BIRT\n2 DATE BEF 1 MAR 1676",
         "1 BAPM\n2 DATE 28 FEB 1676\n2 PLAC Montréal, Québec, Canada",
         "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
+      ]
+    },
+    {
+      "id": "I350156906136",
+      "kind": "INDI",
+      "before": "b7209edaafdfc078826651a8b4a71f94cd03491d0e6bab4ae95016661750900f",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@",
+        "1 DEAT\n2 DATE BET FEB 1275 AND 1278"
+      ]
+    },
+    {
+      "id": "I350156906220",
+      "kind": "INDI",
+      "before": "50a599fddabdef6ada8661fb362316505c093b63b11fdb5d7726eff366a022f6",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I350156905979",
+      "kind": "INDI",
+      "before": "0e5d701b2fdbd48b9342774418b8ccbbb352346a0b773a637cd5645d2becd0aa",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 DEAT\n2 DATE BET DEC 1329 AND 16 JUN 1334"
+      ]
+    },
+    {
+      "id": "I350156906021",
+      "kind": "INDI",
+      "before": "6c014e09cdad9ddb17ccc845d9fa5627777421a023e33d1ea6ae2f1f57e5a45e",
+      "drop": [
+        "1 NAME nes /de Termes/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 NAME Agnès /de Termes/\n2 GIVN Agnès\n2 SURN de Termes"
+      ]
+    },
+    {
+      "id": "I350156901741",
+      "kind": "INDI",
+      "before": "e41578611e6a477fb1f42c335d5bfc480669dd0ee984bc5eda0f99c64307f074",
+      "drop": [
+        "1 FAMC @F2123@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 DEAT\n2 DATE BEF JUN 1385",
+        "1 FAMC @F_LAA_B129_EDOUARD_I@"
+      ]
+    },
+    {
+      "id": "I350156900162",
+      "kind": "INDI",
+      "before": "6cfa15a38a92f3e025e22c769b8875d9c82cedac02878c903b9fe55382096596",
+      "drop": [
+        "1 NAME Marquerite /de Roye/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@",
+        "1 NAME Marguerite /de Hougart/\n2 GIVN Marguerite\n2 SURN de Hougart",
+        "1 NAME Marguerite /de Roye/"
+      ]
+    },
+    {
+      "id": "I350156893991",
+      "kind": "INDI",
+      "before": "cd90049631f28234c5d562c84817b275157728ba2536ce45bebbd4ca76ddc9a4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_HENRI_III_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri III /du Bois/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1 JAN 1350\n2 PLAC Calais, France",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 FAMC @F2123@",
+        "1 FAMS @F_LAA_B129_HENRI_III_ETREPY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_AGNES_ETREPY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /d’Etrépy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 FAMS @F_LAA_B129_HENRI_III_ETREPY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_EDOUARD_I_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edouard I /du Bois/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 FAMC @F_LAA_B129_HENRI_III_ETREPY@",
+        "1 FAMS @F_LAA_B129_EDOUARD_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_DUBOIS_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /du Bois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 FAMC @F432@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_DUBOIS_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /du Bois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 FAMC @F432@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_JEANNE_LALOY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Laloy/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1653\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_CLAUDE_LALOY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_HENRY_SASLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henry /Saslot/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1657\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_SASLOT_LOUYSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_ANDRE_GUYOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Guyot/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1644\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_GUYOT_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_FRANCOISE_LAPORTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1680\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMC @F_LAA_B129_CLAUDE_LALOY@",
+        "1 FAMS @F_LAA_B129_FRANCOIS_BRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_JEANNE_LAPORTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1677\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMC @F_LAA_B129_CLAUDE_LALOY@",
+        "1 FAMS @F_LAA_B129_PIERRE_MANCHON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_CATHERINE_LAPORTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1683\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMC @F_LAA_B129_CLAUDE_LALOY@",
+        "1 FAMS @F_LAA_B129_CHARLES_CHAUMIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_FRANCOIS_BRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Bry/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1681\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_FRANCOIS_BRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_PIERRE_MANCHON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Manchon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1680\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_PIERRE_MANCHON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B129_CHARLES_CHAUMIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Chaumier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1679\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@",
+        "1 FAMS @F_LAA_B129_CHARLES_CHAUMIER@"
       ]
     },
     {
@@ -134921,6 +135199,154 @@
         "1 CHIL @I_LAA_B128_LAPORTE_CLAUDE@",
         "1 CHIL @I_LAA_B128_LAPORTE_LOUYSE@",
         "1 CHIL @I_LAA_B128_LAPORTE_MARIE@"
+      ]
+    },
+    {
+      "id": "F2100",
+      "kind": "FAM",
+      "before": "3d0579a40e29c33edd7e4ef19d0f7be89f58a02e4a4052946fa807e7fb137418",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F2123",
+      "kind": "FAM",
+      "before": "72a87e1f01be400b5fefec5c2f3eaf5f788dae635fc6255f23784c8322a15cfb",
+      "drop": [
+        "1 CHIL @I350156901741@"
+      ],
+      "add": [
+        "1 CHIL @I_LAA_B129_HENRI_III_DUBOIS@",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F432",
+      "kind": "FAM",
+      "before": "efadcaaa44cc3cd769411b9821d3fd68111b92d32c9f4531d2df0a196e7292b0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@",
+        "1 CHIL @I_LAA_B129_DUBOIS_JEANNE@",
+        "1 CHIL @I_LAA_B129_DUBOIS_MARIE@"
+      ]
+    },
+    {
+      "id": "F2178",
+      "kind": "FAM",
+      "before": "0bbe805e8f1c5107b89f138eb6f0429f951cbfb852bf57dc3c8c77ca250c22cb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "F1097",
+      "kind": "FAM",
+      "before": "3e5b0eca9ba1a7cf5979d016db94e7bbd26f3926506da2f2c012efbaa9e9939b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B129_DUBOIS_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_HENRI_III_ETREPY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_HENRI_III_DUBOIS@",
+        "1 WIFE @I_LAA_B129_AGNES_ETREPY@",
+        "1 CHIL @I_LAA_B129_EDOUARD_I_DUBOIS@",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_EDOUARD_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_EDOUARD_I_DUBOIS@",
+        "1 CHIL @I350156901741@",
+        "1 SOUR @S_LAA_B129_DUBOIS_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_CLAUDE_LALOY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B128_LAPORTE_CLAUDE@",
+        "1 WIFE @I_LAA_B129_JEANNE_LALOY@",
+        "1 CHIL @I_LAA_B129_FRANCOISE_LAPORTE@",
+        "1 CHIL @I_LAA_B129_JEANNE_LAPORTE@",
+        "1 CHIL @I_LAA_B129_CATHERINE_LAPORTE@",
+        "1 MARR\n2 DATE 7 JAN 1672\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_SASLOT_LOUYSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_HENRY_SASLOT@",
+        "1 WIFE @I_LAA_B128_LAPORTE_LOUYSE@",
+        "1 MARR\n2 DATE 17 FEB 1681\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_GUYOT_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_ANDRE_GUYOT@",
+        "1 WIFE @I_LAA_B128_LAPORTE_MARIE@",
+        "1 MARR\n2 DATE 14 MAR 1669\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_FRANCOIS_BRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_FRANCOIS_BRY@",
+        "1 WIFE @I_LAA_B129_FRANCOISE_LAPORTE@",
+        "1 MARR\n2 DATE 29 JAN 1703\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_PIERRE_MANCHON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_PIERRE_MANCHON@",
+        "1 WIFE @I_LAA_B129_JEANNE_LAPORTE@",
+        "1 MARR\n2 DATE 3 AUG 1706\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B129_CHARLES_CHAUMIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B129_CHARLES_CHAUMIER@",
+        "1 WIFE @I_LAA_B129_CATHERINE_LAPORTE@",
+        "1 MARR\n2 DATE 21 JUN 1707\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B129_LAPORTE_MARRIAGES@"
       ]
     },
     {
@@ -172960,6 +173386,36 @@
       "add": [
         "1 TITL Paul the Deacon, Historia Langobardorum I.27 names Rodelinda wife of Audoin and mother of Alboin. Procopius VIII.25 calls the betrothed Thuringian princess unnamed; equivalence and Grasulf parentage unverified.",
         "1 WWW https://www.elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B129_LAPORTE_MARRIAGES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 2660, FQSG reproduction: Nocé Saint-Martin marriages of Claude, Louyse and Marie Laporte and Claude’s three daughters (1672–1707); original registers not inspected.",
+        "1 WWW https://www.mesaieux.com/pionnier/jacques_laporte-st-georges/2660_0_m"
+      ]
+    },
+    {
+      "id": "S_LAA_B129_DUBOIS_CHARTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Medieval Lands, Champagne Porcien Rethel Grandpre, refs 571–629 and 638–662: 16 Jun 1334 charter names Henri III and wife Agnès; Moret and reconstructed Edouard I/II succession (not independently proved by a single charter); 1368 co-heirs, 1385 widow and minors; 1391 daughters. Original charters not inspected.",
+        "1 WWW https://fmg.ac/Projects/MedLands/champorret.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B129_DUBOIS_UNCERTAIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Medieval Lands, du Bois reconstruction: earlier relationships through Henri I and Jean are uncertain, and Marguerite de Roye descent is not substantiated; distinguish documented people from a continuous proven pedigree.",
+        "1 WWW https://fmg.ac/Projects/MedLands/champorret.htm"
       ]
     },
     {

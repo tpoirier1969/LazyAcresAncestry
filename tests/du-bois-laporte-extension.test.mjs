@@ -1,0 +1,16 @@
+import assert from 'node:assert/strict';
+import {readFileSync,readdirSync} from 'node:fs';
+import {applyPublicGenealogyRelease,gedcomBlocks,gedcomHeader} from '../src/public-genealogy-release.js';
+import {reconcileGedcom} from '../src/gedcom-reconciliation.js';
+import {parseGedcomFamilies,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
+const source=readFileSync(readdirSync(new URL('..',import.meta.url)).find(p=>p.endsWith('.ged')),'utf8');
+const patch=JSON.parse(readFileSync(new URL('../data/public-genealogy-release.json',import.meta.url),'utf8'));
+const txt=await applyPublicGenealogyRelease(reconcileGedcom(source),patch);
+const x=parseGedcomFamilies(txt), blocks=new Map(gedcomBlocks(txt).map(b=>[gedcomHeader(b)?.[1],b]));assert.deepEqual(validateGedcomFamilyGraph(x),[]);
+assert.deepEqual(x.families.get('F2123').children,['I_LAA_B129_HENRI_III_DUBOIS']);
+assert.deepEqual(x.families.get('F_LAA_B129_HENRI_III_ETREPY').children,['I_LAA_B129_EDOUARD_I_DUBOIS']);
+assert.deepEqual(x.families.get('F_LAA_B129_EDOUARD_I').children,['I350156901741']);
+assert.deepEqual(x.families.get('F432').children,['I350156893991','I_LAA_B129_DUBOIS_JEANNE','I_LAA_B129_DUBOIS_MARIE']);
+assert.equal(x.families.get('F_LAA_B129_CLAUDE_LALOY').children.length,3);
+assert.match(blocks.get('S_LAA_B129_DUBOIS_UNCERTAIN'),/uncertain/);
+console.log('du Bois and Laporte extended',x.individuals.size,x.families.size);

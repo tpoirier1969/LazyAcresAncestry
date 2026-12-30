@@ -862,9 +862,14 @@
       "id": "I40538616407",
       "kind": "INDI",
       "before": "b4037e3d074f8169702fce6022a22a6cd04ed0775a2f468d6f53fa45e90a5209",
-      "drop": [],
+      "drop": [
+        "1 DEAT Y"
+      ],
       "add": [
-        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+        "1 SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@",
+        "1 DEAT\n2 DATE BEF 6 NOV 1758",
+        "1 SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
       ]
     },
     {
@@ -15299,9 +15304,16 @@
       "id": "I40538616514",
       "kind": "INDI",
       "before": "a537411139c0b15e5d8e98fab3f93d00ce7bc8bd445b2c8d305b40e8b5add985",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
       "add": [
-        "1 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+        "1 SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@",
+        "1 BIRT\n2 DATE ABT 1650\n2 PLAC Port Royal, Acadia",
+        "1 DEAT\n2 DATE AFT 28 AUG 1714",
+        "1 SOUR @S_LAA_B144_MICHEL_1714_CENSUS@",
+        "1 SOUR @S_LAA_B144_MICHEL_WHITE@"
       ]
     },
     {
@@ -107921,7 +107933,10 @@
         "1 SOUR @S_LAA_B143_NOS_1648411@",
         "1 BAPM\n2 DATE 27 JUN 1815\n2 PLAC Bonaventure, Québec, Canada",
         "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
-        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 DEAT\n2 DATE 24 JAN 1883\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 26 JAN 1883\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_PASTEUR_BABIN_ORIGINALS@"
       ]
     },
     {
@@ -107935,7 +107950,10 @@
         "1 BIRT\n2 DATE 30 NOV 1823\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B143_NOS_1648412@",
         "1 BAPM\n2 DATE 1 DEC 1823\n2 PLAC Bonaventure, Québec, Canada",
-        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+        "1 FAMS @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 DEAT\n2 DATE 31 MAR 1903\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 2 APR 1903\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_PASTEUR_BABIN_ORIGINALS@"
       ]
     },
     {
@@ -108211,7 +108229,8 @@
         "1 DEAT\n2 DATE 23 SEP 1943",
         "1 SOUR @S_LAA_B143_NOS_482222@",
         "1 FAMC @F_LAA_B143_AUGUSTIN1855@",
-        "1 FAMS @F_LAA_B143_PAMPHILE@"
+        "1 FAMS @F_LAA_B143_PAMPHILE@",
+        "1 SOUR @S_LAA_B144_PAMPHILE_RECRUIT@"
       ]
     },
     {
@@ -108226,6 +108245,275 @@
         "1 DEAT\n2 DATE 31 JUL 1976",
         "1 SOUR @S_LAA_B143_NOS_482221@",
         "1 FAMS @F_LAA_B143_PAMPHILE@"
+      ]
+    },
+    {
+      "id": "I40538615948",
+      "kind": "INDI",
+      "before": "fa8b5cbf550e94c1a9cab3524de87a849548d807a2eccb9b79c806f4d5568181",
+      "drop": [
+        "1 FAMS @F200@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 6 NOV 1758",
+        "1 SOUR @S_LAA_B144_MADELEINE_MICHEL_DGFA@",
+        "1 SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "1 SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_STANISLAS_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislas /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 AUG 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "1 BAPM\n2 DATE 3 AUG 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_JEAN_LOUIS_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Louis /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 SEP 1864\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "1 BAPM\n2 DATE 5 SEP 1864\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_EUPHROSINE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Euphrosine /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 APR 1867\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "1 BAPM\n2 DATE 9 APR 1867\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_PIERRE_BONAVENTURE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre-Bonaventure /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 SEP 1870\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "1 BAPM\n2 DATE 7 SEP 1870\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_FLAVIE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Flavie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 FEB 1889\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 BAPM\n2 DATE 9 FEB 1889\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_IDA_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Angélique-Ida /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 APR 1890\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 BAPM\n2 DATE 26 APR 1890\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_GRACIEUSE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose-Gracieuse /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 SEP 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 26 AUG 1925\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 BAPM\n2 DATE 19 SEP 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "1 BURI\n2 DATE 28 AUG 1925\n2 PLAC Bonaventure, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_ANNETTE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Annette /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 OCT 1895\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 BAPM\n2 DATE 19 OCT 1895\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_THEODULE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Théodule /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 SEP 1898\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 6 AUG 1928\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 BAPM\n2 DATE 28 SEP 1898\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "1 BURI\n2 DATE 8 AUG 1928\n2 PLAC Bonaventure, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_JAPHET_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Augustin-Japhet /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 MAY 1900\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 26 JUN 2017",
+        "1 SOUR @S_LAA_B144_JAPHET_BAPTISM@",
+        "1 BAPM\n2 DATE 24 MAY 1900\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMS @F_LAA_B144_JAPHET_PAQUET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_JEANNE_PAQUET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Paquet/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 26 JUN 2017",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMS @F_LAA_B144_JAPHET_PAQUET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_ANNETTE_JAPHET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Annette /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1924",
+        "1 DEAT\n2 DATE 26 JUN 2017\n2 PLAC Saint-Quentin, New Brunswick, Canada",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMC @F_LAA_B144_JAPHET_PAQUET@",
+        "1 FAMS @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_GUSTAVE_LEVESQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustave /Levesque/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 JUN 2017",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMS @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_BERNARDOISE_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Bernardoise /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 MAR 1928\n2 PLAC Port-Alfred, Québec",
+        "1 DEAT\n2 DATE 7 MAR 1928\n2 PLAC Port-Alfred, Québec",
+        "1 SOUR @S_LAA_B144_BERNARDOISE@",
+        "1 BAPM\n2 DATE 2 MAR 1928\n2 PLAC Port-Alfred, Québec",
+        "1 FAMC @F_LAA_B144_JAPHET_PAQUET@"
+      ]
+    },
+    {
+      "id": "I40538616486",
+      "kind": "INDI",
+      "before": "f24e96ea28b4e341169246971f6042e3e5f25d140107ae2bcffe894c51c45720",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT",
+        "1 BURI"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1734\n2 PLAC Beaubassin, Acadia",
+        "1 DEAT\n2 DATE 19 NOV 1759\n2 PLAC Saint-Charles-de-Bellechasse, Québec",
+        "1 BURI\n2 DATE 20 NOV 1759\n2 PLAC Saint-Charles-de-Bellechasse, Québec",
+        "1 SOUR @S_LAA_B144_MADELEINE_POIRIER_BMS@",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "1 FAMS @F_LAA_B144_SIMON_MADELEINE@",
+        "1 SOUR @S_LAA_PRIOR_PUBLIC_CITATION_I40574925314@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_SIMON_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Hébert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1737",
+        "1 DEAT\n2 DATE 1786",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "1 SOUR @S_LAA_B144_NOS_412717@",
+        "1 FAMS @F_LAA_B144_SIMON_MADELEINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_MARGARET_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Hébert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 NOV 1759\n2 PLAC Saint-Charles-de-Bellechasse, Québec",
+        "1 DEAT\n2 DATE 21 AUG 1760",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "1 BAPM\n2 DATE 23 NOV 1759\n2 PLAC Saint-Charles-de-Bellechasse, Québec",
+        "1 SOUR @S_LAA_B144_MADELEINE_INFANT_DEATH@",
+        "1 FAMC @F_LAA_B144_SIMON_MADELEINE@"
       ]
     },
     {
@@ -108427,9 +108715,17 @@
       "id": "F199",
       "kind": "FAM",
       "before": "7933bb6a41b2dcea84bb54b36730c1d7942780f599b6a7d07d69b81dcc5c9fa6",
-      "drop": [],
+      "drop": [
+        "1 CHIL @I40574925314@",
+        "1 MARR"
+      ],
       "add": [
-        "1 CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@"
+        "1 CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@",
+        "1 MARR\n2 DATE ABT 1732",
+        "1 SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "1 SOUR @S_LAA_B144_MADELEINE_MICHEL_DGFA@",
+        "1 SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
       ]
     },
     {
@@ -148704,7 +149000,12 @@
         "1 CHIL @I_LAA_B143_MARIE_ROSE_POIRIER@",
         "1 SOUR @S_LAA_B143_NOS_2344795@",
         "1 CHIL @I_LAA_B143_AUGUSTIN_POIRIER1855@",
-        "1 SOUR @S_LAA_B143_NOS_2327413@"
+        "1 SOUR @S_LAA_B143_NOS_2327413@",
+        "1 CHIL @I_LAA_B144_STANISLAS_POIRIER@",
+        "1 SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "1 CHIL @I_LAA_B144_JEAN_LOUIS_POIRIER@",
+        "1 CHIL @I_LAA_B144_EUPHROSINE_POIRIER@",
+        "1 CHIL @I_LAA_B144_PIERRE_BONAVENTURE_POIRIER@"
       ]
     },
     {
@@ -148826,7 +149127,15 @@
         "1 MARR\n2 DATE 29 SEP 1887\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B143_NOS_2327414@",
         "1 CHIL @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
-        "1 SOUR @S_LAA_B143_NOS_482222@"
+        "1 SOUR @S_LAA_B143_NOS_482222@",
+        "1 CHIL @I_LAA_B144_FLAVIE_POIRIER@",
+        "1 SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "1 CHIL @I_LAA_B144_IDA_POIRIER@",
+        "1 CHIL @I_LAA_B144_GRACIEUSE_POIRIER@",
+        "1 CHIL @I_LAA_B144_ANNETTE_POIRIER@",
+        "1 CHIL @I_LAA_B144_THEODULE_POIRIER@",
+        "1 CHIL @I_LAA_B144_JAPHET_POIRIER@",
+        "1 SOUR @S_LAA_B144_JAPHET_BAPTISM@"
       ]
     },
     {
@@ -148839,6 +149148,68 @@
         "1 WIFE @I_LAA_B143_CEDULIE_ARSENAULT@",
         "1 MARR\n2 DATE 1 JUL 1919\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B143_NOS_482221@"
+      ]
+    },
+    {
+      "id": "F597",
+      "kind": "FAM",
+      "before": "9e7426d0d75128597643f7a5d9165b6bbc1441bc4856f00a1c48b4fc1db11da6",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1647",
+        "1 SOUR @S_LAA_B144_MICHEL_WHITE@"
+      ]
+    },
+    {
+      "id": "F557",
+      "kind": "FAM",
+      "before": "6299fd96c2c5fe5c8ee949755def357e5314f886603fb9d7bb456b15130139a8",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE ABT 1705\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_B144_PIERRE_POIRIER_AGNES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B144_JAPHET_PAQUET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B144_JAPHET_POIRIER@",
+        "1 WIFE @I_LAA_B144_JEANNE_PAQUET@",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 CHIL @I_LAA_B144_ANNETTE_JAPHET@",
+        "1 CHIL @I_LAA_B144_BERNARDOISE_POIRIER@",
+        "1 SOUR @S_LAA_B144_BERNARDOISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B144_ANNETTE_LEVESQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B144_GUSTAVE_LEVESQUE@",
+        "1 WIFE @I_LAA_B144_ANNETTE_JAPHET@",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B144_SIMON_MADELEINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B144_SIMON_HEBERT@",
+        "1 WIFE @I40538616486@",
+        "1 MARR\n2 DATE 6 NOV 1758\n2 PLAC Saint-Charles-de-Bellechasse, Québec",
+        "1 SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "1 CHIL @I_LAA_B144_MARGARET_HEBERT@"
       ]
     },
     {
@@ -149569,6 +149940,26 @@
       "add": [
         "1 TITL Beaubassin census of 1714: Pierre and Jean-Baptiste Poirier households",
         "1 WWW https://data2.archives.ca/e/e081/e002014497.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_BERNARD_POIRIER_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited original Drouin Saint-Charles-de-Bellechasse marriage Simon Hébert and Magdeleine Poirier 6 Nov1758 and White DGFA p1333 states Bernard deceased before marriage. Exact death place/date not known.",
+        "1 WWW https://famille.genacadie.ca/g5/p4849.htm#i121217"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MADELEINE_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saint-Charles-de-Bellechasse parish register images heb59.JPG (6 Nov1758 wedding, Magdelaine daughter of both deceased Bernard and Magdelaine Michel, Simon Hébert), heb60.JPG (20 Nov1759 burial, wife Simon, died previous day age about25), heb61.JPG (daughter born17 Nov1759 baptized23 Nov). Images visually inspected, reproduced in documented family history Niveau4a.",
+        "1 WWW https://clairgen.blogspot.com/2019/08/ronald-hebert.html"
       ]
     },
     {
@@ -157896,6 +158287,26 @@
       "add": [
         "1 TITL Original LAC census image e002014391 lists Charles Melanson, wife Marie Dugas and son Claude age3. Original inspected.",
         "1 WWW https://central.bac-lac.gc.ca/.item?app=fonandcol&op=img&id=e002014391"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MICHEL_1714_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1714 Acadian census 28 Aug, household Michel Poirier and wife Marie Boudrot, sons François, Jacques, Joseph and orphan Paul Boudrot. Original image LAC e002014498 already visually inspected, transcript corroborates. Contradicts inherited 1707 death.",
+        "1 WWW https://www.acadian-home.org/census1714.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MICHEL_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen White 1994 Poirier family history p1, Michel son of Jean born Port Royal about1650; 1671 census age20 and later census ages consistent with c1650.",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-poirier.pdf"
       ]
     },
     {
@@ -192491,6 +192902,16 @@
       ]
     },
     {
+      "id": "S_LAA_B144_PASTEUR_BABIN_ORIGINALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald Long, 23 Jan2022 documented Bonaventure family research, Niveau7 original parish images po13.jpg and po19.jpg S4 visually inspected: Pierre-Pasteur died24 Jan1883 buried26 Jan, farmer, wife Angélique Babin, age66; Angélique died31 Mar1903 buried2 Apr, age79, widow Pasteur. Existing dates retained where source ages disagree.",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
+      ]
+    },
+    {
       "id": "S_LAA_B143_NOS_1648412",
       "kind": "SOUR",
       "before": null,
@@ -192691,6 +193112,16 @@
       ]
     },
     {
+      "id": "S_LAA_B144_PAMPHILE_RECRUIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald Long, original Canadian Particulars of Recruit MSA 1917 image po7.jpg visually inspected: regimental no3293625, 5th Military District, 1st Depot Battalion 2nd Quebec Regiment, medical examination Québec 11 Oct1918, declaration12 Oct. Born31 May1892 Thivierge/Bonaventure, father Augustin next of kin, single farmer. Recruitment confirmed, deployment/combat not established.",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
+      ]
+    },
+    {
       "id": "S_LAA_B143_NOS_482221",
       "kind": "SOUR",
       "before": null,
@@ -192698,6 +193129,106 @@
       "add": [
         "1 TITL Québec parish and civil records as cited; NosOrigines 482221 cited parish or civil register, original scan not inspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=482221"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MADELEINE_MICHEL_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Geneanet cited White DGFA pp1182,1333: Marie Madeleine Michel deceased before daughter’s 6 Nov1758 marriage; Bernard marriage c1732 not 1743.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=michel&p=marie+madeleine"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_RENE_AUCOIN_DISTINCTION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen White DGFA second part p344 as precisely cited in Geneanet René dit Renauchon Aucoin: René 1711 married ca1737 Madeleine Michel daughter of François and Marie-Anne Léger, died at sea13 Dec1758; Bernard’s wife was daughter François and Marguerite Meunier and their household had children 1741/1748. Wrong spouse assigned in F200. No other connected role for René I350129302057 established.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=aucoin&p=rene+dit+renauchon"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_BONAVENTURE_ORIGINALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald Long documented Bonaventure family research, Niveau7, original parish birth record images po23,po14a/b,po25,po20/88; exact B41, B39, B20, B34 naming parents Pasteur Poirier and Angélique Babin. Original images visually inspected.",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald Long documented Bonaventure family research, original parish birth/death images po28,30,32,33,34,35,11, exact B16,B26,B55/S31,B64,B62/S18; Joseph-Théodule death register expressly août 1928, not April as blog caption. Original images visually inspected.",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_JAPHET_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Donald Long documented original parish image po36 B33, Joseph-Augustin-Japhet born23 May1900 and baptized24 May to Augustin Poirier and Caroline Bernard. Original visually inspected.",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_ANNETTE_OBITUARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Salon Valcourt funeral notice Annette Levesque d26 Jun2017, age93y2m, deceased parents Japhet Poirier and Jeanne Paquet, predeceased spouse Gustave and sons Bertrand/Donald. No living relatives recorded.",
+        "1 WWW https://salonvalcourt.com/en/death-notice/levesque-annette.321?page=51"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_BERNARDOISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société d’histoire Lac-Saint-Jean, GENAise record1076, Drouin St-Édouard Port-Alfred 1928 p9 B32/S5, Marie-Bernardoise born1 Mar baptized2 Mar died7 Mar1928, funeral same day.",
+        "1 WWW https://www.shlsj.org/genaise/fiches-completes?firstName=marie&motherFirstName=marie&page=264"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MADELEINE_POIRIER_BMS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 1067161, St-Charles-de-Bellechasse burial S25: Madeleine Poirier wife of Simon Hébert died 19 Nov1759, buried20 Nov, age25. Specific parish record cited; original scan not inspected. Distinguish from later Marie-Madeleine wife of Augustin Lefebvre.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Madeleine&pid=1067161"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_NOS_412717",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Simon Hébert parish-cited biography; NosOrigines 412717 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=412717"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_MADELEINE_INFANT_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Familles Daigle Acadian Expulsion memorial list, Hébert-9401, daughter Margaret died 21 Aug1760 age9 months. Original baptism reproduced heb61 gives birth17 Nov1759 baptism23 Nov.",
+        "1 WWW https://famillesdaigle.ca/en/the-acadian-expulsion-memorial-list-part-1/"
       ]
     },
     {
@@ -192908,6 +193439,16 @@
       "add": [
         "1 TITL Société généalogique de Drummondville, Claude Jutras marriage index, Pomela Marcoux and Charles Denis. Their children cited separately in parish BMS.",
         "1 WWW https://sgdrummond.quebec/cjutras/CJ_0D0607.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B144_PIERRE_POIRIER_AGNES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL René Jetté/Stephen White DGFA pp1329–30 cited in Pierre Poirier profile, marriage estimate about1705 Beaubassin; inherited 1702 and 1708 unsupported as precise dates. 1714 household census names Pierre and Agnès with four sons.",
+        "1 WWW https://www.werelate.org/wiki/Person%3APierre_Poirier_%281%29"
       ]
     },
     {
@@ -196290,6 +196831,30 @@
       "retire": true
     },
     {
+      "id": "I350129302057",
+      "kind": "INDI",
+      "before": "b303311d750b087f6bfe0b5393c1711f35eb71bec7f3b09b263164e46492f6c4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F200",
+      "kind": "FAM",
+      "before": "b02d93ec1329924639754528fab13501ff7dc6bbea59f393cdfabfcd97e66782",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40574925314",
+      "kind": "INDI",
+      "before": "ae6e98ac6d2b62f78b5dae0c4fb1fd47c0ae8f44e7eb77298e55e3b3cee3f838",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -196307,6 +196872,16 @@
       "add": [
         "1 TITL Canada, Find A Grave Index, 1600s-Current",
         "1 WWW https://www.ancestry.com/discoveryui-content/view/3158704:60527"
+      ]
+    },
+    {
+      "id": "S_LAA_PRIOR_PUBLIC_CITATION_I40574925314",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
+        "1 WWW https://www.ancestry.com/discoveryui-content/view/25100705:9289"
       ]
     }
   ],
@@ -196774,6 +197349,10 @@
     [
       "I352549398532",
       "I350022505640"
+    ],
+    [
+      "I40574925314",
+      "I40538616486"
     ]
   ],
   "aliasHistoricalYears": [

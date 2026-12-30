@@ -507,7 +507,13 @@
     {
       "id": "I40538616407",
       "take": [
-        "SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@"
+        "SOUR @S_LAA_BEAUBASSIN_CENSUS_POIRIER_1714@",
+        "DEAT",
+        "SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+      ],
+      "drop": [
+        "DEAT"
       ]
     },
     {
@@ -11250,7 +11256,16 @@
     {
       "id": "I40538616514",
       "take": [
-        "SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@"
+        "SOUR @S_LAA_POIRIER_BOUDROT_1714_ORIGINAL@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B144_MICHEL_1714_CENSUS@",
+        "SOUR @S_LAA_B144_MICHEL_WHITE@",
+        "NOTE Inherited death in 1707 conflicts with original 1714 census. Burial locality inherited but not independently verified."
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
       ]
     },
     {
@@ -40037,7 +40052,11 @@
       "take": [
         "BAPM",
         "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
-        "FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+        "FAMS @F_LAA_B143_PIERRE_PASTEUR@",
+        "DEAT",
+        "BURI",
+        "OCCU Farmer",
+        "SOUR @S_LAA_B144_PASTEUR_BABIN_ORIGINALS@"
       ],
       "drop": []
     },
@@ -40045,7 +40064,10 @@
       "id": "I_LAA_B143_ANGELIQUE_BABIN",
       "take": [
         "BAPM",
-        "FAMS @F_LAA_B143_PIERRE_PASTEUR@"
+        "FAMS @F_LAA_B143_PIERRE_PASTEUR@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B144_PASTEUR_BABIN_ORIGINALS@"
       ],
       "drop": []
     },
@@ -40195,7 +40217,9 @@
       "id": "I_LAA_B143_JOSEPH_PAMPHILE_POIRIER",
       "take": [
         "FAMC @F_LAA_B143_AUGUSTIN1855@",
-        "FAMS @F_LAA_B143_PAMPHILE@"
+        "FAMS @F_LAA_B143_PAMPHILE@",
+        "SOUR @S_LAA_B144_PAMPHILE_RECRUIT@",
+        "MILI Canadian military recruit, 1st Depot Battalion, World War I; no combat proof"
       ],
       "drop": []
     },
@@ -40203,6 +40227,171 @@
       "id": "I_LAA_B143_CEDULIE_ARSENAULT",
       "take": [
         "FAMS @F_LAA_B143_PAMPHILE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615948",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B144_MADELEINE_MICHEL_DGFA@",
+        "SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
+        "NOTE Former assigned spouse René Aucoin in F200 belonged with a different Madeleine Michel, daughter of François and Marie-Anne Léger; this woman’s mother was Marguerite Meunier. No proven family connection to René. Inherited association retired, archival original retained.",
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+      ],
+      "drop": [
+        "DEAT",
+        "FAMS @F200@"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_STANISLAS_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_JEAN_LOUIS_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_EUPHROSINE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_PIERRE_BONAVENTURE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_FLAVIE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_IDA_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_GRACIEUSE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_ANNETTE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_THEODULE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_JAPHET_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_AUGUSTIN1855@",
+        "SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "FAMS @F_LAA_B144_JAPHET_PAQUET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_JEANNE_PAQUET",
+      "take": [
+        "FAMS @F_LAA_B144_JAPHET_PAQUET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_ANNETTE_JAPHET",
+      "take": [
+        "FAMC @F_LAA_B144_JAPHET_PAQUET@",
+        "FAMS @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_GUSTAVE_LEVESQUE",
+      "take": [
+        "FAMS @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_BERNARDOISE_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B144_JAPHET_PAQUET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538616486",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B144_MADELEINE_POIRIER_BMS@",
+        "_LAA_ALIAS @I40574925314@",
+        "SOUR @S_435630125@",
+        "NOTE Former duplicate Marie Madeleine Poirier with inherited1753 birth and identical death19 Nov1759 would have been six years old; original parish record identifies the married 25-year-old daughter. Duplicate ID retained as stable alias, sole source retained.",
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@",
+        "FAMS @F_LAA_B144_SIMON_MADELEINE@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B144_SIMON_HEBERT",
+      "take": [
+        "SOUR @S_LAA_B144_NOS_412717@",
+        "FAMS @F_LAA_B144_SIMON_MADELEINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B144_MARGARET_HEBERT",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_B144_MADELEINE_INFANT_DEATH@",
+        "FAMC @F_LAA_B144_SIMON_MADELEINE@"
       ],
       "drop": []
     }
@@ -40334,7 +40523,17 @@
     {
       "id": "F199",
       "take": [
-        "CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@"
+        "CHIL @I_LAA_MARIE_POIRIER_BERNARD_1748@",
+        "MARR",
+        "SOUR @S_LAA_B144_BERNARD_POIRIER_DGFA@",
+        "SOUR @S_LAA_B144_MADELEINE_MICHEL_DGFA@",
+        "NOTE Inherited marriage 1743 conflicts with earlier children; White estimates c1732. Exact ceremony and location unproved.",
+        "SOUR @S_LAA_B144_RENE_AUCOIN_DISTINCTION@",
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+      ],
+      "drop": [
+        "MARR",
+        "CHIL @I40574925314@"
       ]
     },
     {
@@ -54582,7 +54781,12 @@
         "CHIL @I_LAA_B143_MARIE_ROSE_POIRIER@",
         "SOUR @S_LAA_B143_NOS_2344795@",
         "CHIL @I_LAA_B143_AUGUSTIN_POIRIER1855@",
-        "SOUR @S_LAA_B143_NOS_2327413@"
+        "SOUR @S_LAA_B143_NOS_2327413@",
+        "CHIL @I_LAA_B144_STANISLAS_POIRIER@",
+        "SOUR @S_LAA_B144_BONAVENTURE_ORIGINALS@",
+        "CHIL @I_LAA_B144_JEAN_LOUIS_POIRIER@",
+        "CHIL @I_LAA_B144_EUPHROSINE_POIRIER@",
+        "CHIL @I_LAA_B144_PIERRE_BONAVENTURE_POIRIER@"
       ],
       "drop": []
     },
@@ -54635,13 +54839,68 @@
       "id": "F_LAA_B143_AUGUSTIN1855",
       "take": [
         "CHIL @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
-        "SOUR @S_LAA_B143_NOS_482222@"
+        "SOUR @S_LAA_B143_NOS_482222@",
+        "CHIL @I_LAA_B144_FLAVIE_POIRIER@",
+        "SOUR @S_LAA_B144_AUGUSTIN_CHILDREN_ORIGINALS@",
+        "CHIL @I_LAA_B144_IDA_POIRIER@",
+        "CHIL @I_LAA_B144_GRACIEUSE_POIRIER@",
+        "CHIL @I_LAA_B144_ANNETTE_POIRIER@",
+        "CHIL @I_LAA_B144_THEODULE_POIRIER@",
+        "CHIL @I_LAA_B144_JAPHET_POIRIER@",
+        "SOUR @S_LAA_B144_JAPHET_BAPTISM@"
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B143_PAMPHILE",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F597",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B144_MICHEL_WHITE@",
+        "SOUR @S_434669325@",
+        "SOUR @S_434659524@",
+        "NOTE White estimates marriage about1647; original unlocated. Inherited 1648 Port Royal, 13 Aug1651 Bourges, and 1656 Port Royal are conflicting assertions, not verified."
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F557",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B144_PIERRE_POIRIER_AGNES@",
+        "NOTE Earlier inherited marriage dates 1702 and c1708, original ceremony unlocated; about1705 cited from DGFA."
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B144_JAPHET_PAQUET",
+      "take": [
+        "CHIL @I_LAA_B144_ANNETTE_JAPHET@",
+        "SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "CHIL @I_LAA_B144_BERNARDOISE_POIRIER@",
+        "SOUR @S_LAA_B144_BERNARDOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B144_ANNETTE_LEVESQUE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B144_SIMON_MADELEINE",
+      "take": [
+        "CHIL @I_LAA_B144_MARGARET_HEBERT@",
+        "SOUR @S_LAA_B144_MADELEINE_ORIGINAL@"
+      ],
       "drop": []
     }
   ],
@@ -55020,7 +55279,10 @@
     "I352549398529",
     "I352549398530",
     "I352549398532",
-    "I350039316234"
+    "I350039316234",
+    "I350129302057",
+    "F200",
+    "I40574925314"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -55091,6 +55353,10 @@
     {
       "id": "I48571011645",
       "url": "https://www.ancestry.com/discoveryui-content/view/3158704:60527"
+    },
+    {
+      "id": "I40574925314",
+      "url": "https://www.ancestry.com/discoveryui-content/view/25100705:9289"
     }
   ],
   "publicSourceLinks": [

@@ -96,9 +96,14 @@ for(const family of ['F2194','F199']){
   const old=before.families.get(family), now=after.families.get(family);
   assert.equal(old.husb,now.husb);
   assert.equal(old.wife,now.wife);
-  assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children);
+  assert.deepEqual(now.children.filter(id=>id!=='I_LAA_MARIE_POIRIER_BERNARD_1748'),old.children.filter(id=>family!=='F199'||id!=='I40574925314'));
 }
 assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD_1748'));
+assert(patch.aliases.some(([from,to])=>from==='I40574925314'&&to==='I40538616486'));
+assert(!after.individuals.has('I40574925314'));
+assert(!after.individuals.has('I350129302057'));
+assert(!after.families.has('F200'));
+assert(after.families.get('F_LAA_B144_SIMON_MADELEINE').wife==='I40538616486');
 assert(patch.aliases.some(([from,to])=>from==='I40539090803'&&to==='I40538615919'));
 const retiredIds=['I40539090801','I40539090802','I40539090803'];
 for(const id of retiredIds) assert(!after.individuals.has(id));
@@ -174,7 +179,7 @@ assert.deepEqual(after.families.get('F_LAA_JEAN_BAPTISTE_POIRIER_MARIE_CORMIER')
 assert.equal(after.families.get('F_LAA_OLIVIER_LANDRY_CECILE_POIRIER').wife,'I_LAA_CECILE_POIRIER_OLIVIER_LANDRY');
 assert(after.individuals.get('I40538616525').rawLines.includes('2 DATE 7 Jul 1744'));
 assert(after.individuals.get('I40538616458').rawLines.includes('2 DATE BEF 1749'));
-for(const group of before.individuals.get('I40538616525').fams) assert.deepEqual(after.families.get(group),before.families.get(group));
+for(const group of before.individuals.get('I40538616525').fams) { if(group==='F557'){const prior=before.families.get(group), next=after.families.get(group);assert.equal(next.husb,prior.husb);assert.equal(next.wife,prior.wife);assert.deepEqual(next.children,prior.children);assert.equal(next.marriage.date,'ABT 1705');}else assert.deepEqual(after.families.get(group),before.families.get(group)); }
 assert.equal(after.families.get('F1029').husb,'I_LAA_ADOLF_WILHELM_VON_BECKER_1650');
 assert.deepEqual(after.families.get('F1030').children,['I350036586640']);
 assert.equal(after.families.get('F1028').children.length,6);

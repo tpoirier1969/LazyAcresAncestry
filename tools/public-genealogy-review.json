@@ -3599,13 +3599,19 @@
     },
     {
       "id": "I_LAA_FRANNY_OZALAS_D2022",
-      "drop": [],
+      "drop": [
+        "NAME",
+        "DEAT"
+      ],
       "take": [
         "NAME Franny /?/",
         "SEX F",
         "FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
         "DEAT",
-        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+        "SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
+        "NAME M. Frances /Confer/",
+        "NAME Franny /Ozalas/",
+        "SOUR @S_LAA_B142_FRANCES_OZALAS@"
       ]
     },
     {
@@ -38696,7 +38702,8 @@
       "id": "I_LAA_B139_ANGELINA_LAV",
       "take": [
         "BURI",
-        "FAMS @F_LAA_B139_SYLVA@"
+        "FAMS @F_LAA_B139_SYLVA@",
+        "FAMC @F_LAA_B142_OSCAR@"
       ],
       "drop": []
     },
@@ -38830,7 +38837,8 @@
         "NAME Jacques dit Hector /de Salazar/",
         "FAMS @F1053@",
         "DEAT",
-        "SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
+        "SOUR @S_LAA_B141_SALAZAR_CLAUDE@",
+        "SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
       ],
       "drop": [
         "FAMC @F1142@",
@@ -38852,16 +38860,6 @@
         "SOUR @S_LAA_B140_SALAZAR_HAROT@"
       ],
       "drop": []
-    },
-    {
-      "id": "I350039316234",
-      "take": [
-        "SOUR @S_LAA_B140_SALAZAR_HAROT@",
-        "NOTE Former wife Jeanne de Saint-Simon was documented spouse of Jacques dit Hector, son of Lancelot; this profile remains unresolved, separate from documented Jacques. Inherited birth/death and parentage not verified."
-      ],
-      "drop": [
-        "FAMS @F1053@"
-      ]
     },
     {
       "id": "I350057072238",
@@ -39473,9 +39471,13 @@
         "DEAT",
         "NOTE Death 9 Apr1548 reported by specific cited genealogical scholarship; 1518 in modern tomb transcription conflicts with 1521 marriage contract. Original tomb unresolved; 1547 notarial same-name record consistent but identity not certain.",
         "FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
-        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+        "SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@",
+        "BIRT"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B141_MARIE_ROUVROY",
@@ -39621,6 +39623,311 @@
         "SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B142_CLARA_LAV",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "FAMS @F_LAA_B142_CLARA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_MICHEL_LAFONTAINE",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B142_CLARA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ADELARD_LAV",
+      "take": [
+        "FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "FAMS @F_LAA_B142_ADELARD@",
+        "OCCU Farmer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_EGLANTINE_GERVAIS",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B142_ADELARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_POMELA_LAV",
+      "take": [
+        "FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "FAMS @F_LAA_B142_POMELA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_REMI_GERVAIS",
+      "take": [
+        "FAMS @F_LAA_B142_POMELA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ARSENE_LAV",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B139_LOUIS_LAV@",
+        "FAMS @F_LAA_B142_ARSENE@",
+        "FAMS @F_LAA_B142_ARSENE_PATRY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_MARIE_LOUISE_DRAINVILLE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B142_ARSENE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_OCTAVIEN_LAV",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B139_LOUIS_LAV@",
+        "FAMS @F_LAA_B142_OCTAVIEN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_MARIA_FLORIDA_GERVAIS",
+      "take": [
+        "FAMS @F_LAA_B142_OCTAVIEN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_LOUIS_ADELARD_LAV",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B139_LOUIS_LAV@",
+        "FAMS @F_LAA_B142_LOUIS_ADELARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ANGELINA_GERVAIS",
+      "take": [
+        "FAMS @F_LAA_B142_LOUIS_ADELARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_FRANCOISE_LAV",
+      "take": [
+        "FAMC @F_LAA_B142_ADELARD@",
+        "FAMS @F_LAA_B142_FRANCOISE@",
+        "SOUR @S_LAA_B142_FRANCOISE_OBIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_LUCIEN_DAUPHIN",
+      "take": [
+        "FAMS @F_LAA_B142_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_OSCAR_LAV",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B131_LAV_ADELINE_SOUCY@",
+        "FAMS @F_LAA_B142_OSCAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ELODIE_LAPORTE",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B142_OSCAR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_AZELLUS_LAV",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B142_OSCAR@",
+        "FAMS @F_LAA_B142_AZELLUS@",
+        "OCCU Farmer",
+        "SOUR @S_LAA_B142_AZELLUS_ASSEMBLY@",
+        "OCCU Member of Québec Legislative Assembly, Berthier, 1948–1962",
+        "SOUR @S_LAA_B142_AZELLUS_ELECTION_1960@",
+        "SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_EVA_DENIS",
+      "take": [
+        "FAMS @F_LAA_B142_AZELLUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_FLEUR_ANGE_LAV",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B142_OSCAR@",
+        "FAMS @F_LAA_B142_FLEUR_ANGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_CHARLES_WILHELMY",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B142_FLEUR_ANGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ARTHUR_LEFEBVRE",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B131_LAV_CHARLES_LEFEBVRE@",
+        "FAMS @F_LAA_B142_ARTHUR@",
+        "OCCU Day labourer"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_MARIE_PIETTE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B142_ARTHUR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_LEONTINE_LEFEBVRE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B142_ARTHUR@",
+        "FAMS @F_LAA_B142_LEONTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_HENRI_TARTE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B142_LEONTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_CECILE_TARTE",
+      "take": [
+        "FAMC @F_LAA_B142_LEONTINE@",
+        "FAMS @F_LAA_B142_CECILE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_LEOPOLD_SARRAZIN",
+      "take": [
+        "FAMS @F_LAA_B142_CECILE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_GEORGINA_LAV",
+      "take": [
+        "FAMC @F_LAA_B139_JOSEPH_LAV1850@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_GEORGES_LAFONTAINE",
+      "take": [
+        "FAMC @F_LAA_B142_CLARA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_ALMA_LAV",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B142_ARSENE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_BEATRICE_LAV",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B142_LOUIS_ADELARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_EXIRE_PATRY",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B142_ARSENE_PATRY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_JOSEPH_ARSENE_LAV",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B142_ARSENE_PATRY@",
+        "FAMS @F_LAA_B142_JOSEPH_ARSENE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B142_NOELLA_BELHUMEUR",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B142_JOSEPH_ARSENE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538616463",
+      "take": [
+        "NAME Jehan /Poirier/",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
+        "SOUR @S_LAA_B142_POIRIER_1671_ORIGINAL@",
+        "SOUR @S_LAA_B142_POIRIER_TFCG@",
+        "SOUR @S_LAA_B142_POIRIER_GFAN@",
+        "NOTE Earlier family-tree claims: designation III and Sailor, soldier occupation, 1641 migration on Saint-François, exact death 16 Aug 1654, burial Annapolis Royal, birthplace Martaizé/Loudun. White describes the sailor identification as unproved; death before wife’s second family is supported, exact dates and locations unproven. 1671 census records the second household, not him."
+      ],
+      "drop": [
+        "NAME",
+        "IMMI",
+        "CENS",
+        "OCCU",
+        "BURI",
+        "BIRT",
+        "DEAT"
+      ]
     }
   ],
   "families": [
@@ -51921,11 +52228,13 @@
     {
       "id": "F1142",
       "take": [
-        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
-        "CHIL @I350057304808@"
+        "CHIL @I350057304808@",
+        "CHIL @I350039316234@"
       ]
     },
     {
@@ -52245,12 +52554,18 @@
     },
     {
       "id": "F_LAA_B131_LAV_CHARLES_LEFEBVRE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B142_ARTHUR_LEFEBVRE@",
+        "SOUR @S_LAA_B142_NOS_1932731@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B131_LAV_ADELINE_SOUCY",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B142_OSCAR_LAV@",
+        "SOUR @S_LAA_B142_NOS_1340242@"
+      ],
       "drop": []
     },
     {
@@ -53346,7 +53661,14 @@
     },
     {
       "id": "F_LAA_B139_LOUIS_LAV",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B142_ARSENE_LAV@",
+        "SOUR @S_LAA_B142_NOS_1386280@",
+        "CHIL @I_LAA_B142_OCTAVIEN_LAV@",
+        "SOUR @S_LAA_B142_NOS_928086@",
+        "CHIL @I_LAA_B142_LOUIS_ADELARD_LAV@",
+        "SOUR @S_LAA_B142_NOS_1301873@"
+      ],
       "drop": []
     },
     {
@@ -53358,7 +53680,15 @@
       "id": "F_LAA_B139_JOSEPH_LAV1850",
       "take": [
         "CHIL @I_LAA_B139_REGIS_LAV@",
-        "SOUR @S_LAA_B139_NOS_1499308@"
+        "SOUR @S_LAA_B139_NOS_1499308@",
+        "CHIL @I_LAA_B142_CLARA_LAV@",
+        "SOUR @S_LAA_B142_NOS_1521050@",
+        "CHIL @I_LAA_B142_ADELARD_LAV@",
+        "SOUR @S_LAA_B142_NOS_1902854@",
+        "CHIL @I_LAA_B142_POMELA_LAV@",
+        "SOUR @S_LAA_B142_NOS_939989@",
+        "CHIL @I_LAA_B142_GEORGINA_LAV@",
+        "SOUR @S_LAA_B142_NOS_1088141@"
       ],
       "drop": []
     },
@@ -53814,6 +54144,118 @@
         "CHIL @I_LAA_B141_ERARD_MARBURY@"
       ],
       "drop": []
+    },
+    {
+      "id": "F_LAA_B142_CLARA",
+      "take": [
+        "CHIL @I_LAA_B142_GEORGES_LAFONTAINE@",
+        "SOUR @S_LAA_B142_NOS_1521047@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_ADELARD",
+      "take": [
+        "CHIL @I_LAA_B142_FRANCOISE_LAV@",
+        "SOUR @S_LAA_B142_NOS_1216868@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_POMELA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_ARSENE",
+      "take": [
+        "CHIL @I_LAA_B142_ALMA_LAV@",
+        "SOUR @S_LAA_B142_NOS_1218598@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_OCTAVIEN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_LOUIS_ADELARD",
+      "take": [
+        "CHIL @I_LAA_B142_BEATRICE_LAV@",
+        "SOUR @S_LAA_B142_NOS_1899092@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_FRANCOISE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_OSCAR",
+      "take": [
+        "CHIL @I_LAA_B142_AZELLUS_LAV@",
+        "SOUR @S_LAA_B142_NOS_1340231@",
+        "CHIL @I_LAA_B142_FLEUR_ANGE_LAV@",
+        "SOUR @S_LAA_B142_NOS_2263844@",
+        "CHIL @I_LAA_B139_ANGELINA_LAV@",
+        "SOUR @S_LAA_B139_NOS_1601138@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_AZELLUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_FLEUR_ANGE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_ARTHUR",
+      "take": [
+        "CHIL @I_LAA_B142_LEONTINE_LEFEBVRE@",
+        "SOUR @S_LAA_B142_NOS_1932730@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_LEONTINE",
+      "take": [
+        "CHIL @I_LAA_B142_CECILE_TARTE@",
+        "SOUR @S_LAA_B142_NOS_1251878@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_CECILE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_ARSENE_PATRY",
+      "take": [
+        "CHIL @I_LAA_B142_JOSEPH_ARSENE_LAV@",
+        "SOUR @S_LAA_B142_NOS_1803802@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B142_JOSEPH_ARSENE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F598",
+      "take": [
+        "SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
+        "SOUR @S_LAA_B142_POIRIER_GFAN@",
+        "NOTE Traditional inherited parentage and marriage dates remain unverified; White and GFAN report parents of immigrant Jean Poirier unknown. Keep as explicitly uncertain, not documented descent."
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -54190,7 +54632,8 @@
     "I350156977375",
     "I352549398529",
     "I352549398530",
-    "I352549398532"
+    "I352549398532",
+    "I350039316234"
   ],
   "retainAliasNames": [
     "I40539090803",

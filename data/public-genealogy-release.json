@@ -5288,11 +5288,13 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 NAME Franny //",
         "1 SEX F",
         "1 FAMS @F_LAA_CHARLES_FRANNY_OZALAS@",
-        "1 DEAT\n2 DATE BEF 10 AUG 2022\n2 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
-        "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@"
+        "1 SOUR @S_LAA_OZALAS_CHARLES_OBIT_2022@",
+        "1 NAME M. Frances /Confer/",
+        "1 NAME Franny /Ozalas/",
+        "1 DEAT\n2 DATE 20 MAR 2010",
+        "1 SOUR @S_LAA_B142_FRANCES_OZALAS@"
       ]
     },
     {
@@ -105717,7 +105719,8 @@
         "1 DEAT\n2 DATE 4 MAR 1968\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
         "1 SOUR @S_LAA_B139_NOS_1601138@",
         "1 BURI\n2 DATE 7 MAR 1968\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
-        "1 FAMS @F_LAA_B139_SYLVA@"
+        "1 FAMS @F_LAA_B139_SYLVA@",
+        "1 FAMC @F_LAA_B142_OSCAR@"
       ]
     },
     {
@@ -105952,7 +105955,8 @@
         "1 NAME Jacques dit Hector /de Salazar/",
         "1 FAMS @F1053@",
         "1 DEAT\n2 DATE 1525\n2 PLAC Battle of Pavia, Lombardy, Italy",
-        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@"
+        "1 SOUR @S_LAA_B141_SALAZAR_CLAUDE@",
+        "1 SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
       ]
     },
     {
@@ -105975,17 +105979,6 @@
       "add": [
         "1 FAMS @F_LAA_B140_LANCELOT_COURCILLON@",
         "1 SOUR @S_LAA_B140_SALAZAR_JETTE@",
-        "1 SOUR @S_LAA_B140_SALAZAR_HAROT@"
-      ]
-    },
-    {
-      "id": "I350039316234",
-      "kind": "INDI",
-      "before": "6f1d86aa1e3cb5b42a3e8e716c2ae5ae1598b24e89bd0ce7b69f4fea62d5fd69",
-      "drop": [
-        "1 FAMS @F1053@"
-      ],
-      "add": [
         "1 SOUR @S_LAA_B140_SALAZAR_HAROT@"
       ]
     },
@@ -107021,14 +107014,18 @@
       "id": "I350057304812",
       "kind": "INDI",
       "before": "50d29bf538d32442461b1a16326d0f70aa0d0c1606d4eb933c353a30fd153f29",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
         "1 SOUR @S_LAA_B141_FRANCOIS_SALAZAR_JETTE@",
         "1 SOUR @S_LAA_B141_FRANCOIS_HAROT@",
         "1 SOUR @S_LAA_B141_FRANCOIS_1547_DONATION@",
         "1 DEAT\n2 DATE 9 APR 1548\n2 PLAC Paris, France",
         "1 FAMS @F_LAA_B141_FRANCOIS_SAINTSIMON@",
-        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@"
+        "1 SOUR @S_LAA_B141_GRAND_DICTIONNAIRE_SAINTSIMON@",
+        "1 SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@",
+        "1 BIRT\n2 DATE ABT 1493"
       ]
     },
     {
@@ -107253,6 +107250,535 @@
       "add": [
         "1 SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
         "1 SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_CLARA_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clara-Albertine /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 FEB 1883\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 DEAT\n2 DATE 21 MAY 1946\n2 PLAC Saint-Viateur, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1521050@",
+        "1 BAPM\n2 DATE 11 FEB 1883\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "1 FAMS @F_LAA_B142_CLARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_MICHEL_LAFONTAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Lafontaine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 JUN 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 JUN 1956\n2 PLAC Saint-Viateur, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1521049@",
+        "1 BAPM\n2 DATE 30 JUN 1876\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B142_CLARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ADELARD_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélard /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1892",
+        "1 SOUR @S_LAA_B142_NOS_1902854@",
+        "1 FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "1 FAMS @F_LAA_B142_ADELARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_EGLANTINE_GERVAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Églantine /Gervais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 JUN 1883\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 DEAT\n2 DATE 14 AUG 1961\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1902855@",
+        "1 BAPM\n2 DATE 10 JUN 1883\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMS @F_LAA_B142_ADELARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_POMELA_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Poméla /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAY 1881",
+        "1 DEAT\n2 DATE 31 DEC 1960",
+        "1 SOUR @S_LAA_B142_NOS_939989@",
+        "1 FAMC @F_LAA_B139_JOSEPH_LAV1850@",
+        "1 FAMS @F_LAA_B142_POMELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_REMI_GERVAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rémi /Gervais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 APR 1865",
+        "1 DEAT\n2 DATE 13 NOV 1942\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B142_NOS_939987@",
+        "1 FAMS @F_LAA_B142_POMELA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ARSENE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arsène /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1867",
+        "1 DEAT\n2 DATE 20 OCT 1931\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1386280@",
+        "1 BURI\n2 DATE 23 OCT 1931\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMC @F_LAA_B139_LOUIS_LAV@",
+        "1 FAMS @F_LAA_B142_ARSENE@",
+        "1 FAMS @F_LAA_B142_ARSENE_PATRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_MARIE_LOUISE_DRAINVILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise /Drainville/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 AUG 1870\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 JUL 1892\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1386351@",
+        "1 BAPM\n2 DATE 1 SEP 1870\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 25 JUL 1892\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMS @F_LAA_B142_ARSENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_OCTAVIEN_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Octavien /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 MAR 1869\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B142_NOS_928086@",
+        "1 BAPM\n2 DATE 6 MAR 1869\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMC @F_LAA_B139_LOUIS_LAV@",
+        "1 FAMS @F_LAA_B142_OCTAVIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_MARIA_FLORIDA_GERVAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria-Florida /Gervais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1874",
+        "1 SOUR @S_LAA_B142_NOS_928087@",
+        "1 FAMS @F_LAA_B142_OCTAVIEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_LOUIS_ADELARD_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Joseph-Adélard /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 SEP 1875\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 1 JAN 1948\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1301873@",
+        "1 BAPM\n2 DATE 23 SEP 1875\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B139_LOUIS_LAV@",
+        "1 FAMS @F_LAA_B142_LOUIS_ADELARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ANGELINA_GERVAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Angelina /Gervais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 OCT 1875\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 10 DEC 1947\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1301872@",
+        "1 FAMS @F_LAA_B142_LOUIS_ADELARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_FRANCOISE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1924",
+        "1 DEAT\n2 DATE 14 JAN 2014\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1216868@",
+        "1 FAMC @F_LAA_B142_ADELARD@",
+        "1 FAMS @F_LAA_B142_FRANCOISE@",
+        "1 SOUR @S_LAA_B142_FRANCOISE_OBIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_LUCIEN_DAUPHIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lucien /Dauphin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 AUG 1917",
+        "1 DEAT\n2 DATE 27 OCT 1990\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1216867@",
+        "1 FAMS @F_LAA_B142_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_OSCAR_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Oscar /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1868",
+        "1 DEAT\n2 DATE 10 FEB 1935\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340242@",
+        "1 BURI\n2 DATE 13 FEB 1935\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_ADELINE_SOUCY@",
+        "1 FAMS @F_LAA_B142_OSCAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ELODIE_LAPORTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Élodie /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 SEP 1868\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 24 DEC 1929\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340243@",
+        "1 BAPM\n2 DATE 21 SEP 1868\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMS @F_LAA_B142_OSCAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_AZELLUS_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Alfred-Joseph-Azellus /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 JAN 1894\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 30 AUG 1976\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340231@",
+        "1 BAPM\n2 DATE 31 JAN 1894\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 1 SEP 1976\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B142_OSCAR@",
+        "1 FAMS @F_LAA_B142_AZELLUS@",
+        "1 SOUR @S_LAA_B142_AZELLUS_ASSEMBLY@",
+        "1 SOUR @S_LAA_B142_AZELLUS_ELECTION_1960@",
+        "1 SOUR @S_LAA_B142_AZELLUS_ELECTION_1962@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_EVA_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Éva /Denis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 JUL 1897\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 1995\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340232@",
+        "1 FAMS @F_LAA_B142_AZELLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_FLEUR_ANGE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Florence (Fleur-Ange) /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 DEC 1895\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 13 JAN 1961\n2 PLAC Saint-Vincent, Montréal, Québec",
+        "1 SOUR @S_LAA_B142_NOS_2263844@",
+        "1 BAPM\n2 DATE 20 DEC 1895\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B142_OSCAR@",
+        "1 FAMS @F_LAA_B142_FLEUR_ANGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_CHARLES_WILHELMY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Noël /Wilhelmy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 DEC 1887\n2 PLAC Sacré-Cœur, Montréal, Québec",
+        "1 DEAT\n2 DATE 4 JAN 1962\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B142_NOS_2263843@",
+        "1 BAPM\n2 DATE 27 DEC 1887\n2 PLAC Sacré-Cœur, Montréal, Québec",
+        "1 FAMS @F_LAA_B142_FLEUR_ANGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ARTHUR_LEFEBVRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthur /Lefebvre/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1873",
+        "1 DEAT\n2 DATE 16 APR 1908\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932731@",
+        "1 BURI\n2 DATE 20 APR 1908\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B131_LAV_CHARLES_LEFEBVRE@",
+        "1 FAMS @F_LAA_B142_ARTHUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_MARIE_PIETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Piette-Trempe/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1866",
+        "1 DEAT\n2 DATE 16 MAY 1922\n2 PLAC Saint-Joseph-de-Lanoraie, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932732@",
+        "1 BURI\n2 DATE 18 MAY 1922\n2 PLAC Saint-Joseph-de-Lanoraie, Québec",
+        "1 FAMS @F_LAA_B142_ARTHUR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_LEONTINE_LEFEBVRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léontine /Lefebvre/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 MAY 1899\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 13 JUN 1923\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932730@",
+        "1 BAPM\n2 DATE 27 MAY 1899\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 15 JUN 1923\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B142_ARTHUR@",
+        "1 FAMS @F_LAA_B142_LEONTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_HENRI_TARTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri /Tarte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JAN 1896",
+        "1 DEAT\n2 DATE 12 FEB 1957\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932729@",
+        "1 BAPM\n2 DATE 13 JAN 1896",
+        "1 BURI\n2 DATE 15 FEB 1957\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMS @F_LAA_B142_LEONTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_CECILE_TARTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Tarte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 JAN 1922",
+        "1 DEAT\n2 DATE 22 JAN 1980\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1251878@",
+        "1 FAMC @F_LAA_B142_LEONTINE@",
+        "1 FAMS @F_LAA_B142_CECILE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_LEOPOLD_SARRAZIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léopold /Sarrazin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 SEP 1916\n2 PLAC Saint-Barthélemy, Québec",
+        "1 DEAT\n2 DATE 18 MAY 1972\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1251877@",
+        "1 FAMS @F_LAA_B142_CECILE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_GEORGINA_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georgina /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 JUN 1874\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B142_NOS_1088141@",
+        "1 FAMC @F_LAA_B139_JOSEPH_LAV1850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_GEORGES_LAFONTAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georges /Lafontaine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 FEB 1914\n2 PLAC Saint-Viateur, Québec",
+        "1 DEAT\n2 DATE 23 JUL 1977\n2 PLAC Marchand, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1521047@",
+        "1 FAMC @F_LAA_B142_CLARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_ALMA_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Louise-Alma /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 APR 1892\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 DEAT\n2 DATE 4 JUL 1895\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1218598@",
+        "1 BAPM\n2 DATE 3 APR 1892\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMC @F_LAA_B142_ARSENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_BEATRICE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Béatrice-Célanise /Lavallée/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 APR 1915\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 14 DEC 1981\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1899092@",
+        "1 BAPM\n2 DATE 5 APR 1915\n2 PLAC Saint-Norbert, Québec",
+        "1 BURI\n2 DATE 16 DEC 1981\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 FAMC @F_LAA_B142_LOUIS_ADELARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_EXIRE_PATRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Exire /Patry/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JUL 1867\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 JUN 1945\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1386279@",
+        "1 BAPM\n2 DATE 17 JUL 1867\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 7 JUN 1945\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMS @F_LAA_B142_ARSENE_PATRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_JOSEPH_ARSENE_LAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Arsène /Lavallée/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1896\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 DEAT\n2 DATE 28 NOV 1970\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1803802@",
+        "1 BAPM\n2 DATE 18 DEC 1896\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 BURI\n2 DATE 1 DEC 1970\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMC @F_LAA_B142_ARSENE_PATRY@",
+        "1 FAMS @F_LAA_B142_JOSEPH_ARSENE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B142_NOELLA_BELHUMEUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noëlla /Bellehumeur/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 DEC 1899\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 DEAT\n2 DATE 11 OCT 1972\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1803803@",
+        "1 BAPM\n2 DATE 25 DEC 1899\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 BURI\n2 DATE 14 OCT 1972\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 FAMS @F_LAA_B142_JOSEPH_ARSENE@"
+      ]
+    },
+    {
+      "id": "I40538616463",
+      "kind": "INDI",
+      "before": "c16e14e0a1a44a90f30e1d4e3f84615c3a3129da8ac8290b66c10c1ae25fa970",
+      "drop": [
+        "1 NAME Jehan /Poirier/ III, Sailor",
+        "1 BIRT",
+        "1 IMMI",
+        "1 CENS",
+        "1 OCCU Soldier",
+        "1 DEAT Y",
+        "1 BURI"
+      ],
+      "add": [
+        "1 NAME Jehan /Poirier/",
+        "1 BIRT\n2 DATE ABT 1626\n2 PLAC France",
+        "1 DEAT\n2 DATE BEF 1657\n2 PLAC Acadia",
+        "1 SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
+        "1 SOUR @S_LAA_B142_POIRIER_1671_ORIGINAL@",
+        "1 SOUR @S_LAA_B142_POIRIER_TFCG@",
+        "1 SOUR @S_LAA_B142_POIRIER_GFAN@"
       ]
     },
     {
@@ -143960,10 +144486,12 @@
       "kind": "FAM",
       "before": "84a52b50bfc50958a0e74017138dc5088a31f4039b67b8aa0d266960357c8b66",
       "drop": [
+        "1 CHIL @I350039316234@",
         "1 CHIL @I350057304808@"
       ],
       "add": [
-        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "1 SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
       ]
     },
     {
@@ -144496,7 +145024,9 @@
         "1 HUSB @I_LAA_B131_LAV_CHARLES_LEFEBVRE@",
         "1 WIFE @I_LAA_B130_LAV_OLIVE1832@",
         "1 MARR\n2 DATE 20 JUL 1857\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B131_LAV_CHARLES_LEFEBVRE@"
+        "1 SOUR @S_LAA_B131_LAV_CHARLES_LEFEBVRE@",
+        "1 CHIL @I_LAA_B142_ARTHUR_LEFEBVRE@",
+        "1 SOUR @S_LAA_B142_NOS_1932731@"
       ]
     },
     {
@@ -144508,7 +145038,9 @@
         "1 HUSB @I_LAA_B130_LAV_OCTAVE1835@",
         "1 WIFE @I_LAA_B131_LAV_ADELINE_SOUCY@",
         "1 MARR\n2 DATE 15 OCT 1855\n2 PLAC Sainte-Geneviève-de-Berthier, Québec, Canada",
-        "1 SOUR @S_LAA_B131_LAV_ADELINE_SOUCY@"
+        "1 SOUR @S_LAA_B131_LAV_ADELINE_SOUCY@",
+        "1 CHIL @I_LAA_B142_OSCAR_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1340242@"
       ]
     },
     {
@@ -146508,7 +147040,13 @@
         "1 HUSB @I_LAA_B139_LOUIS_LAV@",
         "1 WIFE @I_LAA_B139_PHILOMENE_DAUPHIN@",
         "1 MARR\n2 DATE 25 JUL 1864\n2 PLAC Saint-Norbert, Québec",
-        "1 SOUR @S_LAA_B139_NOS_1086869@"
+        "1 SOUR @S_LAA_B139_NOS_1086869@",
+        "1 CHIL @I_LAA_B142_ARSENE_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1386280@",
+        "1 CHIL @I_LAA_B142_OCTAVIEN_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_928086@",
+        "1 CHIL @I_LAA_B142_LOUIS_ADELARD_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1301873@"
       ]
     },
     {
@@ -146534,7 +147072,15 @@
         "1 MARR\n2 DATE 24 FEB 1873\n2 PLAC Saint-Cuthbert, Québec, Canada",
         "1 SOUR @S_LAA_B139_NOS_1098988@",
         "1 CHIL @I_LAA_B139_REGIS_LAV@",
-        "1 SOUR @S_LAA_B139_NOS_1499308@"
+        "1 SOUR @S_LAA_B139_NOS_1499308@",
+        "1 CHIL @I_LAA_B142_CLARA_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1521050@",
+        "1 CHIL @I_LAA_B142_ADELARD_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1902854@",
+        "1 CHIL @I_LAA_B142_POMELA_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_939989@",
+        "1 CHIL @I_LAA_B142_GEORGINA_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1088141@"
       ]
     },
     {
@@ -147426,6 +147972,216 @@
         "1 SOUR @S_LAA_B141_HELENE_MARBURY_QUANTIN@",
         "1 SOUR @S_LAA_B141_HELENE_COURSON@",
         "1 CHIL @I_LAA_B141_ERARD_MARBURY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_CLARA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_MICHEL_LAFONTAINE@",
+        "1 WIFE @I_LAA_B142_CLARA_LAV@",
+        "1 MARR\n2 DATE 9 FEB 1904\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1521049@",
+        "1 CHIL @I_LAA_B142_GEORGES_LAFONTAINE@",
+        "1 SOUR @S_LAA_B142_NOS_1521047@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_ADELARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_ADELARD_LAV@",
+        "1 WIFE @I_LAA_B142_EGLANTINE_GERVAIS@",
+        "1 MARR\n2 DATE 12 NOV 1917\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1902855@",
+        "1 CHIL @I_LAA_B142_FRANCOISE_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1216868@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_POMELA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_REMI_GERVAIS@",
+        "1 WIFE @I_LAA_B142_POMELA_LAV@",
+        "1 MARR\n2 DATE 9 JAN 1911\n2 PLAC Berthierville, Québec",
+        "1 SOUR @S_LAA_B142_NOS_939987@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_ARSENE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_ARSENE_LAV@",
+        "1 WIFE @I_LAA_B142_MARIE_LOUISE_DRAINVILLE@",
+        "1 MARR\n2 DATE 15 OCT 1889\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B142_NOS_1386351@",
+        "1 CHIL @I_LAA_B142_ALMA_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1218598@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_OCTAVIEN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_OCTAVIEN_LAV@",
+        "1 WIFE @I_LAA_B142_MARIA_FLORIDA_GERVAIS@",
+        "1 MARR\n2 DATE 15 JAN 1895\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_928087@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_LOUIS_ADELARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_LOUIS_ADELARD_LAV@",
+        "1 WIFE @I_LAA_B142_ANGELINA_GERVAIS@",
+        "1 MARR\n2 DATE 25 MAY 1900\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1301872@",
+        "1 CHIL @I_LAA_B142_BEATRICE_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1899092@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_FRANCOISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_LUCIEN_DAUPHIN@",
+        "1 WIFE @I_LAA_B142_FRANCOISE_LAV@",
+        "1 MARR\n2 DATE 25 SEP 1941\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1216867@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_OSCAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_OSCAR_LAV@",
+        "1 WIFE @I_LAA_B142_ELODIE_LAPORTE@",
+        "1 MARR\n2 DATE 7 JAN 1889\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340243@",
+        "1 CHIL @I_LAA_B142_AZELLUS_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1340231@",
+        "1 CHIL @I_LAA_B142_FLEUR_ANGE_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_2263844@",
+        "1 CHIL @I_LAA_B139_ANGELINA_LAV@",
+        "1 SOUR @S_LAA_B139_NOS_1601138@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_AZELLUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_AZELLUS_LAV@",
+        "1 WIFE @I_LAA_B142_EVA_DENIS@",
+        "1 MARR\n2 DATE 21 JAN 1918\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1340232@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_FLEUR_ANGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_CHARLES_WILHELMY@",
+        "1 WIFE @I_LAA_B142_FLEUR_ANGE_LAV@",
+        "1 MARR\n2 DATE 20 JUL 1927\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_2263843@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_ARTHUR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_ARTHUR_LEFEBVRE@",
+        "1 WIFE @I_LAA_B142_MARIE_PIETTE@",
+        "1 MARR\n2 DATE 3 APR 1894\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932732@",
+        "1 CHIL @I_LAA_B142_LEONTINE_LEFEBVRE@",
+        "1 SOUR @S_LAA_B142_NOS_1932730@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_LEONTINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_HENRI_TARTE@",
+        "1 WIFE @I_LAA_B142_LEONTINE_LEFEBVRE@",
+        "1 MARR\n2 DATE 5 FEB 1919\n2 PLAC Saint-Joseph-de-Lanoraie, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1932729@",
+        "1 CHIL @I_LAA_B142_CECILE_TARTE@",
+        "1 SOUR @S_LAA_B142_NOS_1251878@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_CECILE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_LEOPOLD_SARRAZIN@",
+        "1 WIFE @I_LAA_B142_CECILE_TARTE@",
+        "1 MARR\n2 DATE 22 JUN 1940\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1251877@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_ARSENE_PATRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_ARSENE_LAV@",
+        "1 WIFE @I_LAA_B142_EXIRE_PATRY@",
+        "1 MARR\n2 DATE 9 JAN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B142_NOS_1386279@",
+        "1 CHIL @I_LAA_B142_JOSEPH_ARSENE_LAV@",
+        "1 SOUR @S_LAA_B142_NOS_1803802@"
+      ]
+    },
+    {
+      "id": "F_LAA_B142_JOSEPH_ARSENE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B142_JOSEPH_ARSENE_LAV@",
+        "1 WIFE @I_LAA_B142_NOELLA_BELHUMEUR@",
+        "1 MARR\n2 DATE 18 JUN 1919\n2 PLAC Sainte-Geneviève-de-Berthier, Québec",
+        "1 SOUR @S_LAA_B142_NOS_1803803@"
+      ]
+    },
+    {
+      "id": "F598",
+      "kind": "FAM",
+      "before": "857126ce8d37e50951683bff1ec93cd09b618180d6e77fb632f103d21929425f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B142_POIRIER_WHITE_1994@",
+        "1 SOUR @S_LAA_B142_POIRIER_GFAN@"
       ]
     },
     {
@@ -151194,6 +151950,16 @@
       "add": [
         "1 TITL Lafayette College alumni class notes, Fall 2022, Class of 1960",
         "1 WWW https://leopardlink.lafayette.edu/s/1699/images/gid2/editor_documents/classnotes_pdfs/fall2022-class_notes_full-2.pdf?cc=1&gid=2&pgid=61#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_FRANCES_OZALAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grinnell College memorial magazine Winter 2011 printed p48/PDF p50, M. Frances Confer Ozalas class1960 died 20 March2010, Grafton WV listed residence. Consistent with husband Charles’s 2022 obituary naming predeceased wife Franny.",
+        "1 WWW https://www.grinnell.edu/sites/default/files/documents/grinmagwin11.pdf#page=50"
       ]
     },
     {
@@ -189678,6 +190444,16 @@
       ]
     },
     {
+      "id": "S_LAA_B142_SALAZAR_COMPOSITE_REVIEW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Père Anselme GFAN45478, printed Moréri p252 and Taillard/Béchu 2003 p127 identify Jeanne de Saint-Simon as wife of Jacques dit Hector (son of Lancelot), killed at Pavia1525; François I separately married Marie and reported died 9 Apr1548. Composite Hector Enrique 1493–1548 had no independent documented identity or dependent spouse/child/media; retire from family, preserve original archived data.",
+        "1 WWW https://www.e-rara.ch/download/pdf/28397085.pdf#page=51"
+      ]
+    },
+    {
       "id": "S_LAA_B140_SALAZAR_JETTE",
       "kind": "SOUR",
       "before": null,
@@ -190455,6 +191231,416 @@
       "add": [
         "1 TITL LVIA Catholic parish register inventory p166 (PDF p167) lists Slavikai births in 1887 LVIA1236/3/999, 1893 LVIA1236/3/1000, and then 1922–30; 1897 not in listed holdings. Original baptism not found; inherited date and birthplace retained.",
         "1 WWW https://lvia.archyvai.lrv.lt/media/viesa/saugykla/2023/12/_L7Y_tBXbXA.pdf#page=167"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1521050",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1521050 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1521050"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1521049",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1521049 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1521049"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1902854",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1902854 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1902854"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1902855",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1902855 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1902855"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_939989",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 939989 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=939989"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_939987",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 939987 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=939987"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1386280",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1386280 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1386280"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1386351",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1386351 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1386351"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_928086",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 928086 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=928086"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_928087",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 928087 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=928087"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1301873",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1301873 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1301873"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1301872",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1301872 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1301872"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1216868",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1216868 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1216868"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_FRANCOISE_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux obituary index for Françoise Lavallée, widow of Lucien Dauphin; died 14 Jan2014 age90.",
+        "1 WWW https://www.mesaieux.com/genealogy/francoise_lavallee"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1216867",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1216867 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1216867"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1340242",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1340242 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340242"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1340243",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1340243 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340243"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1340231",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1340231 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340231"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_AZELLUS_ASSEMBLY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec National Assembly election history 1948 Berthier elected Azellus Lavallée, Union Nationale; four elections 1948–1960, lost in 1962.",
+        "1 WWW https://www.bibliotheque.assnat.qc.ca/guides/fr/elections-au-quebec-depuis-1867/17872-election-generale-de-1948"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_AZELLUS_ELECTION_1960",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Québec National Assembly election history 1960 Berthier constituency.",
+        "1 WWW https://www.bibliotheque.assnat.qc.ca/guides/fr/elections-au-quebec-depuis-1867/17875-election-generale-de-1960"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_AZELLUS_ELECTION_1962",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Official Québec National Assembly election history 1962 Berthier constituency.",
+        "1 WWW https://www.bibliotheque.assnat.qc.ca/guides/fr/elections-au-quebec-depuis-1867/17876-election-generale-de-1962"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1340232",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1340232 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1340232"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_2263844",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2263844 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2263844"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_2263843",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 2263843 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=2263843"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1932731",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1932731 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1932731"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1932732",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1932732 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1932732"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1932730",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1932730 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1932730"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1932729",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1932729 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1932729"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1251878",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1251878 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1251878"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1251877",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1251877 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1251877"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1088141",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1088141 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1088141"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1521047",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1521047 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1521047"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1218598",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1218598 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1218598"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1899092",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1899092 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1899092"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1386279",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1386279 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1386279"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1803802",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1803802 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1803802"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_NOS_1803803",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec parish and civil records as cited; NosOrigines 1803803 cited parish or civil register, original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1803803"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_POIRIER_WHITE_1994",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, 1994 Acadian family history Poirier p1: the 1641 Saint-François sailor Jean Poirier is not proven to be Jeanne Chebrat’s husband; documented son Michel born Port Royal about 1650. No established parents or exact French locality for the immigrant.",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-poirier.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_POIRIER_1671_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Library and Archives Canada, Nouvelle-France item31461, 1671 original Port Royal census: Antoine Gougeon age45, wife Jeanne Chebrat age45, daughter Huguette age14. Original clipped record visually inspected, not Jehan’s household.",
+        "1 WWW https://nouvelle-france.org/eng/Pages/item.aspx?IdNumber=31461"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_POIRIER_TFCG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL The French Canadian Genealogist, Jean Poirier and Jeanne Chebrat, cites White DGFA pp753 and1327, wife remarried Antoine Gougeon about1654, daughter born ca1655. Dates approximate; no exact death record of first husband. Original 1671 census clip included.",
+        "1 WWW https://www.tfcg.ca/jean-poirier-and-jeanne-chebrat"
+      ]
+    },
+    {
+      "id": "S_LAA_B142_POIRIER_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 84039 and 84042 record parents unknown and French locality uncertain; the inherited Martaizé/Loudun assertions are not established.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84039"
       ]
     },
     {
@@ -194034,6 +195220,14 @@
       "id": "I352549398532",
       "kind": "INDI",
       "before": "8e79132884af45856a4011a16b75cb79e12bb317a89a4ad8ef555070fdffc17a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350039316234",
+      "kind": "INDI",
+      "before": "6f1d86aa1e3cb5b42a3e8e716c2ae5ae1598b24e89bd0ce7b69f4fea62d5fd69",
       "drop": [],
       "add": [],
       "retire": true

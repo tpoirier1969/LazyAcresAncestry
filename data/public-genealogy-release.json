@@ -55648,7 +55648,8 @@
         "1 FAMC @F_LAA_H0945D_PIETRYGA@",
         "1 FAMS @F_LAA_H0945D_SZOSTEK@",
         "1 SOUR @S_LAA_H0945D_BASIA_1200696@",
-        "1 SOUR @S_LAA_H0945D_BASIA_5283674@"
+        "1 SOUR @S_LAA_H0945D_BASIA_5283674@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_1919@"
       ]
     },
     {
@@ -55663,7 +55664,8 @@
         "1 FAMS @F_LAA_H0945D_SZOSTEK@",
         "1 SOUR @S_LAA_H0945D_BASIA_5283674@",
         "1 FAMC @F_LAA_SZOSTEK_0845_MICHAL@",
-        "1 SOUR @S_LAA_H1345D_BASIA_1591234@"
+        "1 SOUR @S_LAA_H1345D_BASIA_1591234@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_1919@"
       ]
     },
     {
@@ -55680,6 +55682,8 @@
         "1 SOUR @S_LAA_H0945D_BASIA_1200696@",
         "1 SOUR @S_LAA_H0945D_BASIA_5274932@",
         "1 SOUR @S_LAA_H0945D_BASIA_5283674@",
+        "1 DEAT\n2 DATE 1913\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B171_PAKULSKI_1913@",
         "1 SOUR @S_LAA_H1445D_BASIA_937716@",
         "1 SOUR @S_LAA_H1445D_BASIA_784712@",
         "1 SOUR @S_LAA_H1445D_BASIA_524212@"
@@ -56623,7 +56627,8 @@
         "1 FAMC @F_LAA_H1045D_ODASZ@",
         "1 FAMS @F_LAA_H1045D_MARCINJR@",
         "1 SOUR @S_LAA_H1045D_BASIA_3230969@",
-        "1 SOUR @S_LAA_H1045D_BASIA_5283679@"
+        "1 SOUR @S_LAA_H1045D_BASIA_5283679@",
+        "1 SOUR @S_LAA_B171_ODASZ_1911@"
       ]
     },
     {
@@ -56636,7 +56641,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1891",
         "1 FAMS @F_LAA_H1045D_MARCINJR@",
-        "1 SOUR @S_LAA_H1045D_BASIA_5283679@"
+        "1 SOUR @S_LAA_H1045D_BASIA_5283679@",
+        "1 SOUR @S_LAA_B171_ODASZ_1911@"
       ]
     },
     {
@@ -96565,7 +96571,9 @@
         "1 DEAT"
       ],
       "add": [
-        "1 DEAT\n2 DATE 31 JAN 1658"
+        "1 DEAT\n2 DATE 31 JAN 1658",
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@"
       ]
     },
     {
@@ -122696,7 +122704,8 @@
       "add": [
         "1 SOUR @S_LAA_B170_ASPROTH_MARR@",
         "1 DEAT\n2 DATE BEF 1812",
-        "1 SOUR @S_LAA_B170_RK1805@"
+        "1 SOUR @S_LAA_B170_RK1805@",
+        "1 SOUR @S_LAA_B171_PELLIKKA@"
       ]
     },
     {
@@ -122944,6 +122953,563 @@
         "1 FAMS @F_LAA_B170_HENRIK_ANSAMAA@",
         "1 DEAT\n2 DATE 2 JAN 1809",
         "1 SOUR @S_LAA_B170_RK1805@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_SZOSTEK_5000014",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonina /Szóstek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAY 1913\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 20 MAR 2004",
+        "1 SOUR @S_LAA_B171_BASIA_5000014@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_GRAVE@",
+        "1 FAMC @F_LAA_H0945D_SZOSTEK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_SZOSTEK_8149072",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marian /Szóstek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 DEC 1918\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 9 AUG 1989",
+        "1 SOUR @S_LAA_B171_BASIA_8149072@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_GRAVE@",
+        "1 FAMC @F_LAA_H0945D_SZOSTEK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_SZOSTEK_8400249",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bronisław /Szóstek/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 APR 1922\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 21 DEC 1971",
+        "1 SOUR @S_LAA_B171_BASIA_8400249@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_GRAVE@",
+        "1 FAMC @F_LAA_H0945D_SZOSTEK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ISAK_MOYKKYLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Jacobsson /Möykkylä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE MAY 1696",
+        "1 DEAT\n2 DATE 2 SEP 1753\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_RK@",
+        "1 NAME Isak Jacobsson /Hiitola/",
+        "1 SOUR @S_LAA_B171_VIHANTI_TR@",
+        "1 SOUR @S_LAA_B171_SALOINEN@",
+        "1 FAMS @F_LAA_B171_MOYKKYLA@",
+        "1 SOUR @S_LAA_B171_ISAK_DEATH@",
+        "1 BURI\n2 DATE 9 SEP 1753\n2 PLAC Vihanti"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_WALBORG_MOYKKYLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg /Jacobsdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 JUN 1695",
+        "1 SOUR @S_LAA_B171_VIHANTI_RK@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 SOUR @S_LAA_B171_SALOINEN@",
+        "1 FAMS @F_LAA_B171_MOYKKYLA@",
+        "1 DEAT\n2 DATE 11 MAY 1767\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 SOUR @S_LAA_B171_WALBORG_DEATH@",
+        "1 BURI\n2 DATE 22 MAY 1767\n2 PLAC Vihanti"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_MARIA_MOYKKYLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Isaksdotter /Möykkylä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 NOV 1729",
+        "1 SOUR @S_LAA_B171_VIHANTI_TR@",
+        "1 SOUR @S_LAA_B171_VIHANTI_RK@",
+        "1 FAMC @F_LAA_B171_MOYKKYLA@",
+        "1 FAMS @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I352459907112",
+      "kind": "INDI",
+      "before": "c0b526d301717dd0c1d6930afc81275a8521b69780593de2b1eed2538caf41c9",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B171_MOYKKYLA@",
+        "1 BIRT\n2 DATE 22 DEC 1737",
+        "1 SOUR @S_LAA_B171_VIHANTI_RK@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 SOUR @S_LAA_B171_SALOINEN@",
+        "1 SOUR @S_LAA_B171_VIHANTI_M@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_BERTIL_ASUNMAA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertil Johansson /Asunmaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAY 1727",
+        "1 SOUR @S_LAA_B171_VIHANTI_TR@",
+        "1 FAMS @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Bertilsdotter /Asunmaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 DEC 1751\n2 PLAC Vihanti",
+        "1 DEAT\n2 DATE 2 DEC 1762\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_WALBORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Bertilsdotter /Asunmaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 SEP 1753\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Bertilsson /Asunmaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 DEC 1757\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_ISAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Bertilsson /Asunmaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 APR 1761\n2 PLAC Vihanti",
+        "1 DEAT\n2 DATE 2 FEB 1762\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_BERTIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertil Bertilsson /Asunmaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1763\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_CARIN_HANHIKOSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Andersdotter /Hanhikoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 SEP 1757\n2 PLAC Vihanti",
+        "1 DEAT\n2 DATE 1757",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I352166197859",
+      "kind": "INDI",
+      "before": "0014e1cb1ad16d16202aa62d0e88416495378151c25e5369fd75ac69ccbeba83",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 FAMS @F_LAA_B171_MAGNUS_SECOND@"
+      ]
+    },
+    {
+      "id": "I352166197892",
+      "kind": "INDI",
+      "before": "020fda09891c42c9cf74fd4fb841acf02a09845e98d1aecb9514c0940b1fe0dd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "I352166197865",
+      "kind": "INDI",
+      "before": "25b3e8d1ce52a39dd4fb592984e437d5a22b1dd80a3c46ce2f734fd018f8f287",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 DEAT\n2 DATE BEF 1614"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_MARGARETA_ERIKSDOTTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta /Eriksdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1614",
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 FAMS @F_LAA_B171_MAGNUS_SECOND@"
+      ]
+    },
+    {
+      "id": "I352166197880",
+      "kind": "INDI",
+      "before": "1c49fc51f895e3d89367897da964938925664074fe038828e31d8d4ad70f8922",
+      "drop": [
+        "1 FAMC @F830@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 FAMC @F_LAA_B171_MAGNUS_SECOND@"
+      ]
+    },
+    {
+      "id": "I352166197884",
+      "kind": "INDI",
+      "before": "65452b9a7a8d22d6f4643903100a7fadca0500dc1673aaccac9689a6c85150ac",
+      "drop": [
+        "1 FAMC @F830@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 FAMC @F_LAA_B171_MAGNUS_SECOND@"
+      ]
+    },
+    {
+      "id": "I352166197875",
+      "kind": "INDI",
+      "before": "2491f2eff0476f13c8104cfc114d33cb95a6d7401e88db9280cf3b412f5e69bc",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Daniel Magni /Schillerus/",
+        "1 DEAT\n2 DATE 1647",
+        "1 BURI\n2 DATE 27 NOV 1647",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@",
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 NAME Daniel Magni /Schillerus/\n2 GIVN Daniel Magni\n2 SURN Schillerus"
+      ]
+    },
+    {
+      "id": "I352166197870",
+      "kind": "INDI",
+      "before": "2cc83c758caffda87ccdd20a0cb04a013d031685b1d7001980b9e0d13d0147ae",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 1654",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA_CARL@"
+      ]
+    },
+    {
+      "id": "I350036436324",
+      "kind": "INDI",
+      "before": "3715ac908c9086d406913b0a17746f3fe5b083365bf083c12ff45eff4117c83c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "I350036566276",
+      "kind": "INDI",
+      "before": "67d043bc8edc702db4f6a6e359f26d394e09e2999f693f32121ad6ce171789e6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_ANDREAS@",
+        "1 FAMS @F_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ANNA_KLOFVERSKJOLD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Klöfverskjöld/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1664",
+        "1 DEAT\n2 DATE 1688",
+        "1 SOUR @S_LAA_B171_ANDREAS@",
+        "1 FAMS @F_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ACAD_3120",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aron Andreas /Nycopensis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 FEB 1664\n2 PLAC Helsinki",
+        "1 SOUR @S_LAA_B171_ACAD_3120@",
+        "1 BURI\n2 DATE 20 MAY 1738\n2 PLAC Perniö",
+        "1 FAMS @F_LAA_B171_ARON_SARA@",
+        "1 FAMC @F_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_SARA_RITZELIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sara /Ritzelius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1710",
+        "1 DEAT\n2 DATE 1748",
+        "1 SOUR @S_LAA_B171_ACAD_3120@",
+        "1 FAMS @F_LAA_B171_ARON_SARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ACAD_3121",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Nycopensis/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1666\n2 PLAC Helsinki",
+        "1 SOUR @S_LAA_B171_ACAD_3121@",
+        "1 FAMC @F_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Andersdotter /Hanhikoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 AUG 1755\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 AUG 1758\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_CARL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 AUG 1760\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_ISAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 APR 1762\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_ZACHRIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zachris Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 MAY 1764\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 FEB 1770\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_PYHAJOKI_1775@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Andersdotter /Hanhikoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1776\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 26 JUL 1777\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B171_PYHAJOKI_1775@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 APR 1779\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B171_PYHAJOKI_1775@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Hanhikoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAY 1766\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_HANHIKOSKI_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Andersdotter /Hanhikoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 SEP 1768\n2 PLAC Vihanti",
+        "1 DEAT\n2 DATE 20 APR 1769\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 FAMC @F1575@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_ASUNMAA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Bertilsson /Asunmaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1768\n2 PLAC Vihanti",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 FAMC @F_LAA_B171_ASUNMAA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_CARIN_HIITOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Isaksdotter /Hiitola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1744",
+        "1 SOUR @S_LAA_B171_SALOINEN_1738@",
+        "1 FAMC @F_LAA_B171_MOYKKYLA@",
+        "1 FAMS @F_LAA_B171_PIJKMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B171_SIMON_PIJKMAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Pijkman/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1744",
+        "1 SOUR @S_LAA_B171_SALOINEN@",
+        "1 FAMS @F_LAA_B171_PIJKMAN@"
       ]
     },
     {
@@ -141870,7 +142436,14 @@
         "1 HUSB @I_LAA_H0945D_SZOSTEK@",
         "1 WIFE @I_LAA_H0945D_JADWIGA@",
         "1 MARR\n2 DATE 1911\n2 PLAC Żerków, Wielkopolskie, Poland",
-        "1 SOUR @S_LAA_H0945D_BASIA_5283674@"
+        "1 SOUR @S_LAA_H0945D_BASIA_5283674@",
+        "1 CHIL @I_LAA_B171_SZOSTEK_5000014@",
+        "1 SOUR @S_LAA_B171_BASIA_5000014@",
+        "1 CHIL @I_LAA_B171_SZOSTEK_8149072@",
+        "1 SOUR @S_LAA_B171_BASIA_8149072@",
+        "1 CHIL @I_LAA_B171_SZOSTEK_8400249@",
+        "1 SOUR @S_LAA_B171_BASIA_8400249@",
+        "1 SOUR @S_LAA_B171_SZOSTEK_1919@"
       ]
     },
     {
@@ -142336,7 +142909,8 @@
         "1 HUSB @I_LAA_H1045D_MARCINJR@",
         "1 WIFE @I_LAA_H1045D_WIELINSKA@",
         "1 MARR\n2 DATE 1911\n2 PLAC Żerków, Wielkopolskie, Poland",
-        "1 SOUR @S_LAA_H1045D_BASIA_5283679@"
+        "1 SOUR @S_LAA_H1045D_BASIA_5283679@",
+        "1 SOUR @S_LAA_B171_ODASZ_1911@"
       ]
     },
     {
@@ -168838,6 +169412,145 @@
       ]
     },
     {
+      "id": "F_LAA_B171_MOYKKYLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B171_ISAK_MOYKKYLA@",
+        "1 WIFE @I_LAA_B171_WALBORG_MOYKKYLA@",
+        "1 CHIL @I352459907112@",
+        "1 CHIL @I_LAA_B171_MARIA_MOYKKYLA@",
+        "1 SOUR @S_LAA_B171_VIHANTI_RK@",
+        "1 CHIL @I_LAA_B171_CARIN_HIITOLA@",
+        "1 SOUR @S_LAA_B171_SALOINEN_1738@"
+      ]
+    },
+    {
+      "id": "F1575",
+      "kind": "FAM",
+      "before": "59d2d7a66b0449cd1b9e070977b81a491e89eca6c8446b328f98abf8b8519ebc",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 11 JAN 1753\n2 PLAC Vihanti, Finland",
+        "1 SOUR @S_LAA_B171_VIHANTI_M@",
+        "1 CHIL @I_LAA_B171_CARIN_HANHIKOSKI@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_LISA@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_MATTS@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_CARL@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_ISAK@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_ZACHRIS@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_ANDERS@",
+        "1 SOUR @S_LAA_B171_PYHAJOKI_1775@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_ANNA@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_MICHEL@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_JOHAN@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@",
+        "1 CHIL @I_LAA_B171_HANHIKOSKI_MARIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B171_ASUNMAA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B171_BERTIL_ASUNMAA@",
+        "1 WIFE @I_LAA_B171_MARIA_MOYKKYLA@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_MARIA@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_WALBORG@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_JOHAN@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_ISAK@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_BERTIL@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1758@",
+        "1 CHIL @I_LAA_B171_ASUNMAA_THOMAS@",
+        "1 SOUR @S_LAA_B171_VIHANTI_1765@"
+      ]
+    },
+    {
+      "id": "F306",
+      "kind": "FAM",
+      "before": "3516abe5524ef720196a8dd710743bf19de813dd6e65da120dbeadf12a26a9f4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_PELLIKKA@"
+      ]
+    },
+    {
+      "id": "F830",
+      "kind": "FAM",
+      "before": "4c06d1dba7155d3abbc0b197954460c8fb6360c3163b63691911a1cc95e68085",
+      "drop": [
+        "1 CHIL @I352166197889@",
+        "1 CHIL @I352166197880@",
+        "1 CHIL @I352166197884@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B171_HAGSTROM@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B171_MAGNUS_SECOND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352166197859@",
+        "1 WIFE @I_LAA_B171_MARGARETA_ERIKSDOTTER@",
+        "1 CHIL @I352166197880@",
+        "1 CHIL @I352166197884@",
+        "1 SOUR @S_LAA_B171_ELGENSTIERNA@"
+      ]
+    },
+    {
+      "id": "F2242",
+      "kind": "FAM",
+      "before": "510cfd95287fdafa73b249f9011923cfbcdef33b690792ef1fb9e9925cb6e744",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B171_ARON_SARA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B171_ACAD_3120@",
+        "1 WIFE @I_LAA_B171_SARA_RITZELIUS@",
+        "1 MARR\n2 DATE BEF 1711",
+        "1 SOUR @S_LAA_B171_ACAD_3120@"
+      ]
+    },
+    {
+      "id": "F_LAA_B171_ANDREAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350036566276@",
+        "1 WIFE @I_LAA_B171_ANNA_KLOFVERSKJOLD@",
+        "1 CHIL @I_LAA_B171_ACAD_3120@",
+        "1 CHIL @I_LAA_B171_ACAD_3121@",
+        "1 SOUR @S_LAA_B171_ANDREAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B171_PIJKMAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B171_SIMON_PIJKMAN@",
+        "1 WIFE @I_LAA_B171_CARIN_HIITOLA@",
+        "1 MARR\n2 DATE ABT 1744\n2 PLAC Saloinen",
+        "1 SOUR @S_LAA_B171_SALOINEN@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -189662,6 +190375,16 @@
       ]
     },
     {
+      "id": "S_LAA_B171_SZOSTEK_1919",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kalisz State Archive Jarocin court ref11/1346/0/5/3381: 1919 property agreement names farmer Franciszek Szostek and Jadwiga née Pakulska from Raszew. Catalog title, not digitized.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12110976"
+      ]
+    },
+    {
       "id": "S_LAA_H1345D_BASIA_1591234",
       "kind": "SOUR",
       "before": null,
@@ -189669,6 +190392,16 @@
       "add": [
         "1 TITL BaSIA entry 1591234, Kretków civil birth register 708/1/28, scan 49. Indexed civil register, original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11952325#scan49"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_PAKULSKI_1913",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA death index 7222569, AP Poznań civil death book IV 1926/3/1240 scan436: Jakub Pakulski, parents Norbert Pakulski and Jadwiga Tyrakowska, spouse Antonina Pietryga; reported age52 conflicts with established 1851 birth. Original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/3412196#scan436"
       ]
     },
     {
@@ -190069,6 +190802,16 @@
       "add": [
         "1 TITL BaSIA 410069: Kretków parish duplicate baptism register 1853, Poznan 3360/-/12 scan5, Marianna, parents Norbert Pakulski and Hedvig Tyrakoska; indexed record, original image uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479746#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ODASZ_1911",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kalisz State Archive Jarocin district court property/marital agreement 1911 ref11/1346/0/5/2765: Marcin Odasz, farmer, and Jadwiga née Wielińska residents of Prusinów. Catalog title; document not digitized.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/12110378"
       ]
     },
     {
@@ -207100,6 +207843,26 @@
       ]
     },
     {
+      "id": "S_LAA_B171_HAGSTROM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hagström, Strengnäs stifts herdaminne II pp358–359: Magnus’s wives, 1614 estate partition, four named sons; Laurentius not named, parentage uncertain.",
+        "1 WWW https://runeberg.org/strherd/2/0365.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ELGENSTIERNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VII p16–17: Magnus’s family and 1614 division, Daniel and Carl distinguished, second wife Margareta Eriksdotter and children.",
+        "1 WWW https://runeberg.org/elgenst/7/0032.html"
+      ]
+    },
+    {
       "id": "S_LAA_B123_ALIDA",
       "kind": "SOUR",
       "before": null,
@@ -219080,6 +219843,16 @@
       ]
     },
     {
+      "id": "S_LAA_B171_PELLIKKA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Dragsfjärd JK626 image88 p85, 4 July 1729 Röra: farmhand Anders’ child Carin, mother Carin, no Pellikka surname. No proved migration to Paavola, namesake possible.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/dragsfjard/syntyneet-vihityt_1705-1729_jk626/88.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B170_ASPROTH_DEATH",
       "kind": "SOUR",
       "before": null,
@@ -219147,6 +219920,186 @@
       "add": [
         "1 TITL Paavola RK1788 p120, households c/d, cited transcription",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_BASIA_5000014",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil birth index 5000014 explicitly names Franz/Franciszek Szóstek and Hedwig/Jadwiga Pakulska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962469#scan60"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_SZOSTEK_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Żerków cemetery original grave photograph: Antonina, Marian, Bronisław Szóstek with exact dates; corroborates civil birth-index parents. Parent grave birth dates conflict and remain unresolved.",
+        "1 WWW https://mogily.pl/start/res3/?p=zerkow/100/2.JPG"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_BASIA_8149072",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil birth index 8149072 explicitly names Franz/Franciszek Szóstek and Hedwig/Jadwiga Pakulska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32083503#scan76"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_BASIA_8400249",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil birth index 8400249 explicitly names Franz/Franciszek Szóstek and Hedwig/Jadwiga Pakulska; original scan uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/40844696#scan52"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_VIHANTI_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Vihanti communion register 1751–57 IK397 image5 p1 Möykkylä household names Isak Jacobsson, wife Walborg, daughter Anna and son-in-law Anders Mattsson; Anna 22Dec1737.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/rippikirja_1751-1775_ik397/5.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_VIHANTI_TR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vihanti RK1751 p1 cited transcription confirms Isak May1696, d2Sep1753, Walborg b22Jun1695, daughters Maria and Anna.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=vihanti_rk1751"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_SALOINEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saloinen RK1745 p26 Isak Hiitola, wife Walborg, daughters Maria and Anna, onward Vihanti household; cited transcription.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=saloinen_rk1745"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ISAK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Vihanti IK399–400 image112 p222: farmer Isak Möyckylä died 2 Sep1753, buried 9 Sep, age57y3m2w2d, confirms approximate May1696 birth.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1751-1785_ik399-400/112.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_VIHANTI_1758",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vihanti RK1758 p18 explicitly labels widow Walborg Jacobsdotter mother-in-law; p56 Maria/Bertil family children, cited transcription.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=vihanti_rk1758"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_VIHANTI_1765",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vihanti RK1765 p49 and p59, cited transcription: Anna/Anders Lattunen children, Walborg death, Thomas Asunmaa",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=vihanti_rk1765"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_WALBORG_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Vihanti IK399–400 image122 p241: widow Walborg Jacobsdotter Lattunen died 11 May 1767, buried 22 May; identity independently confirmed mother-in-law in same household.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1751-1785_ik399-400/122.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_VIHANTI_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Vihanti marriages IK399–400 image99 p193: 11 Jan1753 Anders Mattsson and maiden Anna Isaksdotter Möykkylä",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1751-1785_ik399-400/99.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ELGENSTIERNA_CARL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VII p17: Carl/Carolus Magni died 1654, brother Daniel buried 27 Nov1647.",
+        "1 WWW https://runeberg.org/elgenst/7/0033.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ANDREAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Helsinki matriculation register no.2, court and cathedral archives: Andreas brother of bishop; parish priest’s mother buried 27 Oct1686; mother identity not named, inherited 1658 death and parentage uncertain.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=2"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ACAD_3120",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Helsinki matriculation register 3120 names Andreas and Anna, archival citations.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=3120"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_ACAD_3121",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Helsinki matriculation register 3121 names Andreas and Anna, archival citations.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=3121"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_PYHAJOKI_1775",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1775 p128, cited household transcription, Anna and Anders with children",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B171_SALOINEN_1738",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saloinen RK1738 p10 Vähä-orava names Carin Isaksdotter daughter of Isak and Walborg; RK1745 p30 wife of Simon Pijkman moved from p10.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=saloinen_rk1738"
       ]
     },
     {
@@ -223229,6 +224182,14 @@
       "retire": true
     },
     {
+      "id": "I352166197889",
+      "kind": "INDI",
+      "before": "d8893fb061a5b51c1add449630e5006e53dd84636fe63e90ac7b05a5bebf7561",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -223805,6 +224766,10 @@
     [
       "I352545885987",
       "I350057338732"
+    ],
+    [
+      "I352166197889",
+      "I352166197875"
     ]
   ],
   "aliasHistoricalYears": [
@@ -223957,6 +224922,11 @@
       "I352545885987",
       "I350057338732",
       1320
+    ],
+    [
+      "I352166197889",
+      "I352166197875",
+      1647
     ]
   ]
 }

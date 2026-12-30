@@ -109,11 +109,24 @@ for (const family of ['F292','F2255']) {
   assert.equal(next.husb,old.husb); assert.equal(next.wife,old.wife);
   for(const child of old.children) assert(next.children.includes(child));
 }
-assert.deepEqual(after.families.get('F1569'),{...before.families.get('F1569'),children:[...before.families.get('F1569').children,michel],rawLines:[...before.families.get('F1569').rawLines,"1 CHIL @"+michel+"@"]});
+// B163 original 1704 baptism and 1730 marriage distinguish mother Catherine
+// from her son Jacques. Preserve the real household and retire the false union.
+const michelFamily=after.families.get('F1569'), oldMichelFamily=before.families.get('F1569');
+assert.equal(michelFamily.husb,oldMichelFamily.husb);
+assert.equal(michelFamily.wife,oldMichelFamily.wife);
+assert.deepEqual(michelFamily.children,[...oldMichelFamily.children,michel]);
+assert.equal(michelFamily.marriage.date,'ABT 1689');
+assert(michelFamily.citations.some(c=>c.sourceId==='S_LAA_B163_JACQUES_BAPTISM'));
+assert(michelFamily.citations.some(c=>c.sourceId==='S_LAA_B163_JACQUES_MARRIAGE'));
 assert.deepEqual(after.individuals.get(olderMichel).famc,[]);
-assert.deepEqual(after.families.get('F1726').children,[]);
-assert.equal(after.families.get('F1726').husb,before.families.get('F1726').husb);
-assert.equal(after.families.get('F1726').wife,before.families.get('F1726').wife);
+assert(!after.families.has('F1726'));
+assert(!after.individuals.get('I350126027930').fams.includes('F1726'));
+assert(!after.families.has('F46'));
+for(const [from,to] of [['I352484823467','I350154896784'],['I352484823493','I350154896877'],['I352484822399','I350126027934']]){
+ assert(!after.individuals.has(from));assert(patch.aliases.some(([a,b])=>a===from&&b===to));
+}
+assert(patch.aliasMedia.some(([a,b,o])=>a==='I352484823467'&&b==='I350154896784'&&o==='O641'));
+assert(patch.aliasMedia.some(([a,b,o])=>a==='I352484823493'&&b==='I350154896877'&&o==='O1988'));
 for(const family of ['F2194','F199']){
   const old=before.families.get(family), now=after.families.get(family);
   assert.equal(old.husb,now.husb);
@@ -213,7 +226,7 @@ assert.deepEqual(after.families.get('F1030').children,['I350036586640','I_LAA_B1
 assert.equal(after.families.get('F1028').children.length,6);
 assert(!after.individuals.has('I350036588906'));
 assert(!after.individuals.get('I350037372732').death.date);
-assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490],['I350170403132','I350036630358',1649],['I350170690209','I350170403129',1586],['I350034562980','I352058970746',1810],['I350034390542','I352058970746',1810],['I352058969977','I352058969978',1816],['I350122432301','I40538615345',1678],['I48570996928','I48570997631',1673],['I350185306467','I40538616390',1741],['I352251119945','I352460268648',1604],['I352251119955','I350134544543',1629],['I40569454248','I40538615524',1671],['I40569454260','I40538615524',1671]]);
+assert.deepEqual(patch.aliasHistoricalYears,[['I350036588906','I350037372732',1697],['I48571038079','I48571038074',1546],['I352507428686','I352503409736',1782],['I40576142716','I352484826681',1642],['I352011028856','I40538615918',1720],['I352459959604','I48588871993',1683],['I40538615145','I40538615161',1709],['I40538615158','I40538615894',1683],['I352011025989','I352010851229',1766],['I48571036756','I48571018149',1547],['I48570991453','I48570991452',1741],['I350133442165','I350133339413',1460],['I350133442167','I350133339459',1460],['I350133442169','I350133339368',1490],['I350170403132','I350036630358',1649],['I350170690209','I350170403129',1586],['I350034562980','I352058970746',1810],['I350034390542','I352058970746',1810],['I352058969977','I352058969978',1816],['I350122432301','I40538615345',1678],['I48570996928','I48570997631',1673],['I350185306467','I40538616390',1741],['I352251119945','I352460268648',1604],['I352251119955','I350134544543',1629],['I40569454248','I40538615524',1671],['I40569454260','I40538615524',1671],['I352484823467','I350154896784',1671],['I352484823493','I350154896877',1671],['I352484822399','I350126027934',1671]]);
 // White’s 1671/1686 census analysis refutes Rameau’s invented parent family.
 assert(!after.families.has('F2409'));
 assert.deepEqual(after.families.get('F2411').children,before.families.get('F2411').children);
@@ -333,7 +346,7 @@ assert.equal(after.individuals.get('I40538615161').death.date,'BEF 1746');
 assert.equal(after.families.get('F_LAA_PIERRE_BROSSARD_MARGUERITE_BOURG').children.length,7);
 assert(after.families.get('F645').children.includes('I40538615161'));
 assert(!after.families.get('F645').children.includes('I40538615145'));
-assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756'],['I352460266611','I40538616669','O2450'],['I40538616698','I350179551857','O2334'],['I40538616698','I350179551857','O962'],['I40569435448','I40538615303','O3019'],['I350039396149','I350039331800','O1157'],['I350039396149','I350039331800','O24'],['I350039396149','I350039331800','O90'],['I352460267506','I352460267498','O1958']]);
+assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756'],['I352460266611','I40538616669','O2450'],['I40538616698','I350179551857','O2334'],['I40538616698','I350179551857','O962'],['I40569435448','I40538615303','O3019'],['I350039396149','I350039331800','O1157'],['I350039396149','I350039331800','O24'],['I350039396149','I350039331800','O90'],['I352460267506','I352460267498','O1958'],['I352484823467','I350154896784','O641'],['I352484823493','I350154896877','O1988']]);
 assert(!after.individuals.has('I352460267506'));
 assert(!after.families.has('F1583'));
 assert.equal(after.families.get('F1582').wife,'I352460267498');

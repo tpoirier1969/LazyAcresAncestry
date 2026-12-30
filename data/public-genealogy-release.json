@@ -28264,12 +28264,15 @@
       "kind": "INDI",
       "before": "213d3b295a2144012310db33d7bd7f95b3a7818d81d43b6f70cbffa9f9895819",
       "drop": [
+        "1 BIRT",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE BET 19 DEC 1409 AND 20 JAN 1410\n2 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
         "1 SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
-        "1 FAMS @F_LAA_ALBRET_CHARLES_MARIE@"
+        "1 FAMS @F_LAA_ALBRET_CHARLES_MARIE@",
+        "1 BIRT\n2 DATE ABT 1368\n2 PLAC Berry, France",
+        "1 SOUR @S_LAA_B168_COURROUX@"
       ]
     },
     {
@@ -98071,9 +98074,14 @@
       "id": "I350039316272",
       "kind": "INDI",
       "before": "23d497c667af3c0e393064b2b486768a1a3fbf69273ea20f5bf9e96c1e5a61d1",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+        "1 SOUR @S_LAA_DEEP_SALAZAR_DGO@",
+        "1 DEAT\n2 DATE 30 APR 1502\n2 PLAC Saint-Just, Champagne, France",
+        "1 BURI\n2 PLAC Church of Saint-Just, France",
+        "1 SOUR @S_LAA_B168_SALAZAR_DICT@"
       ]
     },
     {
@@ -120896,6 +120904,574 @@
         "1 BIRT\n2 DATE 18 APR 1808\n2 PLAC Alavieska, Finland",
         "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
         "1 FAMC @F_LAA_B167_MATTS_SIIRONEN@"
+      ]
+    },
+    {
+      "id": "I350057338732",
+      "kind": "INDI",
+      "before": "ecafc4cfe5171e3c32bc6405e9fa124388f2255a9b87997688faa7a3f75376ea",
+      "drop": [
+        "1 FAMS @F2998@"
+      ],
+      "add": [
+        "1 FAMS @F2997@",
+        "1 SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@",
+        "1 NAME Jean II /de Sully/",
+        "1 NAME Jean /de Sully/ II\n2 GIVN Jean\n2 SURN de Sully"
+      ]
+    },
+    {
+      "id": "I350039327769",
+      "kind": "INDI",
+      "before": "0e80e3ade8d89b50b1ed4234dfc4d684547935a83c59d7b7ca760c8d0938ed04",
+      "drop": [
+        "1 FAMC @F2998@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@"
+      ]
+    },
+    {
+      "id": "I350039327831",
+      "kind": "INDI",
+      "before": "77e4c5729cb424726114e03b25df70f1b51a4b7c6f605b8b093012211419af62",
+      "drop": [
+        "1 FAMS @F2217@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@",
+        "1 BURI\n2 PLAC Saint-Pierre, Arronville, France"
+      ]
+    },
+    {
+      "id": "I352545927088",
+      "kind": "INDI",
+      "before": "07a9f166a2f4c83421299c1dc8fa5c737dfac0b109dcdbd86fef124d14b7af10",
+      "drop": [],
+      "add": [
+        "1 NAME Hutin /de Vermeilles/",
+        "1 DEAT\n2 DATE 1361",
+        "1 BURI\n2 PLAC Saint-Pierre, Arronville, France",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@"
+      ]
+    },
+    {
+      "id": "I350057338621",
+      "kind": "INDI",
+      "before": "deb369db27c343e63c46ed769c1b75701aaa7ab200ceab2f4793749aa4be78d8",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 2 FEB 1394\n2 PLAC Angers, France",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean, Cordeliers, Angers, France",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@",
+        "1 FAMC @F_LAA_B168_MAURICE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MAURICE_CRAON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice VII /de Craon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1309",
+        "1 DEAT\n2 DATE 8 AUG 1330",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 BAPM\n2 DATE 1309",
+        "1 FAMC @F_LAA_B168_AMAURY_ISABELLE@",
+        "1 FAMS @F_LAA_B168_MAURICE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MARGUERITE_MELLO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /de Mello/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1329",
+        "1 SOUR @S_LAA_B168_MELLO_CHARTER@",
+        "1 FAMS @F_LAA_B168_MAURICE_MARGUERITE@",
+        "1 FAMC @F_LAA_B168_DREUX_MELLO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_AMAURY_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amaury III /de Craon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1310",
+        "1 DEAT\n2 DATE 26 JAN 1333",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_ISABELLE_ST_MAURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /de Sainte-Maure/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1310",
+        "1 DEAT\n2 DATE 15 DEC 1310",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_AMAURY_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amaury IV /de Craon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1335",
+        "1 DEAT\n2 DATE 30 MAY 1373",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT2@",
+        "1 BURI\n2 PLAC Chapelle Saint-Jean-Baptiste, Cordeliers, Angers, France",
+        "1 FAMC @F_LAA_B168_MAURICE_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JEANNE_CRAON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Craon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1330",
+        "1 DEAT\n2 DATE BEF 12 JAN 1376",
+        "1 SOUR @S_LAA_B168_CRAON_COURT@",
+        "1 FAMC @F_LAA_B168_MAURICE_MARGUERITE@",
+        "1 FAMS @F_LAA_B168_RENAUD_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_DREUX_MELLO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dreux /de Mello/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1329",
+        "1 SOUR @S_LAA_B168_MELLO_CHARTER@",
+        "1 FAMS @F_LAA_B168_DREUX_MELLO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_RENAUD_MONTBAZON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renaud /de Montbazon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1376",
+        "1 SOUR @S_LAA_B168_CRAON_COURT@",
+        "1 FAMS @F_LAA_B168_RENAUD_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JEANNE_MONTBAZON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Montbazon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1376",
+        "1 SOUR @S_LAA_B168_CRAON_CHARTER@",
+        "1 FAMC @F_LAA_B168_RENAUD_JEANNE@"
+      ]
+    },
+    {
+      "id": "I352078650514",
+      "kind": "INDI",
+      "before": "13d7fa1f8dd2c1415a4198d13a38f8213270c362c4082756ae55514f78a9deeb",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Catherine /de l’Isle-Bouchard/",
+        "1 DEAT\n2 DATE 1 JUL 1474\n2 PLAC L’Isle-Bouchard, France",
+        "1 BURI\n2 PLAC L’Isle-Bouchard, France",
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ]
+    },
+    {
+      "id": "I350057305499",
+      "kind": "INDI",
+      "before": "865816ffa6e095e4c2afbe76d11c6ed5f0245244ef3eebf22fff95b0ce298310",
+      "drop": [
+        "1 FAMC @F1132@"
+      ],
+      "add": [
+        "1 FAMC @F906@",
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ]
+    },
+    {
+      "id": "I352078650466",
+      "kind": "INDI",
+      "before": "2d09ab395fb0cd00c1b402f3389250e410a7ac18d792a2df1205c4d1ab5e0cf0",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Jeanne /d’Auvergne/ Countess of Boulogne",
+        "1 BIRT\n2 DATE 1378",
+        "1 DEAT\n2 DATE BEF 6 FEB 1423",
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ]
+    },
+    {
+      "id": "I350057305498",
+      "kind": "INDI",
+      "before": "42a58134ee8d9205db46a45f3e0ea7356c608fbeb633794950c82623a0e87c0b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@"
+      ]
+    },
+    {
+      "id": "I350057304806",
+      "kind": "INDI",
+      "before": "cc5efff212e12c7ba7ea4632146e9219296db71ab548fdd146c6e49c3a8913f6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B168_SALAZAR_DICT@"
+      ]
+    },
+    {
+      "id": "I350161490511",
+      "kind": "INDI",
+      "before": "a20f310d6f3c1b479f5726816a8c7419d7b14a80201f5e22c868ecd575e8a6cc",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE 19 NOV 1822\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I350116821234",
+      "kind": "INDI",
+      "before": "eaf8adc99ea5f890142c8b407bda95ed05aa6526bdd003889093a574aa266338",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 19 MAR 1788",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 NAME Margeta Larsdotter /Ansamaa/",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I40538615006",
+      "kind": "INDI",
+      "before": "5f059c76e9e31ec359730f79ee1242731eef77d4f54e172d3ab6ecb9089ea847",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 7 MAR 1815\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MATTS_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Henriksson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 AUG 1810\n2 PLAC Lumijoki, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_HENRIK_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Henriksson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 DEC 1811",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_CAISA_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Caisa Henriksdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1813\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MARIA_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Henriksdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 APR 1817\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_LISA_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Henriksdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1818\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_ANNA_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henriksdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 MAY 1821\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 19 AUG 1824\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JACOB_ANSAMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Henriksson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 MAY 1823\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 FAMC @F1933@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I350116821267",
+      "kind": "INDI",
+      "before": "0b979a701a5a02b8658345ac1b254ab6d56bc75c7563cef568aa389664befc9c",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 6 SEP 1754",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMS @F_LAA_B168_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I350161490611",
+      "kind": "INDI",
+      "before": "0224046fdd27729033102e25f14088c736e1ff92304c5c23b15746197dfae667",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JACOB_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Larsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 MAR 1778\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F1949@",
+        "1 FAMS @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_ANNA_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Larsdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 APR 1780\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F1949@",
+        "1 FAMS @F_LAA_B168_HANS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_LARS_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lars Larsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 APR 1784\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F1949@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_BRITA_TURUNEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Eliasdotter /Turunen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 MAR 1773\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMS @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_CARIN_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Jacobsdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 SEP 1803\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JOHAN_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Jacobsson /Ansamaa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 JAN 1805\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 24 APR 1809\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MARGETA_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Jacobsdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 OCT 1807\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_BRITA_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Jacobsdotter /Ansamaa/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 AUG 1810\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JACOB_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_HANS_PUHACKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans Eskilsson /Puhacka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 SEP 1788",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMS @F_LAA_B168_HANS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_JOHAN_HOCKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Höckä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1753",
+        "1 DEAT\n2 DATE 12 MAY 1808",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMS @F_LAA_B168_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MARIA_HOCKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Johansdotter /Höckä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 FEB 1795\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_LISA_HOCKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Johansdotter /Höckä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 DEC 1797\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 FAMC @F_LAA_B168_JOHAN_CARIN@"
       ]
     },
     {
@@ -157673,11 +158249,15 @@
       "before": "84a52b50bfc50958a0e74017138dc5088a31f4039b67b8aa0d266960357c8b66",
       "drop": [
         "1 CHIL @I350039316234@",
-        "1 CHIL @I350057304808@"
+        "1 CHIL @I350057304808@",
+        "1 MARR"
       ],
       "add": [
         "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
-        "1 SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
+        "1 SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@",
+        "1 MARR\n2 DATE BEF 15 JAN 1493",
+        "1 SOUR @S_LAA_B168_SALAZAR_DICT@",
+        "1 SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@"
       ]
     },
     {
@@ -157686,7 +158266,8 @@
       "before": "d2b97c585e0f50283fc175838828619b8f8fe550058bbab19e44759d99433c1d",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "1 SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "1 SOUR @S_LAA_B168_SALAZAR_DICT@"
       ]
     },
     {
@@ -166093,6 +166674,201 @@
         "1 CHIL @I_LAA_B167_BRITA_CHRISTINA@",
         "1 MARR\n2 DATE 13 DEC 1803\n2 PLAC Alavieska, Finland",
         "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F2997",
+      "kind": "FAM",
+      "before": "5e5d0da032b03441cef259d9aad78486dc5a51e9e33dbd614e4ffaeee65ad473",
+      "drop": [],
+      "add": [
+        "1 HUSB @I350057338732@",
+        "1 SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@",
+        "1 MARR\n2 DATE ABT 1320"
+      ]
+    },
+    {
+      "id": "F2239",
+      "kind": "FAM",
+      "before": "3306bcbb093cb8aaca5920cf672d4dc68f83ca0ccb7124fe1bea761912bb41c4",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 1346",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@"
+      ]
+    },
+    {
+      "id": "F2070",
+      "kind": "FAM",
+      "before": "c3c62f71d787b890b7c778a58e68b678ee0346363433ae95e9f9d4d29c1fe352",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE BET 2 JUN 1357 AND 1 JUN 1358",
+        "1 SOUR @S_LAA_B168_COURROUX@",
+        "1 SOUR @S_LAA_B168_SULLY_FMG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_AMAURY_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_AMAURY_III@",
+        "1 WIFE @I_LAA_B168_ISABELLE_ST_MAURE@",
+        "1 CHIL @I_LAA_B168_MAURICE_CRAON@",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT@",
+        "1 SOUR @S_LAA_B168_CRAON_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_MAURICE_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_MAURICE_CRAON@",
+        "1 WIFE @I_LAA_B168_MARGUERITE_MELLO@",
+        "1 CHIL @I350057338621@",
+        "1 CHIL @I_LAA_B168_AMAURY_IV@",
+        "1 CHIL @I_LAA_B168_JEANNE_CRAON@",
+        "1 SOUR @S_LAA_B168_CRAON_OBIT2@",
+        "1 SOUR @S_LAA_B168_CRAON_COURT@",
+        "1 SOUR @S_LAA_B168_MELLO_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_DREUX_MELLO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_DREUX_MELLO@",
+        "1 CHIL @I_LAA_B168_MARGUERITE_MELLO@",
+        "1 SOUR @S_LAA_B168_MELLO_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_RENAUD_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_RENAUD_MONTBAZON@",
+        "1 WIFE @I_LAA_B168_JEANNE_CRAON@",
+        "1 CHIL @I_LAA_B168_JEANNE_MONTBAZON@",
+        "1 SOUR @S_LAA_B168_CRAON_CHARTER@"
+      ]
+    },
+    {
+      "id": "F906",
+      "kind": "FAM",
+      "before": "20d82cbb4b4d43a26ed3ebc8d0ae60d78e5765f7e0514ab833aa0adc90e743a8",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE ABT 1426",
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@",
+        "1 CHIL @I350057305499@"
+      ]
+    },
+    {
+      "id": "F1132",
+      "kind": "FAM",
+      "before": "0efa23e945307e0991754d2718c898349b00b50a1be0b9107e16ac76b6619c22",
+      "drop": [
+        "1 CHIL @I350057305499@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@"
+      ]
+    },
+    {
+      "id": "F644",
+      "kind": "FAM",
+      "before": "b15ff55a97189bf632e3e71060c484d3f90f764c7908b85dd705698b40abb1c0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ]
+    },
+    {
+      "id": "F936",
+      "kind": "FAM",
+      "before": "5da1ba137ebf319022ec89a3a0f5be74a23799242f27f53d81e8a8926bc745e0",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE ABT 1416",
+        "1 SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ]
+    },
+    {
+      "id": "F1933",
+      "kind": "FAM",
+      "before": "1c0e1c1d0cd2db23daf6de517ecab5d867bdcf695a3222cf1da70a8d573fe006",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B168_MATTS_ANSAMA@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "1 CHIL @I_LAA_B168_HENRIK_ANSAMA@",
+        "1 CHIL @I_LAA_B168_CAISA_ANSAMA@",
+        "1 CHIL @I_LAA_B168_MARIA_ANSAMA@",
+        "1 CHIL @I_LAA_B168_LISA_ANSAMA@",
+        "1 CHIL @I_LAA_B168_ANNA_ANSAMA@",
+        "1 CHIL @I_LAA_B168_JACOB_ANSAMA@"
+      ]
+    },
+    {
+      "id": "F1949",
+      "kind": "FAM",
+      "before": "a2b92464015fb2fc7c1959b1e9769ad3a72469055110255c517de41e4503379c",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 2 DEC 1777\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "1 CHIL @I_LAA_B168_JACOB_LARS@",
+        "1 CHIL @I_LAA_B168_ANNA_LARS@",
+        "1 CHIL @I_LAA_B168_LARS_LARS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_JACOB_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_JACOB_LARS@",
+        "1 WIFE @I_LAA_B168_BRITA_TURUNEN@",
+        "1 CHIL @I_LAA_B168_CARIN_JACOB@",
+        "1 CHIL @I_LAA_B168_JOHAN_JACOB@",
+        "1 CHIL @I_LAA_B168_MARGETA_JACOB@",
+        "1 CHIL @I_LAA_B168_BRITA_JACOB@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_HANS_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_HANS_PUHACKA@",
+        "1 WIFE @I_LAA_B168_ANNA_LARS@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B168_JOHAN_CARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B168_JOHAN_HOCKA@",
+        "1 WIFE @I350116821267@",
+        "1 CHIL @I_LAA_B168_MARIA_HOCKA@",
+        "1 CHIL @I_LAA_B168_LISA_HOCKA@",
+        "1 SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
       ]
     },
     {
@@ -180604,6 +181380,16 @@
       "add": [
         "1 TITL Medieval Lands, Foix, Chronicle of Esquerrier [513–514,603]",
         "1 WWW https://shop.fmg.ac/Projects/MedLands/toulcofo.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_COURROUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre Courroux, Albret contre La Trémoille, 2017 p399, Louis/Isabeau marriage 1357–58 and daughter Marie born about1368.",
+        "1 WWW https://www.cairn.info/load_pdf.php?ID_ARTICLE=RMA_242_0397&download=1#page=4"
       ]
     },
     {
@@ -204797,6 +205583,16 @@
       ]
     },
     {
+      "id": "S_LAA_B168_SALAZAR_DICT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionnaire de la noblesse transcription, transaction 15 Jan1493 after marriage with Hélène’s mother Jeanne d’Aullenay; Hector died last day of April after Easter1502, burial Saint-Just. Original not inspected.",
+        "1 WWW https://www.wikitree.com/g2g/808022/translation-and-profile-validation"
+      ]
+    },
+    {
       "id": "S_LAA_DEEP_GETICA79",
       "kind": "SOUR",
       "before": null,
@@ -215617,6 +216413,116 @@
       ]
     },
     {
+      "id": "S_LAA_B168_SULLY_CONTRACT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Royal confirmation July1320, Archives nationales P1365/2, original charter marriage of Jean de Sully and Marguerite de Bourbon.",
+        "1 WWW https://gams.uni-graz.at/o:cord.6e3cf63c.308d.36f6.8120.3b773467d377"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_SULLY_FMG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Sully: marriage contract 6 July1320, charter 6 May1366 (Rochechouart 1859 vol2 p310) names Louis’s deceased father Jean; ref903/918; Craon testament and obit refs904–906.",
+        "1 WWW https://fmg.ac/Projects/MedLands/cfragobs.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_CRAON_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Léon Guilloreau, Obituaire des Cordeliers d’Angers (1902), pp11–12, original published scan names Maurice VII son of Amaury III/Isabelle de Sainte-Maure; Amaury IV and Isabelle children of Maurice and Marguerite.",
+        "1 WWW https://www.wiki-anjou.fr/images/a/a0/Leon_guilloreau_obituaire_des_cordeliers_angers_1902.pdf#page=14"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_MELLO_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Burgundy Auxerre, ref318 letters patent 30 Jul1329 names Dreux de Mello father of Marguerite wife of Maurice; ref319 Dec1335 charter names minor Amaury and his mother, remarried Jean de Chalon.",
+        "1 WWW https://fmg.ac/Projects/MedLands/burgdauxer.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_CRAON_OBIT2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Guilloreau, Obituaire des Cordeliers d’Angers (1902) p12 names Amaury IV d30May1373, Isabelle d2Feb1394, children of Maurice VII and Marguerite.",
+        "1 WWW https://www.wiki-anjou.fr/images/a/a0/Leon_guilloreau_obituaire_des_cordeliers_angers_1902.pdf#page=15"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_CRAON_COURT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Central France ref951, Paris Parliament decision 28 Feb1404 O.S. names Isabelle, Amaury and Jeanne, siblings.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_CRAON_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bulletin, Archives de la Trémoille fonds Craon, p145, 1370s charter explicitly names Amaury father of Maurice VII and Maurice/Marguerite grandparents of Jeanne de Montbazon.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/d/db/Bulletin_%28IA_bulletin06commuoft%29.pdf#page=157"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_TREMOILLE_CONTRACTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Aquitaine nobility refs236–239: Jeanne d’Auvergne contract16 Nov1416; Catherine de l’Isle-Bouchard 1426 contract and 3 Mar1437 royal letters; daughter Loyse named with parents in contract30 Jan1444.",
+        "1 WWW https://fmg.ac/Projects/MedLands/AQUITAINE%20NOBILITY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_SALAZAR_MONOGRAPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Terres et seigneurs en Donziais, de Salazar p11–12, natural daughter Marguerite of Georges and Louise Guipaud, Hector and Hélène marriage chronology; not proof of later Christian filiation.",
+        "1 WWW https://www.terres-et-seigneurs-en-donziais.fr/wp-content/uploads/2024/05/de-Salazar.pdf#page=12"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_PAAVOLA_1820_ANSAMA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola communion 1820–1826 MKO39–47 img36 p34/67–68 Luohua No23 Ansama: parents Henrik Mattsson and Greta Larsdr, eight children, death19 Nov1822 and birth 19 Mar1788.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1820-1826_mko39-47/36.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B168_PAAVOLA_1805_ANSAMA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1805 p131–132 source-specific transcription for Ansama households and move from Lumijoki1811; original img135 faded, not every line independently readable.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1805"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -219662,6 +220568,30 @@
       "retire": true
     },
     {
+      "id": "I352545885987",
+      "kind": "INDI",
+      "before": "cccdf542971197eebb04bc45f6dfcacf170b73725fbba669bca15b728c24a314",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2998",
+      "kind": "FAM",
+      "before": "db8ab5946c71e076a8c276b4c966c42a447a0cd7eeba3f653debb29db9a2e5a3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2217",
+      "kind": "FAM",
+      "before": "7a0fc7038b62717d30fbce9c2016ee7d6c774fcbf8181b4b841ae87922b4f59c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -220234,6 +221164,10 @@
     [
       "I352460265991",
       "I350157650357"
+    ],
+    [
+      "I352545885987",
+      "I350057338732"
     ]
   ],
   "aliasHistoricalYears": [
@@ -220381,6 +221315,11 @@
       "I352484822399",
       "I350126027934",
       1671
+    ],
+    [
+      "I352545885987",
+      "I350057338732",
+      1320
     ]
   ]
 }

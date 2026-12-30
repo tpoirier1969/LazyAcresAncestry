@@ -15725,12 +15725,15 @@
     {
       "id": "I350039316541",
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BIRT"
       ],
       "take": [
         "DEAT",
         "SOUR @S_LAA_COURROUX_ALBRET_TREMOILLE@",
-        "FAMS @F_LAA_ALBRET_CHARLES_MARIE@"
+        "FAMS @F_LAA_ALBRET_CHARLES_MARIE@",
+        "BIRT",
+        "SOUR @S_LAA_B168_COURROUX@"
       ]
     },
     {
@@ -34444,9 +34447,14 @@
     {
       "id": "I350039316272",
       "take": [
-        "SOUR @S_LAA_DEEP_SALAZAR_DGO@"
+        "SOUR @S_LAA_DEEP_SALAZAR_DGO@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B168_SALAZAR_DICT@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I350158028113",
@@ -48147,6 +48155,376 @@
         "FAMC @F_LAA_B167_MATTS_SIIRONEN@"
       ],
       "drop": []
+    },
+    {
+      "id": "I350057338732",
+      "take": [
+        "FAMS @F2997@",
+        "_LAA_ALIAS @I352545885987@",
+        "SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "SOUR @S_LAA_B168_SULLY_FMG@",
+        "NAME Jean II /de Sully/"
+      ],
+      "drop": [
+        "FAMS @F2998@"
+      ]
+    },
+    {
+      "id": "I350039327769",
+      "take": [
+        "SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "SOUR @S_LAA_B168_SULLY_FMG@"
+      ],
+      "drop": [
+        "FAMC @F2998@"
+      ]
+    },
+    {
+      "id": "I350039327831",
+      "take": [
+        "SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "SOUR @S_LAA_B168_SULLY_FMG@",
+        "BURI"
+      ],
+      "drop": [
+        "FAMS @F2217@"
+      ]
+    },
+    {
+      "id": "I352545927088",
+      "take": [
+        "NAME Hutin /de Vermeilles/",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B168_SULLY_FMG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057338621",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B168_SULLY_FMG@",
+        "FAMC @F_LAA_B168_MAURICE_MARGUERITE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MAURICE_CRAON",
+      "take": [
+        "BURI",
+        "BAPM",
+        "FAMC @F_LAA_B168_AMAURY_ISABELLE@",
+        "FAMS @F_LAA_B168_MAURICE_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_MARGUERITE_MELLO",
+      "take": [
+        "FAMS @F_LAA_B168_MAURICE_MARGUERITE@",
+        "FAMC @F_LAA_B168_DREUX_MELLO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_AMAURY_III",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_ISABELLE_ST_MAURE",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B168_AMAURY_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_AMAURY_IV",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B168_MAURICE_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JEANNE_CRAON",
+      "take": [
+        "FAMC @F_LAA_B168_MAURICE_MARGUERITE@",
+        "FAMS @F_LAA_B168_RENAUD_JEANNE@",
+        "SOUR @S_LAA_B168_CRAON_COURT@",
+        "NOTE Court judgment names Jeanne; later historical study calls Yolande. Court record preferred."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_DREUX_MELLO",
+      "take": [
+        "FAMS @F_LAA_B168_DREUX_MELLO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_RENAUD_MONTBAZON",
+      "take": [
+        "FAMS @F_LAA_B168_RENAUD_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JEANNE_MONTBAZON",
+      "take": [
+        "FAMC @F_LAA_B168_RENAUD_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352078650514",
+      "take": [
+        "NAME Catherine /de l’Isle-Bouchard/",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350057305499",
+      "take": [
+        "FAMC @F906@",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ],
+      "drop": [
+        "FAMC @F1132@"
+      ]
+    },
+    {
+      "id": "I352078650466",
+      "take": [
+        "NAME Jeanne /d’Auvergne/ Countess of Boulogne",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350057305498",
+      "take": [
+        "SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@",
+        "NOTE Salazar family history identifies Louise Guipaud as mother of natural daughter Marguerite; inherited name Marie Guypaude needs corroboration. No marriage proven."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057304806",
+      "take": [
+        "SOUR @S_LAA_B168_SALAZAR_DICT@",
+        "NOTE Inherited Puerto Rico death place and 1608 date not corroborated; identity and vitals require original source."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350161490511",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "RESI",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350116821234",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "NAME Margeta Larsdotter /Ansamaa/",
+        "RESI",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615006",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B168_MATTS_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_HENRIK_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_CAISA_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_MARIA_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_LISA_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_ANNA_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JACOB_ANSAMA",
+      "take": [
+        "FAMC @F1933@",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350116821267",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "FAMS @F_LAA_B168_JOHAN_CARIN@",
+        "NOTE Later union with Johan Andersson Höckä is documented by Paavola RK1805; exact first husband death and remarriage dates are uncertain."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350161490611",
+      "take": [
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JACOB_LARS",
+      "take": [
+        "FAMC @F1949@",
+        "FAMS @F_LAA_B168_JACOB_BRITA@",
+        "RESI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_ANNA_LARS",
+      "take": [
+        "FAMC @F1949@",
+        "FAMS @F_LAA_B168_HANS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_LARS_LARS",
+      "take": [
+        "FAMC @F1949@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_BRITA_TURUNEN",
+      "take": [
+        "FAMS @F_LAA_B168_JACOB_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_CARIN_JACOB",
+      "take": [
+        "FAMC @F_LAA_B168_JACOB_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JOHAN_JACOB",
+      "take": [
+        "FAMC @F_LAA_B168_JACOB_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_MARGETA_JACOB",
+      "take": [
+        "FAMC @F_LAA_B168_JACOB_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_BRITA_JACOB",
+      "take": [
+        "FAMC @F_LAA_B168_JACOB_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_HANS_PUHACKA",
+      "take": [
+        "FAMS @F_LAA_B168_HANS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_JOHAN_HOCKA",
+      "take": [
+        "FAMS @F_LAA_B168_JOHAN_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_MARIA_HOCKA",
+      "take": [
+        "FAMC @F_LAA_B168_JOHAN_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B168_LISA_HOCKA",
+      "take": [
+        "FAMC @F_LAA_B168_JOHAN_CARIN@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -60533,18 +60911,24 @@
       "id": "F1142",
       "take": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
-        "SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@"
+        "SOUR @S_LAA_B142_SALAZAR_COMPOSITE_REVIEW@",
+        "MARR",
+        "SOUR @S_LAA_B168_SALAZAR_DICT@",
+        "SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
         "CHIL @I350057304808@",
-        "CHIL @I350039316234@"
+        "CHIL @I350039316234@",
+        "MARR"
       ]
     },
     {
       "id": "F1442",
       "take": [
-        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
+        "SOUR @S_LAA_B130_SALAZAR_UNNAMED@",
+        "NOTE Christian’s asserted descent from Hector/Hélène lacks documentary proof; historical compilation names François and Suzanne only. Keep as unverified tradition, not established.",
+        "SOUR @S_LAA_B168_SALAZAR_DICT@"
       ],
       "drop": [
         "SOUR @S_LAA_B130_SALAZAR_UNNAMED@"
@@ -64993,6 +65377,136 @@
       "id": "F_LAA_B167_MATTS_SIIRONEN",
       "take": [],
       "drop": []
+    },
+    {
+      "id": "F2997",
+      "take": [
+        "HUSB @I350057338732@",
+        "SOUR @S_LAA_B168_SULLY_CONTRACT@",
+        "SOUR @S_LAA_B168_SULLY_FMG@",
+        "MARR",
+        "MARC"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2239",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B168_SULLY_FMG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2070",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B168_COURROUX@",
+        "SOUR @S_LAA_B168_SULLY_FMG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_AMAURY_ISABELLE",
+      "take": [
+        "SOUR @S_LAA_B168_CRAON_CHARTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_MAURICE_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B168_CRAON_COURT@",
+        "SOUR @S_LAA_B168_MELLO_CHARTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_DREUX_MELLO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_RENAUD_JEANNE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F906",
+      "take": [
+        "MARR",
+        "MARC",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@",
+        "CHIL @I350057305499@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1132",
+      "take": [
+        "SOUR @S_LAA_B168_SALAZAR_MONOGRAPH@"
+      ],
+      "drop": [
+        "CHIL @I350057305499@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F644",
+      "take": [
+        "MARC",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F936",
+      "take": [
+        "MARC",
+        "MARR",
+        "SOUR @S_LAA_B168_TREMOILLE_CONTRACTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1933",
+      "take": [
+        "CHIL @I_LAA_B168_MATTS_ANSAMA@",
+        "SOUR @S_LAA_B168_PAAVOLA_1820_ANSAMA@",
+        "CHIL @I_LAA_B168_HENRIK_ANSAMA@",
+        "CHIL @I_LAA_B168_CAISA_ANSAMA@",
+        "CHIL @I_LAA_B168_MARIA_ANSAMA@",
+        "CHIL @I_LAA_B168_LISA_ANSAMA@",
+        "CHIL @I_LAA_B168_ANNA_ANSAMA@",
+        "CHIL @I_LAA_B168_JACOB_ANSAMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1949",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B168_PAAVOLA_1805_ANSAMA@",
+        "CHIL @I_LAA_B168_JACOB_LARS@",
+        "CHIL @I_LAA_B168_ANNA_LARS@",
+        "CHIL @I_LAA_B168_LARS_LARS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_JACOB_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_HANS_ANNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B168_JOHAN_CARIN",
+      "take": [],
+      "drop": []
     }
   ],
   "retire": [
@@ -65417,7 +65931,10 @@
     "I352287067227",
     "F1926",
     "I352460265991",
-    "F2617"
+    "F2617",
+    "I352545885987",
+    "F2998",
+    "F2217"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -65490,7 +66007,8 @@
     "I352459908391",
     "I352459908405",
     "I352287067227",
-    "I352460265991"
+    "I352460265991",
+    "I352545885987"
   ],
   "retainAliasRecords": [
     {
@@ -109756,6 +110274,11 @@
       "id": "I350126027934",
       "sourceId": "S_LAA_B163_COMEAU_1671",
       "url": "https://recherche-anom.culture.gouv.fr/ark:/61561/681911.2395385/canvas/0/28"
+    },
+    {
+      "id": "I350057338732",
+      "sourceId": "S_LAA_B168_SULLY_CONTRACT",
+      "url": "https://gams.uni-graz.at/o:cord.6e3cf63c.308d.36f6.8120.3b773467d377"
     }
   ],
   "historicalAliasEvidence": [
@@ -109932,6 +110455,12 @@
       "to": "I350126027934",
       "year": 1671,
       "sourceId": "S_LAA_B163_COMEAU_1671"
+    },
+    {
+      "from": "I352545885987",
+      "to": "I350057338732",
+      "year": 1320,
+      "sourceId": "S_LAA_B168_SULLY_CONTRACT"
     }
   ],
   "publicPhotoSubjects": [

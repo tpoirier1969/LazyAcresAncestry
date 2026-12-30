@@ -1863,7 +1863,8 @@
         "1 SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
         "1 SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@",
         "1 BAPM\n2 DATE 15 MAR 1613\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
-        "1 SOUR @S_LAA_B154_MARIN_FO@"
+        "1 SOUR @S_LAA_B154_MARIN_FO@",
+        "1 SOUR @S_LAA_B155_MARIN_FO@"
       ]
     },
     {
@@ -1991,13 +1992,19 @@
       "kind": "INDI",
       "before": "557b700f6c877f8b54ae75ca19782a204588ede4fd600dea9f19b6bcbbab5281",
       "drop": [
+        "1 FAMC @F2495@",
         "1 DEAT"
       ],
       "add": [
         "1 DEAT\n2 DATE 29 MAR 1671\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
         "1 BURI\n2 PLAC Château-Richer, Québec, Canada\n2 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
         "1 SOUR @S_LAA_B154_MARIN_GODBOUT@",
-        "1 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@"
+        "1 FAMS @F1913@",
+        "1 FAMC @F464@",
+        "1 SOUR @S_LAA_B155_MARIN_FO@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 SOUR @S_LAA_CHATEAU_RICHER_MARIN_BOUCHER_1671@",
+        "1 NAME Marin /Boucher dit Barbel/\n2 GIVN Marin\n2 SURN Boucher dit Barbel"
       ]
     },
     {
@@ -112695,7 +112702,8 @@
         "1 BIRT\n2 DATE ABT 1636\n2 PLAC Québec, Canada",
         "1 BAPM\n2 DATE 22 JUN 1636\n2 PLAC Québec, Canada",
         "1 DEAT\n2 DATE 18 APR 1711",
-        "1 SOUR @S_LAA_B153_BOUCHER_CHILDREN@"
+        "1 SOUR @S_LAA_B153_BOUCHER_CHILDREN@",
+        "1 FAMS @F_LAA_B155_JEAN_PLANTE@"
       ]
     },
     {
@@ -112938,12 +112946,354 @@
       ]
     },
     {
-      "id": "I352061115658",
+      "id": "I352090810857",
       "kind": "INDI",
-      "before": "f4e90b0495c7835bd2a735e0e81cc40b7fb76a0fa69c90166c4ed58c33dcf9a0",
+      "before": "e809737241d1754fd3ed2797df410ef38e8e3c3407304f9a20f3e873e340a604",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2495@",
+        "1 BIRT\n2 DATE ABT 1599\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 DEAT\n2 DATE ABT 1663\n2 PLAC Trois-Rivières, Québec, Canada",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 SOUR @S_LAA_B155_GASPARD_HERITAGE@",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
+      ]
+    },
+    {
+      "id": "I352115213595",
+      "kind": "INDI",
+      "before": "eb819effa154380957cd433925bcb2b73f18d26e013c22a90632acf512d7e3ea",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 30 JUL 1611",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "I352115213601",
+      "kind": "INDI",
+      "before": "9b57fd4e5beb7cefdf83c0d5243720440908250f84928216ae7e6872dcc93f71",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 30 JUL 1611",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "I352090810574",
+      "kind": "INDI",
+      "before": "da0cd7cd93893f03263c90ed024f68f4730237235e6533285e8984ab113102f3",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1595\n2 PLAC Mamers, Sarthe, France",
+        "1 BAPM\n2 DATE 10 MAR 1595\n2 PLAC Mamers, Sarthe, France",
+        "1 DEAT\n2 DATE BET 19 JUN 1652 AND 1666",
+        "1 SOUR @S_LAA_B155_NICOLE_FO@",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 FAMC @F_LAA_B155_LEMAIRE_GASTRIE@",
+        "1 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_NICOLAS_LEMAIRE",
+      "kind": "INDI",
+      "before": null,
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+        "1 NAME Nicolas /Lemaire/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_NICOLE_FO@",
+        "1 FAMS @F_LAA_B155_LEMAIRE_GASTRIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARIE_GASTRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gastrie/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_NICOLE_FO@",
+        "1 FAMS @F_LAA_B155_LEMAIRE_GASTRIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_CHARLES_GASPARD_1620",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Boucher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 18 APR 1620\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 7 APR 1620\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 BURI\n2 DATE 17 APR 1620\n2 PLAC Mortagne-au-Perche, Orne, France"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_ANTOINETTE_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoinette /Boucher/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 6 AUG 1621\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_NICOLAS_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Boucher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 24 MAR 1649\n2 PLAC Trois-Rivières, Québec, Canada",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 9 SEP 1625\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 BURI\n2 DATE 23 MAR 1649\n2 PLAC Trois-Rivières, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_CHARLES_GASPARD_1628",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Boucher/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 4 MAR 1628\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARIE_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Boucher/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 22 JAN 1629\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_LAFOND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARGUERITE_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Boucher/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 28 JUL 1631\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_TOUPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MADELEINE_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Boucher/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 BAPM\n2 DATE 28 JUL 1634\n2 PLAC Mortagne-au-Perche, Orne, France",
+        "1 FAMC @F1767@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_BAUDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_LAFOND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /de Lafond/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_LAFOND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_TOUPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Toussaint /Toupin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_TOUPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_BAUDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Urbain /Baudry/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@",
+        "1 FAMS @F_LAA_B155_BAUDRY@"
+      ]
+    },
+    {
+      "id": "I352061115689",
+      "kind": "INDI",
+      "before": "95669a72ad3cbe800e9531545d45b29e129c8e4df077f6ada5163de0869639d6",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1639\n2 PLAC Québec, Canada",
+        "1 BAPM\n2 DATE 13 FEB 1639\n2 PLAC Québec, Canada",
+        "1 DEAT\n2 DATE BEF JUN 1707",
+        "1 BURI\n2 DATE MAY 1707",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_MARIE_SAINT_DENIS@"
+      ]
+    },
+    {
+      "id": "I352061115695",
+      "kind": "INDI",
+      "before": "74e00e016183b9fcbd373b53b9d951898adcd4ab4cc0da92d7a5a0ba1af8d5a1",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1641\n2 PLAC Québec, Canada",
+        "1 BAPM\n2 DATE 4 AUG 1641\n2 PLAC Québec, Canada",
+        "1 DEAT\n2 DATE BEF 28 OCT 1709",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_LOUIS_HOUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_GALERAN_MARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Galeran /Boucher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 28 MAR 1714\n2 PLAC Rivière-Ouelle, Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 BAPM\n2 DATE 16 FEB 1633\n2 PLAC Saint-Langis-lès-Mortagne, Orne, France",
+        "1 BURI\n2 DATE 29 MAR 1714\n2 PLAC Rivière-Ouelle, Québec, Canada",
+        "1 FAMC @F1913@",
+        "1 FAMS @F_LAA_B155_MARIE_LECLERC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_GUILLAUME_MARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Boucher/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1 JUL 1729\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 BAPM\n2 DATE 5 MAY 1647\n2 PLAC Québec, Canada",
+        "1 BURI\n2 DATE 2 JUL 1729\n2 PLAC Château-Richer, Québec, Canada",
+        "1 FAMC @F1913@",
+        "1 FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_JEAN_PLANTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Plante/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_JEAN_PLANTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARIE_LECLERC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Leclerc/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_MARIE_LECLERC@",
+        "1 BIRT\n2 DATE ABT 1641\n2 PLAC Dieppe, Seine-Maritime, France",
+        "1 DEAT\n2 DATE 8 OCT 1702\n2 PLAC Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARIE_SAINT_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Saint-Denis/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_MARIE_SAINT_DENIS@",
+        "1 BAPM\n2 DATE 13 MAR 1647\n2 PLAC Dieppe, Seine-Maritime, France"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_LOUIS_HOUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Houde/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_LOUIS_HOUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_MARGUERITE_THIBAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Jeanne /Thibault/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
       ]
     },
     {
@@ -112967,7 +113317,15 @@
       ],
       "add": [
         "1 CHIL @I_LAA_PIERRE_BOUCHER_1622@",
-        "1 MARR\n2 DATE 12 DEC 1619\n2 PLAC Notre-Dame, Mamers, Sarthe, France\n2 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
+        "1 MARR\n2 DATE 12 DEC 1619\n2 PLAC Notre-Dame, Mamers, Sarthe, France\n2 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@",
+        "1 SOUR @S_LAA_B155_GASPARD_FO@",
+        "1 CHIL @I_LAA_B155_CHARLES_GASPARD_1620@",
+        "1 CHIL @I_LAA_B155_ANTOINETTE_GASPARD@",
+        "1 CHIL @I_LAA_B155_NICOLAS_GASPARD@",
+        "1 CHIL @I_LAA_B155_CHARLES_GASPARD_1628@",
+        "1 CHIL @I_LAA_B155_MARIE_GASPARD@",
+        "1 CHIL @I_LAA_B155_MARGUERITE_GASPARD@",
+        "1 CHIL @I_LAA_B155_MADELEINE_GASPARD@"
       ]
     },
     {
@@ -113793,11 +114151,18 @@
       "kind": "FAM",
       "before": "70eb5f557d40e089c51800b198544283831c4d4cdcf17907097d4720f6d0a08a",
       "drop": [
+        "1 HUSB @I352061115658@",
+        "1 CHIL @I352061115682@",
         "1 CHIL @I352061115694@",
+        "1 CHIL @I352061115675@",
         "1 CHIL @I352061115685@",
         "1 CHIL @I350134402826@",
         "1 CHIL @I352061115670@",
+        "1 CHIL @I352061115693@",
         "1 CHIL @I352061115667@",
+        "1 CHIL @I352061115692@",
+        "1 CHIL @I352061115700@",
+        "1 CHIL @I352061115696@",
         "1 CHIL @I352061115679@",
         "1 MARR"
       ],
@@ -113805,7 +114170,13 @@
         "1 CHIL @I_LAA_B153_MARIE_BOUCHER_1644@",
         "1 SOUR @S_LAA_B153_GODIN_GFUN@",
         "1 MARR\n2 DATE BEF 29 AUG 1630\n2 PLAC France",
-        "1 SOUR @S_LAA_B153_MARIN_BOUCHER_FO@"
+        "1 SOUR @S_LAA_B153_MARIN_BOUCHER_FO@",
+        "1 HUSB @I352039502594@",
+        "1 SOUR @S_LAA_B155_MARIN_FO@",
+        "1 CHIL @I_LAA_B155_GALERAN_MARIN@",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@",
+        "1 CHIL @I_LAA_B155_GUILLAUME_MARIN@",
+        "1 SOUR @S_LAA_B155_QUATRIN_FO@"
       ]
     },
     {
@@ -155336,18 +155707,136 @@
       "id": "F464",
       "kind": "FAM",
       "before": "1ca315bff35b3803a7d8dd4e8d8c18ac4bea44fc601868d76d3874274ca6bdbc",
-      "drop": [],
+      "drop": [
+        "1 CHIL @I352061115658@"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "1 CHIL @I352039502594@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
       ]
     },
     {
       "id": "F2495",
       "kind": "FAM",
       "before": "e626202afd0a360e84bdaf24fb23c1b8a2e5a11bc5819a91c33dedfc129dd8cd",
+      "drop": [
+        "1 CHIL @I352039502594@",
+        "1 CHIL @I352115213605@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "1 CHIL @I352090810857@",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_LEMAIRE_GASTRIE",
+      "kind": "FAM",
+      "before": null,
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B154_MARIN_GODBOUT@"
+        "1 HUSB @I_LAA_B155_NICOLAS_LEMAIRE@",
+        "1 WIFE @I_LAA_B155_MARIE_GASTRIE@",
+        "1 CHIL @I352090810574@",
+        "1 SOUR @S_LAA_B155_NICOLE_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_LAFOND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_LAFOND@",
+        "1 WIFE @I_LAA_B155_MARIE_GASPARD@",
+        "1 MARR\n2 DATE 30 JAN 1645\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_TOUPIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_TOUPIN@",
+        "1 WIFE @I_LAA_B155_MARGUERITE_GASPARD@",
+        "1 MARR\n2 DATE ABT 1646\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_BAUDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_BAUDRY@",
+        "1 WIFE @I_LAA_B155_MADELEINE_GASPARD@",
+        "1 MARR\n2 DATE 1647\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B155_GODBOUT_38@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_JEAN_PLANTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_JEAN_PLANTE@",
+        "1 WIFE @I352061115688@",
+        "1 MARR\n2 DATE 1 SEP 1650\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_MARIE_LECLERC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_GALERAN_MARIN@",
+        "1 WIFE @I_LAA_B155_MARIE_LECLERC@",
+        "1 MARR\n2 DATE 10 OCT 1661\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_MARIE_SAINT_DENIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352061115689@",
+        "1 WIFE @I_LAA_B155_MARIE_SAINT_DENIS@",
+        "1 MARR\n2 DATE 4 APR 1663\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_LOUIS_HOUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_LOUIS_HOUDE@",
+        "1 WIFE @I352061115695@",
+        "1 MARR\n2 DATE 12 JAN 1655\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_MARGUERITE_THIBAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B155_GUILLAUME_MARIN@",
+        "1 WIFE @I_LAA_B155_MARGUERITE_THIBAULT@",
+        "1 MARR\n2 DATE 21 NOV 1672\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B155_SECOND_GFUN@"
       ]
     },
     {
@@ -155357,24 +155846,6 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_BOUTON_CHAMILLY_MARRIAGES@"
-      ]
-    },
-    {
-      "id": "I352090810574",
-      "kind": "INDI",
-      "before": "da0cd7cd93893f03263c90ed024f68f4730237235e6533285e8984ab113102f3",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
-      ]
-    },
-    {
-      "id": "I352090810857",
-      "kind": "INDI",
-      "before": "e809737241d1754fd3ed2797df410ef38e8e3c3407304f9a20f3e873e340a604",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_FICHIER_ORIGINE_BOUCHER_LEMAIRE_1619@"
       ]
     },
     {
@@ -156798,6 +157269,16 @@
       ]
     },
     {
+      "id": "S_LAA_B155_MARIN_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 587, Marin Boucher same identity, first marriage Julienne Baril 7 Feb 1611, second Perrine Mallet before baptism 29 Aug 1630; original cited parish register dates",
+        "1 WWW https://www.mesaieux.com/pionnier/marin_boucher/587_0_m"
+      ]
+    },
+    {
       "id": "S_LAA_FICHIER_ORIGINE_PIERRE_BOUCHER_1622",
       "kind": "SOUR",
       "before": null,
@@ -156865,6 +157346,16 @@
       "add": [
         "1 TITL Godbout Vieilles familles pp37–40: documentary distinction between Gaspard and Marin Boucher, relationship mentioned in 1638 notarial records but exact degree unestablished; Marin parentage not proven",
         "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=40"
+      ]
+    },
+    {
+      "id": "S_LAA_B155_GODBOUT_38",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout Vieilles familles pp37–39, 30 Jul 1611 deed names Jaspart son of deceased Jacques and Françoise Paigne; active at Trois-Rivières prévôté 20 May 1662; acts still in France 15 Jul 1634 and 19 Mar 1635; exact relationship to Marin uncertain",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=38"
       ]
     },
     {
@@ -202030,6 +202521,46 @@
       ]
     },
     {
+      "id": "S_LAA_B155_GASPARD_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 240483, Gaspard Boucher c1599, father Jacques and mother Françoise Paigne, wife Nicole Lemaire marriage 12 Dec 1619 Mamers, eight children baptized 1620–1634, reported death 1663; cited records, original images uninspected",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/boucher-4"
+      ]
+    },
+    {
+      "id": "S_LAA_B155_GASPARD_HERITAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec cultural heritage register Gaspard Boucher biography, birth circa1599, carpenter, 1668 daughter Madeleine testimony of property burned with father inside",
+        "1 WWW https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=24751&methode=consulter&type=pge"
+      ]
+    },
+    {
+      "id": "S_LAA_B155_NICOLE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 242456, Nicole Lemaire baptism 10 Mar 1595 Mamers Notre-Dame, parents Nicolas and Marie Gastrie, marriage 12 Dec 1619, death between 19 Jun 1652 and 1666; 1663 house-fire account attributed to historians",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/lemaire-3"
+      ]
+    },
+    {
+      "id": "S_LAA_B155_SECOND_GFUN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN TRI0072, Marin Boucher and Perrine Mallet documented seven children, cited baptisms and marriages; original records uninspected",
+        "1 WWW https://www.francogene.com/triangulation/TRI0072.php"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -202087,6 +202618,16 @@
       "add": [
         "1 TITL Fichier Origine Marin Boucher: first wife Julienne Baril 7 Feb 1611, died Dec1627, second wife Perrine Mallet before 29 Aug 1630 baptism of Louis Marin",
         "1 WWW https://www.fichierorigine.com/fr/repertoire/boucher"
+      ]
+    },
+    {
+      "id": "S_LAA_B155_QUATRIN_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 380014, immigrant Jean’s father Quatrin (Cathelin) Boucher of Fontenay-le-Comte, bapt 17 Jan 1618, parents Jehan and Perrine Sagot, married Jeanne Denis; distinct household from Marin and Perrine",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/boucher-1"
       ]
     },
     {
@@ -205779,6 +206320,70 @@
       "retire": true
     },
     {
+      "id": "I352061115658",
+      "kind": "INDI",
+      "before": "f4e90b0495c7835bd2a735e0e81cc40b7fb76a0fa69c90166c4ed58c33dcf9a0",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352115213605",
+      "kind": "INDI",
+      "before": "4875b08698346b55043db8b8f557b0a30e9ce921add095ae0d2618b70ff2a1cf",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115675",
+      "kind": "INDI",
+      "before": "3a46b7eca0089b1e0ab1f479dc93dfc6910cfe0d6e84ea5453c59ddd37d4ef75",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115682",
+      "kind": "INDI",
+      "before": "661b74347d10390e488b8ae1494f6eab4b77599412b10d4078ad380cbfb50725",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115692",
+      "kind": "INDI",
+      "before": "33b80d83990a787c857d6968ab78fdcbb2d8a21da2481fd9765ad766417e0ee3",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115700",
+      "kind": "INDI",
+      "before": "64cdbeb76649eeb4cb1935e2daef78994b24c4ea6514cfe3463c0ecd9d77d692",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115696",
+      "kind": "INDI",
+      "before": "f5a086df3a1badbb7057c2ab5eb1cc45a42177cc49c4d496962ed78ce3ffec0c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352061115693",
+      "kind": "INDI",
+      "before": "e83739c5cec26a6dab95abcadab1b0a0d06cb77b1d6d0d612e12a26ea4705464",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -206285,6 +206890,18 @@
     [
       "I40539172038",
       "I40539172040"
+    ],
+    [
+      "I352061115658",
+      "I352039502594"
+    ],
+    [
+      "I352115213605",
+      "I352090810857"
+    ],
+    [
+      "I352061115675",
+      "I352061115679"
     ]
   ],
   "aliasHistoricalYears": [

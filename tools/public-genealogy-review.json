@@ -1151,7 +1151,10 @@
         "BURI",
         "SOUR @S_LAA_FICHIER_ORIGINE_JEHAN_BOUCHER@",
         "SOUR @S_LAA_BOUCHER_BARIL_BURIAL_1617@",
-        "SOUR @S_LAA_B154_MARIN_FO@"
+        "SOUR @S_LAA_B154_MARIN_FO@",
+        "SOUR @S_LAA_B155_MARIN_FO@",
+        "SOUR @S_440194833@",
+        "_LAA_ALIAS @I352061115675@"
       ]
     },
     {
@@ -1251,13 +1254,21 @@
     {
       "id": "I352039502594",
       "drop": [
-        "DEAT"
+        "DEAT",
+        "FAMC @F2495@"
       ],
       "take": [
         "DEAT",
         "BURI",
         "SOUR @S_LAA_B154_MARIN_GODBOUT@",
-        "NOTE Marin’s relationship to Gaspard Boucher is documented in 1638 records but precise kinship and parentage are not proven. Neither inherited pair of parents independently establishes this lineage."
+        "NOTE Marin’s relationship to Gaspard Boucher is documented in 1638 records but precise kinship and parentage are not proven. Neither inherited pair of parents independently establishes this lineage.",
+        "FAMS @F1913@",
+        "FAMC @F464@",
+        "SOUR @S_LAA_B155_MARIN_FO@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "NOTE The retained F464 parent group represents inherited traditional, unproven parentage. Gaspard’s actual parent group F2495 is supported by 1611 deed; Marin’s relationship degree to Gaspard is unknown.",
+        "SOUR @S_440194833@",
+        "_LAA_ALIAS @I352061115658@"
       ]
     },
     {
@@ -43022,7 +43033,8 @@
         "BIRT",
         "BAPM",
         "DEAT",
-        "SOUR @S_LAA_B153_BOUCHER_CHILDREN@"
+        "SOUR @S_LAA_B153_BOUCHER_CHILDREN@",
+        "FAMS @F_LAA_B155_JEAN_PLANTE@"
       ],
       "drop": [
         "BIRT"
@@ -43183,10 +43195,243 @@
       ]
     },
     {
-      "id": "I352061115658",
+      "id": "I352090810857",
       "take": [
-        "SOUR @S_LAA_B154_MARIN_GODBOUT@",
-        "NOTE Same Marin as the first marriage household; the inherited parent claim conflicts with the other record, identity consolidation awaits dependency verification."
+        "FAMC @F2495@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B155_GASPARD_FO@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "SOUR @S_LAA_B155_GASPARD_HERITAGE@",
+        "NOTE 20 May 1662 was last-known-alive in a court act, not death date. 1663 death and fire reported by historians, precise date not established. Acts March 1635 still in France.",
+        "SOUR @S_440194833@",
+        "_LAA_ALIAS @I352115213605@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352115213595",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B155_GODBOUT_38@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352115213601",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B155_GODBOUT_38@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352090810574",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "SOUR @S_LAA_B155_NICOLE_FO@",
+        "SOUR @S_LAA_B155_GASPARD_FO@",
+        "FAMC @F_LAA_B155_LEMAIRE_GASTRIE@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_NICOLAS_LEMAIRE",
+      "take": [
+        "FAMS @F_LAA_B155_LEMAIRE_GASTRIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARIE_GASTRIE",
+      "take": [
+        "FAMS @F_LAA_B155_LEMAIRE_GASTRIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_CHARLES_GASPARD_1620",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_ANTOINETTE_GASPARD",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_NICOLAS_GASPARD",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_CHARLES_GASPARD_1628",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARIE_GASPARD",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "FAMS @F_LAA_B155_LAFOND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARGUERITE_GASPARD",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "FAMS @F_LAA_B155_TOUPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MADELEINE_GASPARD",
+      "take": [
+        "BAPM",
+        "FAMC @F1767@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "FAMS @F_LAA_B155_BAUDRY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_LAFOND",
+      "take": [
+        "FAMS @F_LAA_B155_LAFOND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_TOUPIN",
+      "take": [
+        "FAMS @F_LAA_B155_TOUPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_BAUDRY",
+      "take": [
+        "FAMS @F_LAA_B155_BAUDRY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352061115689",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B155_SECOND_GFUN@",
+        "FAMS @F_LAA_B155_MARIE_SAINT_DENIS@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352061115695",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "SOUR @S_LAA_B155_SECOND_GFUN@",
+        "FAMS @F_LAA_B155_LOUIS_HOUDE@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B155_GALERAN_MARIN",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F1913@",
+        "FAMS @F_LAA_B155_MARIE_LECLERC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_GUILLAUME_MARIN",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F1913@",
+        "FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_JEAN_PLANTE",
+      "take": [
+        "FAMS @F_LAA_B155_JEAN_PLANTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARIE_LECLERC",
+      "take": [
+        "FAMS @F_LAA_B155_MARIE_LECLERC@",
+        "BIRT",
+        "DEAT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARIE_SAINT_DENIS",
+      "take": [
+        "FAMS @F_LAA_B155_MARIE_SAINT_DENIS@",
+        "BAPM"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_LOUIS_HOUDE",
+      "take": [
+        "FAMS @F_LAA_B155_LOUIS_HOUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B155_MARGUERITE_THIBAULT",
+      "take": [
+        "FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
       ],
       "drop": []
     }
@@ -43209,7 +43454,15 @@
       ],
       "take": [
         "MARR",
-        "CHIL @I_LAA_PIERRE_BOUCHER_1622@"
+        "CHIL @I_LAA_PIERRE_BOUCHER_1622@",
+        "SOUR @S_LAA_B155_GASPARD_FO@",
+        "CHIL @I_LAA_B155_CHARLES_GASPARD_1620@",
+        "CHIL @I_LAA_B155_ANTOINETTE_GASPARD@",
+        "CHIL @I_LAA_B155_NICOLAS_GASPARD@",
+        "CHIL @I_LAA_B155_CHARLES_GASPARD_1628@",
+        "CHIL @I_LAA_B155_MARIE_GASPARD@",
+        "CHIL @I_LAA_B155_MARGUERITE_GASPARD@",
+        "CHIL @I_LAA_B155_MADELEINE_GASPARD@"
       ]
     },
     {
@@ -43737,13 +43990,27 @@
         "CHIL @I352061115670@",
         "CHIL @I352061115667@",
         "CHIL @I350134402826@",
-        "MARR"
+        "MARR",
+        "HUSB @I352061115658@",
+        "CHIL @I352061115675@",
+        "CHIL @I352061115682@",
+        "CHIL @I352061115692@",
+        "CHIL @I352061115700@",
+        "CHIL @I352061115696@",
+        "CHIL @I352061115693@"
       ],
       "take": [
         "CHIL @I_LAA_B153_MARIE_BOUCHER_1644@",
         "SOUR @S_LAA_B153_GODIN_GFUN@",
         "MARR",
-        "SOUR @S_LAA_B153_MARIN_BOUCHER_FO@"
+        "SOUR @S_LAA_B153_MARIN_BOUCHER_FO@",
+        "HUSB @I352039502594@",
+        "SOUR @S_LAA_B155_MARIN_FO@",
+        "CHIL @I_LAA_B155_GALERAN_MARIN@",
+        "SOUR @S_LAA_B155_SECOND_GFUN@",
+        "CHIL @I_LAA_B155_GUILLAUME_MARIN@",
+        "SOUR @S_LAA_B155_QUATRIN_FO@",
+        "NOTE Full documented seven-child second household replaces incompatible inherited links. Quatrin is a different Fontenay-le-Comte family; Jean Baptiste born before parents, Charles died before documented union, other Madeline and Guillaume conflict with documented identities. Original archived records retained separately; no derivative media removed."
       ]
     },
     {
@@ -58560,15 +58827,71 @@
     {
       "id": "F464",
       "take": [
-        "SOUR @S_LAA_B154_MARIN_GODBOUT@"
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "CHIL @I352039502594@",
+        "SOUR @S_LAA_B155_GODBOUT_38@"
       ],
-      "drop": []
+      "drop": [
+        "CHIL @I352061115658@"
+      ]
     },
     {
       "id": "F2495",
       "take": [
-        "SOUR @S_LAA_B154_MARIN_GODBOUT@"
+        "SOUR @S_LAA_B154_MARIN_GODBOUT@",
+        "CHIL @I352090810857@",
+        "SOUR @S_LAA_B155_GODBOUT_38@",
+        "NOTE 4 July 1582 date is a godparent baptism, not a marriage."
       ],
+      "drop": [
+        "CHIL @I352039502594@",
+        "CHIL @I352115213605@",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B155_LEMAIRE_GASTRIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_LAFOND",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_TOUPIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_BAUDRY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_JEAN_PLANTE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_MARIE_LECLERC",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_MARIE_SAINT_DENIS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_LOUIS_HOUDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B155_MARGUERITE_THIBAULT",
+      "take": [],
       "drop": []
     }
   ],
@@ -58962,7 +59285,15 @@
     "I352460268087",
     "I352460268574",
     "I352460268629",
-    "I40539172038"
+    "I40539172038",
+    "I352061115658",
+    "I352115213605",
+    "I352061115675",
+    "I352061115682",
+    "I352061115692",
+    "I352061115700",
+    "I352061115696",
+    "I352061115693"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -59023,7 +59354,8 @@
     "I350156977375",
     "I352549398529",
     "I352549398530",
-    "I352549398532"
+    "I352549398532",
+    "I352061115658"
   ],
   "retainAliasRecords": [
     {

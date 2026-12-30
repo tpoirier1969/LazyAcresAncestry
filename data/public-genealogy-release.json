@@ -121983,9 +121983,12 @@
         "1 NAME Savary /de Thouars/ Vicomte",
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1278",
-        "1 DEAT\n2 DATE BEF 25 JUL 1278",
         "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
-        "1 FAMS @F_LAA_B169_SAVARY_AGNES@"
+        "1 FAMS @F_LAA_B169_SAVARY_AGNES@",
+        "1 DEAT\n2 DATE BEF 30 DEC 1274",
+        "1 SOUR @S_LAA_B174_THOUARS_1269@",
+        "1 SOUR @S_LAA_B174_THOUARS_1274@",
+        "1 FAMC @F_LAA_B174_GUY_SONS@"
       ]
     },
     {
@@ -121998,7 +122001,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1278",
         "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
-        "1 FAMS @F_LAA_B169_SAVARY_AGNES@"
+        "1 FAMS @F_LAA_B169_SAVARY_AGNES@",
+        "1 SOUR @S_LAA_B174_AGNES_PONS_1302@",
+        "1 DEAT\n2 DATE AFT 20 DEC 1302"
       ]
     },
     {
@@ -123903,7 +123908,10 @@
         "1 DEAT\n2 DATE 7 SEP 1789",
         "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
         "1 SOUR @S_LAA_B173_MERIJARVI_1781@",
-        "1 FAMS @F_LAA_B173_MARIA_STARK@"
+        "1 FAMS @F_LAA_B173_MARIA_STARK@",
+        "1 SOUR @S_LAA_B174_STARK_ORIG@",
+        "1 SOUR @S_LAA_B174_STARK_PROBATE@",
+        "1 FAMC @F_LAA_B174_MATTS_PARENTS@"
       ]
     },
     {
@@ -123917,7 +123925,8 @@
         "1 BIRT\n2 DATE 24 OCT 1788\n2 PLAC Merijärvi",
         "1 DEAT\n2 DATE 15 APR 1790\n2 PLAC Merijärvi",
         "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
-        "1 FAMC @F_LAA_B173_MARIA_STARK@"
+        "1 FAMC @F_LAA_B173_MARIA_STARK@",
+        "1 SOUR @S_LAA_B174_STARK_ORIG@"
       ]
     },
     {
@@ -123933,7 +123942,8 @@
         "1 SOUR @S_LAA_B173_MERIJARVI_1795@",
         "1 SOUR @S_LAA_B173_MERIJARVI_ORIG@",
         "1 FAMC @F_LAA_B173_MARIA_STARK@",
-        "1 FAMS @F_LAA_B173_LISA_OLLILA@"
+        "1 FAMS @F_LAA_B173_LISA_OLLILA@",
+        "1 SOUR @S_LAA_B174_STARK_ORIG@"
       ]
     },
     {
@@ -123943,7 +123953,9 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_B173_MARIA_STARK@",
-        "1 SOUR @S_LAA_B173_MERIJARVI_1788@"
+        "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "1 SOUR @S_LAA_B174_STARK_ORIG@",
+        "1 SOUR @S_LAA_B174_MARIA_1813@"
       ]
     },
     {
@@ -123996,6 +124008,216 @@
         "1 BIRT\n2 DATE 6 DEC 1816\n2 PLAC Merijärvi",
         "1 SOUR @S_LAA_B173_MERIJARVI_1811@",
         "1 FAMC @F_LAA_B173_LISA_OLLILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_2493",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalie /Guilbault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 MAY 1741\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_2493@",
+        "1 BAPM\n2 DATE 25 MAY 1741\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_2648",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Guilbault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 AUG 1743\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_2648@",
+        "1 BAPM\n2 DATE 9 AUG 1743\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_2806",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Felicité /Guilbault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 OCT 1745\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_2806@",
+        "1 BAPM\n2 DATE 31 OCT 1745\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_3118",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Guilbault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 OCT 1749\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_3118@",
+        "1 BAPM\n2 DATE 15 OCT 1749\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_3373",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile David /Guilbault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 JUN 1752\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_3373@",
+        "1 BAPM\n2 DATE 6 JUN 1752\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_NS_2572",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Egan/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B174_NS_2572@",
+        "1 BAPM\n2 DATE 30 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_JOHAN_KOSKELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Koskela Laucka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 APR 1730\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B174_HAAPAVESI_1770@",
+        "1 FAMS @F_LAA_B174_MATTS_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_MARGETA_MIELFELDT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Johansdotter /Kortetkaarret Mielfeldt/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 AUG 1736",
+        "1 DEAT\n2 DATE 26 JUN 1771\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B174_HAAPAVESI_1770@",
+        "1 FAMS @F_LAA_B174_MATTS_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_GUY_THOUARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guy I /de Thouars/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1239",
+        "1 DEAT\n2 DATE BEF APR 1242",
+        "1 SOUR @S_LAA_B174_THOUARS_GUY@",
+        "1 FAMS @F_LAA_B174_GUY_SONS@",
+        "1 FAMS @F_LAA_B174_GUY_ALIX@",
+        "1 FAMC @F_LAA_B174_AIMERY_GUY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_AIMERY_IX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aimery IX /de Thouars/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1242",
+        "1 DEAT\n2 DATE 11 DEC 1256",
+        "1 SOUR @S_LAA_B174_THOUARS_1269@",
+        "1 FAMC @F_LAA_B174_GUY_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_RENAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renaud /de Thouars/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1254",
+        "1 DEAT\n2 DATE BET 20 DEC 1264 AND FEB 1269",
+        "1 SOUR @S_LAA_B174_THOUARS_1269@",
+        "1 FAMC @F_LAA_B174_GUY_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_ALIX_MAULEON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alix /de Mauléon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1239",
+        "1 SOUR @S_LAA_B174_THOUARS_GUY@",
+        "1 FAMS @F_LAA_B174_GUY_ALIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_AIMERY_VII",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aimery VII /de Thouars/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1180",
+        "1 DEAT\n2 DATE 21 MAR 1226",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@",
+        "1 FAMS @F_LAA_B174_AIMERY_GUY@",
+        "1 FAMS @F_LAA_B174_AIMERY_SIBILLE@",
+        "1 FAMC @F_LAA_B174_AUMOU_AIMERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_SIBILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sibille /de Laval/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1180",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@",
+        "1 FAMS @F_LAA_B174_AIMERY_SIBILLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B174_AUMOU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aumou //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1180",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@",
+        "1 FAMS @F_LAA_B174_AUMOU_AIMERY@"
       ]
     },
     {
@@ -168389,7 +168611,17 @@
         "1 HUSB @I_LAA_B164_MICHEL_JOSEPH_GUILBAULT@",
         "1 WIFE @I_LAA_B164_MICHEL_MADELEINE@",
         "1 MARR\n2 DATE JAN 1733\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 CHIL @I_LAA_B174_NS_2493@",
+        "1 SOUR @S_LAA_B174_NS_2493@",
+        "1 CHIL @I_LAA_B174_NS_2648@",
+        "1 SOUR @S_LAA_B174_NS_2648@",
+        "1 CHIL @I_LAA_B174_NS_2806@",
+        "1 SOUR @S_LAA_B174_NS_2806@",
+        "1 CHIL @I_LAA_B174_NS_3118@",
+        "1 SOUR @S_LAA_B174_NS_3118@",
+        "1 CHIL @I_LAA_B174_NS_3373@",
+        "1 SOUR @S_LAA_B174_NS_3373@"
       ]
     },
     {
@@ -168401,7 +168633,9 @@
         "1 HUSB @I_LAA_B164_MICHEL_OLIVIER_EGAN@",
         "1 WIFE @I_LAA_B164_MICHEL_ANNE@",
         "1 MARR\n2 DATE 14 FEB 1740\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_2406@"
+        "1 SOUR @S_LAA_B164_MICHEL_2406@",
+        "1 CHIL @I_LAA_B174_NS_2572@",
+        "1 SOUR @S_LAA_B174_NS_2572@"
       ]
     },
     {
@@ -170224,7 +170458,9 @@
         "1 CHIL @I352179270463@",
         "1 MARR\n2 DATE 17 DEC 1787\n2 PLAC Merijärvi",
         "1 SOUR @S_LAA_B173_MERIJARVI_1788@",
-        "1 SOUR @S_LAA_B173_MERIJARVI_1795@"
+        "1 SOUR @S_LAA_B173_MERIJARVI_1795@",
+        "1 SOUR @S_LAA_B174_STARK_ORIG@",
+        "1 SOUR @S_LAA_B174_STARK_PROBATE@"
       ]
     },
     {
@@ -170240,6 +170476,78 @@
         "1 CHIL @I_LAA_B173_OLLILA_MATTS@",
         "1 MARR\n2 DATE 26 MAY 1811\n2 PLAC Merijärvi",
         "1 SOUR @S_LAA_B173_MERIJARVI_1811@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_MATTS_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B174_JOHAN_KOSKELA@",
+        "1 WIFE @I_LAA_B174_MARGETA_MIELFELDT@",
+        "1 CHIL @I_LAA_B173_MATTS_STARK@",
+        "1 MARR\n2 DATE 14 DEC 1755\n2 PLAC Haapavesi",
+        "1 SOUR @S_LAA_B174_HAAPAVESI_1770@",
+        "1 SOUR @S_LAA_B174_HAAPAVESI_1777@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_GUY_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B174_GUY_THOUARS@",
+        "1 CHIL @I_LAA_B169_SAVARY_THOUARS@",
+        "1 CHIL @I_LAA_B174_AIMERY_IX@",
+        "1 CHIL @I_LAA_B174_RENAUD@",
+        "1 SOUR @S_LAA_B174_THOUARS_GUY@",
+        "1 SOUR @S_LAA_B174_THOUARS_1269@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_GUY_ALIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B174_GUY_THOUARS@",
+        "1 WIFE @I_LAA_B174_ALIX_MAULEON@",
+        "1 SOUR @S_LAA_B174_THOUARS_GUY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_AIMERY_GUY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B174_AIMERY_VII@",
+        "1 CHIL @I_LAA_B174_GUY_THOUARS@",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_AIMERY_SIBILLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B174_AIMERY_VII@",
+        "1 WIFE @I_LAA_B174_SIBILLE@",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@"
+      ]
+    },
+    {
+      "id": "F_LAA_B174_AUMOU_AIMERY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B174_AUMOU@",
+        "1 CHIL @I_LAA_B174_AIMERY_VII@",
+        "1 SOUR @S_LAA_B174_AIMERY_VII@"
       ]
     },
     {
@@ -220125,6 +220433,36 @@
       ]
     },
     {
+      "id": "S_LAA_B174_THOUARS_1269",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Imbert, Vicomtes de Thouars 1865 p395 cites Archives Impériales J192 no51 June1269: Savary repurchases land from late brother Renaud; Aimery IX testament Oct1254 [1322] names brothers. FMG Poitou west refs1322–1324.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_THOUARS_1274",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Imbert p397 citing D. Fonteneau tXXVI p259 widow charter 30 Dec1274 gives Savary death bound; FMG Poitou west refs1327–1328.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_AGNES_PONS_1302",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Broussillon La Maison de La Trémoille 1893 I no387 p278: Agnès de Pons dower 20Dec1302; no378 p274 1300 marriage contract distinguishes widow generations. FMG refs1329–1333.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B169_RAGVALD_DF4531",
       "kind": "SOUR",
       "before": null,
@@ -220935,6 +221273,26 @@
       ]
     },
     {
+      "id": "S_LAA_B174_STARK_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK1788–1810 IK335–336 p67 scan73: soldier Matts Stärck, wife Maria Larsdotter, son Matts and daughter Lisa. Matts died in the field/on campaign 7 Sep1789; combat and location not confirmed.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/73.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_STARK_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ilpo Kojola Pyhäjoki probate compilation p20, Salo docket159 p19 16 March1795 names soldier Matti Stärck, spouse Maria Laurintr and daughter Liisa; original uninspected.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_pyhajoki_no.pdf#page=20"
+      ]
+    },
+    {
       "id": "S_LAA_B173_MERIJARVI_1795",
       "kind": "SOUR",
       "before": null,
@@ -220955,6 +221313,16 @@
       ]
     },
     {
+      "id": "S_LAA_B174_MARIA_1813",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK1811–1831 IK336 p34 scan38: Maria Larsdotter born1 April1766; death row 28 Dec appears 1813, communion ends 1813. Cited transcription 1818 conflicts; original supports inherited 1813, death register uninspected.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/38.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B173_MERIJARVI_1811",
       "kind": "SOUR",
       "before": null,
@@ -220962,6 +221330,96 @@
       "add": [
         "1 TITL Merijärvi RK1811 p74 cited transcription names Lisa Mattsdotter Stårck/Ollila and husband Anders Mattsson b13Dec1786; marriage26May1811, children Greta Lisa, Maria and Matts.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1811"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_2493",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID2493: Rosalie Guilbault born 24 MAY 1741, baptized 25 MAY 1741; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2493"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_2648",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID2648: Marguerite Guilbault born 8 AUG 1743, baptized 9 AUG 1743; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2648"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_2806",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID2806: Felicité Guilbault born 30 OCT 1745, baptized 31 OCT 1745; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2806"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_3118",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID3118: François Guilbault born 14 OCT 1749, baptized 15 OCT 1749; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3118"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_3373",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID3373: Basile David Guilbault born 5 JUN 1752, baptized 6 JUN 1752; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3373"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_NS_2572",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 vol26a baptism ID2572: Anne Egan born 29 APR 1742, baptized 30 APR 1742; exact parents identified in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2572"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_HAAPAVESI_1770",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Haapavesi RK1770 p6 cited transcription: Johan Andersson Koskela Laucka, second wife Margeta Johansdotter Kortetkaarret Mielfeldt, son Matts 3 Oct1760; first wife died before birth.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=haapavesi_rk1770"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_THOUARS_GUY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Imbert p389 Archives Impériales J190 no9 April1242; 1251 charter Thouars Saint-Laon CCLXXVIII p179 names Aimery IX father Guy, brother connection to Savary established. Guy wife Alix de Mauléon Aug1239 charter Archives historiques du Poitou I p108. FMG refs1293,1296–1299.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_AIMERY_VII",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chronicle RHGF XVIII p244 records Aimery VII firstborn Guy; c1180 donation Marchegay Bas-Poitou XXIV p32 lists wife Sibille and his mother Aumou; death feast St Benedict 21 Mar1226. FMG Poitou west refs1287–1289.",
+        "1 WWW https://fmg.ac/Projects/MedLands/poitwest.htm"
       ]
     },
     {
@@ -221272,6 +221730,16 @@
       "add": [
         "1 TITL Aubert de La Chesnaye-Desbois Dictionnaire de la noblesse vol8 1863 col107–108, PDF p62 names Jacqueline daughter of Nicolas de Roucy, seigneur Manre/Termes/Possesse, and Barbe de Salazar. Distinct documented household, no proof that Nicolas II was son of Guillaume.",
         "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/ad/Aubert_-_Dictionnaire_de_la_noblesse%2C_1863%2C_volume_8.pdf#page=62"
+      ]
+    },
+    {
+      "id": "S_LAA_B174_HAAPAVESI_1777",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Haapavesi RK1777 p7 cited transcription explicitly children from prior marriages; exact Matts DOB, second wife Margeta d26 Jun1771, spouses marry14 Dec1755.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=haapavesi_rk1777"
       ]
     },
     {

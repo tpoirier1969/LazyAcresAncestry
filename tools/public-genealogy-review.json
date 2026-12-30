@@ -48851,16 +48851,26 @@
     {
       "id": "I_LAA_B169_SAVARY_THOUARS",
       "take": [
-        "FAMS @F_LAA_B169_SAVARY_AGNES@"
+        "FAMS @F_LAA_B169_SAVARY_AGNES@",
+        "DEAT",
+        "SOUR @S_LAA_B174_THOUARS_1269@",
+        "SOUR @S_LAA_B174_THOUARS_1274@",
+        "FAMC @F_LAA_B174_GUY_SONS@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B169_AGNES_PONS",
       "take": [
-        "FAMS @F_LAA_B169_SAVARY_AGNES@"
+        "FAMS @F_LAA_B169_SAVARY_AGNES@",
+        "SOUR @S_LAA_B174_AGNES_PONS_1302@",
+        "DEAT"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B169_GEOFFROY_CHATEAUBRIANT",
@@ -50011,14 +50021,18 @@
       "take": [
         "OCCU Soldier",
         "SOUR @S_LAA_B173_MERIJARVI_1781@",
-        "FAMS @F_LAA_B173_MARIA_STARK@"
+        "FAMS @F_LAA_B173_MARIA_STARK@",
+        "SOUR @S_LAA_B174_STARK_ORIG@",
+        "SOUR @S_LAA_B174_STARK_PROBATE@",
+        "FAMC @F_LAA_B174_MATTS_PARENTS@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B173_MATTS_INFANT",
       "take": [
-        "FAMC @F_LAA_B173_MARIA_STARK@"
+        "FAMC @F_LAA_B173_MARIA_STARK@",
+        "SOUR @S_LAA_B174_STARK_ORIG@"
       ],
       "drop": []
     },
@@ -50030,7 +50044,8 @@
         "SOUR @S_LAA_B173_MERIJARVI_1795@",
         "SOUR @S_LAA_B173_MERIJARVI_ORIG@",
         "FAMC @F_LAA_B173_MARIA_STARK@",
-        "FAMS @F_LAA_B173_LISA_OLLILA@"
+        "FAMS @F_LAA_B173_LISA_OLLILA@",
+        "SOUR @S_LAA_B174_STARK_ORIG@"
       ],
       "drop": [
         "FAMC @F158@"
@@ -50040,7 +50055,9 @@
       "id": "I40538616877",
       "take": [
         "FAMS @F_LAA_B173_MARIA_STARK@",
-        "SOUR @S_LAA_B173_MERIJARVI_1788@"
+        "SOUR @S_LAA_B173_MERIJARVI_1788@",
+        "SOUR @S_LAA_B174_STARK_ORIG@",
+        "SOUR @S_LAA_B174_MARIA_1813@"
       ],
       "drop": []
     },
@@ -50069,6 +50086,121 @@
       "id": "I_LAA_B173_OLLILA_MATTS",
       "take": [
         "FAMC @F_LAA_B173_LISA_OLLILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_2493",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_2648",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_2806",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_3118",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_3373",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_NS_2572",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_JOHAN_KOSKELA",
+      "take": [
+        "FAMS @F_LAA_B174_MATTS_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_MARGETA_MIELFELDT",
+      "take": [
+        "FAMS @F_LAA_B174_MATTS_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_GUY_THOUARS",
+      "take": [
+        "FAMS @F_LAA_B174_GUY_SONS@",
+        "FAMS @F_LAA_B174_GUY_ALIX@",
+        "FAMC @F_LAA_B174_AIMERY_GUY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_AIMERY_IX",
+      "take": [
+        "FAMC @F_LAA_B174_GUY_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_RENAUD",
+      "take": [
+        "FAMC @F_LAA_B174_GUY_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_ALIX_MAULEON",
+      "take": [
+        "FAMS @F_LAA_B174_GUY_ALIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_AIMERY_VII",
+      "take": [
+        "FAMS @F_LAA_B174_AIMERY_GUY@",
+        "FAMS @F_LAA_B174_AIMERY_SIBILLE@",
+        "FAMC @F_LAA_B174_AUMOU_AIMERY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_SIBILLE",
+      "take": [
+        "FAMS @F_LAA_B174_AIMERY_SIBILLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B174_AUMOU",
+      "take": [
+        "FAMS @F_LAA_B174_AUMOU_AIMERY@"
       ],
       "drop": []
     }
@@ -66518,12 +66650,26 @@
     },
     {
       "id": "F_LAA_B164_MICHEL_JOSEPH_GUILBAULT",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B174_NS_2493@",
+        "SOUR @S_LAA_B174_NS_2493@",
+        "CHIL @I_LAA_B174_NS_2648@",
+        "SOUR @S_LAA_B174_NS_2648@",
+        "CHIL @I_LAA_B174_NS_2806@",
+        "SOUR @S_LAA_B174_NS_2806@",
+        "CHIL @I_LAA_B174_NS_3118@",
+        "SOUR @S_LAA_B174_NS_3118@",
+        "CHIL @I_LAA_B174_NS_3373@",
+        "SOUR @S_LAA_B174_NS_3373@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B164_MICHEL_OLIVIER_EGAN",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B174_NS_2572@",
+        "SOUR @S_LAA_B174_NS_2572@"
+      ],
       "drop": []
     },
     {
@@ -67512,12 +67658,48 @@
     {
       "id": "F_LAA_B173_MARIA_STARK",
       "take": [
-        "SOUR @S_LAA_B173_MERIJARVI_1795@"
+        "SOUR @S_LAA_B173_MERIJARVI_1795@",
+        "SOUR @S_LAA_B174_STARK_ORIG@",
+        "SOUR @S_LAA_B174_STARK_PROBATE@"
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B173_LISA_OLLILA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_MATTS_PARENTS",
+      "take": [
+        "SOUR @S_LAA_B174_HAAPAVESI_1777@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_GUY_SONS",
+      "take": [
+        "SOUR @S_LAA_B174_THOUARS_1269@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_GUY_ALIX",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_AIMERY_GUY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_AIMERY_SIBILLE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B174_AUMOU_AIMERY",
       "take": [],
       "drop": []
     }

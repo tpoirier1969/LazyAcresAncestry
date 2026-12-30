@@ -118379,7 +118379,10 @@
         "1 FAMC @F1569@",
         "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
         "1 SOUR @S_LAA_B164_MICHEL_1145@",
-        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 DEAT\n2 DATE 18 JAN 1790\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 BURI\n2 DATE 20 JAN 1790\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
       ]
     },
     {
@@ -118494,7 +118497,11 @@
         "1 NAME René /Martin/",
         "1 SEX M",
         "1 SOUR @S_LAA_B164_MICHEL_1145@",
-        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 BIRT\n2 DATE ABT 1699\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 10 JAN 1777\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 BURI\n2 DATE 11 JAN 1777\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
       ]
     },
     {
@@ -119367,7 +119374,8 @@
         "1 BIRT\n2 DATE ABT 1697",
         "1 DEAT\n2 DATE 12 SEP 1760\n2 PLAC Alavieska, Finland",
         "1 SOUR @S_LAA_B165_OLD_KRAPU@",
-        "1 FAMS @F_LAA_B165_OLOF_LISA@"
+        "1 FAMS @F_LAA_B165_OLOF_LISA@",
+        "1 FAMS @F_LAA_B167_HENRIK_LISA@"
       ]
     },
     {
@@ -119883,7 +119891,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 20 OCT 1783\n2 PLAC Alavieska, Finland",
         "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
-        "1 FAMC @F_LAA_B166_ERIK_ANNA_TALUS@"
+        "1 FAMC @F_LAA_B166_ERIK_ANNA_TALUS@",
+        "1 DEAT\n2 DATE 18 AUG 1809",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMS @F_LAA_B167_MATTS_SIIRONEN@"
       ]
     },
     {
@@ -119952,6 +119963,939 @@
         "1 BIRT\n2 DATE BEF 882",
         "1 SOUR @S_LAA_B166_LIUTGARD@",
         "1 FAMC @F_LAA_B166_LUDWIG_LIUTGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_RENE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 DEC 1727\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1646@",
+        "1 BAPM\n2 DATE 22 DEC 1727\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MADELEINE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 MAR 1729\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 17 DEC 1772",
+        "1 SOUR @S_LAA_B167_NS_1706@",
+        "1 BAPM\n2 DATE 8 DEC 1729\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMS @F_LAA_B167_PREJEAN_AMANT@",
+        "1 SOUR @S_LAA_B167_NS_3104@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARGUERITE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JUL 1730\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1794@",
+        "1 BAPM\n2 DATE 15 AUG 1730\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOSEPH_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 FEB 1732\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE BEF 22 JAN 1759",
+        "1 SOUR @S_LAA_B167_NS_1880@",
+        "1 BAPM\n2 DATE 19 APR 1732\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMS @F_LAA_B167_COMEAU_JOSEPHTE@",
+        "1 SOUR @S_LAA_B167_MARTIN_COMEAU_JOSEPHTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MODESTE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Modeste Louise /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 SEP 1736\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 15 JAN 1831\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_NS_2177@",
+        "1 BAPM\n2 DATE 8 APR 1737\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMS @F_LAA_B167_AMIRAULT_JB@",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 FAMS @F_LAA_B167_DALPE_JOSEPH@",
+        "1 SOUR @S_LAA_B167_MARTIN_DALPE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ROSALIE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalie /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 AUG 1738\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2296@",
+        "1 BAPM\n2 DATE 30 AUG 1738\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_FRANCOIS_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2559@",
+        "1 BAPM\n2 DATE 12 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_CHARLES_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Benjamin /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1734\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 5 DEC 1815\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 FAMS @F_LAA_B167_ROBICHAUD_THERESE@",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ANNE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 FEB 1740\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 23 JUN 1781\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 FAMS @F_LAA_B167_BELEC_JB@",
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_AMABLE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amable /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JAN 1745\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 24 JUL 1816\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 FAMS @F_LAA_B167_GIROUARD_ANASTASIE@",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_NATHALIE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nathalie Anastasie /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1746\n2 PLAC Acadia",
+        "1 DEAT\n2 DATE 8 SEP 1825\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 FAMC @F_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 FAMS @F_LAA_B167_POIRIER_JEAN@",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 BURI\n2 DATE 9 SEP 1825\n2 PLAC Saint-Jacques-de-l’Achigan, Québec"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_PREJEAN_AMANT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amant /Prejean/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B167_NS_3104@",
+        "1 FAMS @F_LAA_B167_PREJEAN_AMANT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_COMEAU_JOSEPHTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephe /Comeau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1736",
+        "1 SOUR @S_LAA_B167_MARTIN_COMEAU_JOSEPHTE@",
+        "1 FAMS @F_LAA_B167_COMEAU_JOSEPHTE@",
+        "1 BURI\n2 DATE 20 DEC 1796\n2 PLAC Nicolet, Québec"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ROBICHAUD_THERESE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Thérèse /Robichaud/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1736",
+        "1 DEAT\n2 DATE 4 NOV 1807\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@",
+        "1 FAMS @F_LAA_B167_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_AMIRAULT_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Amirault/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@",
+        "1 FAMS @F_LAA_B167_AMIRAULT_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_DALPE_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Dalpé/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 MAR 1742\n2 PLAC Saint-Sulpice, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_DALPE_JOSEPH@",
+        "1 FAMS @F_LAA_B167_DALPE_JOSEPH@",
+        "1 BURI\n2 DATE 20 JAN 1823\n2 PLAC Saint-Sulpice, Québec"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_BELEC_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bélec/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 DEC 1721\n2 PLAC Varennes, Québec",
+        "1 DEAT\n2 DATE 18 NOV 1779\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@",
+        "1 FAMS @F_LAA_B167_BELEC_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_GIROUARD_ANASTASIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anastasie /Girouard/ dite Malouin",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1752",
+        "1 DEAT\n2 DATE 29 JAN 1812\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@",
+        "1 FAMS @F_LAA_B167_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_POIRIER_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1743",
+        "1 DEAT\n2 DATE 19 JAN 1817\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@",
+        "1 FAMS @F_LAA_B167_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOSEPH_BRAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Brau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUL 1727\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1625@",
+        "1 BAPM\n2 DATE 17 JUL 1727\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIE_JOSEPH_BRAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Brault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 NOV 1728\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1705@",
+        "1 BAPM\n2 DATE 8 DEC 1729\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOSEPH_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 APR 1731\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1834@",
+        "1 BAPM\n2 DATE 2 APR 1731\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_CHARLES_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 JUN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2074@",
+        "1 BAPM\n2 DATE 8 JUN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIE_JOS_MICHEL_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 NOV 1732\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_1909@",
+        "1 BAPM\n2 DATE 30 NOV 1732\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_ANNE_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOSEPH_MICHEL_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 JUL 1734\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2016@",
+        "1 BAPM\n2 DATE 20 JUL 1734\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_ANNE_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JB_MICHEL_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAR 1736\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2146@",
+        "1 BAPM\n2 DATE 31 MAR 1736\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_ANNE_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOSEPH_MICHEL_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 JUN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2079@",
+        "1 BAPM\n2 DATE 30 JUN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F1725@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIE_JOSEPH_MICHEL_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 DEC 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_2610@",
+        "1 BAPM\n2 DATE 26 DEC 1742\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F1725@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JUDITH_SAVOIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /Savoie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 DEC 1723\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_967@",
+        "1 BAPM\n2 DATE 28 DEC 1723\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B164_MICHEL_PAUL_SAVOIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JB_BRAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Brault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1768",
+        "1 SOUR @S_LAA_B167_BRAULT_GIRARD@",
+        "1 FAMC @F_LAA_B164_MICHEL_AMBROISE_BRAU@",
+        "1 FAMS @F_LAA_B167_BRAULT_GIRARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ELISABETH_GIRARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Elisabeth /Girard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1768",
+        "1 SOUR @S_LAA_B167_BRAULT_GIRARD@",
+        "1 FAMS @F_LAA_B167_BRAULT_GIRARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JACOB_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Mattsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 FEB 1735\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B167_JACOB_TALUS@",
+        "1 BAPM\n2 DATE 9 FEB 1735\n2 PLAC Alavieska, Finland",
+        "1 FAMC @F_LAA_B165_MATTS_TALUS@",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_SIMON_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Mattsson /Talus Koutoinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAR 1737\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 23 SEP 1795",
+        "1 SOUR @S_LAA_B167_SIMON_TALUS@",
+        "1 BAPM\n2 DATE 2 MAR 1737\n2 PLAC Alavieska, Finland",
+        "1 FAMC @F_LAA_B165_MATTS_TALUS@",
+        "1 SOUR @S_LAA_B165_TALUS_THOMAS_PROBATE@",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_SIMON_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_NISKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Niskala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JAN 1738",
+        "1 DEAT\n2 DATE 28 NOV 1809",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MATTS_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 APR 1762\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JACOB_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JAN 1765\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_THOMAS_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 SEP 1769\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOHAN_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 AUG 1772\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Jacobsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 OCT 1775\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_PEHR_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 FEB 1778\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ERIK_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Jacobsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1780\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_JACOB_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_JOHANSDR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Johansdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1734",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_SIMON_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_THOMAS_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Simonsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 DEC 1765\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_SIMON_TALUS@",
+        "1 FAMS @F_LAA_B167_THOMAS_CARIN@",
+        "1 FAMS @F_LAA_B167_THOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOHAN_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Simonsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 DEC 1768\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_SIMON_TALUS@",
+        "1 FAMS @F_LAA_B167_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ANNA_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Simonsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 SEP 1771\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_SIMON_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Simonsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAY 1774\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_SIMON_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIA_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Simonsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 SEP 1777\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMC @F_LAA_B167_SIMON_TALUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_CARIN_PAHL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Påhlsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1763\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 14 APR 1807\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_SIMON_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Thomasson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 OCT 1787\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 5 OCT 1794\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ANNA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Thomasdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 OCT 1790\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 8 AUG 1809\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_THOMAS_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Thomasson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 SEP 1793\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_CARIN_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Thomasdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 OCT 1796\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_JOHAN_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Thomasson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 MAY 1800\n2 PLAC Alavieska, Finland",
+        "1 DEAT\n2 DATE 9 JUL 1801\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Thomasdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1800\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_BRITA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Maria Thomasdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 DEC 1804\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIA_PERALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Perälä Alatalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 APR 1762",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMS @F_LAA_B167_THOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_CARIN_TAKALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Mårtensdotter /Takalo Danskala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JUN 1773\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMS @F_LAA_B167_JOHAN_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_LISA_NIEMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Johansdotter /Niemi/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JUN 1800\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_JOHAN_CARIN@",
+        "1 FAMS @F_LAA_B167_MATTS_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MATTS_TOLONEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Ernestsson /Tolonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 OCT 1797\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@",
+        "1 FAMS @F_LAA_B167_MATTS_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_HENRIK_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Henriksson /Krapu/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1740",
+        "1 DEAT\n2 DATE 13 JUN 1748",
+        "1 SOUR @S_LAA_B167_ANNA_KRAPU@",
+        "1 SOUR @S_LAA_B165_OLD_KRAPU@",
+        "1 FAMS @F_LAA_B167_HENRIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ANNA_KRAPU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henriksdotter /Krapu/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 FEB 1740\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B167_ANNA_KRAPU@",
+        "1 BAPM\n2 DATE 12 FEB 1740\n2 PLAC Alavieska, Finland",
+        "1 FAMC @F_LAA_B167_HENRIK_LISA@",
+        "1 FAMS @F_LAA_B167_MATTS_ANNA_KRAPU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MATTS_PAHL_TALUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Påhlsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 AUG 1751\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 FAMS @F_LAA_B167_MATTS_ANNA_KRAPU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_MARIA_SIIRONEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Michelsdotter /Siironen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 NOV 1784\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMS @F_LAA_B167_MATTS_SIIRONEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ERIK_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Matsson /Talus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 OCT 1804\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_MATTS_SIIRONEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_ANNA_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Maria Mattsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 DEC 1805\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_MATTS_SIIRONEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B167_BRITA_CHRISTINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Christina Mattsdotter /Talus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 APR 1808\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@",
+        "1 FAMC @F_LAA_B167_MATTS_SIIRONEN@"
       ]
     },
     {
@@ -164264,7 +165208,26 @@
         "1 HUSB @I_LAA_B164_MICHEL_RENE_MARTIN@",
         "1 WIFE @I_LAA_B164_MICHEL_MARGUERITE@",
         "1 MARR\n2 DATE 29 OCT 1726\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_1145@"
+        "1 SOUR @S_LAA_B164_MICHEL_1145@",
+        "1 CHIL @I_LAA_B167_RENE_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_1646@",
+        "1 CHIL @I_LAA_B167_MADELEINE_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_1706@",
+        "1 CHIL @I_LAA_B167_MARGUERITE_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_1794@",
+        "1 CHIL @I_LAA_B167_JOSEPH_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_1880@",
+        "1 CHIL @I_LAA_B167_MODESTE_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_2177@",
+        "1 CHIL @I_LAA_B167_ROSALIE_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_2296@",
+        "1 CHIL @I_LAA_B167_FRANCOIS_MARTIN@",
+        "1 SOUR @S_LAA_B167_NS_2559@",
+        "1 CHIL @I_LAA_B167_CHARLES_MARTIN@",
+        "1 SOUR @S_LAA_B167_MARTIN_PRDH@",
+        "1 CHIL @I_LAA_B167_ANNE_MARTIN@",
+        "1 CHIL @I_LAA_B167_AMABLE_MARTIN@",
+        "1 CHIL @I_LAA_B167_NATHALIE_MARTIN@"
       ]
     },
     {
@@ -164276,7 +165239,13 @@
         "1 HUSB @I_LAA_B164_MICHEL_AMBROISE_BRAU@",
         "1 WIFE @I_LAA_B164_MICHEL_MARIE_ANNE@",
         "1 MARR\n2 DATE 29 OCT 1726\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_1146@"
+        "1 SOUR @S_LAA_B164_MICHEL_1146@",
+        "1 CHIL @I_LAA_B167_JOSEPH_BRAU@",
+        "1 SOUR @S_LAA_B167_NS_1625@",
+        "1 CHIL @I_LAA_B167_MARIE_JOSEPH_BRAU@",
+        "1 SOUR @S_LAA_B167_NS_1705@",
+        "1 CHIL @I_LAA_B167_JB_BRAULT@",
+        "1 SOUR @S_LAA_B167_BRAULT_GIRARD@"
       ]
     },
     {
@@ -164288,7 +165257,13 @@
         "1 HUSB @I_LAA_B164_MICHEL_PIERRE@",
         "1 WIFE @I_LAA_B164_MICHEL_ANNE_GUILBAULT@",
         "1 MARR\n2 DATE 26 NOV 1731\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 CHIL @I_LAA_B167_MARIE_JOS_MICHEL_PIERRE@",
+        "1 SOUR @S_LAA_B167_NS_1909@",
+        "1 CHIL @I_LAA_B167_JOSEPH_MICHEL_PIERRE@",
+        "1 SOUR @S_LAA_B167_NS_2016@",
+        "1 CHIL @I_LAA_B167_JB_MICHEL_PIERRE@",
+        "1 SOUR @S_LAA_B167_NS_2146@"
       ]
     },
     {
@@ -164324,7 +165299,9 @@
         "1 HUSB @I_LAA_B164_MICHEL_PAUL_SAVOIE@",
         "1 WIFE @I_LAA_B164_MICHEL_JUDITH@",
         "1 MARR\n2 DATE 23 NOV 1722\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 CHIL @I_LAA_B167_JUDITH_SAVOIE@",
+        "1 SOUR @S_LAA_B167_NS_967@"
       ]
     },
     {
@@ -164335,7 +165312,11 @@
       "add": [
         "1 HUSB @I_LAA_B164_MICHEL_JOSEPH@",
         "1 WIFE @I_LAA_B164_MICHEL_MARIE_BOUDROT@",
-        "1 SOUR @S_LAA_B164_MICHEL_DGFA@"
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 CHIL @I_LAA_B167_JOSEPH_MICHEL@",
+        "1 SOUR @S_LAA_B167_NS_1834@",
+        "1 CHIL @I_LAA_B167_CHARLES_MICHEL@",
+        "1 SOUR @S_LAA_B167_NS_2074@"
       ]
     },
     {
@@ -164628,7 +165609,11 @@
         "1 CHIL @I_LAA_B165_THOMAS_TALUS@",
         "1 SOUR @S_LAA_B165_TALUS_THOMAS_BAPTISM@",
         "1 CHIL @I_LAA_B166_ERIK_TALUS@",
-        "1 SOUR @S_LAA_B166_ERIK_TALUS_BAPTISM@"
+        "1 SOUR @S_LAA_B166_ERIK_TALUS_BAPTISM@",
+        "1 CHIL @I_LAA_B167_JACOB_TALUS@",
+        "1 SOUR @S_LAA_B167_JACOB_TALUS@",
+        "1 CHIL @I_LAA_B167_SIMON_TALUS@",
+        "1 SOUR @S_LAA_B167_SIMON_TALUS@"
       ]
     },
     {
@@ -164855,6 +165840,259 @@
         "1 WIFE @I350157026574@",
         "1 CHIL @I_LAA_B166_LUDWIG_JUNIOR@",
         "1 SOUR @S_LAA_B166_LIUTGARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_PREJEAN_AMANT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_PREJEAN_AMANT@",
+        "1 WIFE @I_LAA_B167_MADELEINE_MARTIN@",
+        "1 MARR\n2 DATE 21 JUL 1749\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B167_NS_3104@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_COMEAU_JOSEPHTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_JOSEPH_MARTIN@",
+        "1 WIFE @I_LAA_B167_COMEAU_JOSEPHTE@",
+        "1 MARR\n2 DATE 1758",
+        "1 SOUR @S_LAA_B167_MARTIN_COMEAU_JOSEPHTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_ROBICHAUD_THERESE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_CHARLES_MARTIN@",
+        "1 WIFE @I_LAA_B167_ROBICHAUD_THERESE@",
+        "1 MARR\n2 DATE 20 JUL 1772\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_ROBICHAUD_THERESE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_AMIRAULT_JB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_AMIRAULT_JB@",
+        "1 WIFE @I_LAA_B167_MODESTE_MARTIN@",
+        "1 MARR\n2 DATE 5 NOV 1770\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_AMIRAULT_JB@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_DALPE_JOSEPH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_DALPE_JOSEPH@",
+        "1 WIFE @I_LAA_B167_MODESTE_MARTIN@",
+        "1 MARR\n2 DATE 26 JUL 1802\n2 PLAC Saint-Jacques-de-l’Achigan, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_DALPE_JOSEPH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_BELEC_JB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_BELEC_JB@",
+        "1 WIFE @I_LAA_B167_ANNE_MARTIN@",
+        "1 MARR\n2 DATE 24 SEP 1770\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_BELEC_JB@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_GIROUARD_ANASTASIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_AMABLE_MARTIN@",
+        "1 WIFE @I_LAA_B167_GIROUARD_ANASTASIE@",
+        "1 MARR\n2 DATE 27 JAN 1772\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_GIROUARD_ANASTASIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_POIRIER_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_POIRIER_JEAN@",
+        "1 WIFE @I_LAA_B167_NATHALIE_MARTIN@",
+        "1 MARR\n2 DATE 27 AUG 1770\n2 PLAC L’Assomption, Québec",
+        "1 SOUR @S_LAA_B167_MARTIN_POIRIER_JEAN@"
+      ]
+    },
+    {
+      "id": "F1725",
+      "kind": "FAM",
+      "before": "95b3fbbb899615f42473471abe741a07077ce4f790175f787e165d7a7a42433a",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B167_JOSEPH_MICHEL_JACQUES@",
+        "1 SOUR @S_LAA_B167_NS_2079@",
+        "1 CHIL @I_LAA_B167_MARIE_JOSEPH_MICHEL_JACQUES@",
+        "1 SOUR @S_LAA_B167_NS_2610@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_BRAULT_GIRARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_JB_BRAULT@",
+        "1 WIFE @I_LAA_B167_ELISABETH_GIRARD@",
+        "1 MARR\n2 DATE 25 JAN 1768\n2 PLAC Rochefort, Saint-Louis, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B167_BRAULT_GIRARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_JACOB_TALUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_JACOB_TALUS@",
+        "1 WIFE @I_LAA_B167_LISA_NISKALA@",
+        "1 CHIL @I_LAA_B167_MATTS_JACOB@",
+        "1 CHIL @I_LAA_B167_JACOB_JACOB@",
+        "1 CHIL @I_LAA_B167_THOMAS_JACOB@",
+        "1 CHIL @I_LAA_B167_JOHAN_JACOB@",
+        "1 CHIL @I_LAA_B167_LISA_JACOB@",
+        "1 CHIL @I_LAA_B167_PEHR_JACOB@",
+        "1 CHIL @I_LAA_B167_ERIK_JACOB@",
+        "1 MARR\n2 DATE 23 JAN 1759\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_SIMON_TALUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_SIMON_TALUS@",
+        "1 WIFE @I_LAA_B167_LISA_JOHANSDR@",
+        "1 CHIL @I_LAA_B167_THOMAS_SIMON@",
+        "1 CHIL @I_LAA_B167_JOHAN_SIMON@",
+        "1 CHIL @I_LAA_B167_ANNA_SIMON@",
+        "1 CHIL @I_LAA_B167_LISA_SIMON@",
+        "1 CHIL @I_LAA_B167_MARIA_SIMON@",
+        "1 MARR\n2 DATE 27 DEC 1762\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_THOMAS_CARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_THOMAS_SIMON@",
+        "1 WIFE @I_LAA_B167_CARIN_PAHL@",
+        "1 CHIL @I_LAA_B167_SIMON_THOMAS@",
+        "1 CHIL @I_LAA_B167_ANNA_THOMAS@",
+        "1 CHIL @I_LAA_B167_THOMAS_THOMAS@",
+        "1 CHIL @I_LAA_B167_CARIN_THOMAS@",
+        "1 CHIL @I_LAA_B167_JOHAN_THOMAS@",
+        "1 CHIL @I_LAA_B167_LISA_THOMAS@",
+        "1 CHIL @I_LAA_B167_BRITA_THOMAS@",
+        "1 MARR\n2 DATE 7 DEC 1784\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_THOMAS_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_THOMAS_SIMON@",
+        "1 WIFE @I_LAA_B167_MARIA_PERALA@",
+        "1 MARR\n2 DATE 16 DEC 1807\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_JOHAN_CARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_JOHAN_SIMON@",
+        "1 WIFE @I_LAA_B167_CARIN_TAKALO@",
+        "1 CHIL @I_LAA_B167_LISA_NIEMI@",
+        "1 MARR\n2 DATE 2 JAN 1799\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_MATTS_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_MATTS_TOLONEN@",
+        "1 WIFE @I_LAA_B167_LISA_NIEMI@",
+        "1 MARR\n2 DATE 10 DEC 1819\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1818@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_HENRIK_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_HENRIK_KRAPU@",
+        "1 WIFE @I_LAA_B165_LISA_METSAELA@",
+        "1 CHIL @I_LAA_B167_ANNA_KRAPU@",
+        "1 SOUR @S_LAA_B167_ANNA_KRAPU@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_MATTS_ANNA_KRAPU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B167_MATTS_PAHL_TALUS@",
+        "1 WIFE @I_LAA_B167_ANNA_KRAPU@",
+        "1 MARR\n2 DATE 20 DEC 1772\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B166_KRAPU_RK1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_B167_MATTS_SIIRONEN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B166_MATTS_ERIK_TALUS@",
+        "1 WIFE @I_LAA_B167_MARIA_SIIRONEN@",
+        "1 CHIL @I_LAA_B167_ERIK_MATTS@",
+        "1 CHIL @I_LAA_B167_ANNA_MARIA@",
+        "1 CHIL @I_LAA_B167_BRITA_CHRISTINA@",
+        "1 MARR\n2 DATE 13 DEC 1803\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B165_KRAPU_RK1801_TRANS@"
       ]
     },
     {
@@ -213699,6 +214937,16 @@
       ]
     },
     {
+      "id": "S_LAA_B167_MARTIN_PRDH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines family 100748, PRDH-verified family and named parish register citations, originals not independently inspected for the Quebec vitals.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Martin_Rene&pid=100748"
+      ]
+    },
+    {
       "id": "S_LAA_B164_MICHEL_1146",
       "kind": "SOUR",
       "before": null,
@@ -214076,6 +215324,296 @@
       "add": [
         "1 TITL Original Alavieska MKO1–8 img39 p77 act5, Ericus born3 Apr1743 baptized5 Apr, Matts Mattsson and Anna Pehrsdotter Talus.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/39.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1646",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of René Martin born 21 DEC 1727, baptized 22 DEC 1727, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1646"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1706",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of Marie Madeleine Martin born 21 MAR 1729, baptized 8 DEC 1729, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1706"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_3104",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Marriage Amant Prejean and Magdelaine Martin, both parents named, 21 July1749.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=3104"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1794",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of Marguerite Martin born 21 JUL 1730, baptized 15 AUG 1730, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1794"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1880",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of Joseph Martin born 18 FEB 1732, baptized 19 APR 1732, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1880"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_COMEAU_JOSEPHTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 1543833, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1543833"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2177",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of Marie Modeste Louise Martin born 7 SEP 1736, baptized 8 APR 1737, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2177"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_AMIRAULT_JB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 630044, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=630044"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_DALPE_JOSEPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 630044, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=630044"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2296",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of Rosalie Martin born 29 AUG 1738, baptized 30 AUG 1738, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2296"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2559",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism of François Martin born 12 APR 1742, baptized 12 APR 1742, parents René Martin and Marguerite Michel.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2559"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_ROBICHAUD_THERESE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 193596, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=193596"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_BELEC_JB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 919201, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=919201"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_GIROUARD_ANASTASIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 1062363, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1062363"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_MARTIN_POIRIER_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines register-citing family 325726, named spouses and dates; originals not independently inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=325726"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1625",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Joseph Brau, born 17 JUL 1727, baptized 17 JUL 1727. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1625"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1705",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Marie Joseph Brault, born 14 NOV 1728, baptized 8 DEC 1729. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1705"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1834",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Joseph Michel, born 1 APR 1731, baptized 2 APR 1731. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1834"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2074",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Charles Michel, born 8 JUN 1735, baptized 8 JUN 1735. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2074"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_1909",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Marie Joseph Michel, born 29 NOV 1732, baptized 30 NOV 1732. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1909"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2016",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Joseph Michel, born 19 JUL 1734, baptized 20 JUL 1734. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2016"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2146",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Jean Baptiste Michel, born 31 MAR 1736, baptized 31 MAR 1736. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2146"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2079",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Joseph Michel, born 30 JUN 1735, baptized 30 JUN 1735. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2079"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_2610",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Marie Joseph Michel, born 25 DEC 1742, baptized 26 DEC 1742. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2610"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_NS_967",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, RG1 volume26a: Baptism Judith Savoie, born 27 DEC 1723, baptized 28 DEC 1723. Parent names in parish entry; ID1834 father not written, other record and White reconstruct household.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=967"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_BRAULT_GIRARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN199848 cites Acadians in Exile and Cercle Généalogique de l’Aunis, marriage Jean Baptiste son of Ambroise Brault and Marie Anne Michel.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=199848"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_JACOB_TALUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska birth register 1723–1781 MKO1–8 img16 p32 act3, Jacob born8 Feb1735 baptized9 Feb, Matts Mattsson Talus and Anna Pehrsdr.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/16.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_SIMON_TALUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska MKO1–8 img23 p45 act4, Simon born1 March1737 baptized2 March, parents Matts Mattsson and Anna Pehrsdr Talus.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/23.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B167_ANNA_KRAPU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska MKO1–8 img32 p63 act4: Anna born10 Feb1740, baptized12 Feb, parents Henrik Henriksson Krapu and Lisa Mattsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/32.htm"
       ]
     },
     {

@@ -121955,7 +121955,8 @@
         "1 BIRT\n2 DATE BEF 1300",
         "1 DEAT\n2 DATE BEF 24 AUG 1300",
         "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
-        "1 FAMS @F_LAA_B169_GUILLAUME_ALIX@"
+        "1 FAMS @F_LAA_B169_GUILLAUME_ALIX@",
+        "1 FAMC @F_LAA_B175_GUILLAUME_ISABELLE@"
       ]
     },
     {
@@ -122003,7 +122004,8 @@
         "1 SOUR @S_LAA_B169_SAINTEMAURE_CHARTERS@",
         "1 FAMS @F_LAA_B169_SAVARY_AGNES@",
         "1 SOUR @S_LAA_B174_AGNES_PONS_1302@",
-        "1 DEAT\n2 DATE AFT 20 DEC 1302"
+        "1 DEAT\n2 DATE AFT 20 DEC 1302",
+        "1 FAMS @F_LAA_B175_GUILLAUME_AGNES@"
       ]
     },
     {
@@ -124218,6 +124220,635 @@
         "1 BIRT\n2 DATE BEF 1180",
         "1 SOUR @S_LAA_B174_AIMERY_VII@",
         "1 FAMS @F_LAA_B174_AUMOU_AIMERY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_WALENTY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walenty /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1871",
+        "1 SOUR @S_LAA_B175_BASIA_3992973@",
+        "1 FAMC @F_LAA_B95D_PANCZAK_1864@",
+        "1 FAMS @F_LAA_B175_WALENTY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_STANISLAWA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisława /Gościek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1881",
+        "1 SOUR @S_LAA_B175_BASIA_3992973@",
+        "1 FAMS @F_LAA_B175_WALENTY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_AGNIESZKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnieszka /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1902\n2 PLAC Żerków",
+        "1 DEAT\n2 DATE 1904\n2 PLAC Żerków",
+        "1 SOUR @S_LAA_B175_BASIA_4532949@",
+        "1 SOUR @S_LAA_B175_BASIA_4878295@",
+        "1 FAMC @F_LAA_B175_WALENTY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_MARIANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1899",
+        "1 DEAT\n2 DATE 1901\n2 PLAC Żerków",
+        "1 SOUR @S_LAA_B175_BASIA_4859936@",
+        "1 FAMC @F_LAA_B175_WALENTY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_CHRISTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christer Pehrsson /Haracka Wiirret/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 APR 1730\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_HARACKA_ORIG@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMS @F3004@",
+        "1 FAMS @F_LAA_B175_CHRISTER_BRITA@",
+        "1 FAMC @F_LAA_B175_PEHR_BRITA@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@",
+        "1 DEAT\n2 DATE 4 AUG 1789\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@"
+      ]
+    },
+    {
+      "id": "I350059625884",
+      "kind": "INDI",
+      "before": "c266dd0f30388804e3483bad0355a278a5d546f0f4aaf62770f6cdf7e5757820",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B175_HARACKA_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_BRITA_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Andersdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 NOV 1721",
+        "1 DEAT\n2 DATE 24 APR 1763\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_HARACKA_ORIG@",
+        "1 FAMS @F_LAA_B175_CHRISTER_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAY 1754\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_CHRISTER_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 NOV 1756\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_CHRISTER_BRITA@",
+        "1 DEAT\n2 DATE 3 OCT 1777\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_RACHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rachel Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 OCT 1759\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_CHRISTER_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_WALBORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 MAR 1763\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 1764\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_CHRISTER_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_PEHR_HARACKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Påhlsson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1669\n2 PLAC Kuopio",
+        "1 DEAT\n2 DATE 24 JAN 1744\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
+        "1 FAMS @F_LAA_B175_PEHR_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_BRITA_JOHANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Johansdotter/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1694",
+        "1 DEAT\n2 DATE 28 NOV 1758\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
+        "1 FAMS @F_LAA_B175_PEHR_BRITA@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_PEHR_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Pehrsson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 NOV 1722\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_PEHR_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_PAHL_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Påhl Pehrsson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JUN 1727\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 1759",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 FAMC @F_LAA_B175_PEHR_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_JORAN_HANGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jöran Jöransson /Hånga/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 AUG 1721",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMS @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_MARIA_KILPUA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Henriksdotter /Kilpua/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE NOV 1717",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMS @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Jöransson /Hånga/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAY 1741\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 FEB 1744\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 JAN 1747\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1749\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 MAY 1751\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_WALBORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1754\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_JORAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jöran Jöransson /Hånga/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAY 1756\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HANGA_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Jöransdotter /Hånga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 JUL 1758\n2 PLAC Oulainen",
+        "1 DEAT\n2 DATE 8 OCT 1758\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@",
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@"
+      ]
+    },
+    {
+      "id": "I352459907572",
+      "kind": "INDI",
+      "before": "5a49f1ba85f75a4de55352571f223697daef5291cdc151a9bb694c6f44a5c3ed",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B175_HANGA_KILPUA@",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_GUILLAUME_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume IV /de Sainte-Maure/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1270",
+        "1 DEAT\n2 DATE BET 8 JUL 1296 AND 24 AUG 1300",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
+        "1 FAMS @F_LAA_B175_GUILLAUME_ISABELLE@",
+        "1 FAMS @F_LAA_B175_GUILLAUME_AGNES@",
+        "1 FAMC @F_LAA_B175_GUILLAUME_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_ISABELLE_AMBOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1270",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
+        "1 FAMS @F_LAA_B175_GUILLAUME_ISABELLE@",
+        "1 FAMC @F_LAA_B175_JEAN_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_GUILLAUME_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume III /de Sainte-Maure/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1270",
+        "1 DEAT\n2 DATE 1271",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
+        "1 FAMS @F_LAA_B175_GUILLAUME_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_JEAN_BERRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Berrie d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1270",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
+        "1 FAMS @F_LAA_B175_JEAN_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_JEANNE_RANCON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Rançon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1258",
+        "1 DEAT\n2 DATE BEF SEP 1258",
+        "1 SOUR @S_LAA_B175_RANCON_1269@",
+        "1 FAMS @F_LAA_B175_GUILLAUME_JEANNE@",
+        "1 FAMC @F_LAA_B175_GEOFFROY_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_PIERRE_SAINTEMAURE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre I /de Sainte-Maure/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1269",
+        "1 DEAT\n2 DATE BET 1328 AND 17 JAN 1335",
+        "1 SOUR @S_LAA_B175_RANCON_1269@",
+        "1 FAMC @F_LAA_B175_GUILLAUME_JEANNE@",
+        "1 FAMS @F_LAA_B175_PIERRE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_GEOFFROY_RANCON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy V /de Rançon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1258",
+        "1 DEAT\n2 DATE BET AUG 1258 AND 17 JUL 1259",
+        "1 SOUR @S_LAA_B175_RANCON_1269@",
+        "1 FAMS @F_LAA_B175_GEOFFROY_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_MATHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1328",
+        "1 DEAT\n2 DATE BET 1328 AND 17 JAN 1335",
+        "1 SOUR @S_LAA_B175_RANCON_1269@",
+        "1 FAMS @F_LAA_B175_PIERRE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_CHRISTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christer Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 MAR 1769\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@",
+        "1 FAMS @F_LAA_B175_CHRISTERJR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1772\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 24 SEP 1777\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 OCT 1773\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1776\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JAN 1778\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 SEP 1779\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_HARACKA_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 SEP 1779\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 18 MAR 1780\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 FAMC @F3004@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_ANNA_KITINPRAMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JAN 1766",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@",
+        "1 FAMS @F_LAA_B175_CHRISTERJR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_CHRISTERJR_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 OCT 1789\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 5 SEP 1793\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@",
+        "1 FAMC @F_LAA_B175_CHRISTERJR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_CHRISTERJR_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Christersdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 NOV 1791\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@",
+        "1 FAMC @F_LAA_B175_CHRISTERJR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_CHRISTERJR_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 APR 1794\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@",
+        "1 FAMC @F_LAA_B175_CHRISTERJR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B175_IGNACY_WIELINSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignacy /Wieliński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1914\n2 PLAC Żerków",
+        "1 DEAT\n2 DATE 1915\n2 PLAC Żerków",
+        "1 SOUR @S_LAA_B175_BASIA_5000942@",
+        "1 SOUR @S_LAA_B175_BASIA_5204245@",
+        "1 FAMC @F_LAA_B95D_JOSEFA_UNION@"
       ]
     },
     {
@@ -156652,7 +157283,9 @@
         "1 HUSB @I_LAA_B95D_JOSEFA_SPOUSE@",
         "1 WIFE @I_LAA_B95D_JOSEFA_PANCZAK@",
         "1 MARR\n2 DATE 1901\n2 SOUR @S_LAA_B95D_4302309@",
-        "1 SOUR @S_LAA_B95D_4302309@"
+        "1 SOUR @S_LAA_B95D_4302309@",
+        "1 CHIL @I_LAA_B175_IGNACY_WIELINSKI@",
+        "1 SOUR @S_LAA_B175_BASIA_5000942@"
       ]
     },
     {
@@ -156689,7 +157322,9 @@
         "1 CHIL @I_LAA_B96D_JAN@",
         "1 CHIL @I_LAA_B96D_WALENTYNA@",
         "1 CHIL @I_LAA_B96D_STANISLAUS@",
-        "1 CHIL @I_LAA_B96D_JOZEF@"
+        "1 CHIL @I_LAA_B96D_JOZEF@",
+        "1 CHIL @I_LAA_B175_WALENTY@",
+        "1 SOUR @S_LAA_B175_BASIA_3992973@"
       ]
     },
     {
@@ -170548,6 +171183,188 @@
         "1 WIFE @I_LAA_B174_AUMOU@",
         "1 CHIL @I_LAA_B174_AIMERY_VII@",
         "1 SOUR @S_LAA_B174_AIMERY_VII@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_WALENTY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_WALENTY@",
+        "1 WIFE @I_LAA_B175_STANISLAWA@",
+        "1 CHIL @I_LAA_B175_AGNIESZKA@",
+        "1 CHIL @I_LAA_B175_MARIANNA@",
+        "1 MARR\n2 DATE 1897\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B175_BASIA_3992973@"
+      ]
+    },
+    {
+      "id": "F3004",
+      "kind": "FAM",
+      "before": "f0ba47b8706a38cff2e0e238bf880ab0b72f4973a4d21670432a42182ce8151d",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_CHRISTER@",
+        "1 MARR\n2 DATE 15 DEC 1765\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 SOUR @S_LAA_B175_HARACKA_ORIG@",
+        "1 CHIL @I_LAA_B175_HARACKA_CHRISTER@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1775@",
+        "1 CHIL @I_LAA_B175_HARACKA_PEHR@",
+        "1 CHIL @I_LAA_B175_HARACKA_HENRIK@",
+        "1 CHIL @I_LAA_B175_HARACKA_MARIA@",
+        "1 CHIL @I_LAA_B175_HARACKA_ANNA@",
+        "1 CHIL @I_LAA_B175_HARACKA_JOHAN@",
+        "1 CHIL @I_LAA_B175_HARACKA_MICHEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_CHRISTER_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_CHRISTER@",
+        "1 WIFE @I_LAA_B175_BRITA_ANDERS@",
+        "1 CHIL @I_LAA_B175_HARACKA_BRITA@",
+        "1 CHIL @I_LAA_B175_HARACKA_MARGETA@",
+        "1 CHIL @I_LAA_B175_HARACKA_RACHEL@",
+        "1 CHIL @I_LAA_B175_HARACKA_WALBORG@",
+        "1 MARR\n2 DATE 20 DEC 1752\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_PEHR_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_PEHR_HARACKA@",
+        "1 WIFE @I_LAA_B175_BRITA_JOHANS@",
+        "1 CHIL @I_LAA_B175_CHRISTER@",
+        "1 CHIL @I_LAA_B175_PEHR_SON@",
+        "1 CHIL @I_LAA_B175_PAHL_SON@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_HANGA_KILPUA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_JORAN_HANGA@",
+        "1 WIFE @I_LAA_B175_MARIA_KILPUA@",
+        "1 CHIL @I352459907572@",
+        "1 CHIL @I_LAA_B175_HANGA_HENRIK@",
+        "1 CHIL @I_LAA_B175_HANGA_ANNA@",
+        "1 CHIL @I_LAA_B175_HANGA_BRITA@",
+        "1 CHIL @I_LAA_B175_HANGA_MARIA@",
+        "1 CHIL @I_LAA_B175_HANGA_LISA@",
+        "1 CHIL @I_LAA_B175_HANGA_WALBORG@",
+        "1 CHIL @I_LAA_B175_HANGA_JORAN@",
+        "1 CHIL @I_LAA_B175_HANGA_CARIN@",
+        "1 MARR\n2 DATE 15 APR 1739\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B175_OULAINEN_1758@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_GUILLAUME_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_GUILLAUME_IV@",
+        "1 WIFE @I_LAA_B175_ISABELLE_AMBOISE@",
+        "1 CHIL @I_LAA_B169_GUILLAUME_SAINTEMAURE@",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_FAMILIES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_GUILLAUME_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_GUILLAUME_IV@",
+        "1 WIFE @I_LAA_B169_AGNES_PONS@",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_FAMILIES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_JEAN_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_JEAN_BERRIE@",
+        "1 CHIL @I_LAA_B175_ISABELLE_AMBOISE@",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_GUILLAUME_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_GUILLAUME_III@",
+        "1 WIFE @I_LAA_B175_JEANNE_RANCON@",
+        "1 CHIL @I_LAA_B175_GUILLAUME_IV@",
+        "1 CHIL @I_LAA_B175_PIERRE_SAINTEMAURE@",
+        "1 SOUR @S_LAA_B175_RANCON_1269@",
+        "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_GEOFFROY_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_GEOFFROY_RANCON@",
+        "1 CHIL @I_LAA_B175_JEANNE_RANCON@",
+        "1 SOUR @S_LAA_B175_RANCON_1269@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_PIERRE_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_PIERRE_SAINTEMAURE@",
+        "1 WIFE @I_LAA_B175_MATHILDE@",
+        "1 SOUR @S_LAA_B175_RANCON_1269@"
+      ]
+    },
+    {
+      "id": "F2361",
+      "kind": "FAM",
+      "before": "876367306c6b581f612e4d00466988da578420d8b963cd5cd61643962052dd80",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_B175_CHRISTERJR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B175_HARACKA_CHRISTER@",
+        "1 WIFE @I_LAA_B175_ANNA_KITINPRAMI@",
+        "1 CHIL @I_LAA_B175_CHRISTERJR_JOHAN@",
+        "1 CHIL @I_LAA_B175_CHRISTERJR_MARGETA@",
+        "1 CHIL @I_LAA_B175_CHRISTERJR_PEHR@",
+        "1 MARR\n2 DATE 12 DEC 1788\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1788@"
       ]
     },
     {
@@ -221423,6 +222240,156 @@
       ]
     },
     {
+      "id": "S_LAA_B175_BASIA_3992973",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3992973 Żerków civil marriage 1897 act, Kalisz773/2/74 scan44: Walenty Pańczak age26 son of Franciszek Pańczak and Agnieszka Izydorczyk, Stanisława Gościek age16 daughter of Wojciech Gościek and Katarzyna Kujawa. Original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962541#scan44"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_BASIA_4532949",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4532949 Żerków 1902 birth 773/1/89 scan60: Agnieszka Pańczak, both parents named; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962497#scan60"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_BASIA_4878295",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4878295 Żerków 1904 death 773/3/97 scan44 age2, exact parents; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962604#scan44"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_BASIA_4859936",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4859936 Żerków 1901 death 773/3/88 scan21 age2, exact parents; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962600#scan21"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_HARACKA_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1763–68 MKO20–25 scan88 Harackala: Christer Pehrsson born16Apr1730, first wife Brita Andersdotter, replacement wife Margeta Jöransdotter, son Jöran3Jan1767.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1763-1768_mko20-25/88.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_PYHAJOKI_1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1763 p88 cited transcription names Christer and wife Margeta married15 Dec1765 Oulainen, son Jöran, first wife and daughters, parent household.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_PYHAJOKI_1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1756–63 MKO14–19 scan73: Pehr and Christer Pehrsson, wife Brita Andersdotter, mother Brita Johansdotter born1694 died28 Nov1758.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/73.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_PYHAJOKI_1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1788 p39 cited transcription: Christer died4 Aug1789, Jöran marriage14 Apr1790 and children Christian/Maria; Christer junior marriage12 Dec1788 and three named children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_PYHAJOKI_1775",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1775 p89 cited household transcription: seven additional children Christer/Margeta, half-sister Margeta death3 Oct1777.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_PYHAJOKI_1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1727–31 MKO2 scan14 confirms Pehr Haracka and wife Brita household; later RK1763 p88 explicitly filial relation.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1727-1731_mko2/14.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_OULAINEN_1758",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulainen RK1758 p33 exact cited household: Jöran Jöransson Hånga and wife Maria Henriksdotter Kilpua; daughter Margeta 6Aug1742 and eight siblings, parents married15Apr1739. Original archive locator only, not independently inspected.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulainen_rk1758"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_SAINTEMAURE_1270",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1270 marriage contract, Broussillon La Maison de La Trémoille I act296 p215, Bulletin Commission historique Mayenne 1891 pp556–557: Guillaume IV son of Guillaume III, Isabelle daughter of Jean de Berrie, lord Amboise. FMG Central France ref689.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_RANCON_1269",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Angoulême refs976/977/987–989: Geoffroy V testament Aug1258 daughters already deceased, Guillaume on behalf of children receives Rançon inheritance 1269, 13 Dec1269 allocation Marcillac; Jeanne wife Guillaume III, daughter Geoffroy, maternal link to Jeanne d’Aulnay unconfirmed.",
+        "1 WWW https://fmg.ac/Projects/MedLands/ANGOULEME.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_BASIA_5000942",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5000942 birth1914 Żerków 773/1/192 scan90, Ignacy Wieliński and Józefa Pańczak parents; original not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962472#scan90"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_BASIA_5204245",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5204245 Żerków death1915 age6mo, 773/3/206 scan8 same parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450315#scan8"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -221740,6 +222707,16 @@
       "add": [
         "1 TITL Haapavesi RK1777 p7 cited transcription explicitly children from prior marriages; exact Matts DOB, second wife Margeta d26 Jun1771, spouses marry14 Dec1755.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=haapavesi_rk1777"
+      ]
+    },
+    {
+      "id": "S_LAA_B175_SAINTEMAURE_FAMILIES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Steen Clemmensen, Ost de Flandre 1297 p27 distinguishes senior Guillaume IV (m1 Isabelle d’Amboise, m2 Agnès de Pons) and junior Guillaume married Alix. Broussillon 1892 pp93–95 and 24 Aug1300 contract no378 identify maternal Verneuil inheritance.",
+        "1 WWW https://armorial.dk/french/CPF_Ost-de-Flandre.pdf#page=27"
       ]
     },
     {

@@ -79987,7 +79987,9 @@
         "1 BIRT\n2 DATE 30 AUG 1894\n2 PLAC St-Cuthbert, Berthier, Québec\n2 SOUR @S_LAA_H1445H2_1354825@",
         "1 DEAT\n2 DATE 4 MAR 1976\n2 PLAC St-Cuthbert, Berthier, Québec\n2 SOUR @S_LAA_H1445H2_1354825@",
         "1 FAMS @F_LAA_H1445H2_1354825@",
-        "1 SOUR @S_LAA_H1445H2_1354825@"
+        "1 SOUR @S_LAA_H1445H2_1354825@",
+        "1 SOUR @S_LAA_B136_NOS_1354823@",
+        "1 FAMS @F_LAA_B136_AVILA_BERNADETTE@"
       ]
     },
     {
@@ -102027,7 +102029,8 @@
       "before": "fa576036dbb2dca38387aa85429a8afc2c663aa38f5d6b70d4c2a831a12d99ca",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@"
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1446@",
+        "1 FAMS @F_LAA_B136_GOBERT_MARIE@"
       ]
     },
     {
@@ -102039,8 +102042,12 @@
       ],
       "add": [
         "1 SOUR @S_LAA_B135_HARAUCOURT_1446@",
-        "1 DEAT\n2 DATE AFT 18 AUG 1461",
-        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@"
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "1 DEAT\n2 DATE 1 JAN 1471",
+        "1 BURI\n2 PLAC Église de Chauvirey-le-Châtel, Haute-Saône, France",
+        "1 SOUR @S_LAA_B136_HARAUCOURT_TOMB@",
+        "1 SOUR @S_LAA_B136_TOMB_MINISTRY@",
+        "1 SOUR @S_LAA_B136_TOMB_DRAWING@"
       ]
     },
     {
@@ -102048,11 +102055,18 @@
       "kind": "INDI",
       "before": "d2110a04c9763317b01803ff1580397987cdf551a89911c40f851e4723f66b45",
       "drop": [
-        "1 NAME Catherine /de Chaffour/"
+        "1 NAME Catherine /de Chaffour/",
+        "1 DEAT"
       ],
       "add": [
         "1 NAME Catherine /de Chauffour/\n2 GIVN Catherine\n2 SURN de Chaffour",
-        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@"
+        "1 SOUR @S_LAA_B135_HARAUCOURT_1461@",
+        "1 DEAT\n2 DATE 22 FEB 1471",
+        "1 BURI\n2 PLAC Église de Chauvirey-le-Châtel, Haute-Saône, France",
+        "1 SOUR @S_LAA_B136_HARAUCOURT_TOMB@",
+        "1 SOUR @S_LAA_B136_TOMB_MINISTRY@",
+        "1 SOUR @S_LAA_B136_TOMB_DRAWING@",
+        "1 FAMC @F_LAA_B136_CHAUFFOUR_CHAUVIREY@"
       ]
     },
     {
@@ -102273,6 +102287,856 @@
         "1 DEAT\n2 DATE 2015",
         "1 SOUR @S_LAA_B135_DONALD_FUNERAL@",
         "1 FAMS @F_LAA_B135_DONALD_ANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_GUILLAUME_CHAUFFOUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Chauffour/ seigneur de Marault",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF JUN 1433",
+        "1 SOUR @S_LAA_B136_CHAUFFOUR_PARENTS@",
+        "1 FAMS @F_LAA_B136_CHAUFFOUR_CHAUVIREY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CATHERINE_CHAUVIREY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /de Chauvirey/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE JUN 1433",
+        "1 SOUR @S_LAA_B136_CHAUFFOUR_PARENTS@",
+        "1 FAMS @F_LAA_B136_CHAUFFOUR_CHAUVIREY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_MARIE_ASPREMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /d’Aspremont/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B136_ASPREMONT_1436@",
+        "1 FAMC @F_LAA_B136_GOBERT_MARIE@",
+        "1 FAMS @F_LAA_B136_MARIE_LOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_GAUCHER_LOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaucher /de Lor/ seigneur de Wartigny",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B136_ASPREMONT_1436@",
+        "1 FAMS @F_LAA_B136_MARIE_LOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_DUBOIS_FRANCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /du Bois/ seigneur de Termes",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1496",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@",
+        "1 FAMC @F1860@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_DUBOIS_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /du Bois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@",
+        "1 FAMC @F1860@",
+        "1 FAMS @F_LAA_B136_CLAUDE_GRANDPRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_DUBOIS_JACQUELINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacqueline /du Bois/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@",
+        "1 FAMC @F1860@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_GOBERT_GRANDPRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gobert /de Grandpré/ seigneur de Cornay et Fléville",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 19 JUL 1484",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@",
+        "1 FAMS @F_LAA_B136_CLAUDE_GRANDPRE@"
+      ]
+    },
+    {
+      "id": "I350156878185",
+      "kind": "INDI",
+      "before": "9cee4fb08205efdbc6c967be1bb1688952a22a04ddad5f89e2101316a56134da",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_EMMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma (Marie-Éloïse Christiana) /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 DEC 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 14 FEB 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1211236@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BAPM\n2 DATE 28 DEC 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 17 FEB 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_BEAUCAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_ROSA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosa /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 OCT 1908\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 10 DEC 1975\n2 PLAC Sainte-Mélanie, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1555390@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BAPM\n2 DATE 31 OCT 1908\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 13 DEC 1975\n2 PLAC Sainte-Mélanie, Québec",
+        "1 FAMS @F_LAA_B136_CHEN_TELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_GERMAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germaine /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 JUN 1912\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 20 MAR 1992\n2 PLAC Sainte-Élisabeth, Joliette, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1223722@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 FAMS @F_LAA_B136_CHEN_PELLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_THERESE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1915\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 11 AUG 2007\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1312306@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 FAMS @F_LAA_B136_CHEN_BEAUFORT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_CAMILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Camille /Chenevert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 FEB 1917\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 9 MAR 1997\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1129284@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BURI\n2 DATE 7 JUN 1997\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_REINE_PILON@",
+        "1 SOUR @S_LAA_B136_CAMILLE_MAYOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Chenevert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 OCT 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 16 MAY 1985\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1142580@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BAPM\n2 DATE 1 NOV 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 18 MAY 1985\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_ANNETTE_MONFILS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_SIMONNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simonne /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 OCT 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 18 MAY 2009\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1207363@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BAPM\n2 DATE 1 NOV 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_OVIDE_PILON@",
+        "1 FAMS @F_LAA_B136_SIMONNE_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne-Alice /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 FEB 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 18 MAR 1984\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1129276@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 FAMS @F_LAA_B136_CHEN_OLIVIER_PILON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CHEN_GEORGETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georgette /Chenevert/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 AUG 1926\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 FEB 2022\n2 PLAC Saint-Hyacinthe, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1479537@",
+        "1 FAMC @F_LAA_B133_FAFARD_CHENEVERT@",
+        "1 BAPM\n2 DATE 13 AUG 1926\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_GEORGETTE_ORDER@",
+        "1 BURI\n2 DATE 5 MAR 2022\n2 PLAC Saint-Joseph-de-Rivière-des-Prairies, Montréal, Québec"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_BEAUCAGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /Beaucage/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 APR 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 MAR 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1211235@",
+        "1 BAPM\n2 DATE 19 APR 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 BURI\n2 DATE 8 MAR 1986\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_BEAUCAGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_TELLIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /Tellier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 OCT 1913\n2 PLAC Sainte-Mélanie, Québec",
+        "1 DEAT\n2 DATE 16 JAN 1992\n2 PLAC Sainte-Mélanie, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1555391@",
+        "1 BAPM\n2 DATE 22 OCT 1913\n2 PLAC Sainte-Mélanie, Québec",
+        "1 BURI\n2 DATE 18 JAN 1992\n2 PLAC Sainte-Mélanie, Québec",
+        "1 FAMS @F_LAA_B136_CHEN_TELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_PELLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul-Émile /Pelland/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 NOV 1904\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 27 JUN 1979\n2 PLAC Sainte-Élisabeth, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1223723@",
+        "1 FAMS @F_LAA_B136_CHEN_PELLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_BEAUFORT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Théophile Edmond Gérard /Beaufort/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUN 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 7 JUL 1963\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1312305@",
+        "1 BAPM\n2 DATE 10 JUN 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_BEAUFORT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_REINE_PILON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Reine /Pilon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 NOV 1916\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 11 JUL 1990\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1129283@",
+        "1 BAPM\n2 DATE 15 NOV 1916\n2 PLAC Saint-Norbert, Québec",
+        "1 BURI\n2 DATE 14 JUL 1990\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_REINE_PILON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_ANNETTE_MONFILS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Annette /Monfils/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 JAN 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 29 AUG 1994\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1142581@",
+        "1 BAPM\n2 DATE 21 JAN 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CHEN_ANNETTE_MONFILS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_OVIDE_PILON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ovide /Pilon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1915\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 27 SEP 1983\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1207366@",
+        "1 BAPM\n2 DATE 24 OCT 1915\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMS @F_LAA_B136_CHEN_OVIDE_PILON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_OLIVIER_PILON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Pilon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 SEP 1918\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 1 DEC 2003\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1129275@",
+        "1 BAPM\n2 DATE 27 SEP 1918\n2 PLAC Saint-Norbert, Québec",
+        "1 FAMS @F_LAA_B136_CHEN_OLIVIER_PILON@",
+        "1 FAMS @F_LAA_B136_SIMONNE_OLIVIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_MAURICE_PILON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice /Pilon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1949",
+        "1 DEAT\n2 DATE 29 MAR 2018\n2 PLAC Joliette, Québec",
+        "1 SOUR @S_LAA_B136_MAURICE_PILON_OBIT@",
+        "1 FAMC @F_LAA_B136_CHEN_OVIDE_PILON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_CELANIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célanire /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 DEC 1895\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 FEB 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1164315@",
+        "1 BAPM\n2 DATE 20 DEC 1895\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 7 FEB 1959\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_OLIVIER_TURCOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_BERNADETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernadette /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JUL 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 8 MAY 1921\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1354824@",
+        "1 BAPM\n2 DATE 21 JUL 1897\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 11 MAY 1921\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_AVILA_BERNADETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_CLEMENTINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Clémentine /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 FEB 1901\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 28 FEB 1982\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1515553@",
+        "1 BAPM\n2 DATE 24 FEB 1901\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 3 MAR 1982\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_SYLVA_CLEMENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_WILFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Napoléon Antoine Wilfrid /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 MAY 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 29 JAN 1960\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1212680@",
+        "1 BAPM\n2 DATE 8 MAY 1903\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 1 FEB 1960\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CORONA_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_INFANT_WILFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph-Hilaire-Wilfrid /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 JAN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 2 SEP 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261163@",
+        "1 BAPM\n2 DATE 8 JAN 1893\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_INFANT_CELANIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Célanire /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 SEP 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 30 SEP 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261165@",
+        "1 BAPM\n2 DATE 27 SEP 1894\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_REGIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Régis /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUN 1899\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 MAY 1902\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261164@",
+        "1 BAPM\n2 DATE 8 JUN 1899\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_ROSE_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose Anna Evelina /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 MAY 1905\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 JAN 1943\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261161@",
+        "1 BAPM\n2 DATE 12 MAY 1905\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_PHILIBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philibert /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JAN 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 OCT 1987\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261152@",
+        "1 BAPM\n2 DATE 26 JAN 1910\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 24 OCT 1987\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_HELENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1914\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 JAN 2005\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261159@",
+        "1 BAPM\n2 DATE 2 SEP 1914\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 15 JAN 2005\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_GERMAIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germain /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 APR 1917\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 2 NOV 2016\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1261149@",
+        "1 BAPM\n2 DATE 7 APR 1917\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_CAUMARTIN@",
+        "1 BURI\n2 DATE 12 NOV 2016\n2 PLAC Saint-Cuthbert, Québec, Canada"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_OLIVIER_TURCOTTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Turcotte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 MAR 1882\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 23 FEB 1961\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1164306@",
+        "1 BURI\n2 DATE 27 FEB 1961\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_OLIVIER_TURCOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_SYLVA_CLEMENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylva /Clément/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 FEB 1900\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 22 JAN 1949\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1515554@",
+        "1 BURI\n2 DATE 24 JAN 1949\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_SYLVA_CLEMENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CORONA_ROCH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Corona /Roch/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JAN 1909\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 12 JAN 1993\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1212681@",
+        "1 BURI\n2 DATE 16 JAN 1993\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_CORONA_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_FAFARD_JEANNINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeannine (Marie Jaline Célanire) /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 AUG 1916\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 31 JAN 2002\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1412611@",
+        "1 BAPM\n2 DATE 8 AUG 1916\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMC @F_LAA_B133_FAFARD_COULOMBE@",
+        "1 FAMS @F_LAA_B136_JEANNINE_BENOIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_BENOIT_LAFERRIERE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Benoît /Laferrière/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 APR 1916\n2 PLAC Saint-Viateur, Québec",
+        "1 DEAT\n2 DATE 16 JUN 1978\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1412612@",
+        "1 BURI\n2 DATE 19 JUN 1978\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 FAMS @F_LAA_B136_JEANNINE_BENOIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_TURCOTTE_LUCIANA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Luciana /Turcotte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 SEP 1917\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 29 APR 2003\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1200389@",
+        "1 FAMC @F_LAA_B136_OLIVIER_TURCOTTE@",
+        "1 FAMS @F_LAA_B136_HERMENEGILDE_DUBOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_TURCOTTE_LAURIANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurianne /Turcotte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 SEP 1919\n2 PLAC Saint-Edmond, Québec",
+        "1 DEAT\n2 DATE 20 JAN 2000\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1068364@",
+        "1 FAMC @F_LAA_B136_OLIVIER_TURCOTTE@",
+        "1 FAMS @F_LAA_B136_PHILIBERT_MOREL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_TURCOTTE_LAURETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Laurette /Turcotte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JAN 1921\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 4 MAR 1999\n2 PLAC Joliette, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1206743@",
+        "1 FAMC @F_LAA_B136_OLIVIER_TURCOTTE@",
+        "1 FAMS @F_LAA_B136_RENE_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_TURCOTTE_ALFREDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfreda /Turcotte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 AUG 1923\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 17 MAY 1969\n2 PLAC Saint-Barthélemy, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1502566@",
+        "1 FAMC @F_LAA_B136_OLIVIER_TURCOTTE@",
+        "1 FAMS @F_LAA_B136_ROLLAND_ALFREDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_HERMENEGILDE_DUBOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herménégilde /Dubois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAR 1916\n2 PLAC Saint-Edmond, Québec",
+        "1 DEAT\n2 DATE 8 OCT 1996\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1200388@",
+        "1 FAMS @F_LAA_B136_HERMENEGILDE_DUBOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_PHILIBERT_MOREL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philibert /Morel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 MAY 1913",
+        "1 DEAT\n2 DATE 25 APR 2007\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1067819@",
+        "1 FAMS @F_LAA_B136_PHILIBERT_MOREL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_RENE_ROCH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Roch/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JAN 1916\n2 PLAC Saint-Norbert, Québec",
+        "1 DEAT\n2 DATE 19 APR 1975\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1206742@",
+        "1 FAMS @F_LAA_B136_RENE_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_ROLLAND_TURCOTTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rolland /Turcotte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1931",
+        "1 DEAT\n2 DATE 21 DEC 2018",
+        "1 SOUR @S_LAA_B136_ROLLAND_TURCOTTE@",
+        "1 FAMS @F_LAA_B136_ROLLAND_ALFREDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_WILFRID_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Caumartin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAR 1946\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 21 APR 1981\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1287608@",
+        "1 FAMC @F_LAA_B136_CORONA_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_CAUM_WILFRID_JEANMARC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean-Marc /Caumartin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 OCT 1950\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 13 JAN 1988\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1117630@",
+        "1 FAMC @F_LAA_B136_CORONA_ROCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_MARIETTE_CLEMENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mariette /Clément/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 NOV 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 6 JUL 2010\n2 PLAC Île Dupas, Québec",
+        "1 SOUR @S_LAA_B136_NOS_681318@",
+        "1 FAMC @F_LAA_B136_AVILA_BERNADETTE@",
+        "1 BURI\n2 DATE 12 JUL 2010\n2 PLAC Saint-Ignace-de-Loyola, Québec",
+        "1 FAMS @F_LAA_B136_MARIETTE_GUERTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_BERNARD_GUERTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /Guertin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 JUL 1920",
+        "1 DEAT\n2 DATE 1 JUL 1995\n2 PLAC Saint-Ignace-de-Loyola, Québec",
+        "1 SOUR @S_LAA_B136_NOS_681317@",
+        "1 FAMS @F_LAA_B136_MARIETTE_GUERTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_VALERIE_FAFARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valérie /Fafard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 MAR 1914\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 DEAT\n2 DATE 25 APR 2007\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_VALERIE_FAFARD_OBIT@",
+        "1 FAMC @F_LAA_B133_FAFARD_COULOMBE@",
+        "1 FAMS @F_LAA_B136_VALERIE_BERARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B136_LOUIS_NORBERT_BERARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis-Norbert /Bérard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1915",
+        "1 DEAT\n2 DATE BEF 25 APR 2007",
+        "1 SOUR @S_LAA_B136_VALERIE_FAFARD_OBIT@",
+        "1 FAMS @F_LAA_B136_VALERIE_BERARD@"
       ]
     },
     {
@@ -140000,7 +140864,29 @@
         "1 HUSB @I_LAA_B133_CAUMARTIN@",
         "1 WIFE @I_LAA_B133_FAFARD_ANNA@",
         "1 MARR\n2 DATE 26 JAN 1892\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B133_NOS_1206749@"
+        "1 SOUR @S_LAA_B133_NOS_1206749@",
+        "1 CHIL @I_LAA_B136_CAUM_CELANIRE@",
+        "1 SOUR @S_LAA_B136_NOS_1164315@",
+        "1 CHIL @I_LAA_B136_CAUM_BERNADETTE@",
+        "1 SOUR @S_LAA_B136_NOS_1354824@",
+        "1 CHIL @I_LAA_B136_CAUM_CLEMENTINE@",
+        "1 SOUR @S_LAA_B136_NOS_1515553@",
+        "1 CHIL @I_LAA_B136_CAUM_WILFRID@",
+        "1 SOUR @S_LAA_B136_NOS_1212680@",
+        "1 CHIL @I_LAA_B136_CAUM_INFANT_WILFRID@",
+        "1 SOUR @S_LAA_B136_NOS_1261163@",
+        "1 CHIL @I_LAA_B136_CAUM_INFANT_CELANIRE@",
+        "1 SOUR @S_LAA_B136_NOS_1261165@",
+        "1 CHIL @I_LAA_B136_CAUM_REGIS@",
+        "1 SOUR @S_LAA_B136_NOS_1261164@",
+        "1 CHIL @I_LAA_B136_CAUM_ROSE_ANNA@",
+        "1 SOUR @S_LAA_B136_NOS_1261161@",
+        "1 CHIL @I_LAA_B136_CAUM_PHILIBERT@",
+        "1 SOUR @S_LAA_B136_NOS_1261152@",
+        "1 CHIL @I_LAA_B136_CAUM_HELENE@",
+        "1 SOUR @S_LAA_B136_NOS_1261159@",
+        "1 CHIL @I_LAA_B136_CAUM_GERMAIN@",
+        "1 SOUR @S_LAA_B136_NOS_1261149@"
       ]
     },
     {
@@ -140012,7 +140898,11 @@
         "1 HUSB @I_LAA_B133_FAFARD_NORBERT@",
         "1 WIFE @I_LAA_B133_COULOMBE@",
         "1 MARR\n2 DATE 3 FEB 1913\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B133_NOS_1373479@"
+        "1 SOUR @S_LAA_B133_NOS_1373479@",
+        "1 CHIL @I_LAA_B136_FAFARD_JEANNINE@",
+        "1 SOUR @S_LAA_B136_NOS_1412611@",
+        "1 CHIL @I_LAA_B136_VALERIE_FAFARD@",
+        "1 SOUR @S_LAA_B136_VALERIE_FAFARD_OBIT@"
       ]
     },
     {
@@ -140024,7 +140914,25 @@
         "1 HUSB @I_LAA_B133_CHENEVERT@",
         "1 WIFE @I_LAA_B133_FAFARD_MARIE_LOUISE@",
         "1 MARR\n2 DATE 16 JAN 1906\n2 PLAC Saint-Cuthbert, Québec, Canada",
-        "1 SOUR @S_LAA_B133_NOS_1142462@"
+        "1 SOUR @S_LAA_B133_NOS_1142462@",
+        "1 CHIL @I_LAA_B136_CHEN_EMMA@",
+        "1 SOUR @S_LAA_B136_NOS_1211236@",
+        "1 CHIL @I_LAA_B136_CHEN_ROSA@",
+        "1 SOUR @S_LAA_B136_NOS_1555390@",
+        "1 CHIL @I_LAA_B136_CHEN_GERMAINE@",
+        "1 SOUR @S_LAA_B136_NOS_1223722@",
+        "1 CHIL @I_LAA_B136_CHEN_THERESE@",
+        "1 SOUR @S_LAA_B136_NOS_1312306@",
+        "1 CHIL @I_LAA_B136_CHEN_CAMILLE@",
+        "1 SOUR @S_LAA_B136_NOS_1129284@",
+        "1 CHIL @I_LAA_B136_CHEN_SIMON@",
+        "1 SOUR @S_LAA_B136_NOS_1142580@",
+        "1 CHIL @I_LAA_B136_CHEN_SIMONNE@",
+        "1 SOUR @S_LAA_B136_NOS_1207363@",
+        "1 CHIL @I_LAA_B136_CHEN_JEANNE@",
+        "1 SOUR @S_LAA_B136_NOS_1129276@",
+        "1 CHIL @I_LAA_B136_CHEN_GEORGETTE@",
+        "1 SOUR @S_LAA_B136_NOS_1479537@"
       ]
     },
     {
@@ -140302,6 +141210,320 @@
         "1 HUSB @I_LAA_B135_DONALD_LAV@",
         "1 WIFE @I_LAA_B135_ANN_LANDERS@",
         "1 SOUR @S_LAA_B135_DONALD_FUNERAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHAUFFOUR_CHAUVIREY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_GUILLAUME_CHAUFFOUR@",
+        "1 WIFE @I_LAA_B136_CATHERINE_CHAUVIREY@",
+        "1 CHIL @I350156886172@",
+        "1 SOUR @S_LAA_B136_CHAUFFOUR_PARENTS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_GOBERT_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350156879426@",
+        "1 CHIL @I_LAA_B136_MARIE_ASPREMONT@",
+        "1 SOUR @S_LAA_B136_ASPREMONT_1436@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_MARIE_LOR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_GAUCHER_LOR@",
+        "1 WIFE @I_LAA_B136_MARIE_ASPREMONT@",
+        "1 MARR\n2 DATE BEF 17 APR 1436",
+        "1 SOUR @S_LAA_B136_ASPREMONT_1436@"
+      ]
+    },
+    {
+      "id": "F1860",
+      "kind": "FAM",
+      "before": "a8c6da2a361e974e238e9587e69beba31a7edf359f382ff6ef6067386c46b4d4",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B136_DUBOIS_FRANCOIS@",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@",
+        "1 CHIL @I_LAA_B136_DUBOIS_CLAUDE@",
+        "1 CHIL @I_LAA_B136_DUBOIS_JACQUELINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CLAUDE_GRANDPRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_GOBERT_GRANDPRE@",
+        "1 WIFE @I_LAA_B136_DUBOIS_CLAUDE@",
+        "1 SOUR @S_LAA_B136_DUBOIS_SIBLINGS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_BEAUCAGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_BEAUCAGE@",
+        "1 WIFE @I_LAA_B136_CHEN_EMMA@",
+        "1 MARR\n2 DATE 2 JAN 1932\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1211235@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_TELLIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_TELLIER@",
+        "1 WIFE @I_LAA_B136_CHEN_ROSA@",
+        "1 MARR\n2 DATE 27 OCT 1945\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1555391@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_PELLAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_PELLAND@",
+        "1 WIFE @I_LAA_B136_CHEN_GERMAINE@",
+        "1 MARR\n2 DATE 22 JAN 1936\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1223723@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_BEAUFORT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_BEAUFORT@",
+        "1 WIFE @I_LAA_B136_CHEN_THERESE@",
+        "1 MARR\n2 DATE 8 JUL 1936\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1312305@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_REINE_PILON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_CHEN_CAMILLE@",
+        "1 WIFE @I_LAA_B136_REINE_PILON@",
+        "1 MARR\n2 DATE 19 AUG 1943\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1129283@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_ANNETTE_MONFILS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_CHEN_SIMON@",
+        "1 WIFE @I_LAA_B136_ANNETTE_MONFILS@",
+        "1 MARR\n2 DATE 3 FEB 1945\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1142581@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_OVIDE_PILON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_OVIDE_PILON@",
+        "1 WIFE @I_LAA_B136_CHEN_SIMONNE@",
+        "1 MARR\n2 DATE 29 JUN 1946\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1207366@",
+        "1 CHIL @I_LAA_B136_MAURICE_PILON@",
+        "1 SOUR @S_LAA_B136_MAURICE_PILON_OBIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CHEN_OLIVIER_PILON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_OLIVIER_PILON@",
+        "1 WIFE @I_LAA_B136_CHEN_JEANNE@",
+        "1 MARR\n2 DATE 29 JUN 1946\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1129275@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_SIMONNE_OLIVIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_OLIVIER_PILON@",
+        "1 WIFE @I_LAA_B136_CHEN_SIMONNE@",
+        "1 MARR\n2 DATE 29 DEC 1984\n2 PLAC Saint-Cléophas-de-Brandon, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1129275@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_OLIVIER_TURCOTTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_OLIVIER_TURCOTTE@",
+        "1 WIFE @I_LAA_B136_CAUM_CELANIRE@",
+        "1 MARR\n2 DATE 13 JUL 1915\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1164306@",
+        "1 CHIL @I_LAA_B136_TURCOTTE_LUCIANA@",
+        "1 SOUR @S_LAA_B136_NOS_1200389@",
+        "1 CHIL @I_LAA_B136_TURCOTTE_LAURIANNE@",
+        "1 SOUR @S_LAA_B136_NOS_1068364@",
+        "1 CHIL @I_LAA_B136_TURCOTTE_LAURETTE@",
+        "1 SOUR @S_LAA_B136_NOS_1206743@",
+        "1 CHIL @I_LAA_B136_TURCOTTE_ALFREDA@",
+        "1 SOUR @S_LAA_B136_NOS_1502566@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_SYLVA_CLEMENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_SYLVA_CLEMENT@",
+        "1 WIFE @I_LAA_B136_CAUM_CLEMENTINE@",
+        "1 MARR\n2 DATE 11 FEB 1920\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1515554@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_CORONA_ROCH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_CAUM_WILFRID@",
+        "1 WIFE @I_LAA_B136_CORONA_ROCH@",
+        "1 MARR\n2 DATE 28 OCT 1931\n2 PLAC Saint-Norbert, Québec",
+        "1 SOUR @S_LAA_B136_NOS_1212681@",
+        "1 CHIL @I_LAA_B136_CAUM_WILFRID_LOUISE@",
+        "1 SOUR @S_LAA_B136_NOS_1287608@",
+        "1 CHIL @I_LAA_B136_CAUM_WILFRID_JEANMARC@",
+        "1 SOUR @S_LAA_B136_NOS_1117630@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_AVILA_BERNADETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1445H2_1354825_S@",
+        "1 WIFE @I_LAA_B136_CAUM_BERNADETTE@",
+        "1 MARR\n2 DATE 14 JAN 1919\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1354823@",
+        "1 CHIL @I_LAA_B136_MARIETTE_CLEMENT@",
+        "1 SOUR @S_LAA_B136_NOS_681318@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_JEANNINE_BENOIT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_BENOIT_LAFERRIERE@",
+        "1 WIFE @I_LAA_B136_FAFARD_JEANNINE@",
+        "1 MARR\n2 DATE 25 APR 1944\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1412612@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_HERMENEGILDE_DUBOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_HERMENEGILDE_DUBOIS@",
+        "1 WIFE @I_LAA_B136_TURCOTTE_LUCIANA@",
+        "1 MARR\n2 DATE 13 AUG 1941\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1200388@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_PHILIBERT_MOREL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_PHILIBERT_MOREL@",
+        "1 WIFE @I_LAA_B136_TURCOTTE_LAURIANNE@",
+        "1 MARR\n2 DATE 8 JUL 1939\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1067819@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_RENE_ROCH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_RENE_ROCH@",
+        "1 WIFE @I_LAA_B136_TURCOTTE_LAURETTE@",
+        "1 MARR\n2 DATE 2 JUN 1956\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_NOS_1206742@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_ROLLAND_ALFREDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_ROLLAND_TURCOTTE@",
+        "1 WIFE @I_LAA_B136_TURCOTTE_ALFREDA@",
+        "1 MARR\n2 DATE 16 OCT 1954\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_ROLLAND_TURCOTTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_MARIETTE_GUERTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_BERNARD_GUERTIN@",
+        "1 WIFE @I_LAA_B136_MARIETTE_CLEMENT@",
+        "1 MARR\n2 DATE 5 JUL 1947\n2 PLAC Saint-Viateur, Québec",
+        "1 SOUR @S_LAA_B136_NOS_681317@"
+      ]
+    },
+    {
+      "id": "F_LAA_B136_VALERIE_BERARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B136_LOUIS_NORBERT_BERARD@",
+        "1 WIFE @I_LAA_B136_VALERIE_FAFARD@",
+        "1 MARR\n2 DATE 22 JUN 1938\n2 PLAC Saint-Cuthbert, Québec, Canada",
+        "1 SOUR @S_LAA_B136_VALERIE_FAFARD_OBIT@"
       ]
     },
     {
@@ -171496,6 +172718,16 @@
       ]
     },
     {
+      "id": "S_LAA_B136_NOS_1354823",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Avila Clément, first marriage 14 Jan1919 to Bernadette Caumartin; born30Aug1894 d4Mar1976 same as existing profile; retain second marriage Zepherina Lambert.; NosOrigines 1354823 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Clement_Avila&pid=1354823"
+      ]
+    },
+    {
       "id": "S_LAA_H1445H2_2035016",
       "kind": "SOUR",
       "before": null,
@@ -180074,6 +181306,36 @@
       ]
     },
     {
+      "id": "S_LAA_B136_HARAUCOURT_TOMB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Terre de Chauvirey, transcribed joint tomb of Gérard and Catherine at Chauvirey-le-Châtel church: Gérard died first day January 1471, Catherine on Saint Peter’s feast in February 1471 (22 February); inscription calendar as written, not silently converted. Tomb heraldry suggests Haraucourt/Du Châtelet and Chauffour/Chauvirey, Gérard parentage conflicts with later printed genealogy and is not assigned.",
+        "1 WWW https://fr.wikisource.org/wiki/La_Terre_de_Chauvirey/G%C3%A9n%C3%A9alogie_Chauvirey_Faulquier"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_TOMB_MINISTRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL French Ministry of Culture Palissy PM70000341, classified 12 July 1912: surviving double incised tomb/effigies of Gérard and Catherine, both deceased 1471, Chauvirey-le-Châtel church. Historical funerary depiction, not photographic likeness.",
+        "1 WWW https://pop.culture.gouv.fr/notice/palissy/PM70000341"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_TOMB_DRAWING",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL French Ministry of Culture Mémoire AP70W00058, drawing of joint tomb effigies of Gérard and Catherine, linked as funerary image source.",
+        "1 WWW https://pop.culture.gouv.fr/notice/memoire/AP70W00058"
+      ]
+    },
+    {
       "id": "S_LAA_B135_HENRY_CENSUS_COMPILATION",
       "kind": "SOUR",
       "before": null,
@@ -180171,6 +181433,526 @@
       "add": [
         "1 TITL SSDI transcription Grace Lavallee born 25 July 1899, died Oct 1981 Ware MA. Family daughter-contributed Edward James profile identifies Grace Agnes Connolly, and original 1933 Chicopee directory p102 identifies wife Grace A.",
         "1 WWW https://www.ancientfaces.com/person/grace-lavallee-birth-1899-death-1981/4697698"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_CHAUFFOUR_PARENTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL La Terre de Chauvirey, Du Bouvot 1865 lines139–147, tomb transcription: Guillaume de Chauffour, seigneur Marault, écuyer, deceased before wife’s June 1433 death, daughter Catherine sole heir. Coudriet & Châtelet 1864 p436 identifies widow Catherine de Chauvirey; conflicting dates 15/16 June1433, month retained.",
+        "1 WWW https://fr.wikisource.org/wiki/Page:Coudriet,_Chatelet_-_Histoire_de_Jonvelle_et_de_ses_environs,_1864.djvu/436"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_ASPREMONT_1436",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Foundation for Medieval Genealogy Lorraine references1017/1019/1023, Dom Villevieille charter 17 Apr 1436 names Gobert d’Aspremont’s eldest son Édouard and daughter Marie married Gaucher de Lor seigneur Wartigny. Both documented alive and married by 17 Apr 1436; older Gobert parental link remains unverified.",
+        "1 WWW https://mail.fmg.ac/Projects/MedLands/LORRAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_DUBOIS_SIBLINGS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Medieval Lands Champagne Porcien Rethel Grandpré refs657–660, compiled named children of Antoine du Bois and Jeanne de Chenery: François seigneur Termes died1496 (Anselme); Claude married Gobert de Grandpré seigneur Cornay/Fléville (Moret and Barthélemy); Jacqueline abbess of Saint-Pierre Reims (Moret). Older Jeanne d’Aspremont parentage differs in Moret and Anselme; retain existing link marked unresolved.",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/champorret.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1211236",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1211236 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_EMMA&pid=1211236"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1555390",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1555390 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_ROSA&pid=1555390"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1223722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1223722 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_GERMAINE&pid=1223722"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1312306",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1312306 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_THERESE&pid=1312306"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1129284",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1129284 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_CAMILLE&pid=1129284"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_CAMILLE_MAYOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Municipality Saint-Cuthbert June 2016 bulletin p3 confirms Camille Chenevert, mayor 1969–1977; March 2025 municipal history p20 corroborates sixth-generation blacksmith family.",
+        "1 WWW https://st-cuthbert.qc.ca/wp-content/uploads/2021/06/ca-mchicotte-juin-2016-compressed.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1142580",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1142580 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_SIMON&pid=1142580"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1207363",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1207363 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_SIMONNE&pid=1207363"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1129276",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; deceased historical family member; NosOrigines 1129276 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_JEANNE&pid=1129276"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1479537",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Antoine Chenevert and Marie-Louise Fafard, Saint-Cuthbert parish repertory; death and baptism supported by religious order memorial.; NosOrigines 1479537 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_GEORGETTE&pid=1479537"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_GEORGETTE_ORDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Recluses Missionnaires original memorial: Georgette Chenevert, daughter Antoine and Marie-Louise, b12 Aug1926 bap13 Aug St-Cuthbert; Sister Louise-de-Marillac, teacher and practical nurse, entered 1956, first profession 1958, perpetual vows 1963, served in Ontario, Alberta and Quebec; died 25 Feb2022, funeral and burial 5 Mar at St-Joseph-de-Rivière-des-Prairies; labeled portrait on memorial page.",
+        "1 WWW https://reclusesmiss.org/wp/deces-de-sr-georgette-chenevert/"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1211235",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1211235 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_BEAUCAGE&pid=1211235"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1555391",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1555391 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_TELLIER&pid=1555391"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1223723",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1223723 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_PELLAND&pid=1223723"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1312305",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1312305 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_BEAUFORT&pid=1312305"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1129283",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1129283 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_REINE_PILON&pid=1129283"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1142581",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1142581 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_ANNETTE_MONFILS&pid=1142581"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1207366",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1207366 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_OVIDE_PILON&pid=1207366"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1129275",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse in Antoine Chenevert / Marie-Louise Fafard descendant household; cited parish BMS and marriage; NosOrigines 1129275 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Chenevert_OLIVIER_PILON&pid=1129275"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_MAURICE_PILON_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Domaine funéraire obituary Maurice Pilon died 29 Mar 2018 Joliette age69; son of Ovide Pilon and Simonne Chenevert.",
+        "1 WWW https://www.domainefuneraire.com/avis-de-deces/Maurice-PILON-233502"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1164315",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1164315 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_CELANIRE&pid=1164315"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1354824",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1354824 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_BERNADETTE&pid=1354824"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1515553",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1515553 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_CLEMENTINE&pid=1515553"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1212680",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1212680 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_WILFRID&pid=1212680"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261163",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261163 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_INFANT_WILFRID&pid=1261163"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261165",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261165 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_INFANT_CELANIRE&pid=1261165"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261164",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261164 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_REGIS&pid=1261164"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261161",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261161 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_ROSE_ANNA&pid=1261161"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261152",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261152 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_PHILIBERT&pid=1261152"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261159",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261159 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_HELENE&pid=1261159"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1261149",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Anna Fafard and Napoléon Caumartin, Saint-Cuthbert parish BMS and marriage/obituary repertory, explicit death cited; NosOrigines 1261149 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_GERMAIN&pid=1261149"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1164306",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Caumartin descendant; cited parish compilation.; NosOrigines 1164306 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Turcotte_OLIVIER_TURCOTTE&pid=1164306"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1515554",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Caumartin descendant; cited parish compilation.; NosOrigines 1515554 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Clément_SYLVA_CLEMENT&pid=1515554"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1212681",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Caumartin descendant; cited parish compilation.; NosOrigines 1212681 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Roch_CORONA_ROCH&pid=1212681"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1412611",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jeannine (Marie Jaline Célanire) Fafard, child Joseph Norbert Fafard and Delvina Coulombe; parish BMS and marriage 25 Apr 1944 St-Cuthbert; NosOrigines 1412611 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Fafard_Jeannine&pid=1412611"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1412612",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Benoît Laferrière, farmer, married Jeannine Fafard 25 Apr 1944 St-Cuthbert; parish repertory; NosOrigines 1412612 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Laferriere_Benoit&pid=1412612"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1200389",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Olivier Turcotte and Célanire Caumartin; cited parish death and marriage; NosOrigines 1200389 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Turcotte_LUCIANA&pid=1200389"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1068364",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Olivier Turcotte and Célanire Caumartin; cited parish death and marriage; NosOrigines 1068364 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Turcotte_LAURIANNE&pid=1068364"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1206743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Olivier Turcotte and Célanire Caumartin; cited parish death and marriage; NosOrigines 1206743 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Turcotte_LAURETTE&pid=1206743"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1502566",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Olivier Turcotte and Célanire Caumartin; cited parish death and marriage; NosOrigines 1502566 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Turcotte_ALFREDA&pid=1502566"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1200388",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Célanire Caumartin/Olivier Turcotte descendant with documented death.; NosOrigines 1200388 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Dubois_HERMENEGILDE_DUBOIS&pid=1200388"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1067819",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Célanire Caumartin/Olivier Turcotte descendant with documented death.; NosOrigines 1067819 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Morel_PHILIBERT_MOREL&pid=1067819"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1206742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Spouse of Célanire Caumartin/Olivier Turcotte descendant with documented death.; NosOrigines 1206742 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Roch_RENE_ROCH&pid=1206742"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_ROLLAND_TURCOTTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Domaine funéraire obituary Rolland Turcotte born 1931, died21Dec2018, names deceased first wife Alfreda. Marriage date from parish repertory PID1502566.",
+        "1 WWW https://www.domainefuneraire.com/avis-de-deces/Rolland-TURCOTTE-250984"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1287608",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Wilfrid Caumartin and Corona Roch, cited parish birth and death; living relatives omitted; NosOrigines 1287608 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_LOUISE&pid=1287608"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_1117630",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Child of Wilfrid Caumartin and Corona Roch, cited parish birth and death; living relatives omitted; NosOrigines 1117630 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Caumartin_JEANMARC&pid=1117630"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_681318",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mariette Clément born 7 Nov 1919 St-Cuthbert, daughter of Avila and Bernadette; died 6 Jul 2010 Île Dupas, buried 12 July St-Ignace-de-Loyola; marriage Bernard Guertin 5 Jul 1947 St-Viateur; NosOrigines 681318 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Clement_Mariette&pid=681318"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_NOS_681317",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bernard Guertin, born14Jul1920, died1Jul1995 St-Ignace-de-Loyola, spouse Mariette Clément; NosOrigines 681317 parish/vital repertory; original scan not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Guertin_Bernard&pid=681317"
+      ]
+    },
+    {
+      "id": "S_LAA_B136_VALERIE_FAFARD_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MesAieux obituary transcription Valerie Fafard born3Mar1914 St-Cuthbert, died25Apr2007 St-Cuthbert; husband Louis-Norbert Bérard predeceased her, married22Jun1938 per NosOrigines1646208.",
+        "1 WWW https://www.mesaieux.com/genealogy/valerie_fafard"
       ]
     },
     {

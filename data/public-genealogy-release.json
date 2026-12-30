@@ -3421,6 +3421,7 @@
         "1 NAME James J /Samuels/\n2 GIVN James J\n2 SURN Samuels",
         "1 NAME Jim /Samuels/\n2 GIVN Jim\n2 SURN Samuels",
         "1 BIRT\n2 DATE 15 Mar 1893\n2 PLAC Lithuania",
+        "1 SOUR @S_LAA_NARA_1950_DETROIT_SAMUELS@",
         "1 SOUR @S_LAA_NARA_1930_JIM_SAMUELS_EXCLUSION@",
         "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ],
@@ -43810,12 +43811,14 @@
       "add": [
         "1 NAME Jean-Baptiste /Poirier/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 1789",
         "1 DEAT\n2 DATE 12 FEB 1825",
         "1 SOUR @S_LAA_H1445_CHICHE@",
         "1 FAMC @F_LAA_H1445_CHICHE@",
         "1 SOUR @S_LAA_B143_NOS_806404@",
-        "1 FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+        "1 FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "1 BIRT\n2 DATE 17 NOV 1779\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "1 BAPM\n2 DATE 17 NOV 1779\n2 PLAC Bonaventure, Québec, Canada"
       ]
     },
     {
@@ -107977,7 +107980,9 @@
         "1 FAMS @F_LAA_B143_XAVIER@",
         "1 DEAT\n2 DATE 25 MAR 1857\n2 PLAC Bonaventure, Québec, Canada",
         "1 BURI\n2 DATE 27 MAR 1857\n2 PLAC Bonaventure, Québec, Canada",
-        "1 SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@"
+        "1 SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@",
+        "1 BAPM\n2 DATE 17 OCT 1816\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ]
     },
     {
@@ -108007,7 +108012,8 @@
         "1 SOUR @S_LAA_B143_NOS_1023081@",
         "1 BURI\n2 DATE 15 MAY 1893\n2 PLAC Bonaventure, Québec, Canada",
         "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
-        "1 FAMS @F_LAA_B143_ELISABETH@"
+        "1 FAMS @F_LAA_B143_ELISABETH@",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ]
     },
     {
@@ -108121,11 +108127,12 @@
       "add": [
         "1 NAME Marie-Charlotte /Poirier/",
         "1 SEX F",
-        "1 BIRT\n2 DATE 17 AUG 1846\n2 PLAC Bonaventure, Québec, Canada",
         "1 DEAT\n2 DATE 19 JAN 1910",
         "1 SOUR @S_LAA_B143_NOS_2350467@",
         "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
-        "1 FAMS @F_LAA_B143_CHARLOTTE@"
+        "1 FAMS @F_LAA_B143_CHARLOTTE@",
+        "1 BIRT\n2 DATE 17 SEP 1846\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ]
     },
     {
@@ -108664,7 +108671,10 @@
         "1 BIRT\n2 DATE 31 MAY 1851\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@",
         "1 BAPM\n2 DATE 1 JUN 1851\n2 PLAC Bonaventure, Québec, Canada",
-        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+        "1 FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "1 DEAT\n2 DATE 9 MAY 1875\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "1 BURI\n2 DATE 12 MAY 1875\n2 PLAC Bonaventure, Québec, Canada"
       ]
     },
     {
@@ -108809,10 +108819,124 @@
       "kind": "INDI",
       "before": "27ced8b3191de77bd5646e80ec755fd748ff7cfc119525d223cb3d30fc9f8460",
       "drop": [
-        "1 FAMS @F591@"
+        "1 FAMS @F591@",
+        "1 DEAT Y"
       ],
       "add": [
-        "1 SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@"
+        "1 SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@",
+        "1 DEAT\n2 DATE AFT 1755",
+        "1 SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "1 SOUR @S_LAA_B146_1755_CENSUS@"
+      ]
+    },
+    {
+      "id": "I40538616518",
+      "kind": "INDI",
+      "before": "241f41909a5fbe9d0c8b2415e360c2614f1c0c740012991dad5c946a79e4c9d3",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1755",
+        "1 SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "1 SOUR @S_LAA_B146_1755_CENSUS@",
+        "1 SOUR @S_LAA_B146_PAUL_1762@"
+      ]
+    },
+    {
+      "id": "I40538616417",
+      "kind": "INDI",
+      "before": "3157302b43ac43693cd55a05ce75f3cf2592bbf5f37dcac60a62c34d1daacb4d",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1755",
+        "1 SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "1 SOUR @S_LAA_B146_1755_CENSUS@",
+        "1 BAPM\n2 DATE 18 APR 1723\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_B146_CLAUDE_BAPTISM@"
+      ]
+    },
+    {
+      "id": "I40538616512",
+      "kind": "INDI",
+      "before": "53e39986d460cd365e5dd9af83a07b6704303eaaf919a62ae7b6c202141894de",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 4 APR 1779",
+        "1 BIRT\n2 DATE ABT 1710\n2 PLAC Beaubassin, Acadia",
+        "1 SOUR @S_LAA_B146_MICHEL_LEBLANC@",
+        "1 SOUR @S_LAA_B146_MICHEL_MARRIAGE@"
+      ]
+    },
+    {
+      "id": "I40538615975",
+      "kind": "INDI",
+      "before": "e816d06661e77d3801d7c99b7a3d43d4be70a26f2dc368a56be3d877c373f4e1",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 4 APR 1779\n2 PLAC Môle-Saint-Nicolas, Saint-Domingue (now Haiti)",
+        "1 SOUR @S_LAA_B146_MICHEL_LEBLANC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B146_DAMIEN_POIRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Damien /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 AUG 1820\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "1 BAPM\n2 DATE 5 AUG 1820\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B146_NORMAND_LEVESQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Normand /Levesque/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT MAY 1965",
+        "1 DEAT\n2 DATE 7 OCT 2018\n2 PLAC Bathurst, New Brunswick, Canada",
+        "1 SOUR @S_LAA_B146_NORMAND_OBIT@",
+        "1 FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B146_BERTRAND_LEVESQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertrand /Levesque/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 JUN 2017",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B146_DONALD_LEVESQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Donald /Levesque/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 26 JUN 2017",
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
       ]
     },
     {
@@ -149271,7 +149395,9 @@
         "1 CHIL @I_LAA_B143_PHILIPPE_POIRIER@",
         "1 SOUR @S_LAA_B143_NOS_2159191@",
         "1 CHIL @I_LAA_B143_MARIE_CLAIRE_POIRIER@",
-        "1 SOUR @S_LAA_B143_NOS_786459@"
+        "1 SOUR @S_LAA_B143_NOS_786459@",
+        "1 CHIL @I_LAA_B146_DAMIEN_POIRIER@",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ]
     },
     {
@@ -149441,7 +149567,6 @@
       "add": [
         "1 HUSB @I_LAA_B143_AUGUSTIN_POIRIER1855@",
         "1 WIFE @I_LAA_B143_CAROLINE_BERNARD@",
-        "1 MARR\n2 DATE 29 SEP 1887\n2 PLAC Bonaventure, Québec, Canada",
         "1 SOUR @S_LAA_B143_NOS_2327414@",
         "1 CHIL @I_LAA_B143_JOSEPH_PAMPHILE_POIRIER@",
         "1 SOUR @S_LAA_B143_NOS_482222@",
@@ -149452,7 +149577,9 @@
         "1 CHIL @I_LAA_B144_ANNETTE_POIRIER@",
         "1 CHIL @I_LAA_B144_THEODULE_POIRIER@",
         "1 CHIL @I_LAA_B144_JAPHET_POIRIER@",
-        "1 SOUR @S_LAA_B144_JAPHET_BAPTISM@"
+        "1 SOUR @S_LAA_B144_JAPHET_BAPTISM@",
+        "1 MARR\n2 DATE 20 SEP 1887\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ]
     },
     {
@@ -149515,7 +149642,11 @@
       "add": [
         "1 HUSB @I_LAA_B144_GUSTAVE_LEVESQUE@",
         "1 WIFE @I_LAA_B144_ANNETTE_JAPHET@",
-        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@"
+        "1 SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "1 CHIL @I_LAA_B146_NORMAND_LEVESQUE@",
+        "1 SOUR @S_LAA_B146_NORMAND_OBIT@",
+        "1 CHIL @I_LAA_B146_BERTRAND_LEVESQUE@",
+        "1 CHIL @I_LAA_B146_DONALD_LEVESQUE@"
       ]
     },
     {
@@ -166495,6 +166626,16 @@
       "add": [
         "1 TITL Jean-Baptiste Poirier and Elizabeth-Charlotte Arsenault family, Bona Arsenault Registres de Bonaventure 1791–1900; NosOrigines 806404 cited parish or civil register, original scan not inspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=806404"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_LONG_ORIGINALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Clair Long genealogy, reproduced Bonaventure original parish register photographs: B30 po51 (Damien); S1 po40 (Lévi); B216 po62 (Jean-Baptiste); B27 po21 (Marie-Charlotte); M10 po1a/b (Augustin–Caroline); B25 po49a/b (François-Xavier); S10 po58 (Elisabeth); M21 po47 (1810 Jean-Baptiste marriage).",
+        "1 WWW https://clairgen.blogspot.com/2022/07/helene-poirier.html"
       ]
     },
     {
@@ -193803,6 +193944,76 @@
       "add": [
         "1 TITL Québec parish and civil records as cited; NosOrigines 1608531 cited parish or civil register, original scan not inspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1608531"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_WHITE_CENSUS1755",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Cahiers de la Société historique acadienne 50 (2019), nos 2-4, 1755 census interpretation: Jolicoeur rows 318 and 321 name Paul and Claude Poirier alive; Pierre-à-Buote row542 names Jean Baptiste Poirier and Marie Hébert, two girls. Inherited 1752/1753 death dates contradicted.",
+        "1 WWW https://societehistoriqueacadienne.files.wordpress.com/2023/12/50-2-4-2019.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_1755_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Acadian 1755 original census hand tally and published reconstruction of household entries, with locality/count uncertainties retained.",
+        "1 WWW https://www.acadian-home.org/Acadian%20Census%201755.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_PAUL_1762",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jetté and cited family reconstruction, GFAN119982, second marriage to Thérèse Carret about 1762; exact date not established.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=119982"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_CLAUDE_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Rieder Acadian Church Records II p15, baptism 18 Apr 1723, birth 20 Feb 1723; GFAN85888 cites the parish genealogy.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=85888"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_MICHEL_LEBLANC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen White DGFA p1006 (Marie-Madeleine LeBlanc), widow died 4 Apr1779, Môle-Saint-Nicolas, age62; NosOrigines 324066 cites record. Inherited same date and Louisiana location on Michel is not his death.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Leblanc_Marie-Madeleine&pid=324066"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_MICHEL_MARRIAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL White DGFA p1333 and Diocese of Baton Rouge Catholic Church Records v1a pp146,167, SGA-2,192 3 Oct1735 marriage, Michel age25. Birth estimate circa1710. Cited register, not original inspected.",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=poirier&oc=4&p=michel"
+      ]
+    },
+    {
+      "id": "S_LAA_B146_NORMAND_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Salon Valcourt funeral notice for Normand Levesque, died 7 Oct2018 Bathurst aged 53 years 5 months, teacher 30 years, identifies parents Gustave Levesque and Annette Poirier.",
+        "1 WWW https://salonvalcourt.com/fr/avis-de-deces/levesque-normand.403?page=9"
       ]
     },
     {

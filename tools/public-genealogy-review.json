@@ -2000,7 +2000,10 @@
       ],
       "take": [
         "BIRT",
-        "NAME"
+        "NAME",
+        "SOUR @S_LAA_NARA_1950_DETROIT_SAMUELS@",
+        "OCCU Machine-shop carpenter, automotive industry, 1950",
+        "NOTE 1950 Census, Detroit ED85-1340 sheet24 line10, citizenship Y; naturalized by 12 Apr1950, actual date unknown."
       ],
       "dropGroupDigests": [
         "a4df7d5b831e100b528c9bacd476d8f801d8c2b060bf6544c1029f91e708df0e",
@@ -20266,9 +20269,14 @@
       "id": "I_LAA_H1445_CHICHE_6",
       "take": [
         "SOUR @S_LAA_B143_NOS_806404@",
-        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+        "FAMS @F_LAA_B143_JB_POIRIER_ARSENAULT@",
+        "BIRT",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "BAPM"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_H1445_CHICHE_7"
@@ -40101,7 +40109,9 @@
         "DEAT",
         "BURI",
         "SOUR @S_LAA_B145_BONAVENTURE_ORIGINALS@",
-        "OCCU Farmer"
+        "OCCU Farmer",
+        "BAPM",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ],
       "drop": [
         "DEAT"
@@ -40119,7 +40129,8 @@
       "take": [
         "BURI",
         "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@",
-        "FAMS @F_LAA_B143_ELISABETH@"
+        "FAMS @F_LAA_B143_ELISABETH@",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ],
       "drop": []
     },
@@ -40183,9 +40194,14 @@
       "id": "I_LAA_B143_MARIE_CHARLOTTE_POIRIER",
       "take": [
         "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
-        "FAMS @F_LAA_B143_CHARLOTTE@"
+        "FAMS @F_LAA_B143_CHARLOTTE@",
+        "BIRT",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "NOTE Original register records baptismal ceremonies supplied 20 Sep1846; actual prior emergency baptism date not separately stated."
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B143_SYLVESTRE_BUJOLD",
@@ -40510,7 +40526,10 @@
       "id": "I_LAA_B145_LEVI_POIRIER",
       "take": [
         "BAPM",
-        "FAMC @F_LAA_B143_PIERRE_PASTEUR@"
+        "FAMC @F_LAA_B143_PIERRE_PASTEUR@",
+        "DEAT",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "BURI"
       ],
       "drop": []
     },
@@ -40600,11 +40619,94 @@
     {
       "id": "I40538616452",
       "take": [
-        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@"
+        "SOUR @S_LAA_B145_WHITE_PIERRE_GIROUARD@",
+        "DEAT",
+        "SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "SOUR @S_LAA_B146_1755_CENSUS@"
       ],
       "drop": [
-        "FAMS @F591@"
+        "FAMS @F591@",
+        "DEAT"
       ]
+    },
+    {
+      "id": "I40538616518",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "SOUR @S_LAA_B146_1755_CENSUS@",
+        "SOUR @S_LAA_B146_PAUL_1762@",
+        "NOTE Cited second marriage about 1762 places Paul alive around that year; exact marriage and death dates unresolved."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538616417",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B146_WHITE_CENSUS1755@",
+        "SOUR @S_LAA_B146_1755_CENSUS@",
+        "BAPM",
+        "SOUR @S_LAA_B146_CLAUDE_BAPTISM@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538616512",
+      "take": [
+        "DEAT",
+        "BIRT",
+        "SOUR @S_LAA_B146_MICHEL_LEBLANC@",
+        "SOUR @S_LAA_B146_MICHEL_MARRIAGE@"
+      ],
+      "drop": [
+        "DEAT",
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I40538615975",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B146_MICHEL_LEBLANC@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B146_DAMIEN_POIRIER",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B143_JB_POIRIER_ARSENAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B146_NORMAND_LEVESQUE",
+      "take": [
+        "OCCU Teacher, 30 years",
+        "FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B146_BERTRAND_LEVESQUE",
+      "take": [
+        "FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B146_DONALD_LEVESQUE",
+      "take": [
+        "FAMC @F_LAA_B144_ANNETTE_LEVESQUE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -54980,7 +55082,9 @@
         "CHIL @I_LAA_B143_PHILIPPE_POIRIER@",
         "SOUR @S_LAA_B143_NOS_2159191@",
         "CHIL @I_LAA_B143_MARIE_CLAIRE_POIRIER@",
-        "SOUR @S_LAA_B143_NOS_786459@"
+        "SOUR @S_LAA_B143_NOS_786459@",
+        "CHIL @I_LAA_B146_DAMIEN_POIRIER@",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@"
       ],
       "drop": []
     },
@@ -55080,9 +55184,14 @@
         "CHIL @I_LAA_B144_ANNETTE_POIRIER@",
         "CHIL @I_LAA_B144_THEODULE_POIRIER@",
         "CHIL @I_LAA_B144_JAPHET_POIRIER@",
-        "SOUR @S_LAA_B144_JAPHET_BAPTISM@"
+        "SOUR @S_LAA_B144_JAPHET_BAPTISM@",
+        "MARR",
+        "SOUR @S_LAA_B146_LONG_ORIGINALS@",
+        "NOTE Original marriage register M10 reports quadruple fourth-degree consanguinity dispensation dated 6 Sep1887."
       ],
-      "drop": []
+      "drop": [
+        "MARR"
+      ]
     },
     {
       "id": "F_LAA_B143_PAMPHILE",
@@ -55127,7 +55236,13 @@
     },
     {
       "id": "F_LAA_B144_ANNETTE_LEVESQUE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B146_NORMAND_LEVESQUE@",
+        "SOUR @S_LAA_B146_NORMAND_OBIT@",
+        "CHIL @I_LAA_B146_BERTRAND_LEVESQUE@",
+        "SOUR @S_LAA_B144_ANNETTE_OBITUARY@",
+        "CHIL @I_LAA_B146_DONALD_LEVESQUE@"
+      ],
       "drop": []
     },
     {

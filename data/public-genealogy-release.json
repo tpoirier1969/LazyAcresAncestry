@@ -96003,7 +96003,10 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B121_KEISARI@",
-        "1 SOUR @S_LAA_B121_SOINI_MARR@"
+        "1 SOUR @S_LAA_B121_SOINI_MARR@",
+        "1 FAMC @F_LAA_B158_FREDRIK_ANNA_BRITA@",
+        "1 SOUR @S_LAA_B158_SOINI_JOHANNA@",
+        "1 BAPM\n2 DATE 25 MAR 1854\n2 PLAC Soini, Finland"
       ]
     },
     {
@@ -115043,6 +115046,473 @@
       ],
       "add": [
         "1 SOUR @S_LAA_B157_MOTIN_DOUBT@"
+      ]
+    },
+    {
+      "id": "I350157057208",
+      "kind": "INDI",
+      "before": "7ea5d48824c710ac4332f68a435f1b3568c5810b6d08ff8458030ddb250ac33d",
+      "drop": [
+        "1 FAMC @F2879@"
+      ],
+      "add": [
+        "1 FAMC @F2893@",
+        "1 SOUR @S_LAA_B158_PAUL_IV16@",
+        "1 SOUR @S_LAA_B158_TRANSAMUND_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "I350157057328",
+      "kind": "INDI",
+      "before": "44300ae84bf598713edcc0bf9cfe502416dfca0c727729a1f9b6437c9c5106a5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PAUL_IV16@"
+      ]
+    },
+    {
+      "id": "I350157057116",
+      "kind": "INDI",
+      "before": "a610850a57d54deb0a1eacd478dad1afda761a1778ad385d58ca3150fac33e5d",
+      "drop": [
+        "1 NAME Wachilap /di Benevento/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Unknown daughter /of Grimoald/\n2 GIVN Unknown daughter\n2 SURN of Grimoald",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_ANONYMA49@",
+        "1 SOUR @S_LAA_B158_PBE_WACHILAP@"
+      ]
+    },
+    {
+      "id": "I350158015657",
+      "kind": "INDI",
+      "before": "58194fe1855cd40c1309bd57c65b54eeda6cf0efca35142ff4b84c26332aa4a5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PBE_ANONYMA49@",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@"
+      ]
+    },
+    {
+      "id": "I350157057156",
+      "kind": "INDI",
+      "before": "f35a8706e5520ae135eed9588bb18780ab5fd4b3027c4cd71b93bed1b37f79bc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PBE_WACHILAP@",
+        "1 SOUR @S_LAA_B158_TRANSAMUND_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "I350157057002",
+      "kind": "INDI",
+      "before": "d21ccf9a801714d40e6082808d745818b5fc4bc06b25ccbf752a7eee0284e005",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PBE_FAROALD2@",
+        "1 SOUR @S_LAA_B158_SPOLETO_TRASAMONDO@"
+      ]
+    },
+    {
+      "id": "I350157056910",
+      "kind": "INDI",
+      "before": "7b2ecfc529e148d84a7ce8e10a616a1a4816602351e3cb21ee84fdffbb3b366e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_TRASAMONDO@"
+      ]
+    },
+    {
+      "id": "I350157056795",
+      "kind": "INDI",
+      "before": "28ca582b154c885ad3fef74cc7b8c1765a027e0e1b1150ebde873fd478320ca1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_LUPO@"
+      ]
+    },
+    {
+      "id": "I350157056866",
+      "kind": "INDI",
+      "before": "bc988dc715e4259e9f49f9e4791f754d51e40759ab5954788044edadb2e309d6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_LUPO@"
+      ]
+    },
+    {
+      "id": "I350157056624",
+      "kind": "INDI",
+      "before": "55d96ba484bcf00d9669ccc9de1833c9dd6e8f7121e919a950a5347627e6dac9",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_LUPO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_TRANSAMUND_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Transamund /of Spoleto/ II",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 742",
+        "1 SOUR @S_LAA_B158_PBE_FAROALD2@",
+        "1 FAMC @F2908@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_ROMILDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Romilda /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE ABT 610",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMS @F2647@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_TASO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Taso /of Friuli/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMC @F2647@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_CACCO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cacco /of Friuli/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMC @F2647@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_RADUALD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raduald /of Friuli/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMC @F2647@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_APPA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Appa /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMC @F2647@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_GAILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaila /of Friuli/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 800",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 FAMC @F2647@"
+      ]
+    },
+    {
+      "id": "I350158015736",
+      "kind": "INDI",
+      "before": "9ed3a5519d3f2e3daff4af27e8cc9b428f1cf78148fbbb6bc7694425f6f0e457",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@"
+      ]
+    },
+    {
+      "id": "I350157027128",
+      "kind": "INDI",
+      "before": "9232329d8f3ed4f97a6a6ad48c2a9f94d8deff945b9b73ba36a8554566daa3f2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_ADELINDE_HYPOTHESIS@",
+        "1 SOUR @S_LAA_B158_ADELINDE_DISPUTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_FREDRIK_KATAJAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fredrik Mattsson /Katajamäki Antinaho/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 21 FEB 1885\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_FREDRIK_DEATH@",
+        "1 FAMS @F_LAA_B158_FREDRIK_ANNA_BRITA@",
+        "1 SOUR @S_LAA_B158_SOINI_JOHANNA@",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1850@",
+        "1 BIRT\n2 DATE 23 JAN 1824\n2 PLAC Katajamäki, Soini, Finland",
+        "1 BAPM\n2 DATE 25 JAN 1824\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_FREDRIK_BIRTH@",
+        "1 FAMC @F_LAA_B158_MATTI_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_ANNA_BRITA_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Brita Thomasdotter /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 JUN 1829\n2 PLAC Raitamäki, Soini, Finland",
+        "1 DEAT\n2 DATE 20 MAR 1895\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMS @F_LAA_B158_FREDRIK_ANNA_BRITA@",
+        "1 SOUR @S_LAA_B158_SOINI_JOHANNA@",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1850@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@",
+        "1 BAPM\n2 DATE 14 JUN 1829\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_ALBANUS_ANTINAHO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albanus Fredriksson /Antinaho/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 DEC 1862\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_ALBANUS@",
+        "1 BAPM\n2 DATE 26 DEC 1862\n2 PLAC Soini, Finland",
+        "1 FAMC @F_LAA_B158_FREDRIK_ANNA_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_TUOMAS_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tuomas Antinpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 NOV 1789\n2 PLAC Keuruu, Kivijärvi, Finland",
+        "1 DEAT\n2 DATE 21 MAY 1858\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMS @F_LAA_B158_TUOMAS_MARIA@",
+        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_MARIA_KOSKELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Matintytär /Koskela Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 SEP 1789\n2 PLAC Karstula, Finland",
+        "1 DEAT\n2 DATE 2 JUN 1846\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMS @F_LAA_B158_TUOMAS_MARIA@",
+        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_ANNA_SUSANNA_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Susanna Tuomaantytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 AUG 1813\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 2 SEP 1814\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_LIISA_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liisa Tuomaantytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 OCT 1815\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 18 SEP 1859\n2 PLAC Runninmäki, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_HANNA_1816_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hanna Tuomaantytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 SEP 1816\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_JUHO_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juho Tuomaanpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JUN 1818\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 2 MAR 1901",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_MATTI_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matti Tuomaanpoika /Raitamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 DEC 1822\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 2 OCT 1887",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_MARIA_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Tuomaantytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 AUG 1825\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 5 JUL 1876",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_HANNA_1836_RAITAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hanna Tuomaantytär /Raitamäki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 SEP 1836\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 8 NOV 1903",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 FAMC @F_LAA_B158_TUOMAS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_MATTI_KATAJAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matti Heikinpoika /Katajamäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 FEB 1779\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 9 OCT 1846\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 FAMS @F_LAA_B158_MATTI_SUSANNA@",
+        "1 SOUR @S_LAA_B158_SOINI_FREDRIK_BIRTH@",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1798@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_SUSANNA_LAUKKONEN_1779",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Juhontytär /Laukkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1779\n2 PLAC Lehtimäki, Finland",
+        "1 DEAT\n2 DATE 5 APR 1864\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 FAMS @F_LAA_B158_MATTI_SUSANNA@",
+        "1 SOUR @S_LAA_B158_SOINI_FREDRIK_BIRTH@",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1798@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_TAAVETTI_KATAJAMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Taavetti Matinpoika /Katajamäki Koppelomäki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JUL 1814\n2 PLAC Soini, Finland",
+        "1 DEAT\n2 DATE 1868",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 FAMC @F_LAA_B158_MATTI_SUSANNA@",
+        "1 FAMS @F_LAA_B158_TAAVETTI_HELENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_HELENA_KARHUSAARI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena Joonaantytär /Karhusaari/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 NOV 1818\n2 PLAC Itäkylä, Lappajärvi, Finland",
+        "1 DEAT\n2 DATE 29 JUL 1859\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 FAMS @F_LAA_B158_TAAVETTI_HELENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B158_HANNA_KOPPELOMAKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hanna Taavetintytär /Koppelomäki Kejsar/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 DEC 1848\n2 PLAC Laasala, Soini, Finland",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 FAMC @F_LAA_B158_TAAVETTI_HELENA@"
       ]
     },
     {
@@ -158317,6 +158787,176 @@
       ]
     },
     {
+      "id": "F2893",
+      "kind": "FAM",
+      "before": "38dfb90df44aa6fc894bf2c20e7dd8f44dcec8530427dedb4dd3f8257d98fd0a",
+      "drop": [
+        "1 CHIL @I350157057288@"
+      ],
+      "add": [
+        "1 CHIL @I350157057208@",
+        "1 SOUR @S_LAA_B158_PAUL_IV16@"
+      ]
+    },
+    {
+      "id": "F1230",
+      "kind": "FAM",
+      "before": "942e2d9917fec209431f9b9b15ec0deb7457c9edd8f33242f777c006356ecab4",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE ABT 663",
+        "1 SOUR @S_LAA_B158_PBE_ANONYMA49@",
+        "1 SOUR @S_LAA_B158_PBE_FAROALD2@"
+      ]
+    },
+    {
+      "id": "F1291",
+      "kind": "FAM",
+      "before": "50fa956d31c98be3c61639bf3386eb6bb9f0f0ed0f81f61387871d58ae6eaaf8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_PBE_ANONYMA49@"
+      ]
+    },
+    {
+      "id": "F2881",
+      "kind": "FAM",
+      "before": "06448ae83fb8a2f51731216ec3e03f4b4f9b482fa1d95b7f2a0af6b3164e10eb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_TRANSAMUND_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "F2908",
+      "kind": "FAM",
+      "before": "4adedf75c8704a6529b3d2fe0033d44dd3628f4d8182d1c58b8c919ebec37283",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_TRASAMONDO@",
+        "1 CHIL @I_LAA_B158_TRANSAMUND_II@",
+        "1 SOUR @S_LAA_B158_PBE_FAROALD2@"
+      ]
+    },
+    {
+      "id": "F2911",
+      "kind": "FAM",
+      "before": "3bfd6340cc646e5104bfac0adae74e08a81ada47123f7fd84766096e2bc5789e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_TRASAMONDO@"
+      ]
+    },
+    {
+      "id": "F2910",
+      "kind": "FAM",
+      "before": "445bf314be6400cbe89319787de9ef5b369029d96b9f6789d1b1484c594174ac",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_LUPO@"
+      ]
+    },
+    {
+      "id": "F2906",
+      "kind": "FAM",
+      "before": "c0082ad0a1469bac34ba5d688f46c9f9b1152d97e9dee11a8f50a380d250f85a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_SPOLETO_LUPO@"
+      ]
+    },
+    {
+      "id": "F2647",
+      "kind": "FAM",
+      "before": "4b22e4723be42d7fb9b0729e0817cd076968254ff324cb28fed2efb39f0ad794",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B158_ROMILDA@",
+        "1 CHIL @I_LAA_B158_TASO@",
+        "1 SOUR @S_LAA_B158_PBE_GRIMOALD@",
+        "1 CHIL @I_LAA_B158_CACCO@",
+        "1 CHIL @I_LAA_B158_RADUALD@",
+        "1 CHIL @I_LAA_B158_APPA@",
+        "1 CHIL @I_LAA_B158_GAILA@"
+      ]
+    },
+    {
+      "id": "F1358",
+      "kind": "FAM",
+      "before": "5801db6e4ec5ab3008e2c230122bc5b3d2acf68f36637904095de919f6a971ca",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B158_ADELINDE_HYPOTHESIS@",
+        "1 SOUR @S_LAA_B158_ADELINDE_DISPUTE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B158_FREDRIK_ANNA_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B158_FREDRIK_KATAJAMAKI@",
+        "1 WIFE @I_LAA_B158_ANNA_BRITA_RAITAMAKI@",
+        "1 CHIL @I352507691866@",
+        "1 CHIL @I_LAA_B158_ALBANUS_ANTINAHO@",
+        "1 MARR\n2 DATE 29 DEC 1850\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1850@",
+        "1 SOUR @S_LAA_B158_SOINI_JOHANNA@",
+        "1 SOUR @S_LAA_B158_SOINI_ALBANUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B158_TUOMAS_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B158_TUOMAS_RAITAMAKI@",
+        "1 WIFE @I_LAA_B158_MARIA_KOSKELA@",
+        "1 CHIL @I_LAA_B158_ANNA_SUSANNA_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_LIISA_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_HANNA_1816_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_JUHO_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_MATTI_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_MARIA_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_HANNA_1836_RAITAMAKI@",
+        "1 CHIL @I_LAA_B158_ANNA_BRITA_RAITAMAKI@",
+        "1 MARR\n2 DATE 31 MAR 1812\n2 PLAC Karstula, Finland",
+        "1 SOUR @S_LAA_B158_MULIKKA_TABLE589@",
+        "1 SOUR @S_LAA_B158_SOINI_ANNA_BRITA_BIRTH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B158_MATTI_SUSANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B158_MATTI_KATAJAMAKI@",
+        "1 WIFE @I_LAA_B158_SUSANNA_LAUKKONEN_1779@",
+        "1 CHIL @I_LAA_B158_FREDRIK_KATAJAMAKI@",
+        "1 CHIL @I_LAA_B158_TAAVETTI_KATAJAMAKI@",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@",
+        "1 SOUR @S_LAA_B158_SOINI_FREDRIK_BIRTH@",
+        "1 MARR\n2 DATE 21 OCT 1798\n2 PLAC Lehtimäki, Finland",
+        "1 SOUR @S_LAA_B158_SOINI_MARR_1798@"
+      ]
+    },
+    {
+      "id": "F_LAA_B158_TAAVETTI_HELENA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B158_TAAVETTI_KATAJAMAKI@",
+        "1 WIFE @I_LAA_B158_HELENA_KARHUSAARI@",
+        "1 CHIL @I_LAA_B158_HANNA_KOPPELOMAKI@",
+        "1 MARR\n2 DATE 21 MAR 1847\n2 PLAC Laasala, Soini, Finland",
+        "1 SOUR @S_LAA_B158_PURMOJARVI_TABLE322@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -196298,6 +196938,16 @@
       ]
     },
     {
+      "id": "S_LAA_B158_SOINI_JOHANNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish births 1852–1885, UK327 scan15 p.21, original: Johanna born 21 March 1854, baptized 25 March, Fredric Mattsson and Anna Brita.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/15.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B122_TRAHAN2",
       "kind": "SOUR",
       "before": null,
@@ -205988,6 +206638,186 @@
       ]
     },
     {
+      "id": "S_LAA_B158_PAUL_IV16",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul the Deacon, History of the Lombards IV.16, trans. Foulke (1907), pp. 161–162: Theudelapius was son of Faroald I; Ariulf was the intervening duke, no paternal relationship reported. The second son is unnamed.",
+        "1 WWW https://macedonia.kroraina.com/bbi/foulke_history_of_the_langobards_by_paul_the_deacon_1909.pdf#page=218"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_TRANSAMUND_UNCERTAIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands: Central Italy, Spoleto; parents of Transamund I and brother Wachilap unknown. Inherited Theodelap–Transamund parent link is an unverified traditional inference, not a documented descent.",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/CENTRAL%20ITALY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_PBE_ANONYMA49",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Prosopography of the Byzantine Empire, Anonyma 49, citing Paul the Deacon V.16: unnamed daughter of Grimoald married Transamund I c. 663; maternal identity unrecorded. The inherited name Wachilap belongs to his brother, not his wife.",
+        "1 WWW https://pbe.kcl.ac.uk/data/D04/F70.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_PBE_WACHILAP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Prosopography of the Byzantine Empire, Wachilap, citing Paul VI.30: brother of Transamund I and uncle of Faroald II, not the duke’s wife.",
+        "1 WWW https://pbe.kcl.ac.uk/data/D83/F56.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_PBE_GRIMOALD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Prosopography of the Byzantine Empire, Grimoald 3; Paul IV.37–38 and PLRE III Gisulfus 2, p.537 and stemma 20 p.1553: parents Gisulf and Romilda, siblings Taso, Cacco, Raduald, Appa and Gaila.",
+        "1 WWW https://pbe.kcl.ac.uk/data/D32/F78.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_PBE_FAROALD2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Prosopography of the Byzantine Empire, Faroald II, citing Paul VI.30 and VI.44: son of Transamund I and father of Transamund II; exact maternal identity not stated.",
+        "1 WWW https://pbe.kcl.ac.uk/data/D26/F71.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SPOLETO_TRASAMONDO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani, Trasamondo II duca di Spoleto: Faroald II’s documented son is Trasamondo II; Agiprand was Liutprand’s nephew and replacement duke. The inherited Ansprand–Lupus descent is unverified and not established by succession.",
+        "1 WWW https://www.treccani.it/enciclopedia/trasamondo-ii-duca-di-spoleto/"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SPOLETO_LUPO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani, Dizionario Biografico degli Italiani, Lupo: family origins uncertain; ducal succession alone does not establish descent. Inherited Lupo–Theodic and adjacent succession links unverified; inherited birth chronology is impossible.",
+        "1 WWW https://www.treccani.it/enciclopedia/lupo_%28Dizionario-Biografico%29/"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_ADELINDE_HYPOTHESIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Decker-Hauff, MGH p.364: proposed Hildeprand parentage of Adelinde, a scholarly hypothesis rather than established fact.",
+        "1 WWW https://www.mgh-bibliothek.de/dokumente/a/a136880.pdf#page=134"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_ADELINDE_DISPUTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Klaus Schreiner, MGH p.28: alternative interpretation of Adelinde’s origins; the inherited parentage is disputed.",
+        "1 WWW https://www.mgh-bibliothek.de/dokumente/a/a149295.pdf#page=30"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_FREDRIK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish deaths UK327 scan34 p.59, 1885 original: Fredrik Matinpoika Antinaho, died 21 February 1885 aged 61.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/kuolleet_1830-1885_uk327/34.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_MARR_1850",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish marriages UK327 scan8 p.9, original marriage 29 December 1850: Fredrik Mattsson Katajamäki and Anna Brita Thomasdotter Raitamäki.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/vihityt_1848-1886_uk327/8.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_FREDRIK_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish UK326 scan64 p.117 original: Fredric born 23 January 1824, baptized 25 January; Katajamäki, Matts Henriksson and Susanna.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet-kuolleet_1793-1829_uk326/64.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_MULIKKA_TABLE589",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Asko Vuorinen, Antti Mulikka and His Descendants (2016), p.160 Table 589; compiled from Keisari family society published series; Anna Brita and parents/siblings (underlying original scans not all inspected).",
+        "1 WWW https://www.scribd.com/document/372506401/Antti-Mulikka-and-His-Descendants"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_ANNA_BRITA_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish births UK326 scan87 p.163 original: Anna Brigitta, born 11 June 1829, baptized 14 June, Raitamäki; parents Thomas Andersson and Maria Mattsdotter.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet-kuolleet_1793-1829_uk326/87.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_ALBANUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish births UK327 scan54 p.98 act32 original: Albanus born 19 December 1862 baptized 26 December to Fredrik Mattsson Antinaho and Anna Brita Thomasdotter.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/54.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_PURMOJARVI_TABLE322",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Purmojärven Isopelliset II, p.55 Table322: Matti Heikinpoika Katajamäki and Susanna Juhontytär Laukkonen, their son Taavetti and his family. Published compiled genealogy, underlying original records not all inspected.",
+        "1 WWW https://api.pageplace.de/preview/DT0400.9789528079866_A45575374/preview-9789528079866_A45575374.pdf#page=56"
+      ]
+    },
+    {
+      "id": "S_LAA_B158_SOINI_MARR_1798",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini parish marriages UK327 scan7 p.4 original: 21 October 1798, Lehtimäki, Matts Henriksson Katajamäki and Susanna Johansdotter Laukkonen. Birth date varies in compiled trees; retained approximate year.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/vihityt_1793-1847_uk327/7.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -209856,6 +210686,22 @@
       "id": "I350147785192",
       "kind": "INDI",
       "before": "f933cf3c4537a922b40218f2ad6164d883f4bf1fadebcff23aeb2aa024300f66",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2879",
+      "kind": "FAM",
+      "before": "65280cd909977af4922af04135735e43d382b7032a77e0ce0d6eda212a27260e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350157057288",
+      "kind": "INDI",
+      "before": "6a87a6202657c5224bfaa8ad8e6e0e001d65349cb947e8db25addd85918c5135",
       "drop": [],
       "add": [],
       "retire": true

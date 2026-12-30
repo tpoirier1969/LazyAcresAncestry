@@ -45911,7 +45911,12 @@
       "id": "I_LAA_B162_JEANNE_LE_BORGNE",
       "take": [
         "FAMC @F1202@",
-        "SOUR @S_LAA_B162_GFAN_LE_BORGNE@"
+        "SOUR @S_LAA_B162_GFAN_LE_BORGNE@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "FAMS @F_LAA_B164_DAMOURS_LEBORGNE@"
       ],
       "drop": []
     },
@@ -45978,7 +45983,11 @@
       "take": [
         "FAMS @F_LAA_B162_ERIK_LISA_GREKULA@",
         "SOUR @S_LAA_B162_PYHAJOKI_1788@",
-        "SOUR @S_LAA_B162_MERIJARVI_1802@"
+        "SOUR @S_LAA_B162_MERIJARVI_1802@",
+        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "FAMC @F1880@",
+        "BAPM"
       ],
       "drop": []
     },
@@ -46186,10 +46195,12 @@
       "id": "I350126027930",
       "take": [
         "SOUR @S_LAA_B163_JACQUES_BAPTISM@",
-        "SOUR @S_LAA_B163_JACQUES_MARRIAGE@"
+        "SOUR @S_LAA_B163_JACQUES_MARRIAGE@",
+        "BIRT"
       ],
       "drop": [
-        "FAMS @F1726@"
+        "FAMS @F1726@",
+        "BIRT"
       ]
     },
     {
@@ -46200,9 +46211,16 @@
         "_LAA_ALIAS @I352484822399@",
         "SOUR @S_LAA_B163_COMEAU_1671@",
         "SOUR @S_LAA_B163_COMEAU_1671_TRANSCRIPT@",
-        "SOUR @S_LAA_B163_LEFEBVRE_GFAN@"
+        "SOUR @S_LAA_B163_LEFEBVRE_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "DEAT",
+        "NOTE Exact imported death 10 Feb 1748 is uncorroborated; last documented childbirth about 1719. Named in daughter Anne’s 1740 marriage record, but recording a parent’s name alone does not establish she was alive. Jacques’s 1748 burial names his wife Marguerite Commo, discrepancy unresolved.",
+        "SOUR @S_LAA_B164_MICHEL_2406@"
       ],
-      "drop": []
+      "drop": [
+        "FAMS @F1721@",
+        "DEAT"
+      ]
     },
     {
       "id": "I350154896877",
@@ -46464,6 +46482,302 @@
         "FAMC @F_LAA_B163_ELIAS_BRITA_TIRILA@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B164_BERNARD_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_RENE_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BURI",
+        "SOUR @S_LAA_B164_DAMOURS_RENE@",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_ALEXANDRE_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_B164_DAMOURS_RENE@",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_JOSEPH_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BURI",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@",
+        "FAMS @F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN@",
+        "FAMS @F_LAA_B164_MADELEINE_COULON_VILLIERS@",
+        "NOTE Published genealogies differ on estimated birth, about 1700 or 1704. Exact birth not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_LOUIS_JEAN_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BAPM",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_THERESE_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@",
+        "FAMS @F_LAA_B164_JACQUES_DOUAIRE_BONDY@",
+        "FAMS @F_LAA_B164_YVES_FRANCOIS_ARGUIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_FRANCOIS_DAMOURS",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_CATHERINE_BOUCHER_MONTBRUN",
+      "take": [
+        "FAMS @F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MADELEINE_COULON_VILLIERS",
+      "take": [
+        "FAMS @F_LAA_B164_MADELEINE_COULON_VILLIERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_JACQUES_DOUAIRE_BONDY",
+      "take": [
+        "FAMS @F_LAA_B164_JACQUES_DOUAIRE_BONDY@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_YVES_FRANCOIS_ARGUIN",
+      "take": [
+        "FAMS @F_LAA_B164_YVES_FRANCOIS_ARGUIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352043530423",
+      "take": [
+        "SOUR @S_440194833@",
+        "_LAA_ALIAS @I350126027944@",
+        "BIRT",
+        "BURI",
+        "SOUR @S_LAA_B164_MICHEL_HIST@",
+        "SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "SOUR @S_LAA_B164_MICHEL_ASSOC@",
+        "SOUR @S_LAA_B164_MICHEL_2994@",
+        "NOTE Parentage unproven. Imported François Michel (born 1639) and Madeleine Germon parent link is an unverified tradition; the Acadian family association and Stephen White do not establish parents. The separate François dit LaRuine (born about 1651) cannot be the father, and the 1982 historical review proposes they may be brothers. Exact birthplace unsupported. Burial calls his wife Marguerite Commo, while the census and children’s records identify Catherine Comeau."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JEAN",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_CHARLES",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JOSEPH",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "FAMS @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JUDITH",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "FAMS @F_LAA_B164_MICHEL_PAUL_SAVOIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARGUERITE",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_1145@",
+        "FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARIE_ANNE",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_1146@",
+        "BAPM",
+        "FAMS @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MICHEL",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PIERRE",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_319@",
+        "BAPM",
+        "FAMS @F_LAA_B164_MICHEL_ANNE_GUILBAULT@",
+        "SOUR @S_LAA_B164_MICHEL_2889@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MADELEINE",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_429@",
+        "BAPM",
+        "FAMS @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PAUL",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_512@",
+        "BAPM"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_ANNE",
+      "take": [
+        "FAMC @F1569@",
+        "SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_2406@",
+        "BURI",
+        "SOUR @S_LAA_B164_MICHEL_2571@",
+        "FAMS @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_RENE_MARTIN",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_AMBROISE_BRAU",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_ANNE_GUILBAULT",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_ANNE_GUILBAULT@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B164_MICHEL_2889@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JOSEPH_GUILBAULT",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_OLIVIER_EGAN",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PAUL_SAVOIE",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_PAUL_SAVOIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARIE_BOUDROT",
+      "take": [
+        "FAMS @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287682838",
+      "take": [
+        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287682851",
+      "take": [
+        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -46581,7 +46895,20 @@
         "SOUR @S_LAA_B163_JACQUES_BAPTISM@",
         "SOUR @S_LAA_B163_JACQUES_MARRIAGE@",
         "MARR",
-        "SOUR @S_LAA_B163_MICHEL_GFAN@"
+        "SOUR @S_LAA_B163_MICHEL_GFAN@",
+        "SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "SOUR @S_LAA_B164_MICHEL_HIST@",
+        "CHIL @I_LAA_B164_MICHEL_JEAN@",
+        "CHIL @I_LAA_B164_MICHEL_CHARLES@",
+        "CHIL @I_LAA_B164_MICHEL_JOSEPH@",
+        "CHIL @I_LAA_B164_MICHEL_JUDITH@",
+        "CHIL @I_LAA_B164_MICHEL_MARGUERITE@",
+        "CHIL @I_LAA_B164_MICHEL_MARIE_ANNE@",
+        "CHIL @I_LAA_B164_MICHEL_MICHEL@",
+        "CHIL @I_LAA_B164_MICHEL_PIERRE@",
+        "CHIL @I_LAA_B164_MICHEL_MADELEINE@",
+        "CHIL @I_LAA_B164_MICHEL_PAUL@",
+        "CHIL @I_LAA_B164_MICHEL_ANNE@"
       ],
       "drop": []
     },
@@ -62778,6 +63105,92 @@
       "id": "F_LAA_B163_ELIAS_BRITA_TIRILA",
       "take": [],
       "drop": []
+    },
+    {
+      "id": "F_LAA_B164_DAMOURS_LEBORGNE",
+      "take": [
+        "SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "MARC"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MADELEINE_COULON_VILLIERS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_JACQUES_DOUAIRE_BONDY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_YVES_FRANCOIS_ARGUIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1480",
+      "take": [
+        "SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "NOTE Inherited traditional parent relationship only; no documented proof. Stephen White and Michel family association give no established parents for Jacques."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F296",
+      "take": [],
+      "drop": [
+        "CHIL @I350126027944@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_RENE_MARTIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_AMBROISE_BRAU",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_ANNE_GUILBAULT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_JOSEPH_GUILBAULT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_OLIVIER_EGAN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_PAUL_SAVOIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_MARIE_BOUDROT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1880",
+      "take": [
+        "CHIL @I_LAA_B162_LISA_TALUS_KRAPU@",
+        "SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -63191,7 +63604,9 @@
     "I352484823467",
     "I352484823493",
     "I352484822399",
-    "F46"
+    "F46",
+    "I350126027944",
+    "F1721"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -63257,7 +63672,8 @@
     "I352330950528",
     "I352484823467",
     "I352484823493",
-    "I352484822399"
+    "I352484822399",
+    "I350126027944"
   ],
   "retainAliasRecords": [
     {

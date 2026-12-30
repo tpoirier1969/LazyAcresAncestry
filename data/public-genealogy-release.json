@@ -117160,7 +117160,12 @@
         "1 BIRT\n2 DATE ABT 1682\n2 PLAC Acadia",
         "1 SOUR @S_LAA_B162_PORT_ROYAL_1693@",
         "1 FAMC @F1202@",
-        "1 SOUR @S_LAA_B162_GFAN_LE_BORGNE@"
+        "1 SOUR @S_LAA_B162_GFAN_LE_BORGNE@",
+        "1 DEAT\n2 DATE 23 OCT 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 24 OCT 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 FAMS @F_LAA_B164_DAMOURS_LEBORGNE@"
       ]
     },
     {
@@ -117270,7 +117275,11 @@
         "1 SOUR @S_LAA_B162_PYHAJOKI_1775@",
         "1 FAMS @F_LAA_B162_ERIK_LISA_GREKULA@",
         "1 SOUR @S_LAA_B162_PYHAJOKI_1788@",
-        "1 SOUR @S_LAA_B162_MERIJARVI_1802@"
+        "1 SOUR @S_LAA_B162_MERIJARVI_1802@",
+        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@",
+        "1 FAMC @F1880@",
+        "1 BAPM\n2 DATE 18 FEB 1748\n2 PLAC Alavieska, Finland"
       ]
     },
     {
@@ -117642,24 +117651,32 @@
       "kind": "INDI",
       "before": "1d698d6283e1e64ee54d09533144a1e37de5ec573ee5c282851a23a68e708a5e",
       "drop": [
-        "1 FAMS @F1726@"
+        "1 FAMS @F1726@",
+        "1 BIRT"
       ],
       "add": [
         "1 SOUR @S_LAA_B163_JACQUES_BAPTISM@",
-        "1 SOUR @S_LAA_B163_JACQUES_MARRIAGE@"
+        "1 SOUR @S_LAA_B163_JACQUES_MARRIAGE@",
+        "1 BIRT\n2 DATE 4 JUN 1704\n2 PLAC Port-Royal, Acadia"
       ]
     },
     {
       "id": "I350126027934",
       "kind": "INDI",
       "before": "f0aa83348e39f31572a809f2699bb47ce4f32b20ff6d40397d43ceff3cc36909",
-      "drop": [],
+      "drop": [
+        "1 FAMS @F1721@",
+        "1 DEAT"
+      ],
       "add": [
         "1 SOUR @S_LAA_B163_JACQUES_BAPTISM@",
         "1 SOUR @S_LAA_B163_JACQUES_MARRIAGE@",
         "1 SOUR @S_LAA_B163_COMEAU_1671@",
         "1 SOUR @S_LAA_B163_COMEAU_1671_TRANSCRIPT@",
         "1 SOUR @S_LAA_B163_LEFEBVRE_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 DEAT\n2 DATE AFT 1719",
+        "1 SOUR @S_LAA_B164_MICHEL_2406@",
         "1 NAME CATHERINE MARGUERITE /COMEAUX/\n2 GIVN CATHERINE MARGUERITE\n2 SURN COMEAUX"
       ]
     },
@@ -118102,6 +118119,475 @@
       ]
     },
     {
+      "id": "I_LAA_B164_BERNARD_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernard /D’Amours/ de Plaine",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 DEC 1667\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 14 DEC 1749\n2 PLAC Saint-Thomas, Montmagny, Québec",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 BAPM\n2 DATE 15 DEC 1667\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 15 DEC 1749\n2 PLAC Saint-Thomas, Montmagny, Québec",
+        "1 FAMS @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_RENE_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /D’Amours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1699\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BURI\n2 DATE 1 DEC 1702\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_DAMOURS_RENE@",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_ALEXANDRE_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexandre François /D’Amours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 OCT 1702\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BAPM\n2 DATE 28 OCT 1702\n2 PLAC Port-Royal, Acadia",
+        "1 BURI\n2 DATE 17 NOV 1733\n2 PLAC Saint-Thomas, Montmagny, Québec",
+        "1 SOUR @S_LAA_B164_DAMOURS_RENE@",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_JOSEPH_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /D’Amours/ de Plaine",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1700\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 27 FEB 1768\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BURI\n2 DATE 28 FEB 1768\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@",
+        "1 FAMS @F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN@",
+        "1 FAMS @F_LAA_B164_MADELEINE_COULON_VILLIERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_LOUIS_JEAN_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Jean /D’Amours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 MAR 1706\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BAPM\n2 DATE 20 MAR 1706\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_THERESE_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Thérèse /D’Amours/ des Plaines",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JUN 1709\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 2 JAN 1745\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BAPM\n2 DATE 16 JUN 1709\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 4 JAN 1745\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@",
+        "1 FAMS @F_LAA_B164_JACQUES_DOUAIRE_BONDY@",
+        "1 FAMS @F_LAA_B164_YVES_FRANCOIS_ARGUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_FRANCOIS_DAMOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /D’Amours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 AUG 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 5 APR 1716\n2 PLAC Beauport, Québec",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 BAPM\n2 DATE 11 AUG 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 6 APR 1716\n2 PLAC Beauport, Québec",
+        "1 FAMC @F_LAA_B164_DAMOURS_LEBORGNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_CATHERINE_BOUCHER_MONTBRUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Boucher/ de Montbrun",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 FAMS @F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MADELEINE_COULON_VILLIERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Coulon/ de Villiers",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 FAMS @F_LAA_B164_MADELEINE_COULON_VILLIERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_JACQUES_DOUAIRE_BONDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Douaire/ de Bondy",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 FAMS @F_LAA_B164_JACQUES_DOUAIRE_BONDY@",
+        "1 BURI\n2 DATE 7 AUG 1732\n2 PLAC Québec, Nouvelle-France"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_YVES_FRANCOIS_ARGUIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yves François /Arguin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@",
+        "1 FAMS @F_LAA_B164_YVES_FRANCOIS_ARGUIN@"
+      ]
+    },
+    {
+      "id": "I352043530423",
+      "kind": "INDI",
+      "before": "183772b870e016d46909b4ce9a00fa73d34adf5e691b1568df23292faf604f1b",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1658\n2 PLAC France",
+        "1 BURI\n2 DATE 19 FEB 1748\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_HIST@",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 SOUR @S_LAA_B164_MICHEL_ASSOC@",
+        "1 SOUR @S_LAA_B164_MICHEL_2994@",
+        "1 NAME Jacques /Michel/\n2 GIVN Jacques\n2 SURN Michel"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1694\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1697\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 FAMS @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JUDITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1699\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 FAMS @F_LAA_B164_MICHEL_PAUL_SAVOIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1702\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_1145@",
+        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARIE_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 SEP 1706\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_1146@",
+        "1 BAPM\n2 DATE 13 SEP 1706\n2 PLAC Port-Royal, Acadia",
+        "1 FAMS @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1708\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 1709\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 FEB 1710\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_319@",
+        "1 BAPM\n2 DATE 26 FEB 1710\n2 PLAC Port-Royal, Acadia",
+        "1 FAMS @F_LAA_B164_MICHEL_ANNE_GUILBAULT@",
+        "1 SOUR @S_LAA_B164_MICHEL_2889@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 AUG 1712\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_429@",
+        "1 BAPM\n2 DATE 5 AUG 1712\n2 PLAC Port-Royal, Acadia",
+        "1 FAMS @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PAUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Michel/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JUL 1714\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 11 JAN 1735",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_512@",
+        "1 BAPM\n2 DATE 29 JUL 1714\n2 PLAC Port-Royal, Acadia"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Michel/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1719\n2 PLAC Port-Royal, Acadia",
+        "1 DEAT\n2 DATE 29 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMC @F1569@",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_2406@",
+        "1 BURI\n2 DATE 29 APR 1742\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_2571@",
+        "1 FAMS @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_RENE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Martin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_MICHEL_1145@",
+        "1 FAMS @F_LAA_B164_MICHEL_RENE_MARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_AMBROISE_BRAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambroise /Brau/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_MICHEL_1146@",
+        "1 FAMS @F_LAA_B164_MICHEL_AMBROISE_BRAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_ANNE_GUILBAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Guilbault/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 FAMS @F_LAA_B164_MICHEL_ANNE_GUILBAULT@",
+        "1 DEAT\n2 DATE 15 DEC 1746\n2 PLAC Port-Royal, Acadia",
+        "1 BURI\n2 DATE 17 DEC 1746\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_2889@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_JOSEPH_GUILBAULT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Guilbault/ dit L’Officier",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 FAMS @F_LAA_B164_MICHEL_JOSEPH_GUILBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_OLIVIER_EGAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Egan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_MICHEL_2406@",
+        "1 FAMS @F_LAA_B164_MICHEL_OLIVIER_EGAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_PAUL_SAVOIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Savoie/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@",
+        "1 FAMS @F_LAA_B164_MICHEL_PAUL_SAVOIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B164_MICHEL_MARIE_BOUDROT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Boudrot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 FAMS @F_LAA_B164_MICHEL_MARIE_BOUDROT@"
+      ]
+    },
+    {
+      "id": "I352287682838",
+      "kind": "INDI",
+      "before": "8f1dc5c96f1c80d8109f287d297d99adebb5bb6ea4e7f457ae1167dea03f9910",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ]
+    },
+    {
+      "id": "I352287682851",
+      "kind": "INDI",
+      "before": "23fdd9f3a7e2195b332b088979e37cf986b1433b77bec535809cae29d262793a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@",
+        "1 SOUR @S_LAA_B164_KRAPU_PROBATE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -118274,7 +118760,20 @@
         "1 SOUR @S_LAA_B163_JACQUES_BAPTISM@",
         "1 SOUR @S_LAA_B163_JACQUES_MARRIAGE@",
         "1 MARR\n2 DATE ABT 1689\n2 PLAC Acadia",
-        "1 SOUR @S_LAA_B163_MICHEL_GFAN@"
+        "1 SOUR @S_LAA_B163_MICHEL_GFAN@",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@",
+        "1 SOUR @S_LAA_B164_MICHEL_HIST@",
+        "1 CHIL @I_LAA_B164_MICHEL_JEAN@",
+        "1 CHIL @I_LAA_B164_MICHEL_CHARLES@",
+        "1 CHIL @I_LAA_B164_MICHEL_JOSEPH@",
+        "1 CHIL @I_LAA_B164_MICHEL_JUDITH@",
+        "1 CHIL @I_LAA_B164_MICHEL_MARGUERITE@",
+        "1 CHIL @I_LAA_B164_MICHEL_MARIE_ANNE@",
+        "1 CHIL @I_LAA_B164_MICHEL_MICHEL@",
+        "1 CHIL @I_LAA_B164_MICHEL_PIERRE@",
+        "1 CHIL @I_LAA_B164_MICHEL_MADELEINE@",
+        "1 CHIL @I_LAA_B164_MICHEL_PAUL@",
+        "1 CHIL @I_LAA_B164_MICHEL_ANNE@"
       ]
     },
     {
@@ -162299,6 +162798,184 @@
         "1 CHIL @I_LAA_B163_BRITA_ELIAS_TIRILA@",
         "1 MARR\n2 DATE 5 MAR 1733\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B163_TIRILA_1742@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_DAMOURS_LEBORGNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_BERNARD_DAMOURS@",
+        "1 WIFE @I_LAA_B162_JEANNE_LE_BORGNE@",
+        "1 CHIL @I_LAA_B164_RENE_DAMOURS@",
+        "1 CHIL @I_LAA_B164_ALEXANDRE_DAMOURS@",
+        "1 CHIL @I_LAA_B164_JOSEPH_DAMOURS@",
+        "1 CHIL @I_LAA_B164_LOUIS_JEAN_DAMOURS@",
+        "1 CHIL @I_LAA_B164_THERESE_DAMOURS@",
+        "1 CHIL @I_LAA_B164_FRANCOIS_DAMOURS@",
+        "1 MARR\n2 DATE ABT 1698\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_DAMOURS_HISTORY@",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_CATHERINE_BOUCHER_MONTBRUN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_JOSEPH_DAMOURS@",
+        "1 WIFE @I_LAA_B164_CATHERINE_BOUCHER_MONTBRUN@",
+        "1 MARR\n2 DATE 27 JUL 1735\n2 PLAC Saint-Joseph-de-la-Pointe-de-Lévy, Québec",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MADELEINE_COULON_VILLIERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_JOSEPH_DAMOURS@",
+        "1 WIFE @I_LAA_B164_MADELEINE_COULON_VILLIERS@",
+        "1 MARR\n2 DATE 29 JUL 1754\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_JACQUES_DOUAIRE_BONDY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_JACQUES_DOUAIRE_BONDY@",
+        "1 WIFE @I_LAA_B164_THERESE_DAMOURS@",
+        "1 MARR\n2 DATE 14 NOV 1728\n2 PLAC Sainte-Foy, Québec",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_YVES_FRANCOIS_ARGUIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_YVES_FRANCOIS_ARGUIN@",
+        "1 WIFE @I_LAA_B164_THERESE_DAMOURS@",
+        "1 MARR\n2 DATE 9 JUL 1736\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B164_DAMOURS_GENEALOGY@"
+      ]
+    },
+    {
+      "id": "F1480",
+      "kind": "FAM",
+      "before": "0e46537bad5ac8aa3e0b3343ca4261bf6fb6f310b30de2e1cfb800c87c7a3012",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@"
+      ]
+    },
+    {
+      "id": "F296",
+      "kind": "FAM",
+      "before": "ab1521774b98f6dc690d41d839aa5e1366ba68bd103e3273377eac7043c24787",
+      "drop": [
+        "1 CHIL @I350126027944@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_RENE_MARTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_RENE_MARTIN@",
+        "1 WIFE @I_LAA_B164_MICHEL_MARGUERITE@",
+        "1 MARR\n2 DATE 29 OCT 1726\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_1145@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_AMBROISE_BRAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_AMBROISE_BRAU@",
+        "1 WIFE @I_LAA_B164_MICHEL_MARIE_ANNE@",
+        "1 MARR\n2 DATE 29 OCT 1726\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_1146@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_ANNE_GUILBAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_PIERRE@",
+        "1 WIFE @I_LAA_B164_MICHEL_ANNE_GUILBAULT@",
+        "1 MARR\n2 DATE 26 NOV 1731\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_JOSEPH_GUILBAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_JOSEPH_GUILBAULT@",
+        "1 WIFE @I_LAA_B164_MICHEL_MADELEINE@",
+        "1 MARR\n2 DATE JAN 1733\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_OLIVIER_EGAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_OLIVIER_EGAN@",
+        "1 WIFE @I_LAA_B164_MICHEL_ANNE@",
+        "1 MARR\n2 DATE 14 FEB 1740\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_2406@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_PAUL_SAVOIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_PAUL_SAVOIE@",
+        "1 WIFE @I_LAA_B164_MICHEL_JUDITH@",
+        "1 MARR\n2 DATE 23 NOV 1722\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B164_MICHEL_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B164_MICHEL_MARIE_BOUDROT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B164_MICHEL_JOSEPH@",
+        "1 WIFE @I_LAA_B164_MICHEL_MARIE_BOUDROT@",
+        "1 SOUR @S_LAA_B164_MICHEL_DGFA@"
+      ]
+    },
+    {
+      "id": "F1880",
+      "kind": "FAM",
+      "before": "16ed47d7eee20c819ef1979fc8e0e12734b03a52f09321302844156121b77f8b",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B162_LISA_TALUS_KRAPU@",
+        "1 SOUR @S_LAA_B164_LISA_KRAPU_BAPTISM@"
       ]
     },
     {
@@ -210853,6 +211530,26 @@
       ]
     },
     {
+      "id": "S_LAA_B164_DAMOURS_HISTORY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Les Cahiers de la Société historique acadienne 26(2), 1995, p. 103, The Seigneurs of Acadia: six children of Bernard and Marie Jeanne.",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2602_total2.pdf#page=36"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_DAMOURS_GENEALOGY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mathieu D’Amours, sieur de Chaufour et ses descendants, vol. 1 pp. 181–182, register and notarial-contract citations; originals not independently inspected.",
+        "1 WWW https://www.familles-damours.org/wp-content/uploads/Chapitre-37.pdf#page=8"
+      ]
+    },
+    {
       "id": "S_LAA_B162_MARGUERITE_LATOUR_BURIAL",
       "kind": "SOUR",
       "before": null,
@@ -210890,6 +211587,26 @@
       "add": [
         "1 TITL Merijärvi communion book 1802 p48 Suomela, exact original-register transcription: Erik & Lisa family including Anna and youngest Lisa, Lisa elder death12 May1803.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1802"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_LISA_KRAPU_BAPTISM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska birth and baptism register 1723–1781 MKO1–8 p116 image58 act5: Elisabeth born 15 Feb 1748, baptized 18 Feb, parents Johan Olofsson and wife Wallborg Mattsdotter Krapu.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/alavieska/syntyneet_1723-1781_mko1-8/58.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_KRAPU_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alavieska Kalajoki probate index Salo152:187 inventory 16 Dec 1763 Valpuri Matintr Krapula, wife of crown tenant Juho Ollinp, names children Matti, Juho, Pekka, Simon, Liisa.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_alavieska_ao.pdf#page=21"
       ]
     },
     {
@@ -210963,6 +211680,26 @@
       ]
     },
     {
+      "id": "S_LAA_B164_MICHEL_DGFA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes, 1999, vol. 2 pp. 1183–84; source-citing genealogy, original volume not independently inspected.",
+        "1 WWW https://www.wikitree.com/wiki/Michel-7#Sources"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_2406",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anne Michel marriage Olivier Egan 14 Feb 1740, Port-Royal.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2406"
+      ]
+    },
+    {
       "id": "S_LAA_B163_COMEAU_1678",
       "kind": "SOUR",
       "before": null,
@@ -210990,6 +211727,126 @@
       "add": [
         "1 TITL Pyhäjoki 1763 communion book pp56–57 exact original-register transcriptions, Jonas and Anna children and other collateral household; birth dates from register, not original images independently inspected.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_DAMOURS_RENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mount Royal Godbout genealogy F2627, René burial and Alexandre baptism from Port Royal St Jean Baptiste register 1702–1755, original not independently inspected.",
+        "1 WWW https://mount-royal.ca/heritage/familygroup.php?familyID=F2627&tree=godbout"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_HIST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Historical Review 2(2), 1982, p. 94: Jacques of Port-Royal probably brother of François dit LaRuine, not his son.",
+        "1 WWW https://archives.novascotia.ca/pdf/library/NovaScotiaHistoricalReview-2-2-1982.pdf#page=94"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_ASSOC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Association des familles Michel: Jacques and François families; Jacques parentage not established.",
+        "1 WWW https://www.afmta.org/genealogie/"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_2994",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Port-Royal original burial RG1 vol26a p355: Jacques Michel 19 Feb 1748 age 83, wife named Marguerite Commo, sons Charles, Jacques, Pierre and son-in-law René Martin present.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2994"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Compiled genealogy Jacques Michel/Catherine Comeau, source-citing family records.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=44683"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_1145",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage René Martin and Marguerite Michel, 29 Oct 1726, RG1 vol26 p250.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1145"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_1146",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage Ambroise Brau and Marie Anne Michel, 29 Oct 1726, RG1 vol26 p251.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1146"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_319",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre Michel birth 25 Feb and baptism 26 Feb 1710, RG1 vol26 p92.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=319"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_2889",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anne Guillebeau burial 17 Dec 1746, died 15 Dec age 30, wife of Pierre Michel, RG1 vol26a p322.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2889"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_429",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Madeleine Michel birth and baptism 5 Aug 1712, RG1 vol26 p114.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=429"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_512",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul Michel born 28 Jul and baptized 29 Jul 1714, RG1 vol26 p128.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=512"
+      ]
+    },
+    {
+      "id": "S_LAA_B164_MICHEL_2571",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anne Michel death/burial 29 Apr 1742, RG1 vol26a p223.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2571"
       ]
     },
     {
@@ -214940,6 +215797,22 @@
       "retire": true
     },
     {
+      "id": "I350126027944",
+      "kind": "INDI",
+      "before": "4ca4f3a5c1a2d2a934a17de48c6254cf0556d2a8c55e4516ceea5e5373deb852",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1721",
+      "kind": "FAM",
+      "before": "4112c42595087bc736677cb6439eb92af7486eed9786117346fe29065c464112",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -215484,6 +216357,10 @@
     [
       "I352484822399",
       "I350126027934"
+    ],
+    [
+      "I350126027944",
+      "I352043530423"
     ]
   ],
   "aliasHistoricalYears": [

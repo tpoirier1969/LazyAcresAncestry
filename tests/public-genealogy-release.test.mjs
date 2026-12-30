@@ -96,6 +96,11 @@ for(const f of after.individuals.get(olderMichel).fams) {
     assert.equal(corrected.husb,old.husb); assert.equal(corrected.wife,old.wife);
     assert.deepEqual(corrected.children,old.children);
     assert.equal(corrected.marriage.date,'ABT 1695'); // Scholarly reconstruction, erroneous 1732 marriage removed.
+  } else if(f==='F296') {
+    const old=before.families.get(f), corrected=after.families.get(f);
+    assert.equal(corrected.husb,old.husb); assert.equal(corrected.wife,old.wife);
+    assert.deepEqual(corrected.children,old.children.filter(id=>id!=='I350126027944'));
+    assert.deepEqual(corrected.marriage,old.marriage);
   } else assert.deepEqual(after.families.get(f),before.families.get(f));
 }
 for (const child of ['I352503887603','I352503887604']) {
@@ -114,7 +119,12 @@ for (const family of ['F292','F2255']) {
 const michelFamily=after.families.get('F1569'), oldMichelFamily=before.families.get('F1569');
 assert.equal(michelFamily.husb,oldMichelFamily.husb);
 assert.equal(michelFamily.wife,oldMichelFamily.wife);
-assert.deepEqual(michelFamily.children,[...oldMichelFamily.children,michel]);
+assert.deepEqual(michelFamily.children,[...oldMichelFamily.children,michel,...['JEAN','CHARLES','JOSEPH','JUDITH','MARGUERITE','MARIE_ANNE','MICHEL','PIERRE','MADELEINE','PAUL','ANNE'].map(s=>'I_LAA_B164_MICHEL_'+s)]);
+assert(!after.families.has('F1721'));
+assert(!after.individuals.has('I350126027944'));
+assert(patch.aliases.some(([a,b])=>a==='I350126027944'&&b==='I352043530423'));
+assert(after.families.get('F1480').children.includes('I352043530423'));
+assert(after.families.get('F1880').children.includes('I_LAA_B162_LISA_TALUS_KRAPU'));
 assert.equal(michelFamily.marriage.date,'ABT 1689');
 assert(michelFamily.citations.some(c=>c.sourceId==='S_LAA_B163_JACQUES_BAPTISM'));
 assert(michelFamily.citations.some(c=>c.sourceId==='S_LAA_B163_JACQUES_MARRIAGE'));

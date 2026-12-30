@@ -285,11 +285,16 @@
       "id": "I48573932791",
       "drop": [
         "DEAT",
-        "BURI"
+        "BURI",
+        "BIRT"
       ],
       "take": [
         "DEAT",
-        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@"
+        "SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@",
+        "BIRT",
+        "SOUR @S_LAA_B150_GIROUARD_1671@",
+        "SOUR @S_LAA_B150_GIROUARD_WHITE@",
+        "NOTE Exact birth location Loudun and inherited F838 parentage remain unverified; census age50 in 1671 supports circa1621. Exact marriage location unknown."
       ]
     },
     {
@@ -5148,7 +5153,8 @@
         "SOUR @S_LAA_JEANNE_AUCOIN_1630_BAPTISM@",
         "BURI",
         "SOUR @S_LAA_JEANNE_AUCOIN_1718_BURIAL@",
-        "DEAT"
+        "DEAT",
+        "SOUR @S_LAA_B150_GIROUARD_1671@"
       ]
     },
     {
@@ -20303,7 +20309,17 @@
       "drop": []
     },
     {
-      "id": "I_LAA_H1445_CHICHE_3"
+      "id": "I_LAA_H1445_CHICHE_3",
+      "take": [
+        "SOUR @S_LAA_B150_NOS_511740@",
+        "BIRT",
+        "DEAT",
+        "FAMS @F_LAA_B150_APOLLINE_BUJOLD@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_H1445_CHICHE_4"
@@ -41630,6 +41646,189 @@
         "FAMS @F_LAA_B149_SUZANNE_POULET@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B150_21559",
+      "take": [
+        "FAMS @F_LAA_B150_APOLLINE_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_522612",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_806703@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_512612",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_512630@",
+        "FAMS @F_LAA_B150_512661@",
+        "FAMS @F_LAA_B150_502622@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_512607",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_648697@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_806725",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_807338@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_644031",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_807293@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_468004",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_468003@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_645105",
+      "take": [
+        "FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "FAMS @F_LAA_B150_649012@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_806703",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B150_806703@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_512630",
+      "take": [
+        "FAMS @F_LAA_B150_512630@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_512661",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B150_512661@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_502622",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B150_502622@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_648697",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B150_648697@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_807338",
+      "take": [
+        "FAMS @F_LAA_B150_807338@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_807293",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B150_807293@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_468003",
+      "take": [
+        "FAMS @F_LAA_B150_468003@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B150_649012",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B150_649012@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352041799946",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "BIRT",
+        "DEAT",
+        "NOTE Approximate birth is inherited, exact February birth and birthplace unverified; known adult in 1644. Death location unknown, documented alive at contract addendum."
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352041800331",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "DEAT",
+        "NOTE Previously listed circa1705 Acadian death unverified; last documented alive March1644, exact death/place unknown."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I40538615272",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "BIRT",
+        "NOTE Family’s documented 1644 migration from France makes alternate Cape Breton birthplace unsupported. Exact birth location unverified."
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_JEAN_CORMIER",
+      "take": [
+        "FAMC @F923@",
+        "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "NOTE Documented son age20 months on 26 Mar1644. No death or marriage proved."
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -41818,7 +42017,13 @@
       "drop": [
         "CHIL @I48574027863@",
         "CHIL @I48574027864@",
-        "CHIL @I48574027859@"
+        "CHIL @I48574027859@",
+        "MARR"
+      ],
+      "take": [
+        "SOUR @S_LAA_B150_GIROUARD_1671@",
+        "SOUR @S_LAA_B150_GIROUARD_WHITE@",
+        "MARR"
       ]
     },
     {
@@ -56515,6 +56720,88 @@
     {
       "id": "F_LAA_B149_SUZANNE_POULET",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_APOLLINE_BUJOLD",
+      "take": [
+        "SOUR @S_LAA_B150_NOS_21559@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_806703",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_512630",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_512661",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_502622",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_648697",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_807338",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_807293",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_468003",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B150_649012",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F923",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "CHIL @I_LAA_B150_JEAN_CORMIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F882",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F821",
+      "take": [
+        "SOUR @S_LAA_B150_CORMIER_NOTARY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F838",
+      "take": [
+        "SOUR @S_LAA_B150_GIROUARD_WHITE@"
+      ],
       "drop": []
     }
   ],

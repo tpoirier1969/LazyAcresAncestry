@@ -534,12 +534,16 @@
       "kind": "INDI",
       "before": "c15f4468499da5ed2dade23ea2e2e57e4697eb22f0f94d1d79afc6c7ce15d607",
       "drop": [
+        "1 BIRT",
         "1 DEAT",
         "1 BURI"
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 1694\n2 SOUR @S_LAA_PORT_ROYAL_GIROUARD_WIDOW_CENSUS_1693@",
         "1 SOUR @S_LAA_PORT_ROYAL_CENSUS_GIROUARD_1671@",
+        "1 BIRT\n2 DATE ABT 1621\n2 PLAC France",
+        "1 SOUR @S_LAA_B150_GIROUARD_1671@",
+        "1 SOUR @S_LAA_B150_GIROUARD_WHITE@",
         "1 NAME Francois /Girouard/\n2 GIVN Francois\n2 SURN Girouard"
       ]
     },
@@ -7025,7 +7029,8 @@
         "1 SOUR @S_LAA_JEANNE_AUCOIN_1630_BAPTISM@",
         "1 BURI\n2 DATE 18 APR 1718\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_JEANNE_AUCOIN_1718_BURIAL@",
         "1 SOUR @S_LAA_JEANNE_AUCOIN_1718_BURIAL@",
-        "1 DEAT\n2 DATE BEF 19 APR 1718\n2 SOUR @S_LAA_JEANNE_AUCOIN_1718_BURIAL@"
+        "1 DEAT\n2 DATE BEF 19 APR 1718\n2 SOUR @S_LAA_JEANNE_AUCOIN_1718_BURIAL@",
+        "1 SOUR @S_LAA_B150_GIROUARD_1671@"
       ]
     },
     {
@@ -43800,10 +43805,12 @@
       "add": [
         "1 NAME Apolline /Poirier/",
         "1 SEX F",
-        "1 BIRT\n2 DATE 15 MAR 1778",
-        "1 DEAT\n2 DATE 11 SEP 1813",
         "1 SOUR @S_LAA_H1445_CHICHE@",
-        "1 FAMC @F_LAA_H1445_CHICHE@"
+        "1 FAMC @F_LAA_H1445_CHICHE@",
+        "1 SOUR @S_LAA_B150_NOS_511740@",
+        "1 BIRT\n2 DATE 15 MAR 1778\n2 PLAC Carleton, Québec, Canada",
+        "1 DEAT\n2 DATE 11 SEP 1813\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B150_APOLLINE_BUJOLD@"
       ]
     },
     {
@@ -110425,6 +110432,315 @@
       ]
     },
     {
+      "id": "I_LAA_B150_21559",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François-Placide /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 AUG 1773\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 1830",
+        "1 SOUR @S_LAA_B150_NOS_21559@",
+        "1 FAMS @F_LAA_B150_APOLLINE_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_522612",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite-Angèle /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 NOV 1799\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 1 APR 1830\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_522612@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_806703@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_512612",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sébastien /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 JUL 1801\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 10 JUN 1857\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_512612@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_512630@",
+        "1 FAMS @F_LAA_B150_512661@",
+        "1 FAMS @F_LAA_B150_502622@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_512607",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Angélique /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 FEB 1803\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 24 MAY 1880\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_512607@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_648697@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_806725",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAY 1805\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 16 OCT 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_806725@",
+        "1 BAPM\n2 DATE 31 MAY 1805\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 18 OCT 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_807338@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_644031",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivette /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1807\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 30 JUL 1887\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_644031@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_807293@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_468004",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 SEP 1809\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 18 APR 1834\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_468004@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_468003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_645105",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François-Placide /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JAN 1811\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 5 JAN 1889\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_645105@",
+        "1 FAMC @F_LAA_B150_APOLLINE_BUJOLD@",
+        "1 FAMS @F_LAA_B150_649012@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_806703",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Félix /Bernard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1795",
+        "1 DEAT\n2 DATE 29 APR 1875\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_806703@",
+        "1 BURI\n2 DATE 1 MAY 1875\n2 PLAC Caplan, Québec, Canada",
+        "1 FAMS @F_LAA_B150_806703@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_512630",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 MAY 1803",
+        "1 DEAT\n2 DATE 8 OCT 1828",
+        "1 SOUR @S_LAA_B150_NOS_512630@",
+        "1 FAMS @F_LAA_B150_512630@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_512661",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Babin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUN 1801",
+        "1 DEAT\n2 DATE BEF 12 MAR 1839",
+        "1 SOUR @S_LAA_B150_NOS_512661@",
+        "1 BURI\n2 DATE 11 MAR 1839\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B150_512661@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_502622",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mélanie-Louise /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 NOV 1812",
+        "1 DEAT\n2 DATE 30 AUG 1879",
+        "1 SOUR @S_LAA_B150_NOS_502622@",
+        "1 BAPM\n2 DATE 2 NOV 1812",
+        "1 FAMS @F_LAA_B150_502622@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_648697",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Côme /Lepage/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 SEP 1796",
+        "1 SOUR @S_LAA_B150_NOS_648697@",
+        "1 BAPM\n2 DATE 20 NOV 1796",
+        "1 FAMS @F_LAA_B150_648697@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_807338",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Rose /Bernard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JUN 1810",
+        "1 DEAT\n2 DATE 22 MAR 1897\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_807338@",
+        "1 FAMS @F_LAA_B150_807338@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_807293",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dominique /Lepage/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 DEC 1802",
+        "1 DEAT\n2 DATE 19 FEB 1889",
+        "1 SOUR @S_LAA_B150_NOS_807293@",
+        "1 BURI\n2 DATE 21 FEB 1889",
+        "1 FAMS @F_LAA_B150_807293@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_468003",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grégoire /Arsenault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 FEB 1806",
+        "1 DEAT\n2 DATE 18 FEB 1890",
+        "1 SOUR @S_LAA_B150_NOS_468003@",
+        "1 FAMS @F_LAA_B150_468003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_649012",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 AUG 1816",
+        "1 DEAT\n2 DATE 29 NOV 1904",
+        "1 SOUR @S_LAA_B150_NOS_649012@",
+        "1 BURI\n2 DATE 2 DEC 1904",
+        "1 FAMS @F_LAA_B150_649012@"
+      ]
+    },
+    {
+      "id": "I352041799946",
+      "kind": "INDI",
+      "before": "f9b6f33ae2da8a5ec9efc2eb1498cb9a8657094c638da51e1748875f1d8fdb44",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "1 BIRT\n2 DATE ABT 1610",
+        "1 DEAT\n2 DATE AFT 26 MAR 1644"
+      ]
+    },
+    {
+      "id": "I352041800331",
+      "kind": "INDI",
+      "before": "0f2b1578e9d6861d3530a6e5c925a120aaf70d239c332c6d46cd5236cd6a0e35",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "1 DEAT\n2 DATE AFT 26 MAR 1644"
+      ]
+    },
+    {
+      "id": "I40538615272",
+      "kind": "INDI",
+      "before": "921b9c974fcbeb5a570ef09e151352d9bae38fe7c1ee58e39a8ed90682b617a8",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "1 BIRT\n2 DATE ABT 1636\n2 PLAC France"
+      ]
+    },
+    {
+      "id": "I_LAA_B150_JEAN_CORMIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Cormier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT JUL 1642",
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "1 FAMC @F923@",
+        "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -110720,9 +111036,14 @@
       "drop": [
         "1 CHIL @I48574027863@",
         "1 CHIL @I48574027864@",
-        "1 CHIL @I48574027859@"
+        "1 CHIL @I48574027859@",
+        "1 MARR"
       ],
-      "add": []
+      "add": [
+        "1 SOUR @S_LAA_B150_GIROUARD_1671@",
+        "1 SOUR @S_LAA_B150_GIROUARD_WHITE@",
+        "1 MARR\n2 DATE ABT 1647"
+      ]
     },
     {
       "id": "F2890",
@@ -151804,6 +152125,172 @@
       ]
     },
     {
+      "id": "F_LAA_B150_APOLLINE_BUJOLD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_21559@",
+        "1 WIFE @I_LAA_H1445_CHICHE_3@",
+        "1 CHIL @I_LAA_B150_522612@",
+        "1 CHIL @I_LAA_B150_512612@",
+        "1 CHIL @I_LAA_B150_512607@",
+        "1 CHIL @I_LAA_B150_806725@",
+        "1 CHIL @I_LAA_B150_644031@",
+        "1 CHIL @I_LAA_B150_468004@",
+        "1 CHIL @I_LAA_B150_645105@",
+        "1 MARR\n2 DATE 7 JAN 1799\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_511740@",
+        "1 SOUR @S_LAA_B150_NOS_21559@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_806703",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_806703@",
+        "1 WIFE @I_LAA_B150_522612@",
+        "1 MARR\n2 DATE 27 JUN 1825\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_806703@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_512630",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_512612@",
+        "1 WIFE @I_LAA_B150_512630@",
+        "1 MARR\n2 DATE 8 JAN 1827\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_512630@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_512661",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_512612@",
+        "1 WIFE @I_LAA_B150_512661@",
+        "1 MARR\n2 DATE 7 JAN 1833\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_512661@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_502622",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_512612@",
+        "1 WIFE @I_LAA_B150_502622@",
+        "1 MARR\n2 DATE 11 MAY 1840\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_502622@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_648697",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_648697@",
+        "1 WIFE @I_LAA_B150_512607@",
+        "1 MARR\n2 DATE 11 JAN 1824\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_648697@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_807338",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_806725@",
+        "1 WIFE @I_LAA_B150_807338@",
+        "1 MARR\n2 DATE 5 MAY 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_807338@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_807293",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_807293@",
+        "1 WIFE @I_LAA_B150_644031@",
+        "1 MARR\n2 DATE 7 SEP 1829\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_807293@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_468003",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_468003@",
+        "1 WIFE @I_LAA_B150_468004@",
+        "1 MARR\n2 DATE 14 FEB 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_468003@"
+      ]
+    },
+    {
+      "id": "F_LAA_B150_649012",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B150_645105@",
+        "1 WIFE @I_LAA_B150_649012@",
+        "1 MARR\n2 DATE 14 MAY 1839\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B150_NOS_649012@"
+      ]
+    },
+    {
+      "id": "F923",
+      "kind": "FAM",
+      "before": "6f1ad5953180d26291d39ff6ef9441a35f8478a96d5f6ef327fcea8304480401",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@",
+        "1 SOUR @S_LAA_B150_DEBIEN_CORMIER@",
+        "1 CHIL @I_LAA_B150_JEAN_CORMIER@"
+      ]
+    },
+    {
+      "id": "F882",
+      "kind": "FAM",
+      "before": "fb4d67dbecbda179fdc1428fce84565c1b48afdfba72590e00263e98ff14b39f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@"
+      ]
+    },
+    {
+      "id": "F821",
+      "kind": "FAM",
+      "before": "e7c15f8c8f063690c908dc52718473887c2fc0a500d91a031170c32aa30649a2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B150_CORMIER_NOTARY@"
+      ]
+    },
+    {
+      "id": "F838",
+      "kind": "FAM",
+      "before": "2429a01a4761d43378fb96ae89909f5eab447dfc1ae50802153e1be561f361ab",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B150_GIROUARD_WHITE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -152362,6 +152849,26 @@
       "add": [
         "1 TITL Port-Royal census, 1671, C-2572 image 10, stamped page 9",
         "1 WWW https://heritage.canadiana.ca/view/oocihm.lac_reel_c2572/10"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_GIROUARD_1671",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1671 Acadian census C-2572, page9 image8, François Girouard farmer age50, wife Jeanne Aucoin40, children Jacob23, Marie20, Marie-Magdeleine17, Germain14, Anne12.",
+        "1 WWW https://www.wikitree.com/photo.php/8/86/Recensement_de_l_Acadie_de_1671-7.png"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_GIROUARD_WHITE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stephen A. White, University of Moncton Centre d’études acadiennes, Girouard family record: circa1621 birth from 1671 census, marriage circa1647, five children, Jeanne widow 1693. Exact place of birth and wedding unestablished.",
+        "1 WWW https://www.umoncton.ca/umcm-ceaac/files/umcm-ceaac/wf/wf/pdf/37fam-girouard.pdf#page=1"
       ]
     },
     {
@@ -168772,6 +169279,16 @@
       "add": [
         "1 TITL David Poirier and Madeleine Bujold, 1 Jul1799 Bonaventure marriage register m81038, named parents/children in cited family; NosOrigines 482699 cites specific parish/civil registers; original not inspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=482699"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_511740",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Apolline Poirier marriage 7 Jan1799 Bonaventure M1 film81038, death 11 Sep1813; NosOrigines 511740 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=511740"
       ]
     },
     {
@@ -197120,6 +197637,196 @@
       "add": [
         "1 TITL Fichier Origine 242947 Suzanne born/baptized24 Jan1640 Hiers Saint-Hilaire, died29 Aug1675, marriage Antoine Paulet/Poulet 12 Apr1655.",
         "1 WWW https://www.fichierorigine.com/fr/repertoire/miville-4"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_21559",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure M1 film81038 marriage; spouse Apolline; later marriage outside blood household not included; NosOrigines 21559 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=21559"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_522612",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL film81038 and marriage 27 Jun1825; NosOrigines 522612 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=522612"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_512612",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Birth register p16/death 1857 p9; fisherman three marriages; NosOrigines 512612 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=512612"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_512607",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Birth p21, death p7, marriage 11 Jan1824 p2; NosOrigines 512607 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=512607"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_806725",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL B10 film81038 and marriage 5 May1831; NosOrigines 806725 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=806725"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_644031",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Bonaventure marriage 7 Sep1829 and Caplan death; NosOrigines 644031 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=644031"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_468004",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Birth p46 death p6 wedding p3; NosOrigines 468004 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=468004"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_645105",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Birth p52 death p2 wedding p8; NosOrigines 645105 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=645105"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_806703",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Caplan #75301 and marriage; NosOrigines 806703 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=806703"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_512630",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage p2; distinct from Paul’s spouse; NosOrigines 512630 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=512630"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_512661",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage p2, burial p5; exact death unknown; NosOrigines 512661 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=512661"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_502622",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage p7 birth and death records; NosOrigines 502622 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502622"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_648697",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage p2; NosOrigines 648697 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=648697"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_807338",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Caplan S5 and marriage, distinct from Sébastien’s first spouse; NosOrigines 807338 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=807338"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_807293",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL B7 film81038 and film58677 burial; NosOrigines 807293 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=807293"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_468003",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Birth p31, death p7, marriage p3; NosOrigines 468003 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=468003"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_NOS_649012",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marriage p8 and S37 #75301; NosOrigines 649012 cites named parish records; original not inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=649012"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_CORMIER_NOTARY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Guy Perron, published archival transcription and images, AD17 Pierre Teuleron 3E1293 fol165v–166r, contract 8 Jan1644 names Robert Cormier and Marie Péraud; addendum 26 Mar1644 names son Jean age20 months, joining both parents in Acadia.",
+        "1 WWW https://lebloguedeguyperron.wordpress.com/2023/01/29/347-les-engages-leves-par-andre-tuffet-et-associes-pour-lacadie-en-1644/"
+      ]
+    },
+    {
+      "id": "S_LAA_B150_DEBIEN_CORMIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gabriel Debien, Revue d’histoire de l’Amérique française 6(3) 1952, p2 of PDF: Cormier family contract, prior to 1644 migration, possible subsequent return to France, exact death unknown.",
+        "1 WWW https://www.erudit.org/fr/revues/haf/1952-v6-n3-haf2000/301535ar.pdf#page=2"
       ]
     },
     {

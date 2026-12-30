@@ -26,6 +26,11 @@ for(const id of ['I350142664673','I350142664674','I352460268071','I352460268087'
 assert(patch.aliases.some(([from,to])=>from==='I40539172038'&&to==='I40539172040'));
 assert.equal(after.families.get('F_LAA_B149_BAILLON_MARLE').children[0],'I_LAA_B149_CATHERINE_BAILLON');
 assert(after.families.get('F_LAA_B149_FABIEN_GAUTHIER').children.includes('I_LAA_H1645_ZOE_W'));
+assert(after.families.get('F923').children.includes('I_LAA_B150_JEAN_CORMIER'));
+assert.equal(after.individuals.get('I_LAA_B150_JEAN_CORMIER').birth.date,'ABT JUL 1642');
+assert.equal(after.families.get('F_LAA_B150_APOLLINE_BUJOLD').children.length,7);
+assert.equal(after.families.get('F1329').marriage.date,'ABT 1647');
+
 assert.deepEqual(after.families.get('F_LAA_H1645_ZOE').children,['I_LAA_H2245_1610428', 'I_LAA_H2245_1610563', 'I_LAA_H2245_1611240', 'I_LAA_H2245_1612247', 'I_LAA_H2245_1612873', 'I_LAA_H2245_2346007', 'I_LAA_H2245_2365245']);
 
 

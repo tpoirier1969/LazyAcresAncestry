@@ -1199,7 +1199,8 @@
         "1 FAMC @F890@"
       ],
       "add": [
-        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_MARIE@"
+        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_MARIE@",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@"
       ]
     },
     {
@@ -1347,10 +1348,18 @@
       "id": "I350057071739",
       "kind": "INDI",
       "before": "e6448cc28d856a06188f04f1e10efdc7e888569f283bf503726f65a2bc425296",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
         "1 SOUR @S_LAA_RAYMOND_MOTIN_LA_TOUR_1653@",
-        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
+        "1 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@",
+        "1 DEAT\n2 DATE BEF 2 MAR 1663",
+        "1 BIRT\n2 DATE ABT 1615\n2 PLAC Charolais, Burgundy, France",
+        "1 SOUR @S_LAA_B160_MOTIN_1637@",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@",
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@"
       ]
     },
     {
@@ -95993,7 +96002,10 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B121_KEISARI@",
-        "1 SOUR @S_LAA_B121_SOINI_MARR@"
+        "1 SOUR @S_LAA_B121_SOINI_MARR@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 BAPM\n2 DATE 21 JAN 1850\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@"
       ]
     },
     {
@@ -116063,6 +116075,407 @@
       ]
     },
     {
+      "id": "I350058506018",
+      "kind": "INDI",
+      "before": "cc8ee2f70ca35a1fc5fbb435ddc331eb13a49e88bcd22edf25399eac4922026e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1636",
+        "1 BIRT\n2 DATE ABT 1590\n2 PLAC Charolais, Burgundy, France",
+        "1 SOUR @S_LAA_B160_MOTIN_1637@",
+        "1 SOUR @S_LAA_B160_GFAN_MOTIN@"
+      ]
+    },
+    {
+      "id": "I350058506019",
+      "kind": "INDI",
+      "before": "580cbf8be7b72acd62f497c7bad6fc1632f703b7cb43c9dfa03b64d5457b5d01",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE ABT 1637",
+        "1 BIRT\n2 DATE ABT 1590\n2 PLAC Charolais, Burgundy, France",
+        "1 SOUR @S_LAA_B160_MOTIN_1637@",
+        "1 SOUR @S_LAA_B160_GFAN_MOTIN@"
+      ]
+    },
+    {
+      "id": "I350039315676",
+      "kind": "INDI",
+      "before": "5df6efc698e358e2fc589da5d0005bfdd00482fd51f29ca81789d7e6823707af",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B160_MOTIN_1663@"
+      ]
+    },
+    {
+      "id": "I350058506020",
+      "kind": "INDI",
+      "before": "fcb775aa581a308ff5c85b53fa2a2af0736f5309ba5542f7e0e3edab73a3fc9c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@"
+      ]
+    },
+    {
+      "id": "I350058506024",
+      "kind": "INDI",
+      "before": "7d990bfd7ae9d724c8b98fa12fc6d5b49c2c2877fa0c3b6cbed02850050cee15",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ANNE_MOTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Motin/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 2 MAR 1663",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@",
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@",
+        "1 SOUR @S_LAA_B160_DCB_LECREUX@",
+        "1 SOUR @S_LAA_B160_MOTIN_1637@",
+        "1 FAMC @F986@",
+        "1 FAMS @F_LAA_B160_LE_CREUX_MOTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_NICOLAS_LE_CREUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Le Creux du Breuil/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 1652 AND 1663",
+        "1 SOUR @S_LAA_B160_DCB_LECREUX@",
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@",
+        "1 FAMS @F_LAA_B160_LE_CREUX_MOTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel Mattsson /Uusitalo/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B160_SOINI_ERIC_BIRTH@",
+        "1 FAMS @F_LAA_B160_GABRIEL_LISA@",
+        "1 BIRT\n2 DATE 1791",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 DEAT\n2 DATE 1848\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_GABRIEL_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_LISA_ERIKSDOTTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Ericsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B160_SOINI_ERIC_BIRTH@",
+        "1 FAMS @F_LAA_B160_GABRIEL_LISA@",
+        "1 BIRT\n2 DATE 1792",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@"
+      ]
+    },
+    {
+      "id": "I352507699641",
+      "kind": "INDI",
+      "before": "a1b0602a1a4599c3298bf279f40c818ae4c6dbfbd8de4af5a0376c03af26e7f1",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@",
+        "1 BAPM\n2 DATE 22 NOV 1818\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_ERIC_BIRTH@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_HENRIC_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henric Gabrielsson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1815\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@",
+        "1 FAMS @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_MARIA_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Gabrielsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1816\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@",
+        "1 FAMS @F_LAA_B160_ERIC_HENRICSSON_MARIA@",
+        "1 FAMS @F_LAA_B160_MARIA_UNNAMED_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ANNA_LENA_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Helena Gabrielsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1817\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_LISA_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Gabrielsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1820\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_JOHANNES_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johannes Gabrielsson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1821\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_GUSTAF_ADOLPH_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustaf Adolph Gabrielsson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1827\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ANDERS_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Gabrielsson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1830\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_LOVISA_GABRIEL_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lovisa Gabrielsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1832\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F_LAA_B160_GABRIEL_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_CARL_GUSTAF_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Gustaf Ericsson /Uusitalo Mäkelä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1844\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F1764@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ERIC_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eric Ericsson /Uusitalo Mäkelä/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F1764@",
+        "1 BIRT\n2 DATE 8 DEC 1847\n2 PLAC Soini, Finland",
+        "1 BAPM\n2 DATE 12 DEC 1847\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_ERIC_1847@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_MARIA_LOVISA_ERIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Lovisa Ericsdotter /Uusitalo Mäkelä/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 FAMC @F1764@",
+        "1 BIRT\n2 DATE 27 FEB 1852\n2 PLAC Soini, Finland",
+        "1 BAPM\n2 DATE 29 FEB 1852\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I352507699652",
+      "kind": "INDI",
+      "before": "3e92c5ddde2e3b80159614a3456f628ae7bc5a0539ebe19ab34c9422ea580b03",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_LISA_HENRIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Ericsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1809",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMS @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_JOHAN_HENRIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henriksson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1836\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_JOHANNA_HENRIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johanna Henriksdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1838\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_MARIA_HENRIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Henriksdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1843\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_CARL_HENRIC_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Henriksson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1846\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_HENRIC_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ERIC_HENRICSSON_UUSITALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eric Henricsson /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1811",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMS @F_LAA_B160_ERIC_HENRICSSON_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_LOVISA_ERIC_HENRICSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lovisa Ericsdotter /Uusitalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1844\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_ERIC_HENRICSSON_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B160_ERIC_MARIA_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eric /Uusitalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1840\n2 PLAC Soini, Finland",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@",
+        "1 FAMC @F_LAA_B160_MARIA_UNNAMED_FATHER@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -116652,7 +117065,8 @@
         "1 MARR"
       ],
       "add": [
-        "1 MARR\n2 DATE 1653\n2 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@"
+        "1 MARR\n2 DATE 1653\n2 SOUR @S_LAA_DCB_MOTIN_LA_TOUR_1653@",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@"
       ]
     },
     {
@@ -159652,6 +160066,116 @@
       ]
     },
     {
+      "id": "F986",
+      "kind": "FAM",
+      "before": "97da91453c440a9811a396799c9f69d0e362923fc72a3a7a3da4abe5d2cb72ad",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 19 NOV 1607\n2 PLAC Charolais, Burgundy, France",
+        "1 SOUR @S_LAA_B160_MOTIN_1637@",
+        "1 SOUR @S_LAA_B160_MOTIN_1663@",
+        "1 SOUR @S_LAA_B160_GFAN_MOTIN@",
+        "1 CHIL @I_LAA_B160_ANNE_MOTIN@"
+      ]
+    },
+    {
+      "id": "F1202",
+      "kind": "FAM",
+      "before": "43e549eed3bfea2a83246b1e0f2772b2b24fdc8fabd52278751e742b22846201",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B160_MOTIN_1663@"
+      ]
+    },
+    {
+      "id": "F_LAA_B160_LE_CREUX_MOTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B160_NICOLAS_LE_CREUX@",
+        "1 WIFE @I_LAA_B160_ANNE_MOTIN@",
+        "1 MARR\n2 DATE BEF 1 APR 1636",
+        "1 SOUR @S_LAA_B160_ST_JEAN_1636@"
+      ]
+    },
+    {
+      "id": "F_LAA_B160_GABRIEL_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B160_GABRIEL_UUSITALO@",
+        "1 WIFE @I_LAA_B160_LISA_ERIKSDOTTER@",
+        "1 CHIL @I352507699641@",
+        "1 SOUR @S_LAA_B160_SOINI_ERIC_BIRTH@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1818_25@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 CHIL @I_LAA_B160_HENRIC_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_MARIA_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_ANNA_LENA_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_LISA_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_JOHANNES_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_GUSTAF_ADOLPH_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_ANDERS_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_LOVISA_GABRIEL_UUSITALO@"
+      ]
+    },
+    {
+      "id": "F1764",
+      "kind": "FAM",
+      "before": "fe6e0d31be2adee9481b6a9d924a798170c155c99738e4cbaec2d8b898f7493a",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B160_CARL_GUSTAF_ERIC_UUSITALO@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54@",
+        "1 CHIL @I_LAA_B160_ERIC_ERIC_UUSITALO@",
+        "1 CHIL @I_LAA_B160_MARIA_LOVISA_ERIC_UUSITALO@",
+        "1 SOUR @S_LAA_B160_SOINI_HEIKKI_BIRTH@",
+        "1 SOUR @S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B160_HENRIC_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B160_HENRIC_GABRIEL_UUSITALO@",
+        "1 WIFE @I_LAA_B160_LISA_HENRIC_UUSITALO@",
+        "1 CHIL @I_LAA_B160_JOHAN_HENRIC_UUSITALO@",
+        "1 CHIL @I_LAA_B160_JOHANNA_HENRIC_UUSITALO@",
+        "1 CHIL @I_LAA_B160_MARIA_HENRIC_UUSITALO@",
+        "1 CHIL @I_LAA_B160_CARL_HENRIC_UUSITALO@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B160_ERIC_HENRICSSON_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B160_ERIC_HENRICSSON_UUSITALO@",
+        "1 WIFE @I_LAA_B160_MARIA_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_LOVISA_ERIC_HENRICSSON@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B160_MARIA_UNNAMED_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B160_MARIA_GABRIEL_UUSITALO@",
+        "1 CHIL @I_LAA_B160_ERIC_MARIA_SON@",
+        "1 SOUR @S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -160631,6 +161155,16 @@
       ]
     },
     {
+      "id": "S_LAA_B160_MOTIN_1663",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL René Perron, Cahiers de la Société historique acadienne 26 (3–4), 1995 pp181–186, transcription of Côte-d’Or F2992 estate partition 2 March 1663: Jeanne already deceased, minor children in Canada, younger sister Anne, widow of Nicolas Le Creux; 1662 preceding orders indicate probable earlier death.",
+        "1 WWW https://societehistoriqueacadienne.wordpress.com/wp-content/uploads/2018/04/2603_total2.pdf"
+      ]
+    },
+    {
       "id": "S_LAA_CAMPBELL_LA_TOUR_FIRST_FAMILY",
       "kind": "SOUR",
       "before": null,
@@ -160728,6 +161262,26 @@
       "add": [
         "1 TITL Dictionary of Canadian Biography: Charles de Saint-Étienne de La Tour (1593–1666), identifies parents Claude and Marie de Salazar.",
         "1 WWW https://www.biographi.ca/en/bio/254?revision_id=30689"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_MOTIN_1637",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archives départementales de Côte-d’Or, E 1423, Titres de familles: 1637 partition of Marie de Salins’ estate among Louis Mottin and their children, official inventory entry; exact original deed not inspected.",
+        "1 WWW https://francearchives.gouv.fr/facomponent/821ef790ab594b8ef1fd5ab13a36fb08ea493f30"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_ST_JEAN_1636",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Archives départementales Charente-Maritime, Amirauté de La Rochelle B5654 fol320–322, former pièce105, certificate 6 May 1636: Saint-Jean departure 1 April 1636, passenger siblings Anne wife of Nicolas Le Creux, Claude, Jehan, and Jeanne Motin. Facsimile and transcription by Guy Perron.",
+        "1 WWW https://lebloguedeguyperron.wordpress.com/2022/08/20/329-lexpedition-du-navire-le-saint-jean-pour-lacadie-en-1636/"
       ]
     },
     {
@@ -197633,6 +198187,26 @@
       ]
     },
     {
+      "id": "S_LAA_B160_SOINI_UUSITALO_1848_54",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini communion book UK326 scan136 p134 original Kukko/Uusitalo household confirms Eric, Clara and their children; Gabriel, Lisa and siblings by recorded year. Exact dates omitted if unclear.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1848-1854_uk326/136.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_HEIKKI_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan84 p152 original: Heikki born 19 January 1850 baptized 21 January, Uusitalo, Eric Gabrielsson and Clara Gustafsdotter.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1830-1851_uk327/84.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B158_SOINI_JOHANNA",
       "kind": "SOUR",
       "before": null,
@@ -207670,6 +208244,86 @@
       "add": [
         "1 TITL Vuorinen, Antti Mulikka and His Descendants, pp44–45 Table6: Paavo and Susanna Keisari, Maria born 1738, one of fifteen children; Table5 cites estate inventory. Earlier Mulikka connection uncertain.",
         "1 WWW https://abcdocz.com/doc/4988001/antti-mulikka-and-his-descendants"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_GFAN_MOTIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 089850, citing Couillard-Després 1930 p263: 19 November 1607 marriage; original marriage contract not independently inspected. 1630 inherited duplicate unsupported.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=089850"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_DCB_LECREUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Le Creux Du Breuil, Nicolas: wife Anne, daughter of Louis Motin and sister of Jeanne; returned to France before 1650, alive after 1652.",
+        "1 WWW https://www.biographi.ca/fr/bio/le_creux_du_breuil_nicolas_1F.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_ERIC_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK326 scan50 p88 original: Eric born/baptized 22 November 1818, parents farmer Gabriel Mattsson Uusitalo and Lisa Ericsdotter.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet-kuolleet_1793-1829_uk326/50.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_UUSITALO_1818_25",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini communion book UK325 scan11 p10 Etzeri/Kukko Uusitalo original household: Gabriel Mattsson b1791, Lisa Ericsdotter b1792, children including Eric born 22 Nov 1818.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1818-1825_uk325/11.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_GABRIEL_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini deaths UK327 scan12 original: retired farmer Gabriel Matsson Uusitalo died in 1848, age 56, stroke; exact date and burial not sufficiently legible.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/kuolleet_1830-1885_uk327/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_MARIA_LOVISA_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan6 p2 original: Maria Lovisa born 27 February 1852 baptized 29 February, Uusitalo p134, Eric Gabrielsson and Clara Gustafsdotter.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1852-1885_uk327/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_ERIC_1847",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini births UK327 scan75 p135 original: Eric born 8 December 1847, baptized 12 December; Uusitalo, Eric Gabrielsson and Clara Gustafsdotter. Day reading is best interpretation.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/syntyneet_1830-1851_uk327/75.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B160_SOINI_UUSITALO_1848_54_NEXT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Soini communion book UK326 scan137 p135 original: elder brother Henric Gabrielsson and wife Lisa Ericsdotter, children; Maria Gabrielsdotter and Eric Henricsson household with children.",
+        "1 WWW https://www.digiarkisto.org/sshy/kirjat/Kirkonkirjat/soini/rippikirja_1848-1854_uk326/137.htm"
       ]
     },
     {

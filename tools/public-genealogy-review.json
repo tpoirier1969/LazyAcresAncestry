@@ -1978,11 +1978,18 @@
         "DEAT",
         "NAME Antanas /Liepinys/",
         "SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
-        "SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@"
+        "SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
-      "id": "I_LAA_ALBINAS_LIEPINYS_1893"
+      "id": "I_LAA_ALBINAS_LIEPINYS_1893",
+      "take": [
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "NOTE December 2026: prior uncertainty about Detroit Joseph’s link now independently corroborated by his 1939 death certificate and 1925 daughter’s death certificate naming the same parental names and compatible birthplace. Original Lithuanian transcribed registers not inspected."
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_VERONIKA_PIECINYTE_1902",
@@ -2040,7 +2047,8 @@
         "NAME Antanina /Piečinytė/",
         "NAME Antanina /Pečiūniūtė/",
         "SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
-        "SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@"
+        "SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -2051,7 +2059,10 @@
       "take": [
         "BURI",
         "SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@",
-        "SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@"
+        "SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@",
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "NOTE Original 1939 death certificate gives birth 25 February 1889 as reported by wife; earlier self-reported WWI draft supports 1887, retained. Father’s reported birthplace Pagernovo on daughter’s 1925 death certificate is compatible with Pagerniavė and Lankeliškiai parish."
       ]
     },
     {
@@ -31533,8 +31544,15 @@
       "id": "I_LAA_B108_TR_NICOLAS_1_S",
       "take": [
         "SOUR @S_LAA_B108_TRUDEL@",
-        "FAMS @F_LAA_B108_TR_NICOLAS_1@"
-      ]
+        "FAMS @F_LAA_B108_TR_NICOLAS_1@",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@",
+        "SOUR @S_LAA_B152_PABOUL@",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B152_BARBE_LETARTE@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_B108_TR_ANTOINE",
@@ -39783,7 +39801,9 @@
         "SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
         "SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@",
         "BURI",
-        "SOUR @S_LAA_B151_MTO_29B@"
+        "SOUR @S_LAA_B151_MTO_29B@",
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ],
       "drop": [
         "BURI"
@@ -42030,6 +42050,496 @@
         "FAMS @F_LAA_B151_JEAN_BAPTISTE_FERLATTE@"
       ],
       "drop": []
+    },
+    {
+      "id": "I352460269267",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B152_THOMAS_GOULET@",
+        "SOUR @S_LAA_B152_GOULET_FO@",
+        "FAMS @F_LAA_B152_GOULET_CHALUMEL@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352251012531",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B152_GOULET_FO@",
+        "SOUR @S_LAA_B152_MONTAGNE_120@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANTOINETTE_FEILLARD",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_B152_BRASSARD@",
+        "SOUR @S_LAA_B152_PABOUL@",
+        "FAMS @F2850@",
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_LOUISE_GOULET_1619",
+      "take": [
+        "BAPM",
+        "FAMC @F2850@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_YVONNE_GOULET",
+      "take": [
+        "BAPM",
+        "FAMC @F2850@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_DAVID_FEILLARD",
+      "take": [
+        "SOUR @S_LAA_B152_MONTAGNE_120@",
+        "SOUR @S_LAA_B152_BRASSARD@",
+        "FAMS @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_MATHURINE_NAVARRE",
+      "take": [
+        "SOUR @S_LAA_B152_MONTAGNE@",
+        "SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "NOTE The same David Feillard household’s cited registers use Catherine and Mathurine. Widow appears in 1615 records; death unknown.",
+        "FAMS @F_LAA_B152_FEILLARD_NAVARRE@",
+        "FAMC @F_LAA_B152_AUBIN_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_FEILLARD",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_FEILLARD",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_FRANCOISE_FEILLARD",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_THIENETTE_FEILLARD",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@",
+        "NOTE Cited register interpretations differ between 20 January and 20 February 1610."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JACQUELINE_FEILLARD",
+      "take": [
+        "FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_AUBIN_NAVARRE",
+      "take": [
+        "FAMS @F_LAA_B152_AUBIN_NAVARRE@",
+        "SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "FAMC @F_LAA_B152_GALERAN_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MICHELLE_PELLETIER",
+      "take": [
+        "FAMS @F_LAA_B152_AUBIN_NAVARRE@",
+        "SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "FAMC @F_LAA_B152_PELLETIER_MOULIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_GALERAN_NAVARRE",
+      "take": [
+        "FAMS @F_LAA_B152_GALERAN_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CECILE_NAVARRE",
+      "take": [
+        "FAMC @F_LAA_B152_GALERAN_NAVARRE@",
+        "FAMS @F_LAA_B152_CECILE_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIN_ALLARD",
+      "take": [
+        "FAMS @F_LAA_B152_CECILE_NAVARRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_PIERRE_PELLETIER",
+      "take": [
+        "FAMS @F_LAA_B152_PELLETIER_MOULIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JEANNE_MOULIN",
+      "take": [
+        "FAMS @F_LAA_B152_PELLETIER_MOULIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIE_PELLETIER",
+      "take": [
+        "FAMC @F_LAA_B152_PELLETIER_MOULIN@",
+        "FAMS @F_LAA_B152_MARIE_PELLETIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MATHRYE_PELLETIER",
+      "take": [
+        "FAMC @F_LAA_B152_PELLETIER_MOULIN@",
+        "FAMS @F_LAA_B152_MATHRYE_PELLETIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CHRISTOPHE_PELLISSON",
+      "take": [
+        "FAMS @F_LAA_B152_MARIE_PELLETIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_ANTOINE_LE_TOURNEUX",
+      "take": [
+        "FAMS @F_LAA_B152_MATHRYE_PELLETIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIE_CHALUMEL",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B152_GOULET_CHALUMEL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_LOUISE_GOULET_1628",
+      "take": [
+        "FAMC @F_LAA_B152_GOULET_CHALUMEL@",
+        "FAMS @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIE_GOULET_1632",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_GOULET_CHALUMEL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_GOULET_1638",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_GOULET_CHALUMEL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_RENE_LETARTRE",
+      "take": [
+        "FAMS @F_LAA_B152_GOULET_LETARTRE@",
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B152_RENE_LETARTRE_FO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JEAN_MULIER",
+      "take": [
+        "FAMS @F_LAA_B152_MULIER_CHAUVIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_CHAUVIN",
+      "take": [
+        "FAMS @F_LAA_B152_MULIER_CHAUVIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352251012532",
+      "take": [
+        "FAMC @F_LAA_B152_MULIER_CHAUVIN@",
+        "NAME Marguerite /Mulier/",
+        "SOUR @S_LAA_B152_MULIER_FO@",
+        "SOUR @S_LAA_B152_PABOUL@",
+        "DEAT",
+        "NOTE 20 July 1692 was son Joseph’s marriage, not established death date; GFAN gives mother name Marguerite Chauvin, Fichier Origine Catherine."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_GENEVIEVE_GOULET",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F961@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_NICOLAS_GOULET",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F961@",
+        "FAMS @F_LAA_B152_NICOLAS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_GOULET_1649",
+      "take": [
+        "BAPM",
+        "FAMC @F961@",
+        "NOTE GFAN distinguishes this baptized 1649 child from circa 1659 Jacques reported in censuses; earlier child death unresolved as census evidence conflicts."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_LOUIS_GOULET",
+      "take": [
+        "BAPM",
+        "FAMC @F961@",
+        "FAMS @F_LAA_B152_LOUIS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_GOULET_1659",
+      "take": [
+        "FAMC @F961@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_THOMAS_GOULET_1661",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F961@",
+        "FAMS @F_LAA_B152_THOMAS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_FRANCOIS_GOULET",
+      "take": [
+        "BAPM",
+        "FAMC @F961@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_ANTOINE_GOULET",
+      "take": [
+        "BAPM",
+        "FAMC @F961@",
+        "FAMS @F_LAA_B152_ANTOINE_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JOSEPH_GOULET",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F961@",
+        "FAMS @F_LAA_B152_JOSEPH_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_GOULET_1675",
+      "take": [
+        "BAPM",
+        "FAMC @F961@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352484825102",
+      "take": [
+        "FAMC @F961@",
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B152_GOULET_CHILDREN@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352251011684",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B152_GOULET_CHILDREN@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352494082996",
+      "take": [
+        "BURI",
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352563669424",
+      "take": [
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_SAINTE_CLOUTIER",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F1819@",
+        "FAMS @F_LAA_B152_NICOLAS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_LEROUX",
+      "take": [
+        "BURI",
+        "FAMS @F2974@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIE_GODIN",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B152_LOUIS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_LOUISE_PANCATLIN",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B152_THOMAS_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MADELEINE_GUYON",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B152_ANTOINE_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_ANNE_JULIEN",
+      "take": [
+        "FAMS @F_LAA_B152_JOSEPH_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_ANNE_LETARTRE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_MARIE_LETARTRE",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_CHARLES_LETARTRE",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_LETARTRE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B152_ELISABETH_LETARTRE",
+      "take": [
+        "BIRT",
+        "FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -42839,8 +43349,11 @@
     {
       "id": "F2007",
       "take": [
-        "CHIL @I_LAA_ALBINAS_LIEPINYS_1893@"
-      ]
+        "CHIL @I_LAA_ALBINAS_LIEPINYS_1893@",
+        "SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "NOTE Joseph’s original 1939 death certificate independently names Anthony and Antonina; 1925 Jennie certificate names Pagernovo as the father’s birthplace. These corroborate the existing Kazimieras and Albinas parish-register-cited household, although precise maternal maiden spelling remains unresolved."
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_ALBINAS_VERONIKA_1925"
@@ -57072,6 +57585,151 @@
       "take": [
         "SOUR @S_LAA_B151_LAPORTE_HUGUES@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F2850",
+      "take": [
+        "WIFE @I_LAA_B152_ANTOINETTE_FEILLARD@",
+        "SOUR @S_LAA_B152_GOULET_FO@",
+        "MARR",
+        "SOUR @S_LAA_B152_PABOUL@",
+        "CHIL @I_LAA_B152_LOUISE_GOULET_1619@",
+        "CHIL @I_LAA_B152_YVONNE_GOULET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_FEILLARD_NAVARRE",
+      "take": [
+        "NOTE Exact marriage date/place varies: 29 January Le Mage, 30 January Le Mage, and 14 November Tourouvre in cited transcriptions. Preserve the conflict.",
+        "CHIL @I_LAA_B152_JACQUES_FEILLARD@",
+        "SOUR @S_LAA_B152_BRASSARD@",
+        "CHIL @I_LAA_B152_MARGUERITE_FEILLARD@",
+        "CHIL @I_LAA_B152_FRANCOISE_FEILLARD@",
+        "CHIL @I_LAA_B152_THIENETTE_FEILLARD@",
+        "CHIL @I_LAA_B152_JACQUELINE_FEILLARD@",
+        "SOUR @S_LAA_B152_LAMBERT_BEAUSSY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_AUBIN_NAVARRE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_GALERAN_NAVARRE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_CECILE_NAVARRE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_PELLETIER_MOULIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_MARIE_PELLETIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_MATHRYE_PELLETIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_GOULET_CHALUMEL",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_GOULET_LETARTRE",
+      "take": [
+        "CHIL @I_LAA_B152_ANNE_LETARTRE@",
+        "SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "CHIL @I_LAA_B152_MARIE_LETARTRE@",
+        "CHIL @I_LAA_B152_CHARLES_LETARTRE@",
+        "CHIL @I_LAA_B152_JACQUES_LETARTRE@",
+        "CHIL @I_LAA_B152_ELISABETH_LETARTRE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_MULIER_CHAUVIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F961",
+      "take": [
+        "CHIL @I_LAA_B152_GENEVIEVE_GOULET@",
+        "SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "CHIL @I_LAA_B152_NICOLAS_GOULET@",
+        "CHIL @I_LAA_B152_JACQUES_GOULET_1649@",
+        "CHIL @I_LAA_B152_LOUIS_GOULET@",
+        "CHIL @I_LAA_B152_JACQUES_GOULET_1659@",
+        "CHIL @I_LAA_B152_THOMAS_GOULET_1661@",
+        "CHIL @I_LAA_B152_FRANCOIS_GOULET@",
+        "CHIL @I_LAA_B152_ANTOINE_GOULET@",
+        "CHIL @I_LAA_B152_JOSEPH_GOULET@",
+        "CHIL @I_LAA_B152_MARGUERITE_GOULET_1675@",
+        "CHIL @I352484825102@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1018",
+      "take": [
+        "SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1819",
+      "take": [
+        "CHIL @I_LAA_B152_SAINTE_CLOUTIER@",
+        "SOUR @S_LAA_B152_SAINTE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_NICOLAS_GOULET",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2974",
+      "take": [
+        "WIFE @I_LAA_B152_CATHERINE_LEROUX@",
+        "SOUR @S_LAA_B152_CATHERINE_LEROUX@",
+        "MARR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_LOUIS_GOULET",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_THOMAS_GOULET",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_ANTOINE_GOULET",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B152_JOSEPH_GOULET",
+      "take": [],
       "drop": []
     }
   ],

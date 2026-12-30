@@ -3321,6 +3321,7 @@
         "1 NAME Antanas /Liepinys/\n2 GIVN Antanas\n2 SURN Liepinys\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
         "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
         "1 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
         "1 SOUR @S_LAA_CT_WATERBURY_1920_NAMESAKE@",
         "1 SOUR @S_LAA_CT_WATERBURY_1910_NAMESAKE@",
         "1 SOUR @S_LAA_NARA_1909_WATERBURY_NAMESAKE@"
@@ -3353,7 +3354,9 @@
         "1 FAMC @F2007@",
         "1 FAMS @F_LAA_ALBINAS_VERONIKA_1925@",
         "1 BIRT\n2 DATE 1893\n2 PLAC Pagerniavė, Lankeliškiai Parish, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
-        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@"
+        "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -3460,7 +3463,8 @@
         "1 NAME Antanina /Piečinytė/\n2 GIVN Antanina\n2 SURN Piečinytė\n2 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
         "1 NAME Antanina /Pečiūniūtė/\n2 GIVN Antanina\n2 SURN Pečiūniūtė\n2 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
         "1 SOUR @S_LAA_LANKELISKIAI_ALBINAS_VERONIKA_1925@",
-        "1 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@"
+        "1 SOUR @S_LAA_ANTANINA_1928_PARENT_STATUS@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -3471,9 +3475,11 @@
         "1 BURI"
       ],
       "add": [
-        "1 BURI\n2 DATE ABT 29 APR 1939\n2 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@\n2 PLAC Detroit, Wayne, Michigan, USA",
+        "1 BURI\n2 DATE 29 APR 1939\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne County, Michigan, USA\n2 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@\n2 PLAC Detroit, Wayne, Michigan, USA",
         "1 SOUR @S_LAA_VILNIS_1939_LIEPINAITIS_FUNERAL@",
-        "1 SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@"
+        "1 SOUR @S_LAA_B147_DIRVA_LIEPONAITIS@",
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -90892,7 +90898,13 @@
         "1 NAME Barbe /Letarte/",
         "1 SEX F",
         "1 SOUR @S_LAA_B108_TRUDEL@",
-        "1 FAMS @F_LAA_B108_TR_NICOLAS_1@"
+        "1 FAMS @F_LAA_B108_TR_NICOLAS_1@",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 BAPM\n2 DATE 22 OCT 1664\n2 PLAC La Poterie-au-Perche, Orne, France",
+        "1 DEAT\n2 DATE 14 JAN 1750\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 BURI\n2 DATE 15 JAN 1750\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_BARBE_LETARTE@"
       ]
     },
     {
@@ -107348,7 +107360,9 @@
         "1 BURI\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne County, Michigan, USA",
         "1 SOUR @S_LAA_B141_PANOVIAI_LOCATOR@",
         "1 SOUR @S_LAA_B141_SLAVIKAI_ARCHIVE@",
-        "1 SOUR @S_LAA_B151_MTO_29B@"
+        "1 SOUR @S_LAA_B151_MTO_29B@",
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -111077,6 +111091,785 @@
       ]
     },
     {
+      "id": "I352460269267",
+      "kind": "INDI",
+      "before": "c51b8f4d925b22566dd2389b23798f10a1df8184b09de1be5e6391a1796e72e8",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 29 SEP 1652 AND 18 NOV 1659\n2 PLAC Orne, France",
+        "1 SOUR @S_LAA_B152_THOMAS_GOULET@",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 FAMS @F_LAA_B152_GOULET_CHALUMEL@"
+      ]
+    },
+    {
+      "id": "I352251012531",
+      "kind": "INDI",
+      "before": "1f547153dba0972ed47481fad3f2157649c7b1bcffd7483bf8e9725ad6b3b215",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1615\n2 PLAC Normandel, Orne, France",
+        "1 BAPM\n2 DATE 17 APR 1615\n2 PLAC Normandel, Orne, France",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 SOUR @S_LAA_B152_MONTAGNE_120@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANTOINETTE_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoinette (Thoinette) /Feillard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1595\n2 PLAC Le Mage, Orne, France",
+        "1 DEAT\n2 DATE BET 25 MAY 1622 AND 17 AUG 1627\n2 PLAC Orne, France",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 BAPM\n2 DATE 15 FEB 1595\n2 PLAC Le Mage, Orne, France",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 FAMS @F2850@",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_LOUISE_GOULET_1619",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Goulet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 BAPM\n2 DATE 17 JAN 1619\n2 PLAC Normandel, Orne, France",
+        "1 FAMC @F2850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_YVONNE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yvonne /Goulet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 BAPM\n2 DATE 25 MAY 1622\n2 PLAC Normandel, Orne, France",
+        "1 FAMC @F2850@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_DAVID_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David /Feillard/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 18 OCT 1612\n2 PLAC Orne, France",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 SOUR @S_LAA_B152_MONTAGNE_120@",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 FAMS @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_MATHURINE_NAVARRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine (Mathurine) /Navarre/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "1 FAMS @F_LAA_B152_FEILLARD_NAVARRE@",
+        "1 FAMC @F_LAA_B152_AUBIN_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Feillard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 BAPM\n2 DATE 9 NOV 1596\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Feillard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 BAPM\n2 DATE 11 NOV 1598\n2 PLAC Le Mage, Orne, France",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_FRANCOISE_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Feillard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 BAPM\n2 DATE 18 FEB 1602\n2 PLAC Normandel, Orne, France",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_THIENETTE_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thienette /Feillard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 BAPM\n2 DATE ABT 1610\n2 PLAC Normandel, Orne, France",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JACQUELINE_FEILLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacqueline /Feillard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "1 FAMC @F_LAA_B152_FEILLARD_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_AUBIN_NAVARRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubin /Navarre/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_AUBIN_NAVARRE@",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "1 FAMC @F_LAA_B152_GALERAN_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MICHELLE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michelle /Pelletier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_AUBIN_NAVARRE@",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@",
+        "1 FAMC @F_LAA_B152_PELLETIER_MOULIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_GALERAN_NAVARRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Galeran /Navarre/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 14 APR 1552",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_GALERAN_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CECILE_NAVARRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cécile /Navarre/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMC @F_LAA_B152_GALERAN_NAVARRE@",
+        "1 FAMS @F_LAA_B152_CECILE_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIN_ALLARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marin /Allard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_CECILE_NAVARRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_PIERRE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Pelletier/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 2 SEP 1567",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_PELLETIER_MOULIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JEANNE_MOULIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Moulin/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 2 SEP 1567",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_PELLETIER_MOULIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Pelletier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMC @F_LAA_B152_PELLETIER_MOULIN@",
+        "1 FAMS @F_LAA_B152_MARIE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MATHRYE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathrye /Pelletier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMC @F_LAA_B152_PELLETIER_MOULIN@",
+        "1 FAMS @F_LAA_B152_MATHRYE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CHRISTOPHE_PELLISSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christophe /Pellisson/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_MARIE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANTOINE_LE_TOURNEUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Le Tourneux/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 FAMS @F_LAA_B152_MATHRYE_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIE_CHALUMEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Chalumel/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 30 SEP 1652\n2 PLAC La Poterie-au-Perche, Orne, France",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 BURI\n2 DATE 29 SEP 1652\n2 PLAC La Poterie-au-Perche, Orne, France",
+        "1 FAMS @F_LAA_B152_GOULET_CHALUMEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_LOUISE_GOULET_1628",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 AUG 1628\n2 PLAC Normandel, Orne, France",
+        "1 DEAT\n2 DATE ABT 1699\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 FAMC @F_LAA_B152_GOULET_CHALUMEL@",
+        "1 FAMS @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIE_GOULET_1632",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Goulet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 BAPM\n2 DATE 18 SEP 1632\n2 PLAC La Poterie-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_CHALUMEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_GOULET_1638",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Goulet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 BAPM\n2 DATE 2 APR 1638\n2 PLAC La Poterie-au-Perche, Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_CHALUMEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_RENE_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Letartre/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 FAMS @F_LAA_B152_GOULET_LETARTRE@",
+        "1 BIRT\n2 DATE ABT 1626\n2 PLAC Saint-Maurice-lès-Charencey, Orne, France",
+        "1 DEAT\n2 DATE 31 AUG 1699\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 BURI\n2 DATE 2 SEP 1699\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JEAN_MULIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Mulier/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_MULIER_FO@",
+        "1 FAMS @F_LAA_B152_MULIER_CHAUVIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_CHAUVIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Chauvin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_MULIER_FO@",
+        "1 FAMS @F_LAA_B152_MULIER_CHAUVIN@"
+      ]
+    },
+    {
+      "id": "I352251012532",
+      "kind": "INDI",
+      "before": "56366344771648943e698cd1334d8b0fbff17799ffca57c00dcae1e246bbfd29",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B152_MULIER_CHAUVIN@",
+        "1 NAME Marguerite /Mulier/",
+        "1 SOUR @S_LAA_B152_MULIER_FO@",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 DEAT\n2 DATE AFT 20 JUL 1692"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_GENEVIEVE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Goulet/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 15 DEC 1646\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 28 OCT 1646\n2 PLAC Québec, Canada",
+        "1 BURI\n2 DATE 14 DEC 1646\n2 PLAC Québec, Canada",
+        "1 FAMC @F961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_NICOLAS_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 DEC 1647\n2 PLAC Québec, Canada",
+        "1 DEAT\n2 DATE 24 AUG 1721\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 15 DEC 1647\n2 PLAC Québec, Canada",
+        "1 BURI\n2 DATE 25 AUG 1721\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Canada",
+        "1 FAMC @F961@",
+        "1 FAMS @F_LAA_B152_NICOLAS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_GOULET_1649",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 APR 1649\n2 PLAC Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 12 APR 1649\n2 PLAC Québec, Canada",
+        "1 FAMC @F961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_LOUIS_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 AUG 1653\n2 PLAC Sillery, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 28 AUG 1653\n2 PLAC Sillery, Québec, Canada",
+        "1 FAMC @F961@",
+        "1 FAMS @F_LAA_B152_LOUIS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_GOULET_1659",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1659",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 FAMC @F961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_THOMAS_GOULET_1661",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 MAR 1661\n2 PLAC Château-Richer, Québec, Canada",
+        "1 DEAT\n2 DATE 19 FEB 1729\n2 PLAC Repentigny, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 2 APR 1661\n2 PLAC Château-Richer, Québec, Canada",
+        "1 BURI\n2 DATE 20 FEB 1729\n2 PLAC Repentigny, Québec, Canada",
+        "1 FAMC @F961@",
+        "1 FAMS @F_LAA_B152_THOMAS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_FRANCOIS_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JAN 1664\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 15 JAN 1664\n2 PLAC Château-Richer, Québec, Canada",
+        "1 FAMC @F961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANTOINE_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 AUG 1666\n2 PLAC Château-Richer, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 4 FEB 1712",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 20 AUG 1666\n2 PLAC Château-Richer, Québec, Canada",
+        "1 FAMC @F961@",
+        "1 FAMS @F_LAA_B152_ANTOINE_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JOSEPH_GOULET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Goulet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 MAR 1669\n2 PLAC Château-Richer, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 3 MAY 1741\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 30 MAR 1669\n2 PLAC Château-Richer, Québec, Canada",
+        "1 BURI\n2 DATE 2 MAY 1741\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 FAMC @F961@",
+        "1 FAMS @F_LAA_B152_JOSEPH_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_GOULET_1675",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Goulet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUN 1675\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 BAPM\n2 DATE 29 JUN 1675\n2 PLAC Château-Richer, Québec, Canada",
+        "1 FAMC @F961@"
+      ]
+    },
+    {
+      "id": "I352484825102",
+      "kind": "INDI",
+      "before": "5d357047e5d766623ea08079a7b2549ad2606c2296a32a70b0e1394c68c81b4a",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F961@",
+        "1 BIRT\n2 DATE ABT 1650\n2 PLAC Sillery, Québec, Canada",
+        "1 BAPM\n2 DATE 27 OCT 1650\n2 PLAC Sillery, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 29 JUL 1717",
+        "1 BURI\n2 DATE 28 JUL 1717\n2 PLAC Montréal, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352251011684",
+      "kind": "INDI",
+      "before": "eae3d942b83a317c346c2435ef596b2e433e3cbf4559e116ba735cfd49055153",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1656",
+        "1 DEAT\n2 DATE BEF 11 NOV 1717",
+        "1 BURI\n2 DATE 10 NOV 1717\n2 PLAC Repentigny, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I352494082996",
+      "kind": "INDI",
+      "before": "531b69dc34589564a426bab2e744976cca6451cd5042c9f5ac400838ce4421fb",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 3 SEP 1925\n2 PLAC Mount Olivet Cemetery, Detroit, Wayne County, Michigan, USA",
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I352563669424",
+      "kind": "INDI",
+      "before": "55e854f283c3df66c159f88334aad92b2392815b064dfda342002ea233d4e1f2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_SAINTE_CLOUTIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sainte /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JAN 1653\n2 PLAC Québec, Canada",
+        "1 DEAT\n2 DATE 14 SEP 1706\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Canada",
+        "1 SOUR @S_LAA_B152_SAINTE_CLOUTIER@",
+        "1 BAPM\n2 DATE 23 FEB 1653\n2 PLAC Québec, Canada",
+        "1 BURI\n2 DATE 15 SEP 1706\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Canada",
+        "1 FAMC @F1819@",
+        "1 FAMS @F_LAA_B152_NICOLAS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CATHERINE_LEROUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Leroux/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1650\n2 PLAC Paris, France",
+        "1 DEAT\n2 DATE 3 MAY 1728\n2 PLAC Montréal, Québec, Canada",
+        "1 SOUR @S_LAA_B152_CATHERINE_LEROUX@",
+        "1 BURI\n2 DATE 5 MAY 1728\n2 PLAC Montréal, Québec, Canada",
+        "1 FAMS @F2974@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIE_GODIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Godin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 APR 1662\n2 PLAC Château-Richer, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 17 OCT 1733\n2 PLAC Saint-Laurent, Île d’Orléans, Québec, Canada",
+        "1 SOUR @S_LAA_B152_MARIE_GODIN@",
+        "1 BAPM\n2 DATE 29 APR 1662\n2 PLAC Château-Richer, Québec, Canada",
+        "1 BURI\n2 DATE 16 OCT 1733\n2 PLAC Saint-Laurent, Île d’Orléans, Québec, Canada",
+        "1 FAMS @F_LAA_B152_LOUIS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARGUERITE_LOUISE_PANCATLIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Louise /Pancatlin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1663\n2 PLAC Paris, France",
+        "1 DEAT\n2 DATE 1 JUL 1740\n2 PLAC Lachenaie, Québec, Canada",
+        "1 SOUR @S_LAA_B152_PANCATLIN@",
+        "1 BURI\n2 DATE 2 JUL 1740\n2 PLAC Lachenaie, Québec, Canada",
+        "1 FAMS @F_LAA_B152_THOMAS_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MADELEINE_GUYON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Madeleine /Guyon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 DEC 1674\n2 PLAC Château-Richer, Québec, Canada",
+        "1 DEAT\n2 DATE 12 MAY 1758\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_MADELEINE_GUYON@",
+        "1 BAPM\n2 DATE 15 DEC 1674\n2 PLAC Château-Richer, Québec, Canada",
+        "1 BURI\n2 DATE 13 MAY 1758\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 FAMS @F_LAA_B152_ANTOINE_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANNE_JULIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Julien/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 NOV 1672\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_ANNE_JULIEN@",
+        "1 FAMS @F_LAA_B152_JOSEPH_GOULET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ANNE_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Letartre/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 BAPM\n2 DATE 27 DEC 1651\n2 PLAC Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_MARIE_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Letartre/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 BIRT\n2 DATE ABT 1655\n2 PLAC Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_CHARLES_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Letartre/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 BIRT\n2 DATE ABT 1657\n2 PLAC Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_JACQUES_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Letartre/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 BAPM\n2 DATE 11 MAR 1658\n2 PLAC Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B152_ELISABETH_LETARTRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Letartre/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 BIRT\n2 DATE ABT 1659\n2 PLAC Orne, France",
+        "1 FAMC @F_LAA_B152_GOULET_LETARTRE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -112521,7 +113314,8 @@
       "before": "8bb04dac76adb71fb1f3c7a3b518694b912291e011095406140808a9a1b8bebd",
       "drop": [],
       "add": [
-        "1 CHIL @I_LAA_ALBINAS_LIEPINYS_1893@"
+        "1 CHIL @I_LAA_ALBINAS_LIEPINYS_1893@",
+        "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@"
       ]
     },
     {
@@ -152792,6 +153586,268 @@
       ]
     },
     {
+      "id": "F2850",
+      "kind": "FAM",
+      "before": "f26b96d14c9ba6b04441e57e201126c36f2f49b17a4683ee9fe518c9b71b6210",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B152_ANTOINETTE_FEILLARD@",
+        "1 SOUR @S_LAA_B152_GOULET_FO@",
+        "1 MARR\n2 DATE 3 AUG 1613\n2 PLAC Normandel, Orne, France",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 CHIL @I_LAA_B152_LOUISE_GOULET_1619@",
+        "1 CHIL @I_LAA_B152_YVONNE_GOULET@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_FEILLARD_NAVARRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_DAVID_FEILLARD@",
+        "1 WIFE @I_LAA_B152_CATHERINE_MATHURINE_NAVARRE@",
+        "1 CHIL @I_LAA_B152_ANTOINETTE_FEILLARD@",
+        "1 MARR\n2 DATE ABT 1594\n2 PLAC Orne, France",
+        "1 SOUR @S_LAA_B152_MONTAGNE@",
+        "1 CHIL @I_LAA_B152_JACQUES_FEILLARD@",
+        "1 SOUR @S_LAA_B152_BRASSARD@",
+        "1 CHIL @I_LAA_B152_MARGUERITE_FEILLARD@",
+        "1 CHIL @I_LAA_B152_FRANCOISE_FEILLARD@",
+        "1 CHIL @I_LAA_B152_THIENETTE_FEILLARD@",
+        "1 CHIL @I_LAA_B152_JACQUELINE_FEILLARD@",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_AUBIN_NAVARRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_AUBIN_NAVARRE@",
+        "1 WIFE @I_LAA_B152_MICHELLE_PELLETIER@",
+        "1 CHIL @I_LAA_B152_CATHERINE_MATHURINE_NAVARRE@",
+        "1 MARR\n2 DATE 13 NOV 1554\n2 PLAC Tourouvre, Orne, France",
+        "1 SOUR @S_LAA_B152_LAMBERT_BEAUSSY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_GALERAN_NAVARRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_GALERAN_NAVARRE@",
+        "1 CHIL @I_LAA_B152_AUBIN_NAVARRE@",
+        "1 CHIL @I_LAA_B152_CECILE_NAVARRE@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_CECILE_NAVARRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_MARIN_ALLARD@",
+        "1 WIFE @I_LAA_B152_CECILE_NAVARRE@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_PELLETIER_MOULIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_PIERRE_PELLETIER@",
+        "1 WIFE @I_LAA_B152_JEANNE_MOULIN@",
+        "1 CHIL @I_LAA_B152_MICHELLE_PELLETIER@",
+        "1 CHIL @I_LAA_B152_MARIE_PELLETIER@",
+        "1 CHIL @I_LAA_B152_MATHRYE_PELLETIER@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_MARIE_PELLETIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_CHRISTOPHE_PELLISSON@",
+        "1 WIFE @I_LAA_B152_MARIE_PELLETIER@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_MATHRYE_PELLETIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_ANTOINE_LE_TOURNEUX@",
+        "1 WIFE @I_LAA_B152_MATHRYE_PELLETIER@",
+        "1 SOUR @S_LAA_B152_MONTAGNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_GOULET_CHALUMEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352460269267@",
+        "1 WIFE @I_LAA_B152_MARIE_CHALUMEL@",
+        "1 CHIL @I_LAA_B152_LOUISE_GOULET_1628@",
+        "1 CHIL @I_LAA_B152_MARIE_GOULET_1632@",
+        "1 CHIL @I_LAA_B152_MARGUERITE_GOULET_1638@",
+        "1 MARR\n2 DATE 17 AUG 1627\n2 PLAC Normandel, Orne, France",
+        "1 SOUR @S_LAA_B152_GOULET_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_GOULET_LETARTRE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_RENE_LETARTRE@",
+        "1 WIFE @I_LAA_B152_LOUISE_GOULET_1628@",
+        "1 CHIL @I_LAA_B108_TR_NICOLAS_1_S@",
+        "1 MARR\n2 DATE 9 AUG 1649\n2 PLAC Normandel, Orne, France",
+        "1 SOUR @S_LAA_B152_PABOUL@",
+        "1 CHIL @I_LAA_B152_ANNE_LETARTRE@",
+        "1 SOUR @S_LAA_B152_RENE_LETARTRE_FO@",
+        "1 CHIL @I_LAA_B152_MARIE_LETARTRE@",
+        "1 CHIL @I_LAA_B152_CHARLES_LETARTRE@",
+        "1 CHIL @I_LAA_B152_JACQUES_LETARTRE@",
+        "1 CHIL @I_LAA_B152_ELISABETH_LETARTRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_MULIER_CHAUVIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_JEAN_MULIER@",
+        "1 WIFE @I_LAA_B152_CATHERINE_CHAUVIN@",
+        "1 CHIL @I352251012532@",
+        "1 SOUR @S_LAA_B152_MULIER_FO@"
+      ]
+    },
+    {
+      "id": "F961",
+      "kind": "FAM",
+      "before": "618c6ac74f52d6af01438448dd8997d37bcb4d24ce1a7ca8af73653a2dae38e5",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B152_GENEVIEVE_GOULET@",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@",
+        "1 CHIL @I_LAA_B152_NICOLAS_GOULET@",
+        "1 CHIL @I_LAA_B152_JACQUES_GOULET_1649@",
+        "1 CHIL @I_LAA_B152_LOUIS_GOULET@",
+        "1 CHIL @I_LAA_B152_JACQUES_GOULET_1659@",
+        "1 CHIL @I_LAA_B152_THOMAS_GOULET_1661@",
+        "1 CHIL @I_LAA_B152_FRANCOIS_GOULET@",
+        "1 CHIL @I_LAA_B152_ANTOINE_GOULET@",
+        "1 CHIL @I_LAA_B152_JOSEPH_GOULET@",
+        "1 CHIL @I_LAA_B152_MARGUERITE_GOULET_1675@",
+        "1 CHIL @I352484825102@"
+      ]
+    },
+    {
+      "id": "F1018",
+      "kind": "FAM",
+      "before": "830fec1acbc0758f5bc8bb6240b703486818c44729c18f459d2c5b0ac44206f5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F1819",
+      "kind": "FAM",
+      "before": "f409b1af73d282a3ee84e319f3a3ed470b118c0f9b50d1ff420a050cdfed3fa5",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B152_SAINTE_CLOUTIER@",
+        "1 SOUR @S_LAA_B152_SAINTE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_NICOLAS_GOULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_NICOLAS_GOULET@",
+        "1 WIFE @I_LAA_B152_SAINTE_CLOUTIER@",
+        "1 MARR\n2 DATE 24 NOV 1672\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B152_GOULET_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F2974",
+      "kind": "FAM",
+      "before": "316a4ee6a1b59a75f72dc8f2d6efea3def0aba91a05f2a38c75ff1b6bc80ecfa",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B152_CATHERINE_LEROUX@",
+        "1 SOUR @S_LAA_B152_CATHERINE_LEROUX@",
+        "1 MARR\n2 DATE 29 OCT 1670\n2 PLAC Château-Richer, Québec, Canada"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_LOUIS_GOULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_LOUIS_GOULET@",
+        "1 WIFE @I_LAA_B152_MARIE_GODIN@",
+        "1 MARR\n2 DATE 7 SEP 1682\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_MARIE_GODIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_THOMAS_GOULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_THOMAS_GOULET_1661@",
+        "1 WIFE @I_LAA_B152_MARGUERITE_LOUISE_PANCATLIN@",
+        "1 MARR\n2 DATE 25 OCT 1683\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_PANCATLIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_ANTOINE_GOULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_ANTOINE_GOULET@",
+        "1 WIFE @I_LAA_B152_MADELEINE_GUYON@",
+        "1 MARR\n2 DATE 19 FEB 1692\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_MADELEINE_GUYON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B152_JOSEPH_GOULET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B152_JOSEPH_GOULET@",
+        "1 WIFE @I_LAA_B152_ANNE_JULIEN@",
+        "1 MARR\n2 DATE 20 JUL 1692\n2 PLAC L’Ange-Gardien, Québec, Canada",
+        "1 SOUR @S_LAA_B152_ANNE_JULIEN@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -155016,6 +156072,26 @@
       "add": [
         "1 TITL Keturvalakiai 1928 marriage register: Antanina Pečiūniūtė alive in Pagerniavė; groom's father deceased, Joseph link unverified",
         "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB&title=Liepinaitien%C4%97"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_JOSEPH_DEATH_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Michigan death certificate 82-13552, image 005240803_00810, wife Mary informant: father Anthony Liepinaitis, mother Antonina Tecinis (reading uncertain; alternate Pecinis/Piečinytė); birthplace Lankeliškiai; reported 25 Feb 1889 vs firsthand 1887 draft, death 26 Apr 1939 Allen Park veterans facility, burial Mount Olivet 29 Apr 1939",
+        "1 WWW https://michigan.access.preservica.com/uncategorized/IO_4743ac20-bcb6-4b96-b37a-9e07f95b99da/"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_JENNIE_DEATH_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Michigan death certificate Detroit register 9919, image 005362532_00461: Jennie Liepinaitis 18 Mar–1 Sep 1925; father Juozas informant, father birthplace Pagernovo (spelling uncertain, compatible with Pagerniavė), mother Mary Paulauckas born Slaviki Lithuania; burial Mount Olivet 3 Sep 1925",
+        "1 WWW https://michigan.access.preservica.com/uncategorized/IO_2c0ee6f6-1efd-4cf5-8fc3-81950f918de4/"
       ]
     },
     {
@@ -188805,6 +189881,26 @@
       ]
     },
     {
+      "id": "S_LAA_B152_PABOUL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jean-François Paboul, archival research Letartre–Goulet p3, cited 1613 marriage, 1615 baptism, 1619 and 1622 siblings, 1627 remarriage, 1649 Letartre marriage; original registers uninspected",
+        "1 WWW https://dubuc-landry.ca/autres/Letartre-Rene-Louise-Goulet.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_BARBE_LETARTE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 5075, Barbe Letarte, baptism22 Oct 1664 La Poterie, death14 Jan 1750 burial15 Jan L’Ange-Gardien; marriage date conflict 7 or 11 Jan 1684, existing 11 retained",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=5075"
+      ]
+    },
+    {
       "id": "S_LAA_B108_GERLAISE",
       "kind": "SOUR",
       "before": null,
@@ -198628,6 +199724,156 @@
       "add": [
         "1 TITL Aglaé Bernard, baptism B8 p6/14, burial S8 p8/25, film 53665; cited register compilation, original image uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1761437"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_THOMAS_GOULET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Thomas Goulet 5078: last alive 29 September 1652, dead by 18 November 1659; inherited exact death was not established",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=5078"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_GOULET_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 2134, cited Normandel parish registers: Jacques Goulet, parents Thomas and Antoinette Feillard, marriage 3 August 1613; second marriage 17 August 1627; original image uninspected",
+        "1 WWW https://www.mesaieux.com/pionnier/jacques_goulet/2134_0_m"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_MONTAGNE_120",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Montagne p120 footnote30: Normandel baptism 18 October 1612 godfather Jacques Feillard son of deceased David; 17 April 1615 godmother Marguerite Feillard daughter of deceased David. Exact death unknown",
+        "1 WWW https://www.seekingmyroots.com/members/files/G003633.pdf#page=136"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_BRASSARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Brassard cited Le Mage AD61 3NUMECRP242/EDPT252_3 views 20/102, 24/102, 37/102 and Normandel 3NUMECRP311/EDPT48_5 views 29,31,51,52: Feillard family register transcriptions; Catherine and Mathurine Navarre appear in the same household, no split asserted",
+        "1 WWW https://conversationsancetres.wordpress.com/2021/05/07/129-anthoinette-feillard/"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_MONTAGNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Françoise Montagne, Tourouvre et les Juchereau (1965), pp119–120: 1552 Galeran Navarre estate partition; 1567 Pierre Pelletier and Jeanne Moulin estate division; 1594 David Feillard marriage, 1595 mill lease, and 1612 baptism names deceased David. Cited notarial and parish documents, study inspected not original instruments",
+        "1 WWW https://www.seekingmyroots.com/members/files/G003633.pdf#page=135"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_LAMBERT_BEAUSSY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PREFEN Isabelle Beaussy archival research on Aubin Lambert pp3–4: Navarre–Pelletier 13 November 1554 notarial marriage, Feillard family and named grandparents; some exact dates conflict with Montagne and Fichier Origine",
+        "1 WWW https://dubuc-landry.ca/autres/Lambert-Aubin.pdf#page=4"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_RENE_LETARTRE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 2950, René Letartre circa 1626 born St-Maurice-lès-Charencey, married Louise Goulet 9 Aug 1649, died31 Aug 1699 burial2 Sep L’Ange-Gardien; cited original records uninspected",
+        "1 WWW https://www.mesaieux.com/pionnier/rene_letartre-letarte-dutartre/2950_0_m"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_MULIER_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 3489, Marguerite Mulier daughter of Jean Mulier and Catherine Chauvin; marriage to Jacques Goulet 21 November 1645, son Joseph marriage 20 July 1692; original images uninspected",
+        "1 WWW https://www.mesaieux.com/pionnier/marguerite_mulier/3489_0_f"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_GOULET_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN Goulet family TRI0355, parish-register-citing genealogy: twelve documented children, their baptisms, burials, marriages and cited census ages; original register images uninspected",
+        "1 WWW https://www.francogene.com/triangulation/TRI0355.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_SAINTE_CLOUTIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 2134, Sainte Cloutier b20 Jan 1653 bap23 Feb Québec, died14 Sep 1706 bur15 St-Pierre, daughter of Zacharie and Madeleine Barbe Aymard; cited register compilation",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=2134"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_CATHERINE_LEROUX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 26129, Catherine Leroux, Paris St-Sulpice origin, marriage 29 Oct 1670, death 3 May 1728 Hôtel-Dieu Montréal, burial 5 May",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=26129"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_MARIE_GODIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 000388, Marie Godin b27 Apr 1662 bap29 Apr Château-Richer, burial16 Oct 1733 Saint-Laurent, Louis Goulet marriage 7 Sep 1682; parent household requires maternal identity correction",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000388"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_PANCATLIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 44734, Marguerite Louise Pancatlin, Paris St-Sulpice, marriage 25 Oct 1683, died1 Jul 1740 buried2 Jul Lachenaie, estimate birth circa 1660–63",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=44734"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_MADELEINE_GUYON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 33336, Madeleine Guyon b/bap 15 Dec 1674 Château-Richer, married Antoine Goulet 19 Feb 1692, death12 May 1758 burial13 L’Ange-Gardien",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=33336"
+      ]
+    },
+    {
+      "id": "S_LAA_B152_ANNE_JULIEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 788733, Anne Julien born 26 Nov 1672 L’Ange-Gardien, marriage Joseph Goulet 20 Jul 1692",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=788733"
       ]
     },
     {

@@ -89743,9 +89743,13 @@
       "id": "I350009564237",
       "kind": "INDI",
       "before": "628c747ea853c095f3c17e4f500f868a135470b4f3f7b59dc422d3047cabaa78",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B106_MARSAN@"
+        "1 DEAT\n2 DATE BEF 12 NOV 1785",
+        "1 SOUR @S_LAA_B106_MARSAN@",
+        "1 SOUR @S_LAA_B117_COUTU_DANIEL@"
       ]
     },
     {
@@ -91297,7 +91301,9 @@
         "1 BIRT\n2 DATE ABT 1633\n2 PLAC Gallardon, Eure-et-Loir, France",
         "1 DEAT\n2 DATE BET 14 MAY 1690 AND 9 JUL 1697",
         "1 SOUR @S_LAA_B109_PELLETIER@",
-        "1 FAMS @F_LAA_B109_PELLETIER_MORISSEAU@"
+        "1 FAMS @F_LAA_B109_PELLETIER_MORISSEAU@",
+        "1 FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "1 SOUR @S_LAA_B117_PELLETIER@"
       ]
     },
     {
@@ -93923,7 +93929,9 @@
       "id": "I350022505623",
       "kind": "INDI",
       "before": "1e702d1e336575eb86d18cbb75dfc47bab5f7d3c31902b252713bc8c17ecb833",
-      "drop": [],
+      "drop": [
+        "1 FAMS @F1233@"
+      ],
       "add": [
         "1 SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
         "1 SOUR @S_LAA_B116_COUTU_LESIEGE_GFAN@"
@@ -93936,7 +93944,9 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
-        "1 BAPM\n2 DATE 16 FEB 1665\n2 PLAC Château-Richer, Québec\n2 SOUR @S_LAA_B116_COUTU_VERDON_GFAN@"
+        "1 BAPM\n2 DATE 16 FEB 1665\n2 PLAC Château-Richer, Québec\n2 SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
+        "1 FAMC @F_LAA_B117_VERDON_PELLETIER@",
+        "1 SOUR @S_LAA_B117_VERDON@"
       ]
     },
     {
@@ -94145,7 +94155,10 @@
         "1 BAPM\n2 DATE 9 APR 1820\n2 PLAC St Martinville, Louisiana",
         "1 FAMC @F_LAA_B116_GRANGER_GRANGER@",
         "1 SOUR @S_LAA_B116_SUSANNE_GRANGER@",
-        "1 SOUR @S_LAA_B116_HERMOGENE_GRANGER@"
+        "1 SOUR @S_LAA_B116_HERMOGENE_GRANGER@",
+        "1 DEAT\n2 DATE 15 MAR 1855\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B117_HERMOGENE@",
+        "1 FAMS @F_LAA_B117_GRANGER_MIGUEZ@"
       ]
     },
     {
@@ -94181,7 +94194,443 @@
         "1 NAME Clairville /Granger/",
         "1 SEX M",
         "1 FAMC @F_LAA_B116_GRANGER_GRANGER@",
-        "1 SOUR @S_LAA_B116_SUSANNE_GRANGER@"
+        "1 SOUR @S_LAA_B116_SUSANNE_GRANGER@",
+        "1 BIRT\n2 DATE 25 SEP 1826",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@",
+        "1 BAPM\n2 DATE 11 MAR 1827\n2 PLAC Lafayette, Louisiana"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_NOEL_JEREMIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Jérémie dit Lamontagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1628",
+        "1 SOUR @S_LAA_B117_JEREMIE@",
+        "1 FAMS @F1233@"
+      ]
+    },
+    {
+      "id": "I350176057002",
+      "kind": "INDI",
+      "before": "aa9a1657a7d36fa16fe2cd1d364e63c046d6e8c9397bbadae86f287c727f4721",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 20 MAR 1644",
+        "1 SOUR @S_LAA_B117_JEREMIE@",
+        "1 BAPM\n2 DATE 19 MAR 1644\n2 PLAC Québec",
+        "1 BURI\n2 DATE 25 JAN 1715\n2 PLAC Saint-Nicolas",
+        "1 FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "1 SOUR @S_LAA_B117_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_NICOLAS_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Pelletier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1590",
+        "1 SOUR @S_LAA_B117_PELLETIER@",
+        "1 FAMS @F_LAA_B117_PELLETIER_VOUSY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_JEANNE_VOUSY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Vousy/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 1611 AND 1614",
+        "1 DEAT\n2 DATE BEF 13 DEC 1689",
+        "1 SOUR @S_LAA_B117_PELLETIER@",
+        "1 FAMS @F_LAA_B117_PELLETIER_VOUSY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_GENEVIEVE_PELLETIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Pelletier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 7 APR 1646",
+        "1 DEAT\n2 DATE 16 DEC 1717",
+        "1 SOUR @S_LAA_B117_VERDON@",
+        "1 BAPM\n2 DATE 6 APR 1646\n2 PLAC Québec",
+        "1 FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "1 FAMS @F_LAA_B117_VERDON_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VINCENT_VERDON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vincent /Verdon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1663",
+        "1 SOUR @S_LAA_B117_VERDON@",
+        "1 FAMS @F_LAA_B117_VERDON_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I350022505641",
+      "kind": "INDI",
+      "before": "6b778a6d63f79d9a3fe8bb2a43daa3ee9c29efb3628655010449161639b2c930",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 13 NOV 1785",
+        "1 SOUR @S_LAA_B117_DULIGNON@",
+        "1 BURI\n2 DATE 12 NOV 1785\n2 PLAC Maskinongé"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VICTOIRE_MIGUEZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Victoire Léonide /Miguez/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 JUL 1830",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMS @F_LAA_B117_GRANGER_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUSEBE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eusebe /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 AUG 1852",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMC @F_LAA_B117_GRANGER_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_LEOCADIE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léocadie /Granger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 FEB 1855",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMC @F_LAA_B117_GRANGER_MIGUEZ@",
+        "1 FAMS @F_LAA_B117_PELOUSE_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1856",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMC @F_LAA_B117_GRANGER_MIGUEZ@",
+        "1 FAMS @F_LAA_B117_GRANGER_DERAPAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FELIX_PELOUSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Félix /Pelouse/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1871",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMS @F_LAA_B117_PELOUSE_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_AMELIE_DERAPAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amélie /Derapau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1894",
+        "1 SOUR @S_LAA_B117_MIGUEZ@",
+        "1 FAMS @F_LAA_B117_GRANGER_DERAPAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ARTHEMISE_HERPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arthemise /Herpin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 NOV 1829",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_DESIRE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Desire /Granger/ ",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 MAY 1850",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 FAMS @F_LAA_B117_EMMA_CORMIER_GRANGER@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUGENIE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eugénie /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 DEC 1851",
+        "1 DEAT\n2 DATE 1 FEB 1852",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_SUZANNE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Suzanne Adhesira /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JAN 1853",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ADELLE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelle /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 AUG 1854",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_CLAIR_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Granger/ ",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 MAR 1856",
+        "1 DEAT\n2 DATE 20 AUG 1857",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ADELINE_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adeline /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 NOV 1857",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 FAMS @F_LAA_B117_JOSEPH_RICHARD_GRANGER@",
+        "1 FAMS @F_LAA_B117_SIMEON_BERGERON_GRANGER@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ISAAC_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isaac /Granger/ ",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 DEC 1860",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 FAMS @F_LAA_B117_MARIE_GUILLOT_GRANGER@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FERLUS_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ferlus /Granger/ ",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 SEP 1866",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ALIDA_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alida /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 SEP 1869",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 FAMS @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUPHEMIS_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euphemis /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 MAR 1871",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EDITH_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Edith /Granger/ ",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 DEC 1872",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EMMA_CORMIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma /Cormier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1886",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_EMMA_CORMIER_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_JOSEPH_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph George /Richard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1875",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_JOSEPH_RICHARD_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_SIMEON_BERGERON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simeon Reynolds /Bergeron/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1883",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_SIMEON_BERGERON_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_MARIE_GUILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Eve /Guillot/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1880",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_MARIE_GUILLOT_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VOLZIE_HEBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Volzie /Hebert/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1886",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 FAMS @F_LAA_B117_VOLZIE_HEBERT_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FERGUS_GRANGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fergus /Granger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 DEC 1865",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE_REG@",
+        "1 FAMC @F_LAA_B117_GRANGER_HERPIN@"
       ]
     },
     {
@@ -129453,6 +129902,183 @@
       ]
     },
     {
+      "id": "F1233",
+      "kind": "FAM",
+      "before": "1e2c28ed4eb82dd1675cb440e3fdcd9fc84974720701096e6013ad7d2ba7d80e",
+      "drop": [
+        "1 HUSB @I350022505623@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_B117_NOEL_JEREMIE@",
+        "1 MARR\n2 DATE 29 JAN 1659\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B117_JEREMIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_PELLETIER_VOUSY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_NICOLAS_PELLETIER@",
+        "1 WIFE @I_LAA_B117_JEANNE_VOUSY@",
+        "1 MARR\n2 DATE ABT 1628\n2 PLAC Gallardon, France",
+        "1 SOUR @S_LAA_B117_PELLETIER@",
+        "1 CHIL @I350176057002@",
+        "1 CHIL @I_LAA_B117_GENEVIEVE_PELLETIER@",
+        "1 CHIL @I_LAA_B109_FRANCOIS_PELLETIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_VERDON_PELLETIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_VINCENT_VERDON@",
+        "1 WIFE @I_LAA_B117_GENEVIEVE_PELLETIER@",
+        "1 MARR\n2 DATE 5 NOV 1663\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B117_VERDON@",
+        "1 CHIL @I350176057001@"
+      ]
+    },
+    {
+      "id": "F476",
+      "kind": "FAM",
+      "before": "eee382865d0f58973ee81414330ead585e2df3528e68103415159c8ac91cf95a",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE BET 1770 AND 1785\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B117_DULIGNON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_MIGUEZ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B116_HERMOGENE_GRANGER@",
+        "1 WIFE @I_LAA_B117_VICTOIRE_MIGUEZ@",
+        "1 MARR\n2 DATE 4 FEB 1850\n2 PLAC New Iberia, Louisiana",
+        "1 SOUR @S_LAA_B117_HERMOGENE@",
+        "1 CHIL @I_LAA_B117_EUSEBE_GRANGER@",
+        "1 CHIL @I_LAA_B117_LEOCADIE_GRANGER@",
+        "1 CHIL @I_LAA_B117_CHARLES_GRANGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_PELOUSE_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_FELIX_PELOUSE@",
+        "1 WIFE @I_LAA_B117_LEOCADIE_GRANGER@",
+        "1 MARR\n2 DATE 25 JUL 1870\n2 PLAC New Iberia, Louisiana",
+        "1 SOUR @S_LAA_B117_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_DERAPAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_CHARLES_GRANGER@",
+        "1 WIFE @I_LAA_B117_AMELIE_DERAPAU@",
+        "1 MARR\n2 DATE 11 MAR 1893\n2 PLAC Louisa, Louisiana",
+        "1 SOUR @S_LAA_B117_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_HERPIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B116_CLAIRVILLE_GRANGER@",
+        "1 WIFE @I_LAA_B117_ARTHEMISE_HERPIN@",
+        "1 MARR\n2 DATE 9 APR 1849\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@",
+        "1 CHIL @I_LAA_B117_DESIRE_GRANGER@",
+        "1 CHIL @I_LAA_B117_EUGENIE_GRANGER@",
+        "1 CHIL @I_LAA_B117_SUZANNE_GRANGER@",
+        "1 CHIL @I_LAA_B117_ADELLE_GRANGER@",
+        "1 CHIL @I_LAA_B117_CHARLES_CLAIR_GRANGER@",
+        "1 CHIL @I_LAA_B117_ADELINE_GRANGER@",
+        "1 CHIL @I_LAA_B117_ISAAC_GRANGER@",
+        "1 CHIL @I_LAA_B117_FERLUS_GRANGER@",
+        "1 CHIL @I_LAA_B117_ALIDA_GRANGER@",
+        "1 CHIL @I_LAA_B117_EUPHEMIS_GRANGER@",
+        "1 CHIL @I_LAA_B117_EDITH_GRANGER@",
+        "1 CHIL @I_LAA_B117_FERGUS_GRANGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_EMMA_CORMIER_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_DESIRE_GRANGER@",
+        "1 WIFE @I_LAA_B117_EMMA_CORMIER@",
+        "1 MARR\n2 DATE 5 JAN 1886\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_JOSEPH_RICHARD_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_JOSEPH_RICHARD@",
+        "1 WIFE @I_LAA_B117_ADELINE_GRANGER@",
+        "1 MARR\n2 DATE 29 NOV 1875\n2 PLAC Youngsville, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_SIMEON_BERGERON_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_SIMEON_BERGERON@",
+        "1 WIFE @I_LAA_B117_ADELINE_GRANGER@",
+        "1 MARR\n2 DATE 13 DEC 1883\n2 PLAC Youngsville, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_MARIE_GUILLOT_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_ISAAC_GRANGER@",
+        "1 WIFE @I_LAA_B117_MARIE_GUILLOT@",
+        "1 MARR\n2 DATE 14 JUN 1880\n2 PLAC Youngsville, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_VOLZIE_HEBERT_GRANGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B117_VOLZIE_HEBERT@",
+        "1 WIFE @I_LAA_B117_ALIDA_GRANGER@",
+        "1 MARR\n2 DATE 29 JAN 1886\n2 PLAC Lafayette, Louisiana",
+        "1 SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -164526,6 +165152,16 @@
       ]
     },
     {
+      "id": "S_LAA_B117_COUTU_DANIEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 11873 (PRDH-RAB; Parchemin), Daniel Louis Coutu and Catherine Charpentier; original uninspected",
+        "1 WWW https://www.francogene.com/triangulation/TRI0689.php"
+      ]
+    },
+    {
       "id": "S_LAA_B106_RENE",
       "kind": "SOUR",
       "before": null,
@@ -165043,6 +165679,16 @@
       "add": [
         "1 TITL GFAN families 656 and 9835 (PRDH RAB and notarial references): François Pelletier and Marguerite Madeleine Morisseau married 26 Sep 1661 Québec; daughters Marie Angélique bapt 14 Oct 1662 and Marguerite Agnès bapt 30 Aug 1666, separate spouses. Original registers uninspected.",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000656"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_PELLETIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 2552 (Tanguay; PRDH-RAB): Pelletier and de Vousy household, original uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=2552"
       ]
     },
     {
@@ -166192,6 +166838,16 @@
       ]
     },
     {
+      "id": "S_LAA_B117_VERDON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 703 (PRDH-RAB; Parchemin): 5 Nov 1663 marriage and children, original uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=703"
+      ]
+    },
+    {
       "id": "S_LAA_B116_LESIEGE_SISTERS_GFAN",
       "kind": "SOUR",
       "before": null,
@@ -166269,6 +166925,66 @@
       "add": [
         "1 TITL St Martinville SM Ch v7 #823 birth 14 Dec 1819 baptism 9 Apr 1820, cited register abstract",
         "1 WWW https://gw.geneanet.org/katheriot?lang=en&n=granger&p=hermogene"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_HERMOGENE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SWLR extracts, New Iberia church v1 p112, Lafayette church v4 p47, Lafayette succession 766; original uninspected",
+        "1 WWW https://www.wikitree.com/wiki/Granger-4154"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_CLAIRVILLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Louisiana Coll544 Trahan Narrative Report p1443 #7399, parish and civil extracts; originals uninspected",
+        "1 WWW https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_CLAIRVILLE_REG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SWLR citations Lafayette church v6 p50/72/82/103/#46/#2/#9/#10/#125 and v7 p34/88, Youngsville v2 p161; originals uninspected",
+        "1 WWW https://www.wikitree.com/wiki/Granger-3767"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_JEREMIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 401 (PRDH-RAB; Parchemin): Québec 29 Jan 1659 marriage, original uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=401"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_DULIGNON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 8101 (PRDH-RAB; Parchemin): wife burial 12 Nov 1785, remarriage 1770–1785; original uninspected",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=8101"
+      ]
+    },
+    {
+      "id": "S_LAA_B117_MIGUEZ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL SWLR New Iberia church v1 p112 and v1 p202, v2 p81; Louisa church v1 p16; original uninspected",
+        "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
       ]
     },
     {

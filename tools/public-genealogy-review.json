@@ -30896,7 +30896,12 @@
     {
       "id": "I350009564237",
       "take": [
-        "SOUR @S_LAA_B106_MARSAN@"
+        "SOUR @S_LAA_B106_MARSAN@",
+        "DEAT",
+        "SOUR @S_LAA_B117_COUTU_DANIEL@"
+      ],
+      "drop": [
+        "DEAT"
       ]
     },
     {
@@ -31553,7 +31558,11 @@
       "id": "I_LAA_B109_ANGELIQUE_PELLETIER"
     },
     {
-      "id": "I_LAA_B109_FRANCOIS_PELLETIER"
+      "id": "I_LAA_B109_FRANCOIS_PELLETIER",
+      "take": [
+        "FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "SOUR @S_LAA_B117_PELLETIER@"
+      ]
     },
     {
       "id": "I_LAA_B109_MORISSEAU"
@@ -32431,13 +32440,18 @@
       "take": [
         "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
         "SOUR @S_LAA_B116_COUTU_LESIEGE_GFAN@"
+      ],
+      "drop": [
+        "FAMS @F1233@"
       ]
     },
     {
       "id": "I350176057001",
       "take": [
         "SOUR @S_LAA_B116_COUTU_VERDON_GFAN@",
-        "BAPM"
+        "BAPM",
+        "FAMC @F_LAA_B117_VERDON_PELLETIER@",
+        "SOUR @S_LAA_B117_VERDON@"
       ]
     },
     {
@@ -32515,7 +32529,12 @@
       "id": "I_LAA_B116_URSIN_LANDRY"
     },
     {
-      "id": "I_LAA_B116_HERMOGENE_GRANGER"
+      "id": "I_LAA_B116_HERMOGENE_GRANGER",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B117_HERMOGENE@",
+        "FAMS @F_LAA_B117_GRANGER_MIGUEZ@"
+      ]
     },
     {
       "id": "I_LAA_B116_CLEONISE_GRANGER"
@@ -32524,7 +32543,262 @@
       "id": "I_LAA_B116_JOSEPHINE_GRANGER"
     },
     {
-      "id": "I_LAA_B116_CLAIRVILLE_GRANGER"
+      "id": "I_LAA_B116_CLAIRVILLE_GRANGER",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@",
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_NOEL_JEREMIE",
+      "take": [
+        "SOUR @S_LAA_B117_JEREMIE@",
+        "FAMS @F1233@"
+      ]
+    },
+    {
+      "id": "I350176057002",
+      "take": [
+        "SOUR @S_LAA_B117_JEREMIE@",
+        "BIRT",
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "SOUR @S_LAA_B117_PELLETIER@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_NICOLAS_PELLETIER",
+      "take": [
+        "SOUR @S_LAA_B117_PELLETIER@",
+        "FAMS @F_LAA_B117_PELLETIER_VOUSY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_JEANNE_VOUSY",
+      "take": [
+        "SOUR @S_LAA_B117_PELLETIER@",
+        "FAMS @F_LAA_B117_PELLETIER_VOUSY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_GENEVIEVE_PELLETIER",
+      "take": [
+        "SOUR @S_LAA_B117_VERDON@",
+        "FAMC @F_LAA_B117_PELLETIER_VOUSY@",
+        "FAMS @F_LAA_B117_VERDON_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VINCENT_VERDON",
+      "take": [
+        "SOUR @S_LAA_B117_VERDON@",
+        "FAMS @F_LAA_B117_VERDON_PELLETIER@"
+      ]
+    },
+    {
+      "id": "I350022505641",
+      "take": [
+        "SOUR @S_LAA_B117_DULIGNON@",
+        "DEAT",
+        "BURI"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VICTOIRE_MIGUEZ",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMS @F_LAA_B117_GRANGER_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUSEBE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMC @F_LAA_B117_GRANGER_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_LEOCADIE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMC @F_LAA_B117_GRANGER_MIGUEZ@",
+        "FAMS @F_LAA_B117_PELOUSE_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMC @F_LAA_B117_GRANGER_MIGUEZ@",
+        "FAMS @F_LAA_B117_GRANGER_DERAPAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FELIX_PELOUSE",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMS @F_LAA_B117_PELOUSE_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_AMELIE_DERAPAU",
+      "take": [
+        "SOUR @S_LAA_B117_MIGUEZ@",
+        "FAMS @F_LAA_B117_GRANGER_DERAPAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ARTHEMISE_HERPIN",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_DESIRE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "FAMS @F_LAA_B117_EMMA_CORMIER_GRANGER@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUGENIE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_SUZANNE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ADELLE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_CLAIR_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ADELINE_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "FAMS @F_LAA_B117_JOSEPH_RICHARD_GRANGER@",
+        "FAMS @F_LAA_B117_SIMEON_BERGERON_GRANGER@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ISAAC_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "FAMS @F_LAA_B117_MARIE_GUILLOT_GRANGER@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FERLUS_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_ALIDA_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "FAMS @F_LAA_B117_VOLZIE_HEBERT_GRANGER@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EUPHEMIS_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EDITH_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@",
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_EMMA_CORMIER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_EMMA_CORMIER_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_JOSEPH_RICHARD",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_JOSEPH_RICHARD_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_SIMEON_BERGERON",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_SIMEON_BERGERON_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_MARIE_GUILLOT",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_MARIE_GUILLOT_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_VOLZIE_HEBERT",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "FAMS @F_LAA_B117_VOLZIE_HEBERT_GRANGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B117_FERGUS_GRANGER",
+      "take": [
+        "SOUR @S_LAA_B117_CLAIRVILLE_REG@",
+        "FAMC @F_LAA_B117_GRANGER_HERPIN@"
+      ]
     }
   ],
   "families": [
@@ -44077,6 +44351,124 @@
     },
     {
       "id": "F_LAA_B116_GRANGER_GIROUARD"
+    },
+    {
+      "id": "F1233",
+      "take": [
+        "HUSB",
+        "MARR",
+        "SOUR @S_LAA_B117_JEREMIE@"
+      ],
+      "drop": [
+        "HUSB",
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_PELLETIER_VOUSY",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_PELLETIER@",
+        "CHIL @I350176057002@",
+        "CHIL @I_LAA_B117_GENEVIEVE_PELLETIER@",
+        "CHIL @I_LAA_B109_FRANCOIS_PELLETIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_VERDON_PELLETIER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_VERDON@",
+        "CHIL @I350176057001@"
+      ]
+    },
+    {
+      "id": "F476",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_DULIGNON@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_MIGUEZ",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_HERMOGENE@",
+        "CHIL @I_LAA_B117_EUSEBE_GRANGER@",
+        "CHIL @I_LAA_B117_LEOCADIE_GRANGER@",
+        "CHIL @I_LAA_B117_CHARLES_GRANGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_PELOUSE_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_DERAPAU",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_MIGUEZ@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_GRANGER_HERPIN",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@",
+        "CHIL @I_LAA_B117_DESIRE_GRANGER@",
+        "CHIL @I_LAA_B117_EUGENIE_GRANGER@",
+        "CHIL @I_LAA_B117_SUZANNE_GRANGER@",
+        "CHIL @I_LAA_B117_ADELLE_GRANGER@",
+        "CHIL @I_LAA_B117_CHARLES_CLAIR_GRANGER@",
+        "CHIL @I_LAA_B117_ADELINE_GRANGER@",
+        "CHIL @I_LAA_B117_ISAAC_GRANGER@",
+        "CHIL @I_LAA_B117_FERLUS_GRANGER@",
+        "CHIL @I_LAA_B117_ALIDA_GRANGER@",
+        "CHIL @I_LAA_B117_EUPHEMIS_GRANGER@",
+        "CHIL @I_LAA_B117_EDITH_GRANGER@",
+        "CHIL @I_LAA_B117_FERGUS_GRANGER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_EMMA_CORMIER_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_JOSEPH_RICHARD_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_SIMEON_BERGERON_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_MARIE_GUILLOT_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B117_VOLZIE_HEBERT_GRANGER",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B117_CLAIRVILLE@"
+      ]
     }
   ],
   "retire": [
@@ -88139,6 +88531,256 @@
       "id": "I_LAA_B116_CLAIRVILLE_GRANGER",
       "sourceId": "S_LAA_B116_SUSANNE_GRANGER",
       "url": "https://gw.geneanet.org/katheriot?lang=en&n=granger&p=susanne"
+    },
+    {
+      "id": "I_LAA_B117_NOEL_JEREMIE",
+      "sourceId": "S_LAA_B117_JEREMIE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=401"
+    },
+    {
+      "id": "I350176057002",
+      "sourceId": "S_LAA_B117_JEREMIE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=401"
+    },
+    {
+      "id": "I_LAA_B117_NICOLAS_PELLETIER",
+      "sourceId": "S_LAA_B117_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=2552"
+    },
+    {
+      "id": "I_LAA_B117_JEANNE_VOUSY",
+      "sourceId": "S_LAA_B117_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=2552"
+    },
+    {
+      "id": "I_LAA_B117_GENEVIEVE_PELLETIER",
+      "sourceId": "S_LAA_B117_VERDON",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=703"
+    },
+    {
+      "id": "I_LAA_B117_VINCENT_VERDON",
+      "sourceId": "S_LAA_B117_VERDON",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=703"
+    },
+    {
+      "id": "I350176057001",
+      "sourceId": "S_LAA_B117_VERDON",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=703"
+    },
+    {
+      "id": "I350176057002",
+      "sourceId": "S_LAA_B117_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=2552"
+    },
+    {
+      "id": "I_LAA_B109_FRANCOIS_PELLETIER",
+      "sourceId": "S_LAA_B117_PELLETIER",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=2552"
+    },
+    {
+      "id": "I350009564237",
+      "sourceId": "S_LAA_B117_COUTU_DANIEL",
+      "url": "https://www.francogene.com/triangulation/TRI0689.php"
+    },
+    {
+      "id": "I350022505641",
+      "sourceId": "S_LAA_B117_DULIGNON",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=8101"
+    },
+    {
+      "id": "I_LAA_B116_HERMOGENE_GRANGER",
+      "sourceId": "S_LAA_B117_HERMOGENE",
+      "url": "https://www.wikitree.com/wiki/Granger-4154"
+    },
+    {
+      "id": "I_LAA_B117_VICTOIRE_MIGUEZ",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B117_EUSEBE_GRANGER",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B117_LEOCADIE_GRANGER",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_GRANGER",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B117_FELIX_PELOUSE",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B117_AMELIE_DERAPAU",
+      "sourceId": "S_LAA_B117_MIGUEZ",
+      "url": "https://gw.geneanet.org/katheriot?lang=fr&n=miguez&p=victoire+leonide"
+    },
+    {
+      "id": "I_LAA_B116_CLAIRVILLE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_ARTHEMISE_HERPIN",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_DESIRE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_EUGENIE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_SUZANNE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_ADELLE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_CLAIR_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_ADELINE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_ISAAC_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_FERLUS_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_ALIDA_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_EUPHEMIS_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_EDITH_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_EMMA_CORMIER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_JOSEPH_RICHARD",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_SIMEON_BERGERON",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_MARIE_GUILLOT",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B117_VOLZIE_HEBERT",
+      "sourceId": "S_LAA_B117_CLAIRVILLE",
+      "url": "https://library.louisiana.edu/sites/library/files/Coll544_Trahan_Narrative_Report_for_Nicolas_Trahan_Part_1_Pages_1_to_6349.pdf#page=1443"
+    },
+    {
+      "id": "I_LAA_B116_CLAIRVILLE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_ARTHEMISE_HERPIN",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_DESIRE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_EUGENIE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_SUZANNE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_ADELLE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_CHARLES_CLAIR_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_ADELINE_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_ISAAC_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_FERLUS_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_ALIDA_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_EUPHEMIS_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_EDITH_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
+    },
+    {
+      "id": "I_LAA_B117_FERGUS_GRANGER",
+      "sourceId": "S_LAA_B117_CLAIRVILLE_REG",
+      "url": "https://www.wikitree.com/wiki/Granger-3767"
     }
   ],
   "historicalAliasEvidence": [

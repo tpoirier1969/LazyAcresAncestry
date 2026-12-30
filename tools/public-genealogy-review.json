@@ -20052,11 +20052,24 @@
       "id": "I350185306463",
       "take": [
         "FAMS @F_LAA_H1245_PARROT@",
-        "SOUR @S_LAA_H1245_POIRIER_WHITE@"
+        "SOUR @S_LAA_H1245_POIRIER_WHITE@",
+        "DEAT",
+        "SOUR @S_LAA_B156_NOS_502469@"
+      ],
+      "drop": [
+        "DEAT"
       ]
     },
     {
-      "id": "I_LAA_H1245_ANNE"
+      "id": "I_LAA_H1245_ANNE",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B156_NOS_502470@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1245_PLAC"
@@ -20507,7 +20520,12 @@
       "id": "I_LAA_H1445_CHARLES_7"
     },
     {
-      "id": "I_LAA_H1445_CHARLES_8"
+      "id": "I_LAA_H1445_CHARLES_8",
+      "take": [
+        "FAMS @F_LAA_B156_ADELINE_SALOMON@",
+        "SOUR @S_LAA_B156_NOS_502625@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1445_CHARLES_9"
@@ -41838,7 +41856,9 @@
       "id": "I_LAA_B150_502622",
       "take": [
         "BAPM",
-        "FAMS @F_LAA_B150_502622@"
+        "FAMS @F_LAA_B150_502622@",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "SOUR @S_LAA_B156_NOS_502471@"
       ],
       "drop": []
     },
@@ -42809,7 +42829,9 @@
     {
       "id": "I_LAA_B153_502473",
       "take": [
-        "FAMS @F_LAA_B153_ANGE_502474@"
+        "FAMS @F_LAA_B153_ANGE_502474@",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "SOUR @S_LAA_B156_NOS_502471@"
       ],
       "drop": []
     },
@@ -42825,7 +42847,9 @@
     {
       "id": "I_LAA_B153_502620",
       "take": [
-        "FAMS @F_LAA_B153_ANGE_502619@"
+        "FAMS @F_LAA_B153_ANGE_502619@",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "SOUR @S_LAA_B156_NOS_502471@"
       ],
       "drop": []
     },
@@ -42841,7 +42865,9 @@
     {
       "id": "I_LAA_B153_502616",
       "take": [
-        "FAMS @F_LAA_B153_ANGE_502615@"
+        "FAMS @F_LAA_B153_ANGE_502615@",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "SOUR @S_LAA_B156_NOS_502471@"
       ],
       "drop": []
     },
@@ -43432,6 +43458,405 @@
       "id": "I_LAA_B155_MARGUERITE_THIBAULT",
       "take": [
         "FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502471",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_H1245_PARROT@",
+        "FAMS @F_LAA_B156_VITAL_GAUTHIER@",
+        "FAMS @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502472",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_VITAL_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502623",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1598811",
+      "take": [
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1599288",
+      "take": [
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502607",
+      "take": [
+        "BURI",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "FAMS @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502608",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502612",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_MARIE_ELISA_BUJOLD@",
+        "FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502611",
+      "take": [
+        "BURI",
+        "FAMS @F_LAA_B156_MARIE_ELISA_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502627",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_FRANCOISE_MOLLOY@",
+        "FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502626",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_FRANCOISE_MOLLOY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1607479",
+      "take": [
+        "FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502625",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_ADELINE_BUJOLD@",
+        "FAMS @F_LAA_B156_ADELINE_SALOMON@",
+        "FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502628",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_ADELINE_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502630",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_OXIBE_GARAND@",
+        "FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_502631",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_OXIBE_GARAND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1608067",
+      "take": [
+        "FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1610838",
+      "take": [
+        "FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_901969",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_ANGELIQUE_BABIN@",
+        "FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_901968",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_ANGELIQUE_BABIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1990507",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_PHILOMENE_BABIN@",
+        "FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1990506",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_PHILOMENE_BABIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1612772",
+      "take": [
+        "FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1055307",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B156_NAPOLEON_FOURNIER@",
+        "FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_1055308",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B156_NAPOLEON_FOURNIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352043736085",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "NOTE Inherited 1547 birth not supported; estate 1581 names already-married Olivier and minor Pierre. Older Joseph ancestry F2887 is inherited tradition, unverified."
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_FRANCOISE_CRESTE",
+      "take": [
+        "FAMS @F2851@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_OLIVIER",
+      "take": [
+        "FAMC @F2851@",
+        "FAMS @F_LAA_B156_G_OLIVIER_FEBVRIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_ANTOINETTE_FEBVRIER",
+      "take": [
+        "FAMS @F_LAA_B156_G_OLIVIER_FEBVRIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350137279449",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B156_GAGNON_ESTATE_1638@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350137279471",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B156_GAGNON_ESTATE_1638@",
+        "SOUR @S_LAA_B156_MATHURIN_GAGNON_ORIGINAL@",
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "NOTE 25 Oct 1638 estate act confirms living; 1647 marriage names her without deceased label, but actual 1647 survival not directly proven. F987 inherited marriage remains unverified."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352482662719",
+      "take": [
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352482662723",
+      "take": [
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_MARGUERITE",
+      "take": [
+        "BAPM",
+        "FAMC @F969@",
+        "SOUR @S_LAA_B156_MARGUERITE_GAGNON_FO@",
+        "FAMS @F_LAA_B156_G_MARGUERITE_TAVERNIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_NOEL",
+      "take": [
+        "BAPM",
+        "FAMC @F969@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_LOUIS",
+      "take": [
+        "BAPM",
+        "FAMC @F969@",
+        "SOUR @S_LAA_B156_GAGNON_ESTATE_1638@",
+        "FAMS @F_LAA_B156_G_LOUIS_LESPINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_MATHURIN",
+      "take": [
+        "BAPM",
+        "FAMC @F969@",
+        "SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@",
+        "SOUR @S_LAA_B156_MATHURIN_GAGNON_ORIGINAL@",
+        "FAMS @F_LAA_B156_G_MATHURIN_BOUDEAU@",
+        "FAMS @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_MATHURINE",
+      "take": [
+        "BIRT",
+        "FAMC @F969@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_PIERRE",
+      "take": [
+        "BAPM",
+        "FAMC @F969@",
+        "FAMS @F436@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_ELOI_TAVERNIER",
+      "take": [
+        "FAMS @F_LAA_B156_G_MARGUERITE_TAVERNIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_TOUSSAINE_LESPINE",
+      "take": [
+        "FAMS @F_LAA_B156_G_LOUIS_LESPINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_FRANCOISE_BOUDEAU",
+      "take": [
+        "FAMS @F_LAA_B156_G_MATHURIN_BOUDEAU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_VINCENTE_GAUTHIER",
+      "take": [
+        "FAMS @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B156_G_MARTHE",
+      "take": [
+        "FAMC @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I48574665470",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "NOTE The 5 Jun 1626 La Ventrouze Geffray marriage and alternate spelling belong to a distinct older Jean household; neither attached childless family represents this immigrant. His documented 1640 Cauchon family retained."
+      ],
+      "drop": [
+        "BIRT",
+        "FAMS @F436@",
+        "FAMS @F410@",
+        "FAMS @F443@"
+      ]
+    },
+    {
+      "id": "I350137279602",
+      "take": [
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
       ],
       "drop": []
     }
@@ -49700,7 +50125,12 @@
       ]
     },
     {
-      "id": "F_LAA_H1245_PARROT"
+      "id": "F_LAA_H1245_PARROT",
+      "take": [
+        "CHIL @I_LAA_B156_502471@",
+        "SOUR @S_LAA_B156_NOS_502471@"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_H1245_PLAC2"
@@ -58893,6 +59323,137 @@
       "id": "F_LAA_B155_MARGUERITE_THIBAULT",
       "take": [],
       "drop": []
+    },
+    {
+      "id": "F_LAA_B156_MARIE_ELISA_BUJOLD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_VITAL_GAUTHIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_FRANCOISE_MOLLOY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_ADELINE_BUJOLD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_ADELINE_SALOMON",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_OXIBE_GARAND",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_VITAL_THERIAULT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_ANGELIQUE_BABIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_PHILOMENE_BABIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_NAPOLEON_FOURNIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_GUALBERT_BUJOLD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2887",
+      "take": [
+        "SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2851",
+      "take": [
+        "WIFE @I_LAA_B156_G_FRANCOISE_CRESTE@",
+        "SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "CHIL @I_LAA_B156_G_OLIVIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_G_OLIVIER_FEBVRIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1140",
+      "take": [
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F969",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "CHIL @I_LAA_B156_G_MARGUERITE@",
+        "CHIL @I_LAA_B156_G_NOEL@",
+        "CHIL @I_LAA_B156_G_LOUIS@",
+        "CHIL @I_LAA_B156_G_MATHURIN@",
+        "CHIL @I_LAA_B156_G_MATHURINE@",
+        "CHIL @I_LAA_B156_G_PIERRE@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_MARGUERITE_TAVERNIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_G_LOUIS_LESPINE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_G_MATHURIN_BOUDEAU",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B156_G_MATHURIN_GAUTHIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F436",
+      "take": [
+        "HUSB @I_LAA_B156_G_PIERRE@",
+        "MARR",
+        "SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ],
+      "drop": [
+        "HUSB @I48574665470@"
+      ]
     }
   ],
   "retire": [
@@ -59293,7 +59854,11 @@
     "I352061115692",
     "I352061115700",
     "I352061115696",
-    "I352061115693"
+    "I352061115693",
+    "F410",
+    "I350137279572",
+    "F443",
+    "I350137279594"
   ],
   "retainAliasNames": [
     "I40539090803",

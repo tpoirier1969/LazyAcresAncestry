@@ -42772,10 +42772,14 @@
       "id": "I350185306463",
       "kind": "INDI",
       "before": "1713fb3c0781255ab6106d260ef77273a837e7ef75546c7d6d481ee8247481b3",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
         "1 FAMS @F_LAA_H1245_PARROT@",
-        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@"
+        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@",
+        "1 DEAT\n2 DATE BET 1789 AND 7 JAN 1812",
+        "1 SOUR @S_LAA_B156_NOS_502469@"
       ]
     },
     {
@@ -42787,7 +42791,12 @@
         "1 NAME Anne /Gaudet/",
         "1 SEX F",
         "1 FAMS @F_LAA_H1245_PARROT@",
-        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@"
+        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@",
+        "1 BIRT\n2 DATE 24 AUG 1744\n2 PLAC Beaubassin, Acadie",
+        "1 BAPM\n2 DATE 1 JAN 1745\n2 PLAC Beaubassin, Acadie",
+        "1 DEAT\n2 DATE 20 FEB 1832\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 22 FEB 1832\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502470@"
       ]
     },
     {
@@ -44262,7 +44271,9 @@
         "1 BIRT\n2 DATE 9 DEC 1825",
         "1 DEAT\n2 DATE 16 JAN 1917",
         "1 SOUR @S_LAA_H1445_CHARLES@",
-        "1 FAMC @F_LAA_H1445_CHARLES@"
+        "1 FAMC @F_LAA_H1445_CHARLES@",
+        "1 FAMS @F_LAA_B156_ADELINE_SALOMON@",
+        "1 SOUR @S_LAA_B156_NOS_502625@"
       ]
     },
     {
@@ -110681,7 +110692,9 @@
         "1 DEAT\n2 DATE 30 AUG 1879",
         "1 SOUR @S_LAA_B150_NOS_502622@",
         "1 BAPM\n2 DATE 2 NOV 1812",
-        "1 FAMS @F_LAA_B150_502622@"
+        "1 FAMS @F_LAA_B150_502622@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
       ]
     },
     {
@@ -112312,7 +112325,9 @@
         "1 BIRT\n2 DATE 8 JUN 1814",
         "1 DEAT\n2 DATE BEF 18 NOV 1883",
         "1 SOUR @S_LAA_B153_NOS_502473@",
-        "1 FAMS @F_LAA_B153_ANGE_502474@"
+        "1 FAMS @F_LAA_B153_ANGE_502474@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
       ]
     },
     {
@@ -112342,7 +112357,9 @@
         "1 BIRT\n2 DATE 24 DEC 1817",
         "1 DEAT\n2 DATE 3 MAY 1899",
         "1 SOUR @S_LAA_B153_NOS_502620@",
-        "1 FAMS @F_LAA_B153_ANGE_502619@"
+        "1 FAMS @F_LAA_B153_ANGE_502619@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
       ]
     },
     {
@@ -112372,7 +112389,9 @@
         "1 BIRT\n2 DATE 2 FEB 1821",
         "1 DEAT\n2 DATE 8 JUN 1886",
         "1 SOUR @S_LAA_B153_NOS_502616@",
-        "1 FAMS @F_LAA_B153_ANGE_502615@"
+        "1 FAMS @F_LAA_B153_ANGE_502615@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
       ]
     },
     {
@@ -113294,6 +113313,659 @@
         "1 SEX F",
         "1 SOUR @S_LAA_B155_SECOND_GFUN@",
         "1 FAMS @F_LAA_B155_MARGUERITE_THIBAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502471",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vital /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 NOV 1782\n2 PLAC Carleton, Québec, Canada",
+        "1 DEAT\n2 DATE BEF 30 DEC 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502471@",
+        "1 BURI\n2 DATE 29 DEC 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_H1245_PARROT@",
+        "1 FAMS @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 FAMS @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502472",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Gauthier/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 14 AUG 1828\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502472@",
+        "1 BAPM\n2 DATE 16 NOV 1788\n2 PLAC Carleton, Québec, Canada",
+        "1 BURI\n2 DATE 16 AUG 1828\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_VITAL_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502623",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julienne /Thériault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1800",
+        "1 DEAT\n2 DATE BEF 22 NOV 1882",
+        "1 SOUR @S_LAA_B156_NOS_502623@",
+        "1 BURI\n2 DATE 21 NOV 1882",
+        "1 FAMS @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1598811",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Séraphin /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 OCT 1819\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 12 FEB 1820\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1598811@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1599288",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmond /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1822\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1599288@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502607",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gualbert /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 SEP 1825\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 25 FEB 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502607@",
+        "1 BURI\n2 DATE 27 FEB 1893\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@",
+        "1 FAMS @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502608",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Victoire /Bujold/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 JAN 1834",
+        "1 SOUR @S_LAA_B156_NOS_502608@",
+        "1 BAPM\n2 DATE 1 MAR 1834",
+        "1 FAMS @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502612",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Elisa /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 JUL 1827\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502612@",
+        "1 BAPM\n2 DATE 14 JUL 1827\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_MARIE_ELISA_BUJOLD@",
+        "1 FAMC @F_LAA_B156_VITAL_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502611",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sébastien /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1832",
+        "1 DEAT\n2 DATE 18 AUG 1886",
+        "1 SOUR @S_LAA_B156_NOS_502611@",
+        "1 BURI\n2 DATE 19 AUG 1886",
+        "1 FAMS @F_LAA_B156_MARIE_ELISA_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502627",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie-Françoise /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 JUL 1832\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 23 MAY 1913\n2 PLAC Saint-Godefroi, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502627@",
+        "1 BAPM\n2 DATE 13 AUG 1832\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 26 MAY 1913\n2 PLAC Saint-Godefroi, Québec, Canada",
+        "1 FAMS @F_LAA_B156_FRANCOISE_MOLLOY@",
+        "1 FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502626",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /Molloy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 JUN 1837",
+        "1 DEAT\n2 DATE 1 JAN 1907\n2 PLAC Saint-Godefroi, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502626@",
+        "1 BAPM\n2 DATE 17 SEP 1837",
+        "1 BURI\n2 DATE 3 JAN 1907\n2 PLAC Saint-Godefroi, Québec, Canada",
+        "1 FAMS @F_LAA_B156_FRANCOISE_MOLLOY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1607479",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Sylvestre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 DEC 1834\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1607479@",
+        "1 FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502625",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adeline /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 OCT 1837\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 31 MAR 1874\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502625@",
+        "1 BAPM\n2 DATE 12 DEC 1837\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 11 APR 1874\n2 PLAC Caplan, Québec, Canada",
+        "1 FAMS @F_LAA_B156_ADELINE_BUJOLD@",
+        "1 FAMS @F_LAA_B156_ADELINE_SALOMON@",
+        "1 FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502628",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Bujold/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 OCT 1835",
+        "1 DEAT\n2 DATE 18 OCT 1866",
+        "1 SOUR @S_LAA_B156_NOS_502628@",
+        "1 BAPM\n2 DATE 15 OCT 1835",
+        "1 BURI\n2 DATE 20 OCT 1866",
+        "1 FAMS @F_LAA_B156_ADELINE_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502630",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Oxibe (Joseph) /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 FEB 1840\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 23 NOV 1920\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502630@",
+        "1 BAPM\n2 DATE 29 FEB 1840\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_OXIBE_GARAND@",
+        "1 FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_502631",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Garand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 DEC 1844",
+        "1 DEAT\n2 DATE 11 APR 1932",
+        "1 SOUR @S_LAA_B156_NOS_502631@",
+        "1 BAPM\n2 DATE 2 FEB 1845",
+        "1 BURI\n2 DATE 13 APR 1932",
+        "1 FAMS @F_LAA_B156_OXIBE_GARAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1608067",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles-Sylvestre /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JAN 1843\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1608067@",
+        "1 FAMC @F_LAA_B156_VITAL_THERIAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1610838",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François-Xavier /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 JAN 1857\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 10 JUN 1857\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1610838@",
+        "1 FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_901969",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 FEB 1858\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_901969@",
+        "1 BAPM\n2 DATE 5 MAR 1858\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_ANGELIQUE_BABIN@",
+        "1 FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_901968",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sylvestre /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAY 1847\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE BET 1891 AND 1897\n2 PLAC Fort Kent, Maine, USA",
+        "1 SOUR @S_LAA_B156_NOS_901968@",
+        "1 BAPM\n2 DATE 17 MAY 1847\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_ANGELIQUE_BABIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1990507",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philomène /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JUN 1859\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 27 JAN 1898\n2 PLAC New Carlisle, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1990507@",
+        "1 BAPM\n2 DATE 29 JUN 1859\n2 PLAC Bonaventure, Québec, Canada",
+        "1 BURI\n2 DATE 29 JAN 1898\n2 PLAC New Carlisle, Québec, Canada",
+        "1 FAMS @F_LAA_B156_PHILOMENE_BABIN@",
+        "1 FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1990506",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Babin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 SEP 1856\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1990506@",
+        "1 BAPM\n2 DATE 13 SEP 1856\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_PHILOMENE_BABIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1612772",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julienne /Poirier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1860\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1612772@",
+        "1 FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1055307",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Napoléon /Poirier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JUN 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 DEAT\n2 DATE 8 DEC 1945",
+        "1 SOUR @S_LAA_B156_NOS_1055307@",
+        "1 BAPM\n2 DATE 13 JUN 1862\n2 PLAC Bonaventure, Québec, Canada",
+        "1 FAMS @F_LAA_B156_NAPOLEON_FOURNIER@",
+        "1 FAMC @F_LAA_B156_GUALBERT_BUJOLD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_1055308",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Fournier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAY 1866",
+        "1 DEAT\n2 DATE 4 OCT 1936",
+        "1 SOUR @S_LAA_B156_NOS_1055308@",
+        "1 BAPM\n2 DATE 20 MAY 1866",
+        "1 BURI\n2 DATE 6 OCT 1936",
+        "1 FAMS @F_LAA_B156_NAPOLEON_FOURNIER@"
+      ]
+    },
+    {
+      "id": "I352043736085",
+      "kind": "INDI",
+      "before": "35940d87015954f35cdf64785c9f8657a482d273aaefa83b3973962fe88fc83e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 28 OCT 1581",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_FRANCOISE_CRESTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Creste/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 28 OCT 1581",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 FAMS @F2851@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_OLIVIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olivier /Gagnon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 24 JUL 1626 AND 30 DEC 1630",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 FAMC @F2851@",
+        "1 FAMS @F_LAA_B156_G_OLIVIER_FEBVRIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_ANTOINETTE_FEBVRIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoinette /Febvrier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 FAMS @F_LAA_B156_G_OLIVIER_FEBVRIER@"
+      ]
+    },
+    {
+      "id": "I350137279449",
+      "kind": "INDI",
+      "before": "02fdaf76df5447521ee9489f8286b21676b1ce601b11fee17ef51cb990bcfe88",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 13 OCT 1633",
+        "1 SOUR @S_LAA_B156_GAGNON_ESTATE_1638@"
+      ]
+    },
+    {
+      "id": "I350137279471",
+      "kind": "INDI",
+      "before": "49fa3afa93d1981010b54186a511696e477f8826489790fb046127494d7d39e7",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 25 OCT 1638",
+        "1 SOUR @S_LAA_B156_GAGNON_ESTATE_1638@",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_ORIGINAL@",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "I352482662719",
+      "kind": "INDI",
+      "before": "81b95d2fb8a7750d2877945d034be10ffa3ebc868fb61e7c9a7277b4923edd9b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "I352482662723",
+      "kind": "INDI",
+      "before": "533cde092d213d0843c8b6e4597486ba847770a1de174291035e607e8648824f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gagnon/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 7 DEC 1677\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BAPM\n2 DATE 5 OCT 1598\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F969@",
+        "1 SOUR @S_LAA_B156_MARGUERITE_GAGNON_FO@",
+        "1 FAMS @F_LAA_B156_G_MARGUERITE_TAVERNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_NOEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Gagnon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BAPM\n2 DATE 31 AUG 1601\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F969@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Gagnon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 17 MAR 1636 AND 25 OCT 1638",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BAPM\n2 DATE 15 JAN 1604\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F969@",
+        "1 SOUR @S_LAA_B156_GAGNON_ESTATE_1638@",
+        "1 FAMS @F_LAA_B156_G_LOUIS_LESPINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_MATHURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurin /Gagnon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 20 APR 1690\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BAPM\n2 DATE 22 OCT 1606\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F969@",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_ORIGINAL@",
+        "1 FAMS @F_LAA_B156_G_MATHURIN_BOUDEAU@",
+        "1 FAMS @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_MATHURINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurine /Gagnon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BIRT\n2 DATE ABT 1608\n2 PLAC Tourouvre, Orne, France",
+        "1 FAMC @F969@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gagnon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 17 APR 1699\n2 PLAC Château-Richer, Québec, Canada",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 BAPM\n2 DATE 14 FEB 1612\n2 PLAC La Ventrouze, Orne, France",
+        "1 FAMC @F969@",
+        "1 FAMS @F436@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_ELOI_TAVERNIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Éloi /Tavernier/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B156_MARGUERITE_GAGNON_FO@",
+        "1 FAMS @F_LAA_B156_G_MARGUERITE_TAVERNIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_TOUSSAINE_LESPINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Toussaine /de Lespine/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 FAMS @F_LAA_B156_G_LOUIS_LESPINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_FRANCOISE_BOUDEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Boudeau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@",
+        "1 FAMS @F_LAA_B156_G_MATHURIN_BOUDEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_VINCENTE_GAUTHIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vincente /Gauthier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@",
+        "1 FAMS @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B156_G_MARTHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marthe /Gagnon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1636\n2 PLAC France",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@",
+        "1 FAMC @F_LAA_B156_G_MATHURIN_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I48574665470",
+      "kind": "INDI",
+      "before": "470016531b775dd2d7073148c8048f4aca553e7181e5c83d76ba89f0ddde3861",
+      "drop": [
+        "1 FAMS @F410@",
+        "1 FAMS @F443@",
+        "1 FAMS @F436@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1610\n2 PLAC Tourouvre, Orne, France",
+        "1 BAPM\n2 DATE 13 AUG 1610\n2 PLAC Tourouvre, Orne, France",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ]
+    },
+    {
+      "id": "I350137279602",
+      "kind": "INDI",
+      "before": "81dc98a65f8a66c66c2db70ec6a6fca7d93b086b68c9639892e70893f1abe7c0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
       ]
     },
     {
@@ -127558,7 +128230,9 @@
         "1 WIFE @I_LAA_H1245_ANNE@",
         "1 CHIL @I_LAA_H1245_PLAC@",
         "1 MARR\n2 DATE ABT 1766",
-        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@"
+        "1 SOUR @S_LAA_H1245_POIRIER_WHITE@",
+        "1 CHIL @I_LAA_B156_502471@",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
       ]
     },
     {
@@ -155840,6 +156514,277 @@
       ]
     },
     {
+      "id": "F_LAA_B156_MARIE_ELISA_BUJOLD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502611@",
+        "1 WIFE @I_LAA_B156_502612@",
+        "1 MARR\n2 DATE 18 JAN 1858\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502612@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_VITAL_GAUTHIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502471@",
+        "1 WIFE @I_LAA_B156_502472@",
+        "1 CHIL @I_LAA_B150_502622@",
+        "1 CHIL @I_LAA_B153_502473@",
+        "1 CHIL @I_LAA_B153_502620@",
+        "1 CHIL @I_LAA_B153_502616@",
+        "1 CHIL @I_LAA_B156_1598811@",
+        "1 CHIL @I_LAA_B156_1599288@",
+        "1 CHIL @I_LAA_B156_502607@",
+        "1 CHIL @I_LAA_B156_502612@",
+        "1 MARR\n2 DATE 7 JAN 1812\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502471@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_FRANCOISE_MOLLOY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502626@",
+        "1 WIFE @I_LAA_B156_502627@",
+        "1 MARR\n2 DATE 13 NOV 1877\n2 PLAC Paspébiac, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502627@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_ADELINE_BUJOLD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502628@",
+        "1 WIFE @I_LAA_B156_502625@",
+        "1 MARR\n2 DATE 27 JAN 1863\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502625@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_ADELINE_SALOMON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_H1445_CHARLES_8@",
+        "1 WIFE @I_LAA_B156_502625@",
+        "1 MARR\n2 DATE 22 FEB 1870\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502625@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_OXIBE_GARAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502630@",
+        "1 WIFE @I_LAA_B156_502631@",
+        "1 MARR\n2 DATE 13 APR 1869\n2 PLAC Caplan, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502630@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_VITAL_THERIAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502471@",
+        "1 WIFE @I_LAA_B156_502623@",
+        "1 CHIL @I_LAA_B156_502627@",
+        "1 CHIL @I_LAA_B156_1607479@",
+        "1 CHIL @I_LAA_B156_502625@",
+        "1 CHIL @I_LAA_B156_502630@",
+        "1 CHIL @I_LAA_B156_1608067@",
+        "1 MARR\n2 DATE 26 SEP 1831\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502623@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_ANGELIQUE_BABIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_901968@",
+        "1 WIFE @I_LAA_B156_901969@",
+        "1 MARR\n2 DATE 8 FEB 1881\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_901969@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_PHILOMENE_BABIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_1990506@",
+        "1 WIFE @I_LAA_B156_1990507@",
+        "1 MARR\n2 DATE 20 JAN 1880\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1990507@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_NAPOLEON_FOURNIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_1055307@",
+        "1 WIFE @I_LAA_B156_1055308@",
+        "1 MARR\n2 DATE 4 FEB 1889\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_1055307@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_GUALBERT_BUJOLD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_502607@",
+        "1 WIFE @I_LAA_B156_502608@",
+        "1 CHIL @I_LAA_B156_1610838@",
+        "1 CHIL @I_LAA_B156_901969@",
+        "1 CHIL @I_LAA_B156_1990507@",
+        "1 CHIL @I_LAA_B156_1612772@",
+        "1 CHIL @I_LAA_B156_1055307@",
+        "1 MARR\n2 DATE 29 JAN 1856\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_NOS_502607@"
+      ]
+    },
+    {
+      "id": "F2887",
+      "kind": "FAM",
+      "before": "2f95c149153d78d675bc98fe9118bae62da1b8bdcfb0c79416cc1d430e2924fb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ]
+    },
+    {
+      "id": "F2851",
+      "kind": "FAM",
+      "before": "520822f0137a7d3112e134744a015a0ed3777e8dff4d5515c9f53c6f2905f45c",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B156_G_FRANCOISE_CRESTE@",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 CHIL @I_LAA_B156_G_OLIVIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_OLIVIER_FEBVRIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_OLIVIER@",
+        "1 WIFE @I_LAA_B156_G_ANTOINETTE_FEBVRIER@",
+        "1 MARR\n2 DATE BEF 28 OCT 1581",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ]
+    },
+    {
+      "id": "F1140",
+      "kind": "FAM",
+      "before": "aaea0688bb6fa32f9fac34d43172d20ad5f28cf41cdae86eff737b0474abb4dc",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "F969",
+      "kind": "FAM",
+      "before": "ef9cc008931676384b2b3fe98dfbe3142ec136a24d0e690211d76a9423ffc06b",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE BEF 5 OCT 1598",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 CHIL @I_LAA_B156_G_MARGUERITE@",
+        "1 CHIL @I_LAA_B156_G_NOEL@",
+        "1 CHIL @I_LAA_B156_G_LOUIS@",
+        "1 CHIL @I_LAA_B156_G_MATHURIN@",
+        "1 CHIL @I_LAA_B156_G_MATHURINE@",
+        "1 CHIL @I_LAA_B156_G_PIERRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_MARGUERITE_TAVERNIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_ELOI_TAVERNIER@",
+        "1 WIFE @I_LAA_B156_G_MARGUERITE@",
+        "1 MARR\n2 DATE 3 FEB 1624\n2 PLAC La Ventrouze, Orne, France",
+        "1 SOUR @S_LAA_B156_MARGUERITE_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_LOUIS_LESPINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_LOUIS@",
+        "1 WIFE @I_LAA_B156_G_TOUSSAINE_LESPINE@",
+        "1 MARR\n2 DATE 18 FEB 1633\n2 PLAC La Ventrouze, Orne, France",
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_MATHURIN_BOUDEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_MATHURIN@",
+        "1 WIFE @I_LAA_B156_G_FRANCOISE_BOUDEAU@",
+        "1 MARR\n2 DATE 30 SEP 1647\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B156_G_MATHURIN_GAUTHIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_MATHURIN@",
+        "1 WIFE @I_LAA_B156_G_VINCENTE_GAUTHIER@",
+        "1 CHIL @I_LAA_B156_G_MARTHE@",
+        "1 SOUR @S_LAA_B156_MATHURIN_GAGNON_FO@"
+      ]
+    },
+    {
+      "id": "F436",
+      "kind": "FAM",
+      "before": "cdec5ffb0be0ba34af411542f742dfe680c4711f787763a1c79bf1a7dcc56d06",
+      "drop": [
+        "1 HUSB @I48574665470@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_B156_G_PIERRE@",
+        "1 MARR\n2 DATE 14 SEP 1642\n2 PLAC Bonaventure, Québec, Canada",
+        "1 SOUR @S_LAA_B156_PIERRE_GAGNON_FO@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -172723,6 +173668,26 @@
       ]
     },
     {
+      "id": "S_LAA_B156_NOS_502469",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pierre Poirier dit Parrot, son Vital marriage 7 January 1812 M1 p53 names father deceased; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502469"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502470",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anne Gaudet born 24 August 1744 Beaubassin, baptism 1 Jan 1745, Bonaventure death 20 Feb 1832 burial22; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502470"
+      ]
+    },
+    {
       "id": "S_LAA_OULAINEN_BIRTH1777_80",
       "kind": "SOUR",
       "before": null,
@@ -172990,6 +173955,16 @@
       "add": [
         "1 TITL NosOrigines 246512/246513 citing PRDH and Bonaventure S3 1 Mar 1839 p4, St-Charles-de-Caplan 1867 p4; original uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=246512"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502625",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Adeline Poirier bap12 Dec, death 31 Mar 1874 burial11 Apr Caplan film58677, first marriage 27 Jan 1863 M4 film81038, second 22 Feb 1870 Caplan; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502625"
       ]
     },
     {
@@ -201481,6 +202456,16 @@
       ]
     },
     {
+      "id": "S_LAA_B156_NOS_502471",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vital Poirier, farmer, buried 29 Dec 1862, marriage 7 Jan 1812 M1 p53 names parents Pierre and Anne, remarriage 26 Sep 1831; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502471"
+      ]
+    },
+    {
       "id": "S_LAA_B150_NOS_648697",
       "kind": "SOUR",
       "before": null,
@@ -202558,6 +203543,296 @@
       "add": [
         "1 TITL GFAN TRI0072, Marin Boucher and Perrine Mallet documented seven children, cited baptisms and marriages; original records uninspected",
         "1 WWW https://www.francogene.com/triangulation/TRI0072.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502472",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Louise Gauthier bap 16 Nov 1788 Carleton, death 14 Aug 1828 burial16, marriage 7 Jan 1812 M1 p53; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502472"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502623",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Julienne Thériault born circa 1800 (age and 1801 estimates differ), burial 21 Nov 1882 BMS2000, marriage 26 Sep 1831; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502623"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1598811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Séraphin /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1598811"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1599288",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edmond /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1599288"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502607",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gualbert Poirier B47 film75301 records 24 Sep 1825 birth (heading conflicts), burial S6, marriage M8 film81038 29 Jan 1856; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502607"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502608",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Victoire Bujold birth 23 Jan 1834 baptism 1 Mar 1834; reported death unverified, marriage 29 Jan 1856; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502608"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502612",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Elisa Poirier register 13 Jul birth 14 Jul baptism, reported death unverified; marriage M4 film81038 18 Jan 1858; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502612"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502611",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sébastien Bujold burial 19 Aug 1886 S19 film75301, identity not assumed same Julien born 24 Jun; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502611"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie-Françoise Poirier bap13 Aug 1832 bur26 May 1913 St-Godefroi S11 film58677, marriage 13 Nov 1877 Paspébiac; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502627"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502626",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Richard Molloy fisherman, baptism17 Sep 1837 film61910, burial3 Jan 1907 St-Godefroi S1 film58677; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502626"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1607479",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Charles-Sylvestre /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1607479"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502628",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Olivier Bujold baptism15 Oct 1835, burial20 Oct 1866 film58677; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502628"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502630",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oxibe/Joseph Poirier baptism29 Feb p3/14 film30622, death Caplan p19/22, marriage 13 Apr 1869; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502630"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_502631",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marguerite Garand/Garant bap2 Feb 1845 p4/15 film30622, burial13 Apr 1932 p8/26; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=502631"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1608067",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Charles-Sylvestre /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1608067"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1610838",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL François-Xavier /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1610838"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_901969",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Angélique Poirier B17 film81038, marriage 8 Feb 1881 Bona Arsenault register; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901969"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_901968",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sylvestre Babin baptism B26 film75301; reported Fort Kent death 1891 or1897 conflicting; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=901968"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1990507",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Philomène Poirier baptism29 Jun, burial New Carlisle S38, marriage M2 20 Jan 1880; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1990507"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1990506",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Alexis /Babin/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1990506"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1612772",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Julienne /Poirier/ family and vital records; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1612772"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1055307",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Napoléon Poirier birth12 Jun bapt13 Jun Drouin, Québec deaths database8 Dec 1945; marriage 4 Feb 1889 Lafrance; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1055307"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_NOS_1055308",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marie Fournier bapt20 May 1866, burial6 Oct 1936 Drouin; cited register compilation, original image uninspected",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1055308"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_GAGNON_GODBOUT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Godbout Vieilles familles pp86–88: Gilles Choiseau notary inventory 28 Oct 1581 deceased Barnabé and Françoise Creste, guardian Valentin Martheau of minor Pierre, adult married Olivier; separate 1626 Jean Geffray household, relationship conjectural; cited original documents",
+        "1 WWW https://www.ancetresdartois.com/fichiers/Vieilles%20familles%20de%20France%20en%20Nouvelle-France.pdf#page=86"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_GAGNON_ESTATE_1638",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL PREFEN archival summary p2: French estate act 25 October 1638 names Renée Roger living heir of deceased Louis; 13 Oct 1633 baptism names deceased Pierre. Exact death of Renée unknown; 1647 marriage names her without explicitly calling deceased",
+        "1 WWW https://dubuc-landry.ca/autres/Gagnon-Pierre-Renee-Roger.pdf#page=2"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_MATHURIN_GAGNON_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Québec marriage register fol110, 30 September 1647, LAFRANCE act66372: Mathurin son of deceased Pierre Gagnon and Renée Roger, witnesses brothers Jean and Pierre; image reproduced",
+        "1 WWW https://images.squarespace-cdn.com/content/v1/5bb6661d8dfc8c1836526d3a/37d328de-d9d3-4a6d-af12-b1368694a5cf/Mathurin%2BGagnon%2B%26%2BFran%C3%A7oise%2BGotreau"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_PIERRE_GAGNON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241625: Pierre Gagnon bap 14 Feb 1612 La Ventrouze, parents Pierre and Renée Roger, six siblings, grandparents Barnabé and Françoise Creste/Gervais Roger and Marion Aubert; marriage 14 Sep 1642 Vincente Desvarieux, death 17 Apr 1699 Château-Richer",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/gagnon-2"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_MARGUERITE_GAGNON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241623: Marguerite Gagnon baptism 5 Oct 1598, marriage 3 Feb 1624 La Ventrouze (older citation year differs), death 7 Dec 1677; siblings and parents documented",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/gagnon-4"
+      ]
+    },
+    {
+      "id": "S_LAA_B156_MATHURIN_GAGNON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241624: Mathurin Gagnon baptism 22 Oct 1606, wife Françoise Boudeau marriage 30 Sep 1647, died 20 Apr 1690; daughter Marthe circa1636, mother Vincente Gauthier",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/gagnon"
       ]
     },
     {
@@ -206379,6 +207654,38 @@
       "id": "I352061115693",
       "kind": "INDI",
       "before": "e83739c5cec26a6dab95abcadab1b0a0d06cb77b1d6d0d612e12a26ea4705464",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F410",
+      "kind": "FAM",
+      "before": "fe0345e1d7ab86897b36a46d7b74a573fe57da0c4c231b0ccf8a7bb9c1384272",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350137279572",
+      "kind": "INDI",
+      "before": "2ef475e9f9130ee32a7dcb4a4f1f59dec898d9866880868534042666b8b757ad",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F443",
+      "kind": "FAM",
+      "before": "0541971e1c0242cf0afd7621a872b22b5345bdf272b0f2e428cab956c6652713",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350137279594",
+      "kind": "INDI",
+      "before": "5c214989406302316eb5fa81a118df9494cf4785352b2890b0153c13015e3e30",
       "drop": [],
       "add": [],
       "retire": true

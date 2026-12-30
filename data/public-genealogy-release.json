@@ -382,9 +382,20 @@
       "id": "I40538615919",
       "kind": "INDI",
       "before": "e41f97b482f7c4bc2f56f41cb1e2cf83106d02e3cc435c4673ae332ca4a192be",
-      "drop": [],
+      "drop": [
+        "1 FAMC @F2519@",
+        "1 FAMS @F45@",
+        "1 FAMS @F44@",
+        "1 DEAT"
+      ],
       "add": [
+        "1 FAMC @F53@",
+        "1 FAMS @F44@",
         "1 SOUR @S_LAA_NOCE_LAPORTE_BAPTISM_1627@",
+        "1 DEAT\n2 DATE BEF 26 JAN 1702\n2 PLAC Contrecoeur, Québec, Canada",
+        "1 BAPM\n2 DATE 5 MAR 1627\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 SOUR @S_LAA_B128_LAPORTE_ESTHER@",
         "1 NAME Jacques Laporte /Saint Georges/\n2 GIVN Jacques Laporte\n2 SURN Saint Georges"
       ]
     },
@@ -396,7 +407,10 @@
         "1 DEAT"
       ],
       "add": [
-        "1 SOUR @S_LAA_LAPORTE_AUBUCHON_1701@"
+        "1 SOUR @S_LAA_LAPORTE_AUBUCHON_1701@",
+        "1 DEAT\n2 DATE BEF 12 APR 1737",
+        "1 BURI\n2 DATE 11 APR 1737\n2 PLAC Varennes, Québec, Canada",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
       ]
     },
     {
@@ -8166,6 +8180,8 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_LAPORTE_MARRIAGES_PRDH_PARCHEMIN@",
+        "1 BURI\n2 DATE 8 MAY 1774\n2 PLAC L’Assomption, Québec, Canada",
+        "1 SOUR @S_LAA_B128_LAPORTE_JB@",
         "1 NAME Jean Baptiste /Laporte St. Georges/\n2 GIVN Jean Baptiste\n2 SURN Laporte St. Georges"
       ]
     },
@@ -98014,6 +98030,357 @@
       ]
     },
     {
+      "id": "I350158017181",
+      "kind": "INDI",
+      "before": "db42d95d46e667ff7228e025396a9eb1a5a0de8533d60d6c3c901161a04dd468",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 PLAC Scandinavia",
+        "1 SOUR @S_LAA_B128_ORIGO@"
+      ]
+    },
+    {
+      "id": "I350158016997",
+      "kind": "INDI",
+      "before": "936130be87c53ec09c4c77980dfe43adbf5d37de65173a8e6fefe6c5f05ecb02",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_ORIGO@"
+      ]
+    },
+    {
+      "id": "I350158016887",
+      "kind": "INDI",
+      "before": "95d320623813862678cac668d32d40244adfaf1b55bdd7f6369d91f88eafae7c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_ORIGO@",
+        "1 SOUR @S_LAA_B128_FOSTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_YBOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ybor /Lombard legend/",
+        "1 SEX M",
+        "1 FAMC @F2724@",
+        "1 SOUR @S_LAA_B128_ORIGO@"
+      ]
+    },
+    {
+      "id": "I350158016832",
+      "kind": "INDI",
+      "before": "183903a7ed991b992bfa8e9d3b59b0cbcb79f83d47f3fdf429c18c0613313260",
+      "drop": [
+        "1 FAMC @F2716@"
+      ],
+      "add": [
+        "1 FAMC @F2716@",
+        "1 SOUR @S_LAA_B128_FOSTER@",
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I350158016806",
+      "kind": "INDI",
+      "before": "9dbcabc029a8cf64849f4cb9660d5414752d55a4a1e3294a2fc7c84a41f1f19d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I350158016770",
+      "kind": "INDI",
+      "before": "a954b43fd5bf91790deae0701ebc1f777d7ab50a825c70a08900ae5e962c7202",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I350158016728",
+      "kind": "INDI",
+      "before": "827a85790a03a22761912582c166e2441e96d1de75c37312aa613c50b427dae2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I350158016680",
+      "kind": "INDI",
+      "before": "d406f5431dbedb8a615d7483e33ccebec9dd97fbb0702f941629ca4ac8d924d8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_AMALAFRIDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amalafrida /Amal dynasty/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 528",
+        "1 FAMS @F_LAA_B128_AMALAFRIDA@",
+        "1 SOUR @S_LAA_B128_JORDANES299@",
+        "1 SOUR @S_LAA_B128_CASSIODORUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_THEODAHAD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Theodahad /Amal dynasty/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 536",
+        "1 FAMC @F_LAA_B128_AMALAFRIDA@",
+        "1 SOUR @S_LAA_B128_JORDANES299@",
+        "1 SOUR @S_LAA_B128_PROCOPIUS@"
+      ]
+    },
+    {
+      "id": "I350158026868",
+      "kind": "INDI",
+      "before": "580ba362ea2d1117c70ac83a8bae917869e21f2c70008c6b14b6e82cced03757",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 526",
+        "1 FAMC @F_LAA_B128_AMALAFRIDA@",
+        "1 SOUR @S_LAA_B128_PROCOPIUS@",
+        "1 SOUR @S_LAA_B128_JORDANES299@",
+        "1 SOUR @S_LAA_B128_AMALAFRID@"
+      ]
+    },
+    {
+      "id": "I350158026840",
+      "kind": "INDI",
+      "before": "52ab9611b74f5e04667b0710b6f827b919873724d7a60cebc33a4dc02c4181e2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_PROCOPIUS@",
+        "1 SOUR @S_LAA_B128_JORDANES299@",
+        "1 SOUR @S_LAA_B128_AMALAFRID@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_AMALAFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amalafrid /Thuringian royal family/",
+        "1 SEX M",
+        "1 FAMC @F2510@",
+        "1 SOUR @S_LAA_B128_AMALAFRID@"
+      ]
+    },
+    {
+      "id": "I350158016369",
+      "kind": "INDI",
+      "before": "85b58d4cf2d486109281c1f196706c05c27bacae2f831facab02705263e72386",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_AMALAFRID@",
+        "1 SOUR @S_LAA_B128_RODELINDA@"
+      ]
+    },
+    {
+      "id": "I350158016004",
+      "kind": "INDI",
+      "before": "7cb2ce19f170ab546f97190668bcd4b6be828e06e5d31fcf548c1f17d56fca96",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_AMALAFRID@",
+        "1 SOUR @S_LAA_B128_RODELINDA@"
+      ]
+    },
+    {
+      "id": "I350158015961",
+      "kind": "INDI",
+      "before": "21b72c3eace5a51d02e7b0a2cc6f7f21c981d9f635af14bfc6357c1332941c57",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_RODELINDA@"
+      ]
+    },
+    {
+      "id": "I40538615350",
+      "kind": "INDI",
+      "before": "83e9211d0a76d922d62231c5e696b87ee6d162ad2cd164fc3206dcbbe896c29c",
+      "drop": [
+        "1 FAMS @F2475@",
+        "1 FAMS @F44@"
+      ],
+      "add": [
+        "1 FAMS @F44@"
+      ]
+    },
+    {
+      "id": "I40538615923",
+      "kind": "INDI",
+      "before": "ba74a48cc623df00adb66c35f55c57da6450a545892b1ef441c6aad5f5f55a6c",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 9 OCT 1680\n2 PLAC Nocé, Orne, France",
+        "1 BURI\n2 DATE 8 OCT 1680\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I40538615534",
+      "kind": "INDI",
+      "before": "cb1199c8604b15014a58b9b02e801cf73718cb546eaa11c7ee88524c8bb70144",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 25 NOV 1685\n2 PLAC Nocé, Orne, France",
+        "1 BURI\n2 DATE 25 NOV 1685\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I40538615928",
+      "kind": "INDI",
+      "before": "c604f12359904ede38e6cf883648c681078cbc5266c606571a3fd88fac0b3603",
+      "drop": [
+        "1 FAMC @F2475@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F44@",
+        "1 BIRT\n2 DATE ABT 1667",
+        "1 DEAT\n2 DATE BEF 27 JAN 1717",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_PASQUIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pasquier /Laporte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 SEP 1635\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 BAPM\n2 DATE 17 SEP 1635\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 FAMC @F53@",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_JEAN_1638",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Laporte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 JAN 1638\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 BAPM\n2 DATE 20 JAN 1638\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 FAMC @F53@",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Laporte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 OCT 1643\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 BAPM\n2 DATE 16 OCT 1643\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 FAMC @F53@",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_LOUYSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louyse /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 APR 1646\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 BAPM\n2 DATE 8 APR 1646\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 FAMC @F53@",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 SEP 1650\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 BAPM\n2 DATE 2 SEP 1650\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 FAMC @F53@",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_JEAN_1674",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Laporte/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 FEB 1674\n2 PLAC Sorel, Québec, Canada",
+        "1 FAMC @F44@",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B128_LAPORTE_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Laporte/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1682\n2 PLAC Boucherville, Québec, Canada",
+        "1 DEAT\n2 DATE 28 NOV 1683",
+        "1 BURI\n2 DATE 1 DEC 1683\n2 PLAC Boucherville, Québec, Canada",
+        "1 FAMC @F44@",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
+      ]
+    },
+    {
+      "id": "I40539090808",
+      "kind": "INDI",
+      "before": "829216df13d7f6ff5eb6df6b02028b8be0325a81cfb0be9860f12911c91c3daa",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE BEF 1 MAR 1676",
+        "1 BAPM\n2 DATE 28 FEB 1676\n2 PLAC Montréal, Québec, Canada",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -98224,10 +98591,35 @@
       "drop": [
         "1 CHIL @I40539090801@",
         "1 CHIL @I40539090803@",
-        "1 CHIL @I40539090802@"
+        "1 CHIL @I40539090802@",
+        "1 CHIL @I40539090805@",
+        "1 CHIL @I40539090800@",
+        "1 CHIL @I40539090795@",
+        "1 CHIL @I40539090806@",
+        "1 CHIL @I40539090810@",
+        "1 CHIL @I40538615917@",
+        "1 CHIL @I40539090796@",
+        "1 CHIL @I40539090804@",
+        "1 CHIL @I40539090799@",
+        "1 CHIL @I40539090808@",
+        "1 CHIL @I40539090797@",
+        "1 MARR"
       ],
       "add": [
-        "1 SOUR @S_LAA_MONTREAL_CENSUS_LAPORTE_1666@"
+        "1 CHIL @I40539090805@",
+        "1 CHIL @I40539090800@",
+        "1 CHIL @I40539090795@",
+        "1 CHIL @I40539090806@",
+        "1 CHIL @I40538615917@",
+        "1 CHIL @I40538615928@",
+        "1 CHIL @I40539090799@",
+        "1 CHIL @I40539090808@",
+        "1 CHIL @I40539090797@",
+        "1 SOUR @S_LAA_MONTREAL_CENSUS_LAPORTE_1666@",
+        "1 SOUR @S_LAA_B128_LAPORTE_GFAN@",
+        "1 MARR\n2 DATE 3 SEP 1657\n2 PLAC Montréal, Notre-Dame, Québec, Canada",
+        "1 CHIL @I_LAA_B128_LAPORTE_JEAN_1674@",
+        "1 CHIL @I_LAA_B128_LAPORTE_JEANNE@"
       ]
     },
     {
@@ -134409,6 +134801,129 @@
       ]
     },
     {
+      "id": "F2724",
+      "kind": "FAM",
+      "before": "d43a766b3e74535770fe4dce2dd5290ee998f78e8b3518a89395586f8cb4f40f",
+      "drop": [
+        "1 CHIL @I350158016997@"
+      ],
+      "add": [
+        "1 CHIL @I350158016997@",
+        "1 SOUR @S_LAA_B128_ORIGO@",
+        "1 CHIL @I_LAA_B128_YBOR@"
+      ]
+    },
+    {
+      "id": "F2718",
+      "kind": "FAM",
+      "before": "cce0275f1ca967f50f357b03883b8c254e8b3b9d4826ff74f52fff423e7b2fb8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_ORIGO@"
+      ]
+    },
+    {
+      "id": "F2716",
+      "kind": "FAM",
+      "before": "da7b4b9c81511f9c392adf48f117c6e1f5644f16473c669615797a0bfca1194d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_FOSTER@"
+      ]
+    },
+    {
+      "id": "F2722",
+      "kind": "FAM",
+      "before": "5b96152ff6a827a96c6d09e6510b64fd30097645172e9bb44b245c3984c166c4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F2719",
+      "kind": "FAM",
+      "before": "35f7e88e62f9adfa35fc7b34f9195d2b2d325e1db32e823f4a12298eb0be2369",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F2726",
+      "kind": "FAM",
+      "before": "3ea6b50fa21831645c9306d513e715be54c919bd4cf9d5621b3620cfb990fc5c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F2730",
+      "kind": "FAM",
+      "before": "7fa3144a5cf5811c1f06881d749ceee5e7d7d9f6997c20ffe6fcc632e46c7aa0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_SUCCESSION@"
+      ]
+    },
+    {
+      "id": "F_LAA_B128_AMALAFRIDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B128_AMALAFRIDA@",
+        "1 CHIL @I350158026868@",
+        "1 CHIL @I_LAA_B128_THEODAHAD@",
+        "1 SOUR @S_LAA_B128_PROCOPIUS@",
+        "1 SOUR @S_LAA_B128_JORDANES299@"
+      ]
+    },
+    {
+      "id": "F2510",
+      "kind": "FAM",
+      "before": "48e1c07edbb98f5a849434746eb9afce42cd951fd4fc2bedbe57d247b29b27e7",
+      "drop": [
+        "1 CHIL @I350158016369@"
+      ],
+      "add": [
+        "1 CHIL @I350158016369@",
+        "1 SOUR @S_LAA_B128_PROCOPIUS@",
+        "1 CHIL @I_LAA_B128_AMALAFRID@",
+        "1 SOUR @S_LAA_B128_AMALAFRID@",
+        "1 SOUR @S_LAA_B128_RODELINDA@"
+      ]
+    },
+    {
+      "id": "F1123",
+      "kind": "FAM",
+      "before": "8b49447958998f9f9996d244a485ace11672cab52655e6981f57b95109d707d5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B128_RODELINDA@"
+      ]
+    },
+    {
+      "id": "F53",
+      "kind": "FAM",
+      "before": "5ede12c88f60d3250fcf46c49a50536acdc60fac0458cd7667d200464fe7bb34",
+      "drop": [
+        "1 CHIL @I40538615338@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I40538615919@",
+        "1 MARR\n2 DATE 7 JUN 1626\n2 PLAC Nocé, Saint-Martin, Orne, France",
+        "1 SOUR @S_LAA_B128_LAPORTE_FO@",
+        "1 CHIL @I_LAA_B128_LAPORTE_PASQUIER@",
+        "1 CHIL @I_LAA_B128_LAPORTE_JEAN_1638@",
+        "1 CHIL @I_LAA_B128_LAPORTE_CLAUDE@",
+        "1 CHIL @I_LAA_B128_LAPORTE_LOUYSE@",
+        "1 CHIL @I_LAA_B128_LAPORTE_MARIE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -134860,6 +135375,26 @@
       ]
     },
     {
+      "id": "S_LAA_B128_LAPORTE_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 2660, FQSG reproduction: Nocé Saint-Martin parents’ 7 Jun 1626 marriage, elder Jacques burial 8 Oct 1680, Marie death and burial 25 Nov 1685; five baptized siblings and immigrant Jacques baptism 5 Mar 1627. Original registers not inspected.",
+        "1 WWW https://www.mesaieux.com/pionnier/jacques_laporte-st-georges/2660_0_m"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_LAPORTE_ESTHER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine Esther Coindriau 1115: distinct Jacques de Laporte buried 3 Sep 1663 age 48 at Ars-en-Ré; Renée baptized 23 Jan 1642. Not immigrant Jacques Laporte-St-Georges born 1627.",
+        "1 WWW https://www.mesaieux.com/pioneer/esther_coindriau/1115_0_f"
+      ]
+    },
+    {
       "id": "S_LAA_LAPORTE_AUBUCHON_1701",
       "kind": "SOUR",
       "before": null,
@@ -134867,6 +135402,16 @@
       "add": [
         "1 TITL Aubuchon proceeding naming Catherine de Laporte, 8 March 1701",
         "1 WWW https://begonia-grouper-6pax.squarespace.com/blog/philibert-couillaud-roquebrune"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_LAPORTE_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 3067 and 409 (Mémoires SGCF, PRDH-RAB, Parchemin): one Jacques–Marie Hamelin couple, Nocé 7 Jun 1626; one Jacques–Nicole Duchesne 3 Sep 1657, eleven children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=409"
       ]
     },
     {
@@ -140087,6 +140632,16 @@
       "add": [
         "1 TITL Cited parish marriage and household extracts, Marie-Anne Perrault",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Perrault_Marie-Anne&pid=110140"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_LAPORTE_JB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6921: Jean-Baptiste Laporte son of Louis and Marie Madeleine Massot, with 1720 and 1743 marriages; separate from Jacques and Nicole’s son Jean born 1674.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6921"
       ]
     },
     {
@@ -172328,6 +172883,86 @@
       ]
     },
     {
+      "id": "S_LAA_B128_ORIGO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Traditional Lombard origin legend: Origo Gentis Langobardorum sections 1–2 (seventh century). Gambara mother of Ybor and Agio; Agilmund son of Agio; dates not supplied.",
+        "1 WWW https://la.wikisource.org/wiki/Origo_Gentis_Langobardorum"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_FOSTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul the Deacon, Historia Langobardorum I.15–17: Lamissio was rescued and raised by Agelmund; traditional foster relationship, not biological descent.",
+        "1 WWW https://www.elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_SUCCESSION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Origo Gentis Langobardorum 2–4 and Paul I.18–20: Lamissio, Lethu, Hildeoc and Godehoc succession is not proof of every father-son link. Lamissio–Lethu and Hildeoc–Godehoc parentage are unverified.",
+        "1 WWW https://la.wikisource.org/wiki/Origo_Gentis_Langobardorum"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_JORDANES299",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jordanes, Getica 299: Amalafrida was Theodoric’s sister, mother of Theodahad and Amalaberga, and wife of Thrasamund.",
+        "1 WWW https://sourcebooks.web.fordham.edu/source/jordanes-historygoths.asp"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_CASSIODORUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cassiodorus, Variae IX.1, Athalaric to Hilderic (527): Amalafrida, widow of Thrasamund, was already deceased; death exact year uncertain.",
+        "1 WWW https://biblioteca.scriptorium.ro/cassiodorus/the_letters_of_cassiodorus/book_ix/1_king"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_PROCOPIUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Procopius, Wars V.12.22 and V.13.1–2: Amalaberga daughter of Amalafrida, wife of Hermanfrid, sister of Theodahad; alive after 526, exact death unknown.",
+        "1 WWW https://gutenberg.pglaf.org/2/0/2/9/20298/20298-h/20298-h.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_AMALAFRID",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Procopius, Wars VIII.25.11–12: Amalafrid, son of Hermanfrid and grandson of Amalafrida; his unnamed sister was betrothed to Audoin. Her identity with Rodelinda remains uncertain.",
+        "1 WWW https://moderntranslationproject.com/procopius/history-of-the-wars/dewing/book-8/"
+      ]
+    },
+    {
+      "id": "S_LAA_B128_RODELINDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul the Deacon, Historia Langobardorum I.27 names Rodelinda wife of Audoin and mother of Alboin. Procopius VIII.25 calls the betrothed Thuringian princess unnamed; equivalence and Grasulf parentage unverified.",
+        "1 WWW https://www.elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -175779,6 +176414,94 @@
       "retire": true
     },
     {
+      "id": "I40539090792",
+      "kind": "INDI",
+      "before": "d6e2924f9a3299ba8016c36f462373e4d123aa762ba6f184f27600c564206aab",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090794",
+      "kind": "INDI",
+      "before": "ec2023317f20fba659685528731da03c947c464f227b6234315df71c997904e7",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615338",
+      "kind": "INDI",
+      "before": "b4ef632d8ae1be16bf78a6a4613ae8b2fe715b431b3e6b7ae7388bc4f4b803e6",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090796",
+      "kind": "INDI",
+      "before": "50499467a16958869b7d751427d72fe964cd27923c713fc944b8977ea1cb62a8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090810",
+      "kind": "INDI",
+      "before": "8b0dfc1fe3ff59170da1cc063ed6b3103b74e6a4ffcf64600dc0ab984748bab4",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090804",
+      "kind": "INDI",
+      "before": "f34de79e6aca081303f385ab8ce1c1634fe409a3bda3fb57072e1683661cbd6c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090811",
+      "kind": "INDI",
+      "before": "6431ee5cd3ee04ab8c31fad13c41ee098e1f34b82949cf3a430515d6fddea3b8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40539090812",
+      "kind": "INDI",
+      "before": "2437066fef9972ff14f1140eba08ca03ec1db46f0ef4da2b7683bd3346e58792",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F45",
+      "kind": "FAM",
+      "before": "78caef58fa265b22b44498d02d1305467eb8094365766502731d9e54318abc94",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2475",
+      "kind": "FAM",
+      "before": "52ce42ea0236727c0ca6fec35f3b63de4f20889ad1f93073f0acf5264fd87dff",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2519",
+      "kind": "FAM",
+      "before": "3569cc46af8203edadfd6be84beca1dd1f8e23a517133b9934bdae8f29273a7b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -176223,6 +176946,30 @@
     [
       "I352460265920",
       "I350039331805"
+    ],
+    [
+      "I40539090792",
+      "I40538615923"
+    ],
+    [
+      "I40539090794",
+      "I40538615534"
+    ],
+    [
+      "I40538615338",
+      "I40538615919"
+    ],
+    [
+      "I40539090796",
+      "I40538615928"
+    ],
+    [
+      "I40539090810",
+      "I40539090806"
+    ],
+    [
+      "I40539090804",
+      "I40538615918"
     ]
   ],
   "aliasHistoricalYears": [

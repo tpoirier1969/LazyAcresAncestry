@@ -102,7 +102,7 @@ assert(after.families.get('F199').children.includes('I_LAA_MARIE_POIRIER_BERNARD
 assert(patch.aliases.some(([from,to])=>from==='I40539090803'&&to==='I40538615919'));
 const retiredIds=['I40539090801','I40539090802','I40539090803'];
 for(const id of retiredIds) assert(!after.individuals.has(id));
-assert.deepEqual(after.families.get('F44').children,before.families.get('F44').children.filter(id=>!retiredIds.includes(id)));
+assert.deepEqual(after.families.get('F44').children,['I40539090805','I40539090800','I40539090795','I40539090806','I40538615917','I40538615928','I40539090799','I40539090808','I40539090797','I_LAA_B128_LAPORTE_JEAN_1674','I_LAA_B128_LAPORTE_JEANNE']);
 assert.deepEqual(after.families.get('F2478').children,before.families.get('F2478').children.filter(id=>id!=='I40538615349'));
 assert(!after.individuals.get('I40538615349').famc.some(x=>x.familyId==='F2478'));
 for (const aliases of [

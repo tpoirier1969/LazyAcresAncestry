@@ -1,0 +1,18 @@
+import assert from 'node:assert/strict';
+import {readFileSync,readdirSync} from 'node:fs';
+import {applyPublicGenealogyRelease,gedcomBlocks,gedcomHeader} from '../src/public-genealogy-release.js';
+import {reconcileGedcom} from '../src/gedcom-reconciliation.js';
+import {parseGedcomFamilies,validateGedcomFamilyGraph} from '../src/gedcom-family-parser.js';
+const source=readFileSync(readdirSync(new URL('..',import.meta.url)).find(p=>p.endsWith('.ged')),'utf8');
+const patch=JSON.parse(readFileSync(new URL('../data/public-genealogy-release.json',import.meta.url),'utf8'));
+const txt=await applyPublicGenealogyRelease(reconcileGedcom(source),patch),x=parseGedcomFamilies(txt),blocks=new Map(gedcomBlocks(txt).map(b=>[gedcomHeader(b)?.[1],b]));
+assert.deepEqual(validateGedcomFamilyGraph(x),[]);
+assert(x.families.get('F2724').children.includes('I_LAA_B128_YBOR'));
+assert(!x.individuals.get('I350158017181').birth?.date);
+assert.equal(x.families.get('F_LAA_B128_AMALAFRIDA').wife,'I_LAA_B128_AMALAFRIDA');
+assert.deepEqual(x.families.get('F_LAA_B128_AMALAFRIDA').children,['I350158026868','I_LAA_B128_THEODAHAD']);
+assert.equal(x.individuals.get('I350158026868').death.date,'AFT 526');
+assert(x.families.get('F2510').children.includes('I_LAA_B128_AMALAFRID'));
+assert.match(blocks.get('S_LAA_B128_FOSTER'),/not biological descent/);
+assert.match(blocks.get('S_LAA_B128_RODELINDA'),/unverified/);
+console.log('Lombard ancestry validated',x.individuals.size,x.families.size);

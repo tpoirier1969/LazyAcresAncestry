@@ -115835,7 +115835,9 @@
         "1 DEAT\n2 DATE 19 APR 843\n2 PLAC Tours, France",
         "1 SOUR @S_LAA_B159_JUDITH_EMPRESS@",
         "1 FAMS @F_LAA_B159_LOUIS_JUDITH@",
-        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 FAMC @F_LAA_B208_WELF_HEILWIG@",
+        "1 SOUR @S_LAA_B208_WELF@"
       ]
     },
     {
@@ -133345,7 +133347,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 864",
         "1 SOUR @S_LAA_B197_HUGH_TOURS@",
-        "1 FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+        "1 FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@",
+        "1 FAMS @F_LAA_B208_CONRAD_ADELAIDE@",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@"
       ]
     },
     {
@@ -136332,7 +136336,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE 937",
         "1 SOUR @S_LAA_B207_BURGUNDY@",
-        "1 FAMS @F_LAA_B207_RUDOLF_BERTA@"
+        "1 FAMS @F_LAA_B207_RUDOLF_BERTA@",
+        "1 FAMC @F_LAA_B208_RUDOLF_I@",
+        "1 SOUR @S_LAA_B208_RUDOLF_I@"
       ]
     },
     {
@@ -136416,6 +136422,306 @@
         "1 BIRT\n2 DATE ABT 1668",
         "1 BURI\n2 DATE 13 JUN 1742\n2 PLAC Alvajärvi, Viitasaari, Finland",
         "1 SOUR @S_LAA_B207_PUURUNEN_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_RUDOLF_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolf I /of Burgundy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 911",
+        "1 SOUR @S_LAA_B208_RUDOLF_I@",
+        "1 FAMS @F_LAA_B208_RUDOLF_I@",
+        "1 FAMC @F_LAA_B208_CONRAD_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_CONRAD_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Conrad II /of Auxerre/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 864",
+        "1 SOUR @S_LAA_B208_RUDOLF_I@",
+        "1 FAMS @F_LAA_B208_CONRAD_II@",
+        "1 FAMC @F_LAA_B208_CONRAD_I_FATHER@",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_CONRAD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Conrad I /Welf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 862",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@",
+        "1 FAMS @F_LAA_B208_CONRAD_I_FATHER@",
+        "1 FAMS @F_LAA_B208_CONRAD_ADELAIDE@",
+        "1 FAMC @F_LAA_B208_WELF_HEILWIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_HUGH_ABBOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugh /Welf/ (the Abbot)",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 12 MAY 886",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@",
+        "1 FAMC @F_LAA_B208_CONRAD_ADELAIDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_WELF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Welf //",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 825",
+        "1 SOUR @S_LAA_B208_WELF@",
+        "1 FAMS @F_LAA_B208_WELF_HEILWIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_HEILWIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heilwig //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 833",
+        "1 SOUR @S_LAA_B208_HEILWIG@",
+        "1 FAMS @F_LAA_B208_WELF_HEILWIG@",
+        "1 SOUR @S_LAA_B208_WELF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_RUDOLF_WELF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolf /Welf/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 6 JAN 866",
+        "1 SOUR @S_LAA_B208_WELF@",
+        "1 FAMC @F_LAA_B208_WELF_HEILWIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_HEMMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hemma (Emma) /Welf/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 31 JAN 876\n2 PLAC Regensburg",
+        "1 SOUR @S_LAA_B208_WELF@",
+        "1 FAMC @F_LAA_B208_WELF_HEILWIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_WALBORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Johansdotter /Niska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1712\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 FAMS @F2675@",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_WALBORG_D",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg Jacobsdotter /Niska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1746\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 FAMC @F2675@",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Jacobsdotter /Niska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 FEB 1751\n2 PLAC Oulu, Finland",
+        "1 DEAT\n2 DATE ABT 1763",
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 FAMC @F2675@",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_JACOB_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Jacobsson /Niska/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_238@",
+        "1 FAMS @F_LAA_B208_JACOB_FATHER@",
+        "1 FAMS @F_LAA_B208_JACOB_STEP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_BEATA_KARCK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Andersdotter /Karck/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_238@",
+        "1 FAMS @F_LAA_B208_JACOB_STEP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henriksson /Niska/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 FAMS @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_ANNA_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Isaksdotter /Sinius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1689\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT1731@",
+        "1 FAMS @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Johansdotter /Niska/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_ANNA_D",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Niska/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Johansson /Niska/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1728\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B208_JOHAN_ANNA@",
+        "1 FAMS @F_LAA_B208_HENRIK_CHRISTINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_CHRISTINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christina Andersdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 JAN 1725",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "1 FAMS @F_LAA_B208_HENRIK_CHRISTINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_JOHAN_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henriksson /Niska/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAR 1757\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B208_HENRIK_CHRISTINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B208_ANNA_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henriksdotter /Niska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 DEC 1758\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B208_HENRIK_CHRISTINA@"
+      ]
+    },
+    {
+      "id": "I352459907312",
+      "kind": "INDI",
+      "before": "8bbe028b3dd2ae4e519982c49974d6ca99c8dc608c3829b7599efa29a16218d4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 FAMC @F_LAA_B208_JACOB_FATHER@"
+      ]
+    },
+    {
+      "id": "I352287066700",
+      "kind": "INDI",
+      "before": "f7bef4309aad77b2bfacd4f16b62375d600a42cb4b35c7dc45481ed72db13db5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B208_OULU_RK1760@"
       ]
     },
     {
@@ -186684,6 +186990,133 @@
       ]
     },
     {
+      "id": "F_LAA_B208_RUDOLF_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_RUDOLF_I@",
+        "1 CHIL @I_LAA_B207_RUDOLF_II@",
+        "1 SOUR @S_LAA_B208_RUDOLF_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_CONRAD_II@",
+        "1 CHIL @I_LAA_B208_RUDOLF_I@",
+        "1 SOUR @S_LAA_B208_RUDOLF_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_I_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_CONRAD_I@",
+        "1 CHIL @I_LAA_B208_CONRAD_II@",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_ADELAIDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_CONRAD_I@",
+        "1 WIFE @I_LAA_B197_ADELAIDE_TOURS@",
+        "1 CHIL @I_LAA_B208_HUGH_ABBOT@",
+        "1 SOUR @S_LAA_B208_CONRAD_WELF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_WELF_HEILWIG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_WELF@",
+        "1 WIFE @I_LAA_B208_HEILWIG@",
+        "1 CHIL @I_LAA_B159_JUDITH_WELF@",
+        "1 CHIL @I_LAA_B208_CONRAD_I@",
+        "1 CHIL @I_LAA_B208_RUDOLF_WELF@",
+        "1 CHIL @I_LAA_B208_HEMMA@",
+        "1 SOUR @S_LAA_B208_WELF@"
+      ]
+    },
+    {
+      "id": "F2675",
+      "kind": "FAM",
+      "before": "ce25cd42ef88c24dee90c8ed8fcd52ff830775657719eaa43e046ba5950f5965",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B208_WALBORG@",
+        "1 MARR\n2 DATE 25 APR 1738\n2 PLAC Oulu, Finland",
+        "1 CHIL @I_LAA_B208_WALBORG_D@",
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 CHIL @I_LAA_B208_MARGETA@",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_JACOB_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_JACOB_SR@",
+        "1 CHIL @I352459907312@",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_238@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_JACOB_STEP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_JACOB_SR@",
+        "1 WIFE @I_LAA_B208_BEATA_KARCK@",
+        "1 MARR\n2 DATE 12 MAR 1727\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT1731@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_JOHAN_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_JOHAN@",
+        "1 WIFE @I_LAA_B208_ANNA_SINIUS@",
+        "1 CHIL @I_LAA_B208_WALBORG@",
+        "1 CHIL @I_LAA_B208_SUSANNA@",
+        "1 CHIL @I_LAA_B208_ANNA_D@",
+        "1 CHIL @I_LAA_B208_HENRIK@",
+        "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B208_HENRIK_CHRISTINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B208_HENRIK@",
+        "1 WIFE @I_LAA_B208_CHRISTINA@",
+        "1 CHIL @I_LAA_B208_JOHAN_H@",
+        "1 CHIL @I_LAA_B208_ANNA_H@",
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -235087,6 +235520,16 @@
       ]
     },
     {
+      "id": "S_LAA_B208_WELF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thegan c26/c36 MGH SS II pp.596–597 and Annales Regni Francorum 819 p.150 identify Judith’s parents Welf and Heilwig; Annales Bertiniani 830 names brother Conrad, Annales Xantenses 827 names sister Hemma. Both shared parent identities for siblings inferred.",
+        "1 WWW https://fasg.org/projects/henryproject/data/welf0000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B185_WITGER303",
       "kind": "SOUR",
       "before": null,
@@ -240607,6 +241050,16 @@
       ]
     },
     {
+      "id": "S_LAA_B208_CONRAD_WELF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annales Xantenses 866 p.23 and Regino Chronicon 866 p.91 identify Conrad II as son of Conrad (brother of Judith). Heric Miracula S Germani MGH SS XIII p.401 names older Conrad’s wife Adélaïde. Annales Bertiniani 864 p.71 names Hugh as son of Lothair II’s maternal aunt; Henry Project reconstruction.",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober100.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B197_BASIA_1762454",
       "kind": "SOUR",
       "before": null,
@@ -242017,6 +242470,16 @@
       ]
     },
     {
+      "id": "S_LAA_B208_RUDOLF_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hermann Chronicle 912 MGH SS V p.111 identifies Rudolf II as son of Rudolf I. Regino Chronicon 888 p.130 and Annales Fuldenses 888 p.116 name Rudolf I’s father Conrad, plus abbot catalogue MGH SS XIII p.745.",
+        "1 WWW https://mail.fmg.ac/Projects/MedLands/BURGUNDY%20KINGS.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B207_BERTA",
       "kind": "SOUR",
       "before": null,
@@ -242044,6 +242507,66 @@
       "add": [
         "1 TITL Original Viitasaari death register 1731–1780 UK594 scan13 entry83: Eric Puurunen, farmer, Alvajärvi, died 6 Jun 1742, buried 13 Jun, age74.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/viitasaari/kuolleet_1731-1780_uk594/13.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_HEILWIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Translatio S Pusinnae MGH SS II names Heilwig, abbess of Chelles; Henry Project documentary account.",
+        "1 WWW https://fasg.org/projects/henryproject/data/heilw000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_OULU_RK1760",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Oulu RK 1760–65 IK129 scan174 p169: Jacob b1702, wife Walborg b1712, daughters Walborg, Beata and Margeta. Daughter Walborg’s birth year in scan differs from transcript; Margeta death year difficult to read.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulu/rippikirja_1760-1765_tksrk_ik129/174.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_OULU_RK1731_169",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Oulu RK 1731–41 IK128 scan176 p169: Johan Henriksson Niska and wife Anna Sinius, daughters Walborg, Susanna, Anna, son-in-law Jacob Niska.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulu/rippikirja_1731-1741_tksrk_ik128/176.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_OULU_TRANSCRIPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulu communion register source-citing transcription RK1760 p169; bride born 1712, marriage 25 Apr 1738, daughters including dates as transcribed. Original scan corroborates core family relationships.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulu_rk1760"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_OULU_RK1731_238",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Oulu RK 1731–41 IK128 scan245 p238: Jacob Jacobsson Niska, wife Beata Karck, son Jacob; marriage dated 1727 in source-citing transcript, later than son’s birth.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulu/rippikirja_1731-1741_tksrk_ik128/245.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B208_OULU_TRANSCRIPT1731",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulu RK1731 pp169 and238 detailed source-citing transcription: Anna Isaksdotter Sinius b1689 Sotkamo, stepwife Beata Andersdotter Karck marriage 12 Mar 1727.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulu_rk1731"
       ]
     },
     {

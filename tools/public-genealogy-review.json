@@ -45108,7 +45108,9 @@
       "id": "I_LAA_B159_JUDITH_WELF",
       "take": [
         "FAMS @F_LAA_B159_LOUIS_JUDITH@",
-        "SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+        "SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "FAMC @F_LAA_B208_WELF_HEILWIG@",
+        "SOUR @S_LAA_B208_WELF@"
       ],
       "drop": []
     },
@@ -55622,7 +55624,9 @@
     {
       "id": "I_LAA_B197_ADELAIDE_TOURS",
       "take": [
-        "FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+        "FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@",
+        "FAMS @F_LAA_B208_CONRAD_ADELAIDE@",
+        "SOUR @S_LAA_B208_CONRAD_WELF@"
       ],
       "drop": []
     },
@@ -57424,7 +57428,9 @@
       "id": "I_LAA_B207_RUDOLF_II",
       "take": [
         "OCCU King of Burgundy",
-        "FAMS @F_LAA_B207_RUDOLF_BERTA@"
+        "FAMS @F_LAA_B207_RUDOLF_BERTA@",
+        "FAMC @F_LAA_B208_RUDOLF_I@",
+        "SOUR @S_LAA_B208_RUDOLF_I@"
       ],
       "drop": []
     },
@@ -57489,6 +57495,195 @@
       "drop": [
         "BIRT"
       ]
+    },
+    {
+      "id": "I_LAA_B208_RUDOLF_I",
+      "take": [
+        "OCCU King of Burgundy",
+        "FAMS @F_LAA_B208_RUDOLF_I@",
+        "FAMC @F_LAA_B208_CONRAD_II@",
+        "NOTE Death placed in 911 or 912 by different chronicles. His wife Willa is named in a charter but not proven mother of Rudolf II."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_CONRAD_II",
+      "take": [
+        "OCCU Count of Auxerre",
+        "FAMS @F_LAA_B208_CONRAD_II@",
+        "FAMC @F_LAA_B208_CONRAD_I_FATHER@",
+        "SOUR @S_LAA_B208_CONRAD_WELF@",
+        "NOTE His wife Waldrada appears in a charter of 877; she is not established as Rudolf I’s mother. Adelaide is his father’s documented wife, but her maternity of Conrad II is not explicit."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_CONRAD_I",
+      "take": [
+        "OCCU Count",
+        "FAMS @F_LAA_B208_CONRAD_I_FATHER@",
+        "FAMS @F_LAA_B208_CONRAD_ADELAIDE@",
+        "FAMC @F_LAA_B208_WELF_HEILWIG@",
+        "NOTE Sibling relationship to Judith is documented; common parent attribution is inferred, not independently stated for this person."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_HUGH_ABBOT",
+      "take": [
+        "OCCU Abbot",
+        "FAMC @F_LAA_B208_CONRAD_ADELAIDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_WELF",
+      "take": [
+        "OCCU Count",
+        "FAMS @F_LAA_B208_WELF_HEILWIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_HEILWIG",
+      "take": [
+        "OCCU Abbess of Chelles",
+        "FAMS @F_LAA_B208_WELF_HEILWIG@",
+        "SOUR @S_LAA_B208_WELF@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_RUDOLF_WELF",
+      "take": [
+        "OCCU Count and abbot",
+        "FAMC @F_LAA_B208_WELF_HEILWIG@",
+        "NOTE Sibling relationship to Judith is documented; common parent attribution is inferred, not independently stated for this person."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_HEMMA",
+      "take": [
+        "FAMC @F_LAA_B208_WELF_HEILWIG@",
+        "NOTE Sibling relationship to Judith is documented; common parent attribution is inferred, not independently stated for this person."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_WALBORG",
+      "take": [
+        "FAMS @F2675@",
+        "SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_WALBORG_D",
+      "take": [
+        "FAMC @F2675@",
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "NOTE Transcription gives 4 Jan 1746; original communion register year appears 1748. Original baptism required to establish exact date."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_MARGETA",
+      "take": [
+        "FAMC @F2675@",
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "NOTE Transcript gives death 6 Jun 1763; original register year unclear (1763/1764)."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_JACOB_SR",
+      "take": [
+        "FAMS @F_LAA_B208_JACOB_FATHER@",
+        "FAMS @F_LAA_B208_JACOB_STEP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_BEATA_KARCK",
+      "take": [
+        "FAMS @F_LAA_B208_JACOB_STEP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_JOHAN",
+      "take": [
+        "FAMS @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_ANNA_SINIUS",
+      "take": [
+        "FAMS @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_SUSANNA",
+      "take": [
+        "FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_ANNA_D",
+      "take": [
+        "FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_HENRIK",
+      "take": [
+        "FAMC @F_LAA_B208_JOHAN_ANNA@",
+        "FAMS @F_LAA_B208_HENRIK_CHRISTINA@",
+        "NOTE Detailed transcript gives 19 May 1728, but RK1760 gives 1727; exact baptism should resolve."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_CHRISTINA",
+      "take": [
+        "FAMS @F_LAA_B208_HENRIK_CHRISTINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_JOHAN_H",
+      "take": [
+        "FAMC @F_LAA_B208_HENRIK_CHRISTINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B208_ANNA_H",
+      "take": [
+        "FAMC @F_LAA_B208_HENRIK_CHRISTINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352459907312",
+      "take": [
+        "SOUR @S_LAA_B208_OULU_RK1760@",
+        "FAMC @F_LAA_B208_JACOB_FATHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287066700",
+      "take": [
+        "SOUR @S_LAA_B208_OULU_RK1760@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -77235,6 +77430,70 @@
       "take": [
         "SOUR @S_LAA_B207_SORVARI_RK@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_RUDOLF_I",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_I_FATHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_CONRAD_ADELAIDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_WELF_HEILWIG",
+      "take": [
+        "NOTE Both parents are explicit for Judith. Relationships of her siblings are supported; their shared parents are conventional historical inference, not individually named in contemporary records."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2675",
+      "take": [
+        "WIFE @I_LAA_B208_WALBORG@",
+        "MARR",
+        "CHIL @I_LAA_B208_WALBORG_D@",
+        "SOUR @S_LAA_B208_OULU_RK1760@",
+        "CHIL @I_LAA_B208_MARGETA@",
+        "SOUR @S_LAA_B208_OULU_RK1731_169@",
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_JACOB_FATHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_JACOB_STEP",
+      "take": [
+        "NOTE Marriage after the son Jacob’s 1702 birth; Beata is stepmother, his birth mother not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_JOHAN_ANNA",
+      "take": [
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B208_HENRIK_CHRISTINA",
+      "take": [],
       "drop": []
     }
   ],

@@ -136782,9 +136782,17 @@
       "id": "I352287066700",
       "kind": "INDI",
       "before": "f7bef4309aad77b2bfacd4f16b62375d600a42cb4b35c7dc45481ed72db13db5",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B208_OULU_RK1760@"
+        "1 SOUR @S_LAA_B208_OULU_RK1760@",
+        "1 NAME Pieta Jaakontytär /Niska/",
+        "1 BIRT\n2 DATE ABT 1749",
+        "1 SOUR @S_LAA_B239_RK1782@",
+        "1 SOUR @S_LAA_B239_RK1788@",
+        "1 SOUR @S_LAA_B239_WIDOW@",
+        "1 SOUR @S_LAA_B239_NISKA_CONFLICT@"
       ]
     },
     {
@@ -145219,6 +145227,185 @@
         "1 DEAT\n2 DATE 10 APR 1766\n2 PLAC Paavola, Finland",
         "1 SOUR @S_LAA_B238_PUDAS1763@",
         "1 FAMC @F1561@"
+      ]
+    },
+    {
+      "id": "I352287066449",
+      "kind": "INDI",
+      "before": "d5a91141577c2058b249d39fe0d3ca50d7935289a9ed86f5669cef2d63a87858",
+      "drop": [
+        "1 FAMS @F1361@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B239_ASSOC@",
+        "1 SOUR @S_LAA_B239_RK1782@",
+        "1 SOUR @S_LAA_B239_RK1788@"
+      ]
+    },
+    {
+      "id": "I352287066521",
+      "kind": "INDI",
+      "before": "e4497547ccba5596908db8d7c93cbc77d2bcad3bf2a1b1432f9e8295fa79da03",
+      "drop": [
+        "1 FAMC @F1361@"
+      ],
+      "add": [
+        "1 FAMC @F1409@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr /Silvasti/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 OCT 1784\n2 PLAC Kalajoki, Finland",
+        "1 DEAT\n2 DATE 9 FEB 1785\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F1409@",
+        "1 SOUR @S_LAA_B239_RK1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_SIGFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigfrid /Silvasti/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 DEC 1785\n2 PLAC Kalajoki, Finland",
+        "1 DEAT\n2 DATE 12 MAR 1787\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F1409@",
+        "1 SOUR @S_LAA_B239_RK1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_BEATA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata /Silvasti/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 NOV 1787\n2 PLAC Kalajoki, Finland",
+        "1 DEAT\n2 DATE 28 APR 1788\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F1409@",
+        "1 SOUR @S_LAA_B239_RK1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Pehrsdotter /Silvasti/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 APR 1757\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F1357@",
+        "1 SOUR @S_LAA_B239_RK1782@",
+        "1 FAMS @F_LAA_B239_JOHAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Pehrsdotter /Silvasti/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 AUG 1762\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F1357@",
+        "1 SOUR @S_LAA_B239_RK1782@",
+        "1 FAMS @F_LAA_B239_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Ahlberg Apuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 SEP 1759\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F_LAA_B239_APULI@",
+        "1 FAMS @F_LAA_B239_JOHAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Andersson /Ahlberg Apuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 NOV 1761\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMC @F_LAA_B239_APULI@",
+        "1 FAMS @F_LAA_B239_THOMAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Thomasson /Ahlberg Apuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 DEC 1734\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMS @F_LAA_B239_APULI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_MARIAKAANTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Johansdotter /Kääntä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1737\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 FAMS @F_LAA_B239_APULI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_ANDERSJR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Johansson /Ahlberg Apuli/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 JUL 1786\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKAPULI@",
+        "1 FAMC @F_LAA_B239_JOHAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_MARIAJR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Thomasdotter /Ahlberg Apuli/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 DEC 1785\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKAPULI@",
+        "1 FAMC @F_LAA_B239_THOMAS@"
       ]
     },
     {
@@ -195576,7 +195763,8 @@
         "1 SOUR @S_LAA_B208_OULU_RK1760@",
         "1 CHIL @I_LAA_B208_MARGETA@",
         "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
-        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "1 SOUR @S_LAA_B239_NISKA_CONFLICT@"
       ]
     },
     {
@@ -198266,6 +198454,76 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B238_MARG@"
+      ]
+    },
+    {
+      "id": "F1409",
+      "kind": "FAM",
+      "before": "8b7a47fe09f5fde24d3c8be0850e0c1e39d1743dfff5bbdbd5d81e39e3d70ab6",
+      "drop": [],
+      "add": [
+        "1 CHIL @I352287066521@",
+        "1 SOUR @S_LAA_B239_RK1782@",
+        "1 SOUR @S_LAA_B239_RK1788@",
+        "1 SOUR @S_LAA_B239_WIDOW@",
+        "1 CHIL @I_LAA_B239_PEHR@",
+        "1 CHIL @I_LAA_B239_SIGFRID@",
+        "1 CHIL @I_LAA_B239_BEATA@"
+      ]
+    },
+    {
+      "id": "F1357",
+      "kind": "FAM",
+      "before": "96f8fb43ee40c81bcfb2a53a2e2907bd8d07b2cb45903f1ea512ed2e42d69361",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B239_ANNA@",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 CHIL @I_LAA_B239_SUSANNA@",
+        "1 SOUR @S_LAA_B239_ASSOC@"
+      ]
+    },
+    {
+      "id": "F_LAA_B239_APULI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B239_ANDERS@",
+        "1 WIFE @I_LAA_B239_MARIAKAANTA@",
+        "1 CHIL @I_LAA_B239_JOHAN@",
+        "1 CHIL @I_LAA_B239_THOMAS@",
+        "1 MARR\n2 DATE 25 JAN 1759\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 SOUR @S_LAA_B239_RKAPULI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B239_JOHAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B239_JOHAN@",
+        "1 WIFE @I_LAA_B239_ANNA@",
+        "1 CHIL @I_LAA_B239_ANDERSJR@",
+        "1 MARR\n2 DATE 9 DEC 1784\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 SOUR @S_LAA_B239_RKAPULI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B239_THOMAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B239_THOMAS@",
+        "1 WIFE @I_LAA_B239_SUSANNA@",
+        "1 CHIL @I_LAA_B239_MARIAJR@",
+        "1 MARR\n2 DATE 9 DEC 1784\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B239_RKTRANS@",
+        "1 SOUR @S_LAA_B239_RKAPULI@"
       ]
     },
     {
@@ -253982,6 +254240,46 @@
       ]
     },
     {
+      "id": "S_LAA_B239_RK1782",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Kalajoki RK1782–87 MKO1–7 scan150 pp294–295 names Sigfrid Pehrsson, wife Beata born1749, sisters Anna/Susanna and children Lisa/Johan/Pehr/Sigfrid/Beata.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1782-1787_mko1-7/150.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_RK1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Kalajoki RK1788–93 MKO8–15 scan152 pp299–300: wife Beata b1749, children Lisa1778, Johan1780, Beata1787 died1788.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1788-1793_mko8-15/152.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_WIDOW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing Kalajoki RK1806 p458 lists widow Beata died11 Aug1809 and children families; same spouse identity.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=kalajoki_rk1806"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_NISKA_CONFLICT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kalajoki original RK1782 and 1788 give birth year 1749; inherited exact 5 Apr1745 and Oulu parental household B208 may refer to a different Beata. Migration/identity not proven; F2675 retained pending corroboration.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1782-1787_mko1-7/150.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B209_HUGH_GREAT",
       "kind": "SOUR",
       "before": null,
@@ -256379,6 +256677,36 @@
       "add": [
         "1 TITL Paavola source-citing resident register 1763–1775 p96: Hans born1 Jan1764, died10 Apr1766",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1763-1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_ASSOC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Silvasti family association newsletter 2019 p10 citing family book p700 and historian Risto Känsälä 1995: Sigfrid farmer, master church builder, Haapavesi church 1784, designed/oversaw Pyhäjärvi church completed 1790. Wife Beata Niska b1749 d11 Aug1809. Newsletter death 12 Jan1790 conflicts household 1 Dec1790.",
+        "1 WWW https://silvastit.com/uploads/1/2/6/0/126006598/silvastit_tiedote_2019.pdf#page=10"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_RKTRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing Kalajoki RK1782 p149 and p38 transcription: parental reconstruction Pehr and Lisa, children and exact dates; original scan150 has sisters but parents deceased and not written there.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=kalajoki_rk1782"
+      ]
+    },
+    {
+      "id": "S_LAA_B239_RKAPULI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Kalajoki RK1782–87 scan39 pp72–73 Apuli/Ahlberg: two brothers married Silvasti sisters; children Anders and Maria.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1782-1787_mko1-7/39.htm"
       ]
     },
     {
@@ -260733,6 +261061,22 @@
       "retire": true
     },
     {
+      "id": "I352287066519",
+      "kind": "INDI",
+      "before": "edc4d17c33665055268fcbd85ae64bbd15c6cac725821ba5b0c1b8b8c09fd24d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1361",
+      "kind": "FAM",
+      "before": "a1ab52ced1a95b9d33e0136fa94836ba31769bbccc4a98f0bb57dc3362952843",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -261372,6 +261716,10 @@
     [
       "I352048486337",
       "I352099344771"
+    ],
+    [
+      "I352287066519",
+      "I352287066700"
     ]
   ],
   "aliasHistoricalYears": [

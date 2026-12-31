@@ -57763,9 +57763,17 @@
     {
       "id": "I352287066700",
       "take": [
-        "SOUR @S_LAA_B208_OULU_RK1760@"
+        "SOUR @S_LAA_B208_OULU_RK1760@",
+        "NAME Pieta Jaakontytär /Niska/",
+        "BIRT",
+        "SOUR @S_LAA_B239_RK1782@",
+        "SOUR @S_LAA_B239_RK1788@",
+        "SOUR @S_LAA_B239_WIDOW@",
+        "SOUR @S_LAA_B239_NISKA_CONFLICT@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B209_OTTO",
@@ -62933,6 +62941,112 @@
       "id": "I_LAA_B238_PUDASHANS",
       "take": [
         "FAMC @F1561@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352287066449",
+      "take": [
+        "SOUR @S_LAA_B239_ASSOC@",
+        "SOUR @S_LAA_B239_RK1782@",
+        "SOUR @S_LAA_B239_RK1788@"
+      ],
+      "drop": [
+        "FAMS @F1361@"
+      ]
+    },
+    {
+      "id": "I352287066521",
+      "take": [
+        "FAMC @F1409@"
+      ],
+      "drop": [
+        "FAMC @F1361@"
+      ]
+    },
+    {
+      "id": "I_LAA_B239_PEHR",
+      "take": [
+        "FAMC @F1409@",
+        "SOUR @S_LAA_B239_RK1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_SIGFRID",
+      "take": [
+        "FAMC @F1409@",
+        "SOUR @S_LAA_B239_RK1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_BEATA",
+      "take": [
+        "FAMC @F1409@",
+        "SOUR @S_LAA_B239_RK1788@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_ANNA",
+      "take": [
+        "FAMC @F1357@",
+        "SOUR @S_LAA_B239_RK1782@",
+        "FAMS @F_LAA_B239_JOHAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_SUSANNA",
+      "take": [
+        "FAMC @F1357@",
+        "SOUR @S_LAA_B239_RK1782@",
+        "FAMS @F_LAA_B239_THOMAS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_JOHAN",
+      "take": [
+        "FAMC @F_LAA_B239_APULI@",
+        "FAMS @F_LAA_B239_JOHAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_THOMAS",
+      "take": [
+        "FAMC @F_LAA_B239_APULI@",
+        "FAMS @F_LAA_B239_THOMAS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_ANDERS",
+      "take": [
+        "FAMS @F_LAA_B239_APULI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_MARIAKAANTA",
+      "take": [
+        "FAMS @F_LAA_B239_APULI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_ANDERSJR",
+      "take": [
+        "FAMC @F_LAA_B239_JOHAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B239_MARIAJR",
+      "take": [
+        "FAMC @F_LAA_B239_THOMAS@"
       ],
       "drop": []
     }
@@ -82742,7 +82856,8 @@
         "SOUR @S_LAA_B208_OULU_RK1760@",
         "CHIL @I_LAA_B208_MARGETA@",
         "SOUR @S_LAA_B208_OULU_RK1731_169@",
-        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "SOUR @S_LAA_B239_NISKA_CONFLICT@"
       ],
       "drop": []
     },
@@ -84137,6 +84252,50 @@
         "SOUR @S_LAA_B238_MARG@"
       ],
       "drop": []
+    },
+    {
+      "id": "F1409",
+      "take": [
+        "CHIL @I352287066521@",
+        "SOUR @S_LAA_B239_RK1782@",
+        "SOUR @S_LAA_B239_RK1788@",
+        "SOUR @S_LAA_B239_WIDOW@",
+        "CHIL @I_LAA_B239_PEHR@",
+        "CHIL @I_LAA_B239_SIGFRID@",
+        "CHIL @I_LAA_B239_BEATA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1357",
+      "take": [
+        "CHIL @I_LAA_B239_ANNA@",
+        "SOUR @S_LAA_B239_RKTRANS@",
+        "CHIL @I_LAA_B239_SUSANNA@",
+        "SOUR @S_LAA_B239_ASSOC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B239_APULI",
+      "take": [
+        "SOUR @S_LAA_B239_RKAPULI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B239_JOHAN",
+      "take": [
+        "SOUR @S_LAA_B239_RKAPULI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B239_THOMAS",
+      "take": [
+        "SOUR @S_LAA_B239_RKAPULI@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -84578,7 +84737,9 @@
     "I350058608175",
     "F1901",
     "I352048486337",
-    "F2811"
+    "F2811",
+    "I352287066519",
+    "F1361"
   ],
   "retainAliasNames": [
     "I40539090803",

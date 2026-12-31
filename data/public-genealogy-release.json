@@ -126366,7 +126366,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1857",
         "1 SOUR @S_LAA_B179_OLEJNICZAK_M@",
-        "1 FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+        "1 FAMS @F_LAA_B179_KATARZYNA_ANTON@",
+        "1 FAMC @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
       ]
     },
     {
@@ -138338,7 +138339,11 @@
         "1 SEX M",
         "1 DEAT\n2 DATE ABT 1087",
         "1 SOUR @S_LAA_B215_BERTRADE@",
-        "1 FAMS @F_LAA_B215_SIMON_AGNES@"
+        "1 FAMS @F_LAA_B215_SIMON_AGNES@",
+        "1 FAMC @F_LAA_B218_AMAURY_BERTRADE@",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMS @F_LAA_B218_SIMON_ISABELLE@",
+        "1 FAMS @F_LAA_B218_SIMON_ONLY@"
       ]
     },
     {
@@ -138523,7 +138528,8 @@
         "1 SEX M",
         "1 DEAT\n2 DATE ABT 1102",
         "1 SOUR @S_LAA_B216_GODEHILDE@",
-        "1 FAMC @F_LAA_B216_ROGER_GODEHILDE@"
+        "1 FAMC @F_LAA_B216_ROGER_GODEHILDE@",
+        "1 FAMS @F_LAA_B218_RALPH_ELIZABETH@"
       ]
     },
     {
@@ -139110,7 +139116,8 @@
         "1 SOUR @S_LAA_B217_MERIJARVI@",
         "1 FAMC @F_LAA_B217_HENRIK_RACHEL@",
         "1 DEAT\n2 DATE BEF 1802",
-        "1 SOUR @S_LAA_B217_ANDERS_DEATH@"
+        "1 SOUR @S_LAA_B217_ANDERS_DEATH@",
+        "1 SOUR @S_LAA_B218_ANNA_DEATH@"
       ]
     },
     {
@@ -139123,7 +139130,13 @@
       "add": [
         "1 BIRT\n2 DATE 3 MAY 1761",
         "1 SOUR @S_LAA_B217_PYHAJOKI@",
-        "1 SOUR @S_LAA_B217_MERIJARVI@"
+        "1 SOUR @S_LAA_B217_MERIJARVI@",
+        "1 DEAT\n2 DATE 22 DEC 1808\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B218_ANNA_DEATH@",
+        "1 SOUR @S_LAA_B218_ANNA_BURIAL@",
+        "1 FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@",
+        "1 SOUR @S_LAA_B218_MARIA_RK@"
       ]
     },
     {
@@ -139311,6 +139324,725 @@
         "1 SEX F",
         "1 SOUR @S_LAA_BASIA_GAUZA_PAWLACZYK_MARR_1874@",
         "1 FAMS @F_LAA_B217_FRANZ_NEPOMUCENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_AMAURY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amaury I /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1059",
+        "1 SOUR @S_LAA_B218_AMAURY@",
+        "1 FAMS @F_LAA_B218_AMAURY_BERTRADE@",
+        "1 FAMC @F_LAA_B218_GUILLAUME_AMAURY@",
+        "1 SOUR @S_LAA_B218_GUILLAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_BERTRADE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertrade //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 11 APR 1052",
+        "1 SOUR @S_LAA_B218_BERTRADE@",
+        "1 FAMS @F_LAA_B218_AMAURY_BERTRADE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MAINER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mainer /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1073",
+        "1 SOUR @S_LAA_B218_AMAURY@",
+        "1 FAMC @F_LAA_B218_AMAURY_BERTRADE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_GUILLAUME_HAINAUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Hainaut/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_AMAURY@",
+        "1 FAMS @F_LAA_B218_GUILLAUME_AMAURY@",
+        "1 SOUR @S_LAA_B218_GUILLAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ISABELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /Bardoul/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMS @F_LAA_B218_SIMON_ISABELLE@",
+        "1 FAMC @F_LAA_B218_HUGUES_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_AMAURY_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amaury II /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1089",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B218_SIMON_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ELIZABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle (Elizabeth) /de Montfort/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B218_SIMON_ISABELLE@",
+        "1 FAMS @F_LAA_B218_RALPH_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_HUGUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /Bardoul/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMS @F_LAA_B218_HUGUES_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1092",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B215_SIMON_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_AMAURY_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amaury III /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1136",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B215_SIMON_AGNES@",
+        "1 FAMS @F_LAA_B218_AMAURY_RICHILDE@",
+        "1 FAMS @F_LAA_B218_AMAURY_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_GUILLAUME_BISHOP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 27 AUG 1101",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B215_SIMON_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SIMON_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon II /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1100",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMC @F_LAA_B218_SIMON_ONLY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_RICHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richilde /de Hainaut/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMS @F_LAA_B218_AMAURY_RICHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_AGNES_GARLANDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnes /de Garlande/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 FAMS @F_LAA_B218_AMAURY_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARIA_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1740",
+        "1 DEAT\n2 DATE 19 DEC 1789",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@",
+        "1 SOUR @S_LAA_B218_MARIA_RK@",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ANDERS_MARIA@",
+        "1 FAMS @F_LAA_B218_MATTS_MARIA@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ANDERS_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_MARIA_RK@",
+        "1 FAMS @F_LAA_B218_ANDERS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ANDERS_RAHKO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Andersson /Rahko/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 AUG 1758",
+        "1 SOUR @S_LAA_B218_MARIA_RK@",
+        "1 FAMC @F_LAA_B218_ANDERS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_BRITA_ALANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Andersdotter /Alander/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 JUN 1764",
+        "1 DEAT\n2 DATE 15 NOV 1788",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMC @F_LAA_B218_ANDERS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ALANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 JAN 1768",
+        "1 SOUR @S_LAA_B218_MARIA_RK@",
+        "1 FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "1 FAMS @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARTEN_ALANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mårten Andersson /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1771",
+        "1 SOUR @S_LAA_B218_MARIA_RK@",
+        "1 FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "1 FAMS @F_LAA_B218_MARTEN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MATTS_STEP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Jöransson /Ylisenoja Alatalo/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@",
+        "1 FAMS @F_LAA_B218_MATTS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARIA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Alatalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 APR 1774",
+        "1 DEAT\n2 DATE 5 APR 1775",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@",
+        "1 FAMC @F_LAA_B218_MATTS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_LISA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Alatalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 JUN 1775",
+        "1 DEAT\n2 DATE 30 SEP 1793",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMC @F_LAA_B218_MATTS_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARTEN_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mårten /Roukala/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 30 MAR 1779",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_MARTEN_MARIA@",
+        "1 SOUR @S_LAA_B218_PROBATE_INDEX@",
+        "1 FAMS @F_LAA_B218_MARTEN_PEHR@",
+        "1 SOUR @S_LAA_B218_PROBATE_P8@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARIA_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Josephsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE OCT 1709",
+        "1 DEAT\n2 DATE 10 DEC 1787",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_MARTEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Mårtensson /Roukala/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOSEF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josef Mårtensson /Roukala/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 30 MAR 1779",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Mårtensson /Roukala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 DEC 1732",
+        "1 DEAT\n2 DATE 28 JUL 1808",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Mårtensson /Roukala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1740",
+        "1 DEAT\n2 DATE 8 MAR 1825",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_PEHR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_BRITA_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 JUN 1729",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "1 FAMS @F_LAA_B218_ROUKALA_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_KARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karin Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 NOV 1731",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "1 FAMS @F_LAA_B218_ROUKALA_KARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_LISA_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "1 FAMS @F_LAA_B218_ROUKALA_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ANNA_ROUKALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "1 FAMS @F_LAA_B218_ROUKALA_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Mårtensdotter /Roukala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 SEP 1750",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "1 FAMS @F_LAA_B218_ROUKALA_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Aro/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ROUKALA_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_KARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Eriksson /Ylisenoja/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ROUKALA_KARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts /Juvola/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ROUKALA_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Jacobsson /Rinne Lohtaja/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ROUKALA_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Pehrsson /Ala-Ahvenlampi/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 FAMS @F_LAA_B218_ROUKALA_SUSANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARIA_LUOTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Eriksdotter /Luoto/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 JAN 1766",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMS @F_LAA_B218_JOHAN_LUOTO@",
+        "1 FAMC @F_LAA_B218_ERIK_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Alander/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 FEB 1792",
+        "1 DEAT\n2 DATE 24 DEC 1808",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 SEP 1793",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Alander/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 JAN 1796",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAR 1797",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 MAR 1799",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MATTS1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 APR 1802",
+        "1 DEAT\n2 DATE 23 JUN 1803",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1803",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MATTS2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts /Alander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 JUN 1807",
+        "1 DEAT\n2 DATE 19 JUN 1808",
+        "1 SOUR @S_LAA_B218_PYH1802@",
+        "1 FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ERIK_HIITOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Eriksson /Hiitola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAY 1734",
+        "1 DEAT\n2 DATE 4 JAN 1790",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMS @F_LAA_B218_ERIK_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_BRITA_LUOTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Pehrsdotter /Luoto Palo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 FEB 1741",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMS @F_LAA_B218_ERIK_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_ANNA_ORAVA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Isaksdotter /Orava/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 SEP 1765",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMS @F_LAA_B218_MARTEN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_MARIA_MARTEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mårtensdotter /Alander/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 JAN 1795",
+        "1 DEAT\n2 DATE 12 MAR 1809",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@",
+        "1 FAMC @F_LAA_B218_MARTEN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_BARTLOMIEJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bartłomiej /Błaszczyk/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B218_BLASZCZYK@",
+        "1 FAMS @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B218_KATARZYNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katarzyna /Stachowiak/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B218_BLASZCZYK@",
+        "1 FAMS @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
       ]
     },
     {
@@ -190370,7 +191102,11 @@
         "1 HUSB @I_LAA_B215_SIMON@",
         "1 WIFE @I_LAA_B215_AGNES@",
         "1 CHIL @I350057371614@",
-        "1 SOUR @S_LAA_B215_BERTRADE@"
+        "1 SOUR @S_LAA_B215_BERTRADE@",
+        "1 CHIL @I_LAA_B218_RICHARD@",
+        "1 SOUR @S_LAA_B218_SIMON@",
+        "1 CHIL @I_LAA_B218_AMAURY_III@",
+        "1 CHIL @I_LAA_B218_GUILLAUME_BISHOP@"
       ]
     },
     {
@@ -190688,6 +191424,275 @@
         "1 WIFE @I_LAA_B217_NEPOMUCENA@",
         "1 CHIL @I_LAA_FRANZ_PAWLACZYK_1845@",
         "1 SOUR @S_LAA_BASIA_GAUZA_PAWLACZYK_MARR_1874@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_BERTRADE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_AMAURY@",
+        "1 WIFE @I_LAA_B218_BERTRADE@",
+        "1 CHIL @I_LAA_B215_SIMON@",
+        "1 CHIL @I_LAA_B218_MAINER@",
+        "1 SOUR @S_LAA_B218_AMAURY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_GUILLAUME_AMAURY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_GUILLAUME_HAINAUT@",
+        "1 CHIL @I_LAA_B218_AMAURY@",
+        "1 SOUR @S_LAA_B218_AMAURY@",
+        "1 SOUR @S_LAA_B218_GUILLAUME@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_SIMON_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_SIMON@",
+        "1 WIFE @I_LAA_B218_ISABELLE@",
+        "1 CHIL @I_LAA_B218_AMAURY_II@",
+        "1 CHIL @I_LAA_B218_ELIZABETH@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_HUGUES_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_HUGUES@",
+        "1 CHIL @I_LAA_B218_ISABELLE@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_RALPH_ELIZABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_RALPH@",
+        "1 WIFE @I_LAA_B218_ELIZABETH@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_SIMON_ONLY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_SIMON@",
+        "1 CHIL @I_LAA_B218_SIMON_II@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_RICHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_AMAURY_III@",
+        "1 WIFE @I_LAA_B218_RICHILDE@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_AMAURY_III@",
+        "1 WIFE @I_LAA_B218_AGNES_GARLANDE@",
+        "1 SOUR @S_LAA_B218_SIMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ANDERS_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_ANDERS_FATHER@",
+        "1 WIFE @I_LAA_B218_MARIA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_ANDERS_RAHKO@",
+        "1 CHIL @I352477842880@",
+        "1 CHIL @I_LAA_B218_BRITA_ALANDER@",
+        "1 CHIL @I_LAA_B218_JOHAN_ALANDER@",
+        "1 CHIL @I_LAA_B218_MARTEN_ALANDER@",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@",
+        "1 SOUR @S_LAA_B218_MARIA_RK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_MATTS_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_MATTS_STEP@",
+        "1 WIFE @I_LAA_B218_MARIA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_MARIA_MATTS@",
+        "1 CHIL @I_LAA_B218_LISA_MATTS@",
+        "1 MARR\n2 DATE 1 AUG 1773\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B218_MARIA_STEP@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_MARTEN_ROUKALA@",
+        "1 WIFE @I_LAA_B218_MARIA_JOSEPH@",
+        "1 CHIL @I_LAA_B218_MARIA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_THOMAS@",
+        "1 CHIL @I_LAA_B218_JOSEF@",
+        "1 CHIL @I_LAA_B218_JOHAN_ROUKALA@",
+        "1 CHIL @I_LAA_B218_BRITA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_KARIN@",
+        "1 CHIL @I_LAA_B218_LISA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_ANNA_ROUKALA@",
+        "1 CHIL @I_LAA_B218_SUSANNA@",
+        "1 SOUR @S_LAA_B218_PROBATE@",
+        "1 SOUR @S_LAA_B218_PROBATE_P8@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_PEHR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_MARTEN_ROUKALA@",
+        "1 CHIL @I_LAA_B218_PEHR@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_SPOUSE_BRITA@",
+        "1 WIFE @I_LAA_B218_BRITA_ROUKALA@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_KARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_SPOUSE_KARIN@",
+        "1 WIFE @I_LAA_B218_KARIN@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_SPOUSE_LISA@",
+        "1 WIFE @I_LAA_B218_LISA_ROUKALA@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_SPOUSE_ANNA@",
+        "1 WIFE @I_LAA_B218_ANNA_ROUKALA@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_SUSANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_SPOUSE_SUSANNA@",
+        "1 WIFE @I_LAA_B218_SUSANNA@",
+        "1 SOUR @S_LAA_B218_PROBATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_JOHAN_LUOTO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_JOHAN_ALANDER@",
+        "1 WIFE @I_LAA_B218_MARIA_LUOTO@",
+        "1 CHIL @I_LAA_B218_JOHAN_MARIA@",
+        "1 CHIL @I_LAA_B218_JOHAN_ERIK@",
+        "1 CHIL @I_LAA_B218_JOHAN_BRITA@",
+        "1 CHIL @I_LAA_B218_JOHAN_JOHAN@",
+        "1 CHIL @I_LAA_B218_JOHAN_ANDERS@",
+        "1 CHIL @I_LAA_B218_JOHAN_MATTS1@",
+        "1 CHIL @I_LAA_B218_JOHAN_THOMAS@",
+        "1 CHIL @I_LAA_B218_JOHAN_MATTS2@",
+        "1 MARR\n2 DATE 2 DEC 1791\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_ERIK_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_ERIK_HIITOLA@",
+        "1 WIFE @I_LAA_B218_BRITA_LUOTO@",
+        "1 CHIL @I_LAA_B218_MARIA_LUOTO@",
+        "1 MARR\n2 DATE 11 MAY 1764",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_MARTEN_ALANDER@",
+        "1 WIFE @I_LAA_B218_ANNA_ORAVA@",
+        "1 CHIL @I_LAA_B218_MARIA_MARTEN@",
+        "1 MARR\n2 DATE 29 OCT 1793\n2 PLAC Saloinen, Finland",
+        "1 SOUR @S_LAA_B218_MARIA_LATER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B218_BARTLOMIEJ_KATARZYNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B218_BARTLOMIEJ@",
+        "1 WIFE @I_LAA_B218_KATARZYNA@",
+        "1 CHIL @I_LAA_B179_ANTON_BLASZCZYK@",
+        "1 SOUR @S_LAA_B218_BLASZCZYK@"
       ]
     },
     {
@@ -246754,6 +247759,16 @@
       ]
     },
     {
+      "id": "S_LAA_B218_SIMON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Simon I de Montfort: Orderic Vitalis viii1, viii14, and Cartulaire Saint-Thomas d’Épernon no1; wives and children documented, Simon II maternal assignment probable only",
+        "1 WWW https://fasg.org/projects/henryproject/data/simon000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B216_AGNES",
       "kind": "SOUR",
       "before": null,
@@ -246964,12 +247979,52 @@
       ]
     },
     {
+      "id": "S_LAA_B218_ANNA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK1802 p61 scan232: Anna Andersdotter, widow, died22 Dec1808; husband deceased before 1802",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/232.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B217_PYHAJOKI",
       "kind": "SOUR",
       "before": null,
       "drop": [],
       "add": [
         "1 TITL Original Pyhäjoki RK1781–1787 MKO40–45 p115 scan116: Anna Andersdotter 3 May1761, stepdaughter in Matts Jöransson/ Maria Mårtensdotter household, moved to Merijärvi at marriage",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1781-1787_mko40-45/116.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_ANNA_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi birth/marriage/burial IK337 scan171: widow Anna Andersdotter Yli-Ojala age47 years, December death corroborates RK date 22 Dec1808; exact burial day unclear",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/171.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_MARIA_STEP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1775–1780 MKO33–39 scan100 and RK1781 p115 list Matts Jöransson, wife Maria Mårtensdotter and five Andersson/Andersdotter stepchildren. Maria’s maternity strongly inferred, original earlier marriage and baptisms not located.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1775-1780_mko33-39/100.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_MARIA_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1781–1787 MKO40–45 p115 scan116 confirms stepchild series and Anna marriage/move; Maria maternity inferred, father given name from patronymic only",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1781-1787_mko40-45/116.htm"
       ]
     },
@@ -247011,6 +248066,96 @@
       "add": [
         "1 TITL BaSIA 2849926, death 1877 age eight days, Falkstaedt/Utrata, 1912/4/12 scan135; exact parents Franz Pawlaczyk/Marianna Gausa; original not inspected",
         "1 WWW https://www.basia.famula.pl/record/NTNfMTkxMl80XzEyXzEzNV8xX19fMTg3N183ZTg5OGI2MzAzYWIwNTJiNTcxNGUwZTU0ZWRmNjBiNV91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_AMAURY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Amaury I: foundation charter 1052–53 (Cart. Saint-Thomas d’Épernon pp1–4 no1) names wife Bertrade and sons Simon and Mainer; mother attribution presumed not explicit",
+        "1 WWW https://fasg.org/projects/henryproject/data/amaur000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_GUILLAUME",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Amaury I: Orderic Vitalis vii14 vol3 p223 names Guillaume de Hainaut as father, other evidence absent; identity and parentage uncertain",
+        "1 WWW https://fasg.org/projects/henryproject/data/amaur000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_BERTRADE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Bertrade wife of Amaury I; charter 11 April 1052, presumed mother of his two sons, parents unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/bertr003.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_MARIA_LATER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1788 p65/134/181 source-citing transcript: Maria Mårtensdotter Roukala death19Dec1789; Britha death15Nov1788; Johan and Mårten marriages, exact dates and household; Mårten birth day discrepancy",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_PROBATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kalajoki Roukala family compilation cites estate Salo153 p63 30Mar1779, names nine heirs of Mårten including daughter Maria wife of Matts Ylisenoja. Exact maternal dates conflict (Pehr Jan1740, Maria March1740 in later records); use approximate year. Surviving wife is recorded; maternity of individual heirs inferred. Original probate not inspected.",
+        "1 WWW https://www.sukuhistoria.fi/wiki/index.php/Kalajoen_sukuja:_BLOMSTR%C3%96M,PITK%C3%84NEN,ROUKALA,JOENSUU,RAHJA,ALAJOKI"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_PROBATE_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kalajoki estate inventory index Salo153 p63 30 Mar1779 Mårten Roukala",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_kalajoki_aika1.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_PROBATE_P8",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Estate index Ilpo Kojola p8, Salo153 p63 30Mar1779, confirms named heirs and wife, patronymic indexed Martinp versus RK Thomasson. Maternity of each heir not individually specified.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Perukirjat/pk_kalajoki_aika1.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_PYH1802",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1802 p73 source-citing transcript, Johan Andersson and Maria Erikdotter household and eight children",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1802"
+      ]
+    },
+    {
+      "id": "S_LAA_B218_BLASZCZYK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA3244341, Czermin civil marriage1881, 670/2/23 scan10 names Anton Błaszczyk parents Bartłomiej and Katarzyna Stachowiak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/MTFfNjcwXzJfMjNfMTBfMV9fXzE4ODFfNWJjOGU3ZmM2M2Q1ZWNhMGRjNDhkNDgzMmIyYWM1ZjlfdXNjX2I"
       ]
     },
     {

@@ -51489,7 +51489,8 @@
     {
       "id": "I_LAA_B179_ANTON_BLASZCZYK",
       "take": [
-        "FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+        "FAMS @F_LAA_B179_KATARZYNA_ANTON@",
+        "FAMC @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
       ],
       "drop": []
     },
@@ -58707,7 +58708,11 @@
     {
       "id": "I_LAA_B215_SIMON",
       "take": [
-        "FAMS @F_LAA_B215_SIMON_AGNES@"
+        "FAMS @F_LAA_B215_SIMON_AGNES@",
+        "FAMC @F_LAA_B218_AMAURY_BERTRADE@",
+        "SOUR @S_LAA_B218_SIMON@",
+        "FAMS @F_LAA_B218_SIMON_ISABELLE@",
+        "FAMS @F_LAA_B218_SIMON_ONLY@"
       ],
       "drop": []
     },
@@ -58828,7 +58833,8 @@
     {
       "id": "I_LAA_B216_RALPH",
       "take": [
-        "FAMC @F_LAA_B216_ROGER_GODEHILDE@"
+        "FAMC @F_LAA_B216_ROGER_GODEHILDE@",
+        "FAMS @F_LAA_B218_RALPH_ELIZABETH@"
       ],
       "drop": []
     },
@@ -59177,7 +59183,8 @@
         "SOUR @S_LAA_B217_MERIJARVI@",
         "FAMC @F_LAA_B217_HENRIK_RACHEL@",
         "DEAT",
-        "SOUR @S_LAA_B217_ANDERS_DEATH@"
+        "SOUR @S_LAA_B217_ANDERS_DEATH@",
+        "SOUR @S_LAA_B218_ANNA_DEATH@"
       ],
       "drop": [
         "BIRT",
@@ -59189,10 +59196,18 @@
       "take": [
         "BIRT",
         "SOUR @S_LAA_B217_PYHAJOKI@",
-        "SOUR @S_LAA_B217_MERIJARVI@"
+        "SOUR @S_LAA_B217_MERIJARVI@",
+        "DEAT",
+        "SOUR @S_LAA_B218_ANNA_DEATH@",
+        "SOUR @S_LAA_B218_ANNA_BURIAL@",
+        "FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "SOUR @S_LAA_B218_MARIA_STEP@",
+        "SOUR @S_LAA_B218_MARIA_RK@",
+        "NOTE Two original stepchild households make Maria maternity strongly likely; not explicitly named in original baptism. Anders father given name only by patronymic."
       ],
       "drop": [
-        "BIRT"
+        "BIRT",
+        "DEAT"
       ]
     },
     {
@@ -59295,6 +59310,413 @@
       "id": "I_LAA_B217_NEPOMUCENA",
       "take": [
         "FAMS @F_LAA_B217_FRANZ_NEPOMUCENA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_AMAURY",
+      "take": [
+        "FAMS @F_LAA_B218_AMAURY_BERTRADE@",
+        "FAMC @F_LAA_B218_GUILLAUME_AMAURY@",
+        "NOTE Orderic Vitalis vii14 names Guillaume de Hainaut as possible father; otherwise not corroborated. Alleged royal father is textual corruption. Bertrade maternal attribution presumed.",
+        "SOUR @S_LAA_B218_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_BERTRADE",
+      "take": [
+        "FAMS @F_LAA_B218_AMAURY_BERTRADE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MAINER",
+      "take": [
+        "FAMC @F_LAA_B218_AMAURY_BERTRADE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_GUILLAUME_HAINAUT",
+      "take": [
+        "FAMS @F_LAA_B218_GUILLAUME_AMAURY@",
+        "SOUR @S_LAA_B218_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ISABELLE",
+      "take": [
+        "FAMS @F_LAA_B218_SIMON_ISABELLE@",
+        "FAMC @F_LAA_B218_HUGUES_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_AMAURY_II",
+      "take": [
+        "FAMC @F_LAA_B218_SIMON_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ELIZABETH",
+      "take": [
+        "FAMC @F_LAA_B218_SIMON_ISABELLE@",
+        "FAMS @F_LAA_B218_RALPH_ELIZABETH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_HUGUES",
+      "take": [
+        "FAMS @F_LAA_B218_HUGUES_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_RICHARD",
+      "take": [
+        "FAMC @F_LAA_B215_SIMON_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_AMAURY_III",
+      "take": [
+        "FAMC @F_LAA_B215_SIMON_AGNES@",
+        "FAMS @F_LAA_B218_AMAURY_RICHILDE@",
+        "FAMS @F_LAA_B218_AMAURY_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_GUILLAUME_BISHOP",
+      "take": [
+        "OCCU Bishop of Paris",
+        "FAMC @F_LAA_B215_SIMON_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SIMON_II",
+      "take": [
+        "FAMC @F_LAA_B218_SIMON_ONLY@",
+        "NOTE Agnes of Évreux is probable mother from younger-than-Richard chronology, not directly named."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_RICHILDE",
+      "take": [
+        "FAMS @F_LAA_B218_AMAURY_RICHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_AGNES_GARLANDE",
+      "take": [
+        "FAMS @F_LAA_B218_AMAURY_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARIA_ROUKALA",
+      "take": [
+        "SOUR @S_LAA_B218_MARIA_STEP@",
+        "SOUR @S_LAA_B218_MARIA_RK@",
+        "SOUR @S_LAA_B218_PROBATE@",
+        "FAMS @F_LAA_B218_ANDERS_MARIA@",
+        "FAMS @F_LAA_B218_MATTS_MARIA@",
+        "FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ANDERS_FATHER",
+      "take": [
+        "FAMS @F_LAA_B218_ANDERS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ANDERS_RAHKO",
+      "take": [
+        "FAMC @F_LAA_B218_ANDERS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_BRITA_ALANDER",
+      "take": [
+        "FAMC @F_LAA_B218_ANDERS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ALANDER",
+      "take": [
+        "OCCU Rustmästare",
+        "FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "FAMS @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARTEN_ALANDER",
+      "take": [
+        "FAMC @F_LAA_B218_ANDERS_MARIA@",
+        "FAMS @F_LAA_B218_MARTEN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MATTS_STEP",
+      "take": [
+        "FAMS @F_LAA_B218_MATTS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARIA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B218_MATTS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_LISA_MATTS",
+      "take": [
+        "FAMC @F_LAA_B218_MATTS_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARTEN_ROUKALA",
+      "take": [
+        "FAMS @F_LAA_B218_MARTEN_MARIA@",
+        "SOUR @S_LAA_B218_PROBATE_INDEX@",
+        "FAMS @F_LAA_B218_MARTEN_PEHR@",
+        "NOTE Probate wife and heirs named. Pehr and Maria reported birth dates two months apart; Pehr maternity not asserted; exact birth dates of both need baptism confirmation.",
+        "NOTE Probate index Martti Martinp (Mårtensson); RK transcript Mårten Thomasson. No father inferred from conflicting patronymics. Probate wife Maria Josefsdr; maternity of named heirs presumed from household, not individually specified.",
+        "SOUR @S_LAA_B218_PROBATE_P8@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARIA_JOSEPH",
+      "take": [
+        "FAMS @F_LAA_B218_MARTEN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_THOMAS",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOSEF",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ROUKALA",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_PEHR",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_PEHR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_BRITA_ROUKALA",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "FAMS @F_LAA_B218_ROUKALA_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_KARIN",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "FAMS @F_LAA_B218_ROUKALA_KARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_LISA_ROUKALA",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "FAMS @F_LAA_B218_ROUKALA_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ANNA_ROUKALA",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "FAMS @F_LAA_B218_ROUKALA_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SUSANNA",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_MARIA@",
+        "FAMS @F_LAA_B218_ROUKALA_SUSANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_BRITA",
+      "take": [
+        "FAMS @F_LAA_B218_ROUKALA_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_KARIN",
+      "take": [
+        "FAMS @F_LAA_B218_ROUKALA_KARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_LISA",
+      "take": [
+        "FAMS @F_LAA_B218_ROUKALA_LISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_ANNA",
+      "take": [
+        "FAMS @F_LAA_B218_ROUKALA_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_SPOUSE_SUSANNA",
+      "take": [
+        "FAMS @F_LAA_B218_ROUKALA_SUSANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARIA_LUOTO",
+      "take": [
+        "FAMS @F_LAA_B218_JOHAN_LUOTO@",
+        "FAMC @F_LAA_B218_ERIK_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MARIA",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ERIK",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_BRITA",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_JOHAN",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_ANDERS",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MATTS1",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_THOMAS",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_JOHAN_MATTS2",
+      "take": [
+        "FAMC @F_LAA_B218_JOHAN_LUOTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ERIK_HIITOLA",
+      "take": [
+        "FAMS @F_LAA_B218_ERIK_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_BRITA_LUOTO",
+      "take": [
+        "FAMS @F_LAA_B218_ERIK_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_ANNA_ORAVA",
+      "take": [
+        "FAMS @F_LAA_B218_MARTEN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_MARIA_MARTEN",
+      "take": [
+        "FAMC @F_LAA_B218_MARTEN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_BARTLOMIEJ",
+      "take": [
+        "FAMS @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B218_KATARZYNA",
+      "take": [
+        "FAMS @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
       ],
       "drop": []
     }
@@ -79449,7 +79871,12 @@
     },
     {
       "id": "F_LAA_B215_SIMON_AGNES",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B218_RICHARD@",
+        "SOUR @S_LAA_B218_SIMON@",
+        "CHIL @I_LAA_B218_AMAURY_III@",
+        "CHIL @I_LAA_B218_GUILLAUME_BISHOP@"
+      ],
       "drop": []
     },
     {
@@ -79576,6 +80003,117 @@
     },
     {
       "id": "F_LAA_B217_FRANZ_NEPOMUCENA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_BERTRADE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_GUILLAUME_AMAURY",
+      "take": [
+        "SOUR @S_LAA_B218_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_SIMON_ISABELLE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_HUGUES_ISABELLE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_RALPH_ELIZABETH",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_SIMON_ONLY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_RICHILDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_AMAURY_AGNES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ANDERS_MARIA",
+      "take": [
+        "SOUR @S_LAA_B218_MARIA_RK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_MATTS_MARIA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_MARIA",
+      "take": [
+        "SOUR @S_LAA_B218_PROBATE_P8@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_PEHR",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_KARIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_LISA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_ANNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ROUKALA_SUSANNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_JOHAN_LUOTO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_ERIK_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_MARTEN_ANNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B218_BARTLOMIEJ_KATARZYNA",
       "take": [],
       "drop": []
     }

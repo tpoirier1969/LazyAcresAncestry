@@ -55163,14 +55163,19 @@
     {
       "id": "I_LAA_B195_MANASSES_ELDER",
       "take": [
-        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@",
+        "SOUR @S_LAA_B219_MANASSES@",
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B195_ERMENGARDE_MANASSES",
       "take": [
-        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@",
+        "SOUR @S_LAA_B219_ERMENGARDE@",
+        "DEAT",
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@"
       ],
       "drop": []
     },
@@ -58902,14 +58907,17 @@
     {
       "id": "I_LAA_B216_MANASSES",
       "take": [
-        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@",
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@",
+        "NOTE Potential duplicate with Manassès of Chalon I_LAA_B195_MANASSES_ELDER. Identification strong but indirect; not merged without positive identity evidence."
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B216_ERMENGARDE_M",
       "take": [
-        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@",
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@"
       ],
       "drop": []
     },
@@ -59717,6 +59725,14 @@
       "id": "I_LAA_B218_KATARZYNA",
       "take": [
         "FAMS @F_LAA_B218_BARTLOMIEJ_KATARZYNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B219_HERVE",
+      "take": [
+        "OCCU Bishop of Autun",
+        "FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
       ],
       "drop": []
     }
@@ -78651,7 +78667,11 @@
     },
     {
       "id": "F_LAA_B195_MANASSES_ERMENGARDE",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B219_ERMENGARDE@",
+        "CHIL @I_LAA_B219_HERVE@",
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@"
+      ],
       "drop": []
     },
     {
@@ -79921,7 +79941,9 @@
     },
     {
       "id": "F_LAA_B216_MANASSES_ERMENGARDE",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B219_POSSIBLE_DUPLICATE@"
+      ],
       "drop": []
     },
     {

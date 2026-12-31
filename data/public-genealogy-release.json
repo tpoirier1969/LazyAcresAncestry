@@ -121840,7 +121840,8 @@
       "add": [
         "1 BIRT\n2 DATE ABT 1711",
         "1 SOUR @S_LAA_B169_PAAVOLA_1781@",
-        "1 SOUR @S_LAA_B169_ALAVIESKA_1788@"
+        "1 SOUR @S_LAA_B169_ALAVIESKA_1788@",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@"
       ]
     },
     {
@@ -141465,7 +141466,8 @@
       "before": "f3eb2648371d55a64a73aaba2b28fdfeb4696ff431762e6df8ba386631ff61e4",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B226_GUENEE@"
+        "1 SOUR @S_LAA_B226_GUENEE@",
+        "1 SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
       ]
     },
     {
@@ -142063,6 +142065,347 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B227_HENRIK_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HERSENDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hersende /de Ramerupt/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B228_RAMERUPT@",
+        "1 FAMS @F_LAA_B228_HERSENDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_MANASSES_BISHOP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manassès /de Ramerupt/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 991",
+        "1 SOUR @S_LAA_B228_RAMERUPT@",
+        "1 FAMC @F_LAA_B228_HERSENDE@"
+      ]
+    },
+    {
+      "id": "I350156909982",
+      "kind": "INDI",
+      "before": "9150f720859f84bf4bd758b3ea71e2ba33a22f725a1d319e6cc96e9e77e3a716",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B228_HERSENDE@",
+        "1 SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "I350156910047",
+      "kind": "INDI",
+      "before": "f4205b599bd3e00c9e63eb834686f4bb09d22321253444e0279ed6d894d2d1ba",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "I350156909905",
+      "kind": "INDI",
+      "before": "3dfb1458fdd9bc92ac4cea89981867ad00991a80c286ec2438708cbef34cc1d3",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@",
+        "1 SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I352546636964",
+      "kind": "INDI",
+      "before": "c185274c27f284e920be4bf9fe1b0f4aec7c1a8019d65e4d4cffcdc6dcff3d2c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_RENAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renaud /de Coucy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1437",
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 FAMS @F_LAA_B228_COUCY_MERCIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_GUILLEMETTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillemette /le Mercier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 FAMS @F_LAA_B228_COUCY_MERCIER@",
+        "1 FAMC @F_LAA_B228_MERCIER_DIZIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_ENGUERRAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Enguerrand /de Coucy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1472\n2 PLAC Vervins, France",
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 FAMC @F_LAA_B228_COUCY_MERCIER@"
+      ]
+    },
+    {
+      "id": "I350156881328",
+      "kind": "INDI",
+      "before": "b46c7474a2b191a565a8616dc0bfb87af851bfd4b90d2e28ef7861c08be16974",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B228_COUCY_MERCIER@",
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 SOUR @S_LAA_B228_MELLEVILLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_JEAN_MERCIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /le Mercier/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 3 JUL 1397",
+        "1 SOUR @S_LAA_B228_LEMERCIER@",
+        "1 BURI\n2 PLAC Boulogne-sur-Seine, France",
+        "1 FAMS @F_LAA_B228_MERCIER_DIZIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_JEANNE_DIZIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /de Saint-Dizier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B228_LEMERCIER@",
+        "1 FAMS @F_LAA_B228_MERCIER_DIZIER@"
+      ]
+    },
+    {
+      "id": "I350116821354",
+      "kind": "INDI",
+      "before": "3f5f0a963fe0ac1954f423f9f681e78c9bd0be6912ef41d3e2a220b6972af2ed",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 11 MAY 1749\n2 PLAC Saloinen, Finland",
+        "1 DEAT\n2 DATE 22 JUL 1783\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 FAMS @F_LAA_B228_STEN_FLANDER@",
+        "1 SOUR @S_LAA_B228_OLAUS_ORIG@",
+        "1 BAPM\n2 DATE 13 MAY 1749\n2 PLAC Saloinen, Finland",
+        "1 SOUR @S_LAA_B228_ELISABETH_ORIG@"
+      ]
+    },
+    {
+      "id": "I350116821321",
+      "kind": "INDI",
+      "before": "6202d6aeaecd1eceb5cbfe92df009b55ce419cbb3ecf45ff24590c57f15b7cb6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_MARIA_FLANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Flander/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE MAR 1750",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 FAMS @F_LAA_B228_STEN_FLANDER@",
+        "1 FAMS @F_LAA_B228_MARIA_JOHAN@",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_STEN_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Olofsdotter /Sten/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 FEB 1771\n2 PLAC Saloinen, Finland",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 FAMC @F_LAA_B228_STEN_FLANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_STEN_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Olofsdotter /Sten/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 FEB 1774\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 FAMC @F_LAA_B228_STEN_FLANDER@",
+        "1 FAMS @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_STEN_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Olofsdotter /Sten/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 JUL 1777\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 FAMC @F_LAA_B228_STEN_FLANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_STEN_BRITHA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Britha Christina Olofsdotter /Sten/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 OCT 1781\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 FAMC @F_LAA_B228_STEN_FLANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_JOHAN_KUULA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Kuula Ruth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 JUL 1765",
+        "1 SOUR @S_LAA_B228_SIIKA1784@",
+        "1 FAMS @F_LAA_B228_MARIA_JOHAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_SIGFRID_HYT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigfrid Bertilsson /Hytinkoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JAN 1760",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMS @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Sigfridsdotter /Hytinkoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1794",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Sigfridsdotter /Hytinkoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 OCT 1796",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Sigfridsdotter /Hytinkoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUN 1799",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Sigfridsson /Hytinkoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAR 1802",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Sigfridsson /Hytinkoski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 SEP 1805",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B228_HYT_HEDVIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hedvig Sigfridsdotter /Hytinkoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 SEP 1809",
+        "1 DEAT\n2 DATE 1 APR 1814",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@",
+        "1 FAMC @F_LAA_B228_HYT_CARIN@"
       ]
     },
     {
@@ -194325,6 +194668,146 @@
       ]
     },
     {
+      "id": "F_LAA_B228_HERSENDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B228_HERSENDE@",
+        "1 CHIL @I350156909982@",
+        "1 CHIL @I_LAA_B228_MANASSES_BISHOP@",
+        "1 SOUR @S_LAA_B228_RAMERUPT@"
+      ]
+    },
+    {
+      "id": "F2886",
+      "kind": "FAM",
+      "before": "d907ec666159f9123c7b213f6d83b805de8d7e5c4ebcac47d3700e8d3947855e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "F2896",
+      "kind": "FAM",
+      "before": "67575e215b08f4d28171c156cae23381b96a2817db624244c1fd83425249b610",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ]
+    },
+    {
+      "id": "F2688",
+      "kind": "FAM",
+      "before": "06f51b4cd6dfbb2a54a767578b8614f6eff3f31a63cb6aeb4ab6832d15c94e4e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B228_COUCY_MERCIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B228_RENAUD@",
+        "1 WIFE @I_LAA_B228_GUILLEMETTE@",
+        "1 CHIL @I350156881328@",
+        "1 CHIL @I_LAA_B228_ENGUERRAND@",
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 SOUR @S_LAA_B228_MELLEVILLE@"
+      ]
+    },
+    {
+      "id": "F1671",
+      "kind": "FAM",
+      "before": "5a22177d13a0f192fe02ee026c08f081e437a8fc67a9bea5e79c89949fdb0689",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_COUCY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B228_MERCIER_DIZIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B228_JEAN_MERCIER@",
+        "1 WIFE @I_LAA_B228_JEANNE_DIZIER@",
+        "1 CHIL @I_LAA_B228_GUILLEMETTE@",
+        "1 SOUR @S_LAA_B228_LEMERCIER@"
+      ]
+    },
+    {
+      "id": "F1855",
+      "kind": "FAM",
+      "before": "092298ab84b6607909fba747eefe4296e108e32d874ab913c5940c2bb98a9d84",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 SOUR @S_LAA_B228_OLAUS_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B228_STEN_FLANDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350116821354@",
+        "1 WIFE @I_LAA_B228_MARIA_FLANDER@",
+        "1 CHIL @I_LAA_B228_STEN_ANNA@",
+        "1 CHIL @I_LAA_B228_STEN_CARIN@",
+        "1 CHIL @I_LAA_B228_STEN_MARIA@",
+        "1 CHIL @I_LAA_B228_STEN_BRITHA@",
+        "1 MARR\n2 DATE 6 JAN 1771\n2 PLAC Raahe, Finland",
+        "1 SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "1 SOUR @S_LAA_B228_SIIKA1778@",
+        "1 SOUR @S_LAA_B228_ELISABETH_ORIG@"
+      ]
+    },
+    {
+      "id": "F3017",
+      "kind": "FAM",
+      "before": "9017ec82a67ce62661ac9978258f38531779405d2c702848157af9f35db6dcc6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B228_SIIKA1778@"
+      ]
+    },
+    {
+      "id": "F_LAA_B228_MARIA_JOHAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B228_JOHAN_KUULA@",
+        "1 WIFE @I_LAA_B228_MARIA_FLANDER@",
+        "1 MARR\n2 DATE 10 APR 1785\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B228_SIIKA1784@"
+      ]
+    },
+    {
+      "id": "F_LAA_B228_HYT_CARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B228_SIGFRID_HYT@",
+        "1 WIFE @I_LAA_B228_STEN_CARIN@",
+        "1 CHIL @I_LAA_B228_HYT_ANNA@",
+        "1 CHIL @I_LAA_B228_HYT_MARIA@",
+        "1 CHIL @I_LAA_B228_HYT_CARIN@",
+        "1 CHIL @I_LAA_B228_HYT_JOHAN@",
+        "1 CHIL @I_LAA_B228_HYT_JACOB@",
+        "1 CHIL @I_LAA_B228_HYT_HEDVIG@",
+        "1 SOUR @S_LAA_B228_HYTINKOSKI@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -244498,6 +244981,16 @@
       ]
     },
     {
+      "id": "S_LAA_B228_STEN_MONOGRAPH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ilpo Kojola et al., Ruotusotilaat Kala- ja Pyhäjokilaaksoissa 1733–1809, corrections PDF p12 (printed p371), Olof Olofsson Sten and Maria Mattsdotter household; exact children and parents, military appointment and residence.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Kirja/Korjauksia_kirjaan_20181205.pdf#page=12"
+      ]
+    },
+    {
       "id": "S_LAA_B169_OLOF_JACOB_BAPTISM",
       "kind": "SOUR",
       "before": null,
@@ -251258,6 +251751,16 @@
       ]
     },
     {
+      "id": "S_LAA_B228_RAMERUPT_CHARTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Ramerupt refs713–714: 4 Feb 1031 royal charter and 1032 Epernay charter expressly identify Hilduin III and sons Hilduin and Manassès.",
+        "1 WWW https://fmg.ac/Projects/MedLands/chamdampjo.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B226_POLUS_REFUGEE",
       "kind": "SOUR",
       "before": null,
@@ -251755,6 +252258,106 @@
       "add": [
         "1 TITL Original Pyhäjoki death register MKO2–3 p280 scan11: Henrik Thomasson died 7 Feb 1746 age77 years 14 days, buried 16 Feb 1746; inherited birth day not independently proved.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/11.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_RAMERUPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henri d’Arbois de Jubainville, Les premiers seigneurs de Ramerupt (1861), pp440–441, Historia S Balsemii fol336r and Historia S Bercharii ff94v–95r: Hersende mother of Hilduin and bishop Manassès. Husband unknown.",
+        "1 WWW https://www.persee.fr/doc/bec_0373-6237_1861_num_22_1_445767?pageId=T1_441"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_RAMERUPT_UNCERTAIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Ramerupt refs700–708: earlier Hilduin I only named great-uncle of Manassès of Dammartin in 1061 charter. Father-son link F2886 and F2896 are inferred, not securely established; retain as traditional hypotheses. Tod’s Coutu–Roucy gateway remains speculative.",
+        "1 WWW https://fmg.ac/Projects/MedLands/chamdampjo.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_COUCY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aubert de La Chesnaye-Desbois, Dictionnaire de la noblesse vol6 (1863) PDF p147: Jacqueline wife of Gobert d’Aspremont and Enguerrand are children of Renaud de Coucy, sire Vervins and Guillemette le Mercier. Published genealogy, not original marriage. Conditional Coutu–Roucy gateway.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/b/bf/Aubert_-_Dictionnaire_de_la_noblesse%2C_1863%2C_volume_6.pdf#page=147"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_MELLEVILLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Melleville, Dictionnaire historique généalogique et géographique de l’Aisne, PDF p283, independently identifies household and respective spouses.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/e/eb/Dictionnaire_historique_g%C3%A9n%C3%A9alogique_et_g%C3%A9ographique_du_d%C3%A9partement_de_l%27Aisne_Ouvrage_orn%C3%A9_de_planches_repr%C3%A9sentant_les_armoiries_des_villes_et_des_familles_%28IA_bub_gb_DPRAAAAAcAAJ%29.pdf#page=283"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_LEMERCIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Comte de Marsy, Jean Le Mercier, seigneur de Pimprez et capitaine de Creil, summarizing H. Moranvillé 1888 archival monograph, PDF p8: only daughter Guillemette of Jean and Jeanne de Saint-Dizier; widow of Jean de Chepoy before Renaud marriage. Jean ennobled 1374, died 3 July1397, tomb at Boulogne-sur-Seine.",
+        "1 WWW https://vermandois.com/Repcom3/Nouvioncomte/lemercier.pdf#page=8"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_SIIKA1778",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Siikajoki communion register 1778 p80, source-citing transcription: Olof Olofsson Sten Pöyhönen, saltpeter boiler, Maria Mattsdotter Flander and five named children. Existing undated Lisa identity pending.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=siikajoki_rk1778"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_OLAUS_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saloinen birth register IK548 scan33 right bottom entry 6: Olaus son of Olof Pehrsson Hänga and Anna Andersdotter, born 11 May and baptized 13 May1749.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saloinen/syntyneet-vihityt-kuolleet_1749-1838_ik548/33.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_ELISABETH_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Siikajoki IK50 scan31: Elisabeth born and baptized 2 Aug1779, parents Olof Sten and Maria Mattsdotter; possible existing undated Lisa Flander identity not independently connected to Timonen descendants. Do not attach maternal link without corroborating identity.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/siikajoki/syntyneet-vihityt-kuolleet_1772-1808_ik50/31.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_HYTINKOSKI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola communion register 1805 p35 source-citing transcription, explicitly names Maria Mattsdotter Flander mother-in-law of Sigfrid Bertilsson Hytinkoski and household children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1805"
+      ]
+    },
+    {
+      "id": "S_LAA_B228_SIIKA1784",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Siikajoki RK1784 p58 source-citing transcription: Maria widow, marriage 10 Apr1785 Johan Andersson Kuula Ruth, same children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=siikajoki_rk1784"
       ]
     },
     {

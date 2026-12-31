@@ -48855,7 +48855,8 @@
         "SOUR @S_LAA_B169_PAAVOLA_1781@",
         "SOUR @S_LAA_B169_ALAVIESKA_1788@",
         "RESI",
-        "NOTE Birth year differs in records: inherited1712 versus 1710 in Paavola RK1781. Approximate only; death place not independently confirmed."
+        "NOTE Birth year differs in records: inherited1712 versus 1710 in Paavola RK1781. Approximate only; death place not independently confirmed.",
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@"
       ],
       "drop": [
         "BIRT"
@@ -60644,7 +60645,8 @@
     {
       "id": "I350156909731",
       "take": [
-        "SOUR @S_LAA_B226_GUENEE@"
+        "SOUR @S_LAA_B226_GUENEE@",
+        "SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
       ],
       "drop": []
     },
@@ -60997,6 +60999,218 @@
       "id": "I352059633691",
       "take": [
         "SOUR @S_LAA_B227_HENRIK_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HERSENDE",
+      "take": [
+        "FAMS @F_LAA_B228_HERSENDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_MANASSES_BISHOP",
+      "take": [
+        "OCCU Bishop of Troyes",
+        "FAMC @F_LAA_B228_HERSENDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156909982",
+      "take": [
+        "FAMC @F_LAA_B228_HERSENDE@",
+        "SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156910047",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156909905",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@",
+        "SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352546636964",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_RENAUD",
+      "take": [
+        "FAMS @F_LAA_B228_COUCY_MERCIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_GUILLEMETTE",
+      "take": [
+        "FAMS @F_LAA_B228_COUCY_MERCIER@",
+        "FAMC @F_LAA_B228_MERCIER_DIZIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_ENGUERRAND",
+      "take": [
+        "FAMC @F_LAA_B228_COUCY_MERCIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156881328",
+      "take": [
+        "FAMC @F_LAA_B228_COUCY_MERCIER@",
+        "SOUR @S_LAA_B228_COUCY@",
+        "SOUR @S_LAA_B228_MELLEVILLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_JEAN_MERCIER",
+      "take": [
+        "OCCU Royal financial administrator; seigneur de Pimprez; captain of Creil",
+        "BURI",
+        "FAMS @F_LAA_B228_MERCIER_DIZIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_JEANNE_DIZIER",
+      "take": [
+        "FAMS @F_LAA_B228_MERCIER_DIZIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350116821354",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "SOUR @S_LAA_B228_SIIKA1778@",
+        "OCCU Saltpeter boiler",
+        "FAMS @F_LAA_B228_STEN_FLANDER@",
+        "SOUR @S_LAA_B228_OLAUS_ORIG@",
+        "BAPM",
+        "SOUR @S_LAA_B228_ELISABETH_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350116821321",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_MARIA_FLANDER",
+      "take": [
+        "FAMS @F_LAA_B228_STEN_FLANDER@",
+        "FAMS @F_LAA_B228_MARIA_JOHAN@",
+        "SOUR @S_LAA_B228_HYTINKOSKI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_STEN_ANNA",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "FAMC @F_LAA_B228_STEN_FLANDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_STEN_CARIN",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "FAMC @F_LAA_B228_STEN_FLANDER@",
+        "FAMS @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_STEN_MARIA",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "FAMC @F_LAA_B228_STEN_FLANDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_STEN_BRITHA",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "FAMC @F_LAA_B228_STEN_FLANDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_JOHAN_KUULA",
+      "take": [
+        "FAMS @F_LAA_B228_MARIA_JOHAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_SIGFRID_HYT",
+      "take": [
+        "FAMS @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_ANNA",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_MARIA",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_CARIN",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_JOHAN",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_JACOB",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B228_HYT_HEDVIG",
+      "take": [
+        "FAMC @F_LAA_B228_HYT_CARIN@"
       ],
       "drop": []
     }
@@ -81761,6 +81975,87 @@
         "MARR",
         "SOUR @S_LAA_B227_HENRIK_CARIN@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_HERSENDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2886",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@",
+        "NOTE Traditional inferred father-son link; not securely established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2896",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_UNCERTAIN@",
+        "NOTE Traditional inferred father-son link; not securely established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2688",
+      "take": [
+        "SOUR @S_LAA_B228_RAMERUPT_CHARTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_COUCY_MERCIER",
+      "take": [
+        "SOUR @S_LAA_B228_MELLEVILLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1671",
+      "take": [
+        "SOUR @S_LAA_B228_COUCY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_MERCIER_DIZIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1855",
+      "take": [
+        "SOUR @S_LAA_B228_STEN_MONOGRAPH@",
+        "SOUR @S_LAA_B228_OLAUS_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_STEN_FLANDER",
+      "take": [
+        "SOUR @S_LAA_B228_SIIKA1778@",
+        "SOUR @S_LAA_B228_ELISABETH_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F3017",
+      "take": [
+        "SOUR @S_LAA_B228_SIIKA1778@",
+        "NOTE Lisa may be 2 Aug1779 Elisabeth of the documented Flander household; downstream identity not independently established. No duplicate created or maternal link asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_MARIA_JOHAN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B228_HYT_CARIN",
+      "take": [],
       "drop": []
     }
   ],

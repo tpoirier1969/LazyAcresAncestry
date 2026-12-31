@@ -12,6 +12,23 @@ const after=parseGedcomFamilies(afterText), before=parseGedcomFamilies(raw);
 assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter(e=>e.kind==='INDI'&&e.before===null).length-patch.entries.filter(e=>e.kind==='INDI'&&e.retire).length);
 assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length-patch.entries.filter(e=>e.kind==='FAM'&&e.retire).length);
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
+
+assert.equal(after.families.get('F209').husb,'I352048870769');
+assert(!after.families.get('F209').wife);
+assert(after.families.get('F209').children.includes('I352048616179'));
+assert.equal(after.families.get('F_LAA_B251_KLOFVER_HANSDOTTER').wife,'I352048871225');
+assert.equal(after.families.get('F_LAA_B251_KLOFVER_HANSDOTTER').children.length,7);
+assert(!after.families.get('F_LAA_B251_KLOFVER_HANSDOTTER').children.includes('I352048616179'));
+assert(!after.individuals.get('I352048871225').famc.some(f=>f.familyId==='F1524'));
+assert(!after.families.has('F2846')&&!after.individuals.has('I352459910195'));
+assert(patch.aliases.some(([a,b])=>a==='I352459910195'&&b==='I352048616179'));
+assert(!after.individuals.get('I352048616162').famc.some(f=>f.familyId==='F2846'));
+assert.equal(after.families.get('F2927').husb,'I352484821847');
+assert(!after.families.get('F2927').wife);
+assert.equal(after.families.get('F1434').marriage.date,'24 FEB 1771');
+assert(after.families.get('F_LAA_B250_NAMYS_GOGOL').children.includes('I_LAA_SIMON_NAMYSLOWSKI_1896'));
+assert.equal(after.individuals.get('I_LAA_SIMON_NAMYSLOWSKI_1896').death.date,'20 JUN 1924');
+
 assert(after.individuals.get('I40538615334').rawLines.includes('1 NAME Marie /Cusson/'));
 assert(after.individuals.get('I_LAA_B248_CUSSON_MM').rawLines.includes('1 NAME Marie Madeleine /Cusson/'));
 assert.equal(after.families.get('F732').wife,'I40538615334');

@@ -5573,7 +5573,8 @@
         "1 SOUR @S_LAA_B250_NAMYS1857@",
         "1 SOUR @S_LAA_B250_NAMYS1880@",
         "1 SOUR @S_LAA_B250_NAMYS1881@",
-        "1 SOUR @S_LAA_B250_NAMYS_WITNESS@"
+        "1 SOUR @S_LAA_B250_NAMYS_WITNESS@",
+        "1 SOUR @S_LAA_B251_NAMYS1838_ORIG@"
       ]
     },
     {
@@ -43682,7 +43683,13 @@
         "1 SEX M",
         "1 FAMS @F_LAA_NAMYSLOWSKI_KRYGEL@",
         "1 SOUR @S_LAA_ZERKOW_1896_69_NAMYSLOWSKA@",
-        "1 BIRT\n2 DATE ABT 1846\n2 SOUR @S_LAA_B250_KRYGEL_MARR@"
+        "1 BIRT\n2 DATE OCT 1845\n2 PLAC Kretków, Poland\n2 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
+        "1 DEAT\n2 DATE 20 JUN 1924\n2 PLAC Żerniki, Poland\n2 SOUR @S_LAA_B251_SZYMON1924@",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
+        "1 SOUR @S_LAA_B251_SZYMON1924@",
+        "1 FAMC @F_LAA_B250_NAMYS_GOGOL@",
+        "1 FAMS @F_LAA_B251_SZYMON_PIETRYGA@",
+        "1 SOUR @S_LAA_B250_KRYGEL_MARR@"
       ]
     },
     {
@@ -96562,10 +96569,20 @@
       "kind": "INDI",
       "before": "beeb71e16dcb6af94c7008507cf67306577737ffc5b2517f3d516f2f16301835",
       "drop": [
+        "1 NAME Elisabeth Hansdotter /Stalhandske/",
+        "1 FAMC @F1524@",
+        "1 FAMS @F209@",
+        "1 BIRT",
         "1 DEAT"
       ],
       "add": [
-        "1 DEAT\n2 DATE 25 JAN 1645\n2 PLAC Litslena Uppsala län"
+        "1 NAME Elisabet /Hansdotter/",
+        "1 DEAT\n2 DATE 4 FEB 1645\n2 PLAC Djurby, Sweden\n2 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 BURI\n2 DATE 19 FEB 1645\n2 PLAC Litslena, Sweden\n2 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM_SCAN@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMS @F_LAA_B251_KLOFVER_HANSDOTTER@"
       ]
     },
     {
@@ -117179,7 +117196,10 @@
         "1 BURI\n2 DATE 21 JUL 1681\n2 PLAC Notre-Dame, La Rochelle, France",
         "1 SOUR @S_LAA_B162_DCB_EMMANUEL@",
         "1 SOUR @S_LAA_B162_PERRON_LE_BORGNE@",
-        "1 FAMC @F_LAA_B162_EMMANUEL_PLANEAU@"
+        "1 FAMC @F_LAA_B162_EMMANUEL_PLANEAU@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_DCB@"
       ]
     },
     {
@@ -117193,7 +117213,9 @@
         "1 DEAT\n2 DATE AFT 1687",
         "1 SOUR @S_LAA_B162_DCB_EMMANUEL@",
         "1 SOUR @S_LAA_B162_PERRON_LE_BORGNE@",
-        "1 SOUR @S_LAA_B162_JEANNE_FRANCOIS_PETITION@"
+        "1 SOUR @S_LAA_B162_JEANNE_FRANCOIS_PETITION@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@"
       ]
     },
     {
@@ -150348,7 +150370,9 @@
       "before": "81b59f2893d144c102ebb670677b086c59428f472c7ed6f04d1f8c2b42ba6a40",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B248_PAAVOLA1763@"
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@"
       ]
     },
     {
@@ -151216,7 +151240,9 @@
         "1 SOUR @S_LAA_B250_BARBE_MARR@",
         "1 SOUR @S_LAA_B250_PITRE_CENSUS@",
         "1 FAMS @F_LAA_B250_PESSELEY_BAJOLET@",
-        "1 FAMC @F_LAA_B250_BAJOLET_BAUDINET@"
+        "1 FAMC @F_LAA_B250_BAJOLET_BAUDINET@",
+        "1 FAMS @F_LAA_B251_COURPON_BAJOLET@",
+        "1 SOUR @S_LAA_B251_BAJOLET_PARENT@"
       ]
     },
     {
@@ -151319,7 +151345,8 @@
         "1 NAME Antoine /Bajolet/",
         "1 SEX M",
         "1 SOUR @S_LAA_B250_BARBE_MARR@",
-        "1 FAMS @F_LAA_B250_BAJOLET_BAUDINET@"
+        "1 FAMS @F_LAA_B250_BAJOLET_BAUDINET@",
+        "1 SOUR @S_LAA_B251_BAJOLET_PARENT@"
       ]
     },
     {
@@ -151331,7 +151358,8 @@
         "1 NAME Jeanne /Baudinet/",
         "1 SEX F",
         "1 SOUR @S_LAA_B250_BARBE_MARR@",
-        "1 FAMS @F_LAA_B250_BAJOLET_BAUDINET@"
+        "1 FAMS @F_LAA_B250_BAJOLET_BAUDINET@",
+        "1 SOUR @S_LAA_B251_BAJOLET_PARENT@"
       ]
     },
     {
@@ -151359,7 +151387,10 @@
         "1 SOUR @S_LAA_B250_NAMYS1838@",
         "1 SOUR @S_LAA_B250_NAMYS1831@",
         "1 FAMS @F_LAA_B250_NAMYS_GOGOL@",
-        "1 FAMS @F_LAA_B250_NAMYS_MARC@"
+        "1 FAMS @F_LAA_B250_NAMYS_MARC@",
+        "1 SOUR @S_LAA_B251_NAMYS1838_ORIG@",
+        "1 SOUR @S_LAA_B251_NAMYS1831_ORIG@",
+        "1 DEAT\n2 DATE BEF 1864\n2 SOUR @S_LAA_B251_BARBARA_ILAK1863@"
       ]
     },
     {
@@ -151372,7 +151403,15 @@
         "1 SEX F",
         "1 SOUR @S_LAA_B250_NAMYS1838@",
         "1 SOUR @S_LAA_B250_NAMYS_WITNESS@",
-        "1 FAMS @F_LAA_B250_NAMYS_GOGOL@"
+        "1 FAMS @F_LAA_B250_NAMYS_GOGOL@",
+        "1 SOUR @S_LAA_B251_NAMYS1838_ORIG@",
+        "1 SOUR @S_LAA_B251_BARBARA_ILAK1863@",
+        "1 SOUR @S_LAA_B251_BARBARA1893@",
+        "1 FAMS @F_LAA_B251_BARBARA_ILAK@",
+        "1 FAMC @F_LAA_B251_BARBARA_GOGOL_FATHER@",
+        "1 BIRT\n2 DATE BET 1820 AND 1823\n2 PLAC Śmiełów, Poland\n2 SOUR @S_LAA_B251_BARBARA1893_ORIG@",
+        "1 DEAT\n2 DATE 17 DEC 1893\n2 PLAC Żerniki, Poland\n2 SOUR @S_LAA_B251_BARBARA1893_ORIG@",
+        "1 SOUR @S_LAA_B251_BARBARA1893_ORIG@"
       ]
     },
     {
@@ -151427,7 +151466,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1854",
         "1 SOUR @S_LAA_B250_NAMYS1881@",
-        "1 FAMS @F_LAA_B250_NAMYS_KARM@"
+        "1 FAMS @F_LAA_B250_NAMYS_KARM@",
+        "1 DEAT\n2 DATE BEF 1927\n2 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@"
       ]
     },
     {
@@ -151702,6 +151743,1269 @@
         "1 SOUR @S_LAA_B250_KOTAMAA1755@",
         "1 FAMC @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
         "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SAVINIEN_COURPON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Savinien /de Courpon/ sieur de La Tour",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1604\n2 PLAC Molinons, Yonne, France",
+        "1 BAPM\n2 DATE 1 AUG 1604\n2 PLAC Molinons, Yonne, France",
+        "1 DEAT\n2 DATE BET 1664 AND 1671",
+        "1 SOUR @S_LAA_B251_COURPON@",
+        "1 FAMS @F_LAA_B251_COURPON_BAJOLET@"
+      ]
+    },
+    {
+      "id": "I352109123228",
+      "kind": "INDI",
+      "before": "5302788f8be765a6bd0a56ac4b5cdc355d9743169c3407525937bde9e5582a30",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_MARIA_KOTAMAA_RK@",
+        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "1 FAMC @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
+        "1 BIRT\n2 DATE 9 MAR 1750\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_MARIA_KOTAMAA_ORIG@",
+        "1 BAPM\n2 DATE 14 MAR 1750\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_MARIA_KOTAMAA_ORIG@",
+        "1 SOUR @S_LAA_B251_MARIA_KOTAMAA_ORIG@",
+        "1 SOUR @S_LAA_B251_MARIA_KOTAMAA_MARR_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_EMMANUEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emmanuel /Le Borgne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1636\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_DCB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_FRANCOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Le Borgne/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 8 SEP 1637\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 DEAT\n2 DATE 8 JAN 1694",
+        "1 BURI\n2 DATE 9 JAN 1694",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_FRANCOISE_GAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Le Borgne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 MAR 1639\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 BAPM\n2 DATE 13 JUN 1639\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 BURI\n2 DATE 29 OCT 1708",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_CATH_SAVIN@",
+        "1 FAMS @F_LAA_B251_LB_CATH_GIANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Le Borgne/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 13 MAR 1641\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_JACQUES_DUPUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_DAUGHTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /Le Borgne/",
+        "1 SEX F",
+        "1 BURI\n2 DATE 26 APR 1642",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_NICOLAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Le Borgne/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 11 MAY 1643\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Le Borgne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 MAY 1644\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 BAPM\n2 DATE 8 JUN 1644\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Le Borgne/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 27 SEP 1645\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_ELIS_LAMOTHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Le Borgne/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 9 FEB 1648\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_ANDRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Le Borgne/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 4 DEC 1649\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 DEAT\n2 DATE BEF 15 NOV 1717",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_ANDRE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_JOSEPH1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Le Borgne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1650\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 BURI\n2 DATE 5 AUG 1657",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_JOSEPH2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Le Borgne/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 6 APR 1653\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Le Borgne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 AUG 1655\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 BAPM\n2 DATE 29 AUG 1655\n2 PLAC Saint-Barthélemy, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 FAMC @F896@",
+        "1 FAMS @F_LAA_B251_LB_SIMON_GUYOT@"
+      ]
+    },
+    {
+      "id": "I352087029505",
+      "kind": "INDI",
+      "before": "71029c88e2b77c4603db12063ea5e2c758962a991d6c838047c196a3d9e6aed3",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_MARIA_KOTAMAA_MARR_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_FRANCOISE_GAR_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Garbusat/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_LB_FRANCOISE_GAR@",
+        "1 FAMS @F_LAA_B251_LB_FRANCOISE_GAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_CATH_SAVIN_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Savin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_LB_CATH_SAVIN@",
+        "1 FAMS @F_LAA_B251_LB_CATH_SAVIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_CATH_GIANNE_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Gianne/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_LB_CATH_GIANNE@",
+        "1 FAMS @F_LAA_B251_LB_CATH_GIANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_JACQUES_DUPUIS_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Dupuis/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_LB_JACQUES_DUPUIS@",
+        "1 FAMS @F_LAA_B251_LB_JACQUES_DUPUIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_ELIS_LAMOTHE_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /de Lamothe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_LB_ELIS_LAMOTHE@",
+        "1 FAMS @F_LAA_B251_LB_ELIS_LAMOTHE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_ANDRE_GAUTHIER_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gauthier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_LB_ANDRE_GAUTHIER@",
+        "1 FAMS @F_LAA_B251_LB_ANDRE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LB_SIMON_GUYOT_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Guyot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_LB_SIMON_GUYOT@",
+        "1 FAMS @F_LAA_B251_LB_SIMON_GUYOT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SIMON_RICHAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Richaume ou Richome/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1608\n2 PLAC Clesles, Marne, France",
+        "1 DEAT\n2 DATE 8 FEB 1655",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_RICHAUME_BELLIER@",
+        "1 FAMC @F_LAA_B251_RICHOME_BREGOUIN@",
+        "1 SOUR @S_LAA_B251_RICHAUME_MARR_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_CATHERINE_BELLIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Bellier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1611",
+        "1 DEAT\n2 DATE 25 APR 1674",
+        "1 BURI\n2 DATE 26 APR 1674",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_RICHAUME_BELLIER@",
+        "1 FAMC @F_LAA_B251_BELLIER_PELLISSONNEAU@",
+        "1 SOUR @S_LAA_B251_RICHAUME_MARR_ORIG@"
+      ]
+    },
+    {
+      "id": "I352484825808",
+      "kind": "INDI",
+      "before": "7fabd0d752a02b56d03063a48711bed4327e7d1713c2d9d9c31af7e39c3c3903",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 BIRT\n2 DATE ABT 1634\n2 PLAC Hiers-Brouage, France\n2 SOUR @S_LAA_B251_RICHAUME_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_GUILLAUME_RICHOME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Richome/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_RICHOME_BREGOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_BARBE_BREGOUIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Bregouin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_RICHOME_BREGOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_JEAN_BELLIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Bellier/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_BELLIER_PELLISSONNEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_ELISABETH_PELLISSONNEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Pellissonneau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMS @F_LAA_B251_BELLIER_PELLISSONNEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_GASPARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaspard /Richaume/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 15 JUN 1636",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_JACQUETTE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacquette /Richaume/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 20 FEB 1638",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_MARIE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Richaume/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 29 JUL 1640",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_GEDEON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gédéon /Richaume/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 20 AUG 1642",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_MARIE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Richaume/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1643",
+        "1 BURI\n2 DATE 16 DEC 1647",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_RICHAUME_JACQUETTE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacquette /Richaume/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 15 DEC 1652",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 FAMC @F_LAA_B251_RICHAUME_BELLIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MARC_ARNU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marc /Arnu/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_ARNU_GFAN@",
+        "1 FAMS @F_LAA_B251_ARNU_BRODEU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_LOUISE_BRODEU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Brodeu/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 26 NOV 1680",
+        "1 BURI\n2 DATE 27 NOV 1680",
+        "1 SOUR @S_LAA_B251_ARNU_GFAN@",
+        "1 SOUR @S_LAA_B251_ARNU_FO@",
+        "1 FAMS @F_LAA_B251_ARNU_BRODEU@",
+        "1 FAMS @F_LAA_B251_SAUVIOT_BRODEU@"
+      ]
+    },
+    {
+      "id": "I352484825834",
+      "kind": "INDI",
+      "before": "86f9c8f53a70a6f659002d2d368d1b2cb491d0db292055f435dbe9e4f77a439d",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B251_ARNU_BRODEU@",
+        "1 SOUR @S_LAA_B251_ARNU_GFAN@",
+        "1 SOUR @S_LAA_B251_ARNU_FO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MARIE_ARNU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Arnu/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 15 JAN 1635\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B251_ARNU_GFAN@",
+        "1 FAMC @F_LAA_B251_ARNU_BRODEU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_JEAN_SAUVIOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Sauviot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_SAUVIOT_SECOND@",
+        "1 FAMS @F_LAA_B251_SAUVIOT_BRODEU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MARG_SAUVIOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Sauviot/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 14 JUL 1641",
+        "1 SOUR @S_LAA_B251_SAUVIOT_SECOND@",
+        "1 FAMC @F_LAA_B251_SAUVIOT_BRODEU@",
+        "1 FAMS @F2580@",
+        "1 SOUR @S_LAA_B251_MOUSSEAU_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_JEAN_SAUVIOT_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Sauviot/",
+        "1 SEX M",
+        "1 BURI\n2 DATE 23 MAY 1693",
+        "1 SOUR @S_LAA_B251_SAUVIOT_SECOND@",
+        "1 FAMC @F_LAA_B251_SAUVIOT_BRODEU@"
+      ]
+    },
+    {
+      "id": "I40538616221",
+      "kind": "INDI",
+      "before": "262cff70c851ec6aceaadb12d086ea20a0cc8d9e8daf4448c0b0effc2b3f782e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_MOUSSEAU_SAUVIOT@",
+        "1 SOUR @S_LAA_B251_MOUSSEAU_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MATTHIAS_ILAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maciej (Matthias) /Ilak ou Jelak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1836",
+        "1 SOUR @S_LAA_B251_BARBARA_ILAK1863@",
+        "1 FAMS @F_LAA_B251_BARBARA_ILAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_JOHANN_GOGOL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jan (Johann) /Gogołkiewicz/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_BARBARA1893@",
+        "1 FAMS @F_LAA_B251_BARBARA_GOGOL_FATHER@",
+        "1 DEAT\n2 DATE BEF 1894\n2 SOUR @S_LAA_B251_BARBARA1893_ORIG@",
+        "1 SOUR @S_LAA_B251_BARBARA1893_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_HELEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helene /Karmoliński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1882\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B251_KARM_HELEN@",
+        "1 FAMC @F_LAA_B250_NAMYS_KARM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_TEKLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tekla Wanda /Karmoliński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1884\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B251_KARM_TEKLA@",
+        "1 FAMC @F_LAA_B250_NAMYS_KARM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_SIEGMUND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Siegmund /Karmoliński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1887\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND@",
+        "1 FAMC @F_LAA_B250_NAMYS_KARM@",
+        "1 NAME Zygmunt /Karmoliński/",
+        "1 DEAT\n2 DATE 1926\n2 PLAC Poznań, Poland\n2 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@",
+        "1 FAMS @F_LAA_B251_KARM_GERTRUD@",
+        "1 FAMS @F_LAA_B251_KARM_MAGDALENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Karmoliński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1888\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B251_KARM_MARIE@",
+        "1 FAMC @F_LAA_B250_NAMYS_KARM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Andersson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 MAY 1771\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@",
+        "1 BAPM\n2 DATE 6 MAY 1771\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_JOHAN_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_JOHAN_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Andersson /Pehkonen/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@",
+        "1 BIRT\n2 DATE 8 DEC 1773\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_ANDERS_ORIG@",
+        "1 BAPM\n2 DATE 9 DEC 1773\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_ANDERS_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_ANDERS_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Andersson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 MAR 1776\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_PEHR_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Andersdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 JUN 1778\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Andersdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 NOV 1784\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Andersdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 FEB 1787\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE BEF 1796",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_MAGDALENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena Andersdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 FEB 1790\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE BEF 1796",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_CARL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Andersson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 JUL 1792\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 FAMC @F1434@"
+      ]
+    },
+    {
+      "id": "I352109123231",
+      "kind": "INDI",
+      "before": "f1622862fa9cb0a040435b0ea9114ca73fdfb33432b4a304c91d6871f2e5a980",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_GERTRUD_PASCHKE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrud /Paschke/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1927",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@",
+        "1 FAMS @F_LAA_B251_KARM_GERTRUD@"
+      ]
+    },
+    {
+      "id": "I352048616179",
+      "kind": "INDI",
+      "before": "d7f06b33485499bbe3fe87cdcb5063cc312e466d506b209651a73bb1a59f452f",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM_SCAN@",
+        "1 BIRT\n2 DATE BEF 1598\n2 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 DEAT\n2 DATE BET 1655 AND 1662\n2 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 FAMS @F_LAA_B251_ELIN_JAMSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_OTTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto Johansson /Klöfverblad/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE OCT 1641",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 FAMC @F209@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Klöfverblad/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 26 NOV 1647",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 FAMC @F209@"
+      ]
+    },
+    {
+      "id": "I352048870769",
+      "kind": "INDI",
+      "before": "9d5ae9e3f1233b52a3a833287bbc3a32ad9293154849ad927a1aa53f3ed84446",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B251_KLOFVER_HANSDOTTER@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RIDDAR@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Klöfverblad/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik /Klöfverblad/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAY 1600",
+        "1 DEAT\n2 DATE 5 NOV 1675",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_ARON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aron /Klöfverblad/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1605",
+        "1 DEAT\n2 DATE 1666",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_EMERENTIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emerentia /Klöfverblad/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1643",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_SOFIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sofia /Klöfverblad/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE ABT 1681",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_SARA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sara /Klöfverblad/",
+        "1 SEX F",
+        "1 BURI\n2 DATE 1688",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KLOFVER_HELENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena /Klöfverblad/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 OCT 1617",
+        "1 DEAT\n2 DATE 27 FEB 1698",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+      ]
+    },
+    {
+      "id": "I352048616162",
+      "kind": "INDI",
+      "before": "cdd8a12d6209f88a4d62b19323547480ae6cd4bf5286e0cff6a44e84639a50af",
+      "drop": [
+        "1 FAMC @F2846@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_VILLAM_JAMSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Villam /Jämse/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1622",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 FAMS @F_LAA_B251_ELIN_JAMSE@"
+      ]
+    },
+    {
+      "id": "I352048871685",
+      "kind": "INDI",
+      "before": "3681ee12873b91feb8a85e51187ec30ae58c12b54103d4e8fc99dbb86a0ee613",
+      "drop": [
+        "1 FAMC @F1494@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_STALHAND_ELGEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MARIANNA_GOGOL_MOTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Unknown surname/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1894",
+        "1 SOUR @S_LAA_B251_BARBARA1893_ORIG@",
+        "1 FAMS @F_LAA_B251_BARBARA_GOGOL_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MAGDALENA_KUCHARSKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /Kucharska/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_KARM_MELANIA@",
+        "1 SOUR @S_LAA_B251_KARM_ZYGMUNT_JR@",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@",
+        "1 FAMS @F_LAA_B251_KARM_MAGDALENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_MELANIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Melania /Karmolińska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1908\n2 PLAC Poznań, Poland",
+        "1 DEAT\n2 DATE 1921",
+        "1 SOUR @S_LAA_B251_KARM_MELANIA@",
+        "1 FAMC @F_LAA_B251_KARM_MAGDALENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_KARM_ZYGMUNT_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Zygmunt /Karmoliński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1915\n2 PLAC Poznań, Poland",
+        "1 DEAT\n2 DATE 1922",
+        "1 SOUR @S_LAA_B251_KARM_ZYGMUNT_JR@",
+        "1 FAMC @F_LAA_B251_KARM_MAGDALENA@"
+      ]
+    },
+    {
+      "id": "I352226296321",
+      "kind": "INDI",
+      "before": "57afed96c9f32d0611ebf8479ab22b5d57cd119b8effc7f9450ded68128b04f9",
+      "drop": [
+        "1 FAMS @F2927@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@"
+      ]
+    },
+    {
+      "id": "I352484821847",
+      "kind": "INDI",
+      "before": "8452e271cd484fd4ed3da77c10980d823b4948227ece2ab86783b8d949105c40",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMS @F2927@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@",
+        "1 BIRT\n2 DATE ABT 1676\n2 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
+        "1 DEAT\n2 DATE 22 APR 1758\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_FIRST_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Pehrsson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1735\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN_SONS@",
+        "1 FAMC @F1459@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_FIRST_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Pehrsson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 30 AUG 1739\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN_SONS@",
+        "1 FAMC @F1459@",
+        "1 BAPM\n2 DATE 5 SEP 1739\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_HENRIK_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_HENRIK_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_PEHKONEN_FIRST_PAHL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Påhl Pehrsson /Pehkonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUN 1743\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B251_PEHKONEN_SONS@",
+        "1 FAMC @F1459@",
+        "1 BAPM\n2 DATE 12 JUN 1743\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_PAHL_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN_PAHL_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_ANTONINA_PIETRYGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonina /Pietryga/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE JUN 1862\n2 PLAC Żerniki, Poland",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
+        "1 FAMS @F_LAA_B251_SZYMON_PIETRYGA@",
+        "1 FAMC @F_LAA_B251_PIETRYGA_KRYGEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_WALENTY_PIETRYGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walenty /Pietryga/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1832",
+        "1 DEAT\n2 DATE 1916",
+        "1 SOUR @S_LAA_B251_WALENTY1916@",
+        "1 FAMS @F_LAA_B251_PIETRYGA_KRYGEL@",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_BALBINA_KRYGEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Balbina /Krygel ou Krygier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
+        "1 FAMS @F_LAA_B251_PIETRYGA_KRYGEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SZYMON_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Namysłowska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1882",
+        "1 SOUR @S_LAA_B251_SZYMON_MARIA@",
+        "1 FAMC @F_LAA_B251_SZYMON_PIETRYGA@",
+        "1 FAMS @F_LAA_B251_NAMYS_KROLAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SZYMON_STANISLAWA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisława /Namysłowska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1885",
+        "1 DEAT\n2 DATE 1885",
+        "1 SOUR @S_LAA_B251_SZYMON_STANISLAWA@",
+        "1 FAMC @F_LAA_B251_SZYMON_PIETRYGA@",
+        "1 SOUR @S_LAA_B251_STANISLAWA_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SZYMON_STANISLAUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislaus /Namysłowski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1887",
+        "1 SOUR @S_LAA_B251_SZYMON_STANISLAUS@",
+        "1 FAMC @F_LAA_B251_SZYMON_PIETRYGA@",
+        "1 FAMS @F_LAA_B251_NAMYS_SZYBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_SZYMON_WOJCIECH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wojciech (Adalbert) /Namysłowski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1892",
+        "1 SOUR @S_LAA_B251_SZYMON_WOJCIECH@",
+        "1 FAMC @F_LAA_B251_SZYMON_PIETRYGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_JOHANN_KROLAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann /Królak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1878",
+        "1 SOUR @S_LAA_B251_SZYMON_MARIA_MARR@",
+        "1 FAMS @F_LAA_B251_NAMYS_KROLAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B251_MAGDALENA_SZYBA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /Szyba/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1886",
+        "1 SOUR @S_LAA_B251_SZYMON_STANISLAUS_MARR@",
+        "1 FAMS @F_LAA_B251_NAMYS_SZYBA@"
       ]
     },
     {
@@ -195800,10 +197104,25 @@
       "before": "a4fcdb7ac7526072694b50a98618326c72022b3e0c349f0cc216aed9e479ade0",
       "drop": [],
       "add": [
-        "1 MARR\n2 DATE 19 FEB 1635\n2 PLAC Saint-Barthélemy, La Rochelle, France",
         "1 SOUR @S_LAA_B162_DCB_EMMANUEL@",
         "1 SOUR @S_LAA_B162_PERRON_LE_BORGNE@",
-        "1 SOUR @S_LAA_B162_DCB_ALEXANDRE@"
+        "1 SOUR @S_LAA_B162_DCB_ALEXANDRE@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 SOUR @S_LAA_B251_LE_BORGNE_RIN@",
+        "1 MARR\n2 DATE 19 FEB 1635\n2 PLAC La Rochelle, France\n2 SOUR @S_LAA_B251_LE_BORGNE_GFAN@",
+        "1 CHIL @I_LAA_B251_LB_EMMANUEL@",
+        "1 CHIL @I_LAA_B251_LB_FRANCOISE@",
+        "1 CHIL @I_LAA_B251_LB_CATHERINE@",
+        "1 CHIL @I_LAA_B251_LB_JACQUES@",
+        "1 CHIL @I_LAA_B251_LB_DAUGHTER@",
+        "1 CHIL @I_LAA_B251_LB_NICOLAS@",
+        "1 CHIL @I_LAA_B251_LB_CHARLES@",
+        "1 CHIL @I_LAA_B251_LB_ELISABETH@",
+        "1 CHIL @I_LAA_B251_LB_ANTOINE@",
+        "1 CHIL @I_LAA_B251_LB_ANDRE@",
+        "1 CHIL @I_LAA_B251_LB_JOSEPH1@",
+        "1 CHIL @I_LAA_B251_LB_JOSEPH2@",
+        "1 CHIL @I_LAA_B251_LB_SIMON@"
       ]
     },
     {
@@ -206303,7 +207622,11 @@
       "drop": [
         "1 CHIL @I40538616295@"
       ],
-      "add": []
+      "add": [
+        "1 CHIL @I_LAA_B251_PEHKONEN_FIRST_PEHR@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_FIRST_HENRIK@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_FIRST_PAHL@"
+      ]
     },
     {
       "id": "F1234",
@@ -206664,7 +207987,6 @@
         "1 HUSB @I_LAA_B250_THOMAS_NAMYS@",
         "1 WIFE @I_LAA_B250_BARBARA_GOGOL@",
         "1 CHIL @I352464244439@",
-        "1 MARR\n2 DATE 1838\n2 PLAC Brzostków, Poland",
         "1 SOUR @S_LAA_B250_NAMYS1838@",
         "1 SOUR @S_LAA_B250_NAMYS1854@",
         "1 SOUR @S_LAA_B250_NAMYS1857@",
@@ -206672,7 +207994,10 @@
         "1 SOUR @S_LAA_B250_NAMYS1881@",
         "1 CHIL @I_LAA_B250_STANISLAUS_NAMYS@",
         "1 CHIL @I_LAA_B250_JOANNES_NAMYS@",
-        "1 CHIL @I_LAA_B250_MARIANNA_NAMYS@"
+        "1 CHIL @I_LAA_B250_MARIANNA_NAMYS@",
+        "1 MARR\n2 DATE 25 FEB 1838\n2 PLAC Brzostków, Poland\n2 SOUR @S_LAA_B251_NAMYS1838_ORIG@",
+        "1 CHIL @I_LAA_SIMON_NAMYSLOWSKI_1896@",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@"
       ]
     },
     {
@@ -206684,7 +208009,11 @@
         "1 HUSB @I_LAA_B250_LEONHARD_KARM@",
         "1 WIFE @I_LAA_B250_MARIANNA_NAMYS@",
         "1 MARR\n2 DATE 1881\n2 PLAC Poznań, Poland",
-        "1 SOUR @S_LAA_B250_NAMYS1881@"
+        "1 SOUR @S_LAA_B250_NAMYS1881@",
+        "1 CHIL @I_LAA_B251_KARM_HELEN@",
+        "1 CHIL @I_LAA_B251_KARM_TEKLA@",
+        "1 CHIL @I_LAA_B251_KARM_SIEGMUND@",
+        "1 CHIL @I_LAA_B251_KARM_MARIE@"
       ]
     },
     {
@@ -206695,8 +208024,8 @@
       "add": [
         "1 HUSB @I_LAA_B250_THOMAS_NAMYS@",
         "1 WIFE @I_LAA_B250_CATHARINA_MARC@",
-        "1 MARR\n2 DATE 1831\n2 PLAC Brzostków, Poland",
-        "1 SOUR @S_LAA_B250_NAMYS1831@"
+        "1 SOUR @S_LAA_B250_NAMYS1831@",
+        "1 MARR\n2 DATE 20 NOV 1831\n2 PLAC Brzostków, Poland\n2 SOUR @S_LAA_B251_NAMYS1831_ORIG@"
       ]
     },
     {
@@ -206725,7 +208054,407 @@
         "1 CHIL @I_LAA_B250_KOTAMAA_LISA@",
         "1 CHIL @I_LAA_B250_KOTAMAA_CARIN@",
         "1 CHIL @I_LAA_B250_KOTAMAA_THOMAS@",
-        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "1 CHIL @I352109123228@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_COURPON_BAJOLET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_SAVINIEN_COURPON@",
+        "1 WIFE @I350154897076@",
+        "1 MARR\n2 DATE 17 OCT 1654\n2 PLAC Saint-Jean-du-Perrot, La Rochelle, France",
+        "1 SOUR @S_LAA_B251_COURPON@",
+        "1 SOUR @S_LAA_B251_BAJOLET_PARENT@"
+      ]
+    },
+    {
+      "id": "F1434",
+      "kind": "FAM",
+      "before": "81b50114c7b389aab582fc4816db9cf1c3f072dec2df2fdb319016134a47a5aa",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_MARIA_KOTAMAA_RK@",
+        "1 MARR\n2 DATE 24 FEB 1771\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_MARIA_KOTAMAA_MARR_ORIG@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_JOHAN@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_ANDERS@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_PEHR@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_MARG@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_MARIA@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_BRITA@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_MAGDALENA@",
+        "1 CHIL @I_LAA_B251_PEHKONEN_CARL@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1781@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_FRANCOISE_GAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_FRANCOISE_GAR_SP@",
+        "1 WIFE @I_LAA_B251_LB_FRANCOISE@",
+        "1 MARR\n2 DATE 8 DEC 1655\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B251_LB_FRANCOISE_GAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_CATH_SAVIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_CATH_SAVIN_SP@",
+        "1 WIFE @I_LAA_B251_LB_CATHERINE@",
+        "1 MARR\n2 DATE ABT 1660\n2 PLAC France",
+        "1 SOUR @S_LAA_B251_LB_CATH_SAVIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_CATH_GIANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_CATH_GIANNE_SP@",
+        "1 WIFE @I_LAA_B251_LB_CATHERINE@",
+        "1 MARR\n2 DATE 24 JAN 1679\n2 PLAC Saint-Sauveur, France",
+        "1 SOUR @S_LAA_B251_LB_CATH_GIANNE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_JACQUES_DUPUIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_JACQUES@",
+        "1 WIFE @I_LAA_B251_LB_JACQUES_DUPUIS_SP@",
+        "1 MARR\n2 DATE 28 MAY 1673\n2 PLAC Saint-Étienne, Poitiers, France",
+        "1 SOUR @S_LAA_B251_LB_JACQUES_DUPUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_ELIS_LAMOTHE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_ELIS_LAMOTHE_SP@",
+        "1 WIFE @I_LAA_B251_LB_ELISABETH@",
+        "1 MARR\n2 DATE 19 MAR 1669\n2 PLAC France",
+        "1 SOUR @S_LAA_B251_LB_ELIS_LAMOTHE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_ANDRE_GAUTHIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_ANDRE@",
+        "1 WIFE @I_LAA_B251_LB_ANDRE_GAUTHIER_SP@",
+        "1 MARR\n2 DATE ABT NOV 1678\n2 PLAC France",
+        "1 SOUR @S_LAA_B251_LB_ANDRE_GAUTHIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_LB_SIMON_GUYOT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_LB_SIMON@",
+        "1 WIFE @I_LAA_B251_LB_SIMON_GUYOT_SP@",
+        "1 MARR\n2 DATE 23 SEP 1680\n2 PLAC Vouvant, France",
+        "1 SOUR @S_LAA_B251_LB_SIMON_GUYOT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_RICHAUME_BELLIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_SIMON_RICHAUME@",
+        "1 WIFE @I_LAA_B251_CATHERINE_BELLIER@",
+        "1 CHIL @I352484825808@",
+        "1 MARR\n2 DATE 26 FEB 1634\n2 PLAC Hiers-Brouage, France",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@",
+        "1 CHIL @I_LAA_B251_RICHAUME_GASPARD@",
+        "1 CHIL @I_LAA_B251_RICHAUME_JACQUETTE1@",
+        "1 CHIL @I_LAA_B251_RICHAUME_MARIE1@",
+        "1 CHIL @I_LAA_B251_RICHAUME_GEDEON@",
+        "1 CHIL @I_LAA_B251_RICHAUME_MARIE2@",
+        "1 CHIL @I_LAA_B251_RICHAUME_JACQUETTE2@",
+        "1 SOUR @S_LAA_B251_RICHAUME_MARR_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_RICHOME_BREGOUIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_GUILLAUME_RICHOME@",
+        "1 WIFE @I_LAA_B251_BARBE_BREGOUIN@",
+        "1 CHIL @I_LAA_B251_SIMON_RICHAUME@",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_BELLIER_PELLISSONNEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_JEAN_BELLIER@",
+        "1 WIFE @I_LAA_B251_ELISABETH_PELLISSONNEAU@",
+        "1 CHIL @I_LAA_B251_CATHERINE_BELLIER@",
+        "1 SOUR @S_LAA_B251_RICHAUME_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_ARNU_BRODEU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_MARC_ARNU@",
+        "1 WIFE @I_LAA_B251_LOUISE_BRODEU@",
+        "1 CHIL @I352484825834@",
+        "1 MARR\n2 DATE BEF 1632\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B251_ARNU_GFAN@",
+        "1 CHIL @I_LAA_B251_MARIE_ARNU@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_SAUVIOT_BRODEU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_JEAN_SAUVIOT@",
+        "1 WIFE @I_LAA_B251_LOUISE_BRODEU@",
+        "1 CHIL @I_LAA_B251_MARG_SAUVIOT@",
+        "1 CHIL @I_LAA_B251_JEAN_SAUVIOT_JR@",
+        "1 MARR\n2 DATE BEF 14 JUL 1641",
+        "1 SOUR @S_LAA_B251_SAUVIOT_SECOND@"
+      ]
+    },
+    {
+      "id": "F2580",
+      "kind": "FAM",
+      "before": "44f4071f7ff32692d41c174fe558008b2809b0814a33926a5d0f3989f1c78e56",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B251_MARG_SAUVIOT@",
+        "1 MARR\n2 DATE 16 SEP 1658\n2 PLAC Notre-Dame, Montréal, Québec\n2 SOUR @S_LAA_B251_MOUSSEAU_SAUVIOT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_BARBARA_ILAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_MATTHIAS_ILAK@",
+        "1 WIFE @I_LAA_B250_BARBARA_GOGOL@",
+        "1 MARR\n2 DATE 1863\n2 PLAC Kretków, Poland",
+        "1 SOUR @S_LAA_B251_BARBARA_ILAK1863@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_BARBARA_GOGOL_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_JOHANN_GOGOL@",
+        "1 CHIL @I_LAA_B250_BARBARA_GOGOL@",
+        "1 SOUR @S_LAA_B251_BARBARA1893@",
+        "1 WIFE @I_LAA_B251_MARIANNA_GOGOL_MOTHER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_KARM_GERTRUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_KARM_SIEGMUND@",
+        "1 WIFE @I_LAA_B251_GERTRUD_PASCHKE@",
+        "1 MARR\n2 DATE BEF 1927",
+        "1 SOUR @S_LAA_B251_KARM_SIEGMUND_DEATH@"
+      ]
+    },
+    {
+      "id": "F209",
+      "kind": "FAM",
+      "before": "d512f8f88d3ed9db3b35273c802fe206267462a27b0959fc19012e96ff47eda0",
+      "drop": [
+        "1 WIFE @I352048871225@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 CHIL @I_LAA_B251_KLOFVER_OTTO@",
+        "1 CHIL @I_LAA_B251_KLOFVER_ANNA@"
+      ]
+    },
+    {
+      "id": "F1524",
+      "kind": "FAM",
+      "before": "787a5d798463890c0d4d2db894b54fc6c7b2949d34720b2482c0d379e95bc3a4",
+      "drop": [
+        "1 CHIL @I352048871225@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_STALHAND_ELGEN@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_KLOFVER_HANSDOTTER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352048870769@",
+        "1 WIFE @I352048871225@",
+        "1 MARR\n2 DATE ABT 1597",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
+        "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
+        "1 CHIL @I_LAA_B251_KLOFVER_BRITA@",
+        "1 CHIL @I_LAA_B251_KLOFVER_ERIK@",
+        "1 CHIL @I_LAA_B251_KLOFVER_ARON@",
+        "1 CHIL @I_LAA_B251_KLOFVER_EMERENTIA@",
+        "1 CHIL @I_LAA_B251_KLOFVER_SOFIA@",
+        "1 CHIL @I_LAA_B251_KLOFVER_SARA@",
+        "1 CHIL @I_LAA_B251_KLOFVER_HELENA@"
+      ]
+    },
+    {
+      "id": "F376",
+      "kind": "FAM",
+      "before": "60074c07971036452a923fa11b3d1ee0fe2c3623a464966e94692687c574039c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_KLOFVER_RIDDAR@"
+      ]
+    },
+    {
+      "id": "F877",
+      "kind": "FAM",
+      "before": "88d7b10314c7244bdff5d8976767151b115c51c0e46bb2b87a1a9c06e54cdf44",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_ELIN_JAMSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_VILLAM_JAMSE@",
+        "1 WIFE @I352048616179@",
+        "1 SOUR @S_LAA_B251_KLOFVER_RAM@"
+      ]
+    },
+    {
+      "id": "F1494",
+      "kind": "FAM",
+      "before": "9cc39b0f8fbcad1f628476389f99f4eba9f33bdb12556610524453ef0864e2ee",
+      "drop": [
+        "1 CHIL @I352048871685@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B251_STALHAND_ELGEN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_KARM_MAGDALENA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_KARM_SIEGMUND@",
+        "1 WIFE @I_LAA_B251_MAGDALENA_KUCHARSKA@",
+        "1 CHIL @I_LAA_B251_KARM_MELANIA@",
+        "1 CHIL @I_LAA_B251_KARM_ZYGMUNT_JR@",
+        "1 SOUR @S_LAA_B251_KARM_MELANIA@"
+      ]
+    },
+    {
+      "id": "F2927",
+      "kind": "FAM",
+      "before": "b23ae9ce912046bbd1e06b6809966435121008c89915970983e202f8595b6534",
+      "drop": [
+        "1 WIFE @I352226296321@"
+      ],
+      "add": [
+        "1 HUSB @I352484821847@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
+        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_SZYMON_PIETRYGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_SIMON_NAMYSLOWSKI_1896@",
+        "1 WIFE @I_LAA_B251_ANTONINA_PIETRYGA@",
+        "1 MARR\n2 DATE 1880\n2 PLAC Kretków, Poland",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
+        "1 SOUR @S_LAA_B251_SZYMON1924@",
+        "1 CHIL @I_LAA_B251_SZYMON_MARIA@",
+        "1 CHIL @I_LAA_B251_SZYMON_STANISLAWA@",
+        "1 CHIL @I_LAA_B251_SZYMON_STANISLAUS@",
+        "1 CHIL @I_LAA_B251_SZYMON_WOJCIECH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_PIETRYGA_KRYGEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_WALENTY_PIETRYGA@",
+        "1 WIFE @I_LAA_B251_BALBINA_KRYGEL@",
+        "1 CHIL @I_LAA_B251_ANTONINA_PIETRYGA@",
+        "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_NAMYS_KROLAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_JOHANN_KROLAK@",
+        "1 WIFE @I_LAA_B251_SZYMON_MARIA@",
+        "1 MARR\n2 DATE 1900\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B251_SZYMON_MARIA_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B251_NAMYS_SZYBA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B251_SZYMON_STANISLAUS@",
+        "1 WIFE @I_LAA_B251_MAGDALENA_SZYBA@",
+        "1 MARR\n2 DATE 1919\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B251_SZYMON_STANISLAUS_MARR@"
       ]
     },
     {
@@ -211080,6 +212809,16 @@
       "add": [
         "1 TITL BaSIA526837 Kretków1850 birth register scan3 identifies Barbara Namysłoska as godmother; 1849/1852 entries also use her married surname. Thomas recorded independently as Namysłowski.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479756#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_NAMYS1838_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Brzostków Catholic marriage pp12–13 entry4 25 Feb1838, Thomas Namysłowski worker/craftsman, widower, and Barbara Gogołkiewicz maiden, both Catholic. No ages or parental names in entry. Locality spelling uncertain. Archive53/3250/0 UMZ1838.",
+        "1 WWW https://skanoteka.genealodzy.pl/index.php?id=4694&kt=2&op=pg&plik=001-006.jpg&sy=1838"
       ]
     },
     {
@@ -224061,6 +225800,26 @@
       "add": [
         "1 TITL NosOrigines 895463: Bonaventure marriage act 4 m96838, 15 Jan 1845, Marie-Olive baptism Bonaventure 1822 p14; original uninspected",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Poirier_Louis&pid=895463"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON1880_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Kretków civil marriage act4 1880, 708/2/20 scan9, Szymon Namysłowski widower born Oct1845 Kretków, son deceased Tomasz Namysłowski and Barbara now wife of Maciej Ilak, maiden spelling discrepant Furowska; bride Antonina Pietryga born Jun1862 Żerniki, parents Walenty Pietryga and Balbina Krygel.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11952342#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON1924",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Żerków civil death act46 773/3/230 scan27, registered21Jun1924: Szymon age80 born Kretków, died at home Żerniki20Jun1924 at4pm, spouse Antonina Pietryga, informant Wojciech Namysłowski.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594444#scan27"
       ]
     },
     {
@@ -245352,6 +247111,36 @@
       ]
     },
     {
+      "id": "S_LAA_B251_KLOFVER_ELGEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna vol4 p195 Table I, Johan Ottosson first unknown wife, second Elisabet Hansdotter about1597 after first children settled; she died4 Feb1645 Djurby, buried19 Feb Litslena.",
+        "1 WWW https://runeberg.org/elgenst/4/0211.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KLOFVER_RAM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jully Ramsay, Frälsesläkter i Finland (1909–1916), p234 Table I, visually inspected facsimile, cites parents’ estate division: first wife unnamed, children Otto, Anna, Elin (wife of Villam Jämse then Robert Rancken); second wife Elisabeth Hansdotter, seven other children. Contemporary designation hustru and cited documents contradict supposed Stålhandske/Nöding parentage.",
+        "1 WWW https://runeberg.org/frfinl/0247.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KLOFVER_RAM_SCAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ramsay p234 facsimile: explicit numeral 1 before Elin and numeral 2 before children of second wife; name Elisabet Hansdotter visually verified.",
+        "1 WWW https://runeberg.org/img/frfinl/0247.5.png"
+      ]
+    },
+    {
       "id": "S_LAA_B248_CUSSON_FO",
       "kind": "SOUR",
       "before": null,
@@ -255892,6 +257681,36 @@
       ]
     },
     {
+      "id": "S_LAA_B251_LE_BORGNE_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN84973 source-citing Saint-Barthélemy La Rochelle parish baptisms, marriages and burials of Emmanuel Le Borgne and Jeanne François children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84973"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LE_BORGNE_RIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ringuet, Interprètes Acadiens, appendix E pp139–140, compiled family genealogy with parish citations; distinct daughters/sons and conflicting days retained where appropriate.",
+        "1 WWW https://open.unive.it/hitrade/books/RinguetInterpr%C3%A8tesAcadie.pdf#page=139"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LE_BORGNE_DCB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Emmanuel Le Borgne, merchant, creditor and governor in Acadia; eldest son identified as hostage in 1654.",
+        "1 WWW https://www.biographi.ca/en/bio/le_borgne_emmanuel_1E.html"
+      ]
+    },
+    {
       "id": "S_LAA_B162_JEANNE_FRANCOIS_PETITION",
       "kind": "SOUR",
       "before": null,
@@ -266012,6 +267831,26 @@
       ]
     },
     {
+      "id": "S_LAA_B251_PEHKONEN1725_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Liminka communion register1725–37 MKO1–6 pp91–92 scan48 Arfwola: elder Pehr, first wife Margeta crossed out, subsequent Carin, son Pehr and wife Elsa.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/liminka/rippikirja_1725-1737_mko1-6/48.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN1750_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola RK1750–57 MKO4–5 pp23–24 scan14 Pehkonen: elder Pehr, wife Carin, son Pehr Pehrsson, wife Elin. First wife and second wife distinction corroborated by earlier household.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1750-1757_mko4-5/14.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B250_BRITA1773",
       "kind": "SOUR",
       "before": null,
@@ -266502,6 +268341,16 @@
       ]
     },
     {
+      "id": "S_LAA_B251_BAJOLET_PARENT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN86296, cited baptism Piney22 May1608, parents Antoine Bajolet and Jeanne Baudinet and all three spouse unions.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=86296"
+      ]
+    },
+    {
       "id": "S_LAA_B250_NAMYS1831",
       "kind": "SOUR",
       "before": null,
@@ -266509,6 +268358,56 @@
       "add": [
         "1 TITL Poznan Project, Brzostków Catholic entry6/1831, Thomas Namysłowski age32 (about1799) and Catharina Marcinianka age25; his 1838 marriage explicitly calls him widower.",
         "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_NAMYS1831_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Brzostków UMZ1831 pp14–15 entry6, 20 Nov1831, Thomas Namysłowski age32 juvenile/bachelor and Catharina Marcinianka maiden age25, both Catholic of Brzostków. No parents named.",
+        "1 WWW https://skanoteka.genealodzy.pl/index.php?op=pg&id=4694&sy=1831&kt=2&plik=001-006.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_BARBARA_ILAK1863",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poznan Project Kretków Catholic entry10/1863, Matthias Ilak age27 widower and Barbara Namysłowska age40 widow. Original image not available in this session; corroborates full surname identity in 1893 death.",
+        "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_BARBARA1893",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA1360370, Żerków civil death773/3/63 scan240, Barbara Gogołkiewicz Ilak 1893 age73, husband Mathias Ilak, father Johann Gogołkiewicz and mother Marianna (no surname stated). Death identity independently corroborated by 1863 second marriage.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962591#scan240"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_BARBARA1893_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Żerków civil death register 773/3/63 scan240, registered18 Dec1893: Barbara Ilak née Gogołkiewicz, age73 Catholic born Śmiełów, died Żerniki 17 Dec1893 at3 a.m. Husband Mathias Ilak reported; deceased parents Johann Gogołkiewicz and Marianna, maiden surname unknown.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962591#scan240"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_SIEGMUND_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA7925331 AP Poznań1926/3/1557 scan500, Zygmunt Karmoliński death1926 age38, parents deceased Leonard Karmoliński and Maria Namysłowska, wife Magdalena Kucharska, prior wife Gertrud Paschke deceased.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31861136#scan500"
       ]
     },
     {
@@ -266549,6 +268448,436 @@
       "add": [
         "1 TITL Original Vihanti IC:4 p222 scan113, 1813 register immediately before March: son Henrik of Simon Hendilä died23 Feb; son Jacob died24 Feb. Ages in hours, burial dates unclear.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1812-1832_ik400/113.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_COURPON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Généalogie et Histoire de la Caraïbe 2017 art41 pp5–7, source-cited Molinons baptism 1 Aug1604 (1623 register recapitulation), 1654 La Rochelle marriage with Barbe Bajolet and documented colonial service; death between1664 and1671.",
+        "1 WWW https://www.ghcaraibe.org/articles/2017-art41.pdf#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_MARIA_KOTAMAA_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1769 p74 source-citing household transcription confirms Maria Kotamaa and 1771 marriage.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1769"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_MARIA_KOTAMAA_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola birth register MKO1–2 p82 scan45, right page second March entry: daughter Maria born9 Mar and baptized14 Mar1750, parents Erik Henriksson Kotamaa and Carin Carlsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1733-1755_mko1-2/45.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_MARIA_KOTAMAA_MARR_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO2–3 marriage register1756–1786 p20 scan16 first entry24 Feb1771, farm son Anders Pehrsson Pehkonen and daughter of farmer Maria Ericsdr Kotamaa.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vihityt_1756-1786_mko2-3/16.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_FRANCOISE_GAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN84748, source-cited marriage of Le Borgne child and named spouse; date 8 DEC 1655. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84748"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_CATH_SAVIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN85318, source-cited marriage of Le Borgne child and named spouse; date ABT 1660. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=85318"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_CATH_GIANNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN84781, source-cited marriage of Le Borgne child and named spouse; date 24 JAN 1679. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84781"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_JACQUES_DUPUIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN119560, source-cited marriage of Le Borgne child and named spouse; date 28 MAY 1673. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=119560"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_ELIS_LAMOTHE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN84906, source-cited marriage of Le Borgne child and named spouse; date 19 MAR 1669. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84906"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_ANDRE_GAUTHIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN84975, source-cited marriage of Le Borgne child and named spouse; date ABT NOV 1678. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=84975"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_LB_SIMON_GUYOT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN119561, source-cited marriage of Le Borgne child and named spouse; date 23 SEP 1680. Conflicting exact day left approximate where applicable.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=119561"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_RICHAUME_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine270103, cited French parish records: Simon Richaume and Catherine Bellier marriage26 Feb1634 Hiers-Brouage, documented parents and seven children, 1644 wheelwright engagement and death Montréal.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/richaume/-richome"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_RICHAUME_MARR_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Brouage BMS1615–1653 AD17 3E999 vue68/224, entry26 Feb1634 Simon Richome from Clesles Champagne and Catherine Bellier of Brouage; image in Fichier Origine PDF, visually inspected. Parents separately from record research, not stated in act.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/270103.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_ARNU_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN4296, cited parish records of Marthe Arnu; parents Marc Arnu and Louise Brodeu, sister Marie; Louise’s later children supported by second-union repertory.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4296"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_ARNU_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine reproduction for Marthe Arnu, source-cited parish and family details.",
+        "1 WWW https://www.mesaieux.com/pionnier/marthe_arnu/105_0_f"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SAUVIOT_SECOND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN TRI0141, source-cited Jean Sauviot and Louise Brodeu second union; daughter Marguerite baptized14 Jul1641, son Jean buried23 May1693.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0141.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_MOUSSEAU_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Published register/census synthesis, Québec Stemma 57747, 1667 and 1681 household of Jacques Mousseau and Marguerite Sauviot, source citations.",
+        "1 WWW https://genealogie.quebec/stemma4web/info/57747"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_MOUSSEAU_SAUVIOT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines54699 cites parish family: Jacques Mousseau Jr b13 Nov1665, mother Marguerite Sauviot, father Jacques; original 16 Sep1658 Notre-Dame Montréal marriage and 1694 marriage of son.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Jacques_Mousseau&lng=en&pid=54699"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_HELEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3299481, Poznań civil birth 1926/1/102 scan96, exact parents Marianna Namysłowska and Leonhard Karl Karmoliński.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1408744#scan96"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_TEKLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 2940631, Poznań civil birth 1926/1/135 scan121, exact parents Marianna Namysłowska and Leonhard Karl Karmoliński.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1408759#scan121"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_SIEGMUND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3934407, Poznań civil birth 1926/1/180 scan64, exact parents Marianna Namysłowska and Leonhard Karl Karmoliński.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1408772#scan64"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_MARIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4033667, Poznań civil birth 1926/1/197 scan78, exact parents Marianna Namysłowska and Leonhard Karl Karmoliński.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1408778#scan78"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1788 p49, same family and nine named children; Brita and Magdalena recorded deceased during register1788–95, exact dates unverified.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN1781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1781 p46 source-citing household transcription: Anders Pehrsson Pehkonen and Maria Eriksdr Kotamaa, children and exact birth dates.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1781"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_JOHAN_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO3–7 p141 scan72 last right entry, Johan born3 May1771 baptized6 May, parents Anders Pehrsson Pehkonen and Maria Ericsdr.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1755-1786_mko3-7/72.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_ANDERS_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO3–7 p160 scan82 December entry Anders born8 Dec and baptized9 Dec1773, parents Anders Pehrsson Pehkonen and Maria Ericsdr. Replaces November transcription.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1755-1786_mko3-7/82.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_PEHR_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO3–7 p181 scan92 right page Petrus born10 Mar1776, father Anders Pehkonen, mother Maria Erici; baptism numeral not certain.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1755-1786_mko3-7/92.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KLOFVER_RIDDAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset SAK2025 Klöfverskjöld: earliest documented ancestor Johan Ottosson from Holstein; no proven specific father or mother. Chart conflates two daughters, so use Ramsay estate-division allocation.",
+        "1 WWW https://minerva.riddarhuset.se/att/klofverskjold/"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_STALHAND_ELGEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna vol8 p22 Table5, Hans Joensson first marriage summer1615 to Helena Wildeman daughter Henrik Tönnesson and Carin Eriksdotter Stålarm; four named children, no Elisabeth.",
+        "1 WWW https://runeberg.org/elgenst/8/0038.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_MELANIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA8487135 Poznań1926/3/1502 scan559, death1921 Melania Karmolińska age13, father informant, parents Zygmunt and Magdalena Kucharska.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/29864489#scan559"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_KARM_ZYGMUNT_JR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA8152782 Poznań1926/3/1516 scan9, death1922 Zygmunt age7, exact parents Zygmunt Karmoliński and Magdalena Kucharska.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/31860464#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_ELDER_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola death register1756–1786 page4 scan4: 22 Apr1758 Pehr Pehkonen age82 years4 months, implies about1675–76.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/kuolleet_1756-1786_mko2-3/4.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_SONS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola population register1755–62 p28 and1763–75 p29, original IK408 scan37/38, elder Pehr and first wife Elin named with sons Pehr1735, Henrik30 Aug1739 and Påhl7 Jun1743; source-citing transcription.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1763-1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_HENRIK_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO1–2 p33 scan19, 30 Aug1739 birth 5 Sep baptism Henricus, parents Pehr Pehrsson Pehkolas and Elsa Henrichsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1733-1755_mko1-2/19.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_PEHKONEN_PAHL_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO1–2 p51 scan28, 7 Jun1743 birth, 12 Jun baptism Pål, father Pär Pärsson Pehkola, mother Elin Henricsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1733-1755_mko1-2/28.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_WALENTY1916",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA5198184 Żerków civil death1916 773/3/207 scan66, Walenty Pietryga age84 spouse Balbina, informant Simon Namysłowski.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450316#scan66"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_MARIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1588815, civil birth 708/1/25 scan6 names Szymon Namysłowski and Antonina Pietryga as parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11952324#scan6"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_STANISLAWA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 924145, civil birth 773/1/34 scan49 names Szymon Namysłowski and Antonina Pietryga as parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962477#scan49"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_STANISLAWA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA1200441 Żerków civil death1885 773/3/36 scan82, Stanisława Namysłowska age3 months, exact parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962581#scan82"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_STANISLAUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 954214, civil birth 773/1/43 scan151 names Szymon Namysłowski and Antonina Pietryga as parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962481#scan151"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_WOJCIECH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1148905, civil birth 773/1/58 scan117 names Szymon Namysłowski and Antonina Pietryga as parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962486#scan117"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_MARIA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA4304076 Żerków civil marriage1900 773/2/84 scan47 Marianna Namysłowska age18 and Johann Królak age22, exact parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962545#scan47"
+      ]
+    },
+    {
+      "id": "S_LAA_B251_SZYMON_STANISLAUS_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA5295444 Żerków civil marriage1919 773/2/204 scan15 Stanislaus Namysłowski and Magdalena Szyba age33, parents Simon and Sophia Kubiak.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450313#scan15"
       ]
     },
     {
@@ -271003,6 +273332,22 @@
       "retire": true
     },
     {
+      "id": "I352459910195",
+      "kind": "INDI",
+      "before": "0d6b3a62580a586be884d116dbfe003c8fdd5866c38a6711a26cbda97103201d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2846",
+      "kind": "FAM",
+      "before": "1c477b031dd51fdfd45e69a831cabd7c6e32d1a28e74b05b6dd740c26e6abbc2",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -271686,6 +274031,10 @@
     [
       "I352484826716",
       "I48574027855"
+    ],
+    [
+      "I352459910195",
+      "I352048616179"
     ]
   ],
   "aliasHistoricalYears": [

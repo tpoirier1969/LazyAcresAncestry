@@ -118706,7 +118706,8 @@
         "1 SOUR @S_LAA_B165_EDWARD@",
         "1 BURI\n2 PLAC Winchester",
         "1 FAMS @F_LAA_B165_EDWARD_AELFFLAED@",
-        "1 FAMC @F_LAA_B165_ALFRED_EALHSWITH@"
+        "1 FAMC @F_LAA_B165_ALFRED_EALHSWITH@",
+        "1 FAMS @F_LAA_B193_EDWARD_EADGIFU@"
       ]
     },
     {
@@ -130002,7 +130003,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 996",
         "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
-        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "1 FAMS @F_LAA_B193_AETHELRED_EMMA@",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@"
       ]
     },
     {
@@ -130331,11 +130334,11 @@
       "add": [
         "1 NAME Herbert II /de Vermandois/ Count",
         "1 SEX M",
-        "1 BIRT\n2 DATE BEF 978",
         "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
         "1 FAMS @F_LAA_B189_HERBERT_TROYES@",
         "1 DEAT\n2 DATE 943",
-        "1 SOUR @S_LAA_B189_HERBERT_II@"
+        "1 SOUR @S_LAA_B189_HERBERT_II@",
+        "1 BIRT\n2 DATE BEF 943"
       ]
     },
     {
@@ -131066,7 +131069,9 @@
         "1 BIRT\n2 DATE BEF 1016",
         "1 DEAT\n2 DATE 30 NOV 1016\n2 PLAC London, England",
         "1 SOUR @S_LAA_B191_EDMUND_IRONSIDE@",
-        "1 FAMS @F_LAA_B191_EDMUND_EALDGYTH@"
+        "1 FAMS @F_LAA_B191_EDMUND_EALDGYTH@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@",
+        "1 SOUR @S_LAA_B193_AETHELSTAN_WILL@"
       ]
     },
     {
@@ -131491,6 +131496,438 @@
         "1 BIRT\n2 DATE BEF 1087",
         "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
         "1 FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_AETHELRED_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelred II /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 968",
+        "1 DEAT\n2 DATE 23 APR 1016\n2 PLAC London, England",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@",
+        "1 FAMS @F_LAA_B193_AETHELRED_FIRST_CHILDREN@",
+        "1 FAMS @F_LAA_B193_AETHELRED_EMMA@",
+        "1 FAMC @F_LAA_B193_EDGAR_AELFTHRYTH@",
+        "1 SOUR @S_LAA_B193_S896@",
+        "1 SOUR @S_LAA_B193_S904@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_AETHELSTAN_AETHELRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelstan /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ECGBYRHT_AETHELRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ecgbyrht /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EADRED_AETHELRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadred /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EADWIG_AETHELRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadwig /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EADGAR_AETHELRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadgar /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 FAMC @F_LAA_B193_AETHELRED_FIRST_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EDWARD_CONFESSOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward the Confessor /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1016",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@",
+        "1 FAMC @F_LAA_B193_AETHELRED_EMMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ALFRED_AETHELING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alfred Ætheling /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1016",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@",
+        "1 FAMC @F_LAA_B193_AETHELRED_EMMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EDGAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edgar /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 943",
+        "1 DEAT\n2 DATE 8 JUL 975",
+        "1 SOUR @S_LAA_B193_EDGAR@",
+        "1 FAMS @F_LAA_B193_EDGAR_AELFTHRYTH@",
+        "1 FAMC @F_LAA_B193_EDMUND_AELFGIFU@",
+        "1 SOUR @S_LAA_B193_S744@",
+        "1 SOUR @S_LAA_B193_S811@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_AELFTHRYTH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ælfthryth //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 965",
+        "1 DEAT\n2 DATE BET 999 AND 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@",
+        "1 FAMS @F_LAA_B193_EDGAR_AELFTHRYTH@",
+        "1 FAMC @F_LAA_B193_ORDGAR@",
+        "1 SOUR @S_LAA_B193_S896@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EDMUND_EDGAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 966",
+        "1 DEAT\n2 DATE 971",
+        "1 SOUR @S_LAA_B193_EDGAR@",
+        "1 FAMC @F_LAA_B193_EDGAR_AELFTHRYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ORDGAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ordgar // Ealdorman",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 965",
+        "1 DEAT\n2 DATE 971",
+        "1 SOUR @S_LAA_B193_EDGAR@",
+        "1 FAMS @F_LAA_B193_ORDGAR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EDMUND_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund I /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 922",
+        "1 DEAT\n2 DATE 26 MAY 946\n2 PLAC Pucklechurch, England",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 FAMS @F_LAA_B193_EDMUND_AELFGIFU@",
+        "1 FAMC @F_LAA_B193_EDWARD_EADGIFU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_AELFGIFU_SHAFTESBURY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Saint Ælfgifu //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 DEAT\n2 DATE ABT 944",
+        "1 SOUR @S_LAA_B193_EDGAR@",
+        "1 FAMS @F_LAA_B193_EDMUND_AELFGIFU@",
+        "1 FAMC @F_LAA_B193_WYNFLAED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_WYNFLAED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wynflæd //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 944",
+        "1 SOUR @S_LAA_B193_WYNFLAED@",
+        "1 FAMS @F_LAA_B193_WYNFLAED@",
+        "1 SOUR @S_LAA_B193_S744@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EADGIFU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadgifu //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 922",
+        "1 DEAT\n2 DATE AFT 966",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 FAMS @F_LAA_B193_EDWARD_EADGIFU@",
+        "1 FAMC @F_LAA_B193_SIGEHELM@",
+        "1 SOUR @S_LAA_B193_S1212@",
+        "1 SOUR @S_LAA_B193_S811@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_EADRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadred /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 924",
+        "1 DEAT\n2 DATE 23 NOV 955",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 FAMC @F_LAA_B193_EDWARD_EADGIFU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_SIGEHELM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigehelm // Ealdorman",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 902",
+        "1 DEAT\n2 DATE BET 902 AND 904",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 FAMS @F_LAA_B193_SIGEHELM@"
+      ]
+    },
+    {
+      "id": "I40538615771",
+      "kind": "INDI",
+      "before": "54e37febb9aaeb108af35196b27fa92f2a11403fe25899d6515a3a8d26745e8b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B193_ESKEL_MARR_1751@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@"
+      ]
+    },
+    {
+      "id": "I40538616274",
+      "kind": "INDI",
+      "before": "6527b1a783b92c496a9861499cb5941f27d4bded44861cdcc7de820a0f4c98f5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B193_ESKEL_MARR_1751@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Eskilsson /Kauppila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 NOV 1752\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 16 APR 1763\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_MALIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Malin Eskilsdotter /Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 FEB 1756\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 9 APR 1763\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_LISA1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Eskilsdotter /Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 NOV 1757\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 13 OCT 1758\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Eskilsson /Kauppila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JUN 1761\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_BEATA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Eskilsdotter /Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 JUL 1762\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 3 JUL 1762\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Eskilsson /Kauppila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JUL 1764\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 17 SEP 1764\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_B193_ESKEL_LISA2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Eskilsdotter /Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 DEC 1767\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 15 JAN 1768\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 FAMC @F368@"
+      ]
+    },
+    {
+      "id": "I_LAA_CARL_DYSARZ_WYSIN_1871",
+      "kind": "INDI",
+      "before": "83d9638932f8b4334a724bdd99b4a43a90520b9f0471e9b5d93c1a6e2e827601",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 23 SEP 1871\n2 PLAC Wysin, West Prussia",
+        "1 DEAT\n2 DATE 4 MAR 1952\n2 PLAC Detroit, Wayne, Michigan, USA",
+        "1 BURI\n2 DATE 8 MAR 1952\n2 PLAC Mount Olivet Cemetery, Detroit, Michigan, USA",
+        "1 SOUR @S_LAA_B193_DYSARZ_CARL_1871@"
+      ]
+    },
+    {
+      "id": "I_LAA_THEOPHIL_DYSARZ_WYSIN_1873",
+      "kind": "INDI",
+      "before": "06fb8eb9eaa4ea176e6ded38f171fb6b7f5661dbc284cc682695e8382a22200c",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 12 OCT 1873\n2 PLAC Wysin, West Prussia",
+        "1 DEAT\n2 DATE 21 AUG 1940\n2 PLAC Detroit, Wayne, Michigan, USA",
+        "1 BURI\n2 DATE 26 AUG 1940\n2 PLAC Mount Olivet Cemetery, Detroit, Michigan, USA",
+        "1 SOUR @S_LAA_B193_DYSARZ_TEOFIL_1873@"
+      ]
+    },
+    {
+      "id": "I_LAA_CARL_DYSARZ_WYSIN",
+      "kind": "INDI",
+      "before": "190b3b6072ca34dbde84eb2bd0142a60ae5a0e75bff073e2caa15c133e4d6be7",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 27 JAN 1832\n2 PLAC Wysin, West Prussia",
+        "1 DEAT\n2 DATE 25 JUN 1907\n2 PLAC Detroit, Wayne, Michigan, USA",
+        "1 SOUR @S_LAA_B193_DYSARZ_SENIOR@",
+        "1 SOUR @S_LAA_B193_DYSARZ_SENIOR_CEM@",
+        "1 SOUR @S_LAA_MICHIGAN_FRANCES_DYSARZ_DEATH_1919@"
+      ]
+    },
+    {
+      "id": "I_LAA_FRANCISCA_ASZYK_WYSIN",
+      "kind": "INDI",
+      "before": "20735e1bd8e45ecf8fe666d7f5b80514b916b3c1b0854a6d4e1c0cfa574ca82d",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE 12 OCT 1831\n2 PLAC Altsitz, Kreis Berent, West Prussia",
+        "1 SOUR @S_LAA_B193_FRANCISCA_ASZYK@"
       ]
     },
     {
@@ -136822,14 +137259,18 @@
       "id": "F_LAA_CARL_DYSARZ_FRANCISCA_ASZYK",
       "kind": "FAM",
       "before": "df82723d54978fc5eb295629b3fb0061c30b7e3baa12b489de818646cdd946ef",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
         "1 CHIL @I_LAA_ANNA_DYSARZ_1853@",
         "1 CHIL @I_LAA_BARBARA_DYSARZ_1856@",
         "1 CHIL @I_LAA_FRANCISCA_DYSARZ_1858@",
         "1 CHIL @I_LAA_PETER_DYSARZ_1859@",
         "1 SOUR @S_LAA_WYSIN_WINTER_CHURCH_EXTRACTIONS@",
-        "1 SOUR @S_LAA_BALACHOWSKI_DYSARZ_FAMILY@"
+        "1 SOUR @S_LAA_BALACHOWSKI_DYSARZ_FAMILY@",
+        "1 MARR\n2 DATE 10 FEB 1852\n2 PLAC Wysin, West Prussia",
+        "1 SOUR @S_LAA_B193_FRANCISCA_ASZYK@"
       ]
     },
     {
@@ -180010,6 +180451,132 @@
         "1 CHIL @I_LAA_B192_ROBERT_BURGUNDY_SON@",
         "1 CHIL @I_LAA_B192_SIMON_BURGUNDY@",
         "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_AETHELRED_FIRST_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_AETHELRED_II@",
+        "1 CHIL @I_LAA_B191_EDMUND_IRONSIDE@",
+        "1 SOUR @S_LAA_B193_AETHELSTAN_WILL@",
+        "1 CHIL @I_LAA_B193_AETHELSTAN_AETHELRED@",
+        "1 SOUR @S_LAA_B193_AETHELRED_CHARTERS@",
+        "1 CHIL @I_LAA_B193_ECGBYRHT_AETHELRED@",
+        "1 CHIL @I_LAA_B193_EADRED_AETHELRED@",
+        "1 CHIL @I_LAA_B193_EADWIG_AETHELRED@",
+        "1 CHIL @I_LAA_B193_EADGAR_AETHELRED@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_AETHELRED_EMMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_AETHELRED_II@",
+        "1 WIFE @I_LAA_B188_EMMA_RICHARD_I@",
+        "1 CHIL @I_LAA_B193_EDWARD_CONFESSOR@",
+        "1 CHIL @I_LAA_B193_ALFRED_AETHELING@",
+        "1 MARR\n2 DATE 1002",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_EDGAR_AELFTHRYTH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_EDGAR@",
+        "1 WIFE @I_LAA_B193_AELFTHRYTH@",
+        "1 CHIL @I_LAA_B193_AETHELRED_II@",
+        "1 CHIL @I_LAA_B193_EDMUND_EDGAR@",
+        "1 MARR\n2 DATE 965",
+        "1 SOUR @S_LAA_B193_AETHELRED_HENRY@",
+        "1 SOUR @S_LAA_B193_EDGAR@",
+        "1 SOUR @S_LAA_B193_S904@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_ORDGAR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_ORDGAR@",
+        "1 CHIL @I_LAA_B193_AELFTHRYTH@",
+        "1 SOUR @S_LAA_B193_EDGAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_EDMUND_AELFGIFU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_EDMUND_I@",
+        "1 WIFE @I_LAA_B193_AELFGIFU_SHAFTESBURY@",
+        "1 CHIL @I_LAA_B193_EDGAR@",
+        "1 SOUR @S_LAA_B193_EDGAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_WYNFLAED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B193_WYNFLAED@",
+        "1 CHIL @I_LAA_B193_AELFGIFU_SHAFTESBURY@",
+        "1 SOUR @S_LAA_B193_WYNFLAED@",
+        "1 SOUR @S_LAA_B193_S744@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_EDWARD_EADGIFU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B165_EDWARD@",
+        "1 WIFE @I_LAA_B193_EADGIFU@",
+        "1 CHIL @I_LAA_B193_EDMUND_I@",
+        "1 CHIL @I_LAA_B193_EADRED@",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 SOUR @S_LAA_B193_S1212@"
+      ]
+    },
+    {
+      "id": "F_LAA_B193_SIGEHELM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B193_SIGEHELM@",
+        "1 CHIL @I_LAA_B193_EADGIFU@",
+        "1 SOUR @S_LAA_B193_EDMUND_I@",
+        "1 SOUR @S_LAA_B193_S1212@"
+      ]
+    },
+    {
+      "id": "F368",
+      "kind": "FAM",
+      "before": "b5605892b79afb6af8bfa6151d6d91003d8de3d52608b2aba9f0c113d2320e3f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B193_ESKEL_MARR_1751@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1756@",
+        "1 SOUR @S_LAA_B193_ESKEL_RK1763@",
+        "1 CHIL @I_LAA_B193_ESKEL_MATTS@",
+        "1 CHIL @I_LAA_B193_ESKEL_MALIN@",
+        "1 CHIL @I_LAA_B193_ESKEL_LISA1@",
+        "1 CHIL @I_LAA_B193_ESKEL_PEHR@",
+        "1 CHIL @I_LAA_B193_ESKEL_BEATA@",
+        "1 CHIL @I_LAA_B193_ESKEL_JACOB@",
+        "1 CHIL @I_LAA_B193_ESKEL_LISA2@"
       ]
     },
     {
@@ -232686,6 +233253,16 @@
       ]
     },
     {
+      "id": "S_LAA_B193_AETHELRED_HENRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Æthelred II sources: 1002 charter Kemble III p323 no707 names parents; John Worcester I p275, ASC E1002, first and second households, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/aethe002.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B190_HAWISE_GEOFFROY",
       "kind": "SOUR",
       "before": null,
@@ -233066,6 +233643,16 @@
       ]
     },
     {
+      "id": "S_LAA_B193_AETHELSTAN_WILL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Æthelstan will S1503, names father Æthelred, brother Edmund and Eadwig, grandmother Ælfthryth; original transcription",
+        "1 WWW https://esawyer.lib.cam.ac.uk/charter/1503.html"
+      ]
+    },
+    {
       "id": "S_LAA_B192_ROBERT_BURGUNDY",
       "kind": "SOUR",
       "before": null,
@@ -233083,6 +233670,176 @@
       "add": [
         "1 TITL Poupardin 1900 Généalogies angevines p206 identifies Hildegarde as daughter of Duke Robert, brother of King Henri, by Ermengarde; Henry Project",
         "1 WWW https://fasg.org/projects/henryproject/data/ermen001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_S896",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Æthelred charter S896 (999), witness mother Ælfthryth",
+        "1 WWW https://esawyer.robinson.cam.ac.uk/charter/896.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_S904",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Æthelred charter S904 (1002), parental commemorations; witness list copy corrupt",
+        "1 WWW https://esawyer.robinson.cam.ac.uk/charter/904.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_AETHELRED_CHARTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1005 royal charter S911 and Kemble VI p142 no1295 1002 charter names sons of Æthelred",
+        "1 WWW https://esawyer.lib.cam.ac.uk/charter/911.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_EDGAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL John Worcester 964 I p140 and ASC D955; Edgar parents and marriage, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/edgar000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_S744",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edgar 966 charter S744 names grandmother Wynflæd",
+        "1 WWW https://esawyer.lib.cam.ac.uk/charter/744.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_S811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edgar charter S811 names grandmother Eadgifu",
+        "1 WWW https://esawyer.lib.cam.ac.uk/charter/811.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_EDMUND_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Edmund I, 940 charter Birch Cart.Sax II p492 no763 and Eadgifu 961 charter III pp285–287 no1065, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/edmun001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_WYNFLAED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 966 charter Cart.Sax III p449 no1186 Edgar names grandmother Wynflæd, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/wynfl000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_S1212",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Eadgifu 961 charter S1212, father Sigehelm and sons Edmund/Eadred",
+        "1 WWW https://esawyer.robinson.cam.ac.uk/charter/1212.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_ESKEL_MARR_1751",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage MKO2 scan10 p400, 8 Dec1751 Eskel Mattsson Kauppila and Lisa Påhlsdotter, serving at parsonage",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/10.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_ESKEL_RK1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p113 exact source-citing transcription, Eskel and Lisa household",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_ESKEL_RK1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1763 p129 exact source-citing transcription, Eskel and Lisa household",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_DYSARZ_CARL_1871",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Yagley Dysarz family compilation derived from Norbert Winter Wysin church extraction; Carl and Anna with dates, Mount Olivet interment memorial175190399",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_017.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_DYSARZ_TEOFIL_1873",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert Yagley Dysarz family compilation; Teofil b12 Oct1873, died 21 Aug1940, Mt Olivet sec33 lot33 sp2 memorial175190442",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_018.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_DYSARZ_SENIOR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Yagley person sheet Carl Dessarz Dysarz, matching wife and eleven children, burial source no210 Mt Olivet sec33 lot33 sp3 memorial175204657; birth and date reported by compiler, original baptism not inspected",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps06/ps06_406.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_DYSARZ_SENIOR_CEM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Yagley sources no210, 211, 212, cemetery spaces3/4 and 1919 Frances death certificate",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/wc_src/src002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B193_FRANCISCA_ASZYK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Yagley Francisca Aszyk card, exact existing husband/children and death certificate no211; birth reported in compilation, original not inspected",
+        "1 WWW https://robertyagley.com/Project-Brz-Dys/ps07/ps07_006.htm"
       ]
     },
     {

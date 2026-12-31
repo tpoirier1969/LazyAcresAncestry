@@ -125645,7 +125645,9 @@
         "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
         "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
         "1 FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
-        "1 FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+        "1 FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@",
+        "1 FAMS @F_LAA_B215_FULK_BOURBON@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
       ]
     },
     {
@@ -131498,7 +131500,9 @@
       "before": "ed1194e57c3c00ec73af375871d0ca9f0426093f52e4d722a96cdc71459576d0",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@",
+        "1 FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
       ]
     },
     {
@@ -137958,7 +137962,11 @@
         "1 NAME Henrik Laurinpoika //",
         "1 SEX M",
         "1 SOUR @S_LAA_B214_KORPIOLA@",
-        "1 FAMS @F_LAA_B214_HENRIK_LAURI@"
+        "1 FAMS @F_LAA_B214_HENRIK_LAURI@",
+        "1 BIRT\n2 DATE ABT 1540\n2 PLAC Kaarina, Finland",
+        "1 DEAT\n2 DATE 1615\n2 PLAC Liminka, Finland",
+        "1 SOUR @S_LAA_B215_HENRIK_LAURI@",
+        "1 FAMC @F_LAA_B215_LAURI_FATHER@"
       ]
     },
     {
@@ -138196,6 +138204,196 @@
       "add": [
         "1 SOUR @S_LAA_NARA_1910_DETROIT_OWCZARZAK@",
         "1 SOUR @S_LAA_B214_ELIZA_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_FULK_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fulk IV (le Réchin) /of Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1042 AND 1043",
+        "1 DEAT\n2 DATE 14 APR 1109",
+        "1 SOUR @S_LAA_B215_FULK_IV@",
+        "1 FAMC @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "1 FAMS @F_LAA_B215_FULK_BERTRADE@",
+        "1 FAMS @F_LAA_B215_FULK_BOURBON@",
+        "1 FAMS @F_LAA_B215_FULK_DAUGHTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_GATINAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /of Château-Landon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 30 APR 1045",
+        "1 SOUR @S_LAA_B215_GEOFFROY@",
+        "1 FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy III (le Barbu) /of Anjou/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1096",
+        "1 SOUR @S_LAA_B215_GEOFFROY@",
+        "1 FAMC @F_LAA_B215_GEOFFROY_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_MARTEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy IV Martel /of Anjou/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 19 MAY 1106",
+        "1 SOUR @S_LAA_B215_FULK_IV@",
+        "1 FAMC @F_LAA_B215_FULK_BOURBON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_ERMENGARDE_D",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde /of Anjou/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1146",
+        "1 SOUR @S_LAA_B215_FULK_IV@",
+        "1 FAMC @F_LAA_B215_FULK_DAUGHTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_HELIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélie /de la Flèche/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 11 JUL 1110",
+        "1 SOUR @S_LAA_B215_EREMBURGA@",
+        "1 FAMS @F_LAA_B215_HELIE_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_MATHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /de Château-du-Loir/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 27 MAR 1099",
+        "1 SOUR @S_LAA_B215_MATHILDE@",
+        "1 FAMS @F_LAA_B215_HELIE_MATHILDE@",
+        "1 FAMC @F_LAA_B215_GERVAISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_GERVAISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gervaise /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B215_MATHILDE@",
+        "1 FAMS @F_LAA_B215_GERVAISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon I /de Montfort/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1087",
+        "1 SOUR @S_LAA_B215_BERTRADE@",
+        "1 FAMS @F_LAA_B215_SIMON_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_AGNES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnes /d’Évreux/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B215_BERTRADE@",
+        "1 FAMS @F_LAA_B215_SIMON_AGNES@"
+      ]
+    },
+    {
+      "id": "I350057371614",
+      "kind": "INDI",
+      "before": "cbe769725e9d14dc77a3ca8d7170587d6574b1fc026534a4ae86e6c52747adc5",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B215_FULK_BERTRADE@",
+        "1 FAMC @F_LAA_B215_SIMON_AGNES@",
+        "1 SOUR @S_LAA_B215_FULK_V@",
+        "1 SOUR @S_LAA_B215_BERTRADE@"
+      ]
+    },
+    {
+      "id": "I352549396620",
+      "kind": "INDI",
+      "before": "a780ba62b300e73d553347bb6e686c1d24abdd3f70f0d00acd88c109cd9ec2dc",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B215_FULK_BERTRADE@",
+        "1 SOUR @S_LAA_B215_FULK_V@",
+        "1 BIRT\n2 DATE BET 1089 AND 1092"
+      ]
+    },
+    {
+      "id": "I352549396773",
+      "kind": "INDI",
+      "before": "4e30ca63265cbed7ce58299f4dacd37483e48a6a0180e363f00e85e0128293b1",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B215_HELIE_MATHILDE@",
+        "1 SOUR @S_LAA_B215_EREMBURGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B215_LAURI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lauri (Lars) //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B215_LAURI_TENANT@",
+        "1 FAMS @F_LAA_B215_LAURI_FATHER@"
+      ]
+    },
+    {
+      "id": "I352464252415",
+      "kind": "INDI",
+      "before": "d84338a763447890cd0153209b271b95bbd052e736013a75121305529a151e22",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B215_ALOIS_CENSUS@"
       ]
     },
     {
@@ -189168,6 +189366,101 @@
         "1 CHIL @I_LAA_B214_PANDO@",
         "1 CHIL @I_LAA_B214_LANDOLF_BISHOP@",
         "1 SOUR @S_LAA_B214_ERCHEMPERT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_GEOFFROY_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_GEOFFROY_GATINAIS@",
+        "1 WIFE @I352548095059@",
+        "1 CHIL @I_LAA_B215_FULK_IV@",
+        "1 CHIL @I_LAA_B215_GEOFFROY_III@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_FULK_BERTRADE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_FULK_IV@",
+        "1 WIFE @I350057371614@",
+        "1 CHIL @I352549396620@",
+        "1 SOUR @S_LAA_B215_FULK_V@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_FULK_BOURBON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_FULK_IV@",
+        "1 WIFE @I_LAA_B177_ERMENGARDE_BOURBON@",
+        "1 CHIL @I_LAA_B215_GEOFFROY_MARTEL@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_FULK_DAUGHTER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_FULK_IV@",
+        "1 CHIL @I_LAA_B215_ERMENGARDE_D@",
+        "1 SOUR @S_LAA_B215_FULK_IV@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_HELIE_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_HELIE@",
+        "1 WIFE @I_LAA_B215_MATHILDE@",
+        "1 CHIL @I352549396773@",
+        "1 SOUR @S_LAA_B215_EREMBURGA@",
+        "1 SOUR @S_LAA_B215_MATHILDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_GERVAISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_GERVAISE@",
+        "1 CHIL @I_LAA_B215_MATHILDE@",
+        "1 SOUR @S_LAA_B215_MATHILDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_SIMON_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_SIMON@",
+        "1 WIFE @I_LAA_B215_AGNES@",
+        "1 CHIL @I350057371614@",
+        "1 SOUR @S_LAA_B215_BERTRADE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B215_LAURI_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_LAURI@",
+        "1 CHIL @I_LAA_B214_HENRIK_LAURI@",
+        "1 SOUR @S_LAA_B215_LAURI_TENANT@"
       ]
     },
     {
@@ -240964,6 +241257,16 @@
       ]
     },
     {
+      "id": "S_LAA_B215_FULK_IV",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Fulk IV, cites own 1074–76 charter Halphen1906 act232 pp310–311 and autobiography Spicilegium3 p232; father Geoffroy of Château-Landon, mother Ermengarde of Anjou, sons and wives named in 1096 charter.",
+        "1 WWW https://fasg.org/projects/henryproject/data/fulk0004.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B177_DONZY_AGNES",
       "kind": "SOUR",
       "before": null,
@@ -245094,6 +245397,16 @@
       ]
     },
     {
+      "id": "S_LAA_B215_HENRIK_LAURI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing biographical entry on Henricus Laurentii, cites Paimenmuisto1480, royal letters1590/1592/1614; Liminka pastor appointed10Apr1575, signatures1593 and Diet1600, died1615.",
+        "1 WWW https://karin.kapsi.fi/Esivanhemmat/16-5181.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B214_SALOINEN_CLERGY",
       "kind": "SOUR",
       "before": null,
@@ -245131,6 +245444,76 @@
       "add": [
         "1 TITL 1910 US census original Detroit Ward 9 ED139 sheet2A family18 line12, Eliza daughter female age12.",
         "1 WWW https://archive.org/details/13thcensus1910po684unit/page/n238/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_GEOFFROY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Geoffroy de Château-Landon, charter1052–60 Devaux1885 pp82–83 establishes elder son Geoffroy III and father’s chronology.",
+        "1 WWW https://fasg.org/projects/henryproject/data/geoff002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_EREMBURGA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Eremburga of Maine, Orderic Vitalis and family charters identify parents Hélie de la Flèche and Mathilde de Château-du-Loir; Hélie died11 Jul1110.",
+        "1 WWW https://fasg.org/projects/henryproject/data/eremb000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_MATHILDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Mathilde de Château-du-Loir, Hélie donation 27Mar1099 specifically describes wife lately deceased; cartulaire pp32–33 names father Gervaise.",
+        "1 WWW https://fasg.org/projects/henryproject/data/mathi001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_BERTRADE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Bertrade de Montfort, Gesta Normannorum Ducum viii17 vol2 pp232–235 gives parents Simon I and Agnes daughter Richard of Évreux. Birth approximate1070, death after1115 not precise.",
+        "1 WWW https://fasg.org/projects/henryproject/data/bertr000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_FULK_V",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Fulk V, GND Robert Torigny viii34 vol2 pp260–261 and Orderic Vitalis xi16 vol6 pp76–77 name Fulk IV and Bertrade as parents. Estimated birth1089–1092.",
+        "1 WWW https://fasg.org/projects/henryproject/data/fulk0005.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_LAURI_TENANT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing compilation proposes Littoinen tenant Lauri in original SAY Kaarina 1540–99 p34/33, digital archive IDs1166057/1166125/1166194. Specific tenant identity tentative; father given name supported by Henrik Laurentii patronymic.",
+        "1 WWW https://karin.kapsi.fi/Esivanhemmat/17-10361.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B215_ALOIS_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1920 US census original Detroit ED286 sheet10B family186 line68 records Aloy, son, male age21, Michigan-born. Eliza absent; identity relationship unresolved.",
+        "1 WWW https://archive.org/details/14thcensusofpopu807unit/page/n460/mode/1up"
       ]
     },
     {

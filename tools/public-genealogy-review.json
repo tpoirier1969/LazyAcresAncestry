@@ -51084,7 +51084,9 @@
       "take": [
         "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
         "FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
-        "FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+        "FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@",
+        "FAMS @F_LAA_B215_FULK_BOURBON@",
+        "SOUR @S_LAA_B215_FULK_IV@"
       ],
       "drop": []
     },
@@ -54566,7 +54568,9 @@
     {
       "id": "I352548095059",
       "take": [
-        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@",
+        "FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "SOUR @S_LAA_B215_FULK_IV@"
       ],
       "drop": []
     },
@@ -58470,7 +58474,13 @@
     {
       "id": "I_LAA_B214_HENRIK_LAURI",
       "take": [
-        "FAMS @F_LAA_B214_HENRIK_LAURI@"
+        "FAMS @F_LAA_B214_HENRIK_LAURI@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B215_HENRIK_LAURI@",
+        "OCCU Pastor of Liminka, appointed 10 Apr 1575",
+        "NOTE Father’s given name Lauri inferred from patronymic; proposed Littoinen tenant unverified, no mother or spouse maternity asserted.",
+        "FAMC @F_LAA_B215_LAURI_FATHER@"
       ],
       "drop": []
     },
@@ -58612,6 +58622,131 @@
         "SOUR @S_LAA_NARA_1910_DETROIT_OWCZARZAK@",
         "NOTE Original 1910 census Detroit Ward9 ED139 sheet2A family18 line12 reads Eliza, daughter, female, age12; identity distinct from Alois not yet established beyond census, no merge.",
         "SOUR @S_LAA_B214_ELIZA_CENSUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_FULK_IV",
+      "take": [
+        "OCCU Count of Anjou",
+        "FAMC @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "FAMS @F_LAA_B215_FULK_BERTRADE@",
+        "FAMS @F_LAA_B215_FULK_BOURBON@",
+        "FAMS @F_LAA_B215_FULK_DAUGHTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_GATINAIS",
+      "take": [
+        "OCCU Count of Gâtinais",
+        "FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
+        "SOUR @S_LAA_B215_FULK_IV@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_III",
+      "take": [
+        "OCCU Count of Anjou",
+        "FAMC @F_LAA_B215_GEOFFROY_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_GEOFFROY_MARTEL",
+      "take": [
+        "FAMC @F_LAA_B215_FULK_BOURBON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_ERMENGARDE_D",
+      "take": [
+        "FAMC @F_LAA_B215_FULK_DAUGHTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_HELIE",
+      "take": [
+        "OCCU Count of Maine",
+        "FAMS @F_LAA_B215_HELIE_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_MATHILDE",
+      "take": [
+        "FAMS @F_LAA_B215_HELIE_MATHILDE@",
+        "FAMC @F_LAA_B215_GERVAISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_GERVAISE",
+      "take": [
+        "FAMS @F_LAA_B215_GERVAISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_SIMON",
+      "take": [
+        "FAMS @F_LAA_B215_SIMON_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_AGNES",
+      "take": [
+        "FAMS @F_LAA_B215_SIMON_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350057371614",
+      "take": [
+        "FAMS @F_LAA_B215_FULK_BERTRADE@",
+        "FAMC @F_LAA_B215_SIMON_AGNES@",
+        "SOUR @S_LAA_B215_FULK_V@",
+        "SOUR @S_LAA_B215_BERTRADE@",
+        "NOTE Inherited exact 1059 birth and 14Feb1117 death unconfirmed; Henry Project estimates birth c1070 and establishes survival after1115."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352549396620",
+      "take": [
+        "FAMC @F_LAA_B215_FULK_BERTRADE@",
+        "SOUR @S_LAA_B215_FULK_V@",
+        "BIRT"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352549396773",
+      "take": [
+        "FAMC @F_LAA_B215_HELIE_MATHILDE@",
+        "SOUR @S_LAA_B215_EREMBURGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B215_LAURI",
+      "take": [
+        "FAMS @F_LAA_B215_LAURI_FATHER@",
+        "NOTE Father’s name inferred from son’s patronymic Laurentii; specific 1558–1571 tenant identity only a possibility, not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352464252415",
+      "take": [
+        "SOUR @S_LAA_B215_ALOIS_CENSUS@",
+        "NOTE Original 1920 census supports Aloy male son age21. 1910 female daughter Eliza could be separate or mistaken enumeration; no identity merge without evidence."
       ],
       "drop": []
     }
@@ -78690,7 +78825,8 @@
     {
       "id": "F_LAA_B214_JOSEF_ANNA",
       "take": [
-        "SOUR @S_LAA_B214_MAT_375@"
+        "SOUR @S_LAA_B214_MAT_375@",
+        "NOTE Anna daughter’s maternity is assigned to Anna Larsdotter by two source-citing compilations; another unsourced pedigree assigns Margaretha Hansdotter. Original maternity evidence remains unresolved."
       ],
       "drop": []
     },
@@ -78723,6 +78859,48 @@
     },
     {
       "id": "F_LAA_B214_LANDOLF_ELDER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_GEOFFROY_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_FULK_BERTRADE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_FULK_BOURBON",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_FULK_DAUGHTER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_HELIE_MATHILDE",
+      "take": [
+        "SOUR @S_LAA_B215_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_GERVAISE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_SIMON_AGNES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B215_LAURI_FATHER",
       "take": [],
       "drop": []
     }

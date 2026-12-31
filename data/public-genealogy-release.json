@@ -94940,7 +94940,8 @@
         "1 SOUR @S_LAA_DEEP_COUTU_SPEC@",
         "1 BIRT\n2 DATE ABT 1627",
         "1 BURI\n2 DATE 5 SEP 1699\n2 PLAC Orvillers, Oise, France",
-        "1 SOUR @S_LAA_B137_COTTU_BURIAL@"
+        "1 SOUR @S_LAA_B137_COTTU_BURIAL@",
+        "1 SOUR @S_LAA_B221_COTTU_FO@"
       ]
     },
     {
@@ -94984,7 +94985,8 @@
         "1 BIRT\n2 DATE BEF 28 MAY 1661\n2 PLAC Orvillers, Oise, France",
         "1 SOUR @S_LAA_B118_COUTU_FO@",
         "1 BAPM\n2 DATE 27 MAY 1661\n2 PLAC Orvillers, Oise, France",
-        "1 FAMC @F1411@"
+        "1 FAMC @F1411@",
+        "1 SOUR @S_LAA_B221_COTTU_JEAN@"
       ]
     },
     {
@@ -95002,7 +95004,8 @@
         "1 BURI\n2 DATE 17 MAR 1744\n2 PLAC Orvillers, Oise, France",
         "1 FAMC @F1411@",
         "1 FAMS @F_LAA_B118_COTTU_CARPENTIER@",
-        "1 SOUR @S_LAA_B130_COTTU_1698@"
+        "1 SOUR @S_LAA_B130_COTTU_1698@",
+        "1 SOUR @S_LAA_B221_COTTU_NICOLAS@"
       ]
     },
     {
@@ -129847,7 +129850,8 @@
       "add": [
         "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
         "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1739@",
-        "1 FAMC @F_LAA_B187_HAKKINEN_FATHER@"
+        "1 FAMC @F_LAA_B187_HAKKINEN_FATHER@",
+        "1 SOUR @S_LAA_B221_SAARI1767@"
       ]
     },
     {
@@ -130614,12 +130618,13 @@
         "1 NAME Foulques II /d’Anjou/",
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 966",
-        "1 DEAT\n2 DATE BEF 19 JUN 966",
         "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
         "1 SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
         "1 FAMS @F_LAA_B190_FOULQUES_GERBERGE@",
         "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@",
-        "1 FAMS @F_LAA_B191_FOULQUES_ADELAIDE@"
+        "1 FAMS @F_LAA_B191_FOULQUES_ADELAIDE@",
+        "1 DEAT\n2 DATE BET SEP 958 AND SEP 960",
+        "1 SOUR @S_LAA_B221_FULK_II@"
       ]
     },
     {
@@ -130647,7 +130652,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 966",
         "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
-        "1 FAMC @F_LAA_B190_FOULQUES_GERBERGE@"
+        "1 FAMC @F_LAA_B190_FOULQUES_GERBERGE@",
+        "1 DEAT\n2 DATE BET 994 AND 996",
+        "1 SOUR @S_LAA_B221_FULK_II@"
       ]
     },
     {
@@ -130689,7 +130696,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 929",
         "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
-        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "1 SOUR @S_LAA_B221_FULK_I@"
       ]
     },
     {
@@ -130701,9 +130709,10 @@
         "1 NAME Ingelger /d’Anjou/",
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 929",
-        "1 DEAT\n2 DATE BEF 930",
         "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
-        "1 FAMC @F_LAA_B190_FOULQUES_INGELGER@"
+        "1 FAMC @F_LAA_B190_FOULQUES_INGELGER@",
+        "1 DEAT\n2 DATE BEF 929",
+        "1 SOUR @S_LAA_B221_FULK_I@"
       ]
     },
     {
@@ -140180,6 +140189,391 @@
         "1 DEAT\n2 DATE AFT 1021",
         "1 SOUR @S_LAA_B220_LANDRY@",
         "1 FAMC @F_LAA_B217_LANDRY_S@"
+      ]
+    },
+    {
+      "id": "I350034762172",
+      "kind": "INDI",
+      "before": "c6212f79eeb7415e4b0f38a8ea1a8036330a3ad929244c729b7c8958e5a1f7db",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B221_SAARI1767@",
+        "1 DEAT\n2 DATE 30 JUN 1798\n2 PLAC Kangashäkki, Saarijärvi, Finland",
+        "1 BURI\n2 DATE 4 JUL 1798\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_SAARI_ANDERS_DEATH@"
+      ]
+    },
+    {
+      "id": "I350034762219",
+      "kind": "INDI",
+      "before": "095aa35812249a7e9d661f769d5d0e6bf51df4ff71ed7ed94467017a97734f08",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B221_SAARI1767@",
+        "1 SOUR @S_LAA_B221_SAARI_WIDOW@"
+      ]
+    },
+    {
+      "id": "I350034763014",
+      "kind": "INDI",
+      "before": "c9ea4b9bf6b40ba7d9b7938b70c8d8bc82dd4e3ad64aaf52f30f28d79a776b17",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B221_SAARI1767@"
+      ]
+    },
+    {
+      "id": "I350034762354",
+      "kind": "INDI",
+      "before": "77722b859d63edf0d37a42df718a7f0da877bdc418e9ee3901d9831da7605d70",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 23 SEP 1757\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 20 JUL 1818",
+        "1 SOUR @S_LAA_B221_SAARI1778@",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMS @F_LAA_B221_LARS_VALPURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_STYR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Andersson /Kangashäkki Styr/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1764\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 1837",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 SOUR @S_LAA_B221_SAARI1778@",
+        "1 SOUR @S_LAA_B221_SAARI1783@",
+        "1 FAMC @F949@",
+        "1 FAMS @F_LAA_B221_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_MATTHIAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matthias Andersson /Kangashäkki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1771\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F949@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_SOPHIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sophia Andersdotter /Kangashäkki/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1773\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F949@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Andersson /Kangashäkki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1776\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F949@",
+        "1 SOUR @S_LAA_B221_SAARI_WIDOW@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Mattsdotter /Österspang/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 FAMS @F_LAA_B221_ERIK_LISA@",
+        "1 BIRT\n2 DATE 27 JUN 1761\n2 PLAC Vimpeli, Finland",
+        "1 DEAT\n2 DATE 1802\n2 PLAC Saarijärvi, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Eriksdotter /Styr/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@",
+        "1 BIRT\n2 DATE 28 OCT 1788\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Elisabeth Eriksdotter /Styr/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@",
+        "1 BIRT\n2 DATE 22 JAN 1793\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 DEAT\n2 DATE 8 JAN 1809\n2 PLAC Saarijärvi, Finland",
+        "1 NAME Anna Liisa Eriksdotter /Styr/"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Eriksson /Styr/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@",
+        "1 BIRT\n2 DATE 28 JUN 1794\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_HELENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena Eriksdotter /Styr/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@",
+        "1 BIRT\n2 DATE 30 JUN 1797\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_GERBERGE_ANJOU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerberge /d’Anjou/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B221_GEOFFROY@",
+        "1 FAMC @F_LAA_B190_GEOFFROY_ERMENGARDE@",
+        "1 FAMS @F_LAA_B221_GUILLAUME_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_MAURICE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice /d’Anjou/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1039",
+        "1 SOUR @S_LAA_B221_GEOFFROY@",
+        "1 FAMC @F_LAA_B190_GEOFFROY_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_GUILLAUME_ANGO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume IV /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B221_GEOFFROY@",
+        "1 FAMS @F_LAA_B221_GUILLAUME_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_MATTI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matti Eriksson /Styr/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JUN 1799\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 22 MAR 1808\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Eriksson /Styr/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JUN 1799\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 25 MAR 1808\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERIK_JUHO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Eriksson /Styr/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 NOV 1801\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 25 JAN 1809\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 FAMC @F_LAA_B221_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_VALPURI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valpuri Antintytär /Lillpellinen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAR 1768",
+        "1 DEAT\n2 DATE 16 OCT 1791\n2 PLAC Purmojärvi, Finland",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMS @F_LAA_B221_LARS_VALPURI@",
+        "1 FAMC @F_LAA_B221_ANTTI_KAISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LARS_KAISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kaisa Larsdotter /Lillpellinen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 JUN 1785\n2 PLAC Purmojärvi, Finland",
+        "1 DEAT\n2 DATE 17 JUL 1837",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMC @F_LAA_B221_LARS_VALPURI@",
+        "1 FAMS @F_LAA_B221_ERKKI_KAISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LARS_ANTTI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antti Larsson /Lillpellinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 AUG 1786\n2 PLAC Purmojärvi, Finland",
+        "1 DEAT\n2 DATE 4 SEP 1786",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMC @F_LAA_B221_LARS_VALPURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LARS_JUHO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juho Larsson /Lillpellinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JAN 1788\n2 PLAC Purmojärvi, Finland",
+        "1 DEAT\n2 DATE 29 SEP 1791",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMC @F_LAA_B221_LARS_VALPURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LARS_JAAKKO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jaakko Larsson /Lillpellinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 SEP 1789\n2 PLAC Purmojärvi, Finland",
+        "1 DEAT\n2 DATE 10 DEC 1799",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMC @F_LAA_B221_LARS_VALPURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_LARS_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Larsdotter /Lillpellinen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 OCT 1791\n2 PLAC Purmojärvi, Finland",
+        "1 DEAT\n2 DATE 12 OCT 1791",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMC @F_LAA_B221_LARS_VALPURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ERKKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erkki Matinpoika /Lillpellinen Stortarvonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 APR 1780",
+        "1 DEAT\n2 DATE 19 APR 1820",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMS @F_LAA_B221_ERKKI_KAISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_ANTTI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antti Laurinpoika /Lillpellinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 NOV 1743",
+        "1 DEAT\n2 DATE 9 APR 1820\n2 PLAC Purmojärvi, Finland",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMS @F_LAA_B221_ANTTI_KAISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B221_KAISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kaisa Taavetintytär /Örn/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 SEP 1738",
+        "1 DEAT\n2 DATE 24 MAY 1822",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@",
+        "1 FAMS @F_LAA_B221_ANTTI_KAISA@"
       ]
     },
     {
@@ -175841,7 +176235,8 @@
         "1 CHIL @I_LAA_B118_ANTHOINE_COTTU@",
         "1 CHIL @I_LAA_B118_JEAN_COTTU@",
         "1 CHIL @I_LAA_B118_NICOLAS_COTTU@",
-        "1 CHIL @I_LAA_B118_MICHELLE_COTTU@"
+        "1 CHIL @I_LAA_B118_MICHELLE_COTTU@",
+        "1 SOUR @S_LAA_B221_COTTU_FO@"
       ]
     },
     {
@@ -188438,7 +188833,10 @@
       "add": [
         "1 HUSB @I_LAA_B190_GEOFFROY_ANJOU@",
         "1 CHIL @I352545059150@",
-        "1 SOUR @S_LAA_B190_ANJOU_GENEALOGIE@"
+        "1 SOUR @S_LAA_B190_ANJOU_GENEALOGIE@",
+        "1 CHIL @I_LAA_B221_GERBERGE_ANJOU@",
+        "1 SOUR @S_LAA_B221_GEOFFROY@",
+        "1 CHIL @I_LAA_B221_MAURICE@"
       ]
     },
     {
@@ -191875,6 +192273,93 @@
         "1 WIFE @I_LAA_B220_MATHILDE@",
         "1 CHIL @I_LAA_B217_EREMBURGE@",
         "1 SOUR @S_LAA_B220_MATHILDE@"
+      ]
+    },
+    {
+      "id": "F949",
+      "kind": "FAM",
+      "before": "e427dd5a6fd6a8846284dc36cd2bc654d2d24414d0fa7cb9e40de908b5d00014",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B221_SAARI1767@",
+        "1 CHIL @I_LAA_B221_MATTHIAS@",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 CHIL @I_LAA_B221_SOPHIA@",
+        "1 CHIL @I_LAA_B221_HENRIK@",
+        "1 CHIL @I_LAA_B221_ERIK_STYR@",
+        "1 SOUR @S_LAA_B221_SAARI1778@"
+      ]
+    },
+    {
+      "id": "F_LAA_B221_ERIK_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B221_ERIK_STYR@",
+        "1 WIFE @I_LAA_B221_LISA@",
+        "1 CHIL @I_LAA_B221_ERIK_MARIA@",
+        "1 CHIL @I_LAA_B221_ERIK_ANNA@",
+        "1 CHIL @I_LAA_B221_ERIK_ERIK@",
+        "1 CHIL @I_LAA_B221_ERIK_HELENA@",
+        "1 MARR\n2 DATE 14 OCT 1787\n2 PLAC Lappajärvi, Finland",
+        "1 SOUR @S_LAA_B221_STYR@",
+        "1 SOUR @S_LAA_B221_SAARI_CHILDREN@",
+        "1 CHIL @I_LAA_B221_ERIK_MATTI@",
+        "1 CHIL @I_LAA_B221_ERIK_ANDERS@",
+        "1 CHIL @I_LAA_B221_ERIK_JUHO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B221_GUILLAUME_GERBERGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B221_GUILLAUME_ANGO@",
+        "1 WIFE @I_LAA_B221_GERBERGE_ANJOU@",
+        "1 SOUR @S_LAA_B221_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B221_LARS_VALPURI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350034762354@",
+        "1 WIFE @I_LAA_B221_VALPURI@",
+        "1 CHIL @I_LAA_B221_LARS_KAISA@",
+        "1 CHIL @I_LAA_B221_LARS_ANTTI@",
+        "1 CHIL @I_LAA_B221_LARS_JUHO@",
+        "1 CHIL @I_LAA_B221_LARS_JAAKKO@",
+        "1 CHIL @I_LAA_B221_LARS_MARIA@",
+        "1 MARR\n2 DATE 16 NOV 1783\n2 PLAC Lappajärvi, Finland",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B221_ERKKI_KAISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B221_ERKKI@",
+        "1 WIFE @I_LAA_B221_LARS_KAISA@",
+        "1 MARR\n2 DATE 23 AUG 1801\n2 PLAC Lappajärvi, Finland",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B221_ANTTI_KAISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B221_ANTTI@",
+        "1 WIFE @I_LAA_B221_KAISA@",
+        "1 CHIL @I_LAA_B221_VALPURI@",
+        "1 SOUR @S_LAA_B221_PURMOJARVI@"
       ]
     },
     {
@@ -229791,6 +230276,16 @@
       ]
     },
     {
+      "id": "S_LAA_B221_COTTU_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine #020021 reproduced, Orvillers St-Claude chapel, parents’ burials5Sep1699/14Oct1675 and four siblings; no proof of earlier Antoine ancestry.",
+        "1 WWW https://gw.geneanet.org/ifs100?lang=fr&n=cottu&p=francois"
+      ]
+    },
+    {
       "id": "S_LAA_B137_PATOU_BURIAL",
       "kind": "SOUR",
       "before": null,
@@ -229811,6 +230306,16 @@
       ]
     },
     {
+      "id": "S_LAA_B221_COTTU_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Geneanet researcher source-citing transcription, AD Oise N4065 commune60483 p32/136 baptism27May1661, parents Anthoine Cottu/Margueritte Patou; Fichier Origine 020021. Original scan not independently inspected.",
+        "1 WWW https://gw.geneanet.org/ifs100?lang=nl&n=cottu&oc=1&p=jean"
+      ]
+    },
+    {
       "id": "S_LAA_B130_COTTU_1698",
       "kind": "SOUR",
       "before": null,
@@ -229818,6 +230323,16 @@
       "add": [
         "1 TITL Baillet cites Oise 3E483/2 BMS image 64/174 marriage 4 Feb 1698 and 3E483/1 image 56/136 birth register; date of Nicolas’s death or burial differs by one day from Fichier Origine (18 vs 17 March 1744). No change to existing dates pending scan.",
         "1 WWW https://genealogie.baillet.org/g/p/g09/4622-1a1b1b1c1a1a1a1a1a1b1a%2B232,cottu,nicolas.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_COTTU_NICOLAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Geneanet researcher source-citing transcription, AD Oise N4065 commune60483 p56/136 baptism22Sep1670, same parents; original scan uninspected.",
+        "1 WWW https://gw.geneanet.org/ifs100?lang=nl&n=cottu&p=nicolas"
       ]
     },
     {
@@ -244671,6 +245186,16 @@
       ]
     },
     {
+      "id": "S_LAA_B221_SAARI1767",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1767–72 UK622 scan89 confirms Anders Ersson and Maria Larsdotter with Maria’s parents Lars Larsson and Brita Staffansdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1767-1776_uk622/89.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B187_SZOSTEK_MARIANNA",
       "kind": "SOUR",
       "before": null,
@@ -245021,6 +245546,16 @@
       ]
     },
     {
+      "id": "S_LAA_B221_FULK_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Fulk II: dates bounded Sep958–Sep960; 966 Cart.St-Aubin I p5 and Chron.St-Pierre du Puy pp151–158 establish Guy bishop and siblings",
+        "1 WWW https://fasg.org/projects/henryproject/data/fulk0002.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B190_FOULQUES_CHARTER_929",
       "kind": "SOUR",
       "before": null,
@@ -245028,6 +245563,16 @@
       "add": [
         "1 TITL 929–930 Saint-Aubin charter, Broussillon I pp203–204; Foulques with wife Roscilla, sons Guy/Foulques, deceased father and son Ingelger, father-in-law Warner",
         "1 WWW https://telma.irht.cnrs.fr/chartes/120902"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_FULK_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Fulk I: Cart. Saint-Aubin Angers I pp203–204 charter929 names deceased son Ingelger; Flodoard937 MGH SS3 p385 names Gui son of Fulk",
+        "1 WWW https://fasg.org/projects/henryproject/data/fulk0001.htm"
       ]
     },
     {
@@ -248418,6 +248963,86 @@
       "add": [
         "1 TITL Henry Project, Landry of Baugency: Robert II charter RHF10 p607 and Renard charter Lex1892 no18 pp150–152 name sons Landry/Lancelin, Jean and Hervé/Héric, alive1022",
         "1 WWW https://fasg.org/projects/henryproject/data/lande000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_SAARI_ANDERS_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi burial UK627 scan36 no37 Anders Ersson Kangashäkki died30Jun1798, burial4Jul; age68 inconsistent with earlier RK recorded1724 birth; retain earlier birth",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/kuolleet_1788-1817_uk627/36.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_SAARI_WIDOW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1799–1805 UK623 p71 scan72 names widow Maria Larsdotter born1734, son Henrik moved Laukaa. Exact death unresolved.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1799-1805_uk623/72.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_SAARI1778",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1778–80 UK623 scan73 Anders Ersson, Maria Larsdotter, son Eric1764; Lars birth23Sep1757 and move9Dec1782 Lappajärvi",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1778-1780_uk623/73.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_PURMOJARVI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Purmojärven Isopelliset II table27, cited family lineage; Lars born23Sep1757, died20Jul1818, marriage16Nov1783 Lappajärvi",
+        "1 WWW https://api.pageplace.de/preview/DT0400.9789528079866_A45575374/preview-9789528079866_A45575374.pdf#page=12"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_STYR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hetsitte sukua published family history table161, p169: Erik Andersson Styr 1764–1837, soldier, Lisa Mattsdotter Österspang marriage14Oct1787 Lappajärvi; corroborated original Saarijärvi RK and children book",
+        "1 WWW https://hetsittesukua.fi/wp-content/uploads/hetsittesukua.pdf#page=169"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_SAARI1783",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1783–91 UK623 p84 scan87 repeats parent household and son Eric with wife Lisa Mattsdotter1761",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1783-1791_uk623/87.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_SAARI_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi children book UK626 p84 scan44 records Anders children Matthias1771, Sophia1773, Henrik1776; Eric Styr children Maria1788, Anna Elisabeth1793, Eric1794, Helena1797",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/lastenkirja_1783-1798_uk626/44.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B221_GEOFFROY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Geoffroy I: Ademar iii41 MGH SS4 p134, Depoin1904 p22 daughter Gerberge married Guillaume IV Angouleme; later son Maurice brother Fulk in1003 Cart.St-Aubin I pp157–158",
+        "1 WWW https://fasg.org/projects/henryproject/data/geoff001.htm"
       ]
     },
     {

@@ -62742,7 +62742,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1903\n2 PLAC Żerków, Wielkopolskie, Poland\n2 SOUR @S_LAA_H1645D_BASIA_4477189@",
         "1 FAMC @F_LAA_SZOSTEK_0845_ANTON@",
-        "1 SOUR @S_LAA_H1645D_BASIA_4477189@"
+        "1 SOUR @S_LAA_H1645D_BASIA_4477189@",
+        "1 DEAT\n2 DATE 1903\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B247_SZOSTEK_DEATH@"
       ]
     },
     {
@@ -147190,30 +147192,23 @@
       ]
     },
     {
-      "id": "I352459909352",
-      "kind": "INDI",
-      "before": "a09717dfdbfbb5539644eb1f6d926c16381a983a25135efd752ed54cf644a9e2",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
-        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
-      ]
-    },
-    {
       "id": "I350036586451",
       "kind": "INDI",
       "before": "087f0cf575454ebfc19ee14bee897e122f6096af11d90cb9778a312173d07d88",
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
-        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "1 NAME Matti Matinpoika /Kautto/"
       ]
     },
     {
       "id": "I350036585757",
       "kind": "INDI",
       "before": "50e7ad745ba82f0022a178c409edcbd40fcafd8d7c0ef4cc7c2f428a579ee8db",
-      "drop": [],
+      "drop": [
+        "1 FAMS @F1760@"
+      ],
       "add": [
         "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
       ]
@@ -148567,6 +148562,550 @@
         "1 DEAT\n2 DATE 2 MAY 1796\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B246_BULLER@",
         "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I350036585359",
+      "kind": "INDI",
+      "before": "d900954e897dc591ad83c4a26447dc2d0f25c2fe5ff652af44dcfcec6f4f7b39",
+      "drop": [
+        "1 FAMC @F1760@"
+      ],
+      "add": [
+        "1 FAMC @F1639@"
+      ]
+    },
+    {
+      "id": "I352010851271",
+      "kind": "INDI",
+      "before": "c691a6492c1f3bbe61fc62c608cfa559de9ca594f11274b504a15e77a7e3fa31",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Bernardin /Gareau dit Saintonge/",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BIRT\n2 DATE ABT 1708\n2 PLAC Québec, Nouvelle-France",
+        "1 BAPM\n2 DATE 10 SEP 1708\n2 PLAC Saint-François de Laval, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_PRIOR_PUBLIC_CITATION_I352010851009@"
+      ]
+    },
+    {
+      "id": "I352010850413",
+      "kind": "INDI",
+      "before": "5255a6a6249bb8879efe24b3d7f421762d0fead2e36f94be4cf3fa86aa9c6413",
+      "drop": [
+        "1 FAMC @F1103@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I352010851015",
+      "kind": "INDI",
+      "before": "553858191a939477cbdd1ecdf32615645b3e3781e36ac41ff85863f1b6c6e9c1",
+      "drop": [
+        "1 FAMS @F1103@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I352152101795",
+      "kind": "INDI",
+      "before": "be3469077e39b467c6f21ab3e5701354060919c4a08fd2650699e4219c020cd2",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1669\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 23 JAN 1729\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 23 JAN 1729\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARG1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 DEC 1685\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 3 NOV 1687\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 27 DEC 1685\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 4 NOV 1687\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie (Louise) /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 FEB 1688\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 24 APR 1769\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 4 FEB 1688\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 24 APR 1769\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUL 1690\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 7 JUL 1690\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_JB1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 DEC 1692\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 29 JAN 1693\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 23 DEC 1692\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 29 JAN 1693\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 SEP 1694\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 12 JUL 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 29 SEP 1694\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 13 JUL 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_THERESE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thérèse /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 OCT 1696\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 14 AUG 1768\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 10 OCT 1696\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 14 AUG 1768\n2 PLAC Terrebonne, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 JAN 1699\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 14 JAN 1699\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_CHARLOTTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charlotte /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 MAY 1701\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 4 MAY 1701\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARG2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 MAY 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 12 JUL 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 26 MAY 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 13 JUL 1703\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_JB2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 OCT 1704\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 14 OCT 1704\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_AMBROISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ambroise /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 APR 1707\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 21 JUL 1707\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 BAPM\n2 DATE 30 APR 1707\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 21 JUL 1707\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2452@"
+      ]
+    },
+    {
+      "id": "I352152101789",
+      "kind": "INDI",
+      "before": "430841dc2ce7d804f406e82fac6cb73ce89918b6b7e9cdc365a9c3377e2b696d",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1652\n2 PLAC La Rochelle, France",
+        "1 BAPM\n2 DATE 12 MAY 1652\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 SOUR @S_LAA_B247_GAREAU_DOSSIER@"
+      ]
+    },
+    {
+      "id": "I352460269794",
+      "kind": "INDI",
+      "before": "3e76fca6122f9f0d1f401d3a8ad2ce68359b2186ab1020793701a2fce94f8cd2",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1625\n2 PLAC Cognac, France",
+        "1 BAPM\n2 DATE 28 NOV 1625\n2 PLAC Cognac, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMC @F_LAA_B247_GARRAUD@"
+      ]
+    },
+    {
+      "id": "I352460269800",
+      "kind": "INDI",
+      "before": "a96480579d6bfa00c8ca9d85eeef1cf9809912a2aa5e8075d2a2a53085576175",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1620\n2 PLAC La Rochelle, France",
+        "1 BAPM\n2 DATE 25 APR 1620\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMC @F_LAA_B247_PINARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOM_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1646\n2 PLAC La Rochelle, France",
+        "1 DEAT\n2 DATE 6 JUN 1713\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BURI\n2 DATE 6 JUN 1713\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 FAMC @F2151@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOM_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1648\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BAPM\n2 DATE 8 NOV 1648\n2 PLAC La Rochelle, France",
+        "1 FAMC @F2151@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOM_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gareau/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1654\n2 PLAC La Rochelle, France",
+        "1 DEAT\n2 DATE BEF 1 OCT 1730\n2 PLAC Varennes, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BAPM\n2 DATE 27 DEC 1654\n2 PLAC La Rochelle, France",
+        "1 BURI\n2 DATE 1 OCT 1730\n2 PLAC Varennes, Québec, Nouvelle-France",
+        "1 FAMC @F2151@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOM_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Gareau/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1659\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BAPM\n2 DATE 3 AUG 1659\n2 PLAC La Rochelle, France",
+        "1 FAMC @F2151@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_JEAN_GARRAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Garraud/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMS @F_LAA_B247_GARRAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOUBLET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Doublet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMS @F_LAA_B247_GARRAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GARRAUD_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Garraud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1628\n2 PLAC Cognac, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BAPM\n2 DATE 24 JUN 1628\n2 PLAC Cognac, France",
+        "1 FAMC @F_LAA_B247_GARRAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GARRAUD_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Garraud/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Cognac, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 BAPM\n2 DATE 1 JUL 1630\n2 PLAC Cognac, France",
+        "1 FAMC @F_LAA_B247_GARRAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_JEAN_PINARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Pinard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMS @F_LAA_B247_PINARD@",
+        "1 FAMC @F_LAA_B247_PINARD_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAIGNEUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Gaigneur/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 FAMS @F_LAA_B247_PINARD@",
+        "1 FAMC @F_LAA_B247_GAIGNEUR_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_PINARD_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Pinard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1634\n2 PLAC La Rochelle, France",
+        "1 DEAT\n2 DATE BEF 12 JAN 1695\n2 PLAC Batiscan, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_PINARD_GF@",
+        "1 BAPM\n2 DATE 12 JUL 1634\n2 PLAC La Rochelle, France",
+        "1 BURI\n2 DATE 12 JAN 1695\n2 PLAC Batiscan, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B247_PINARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_LOUIS_PINARD_GP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Pinard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B247_PINARD_GF@",
+        "1 FAMS @F_LAA_B247_PINARD_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_MESNARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabrielle /Mesnard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_PINARD_GF@",
+        "1 FAMS @F_LAA_B247_PINARD_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_JEAN_GAIGNEUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Gaigneur/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 21 AUG 1618",
+        "1 SOUR @S_LAA_B247_GAREAU_DOSSIER@",
+        "1 FAMS @F_LAA_B247_GAIGNEUR_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_RAYNIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillemette /Raynier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_PINARD_GF@",
+        "1 FAMS @F_LAA_B247_GAIGNEUR_GP@"
+      ]
+    },
+    {
+      "id": "I352460269819",
+      "kind": "INDI",
+      "before": "9978a793816c5eb19e42b5949765b6ce4e6e5ef1671226f7405144c60b882972",
+      "drop": [],
+      "add": [
+        "1 BURI\n2 DATE 16 FEB 1699\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_MONT1083@",
+        "1 FAMC @F_LAA_B247_MONT_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_LEVIGNEUX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Levigneux ou Levaigneur/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1651\n2 PLAC Saint-Saëns, France",
+        "1 SOUR @S_LAA_B247_MONT1083@",
+        "1 FAMS @F2782@",
+        "1 FAMC @F_LAA_B247_LEV_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_MONT_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Léonard /Montreuil/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B247_MONT3179@",
+        "1 FAMS @F_LAA_B247_MONT_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_CANIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Canin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_MONT3179@",
+        "1 FAMS @F_LAA_B247_MONT_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_LEV_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Levigneux/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B247_LEV4727@",
+        "1 FAMS @F_LAA_B247_LEV_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_CAILLETEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierrette /Cailleteau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B247_LEV4727@",
+        "1 FAMS @F_LAA_B247_LEV_GP@"
       ]
     },
     {
@@ -202027,7 +202566,9 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_B243_ERKKI@",
-        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "1 CHIL @I350036585359@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
       ]
     },
     {
@@ -202562,6 +203103,141 @@
         "1 CHIL @I_LAA_B246_BULL_MICHEL@",
         "1 MARR\n2 DATE 23 JAN 1778\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "F1025",
+      "kind": "FAM",
+      "before": "31f1a1acefb8ac9f75f35ed9250904d8edb9d06339c5601ce649ee5a6ac1936f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B247_GAREAU_5345@"
+      ]
+    },
+    {
+      "id": "F2452",
+      "kind": "FAM",
+      "before": "679ec111c976d6598d4ed5619bb3161bcaf0b5939edbddf3bc977e9b9ab4c1cb",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 13 NOV 1684\n2 PLAC Boucherville, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_GAREAU_5345@",
+        "1 CHIL @I_LAA_B247_GAREAU_MARG1@",
+        "1 CHIL @I_LAA_B247_GAREAU_LOUISE@",
+        "1 CHIL @I_LAA_B247_GAREAU_PIERRE@",
+        "1 CHIL @I_LAA_B247_GAREAU_JB1@",
+        "1 CHIL @I_LAA_B247_GAREAU_MICHEL@",
+        "1 CHIL @I_LAA_B247_GAREAU_THERESE@",
+        "1 CHIL @I_LAA_B247_GAREAU_MARIE@",
+        "1 CHIL @I_LAA_B247_GAREAU_CHARLOTTE@",
+        "1 CHIL @I_LAA_B247_GAREAU_MARG2@",
+        "1 CHIL @I_LAA_B247_GAREAU_JB2@",
+        "1 CHIL @I_LAA_B247_GAREAU_AMBROISE@"
+      ]
+    },
+    {
+      "id": "F2151",
+      "kind": "FAM",
+      "before": "0000628e6acff7eb5e0939272be54d556141ffa65d6dfc918bc1d96365eb5c95",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 CHIL @I_LAA_B247_DOM_JEAN@",
+        "1 CHIL @I_LAA_B247_DOM_MARG@",
+        "1 CHIL @I_LAA_B247_DOM_MARIE@",
+        "1 CHIL @I_LAA_B247_DOM_JACQUES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_GARRAUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_JEAN_GARRAUD@",
+        "1 WIFE @I_LAA_B247_DOUBLET@",
+        "1 CHIL @I352460269794@",
+        "1 CHIL @I_LAA_B247_GARRAUD_JEAN@",
+        "1 CHIL @I_LAA_B247_GARRAUD_PIERRE@",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_PINARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_JEAN_PINARD@",
+        "1 WIFE @I_LAA_B247_GAIGNEUR@",
+        "1 CHIL @I352460269800@",
+        "1 CHIL @I_LAA_B247_PINARD_LOUIS@",
+        "1 MARR\n2 DATE 21 AUG 1618\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B247_GAREAU_FO@",
+        "1 SOUR @S_LAA_B247_GAREAU_DOSSIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_PINARD_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_LOUIS_PINARD_GP@",
+        "1 WIFE @I_LAA_B247_MESNARD@",
+        "1 CHIL @I_LAA_B247_JEAN_PINARD@",
+        "1 SOUR @S_LAA_B247_PINARD_GF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_GAIGNEUR_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_JEAN_GAIGNEUR@",
+        "1 WIFE @I_LAA_B247_RAYNIER@",
+        "1 CHIL @I_LAA_B247_GAIGNEUR@",
+        "1 SOUR @S_LAA_B247_PINARD_GF@"
+      ]
+    },
+    {
+      "id": "F2782",
+      "kind": "FAM",
+      "before": "b2f55342319cc2020dfae631bc4fe467463682eb271531852c2cf1ab4e58c2ec",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B247_LEVIGNEUX@",
+        "1 MARR\n2 DATE 1 MAR 1668\n2 PLAC Montréal, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B247_MONT1083@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_MONT_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_MONT_FATHER@",
+        "1 WIFE @I_LAA_B247_CANIN@",
+        "1 CHIL @I352460269819@",
+        "1 MARR\n2 DATE BEF 1644\n2 PLAC Maillé, Vienne, France",
+        "1 SOUR @S_LAA_B247_MONT3179@"
+      ]
+    },
+    {
+      "id": "F_LAA_B247_LEV_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B247_LEV_FATHER@",
+        "1 WIFE @I_LAA_B247_CAILLETEAU@",
+        "1 CHIL @I_LAA_B247_LEVIGNEUX@",
+        "1 MARR\n2 DATE BEF 1651\n2 PLAC Saint-Saëns, France",
+        "1 SOUR @S_LAA_B247_LEV4727@"
       ]
     },
     {
@@ -226877,6 +227553,16 @@
       "add": [
         "1 TITL BaSIA 4477189, State Archive in Kalisz, Żerków civil register, 1903 birth, child of Antoni Szóstek and Jadwiga Krygier; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962498#scan63"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_SZOSTEK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA Żerków civil death1903 index4878109 Kalisz773/3/94 scan59, Antoni Szóstek age2 months, exact parents Antoni and Hedwig Krygier, existing birth4477189.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962603#scan59"
       ]
     },
     {
@@ -261388,6 +262074,76 @@
       ]
     },
     {
+      "id": "S_LAA_B247_GAREAU_5345",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN5345, PRDH-RAB/Parchemin: Pierre Gareau baptized12May1652, wife Barbe de Montreuil, marriage13Nov1684 and contract17Sep1684, twelve children including Bernard baptized10Sep1708 Saint-François de Laval and married Suzanne Morney26Nov1731.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=5345"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_GAREAU_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine241665 AD17, AG-LAR pp110–111: original Pierre baptism, parent marriage contract23May1645, four siblings, grandparents Jean Garraud/Marie Doublet, Jean Pinard/Marguerite Gaigneur.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/gareau-2"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_GAREAU_DOSSIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FO241665 AD17 original archive dossier, baptism and marriage, p3 Marie 1654, p5 1618 marriage transcription identifies Jean Pinard merchant and bride daughter of late Jean Gaigneur.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241665.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_PINARD_GF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN3234: Louis Pinard brother of Marie, parents Jean Pinard and Marguerite Gaigneur, grandparents Louis Pinard/Gabrielle Mesnard and Jean Gaigneur/Guillemette Raynier.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=3234"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_MONT1083",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1083: Léonard Montreuil dit Francoeur, soldier Froment company Carignan regiment, d15Feb1699 bur16Feb Boucherville, married Marguerite Levigneux/Levaigneur1Mar1668 Montréal, contract29Feb1668. Fille du Roi Landry342/Dumas287.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1083"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_MONT3179",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN3179: parents Léonard Montreuil and Jeanne Canin married before1644 Maillé.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=3179"
+      ]
+    },
+    {
+      "id": "S_LAA_B247_LEV4727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN4727: Marguerite Levigneux parents Jean Levigneux and Pierrette Cailleteau married before1651 Saint-Saëns.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4727"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -265765,6 +266521,38 @@
       "retire": true
     },
     {
+      "id": "I352459909352",
+      "kind": "INDI",
+      "before": "a09717dfdbfbb5539644eb1f6d926c16381a983a25135efd752ed54cf644a9e2",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1760",
+      "kind": "FAM",
+      "before": "c8b24dc43d6f57a707ad8221091b7e32407cfb1fc17e0c4812a8918367e8dbb9",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352010851009",
+      "kind": "INDI",
+      "before": "7ebdbdd54aeb4898f15cd133aba66687e10927e90b9c6d73a265c0f2d3d2e85d",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1103",
+      "kind": "FAM",
+      "before": "8b12c9f06fd9c26c0483c452a551b8c77ea8d175f5153b917672e440d5331c18",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -265822,6 +266610,16 @@
       "add": [
         "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
         "1 WWW https://www.ancestry.com/discoveryui-content/view/30435004:9289"
+      ]
+    },
+    {
+      "id": "S_LAA_PRIOR_PUBLIC_CITATION_I352010851009",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
+        "1 WWW https://www.ancestry.com/discoveryui-content/view/25287020:9289"
       ]
     }
   ],
@@ -265890,6 +266688,11 @@
       "I350146497626",
       "I350039330848",
       "O1102"
+    ],
+    [
+      "I352459909352",
+      "I350036586451",
+      "O1372"
     ]
   ],
   "aliases": [
@@ -266408,6 +267211,14 @@
     [
       "I352287066519",
       "I352287066700"
+    ],
+    [
+      "I352459909352",
+      "I350036586451"
+    ],
+    [
+      "I352010851009",
+      "I352010851271"
     ]
   ],
   "aliasHistoricalYears": [

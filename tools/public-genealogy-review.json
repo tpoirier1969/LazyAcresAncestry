@@ -25242,7 +25242,12 @@
       "id": "I_LAA_H1645D_STAN"
     },
     {
-      "id": "I_LAA_H1645D_ANT"
+      "id": "I_LAA_H1645D_ANT",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B247_SZOSTEK_DEATH@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H1645D_KAT"
@@ -64100,18 +64105,11 @@
       "drop": []
     },
     {
-      "id": "I352459909352",
-      "take": [
-        "SOUR @S_LAA_B243_KAUTTO_HIST@",
-        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
-      ],
-      "drop": []
-    },
-    {
       "id": "I350036586451",
       "take": [
         "SOUR @S_LAA_B243_KAUTTO_HIST@",
-        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "NAME Matti Matinpoika /Kautto/"
       ],
       "drop": []
     },
@@ -64120,7 +64118,9 @@
       "take": [
         "SOUR @S_LAA_B243_KAUTTO_WALTA@"
       ],
-      "drop": []
+      "drop": [
+        "FAMS @F1760@"
+      ]
     },
     {
       "id": "I_LAA_B243_ERKKI",
@@ -64903,6 +64903,346 @@
       "id": "I_LAA_B246_BULL_MICHEL",
       "take": [
         "FAMC @F_LAA_B246_BULLER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036585359",
+      "take": [
+        "FAMC @F1639@"
+      ],
+      "drop": [
+        "FAMC @F1760@"
+      ]
+    },
+    {
+      "id": "I352010851271",
+      "take": [
+        "NAME Bernardin /Gareau dit Saintonge/",
+        "SOUR @S_LAA_B247_GAREAU_5345@",
+        "BIRT",
+        "BAPM"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352010850413",
+      "take": [],
+      "drop": [
+        "FAMC @F1103@"
+      ]
+    },
+    {
+      "id": "I352010851015",
+      "take": [],
+      "drop": [
+        "FAMS @F1103@"
+      ]
+    },
+    {
+      "id": "I352152101795",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B247_GAREAU_5345@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARG1",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_LOUISE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_PIERRE",
+      "take": [
+        "BAPM",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_JB1",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MICHEL",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_THERESE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARIE",
+      "take": [
+        "BAPM",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_CHARLOTTE",
+      "take": [
+        "BAPM",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_MARG2",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_JB2",
+      "take": [
+        "BAPM",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAREAU_AMBROISE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2452@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352152101789",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B247_GAREAU_FO@",
+        "SOUR @S_LAA_B247_GAREAU_DOSSIER@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352460269794",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B247_GAREAU_FO@",
+        "FAMC @F_LAA_B247_GARRAUD@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352460269800",
+      "take": [
+        "BIRT",
+        "BAPM",
+        "SOUR @S_LAA_B247_GAREAU_FO@",
+        "FAMC @F_LAA_B247_PINARD@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B247_DOM_JEAN",
+      "take": [
+        "BURI",
+        "FAMC @F2151@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_DOM_MARG",
+      "take": [
+        "BAPM",
+        "FAMC @F2151@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_DOM_MARIE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F2151@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_DOM_JACQUES",
+      "take": [
+        "BAPM",
+        "FAMC @F2151@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_JEAN_GARRAUD",
+      "take": [
+        "FAMS @F_LAA_B247_GARRAUD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_DOUBLET",
+      "take": [
+        "FAMS @F_LAA_B247_GARRAUD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GARRAUD_JEAN",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B247_GARRAUD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GARRAUD_PIERRE",
+      "take": [
+        "BAPM",
+        "FAMC @F_LAA_B247_GARRAUD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_JEAN_PINARD",
+      "take": [
+        "FAMS @F_LAA_B247_PINARD@",
+        "FAMC @F_LAA_B247_PINARD_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_GAIGNEUR",
+      "take": [
+        "FAMS @F_LAA_B247_PINARD@",
+        "FAMC @F_LAA_B247_GAIGNEUR_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_PINARD_LOUIS",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMC @F_LAA_B247_PINARD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_LOUIS_PINARD_GP",
+      "take": [
+        "FAMS @F_LAA_B247_PINARD_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_MESNARD",
+      "take": [
+        "FAMS @F_LAA_B247_PINARD_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_JEAN_GAIGNEUR",
+      "take": [
+        "FAMS @F_LAA_B247_GAIGNEUR_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_RAYNIER",
+      "take": [
+        "FAMS @F_LAA_B247_GAIGNEUR_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352460269819",
+      "take": [
+        "BURI",
+        "SOUR @S_LAA_B247_MONT1083@",
+        "FAMC @F_LAA_B247_MONT_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_LEVIGNEUX",
+      "take": [
+        "FAMS @F2782@",
+        "FAMC @F_LAA_B247_LEV_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_MONT_FATHER",
+      "take": [
+        "FAMS @F_LAA_B247_MONT_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_CANIN",
+      "take": [
+        "FAMS @F_LAA_B247_MONT_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_LEV_FATHER",
+      "take": [
+        "FAMS @F_LAA_B247_LEV_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B247_CAILLETEAU",
+      "take": [
+        "FAMS @F_LAA_B247_LEV_GP@"
       ],
       "drop": []
     }
@@ -86313,7 +86653,9 @@
       "id": "F1639",
       "take": [
         "CHIL @I_LAA_B243_ERKKI@",
-        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "CHIL @I350036585359@",
+        "SOUR @S_LAA_B243_KAUTTO_HIST@"
       ],
       "drop": []
     },
@@ -86568,6 +86910,90 @@
     },
     {
       "id": "F_LAA_B246_BULLER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1025",
+      "take": [
+        "SOUR @S_LAA_B247_GAREAU_5345@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2452",
+      "take": [
+        "MARR",
+        "MARC",
+        "SOUR @S_LAA_B247_GAREAU_5345@",
+        "CHIL @I_LAA_B247_GAREAU_MARG1@",
+        "CHIL @I_LAA_B247_GAREAU_LOUISE@",
+        "CHIL @I_LAA_B247_GAREAU_PIERRE@",
+        "CHIL @I_LAA_B247_GAREAU_JB1@",
+        "CHIL @I_LAA_B247_GAREAU_MICHEL@",
+        "CHIL @I_LAA_B247_GAREAU_THERESE@",
+        "CHIL @I_LAA_B247_GAREAU_MARIE@",
+        "CHIL @I_LAA_B247_GAREAU_CHARLOTTE@",
+        "CHIL @I_LAA_B247_GAREAU_MARG2@",
+        "CHIL @I_LAA_B247_GAREAU_JB2@",
+        "CHIL @I_LAA_B247_GAREAU_AMBROISE@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F2151",
+      "take": [
+        "MARC",
+        "SOUR @S_LAA_B247_GAREAU_FO@",
+        "CHIL @I_LAA_B247_DOM_JEAN@",
+        "CHIL @I_LAA_B247_DOM_MARG@",
+        "CHIL @I_LAA_B247_DOM_MARIE@",
+        "CHIL @I_LAA_B247_DOM_JACQUES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_GARRAUD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_PINARD",
+      "take": [
+        "SOUR @S_LAA_B247_GAREAU_DOSSIER@",
+        "MARC"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_PINARD_GP",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_GAIGNEUR_GP",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2782",
+      "take": [
+        "WIFE @I_LAA_B247_LEVIGNEUX@",
+        "MARR",
+        "MARC",
+        "SOUR @S_LAA_B247_MONT1083@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_MONT_GP",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B247_LEV_GP",
       "take": [],
       "drop": []
     }
@@ -87013,7 +87439,11 @@
     "I352048486337",
     "F2811",
     "I352287066519",
-    "F1361"
+    "F1361",
+    "I352459909352",
+    "F1760",
+    "I352010851009",
+    "F1103"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -87119,6 +87549,10 @@
     {
       "id": "I350058608175",
       "url": "https://www.ancestry.com/discoveryui-content/view/30435004:9289"
+    },
+    {
+      "id": "I352010851009",
+      "url": "https://www.ancestry.com/discoveryui-content/view/25287020:9289"
     }
   ],
   "publicSourceLinks": [
@@ -131961,6 +132395,11 @@
       "from": "I350146497626",
       "to": "I350039330848",
       "objectId": "O1102"
+    },
+    {
+      "from": "I352459909352",
+      "to": "I350036586451",
+      "objectId": "O1372"
     }
   ]
 }

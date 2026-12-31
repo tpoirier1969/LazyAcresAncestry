@@ -44998,9 +44998,13 @@
       "id": "I350147384162",
       "take": [
         "SOUR @S_LAA_B159_GISELA_ITALY@",
-        "SOUR @S_LAA_B159_ANSCAR_II@"
+        "SOUR @S_LAA_B159_ANSCAR_II@",
+        "DEAT",
+        "SOUR @S_LAA_B196_BERENGAR@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B159_EBERHARD_FRIULI",
@@ -45119,7 +45123,8 @@
     {
       "id": "I350147384254",
       "take": [
-        "SOUR @S_LAA_B159_ANSCAR_II@"
+        "SOUR @S_LAA_B159_ANSCAR_II@",
+        "SOUR @S_LAA_B196_BERTHA_TUSCANY@"
       ],
       "drop": []
     },
@@ -54362,7 +54367,8 @@
     {
       "id": "I_LAA_B191_GUILLAUME_PROVENCE",
       "take": [
-        "FAMS @F_LAA_B191_GUILLAUME_ADELAIDE@"
+        "FAMS @F_LAA_B191_GUILLAUME_ADELAIDE@",
+        "FAMC @F_LAA_B196_BOSO_CONSTANCE@"
       ],
       "drop": []
     },
@@ -54853,7 +54859,9 @@
       "take": [
         "DEAT",
         "SOUR @S_LAA_B194_WILLA_TUSCANY@",
-        "NOTE Earlier inherited death day 6 July has no verified year. Regino continuation states Willa survived husband in 966."
+        "NOTE Earlier inherited death day 6 July has no verified year. Regino continuation states Willa survived husband in 966.",
+        "FAMC @F_LAA_B196_BOSO_WILLA@",
+        "SOUR @S_LAA_B196_WILLA_PARENTS@"
       ],
       "drop": [
         "DEAT"
@@ -55273,6 +55281,183 @@
       "take": [
         "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@",
         "SOUR @S_LAA_B195_SAMUEL_EILOLA_DEATH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_BOSO_TUSCANY",
+      "take": [
+        "FAMS @F_LAA_B196_BOSO_WILLA@",
+        "FAMC @F_LAA_B196_THIBAUD_BOSO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_WILLA_BURGUNDY",
+      "take": [
+        "FAMS @F_LAA_B196_BOSO_WILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_WILLA_SISTER_BERTHA",
+      "take": [
+        "FAMC @F_LAA_B196_BOSO_WILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_WILLA_SISTER_RICHILDA",
+      "take": [
+        "FAMC @F_LAA_B196_BOSO_WILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_WILLA_SISTER_GISELA",
+      "take": [
+        "FAMC @F_LAA_B196_BOSO_WILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_THIBAUD_ARLES",
+      "take": [
+        "FAMS @F_LAA_B196_THIBAUD_BOSO@",
+        "FAMS @F_LAA_B196_THIBAUD_BERTHA@",
+        "FAMC @F_LAA_B196_HUBERT_THIBAUD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_HUGO_ITALY",
+      "take": [
+        "FAMC @F_LAA_B196_THIBAUD_BERTHA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147384443",
+      "take": [
+        "FAMS @F_LAA_B196_THIBAUD_BERTHA@",
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_B196_BERTHA_TUSCANY@",
+        "FAMC @F_LAA_B196_LOTHAIR_BERTHA@"
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_B196_HUBERT",
+      "take": [
+        "FAMS @F_LAA_B196_HUBERT_THIBAUD@",
+        "FAMC @F_LAA_B196_BOSO_HUBERT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_BOSO_ELDER",
+      "take": [
+        "FAMS @F_LAA_B196_BOSO_HUBERT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_THEUTBERGE",
+      "take": [
+        "FAMC @F_LAA_B196_BOSO_HUBERT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_BOSO_PROVENCE",
+      "take": [
+        "FAMS @F_LAA_B196_BOSO_CONSTANCE@",
+        "FAMC @F_LAA_B196_ROUBAUD_BOSO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_CONSTANCE_ARLES",
+      "take": [
+        "FAMS @F_LAA_B196_BOSO_CONSTANCE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_ROUBAUD_PROVENCE",
+      "take": [
+        "FAMC @F_LAA_B196_BOSO_CONSTANCE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_ROUBAUD_ELDER",
+      "take": [
+        "FAMS @F_LAA_B196_ROUBAUD_BOSO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_GUIDO_IVREA",
+      "take": [
+        "FAMC @F1932@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_CONRAD_IVREA",
+      "take": [
+        "FAMC @F1932@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_GISELA_IVREA",
+      "take": [
+        "FAMC @F1932@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350148018165",
+      "take": [
+        "NOTE Existing parentage to Berengario/Willa lacks corroboration in contemporary-source list; identity of Rotbald II wife remains disputed. No relationship change pending review."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147384377",
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_B196_BERTHA_TUSCANY@",
+        "NOTE Epitaph supplies 17 August, year unconfirmed; successor Guido attested 8 Dec915."
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_B196_LOTHAIR_II",
+      "take": [
+        "FAMS @F_LAA_B196_LOTHAIR_BERTHA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_GUIDO_TUSCANY",
+      "take": [
+        "FAMC @F1731@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B196_LAMBERT_TUSCANY",
+      "take": [
+        "FAMC @F1731@"
       ],
       "drop": []
     }
@@ -74079,9 +74264,18 @@
       "id": "F1932",
       "take": [
         "CHIL @I350132696313@",
-        "SOUR @S_LAA_B194_WILLA_TUSCANY@"
+        "SOUR @S_LAA_B194_WILLA_TUSCANY@",
+        "MARR",
+        "SOUR @S_LAA_B196_WILLA_PARENTS@",
+        "NOTE Marriage predates 936 per Liudprand; inherited Milan location not independently confirmed.",
+        "CHIL @I_LAA_B196_GUIDO_IVREA@",
+        "SOUR @S_LAA_B196_BERENGAR@",
+        "CHIL @I_LAA_B196_CONRAD_IVREA@",
+        "CHIL @I_LAA_B196_GISELA_IVREA@"
       ],
-      "drop": []
+      "drop": [
+        "MARR"
+      ]
     },
     {
       "id": "F_LAA_B194_BALDWIN_MATHILDE",
@@ -74214,6 +74408,57 @@
       "id": "F_LAA_B195_MARIAN_PELAGIA",
       "take": [
         "NOTE Death index names mother only. She was married to Jan Szóstek at the time; father not independently established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_BOSO_WILLA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_THIBAUD_BOSO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_THIBAUD_BERTHA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_HUBERT_THIBAUD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_BOSO_HUBERT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_BOSO_CONSTANCE",
+      "take": [
+        "SOUR @S_LAA_B196_ROUBAUD_ARLES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_ROUBAUD_BOSO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B196_LOTHAIR_BERTHA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1731",
+      "take": [
+        "CHIL @I_LAA_B196_GUIDO_TUSCANY@",
+        "SOUR @S_LAA_B196_BERTHA_TUSCANY@",
+        "CHIL @I_LAA_B196_LAMBERT_TUSCANY@"
       ],
       "drop": []
     }

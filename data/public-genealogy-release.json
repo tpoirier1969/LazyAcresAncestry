@@ -102324,7 +102324,9 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B135_HARAUCOURT_1446@",
-        "1 FAMS @F_LAA_B136_GOBERT_MARIE@"
+        "1 FAMS @F_LAA_B136_GOBERT_MARIE@",
+        "1 FAMC @F_LAA_B229_GEOFFROY_GOBERT@",
+        "1 SOUR @S_LAA_B229_BUZANCY@"
       ]
     },
     {
@@ -102341,7 +102343,9 @@
         "1 BURI\n2 PLAC Église de Chauvirey-le-Châtel, Haute-Saône, France",
         "1 SOUR @S_LAA_B136_HARAUCOURT_TOMB@",
         "1 SOUR @S_LAA_B136_TOMB_MINISTRY@",
-        "1 SOUR @S_LAA_B136_TOMB_DRAWING@"
+        "1 SOUR @S_LAA_B136_TOMB_DRAWING@",
+        "1 FAMC @F_LAA_B229_JEAN_YOL@",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@"
       ]
     },
     {
@@ -142177,7 +142181,8 @@
       "add": [
         "1 FAMC @F_LAA_B228_COUCY_MERCIER@",
         "1 SOUR @S_LAA_B228_COUCY@",
-        "1 SOUR @S_LAA_B228_MELLEVILLE@"
+        "1 SOUR @S_LAA_B228_MELLEVILLE@",
+        "1 SOUR @S_LAA_B229_BUZANCY@"
       ]
     },
     {
@@ -142219,7 +142224,9 @@
         "1 FAMS @F_LAA_B228_STEN_FLANDER@",
         "1 SOUR @S_LAA_B228_OLAUS_ORIG@",
         "1 BAPM\n2 DATE 13 MAY 1749\n2 PLAC Saloinen, Finland",
-        "1 SOUR @S_LAA_B228_ELISABETH_ORIG@"
+        "1 SOUR @S_LAA_B228_ELISABETH_ORIG@",
+        "1 SOUR @S_LAA_B229_STEN_DEATH@",
+        "1 BURI\n2 DATE 23 JUL 1783\n2 PLAC Siikajoki, Finland"
       ]
     },
     {
@@ -142406,6 +142413,167 @@
         "1 DEAT\n2 DATE 1 APR 1814",
         "1 SOUR @S_LAA_B228_HYTINKOSKI@",
         "1 FAMC @F_LAA_B228_HYT_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_GOBERT8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gobert VIII /d’Aspremont/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B229_ASPREMONT@",
+        "1 FAMS @F_LAA_B229_GOBERT_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_ISABELLE_JON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isabelle /de Jonvelle/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B229_ASPREMONT@",
+        "1 FAMS @F_LAA_B229_GOBERT_ISABELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_GEOFFROY5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy V /d’Aspremont/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1391",
+        "1 SOUR @S_LAA_B229_ASPREMONT@",
+        "1 FAMC @F_LAA_B229_GOBERT_ISABELLE@",
+        "1 FAMS @F_LAA_B229_GEOFFROY_GOBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_JEAN_HAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean III /de Haraucourt/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 13 FEB 1384",
+        "1 DEAT\n2 DATE 1431\n2 PLAC Bulgnéville, France",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 SOUR @S_LAA_B229_HARAUCOURT_INHERIT@",
+        "1 FAMC @F_LAA_B229_GERARD_CAT@",
+        "1 FAMS @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_YOLANDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yolande /de la March/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 FAMS @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_GERARD2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gérard II /de Haraucourt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B229_HARAUCOURT_INHERIT@",
+        "1 FAMS @F_LAA_B229_GERARD_CAT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /d’Amance/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1 SEP 1422",
+        "1 SOUR @S_LAA_B229_HARAUCOURT_INHERIT@",
+        "1 FAMS @F_LAA_B229_GERARD_CAT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_HAR_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /de Haraucourt/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 4 OCT 1456",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 SOUR @S_LAA_B229_LOUIS_HAR@",
+        "1 FAMC @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_HAR_EVRARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Evrard /de Haraucourt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 FAMC @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_HAR_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /de Haraucourt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 FAMC @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B229_HAR_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /de Haraucourt/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@",
+        "1 FAMC @F_LAA_B229_JEAN_YOL@"
+      ]
+    },
+    {
+      "id": "I352099344767",
+      "kind": "INDI",
+      "before": "2b3e0e0cdc16c7dc8e4cc103ddda7ac163a881df949ea21e6b937e3332bd7d24",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B229_RAHKOLA_ELDER@",
+        "1 BURI\n2 DATE 6 JUN 1697\n2 PLAC Ylivieska, Finland"
+      ]
+    },
+    {
+      "id": "I350190893961",
+      "kind": "INDI",
+      "before": "6ad986f624aafe986d76b8a7a9f153802c68ccc3205491933db2a10a06fb5d3c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B229_BRITA_RAHKOLA@",
+        "1 BURI\n2 DATE 7 NOV 1731\n2 PLAC Ylivieska, Finland"
       ]
     },
     {
@@ -194726,7 +194894,8 @@
       "before": "5a22177d13a0f192fe02ee026c08f081e437a8fc67a9bea5e79c89949fdb0689",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B228_COUCY@"
+        "1 SOUR @S_LAA_B228_COUCY@",
+        "1 SOUR @S_LAA_B229_BUZANCY@"
       ]
     },
     {
@@ -194805,6 +194974,57 @@
         "1 CHIL @I_LAA_B228_HYT_JACOB@",
         "1 CHIL @I_LAA_B228_HYT_HEDVIG@",
         "1 SOUR @S_LAA_B228_HYTINKOSKI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B229_GOBERT_ISABELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B229_GOBERT8@",
+        "1 WIFE @I_LAA_B229_ISABELLE_JON@",
+        "1 CHIL @I_LAA_B229_GEOFFROY5@",
+        "1 SOUR @S_LAA_B229_ASPREMONT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B229_GEOFFROY_GOBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B229_GEOFFROY5@",
+        "1 CHIL @I350156879426@",
+        "1 SOUR @S_LAA_B229_ASPREMONT_HYP@"
+      ]
+    },
+    {
+      "id": "F_LAA_B229_GERARD_CAT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B229_GERARD2@",
+        "1 WIFE @I_LAA_B229_CATHERINE@",
+        "1 CHIL @I_LAA_B229_JEAN_HAR@",
+        "1 SOUR @S_LAA_B229_HARAUCOURT_INHERIT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B229_JEAN_YOL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B229_JEAN_HAR@",
+        "1 WIFE @I_LAA_B229_YOLANDE@",
+        "1 CHIL @I350156884145@",
+        "1 CHIL @I_LAA_B229_HAR_LOUIS@",
+        "1 CHIL @I_LAA_B229_HAR_EVRARD@",
+        "1 CHIL @I_LAA_B229_HAR_CHARLES@",
+        "1 CHIL @I_LAA_B229_HAR_MARGUERITE@",
+        "1 SOUR @S_LAA_B229_HARAUCOURT@"
       ]
     },
     {
@@ -235611,6 +235831,16 @@
       ]
     },
     {
+      "id": "S_LAA_B229_BUZANCY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Lorraine refs1016–1023, 17 Apr1436 Buzancy dispute names Gobert’s children Edouard and Marie and his unnamed de Coucy wife; charter corroborates affiliation, not exact wife’s parentage. 31 Oct1446 marriage contract names Gobert alive.",
+        "1 WWW https://fmg.ac/Projects/MedLands/LORRAINE.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B135_HARAUCOURT_1461",
       "kind": "SOUR",
       "before": null,
@@ -235648,6 +235878,16 @@
       "add": [
         "1 TITL French Ministry of Culture Mémoire AP70W00058, drawing of joint tomb effigies of Gérard and Catherine, linked as funerary image source.",
         "1 WWW https://pop.culture.gouv.fr/notice/memoire/AP70W00058"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_HARAUCOURT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aubert de La Chesnaye-Desbois, Dictionnaire de la noblesse vol10 pp268–271, PDF pp142–143: published account names Jean III and Yolande de la March as parents of Gérard III and four other siblings. Original younger linkage not inspected; author misplaces Béatrix, so do not duplicate her. Coutu–Roucy gateway speculative.",
+        "1 WWW https://www.blason-armoiries.org/heraldique/armoriaux/telechargement/aubert/aubert-vol10.pdf#page=142"
       ]
     },
     {
@@ -252341,6 +252581,16 @@
       ]
     },
     {
+      "id": "S_LAA_B229_STEN_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Siikajoki IK50 scan169: saltpeter-boiler Olof Sten died 22 July1783, age34 years2months, buried 23 July1783.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/siikajoki/syntyneet-vihityt-kuolleet_1772-1808_ik50/169.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B228_HYTINKOSKI",
       "kind": "SOUR",
       "before": null,
@@ -252358,6 +252608,56 @@
       "add": [
         "1 TITL Siikajoki RK1784 p58 source-citing transcription: Maria widow, marriage 10 Apr1785 Johan Andersson Kuula Ruth, same children.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=siikajoki_rk1784"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_ASPREMONT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Lorraine refs1013–1015: Burgundy documents 16 March1378, 16 Jan1380 and 1 Aug1385 expressly name Gobert VIII, Isabelle de Jonvelle and their son Geoffroy.",
+        "1 WWW https://fmg.ac/Projects/MedLands/LORRAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_HARAUCOURT_INHERIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Aubert vol10 pp268–269, summary of 13 Feb1398 emancipation of Jean, and 1 Sept1422 estate division names deceased mother Catherine d’Amance and brother Jacques; Gérard II identified as father.",
+        "1 WWW https://www.blason-armoiries.org/heraldique/armoriaux/telechargement/aubert/aubert-vol10.pdf#page=142"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_LOUIS_HAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Université de Lorraine thesis George (2016), vol2 p107 PDF110, episcopal chronology Louis de Haraucourt died 4 Oct1456.",
+        "1 WWW https://docnum.univ-lorraine.fr/public/DDOC_T_2016_0011_GEORGE_vol2.pdf#page=110"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_RAHKOLA_ELDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska death register MKO1 p288 scan26 confirms elder Sigfrid Larsson Rahkola died 28 May1697 age72, buried 6 June1697; separate from younger namesake.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/kuolleet_1683-1729_mko1/26.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_BRITA_RAHKOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska death register MKO2 p272 scan2: Brita Eskilsdotter Rahkola died 26 Oct1731 age78, buried 7 Nov1731. No husband in death entry; do not conflate with Pyhäjoki widow.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/kuolleet_1730-1758_mko2/2.htm"
       ]
     },
     {
@@ -252798,6 +253098,16 @@
       "add": [
         "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 4202256, 720/2/64 scan7: duplicate 1894 marriage index, conflict with 1893.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954570#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_B229_ASPREMONT_HYP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Lorraine: last Gobert d’Aspremont assigned as son of Geoffroy V in reconstructed genealogy, but exact documentary link not identified in cited materials. Retain as a clearly labeled inference; Coutu–Roucy gateway remains speculative.",
+        "1 WWW https://fmg.ac/Projects/MedLands/LORRAINE.htm"
       ]
     },
     {

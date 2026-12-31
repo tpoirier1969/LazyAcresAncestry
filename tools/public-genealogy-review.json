@@ -37015,7 +37015,9 @@
       "id": "I350156879426",
       "take": [
         "SOUR @S_LAA_B135_HARAUCOURT_1446@",
-        "FAMS @F_LAA_B136_GOBERT_MARIE@"
+        "FAMS @F_LAA_B136_GOBERT_MARIE@",
+        "FAMC @F_LAA_B229_GEOFFROY_GOBERT@",
+        "SOUR @S_LAA_B229_BUZANCY@"
       ],
       "drop": []
     },
@@ -37028,7 +37030,9 @@
         "BURI",
         "SOUR @S_LAA_B136_HARAUCOURT_TOMB@",
         "SOUR @S_LAA_B136_TOMB_MINISTRY@",
-        "SOUR @S_LAA_B136_TOMB_DRAWING@"
+        "SOUR @S_LAA_B136_TOMB_DRAWING@",
+        "FAMC @F_LAA_B229_JEAN_YOL@",
+        "SOUR @S_LAA_B229_HARAUCOURT@"
       ],
       "drop": [
         "DEAT"
@@ -61074,7 +61078,8 @@
       "take": [
         "FAMC @F_LAA_B228_COUCY_MERCIER@",
         "SOUR @S_LAA_B228_COUCY@",
-        "SOUR @S_LAA_B228_MELLEVILLE@"
+        "SOUR @S_LAA_B228_MELLEVILLE@",
+        "SOUR @S_LAA_B229_BUZANCY@"
       ],
       "drop": []
     },
@@ -61105,7 +61110,9 @@
         "FAMS @F_LAA_B228_STEN_FLANDER@",
         "SOUR @S_LAA_B228_OLAUS_ORIG@",
         "BAPM",
-        "SOUR @S_LAA_B228_ELISABETH_ORIG@"
+        "SOUR @S_LAA_B228_ELISABETH_ORIG@",
+        "SOUR @S_LAA_B229_STEN_DEATH@",
+        "BURI"
       ],
       "drop": []
     },
@@ -61211,6 +61218,104 @@
       "id": "I_LAA_B228_HYT_HEDVIG",
       "take": [
         "FAMC @F_LAA_B228_HYT_CARIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_GOBERT8",
+      "take": [
+        "FAMS @F_LAA_B229_GOBERT_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_ISABELLE_JON",
+      "take": [
+        "FAMS @F_LAA_B229_GOBERT_ISABELLE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_GEOFFROY5",
+      "take": [
+        "FAMC @F_LAA_B229_GOBERT_ISABELLE@",
+        "FAMS @F_LAA_B229_GEOFFROY_GOBERT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_JEAN_HAR",
+      "take": [
+        "SOUR @S_LAA_B229_HARAUCOURT_INHERIT@",
+        "FAMC @F_LAA_B229_GERARD_CAT@",
+        "FAMS @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_YOLANDE",
+      "take": [
+        "FAMS @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_GERARD2",
+      "take": [
+        "FAMS @F_LAA_B229_GERARD_CAT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_CATHERINE",
+      "take": [
+        "FAMS @F_LAA_B229_GERARD_CAT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_HAR_LOUIS",
+      "take": [
+        "SOUR @S_LAA_B229_LOUIS_HAR@",
+        "OCCU Bishop of Verdun",
+        "FAMC @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_HAR_EVRARD",
+      "take": [
+        "FAMC @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_HAR_CHARLES",
+      "take": [
+        "FAMC @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B229_HAR_MARGUERITE",
+      "take": [
+        "FAMC @F_LAA_B229_JEAN_YOL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352099344767",
+      "take": [
+        "SOUR @S_LAA_B229_RAHKOLA_ELDER@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350190893961",
+      "take": [
+        "SOUR @S_LAA_B229_BRITA_RAHKOLA@",
+        "BURI"
       ],
       "drop": []
     }
@@ -82015,7 +82120,8 @@
     {
       "id": "F1671",
       "take": [
-        "SOUR @S_LAA_B228_COUCY@"
+        "SOUR @S_LAA_B228_COUCY@",
+        "SOUR @S_LAA_B229_BUZANCY@"
       ],
       "drop": []
     },
@@ -82055,6 +82161,28 @@
     },
     {
       "id": "F_LAA_B228_HYT_CARIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B229_GOBERT_ISABELLE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B229_GEOFFROY_GOBERT",
+      "take": [
+        "NOTE Inferred parentage, not established by original charter."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B229_GERARD_CAT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B229_JEAN_YOL",
       "take": [],
       "drop": []
     }

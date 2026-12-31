@@ -17251,7 +17251,8 @@
         "SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
         "DEAT",
         "NOTE 1616 marriage makes inherited c1606 birth implausible; actual birth unknown. The 1999 historical study of the original documents gives her death around 1642, not 1638.",
-        "BIRT"
+        "BIRT",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
       ],
       "drop": [
         "DEAT",
@@ -66757,9 +66758,17 @@
     {
       "id": "I_LAA_B250_LUDWIK_NAMYS",
       "take": [
-        "FAMC @F_LAA_NAMYSLOWSKI_KRYGEL@"
+        "FAMC @F_LAA_NAMYSLOWSKI_KRYGEL@",
+        "FAMS @F_LAA_B252_LUDWIK_SZYBA@",
+        "SOUR @S_LAA_B252_LUDWIK_SZYBA_MARR@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I48574027855",
@@ -66854,18 +66863,28 @@
       "take": [
         "SOUR @S_LAA_B250_KOTAMAA1764@",
         "FAMS @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
-        "SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+        "SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B252_KOTAMAA_ERIK_DEATH@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT",
+        "BURI"
+      ]
     },
     {
       "id": "I_LAA_B250_CARIN_CARLSDR",
       "take": [
         "SOUR @S_LAA_B250_KOTAMAA1764@",
         "FAMS @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
-        "SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+        "SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "DEAT",
+        "SOUR @S_LAA_B252_CARIN_KOTAMAA_DEATH@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B250_KOTAMAA_CARL",
@@ -67578,7 +67597,8 @@
         "SOUR @S_LAA_B251_PEHKONEN1750_ORIG@",
         "BIRT",
         "DEAT",
-        "SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@"
+        "SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
+        "SOUR @S_LAA_B252_PEHR1732@"
       ],
       "drop": [
         "BIRT",
@@ -67618,9 +67638,13 @@
       "id": "I_LAA_B251_ANTONINA_PIETRYGA",
       "take": [
         "FAMS @F_LAA_B251_SZYMON_PIETRYGA@",
-        "FAMC @F_LAA_B251_PIETRYGA_KRYGEL@"
+        "FAMC @F_LAA_B251_PIETRYGA_KRYGEL@",
+        "DEAT",
+        "SOUR @S_LAA_B252_ANTONINA_1929@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B251_WALENTY_PIETRYGA",
@@ -67679,6 +67703,362 @@
       "id": "I_LAA_B251_MAGDALENA_SZYBA",
       "take": [
         "FAMS @F_LAA_B251_NAMYS_SZYBA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_PAHL",
+      "take": [
+        "SOUR @S_LAA_B252_PEHR1732@",
+        "FAMC @F2927@",
+        "FAMS @F_LAA_B252_PAHL_PIETOLA@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B252_PAHL_TOLONEN_DEATH@"
+      ],
+      "drop": [
+        "DEAT",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_MARGARETA",
+      "take": [
+        "SOUR @S_LAA_B252_PEHR1732@",
+        "FAMC @F2927@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_ANNA",
+      "take": [
+        "SOUR @S_LAA_B252_PEHR1732@",
+        "FAMC @F2927@",
+        "FAMS @F_LAA_B252_ANNA_PAACKOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_KROLAK_JOHANN",
+      "take": [
+        "SOUR @S_LAA_B252_KROLAK_JOHANN_D@",
+        "DEAT",
+        "FAMC @F_LAA_B251_NAMYS_KROLAK@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352048616150",
+      "take": [
+        "SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "BURI",
+        "DEAT",
+        "SOUR @S_LAA_B252_REIHER_ELGEN@",
+        "SOUR @S_LAA_B252_REIHER_HELSINKI@",
+        "SOUR @S_LAA_B252_SAGER_TOROPAINEN@",
+        "SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "SOUR @S_LAA_B252_PLAGMAN_MERCHANT@"
+      ],
+      "drop": [
+        "BURI",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352459910102",
+      "take": [
+        "SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_JOHAN_PAACKOLA",
+      "take": [
+        "FAMS @F_LAA_B252_ANNA_PAACKOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_BRITA_PIETOLA",
+      "take": [
+        "SOUR @S_LAA_B252_PAHL_PEHR_MARR@",
+        "FAMS @F_LAA_B252_PAHL_PIETOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_BARBARA_PLAGMAN",
+      "take": [
+        "FAMC @F2279@",
+        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "FAMS @F_LAA_B252_BARBARA_JONSSON@",
+        "FAMS @F_LAA_B252_BARBARA_TALLBERG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_HENRIK_JONSSON",
+      "take": [
+        "FAMS @F_LAA_B252_BARBARA_JONSSON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_CHRISTIAN_TALLBERG",
+      "take": [
+        "FAMS @F_LAA_B252_BARBARA_TALLBERG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_SIGRID_HENRIKSDOTTER",
+      "take": [
+        "BURI",
+        "DEAT",
+        "FAMC @F_LAA_B252_BARBARA_JONSSON@",
+        "FAMS @F_LAA_B252_SIGRID_RUUTH@",
+        "FAMS @F_LAA_B252_SIGRID_LAGERMARCK@"
+      ],
+      "drop": [
+        "BURI",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_HANS_RUUTH",
+      "take": [
+        "FAMS @F_LAA_B252_SIGRID_RUUTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_JOHAN_LAGERMARCK",
+      "take": [
+        "FAMS @F_LAA_B252_SIGRID_LAGERMARCK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352048616054",
+      "take": [
+        "BURI",
+        "DEAT"
+      ],
+      "drop": [
+        "BURI",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352459909823",
+      "take": [
+        "SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "SOUR @S_LAA_B252_RIBBING_WIDOW@"
+      ],
+      "drop": [
+        "FAMS @F2241@"
+      ]
+    },
+    {
+      "id": "I350037377471",
+      "take": [
+        "SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "SOUR @S_LAA_B252_RIBBING_WIDOW@",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "NAME Audotja Pahomovna /Lomakov/",
+        "NAME",
+        "NAME Audotia /Camajkoff/",
+        "DEAT"
+      ],
+      "drop": [
+        "NAME",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352459909802",
+      "take": [
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350037377285",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ],
+      "drop": [
+        "DEAT",
+        "FAMS @F3014@"
+      ]
+    },
+    {
+      "id": "I352048613734",
+      "take": [
+        "FAMC @F2462@",
+        "DEAT",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ],
+      "drop": [
+        "FAMC @F3014@",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352048487805",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352048487833",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_SAGER_ANNA",
+      "take": [
+        "FAMC @F901@",
+        "FAMS @F_LAA_B252_SAGER_ROSSKAMP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_ROSSKAMP",
+      "take": [
+        "FAMS @F_LAA_B252_SAGER_ROSSKAMP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_SAGER_BRITA",
+      "take": [
+        "FAMC @F901@",
+        "FAMS @F_LAA_B252_SAGER_FRANCK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_FRANCK",
+      "take": [
+        "FAMS @F_LAA_B252_SAGER_FRANCK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_SAGER_ELIN",
+      "take": [
+        "FAMC @F901@",
+        "FAMS @F_LAA_B252_SAGER_THORWOSTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_THORWOSTE",
+      "take": [
+        "FAMS @F_LAA_B252_SAGER_THORWOSTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_NATALIA",
+      "take": [
+        "FAMC @F2462@",
+        "FAMS @F_LAA_B252_AMINOFF_KALITIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_KALITIN",
+      "take": [
+        "FAMS @F_LAA_B252_AMINOFF_KALITIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_JOHANNA",
+      "take": [
+        "FAMC @F2462@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_MARIA",
+      "take": [
+        "FAMC @F2462@",
+        "FAMS @F_LAA_B252_AMINOFF_KARPOVSKI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_KARPOVSKI",
+      "take": [
+        "FAMS @F_LAA_B252_AMINOFF_KARPOVSKI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_MARIANNA_SZYBA",
+      "take": [
+        "FAMS @F_LAA_B252_LUDWIK_SZYBA@",
+        "BIRT",
+        "SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_LUDWIK_LUDWIG",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B252_LUDWIK_LUDWIG_D@",
+        "FAMC @F_LAA_B252_LUDWIK_SZYBA@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_LUDWIK_EDMUND",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B252_LUDWIK_EDMUND_D@",
+        "FAMC @F_LAA_B252_LUDWIK_SZYBA@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_BRITA",
+      "take": [
+        "SOUR @S_LAA_B252_PEHR_BRITA_MARR@",
+        "FAMC @F2927@",
+        "FAMS @F_LAA_B252_BRITA_KOCKO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B252_THOMAS_KOCKO",
+      "take": [
+        "FAMS @F_LAA_B252_BRITA_KOCKO@"
       ],
       "drop": []
     }
@@ -90201,7 +90581,12 @@
       "take": [
         "HUSB @I352484821847@",
         "SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
-        "SOUR @S_LAA_B251_PEHKONEN1750_ORIG@"
+        "SOUR @S_LAA_B251_PEHKONEN1750_ORIG@",
+        "CHIL @I_LAA_B252_ELDER_PEHR_PAHL@",
+        "CHIL @I_LAA_B252_ELDER_PEHR_MARGARETA@",
+        "CHIL @I_LAA_B252_ELDER_PEHR_ANNA@",
+        "SOUR @S_LAA_B252_PEHR1732@",
+        "CHIL @I_LAA_B252_ELDER_PEHR_BRITA@"
       ],
       "drop": [
         "WIFE @I352226296321@"
@@ -90225,13 +90610,210 @@
     },
     {
       "id": "F_LAA_B251_NAMYS_KROLAK",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B252_KROLAK_JOHANN@"
+      ],
       "drop": []
     },
     {
       "id": "F_LAA_B251_NAMYS_SZYBA",
       "take": [],
       "drop": []
+    },
+    {
+      "id": "F2279",
+      "take": [
+        "SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "SOUR @S_LAA_B252_REIHER_ELGEN@",
+        "SOUR @S_LAA_B252_REIHER_HELSINKI@",
+        "CHIL @I_LAA_B252_BARBARA_PLAGMAN@"
+      ],
+      "drop": [
+        "WIFE @I352459910129@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_ANNA_PAACKOLA",
+      "take": [
+        "HUSB @I_LAA_B252_JOHAN_PAACKOLA@",
+        "WIFE @I_LAA_B252_ELDER_PEHR_ANNA@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_PAHL_PIETOLA",
+      "take": [
+        "HUSB @I_LAA_B252_ELDER_PEHR_PAHL@",
+        "WIFE @I_LAA_B252_BRITA_PIETOLA@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_BARBARA_JONSSON",
+      "take": [
+        "HUSB @I_LAA_B252_HENRIK_JONSSON@",
+        "WIFE @I_LAA_B252_BARBARA_PLAGMAN@",
+        "CHIL @I_LAA_B252_SIGRID_HENRIKSDOTTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_BARBARA_TALLBERG",
+      "take": [
+        "HUSB @I_LAA_B252_CHRISTIAN_TALLBERG@",
+        "WIFE @I_LAA_B252_BARBARA_PLAGMAN@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SIGRID_RUUTH",
+      "take": [
+        "HUSB @I_LAA_B252_HANS_RUUTH@",
+        "WIFE @I_LAA_B252_SIGRID_HENRIKSDOTTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_SIGRID_LAGERMARCK",
+      "take": [
+        "HUSB @I_LAA_B252_JOHAN_LAGERMARCK@",
+        "WIFE @I_LAA_B252_SIGRID_HENRIKSDOTTER@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F901",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "CHIL @I_LAA_B252_SAGER_ANNA@",
+        "CHIL @I_LAA_B252_SAGER_BRITA@",
+        "CHIL @I_LAA_B252_SAGER_ELIN@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F2241",
+      "take": [
+        "SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "SOUR @S_LAA_B252_RIBBING_WIDOW@",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ],
+      "drop": [
+        "WIFE @I352459909823@"
+      ]
+    },
+    {
+      "id": "F2484",
+      "take": [
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2462",
+      "take": [
+        "CHIL @I352048613734@",
+        "SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "CHIL @I_LAA_B252_AMINOFF_NATALIA@",
+        "CHIL @I_LAA_B252_AMINOFF_JOHANNA@",
+        "CHIL @I_LAA_B252_AMINOFF_MARIA@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F1252",
+      "take": [
+        "SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_SAGER_ROSSKAMP",
+      "take": [
+        "HUSB @I_LAA_B252_ROSSKAMP@",
+        "WIFE @I_LAA_B252_SAGER_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_SAGER_FRANCK",
+      "take": [
+        "HUSB @I_LAA_B252_FRANCK@",
+        "WIFE @I_LAA_B252_SAGER_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_SAGER_THORWOSTE",
+      "take": [
+        "HUSB @I_LAA_B252_THORWOSTE@",
+        "WIFE @I_LAA_B252_SAGER_ELIN@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_AMINOFF_KALITIN",
+      "take": [
+        "HUSB @I_LAA_B252_AMINOFF_KALITIN@",
+        "WIFE @I_LAA_B252_AMINOFF_NATALIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B252_AMINOFF_KARPOVSKI",
+      "take": [
+        "HUSB @I_LAA_B252_AMINOFF_KARPOVSKI@",
+        "WIFE @I_LAA_B252_AMINOFF_MARIA@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_LUDWIK_SZYBA",
+      "take": [
+        "HUSB @I_LAA_B250_LUDWIK_NAMYS@",
+        "WIFE @I_LAA_B252_MARIANNA_SZYBA@",
+        "MARR",
+        "CHIL @I_LAA_B252_LUDWIK_LUDWIG@",
+        "CHIL @I_LAA_B252_LUDWIK_EDMUND@"
+      ],
+      "drop": [
+        "MARR"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_BRITA_KOCKO",
+      "take": [
+        "HUSB @I_LAA_B252_THOMAS_KOCKO@",
+        "WIFE @I_LAA_B252_ELDER_PEHR_BRITA@",
+        "MARR"
+      ],
+      "drop": [
+        "MARR"
+      ]
     }
   ],
   "retire": [
@@ -90685,7 +91267,10 @@
     "I352459960161",
     "I352484826716",
     "I352459910195",
-    "F2846"
+    "F2846",
+    "I352459910129",
+    "I352048613733",
+    "F3014"
   ],
   "retainAliasNames": [
     "I40539090803",

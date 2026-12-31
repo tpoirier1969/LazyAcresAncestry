@@ -13,6 +13,25 @@ assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter
 assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length-patch.entries.filter(e=>e.kind==='FAM'&&e.retire).length);
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
 
+assert.equal(after.families.get('F2279').husb,'I352459910102');
+assert(!after.families.get('F2279').wife);
+assert(after.families.get('F2279').children.includes('I352048616150'));
+assert(!after.individuals.has('I352459910129'));
+assert.equal(after.families.get('F2241').husb,'I352459909802');
+assert(!after.families.get('F2241').wife);
+assert(after.individuals.get('I352459909823').rawLines.includes('1 OBJE @O994@'));
+assert.equal(after.individuals.get('I350037377471').name,'Audotja Pahomovna Lomakov');
+assert.equal(after.individuals.get('I350037377285').death.date,'AFT 28 MAR 1628');
+assert(!after.families.has('F3014')&&!after.individuals.has('I352048613733'));
+assert(patch.aliases.some(([a,b])=>a==='I352048613733'&&b==='I350037377260'));
+assert(after.individuals.get('I350037377260').rawLines.includes('1 OBJE @O1809@'));
+assert(after.families.get('F2462').children.includes('I352048613734'));
+assert.equal(after.individuals.get('I352048487805').birth.date,'AFT 30 JUN 1614');
+assert(after.families.get('F901').children.includes('I352048487805'));
+assert.equal(after.individuals.get('I_LAA_B250_LUDWIK_NAMYS').death.date,'8 DEC 1958');
+assert(after.families.get('F_LAA_B252_LUDWIK_SZYBA').children.length===2);
+
+
 assert.equal(after.families.get('F209').husb,'I352048870769');
 assert(!after.families.get('F209').wife);
 assert(after.families.get('F209').children.includes('I352048616179'));

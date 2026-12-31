@@ -33158,7 +33158,8 @@
         "1 SOUR @S_LAA_B147_LIND_2000@",
         "1 SOUR @S_LAA_B147_RIDDARHUSET_CONFLICT@",
         "1 DEAT\n2 DATE ABT 1642\n2 PLAC Swedish Ingria",
-        "1 BIRT\n2 DATE BEF 1616"
+        "1 BIRT\n2 DATE BEF 1616",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
       ]
     },
     {
@@ -151493,9 +151494,13 @@
       "add": [
         "1 NAME Ludwik /Namysłowski/",
         "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1872",
         "1 SOUR @S_LAA_B250_LUDWIK_NAMYS@",
-        "1 FAMC @F_LAA_NAMYSLOWSKI_KRYGEL@"
+        "1 FAMC @F_LAA_NAMYSLOWSKI_KRYGEL@",
+        "1 FAMS @F_LAA_B252_LUDWIK_SZYBA@",
+        "1 SOUR @S_LAA_B252_LUDWIK_SZYBA_MARR@",
+        "1 BIRT\n2 DATE JUL 1872\n2 PLAC Żerniki, Poland\n2 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@",
+        "1 DEAT\n2 DATE 8 DEC 1958\n2 PLAC Żerniki, Poland\n2 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@",
+        "1 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@"
       ]
     },
     {
@@ -151642,7 +151647,10 @@
         "1 SOUR @S_LAA_B250_KOTAMAA1755@",
         "1 SOUR @S_LAA_B250_KOTAMAA1764@",
         "1 FAMS @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
-        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "1 DEAT\n2 DATE 28 OCT 1780\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_KOTAMAA_ERIK_DEATH@",
+        "1 BURI\n2 DATE 12 NOV 1780\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_KOTAMAA_ERIK_DEATH@",
+        "1 SOUR @S_LAA_B252_KOTAMAA_ERIK_DEATH@"
       ]
     },
     {
@@ -151657,7 +151665,9 @@
         "1 SOUR @S_LAA_B250_KOTAMAA1755@",
         "1 SOUR @S_LAA_B250_KOTAMAA1764@",
         "1 FAMS @F_LAA_B250_KOTAMAA_BEATA_PARENTS@",
-        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@"
+        "1 SOUR @S_LAA_B250_KOTAMAA_ORIG@",
+        "1 DEAT\n2 DATE BET 1788 AND 1794\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_CARIN_KOTAMAA_DEATH@",
+        "1 SOUR @S_LAA_B252_CARIN_KOTAMAA_DEATH@"
       ]
     },
     {
@@ -152839,7 +152849,8 @@
         "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@",
         "1 BIRT\n2 DATE ABT 1676\n2 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
         "1 DEAT\n2 DATE 22 APR 1758\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
-        "1 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@"
+        "1 SOUR @S_LAA_B251_PEHKONEN_ELDER_DEATH@",
+        "1 SOUR @S_LAA_B252_PEHR1732@"
       ]
     },
     {
@@ -152896,7 +152907,9 @@
         "1 BIRT\n2 DATE JUN 1862\n2 PLAC Żerniki, Poland",
         "1 SOUR @S_LAA_B251_SZYMON1880_ORIG@",
         "1 FAMS @F_LAA_B251_SZYMON_PIETRYGA@",
-        "1 FAMC @F_LAA_B251_PIETRYGA_KRYGEL@"
+        "1 FAMC @F_LAA_B251_PIETRYGA_KRYGEL@",
+        "1 DEAT\n2 DATE 15 JUN 1929\n2 SOUR @S_LAA_B252_ANTONINA_1929@",
+        "1 SOUR @S_LAA_B252_ANTONINA_1929@"
       ]
     },
     {
@@ -153006,6 +153019,527 @@
         "1 BIRT\n2 DATE ABT 1886",
         "1 SOUR @S_LAA_B251_SZYMON_STANISLAUS_MARR@",
         "1 FAMS @F_LAA_B251_NAMYS_SZYBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_PAHL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Påhl Pehrsson /Arvola Tolonen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 MAY 1714\n2 PLAC Ristijärvi, Finland\n2 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732@",
+        "1 FAMC @F2927@",
+        "1 FAMS @F_LAA_B252_PAHL_PIETOLA@",
+        "1 DEAT\n2 DATE 9 JAN 1739\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_PAHL_TOLONEN_DEATH@",
+        "1 BURI\n2 DATE 14 JAN 1739\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_PAHL_TOLONEN_DEATH@",
+        "1 SOUR @S_LAA_B252_PAHL_TOLONEN_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_MARGARETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Pehrsdotter /Arvola Tolonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 MAY 1714\n2 PLAC Ristijärvi, Finland\n2 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732@",
+        "1 FAMC @F2927@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Pehrsdotter /Arvola Tolonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 MAY 1719\n2 PLAC Ristijärvi, Finland\n2 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732@",
+        "1 FAMC @F2927@",
+        "1 FAMS @F_LAA_B252_ANNA_PAACKOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_KROLAK_JOHANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann /Królak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1902\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_KROLAK_JOHANN_B@",
+        "1 SOUR @S_LAA_B252_KROLAK_JOHANN_B@",
+        "1 SOUR @S_LAA_B252_KROLAK_JOHANN_D@",
+        "1 DEAT\n2 DATE 1903\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_KROLAK_JOHANN_D@",
+        "1 FAMC @F_LAA_B251_NAMYS_KROLAK@"
+      ]
+    },
+    {
+      "id": "I352048616150",
+      "kind": "INDI",
+      "before": "c4dccdad5526b277cb162f6c178a2c276c95f41386db545753496fbfb92ff789",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "1 BURI\n2 DATE 12 MAY 1667\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 DEAT\n2 DATE BEF 13 MAY 1667\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_REIHER_ELGEN@",
+        "1 SOUR @S_LAA_B252_REIHER_HELSINKI@",
+        "1 SOUR @S_LAA_B252_SAGER_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_MERCHANT@"
+      ]
+    },
+    {
+      "id": "I352459910102",
+      "kind": "INDI",
+      "before": "2894b3b664324eacc94ee8373e896f8d37dd515f6b1121afdf1b3f16362f7ce2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_JOHAN_PAACKOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Johansson /Paackola/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B252_ANNA_PEHR_MARR@",
+        "1 FAMS @F_LAA_B252_ANNA_PAACKOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_BRITA_PIETOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Isaksdotter /Pietola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 SEP 1715\n2 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PEHR1732_TR@",
+        "1 SOUR @S_LAA_B252_PAHL_PEHR_MARR@",
+        "1 FAMS @F_LAA_B252_PAHL_PIETOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_BARBARA_PLAGMAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbara /Plagman/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1671\n2 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 FAMC @F2279@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "1 FAMS @F_LAA_B252_BARBARA_JONSSON@",
+        "1 FAMS @F_LAA_B252_BARBARA_TALLBERG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_HENRIK_JONSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik /Jönsson/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE APR 1628\n2 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 FAMS @F_LAA_B252_BARBARA_JONSSON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_CHRISTIAN_TALLBERG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christian Simonsson /Tallberg/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1649\n2 SOUR @S_LAA_B252_PLAGMAN_TALLBERG@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_TALLBERG@",
+        "1 FAMS @F_LAA_B252_BARBARA_TALLBERG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_SIGRID_HENRIKSDOTTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigrid /Henriksdotter/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 BURI\n2 DATE 23 AUG 1674\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 DEAT\n2 DATE BEF 24 AUG 1674\n2 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 FAMC @F_LAA_B252_BARBARA_JONSSON@",
+        "1 FAMS @F_LAA_B252_SIGRID_RUUTH@",
+        "1 FAMS @F_LAA_B252_SIGRID_LAGERMARCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_HANS_RUUTH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans /Ruuth/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 FAMS @F_LAA_B252_SIGRID_RUUTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_JOHAN_LAGERMARCK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Wassenius /Lagermarck/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 FAMS @F_LAA_B252_SIGRID_LAGERMARCK@"
+      ]
+    },
+    {
+      "id": "I352048616054",
+      "kind": "INDI",
+      "before": "80cdd6b1f3a7eaf3b427ef79cf5fca6bcf223d83e783e1ac957ef6065b2e7d90",
+      "drop": [
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 BURI\n2 DATE 27 MAR 1632\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 DEAT\n2 DATE BEF 28 MAR 1632\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@"
+      ]
+    },
+    {
+      "id": "I352459909823",
+      "kind": "INDI",
+      "before": "513eb6d4032aee227bede2030211fd683ddda55eec7e685eeffa527cadceb5ef",
+      "drop": [
+        "1 FAMS @F2241@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "1 SOUR @S_LAA_B252_RIBBING_WIDOW@"
+      ]
+    },
+    {
+      "id": "I350037377471",
+      "kind": "INDI",
+      "before": "042216fa6fc4fd8201020b616dfad7697a9eb49ae68dbb313002fcf1ee8ecf7f",
+      "drop": [
+        "1 NAME Audotia /Camajkoff/",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "1 SOUR @S_LAA_B252_RIBBING_WIDOW@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 NAME Audotja Pahomovna /Lomakov/",
+        "1 NAME Audotia /Camajkoff/",
+        "1 DEAT\n2 DATE BET 23 JUL 1634 AND 22 AUG 1634\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "I352459909802",
+      "kind": "INDI",
+      "before": "7469e351ed27ecf53fcdac1ff3e8f0aba834be793cd34a4f6eecf7fd00c65e8e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "I350037377285",
+      "kind": "INDI",
+      "before": "0a2ca1a0b0700e714498bac26a460faf04b9d2815dcdf5bbe478464bedef605c",
+      "drop": [
+        "1 FAMS @F3014@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 28 MAR 1628\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "I352048613734",
+      "kind": "INDI",
+      "before": "039854c442eff64730b4d26c27722e3e820beefeca8df84fb89ae258147857cc",
+      "drop": [
+        "1 FAMC @F3014@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F2462@",
+        "1 DEAT\n2 DATE 1654\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "I352048487805",
+      "kind": "INDI",
+      "before": "c6a6b36d0303ee593e176dde51c86340d0609543a3438e1c9800d23089e4c2b4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE AFT 30 JUN 1614\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ]
+    },
+    {
+      "id": "I352048487833",
+      "kind": "INDI",
+      "before": "f6239d7b495d4ae7ee56698729641a9e46fd081f646fbdbc035ef48c63c1a86d",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT Y"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 30 SEP 1631\n2 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "1 DEAT\n2 DATE 1 MAY 1668\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_SAGER_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Såger/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1657\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMC @F901@",
+        "1 FAMS @F_LAA_B252_SAGER_ROSSKAMP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ROSSKAMP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gottfried /Rosskamp/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1659\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMS @F_LAA_B252_SAGER_ROSSKAMP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_SAGER_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Såger/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 1674\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMC @F901@",
+        "1 FAMS @F_LAA_B252_SAGER_FRANCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_FRANCK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kristoffer /Franck/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1612\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 DEAT\n2 DATE 1684\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMS @F_LAA_B252_SAGER_FRANCK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_SAGER_ELIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elin Johansdotter /Såger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 JUN 1614\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 DEAT\n2 DATE 11 AUG 1669\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMC @F901@",
+        "1 FAMS @F_LAA_B252_SAGER_THORWOSTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_THORWOSTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Petter /Thorwöste/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1659\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 FAMS @F_LAA_B252_SAGER_THORWOSTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_NATALIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Natalia /Aminoff/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 FAMC @F2462@",
+        "1 FAMS @F_LAA_B252_AMINOFF_KALITIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_KALITIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mikita Ivanovitj /Kalitin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 FAMS @F_LAA_B252_AMINOFF_KALITIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_JOHANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johanna /Aminoff/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 28 MAR 1628\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 FAMC @F2462@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Aminoff/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 16 FEB 1653\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 FAMC @F2462@",
+        "1 FAMS @F_LAA_B252_AMINOFF_KARPOVSKI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_AMINOFF_KARPOVSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maxim /Karpovski/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1641\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 FAMS @F_LAA_B252_AMINOFF_KARPOVSKI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_MARIANNA_SZYBA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Szyba/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B252_LUDWIK_SZYBA_MARR@",
+        "1 FAMS @F_LAA_B252_LUDWIK_SZYBA@",
+        "1 BIRT\n2 DATE JUL 1881\n2 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@",
+        "1 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_LUDWIK_LUDWIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ludwig /Namysłowski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1906\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_LUDWIK_LUDWIG_B@",
+        "1 SOUR @S_LAA_B252_LUDWIK_LUDWIG_B@",
+        "1 DEAT\n2 DATE 1906\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_LUDWIK_LUDWIG_D@",
+        "1 SOUR @S_LAA_B252_LUDWIK_LUDWIG_D@",
+        "1 FAMC @F_LAA_B252_LUDWIK_SZYBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_LUDWIK_EDMUND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund /Namysłowski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1914\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_LUDWIK_EDMUND_B@",
+        "1 SOUR @S_LAA_B252_LUDWIK_EDMUND_B@",
+        "1 DEAT\n2 DATE 1915\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B252_LUDWIK_EDMUND_D@",
+        "1 SOUR @S_LAA_B252_LUDWIK_EDMUND_D@",
+        "1 FAMC @F_LAA_B252_LUDWIK_SZYBA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_ELDER_PEHR_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Pehrsdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1729\n2 PLAC Liminka, Finland\n2 SOUR @S_LAA_B252_PEHR_BRITA_RK@",
+        "1 SOUR @S_LAA_B252_PEHR_BRITA_RK@",
+        "1 SOUR @S_LAA_B252_PEHR_BRITA_MARR@",
+        "1 FAMC @F2927@",
+        "1 FAMS @F_LAA_B252_BRITA_KOCKO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B252_THOMAS_KOCKO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Jöransson /Kocko/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B252_PEHR_BRITA_MARR@",
+        "1 FAMS @F_LAA_B252_BRITA_KOCKO@"
       ]
     },
     {
@@ -208401,7 +208935,12 @@
       "add": [
         "1 HUSB @I352484821847@",
         "1 SOUR @S_LAA_B251_PEHKONEN1725_ORIG@",
-        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@"
+        "1 SOUR @S_LAA_B251_PEHKONEN1750_ORIG@",
+        "1 CHIL @I_LAA_B252_ELDER_PEHR_PAHL@",
+        "1 CHIL @I_LAA_B252_ELDER_PEHR_MARGARETA@",
+        "1 CHIL @I_LAA_B252_ELDER_PEHR_ANNA@",
+        "1 SOUR @S_LAA_B252_PEHR1732@",
+        "1 CHIL @I_LAA_B252_ELDER_PEHR_BRITA@"
       ]
     },
     {
@@ -208442,7 +208981,8 @@
         "1 HUSB @I_LAA_B251_JOHANN_KROLAK@",
         "1 WIFE @I_LAA_B251_SZYMON_MARIA@",
         "1 MARR\n2 DATE 1900\n2 PLAC Żerków, Poland",
-        "1 SOUR @S_LAA_B251_SZYMON_MARIA_MARR@"
+        "1 SOUR @S_LAA_B251_SZYMON_MARIA_MARR@",
+        "1 CHIL @I_LAA_B252_KROLAK_JOHANN@"
       ]
     },
     {
@@ -208455,6 +208995,234 @@
         "1 WIFE @I_LAA_B251_MAGDALENA_SZYBA@",
         "1 MARR\n2 DATE 1919\n2 PLAC Żerków, Poland",
         "1 SOUR @S_LAA_B251_SZYMON_STANISLAUS_MARR@"
+      ]
+    },
+    {
+      "id": "F2279",
+      "kind": "FAM",
+      "before": "fc59ba32d60da8852c5000a04265f3fa9e4b6b97492b1201397e325c50c428ec",
+      "drop": [
+        "1 WIFE @I352459910129@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "1 SOUR @S_LAA_B252_REIHER_ELGEN@",
+        "1 SOUR @S_LAA_B252_REIHER_HELSINKI@",
+        "1 CHIL @I_LAA_B252_BARBARA_PLAGMAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_ANNA_PAACKOLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_ANNA_PEHR_MARR@",
+        "1 HUSB @I_LAA_B252_JOHAN_PAACKOLA@",
+        "1 WIFE @I_LAA_B252_ELDER_PEHR_ANNA@",
+        "1 MARR\n2 DATE 20 FEB 1745\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_ANNA_PEHR_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_PAHL_PIETOLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PAHL_PEHR_MARR@",
+        "1 HUSB @I_LAA_B252_ELDER_PEHR_PAHL@",
+        "1 WIFE @I_LAA_B252_BRITA_PIETOLA@",
+        "1 MARR\n2 DATE 29 FEB 1736\n2 PLAC Siikajoki, Finland\n2 SOUR @S_LAA_B252_PAHL_PEHR_MARR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_BARBARA_JONSSON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 HUSB @I_LAA_B252_HENRIK_JONSSON@",
+        "1 WIFE @I_LAA_B252_BARBARA_PLAGMAN@",
+        "1 CHIL @I_LAA_B252_SIGRID_HENRIKSDOTTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_BARBARA_TALLBERG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_BARBARA@",
+        "1 HUSB @I_LAA_B252_CHRISTIAN_TALLBERG@",
+        "1 WIFE @I_LAA_B252_BARBARA_PLAGMAN@",
+        "1 MARR\n2 DATE 1634\n2 SOUR @S_LAA_B252_PLAGMAN_BARBARA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SIGRID_RUUTH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 HUSB @I_LAA_B252_HANS_RUUTH@",
+        "1 WIFE @I_LAA_B252_SIGRID_HENRIKSDOTTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SIGRID_LAGERMARCK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_BARBARA_SIGRID@",
+        "1 HUSB @I_LAA_B252_JOHAN_LAGERMARCK@",
+        "1 WIFE @I_LAA_B252_SIGRID_HENRIKSDOTTER@",
+        "1 MARR\n2 DATE AUG 1667\n2 SOUR @S_LAA_B252_BARBARA_SIGRID@"
+      ]
+    },
+    {
+      "id": "F901",
+      "kind": "FAM",
+      "before": "853263b339c32507cf6c803ee45cdae4a96949786b77e7b9aca45035ce17f9c3",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE AFT 25 FEB 1610\n2 SOUR @S_LAA_B252_SAGER_TOROPAINEN@",
+        "1 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@",
+        "1 CHIL @I_LAA_B252_SAGER_ANNA@",
+        "1 CHIL @I_LAA_B252_SAGER_BRITA@",
+        "1 CHIL @I_LAA_B252_SAGER_ELIN@"
+      ]
+    },
+    {
+      "id": "F2241",
+      "kind": "FAM",
+      "before": "da0b2687aaf1e127898982a5d4c7d7e3e5ce3a4e0aaf9b05ae988724d5c1b7cf",
+      "drop": [
+        "1 WIFE @I352459909823@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B252_RIBBING_ULFSPARRE@",
+        "1 SOUR @S_LAA_B252_RIBBING_WIDOW@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "F2484",
+      "kind": "FAM",
+      "before": "489a122e964bcdc7932baff9099dbc179e0ff2b0683519dabf2f520184844de6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "F2462",
+      "kind": "FAM",
+      "before": "85efcc4845e0196098b84804310938861aee5eee858f4151a10daecbaf0f79f0",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 CHIL @I352048613734@",
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 CHIL @I_LAA_B252_AMINOFF_NATALIA@",
+        "1 CHIL @I_LAA_B252_AMINOFF_JOHANNA@",
+        "1 CHIL @I_LAA_B252_AMINOFF_MARIA@"
+      ]
+    },
+    {
+      "id": "F1252",
+      "kind": "FAM",
+      "before": "4a645c04c44f411da951cf2b299145b127f4075203978f3b70fa55ab54416c9d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PLAGMAN_MINOR_SON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SAGER_ROSSKAMP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 HUSB @I_LAA_B252_ROSSKAMP@",
+        "1 WIFE @I_LAA_B252_SAGER_ANNA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SAGER_FRANCK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 HUSB @I_LAA_B252_FRANCK@",
+        "1 WIFE @I_LAA_B252_SAGER_BRITA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_SAGER_THORWOSTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_SAGER_DAUGHTERS@",
+        "1 HUSB @I_LAA_B252_THORWOSTE@",
+        "1 WIFE @I_LAA_B252_SAGER_ELIN@",
+        "1 MARR\n2 DATE 9 DEC 1631\n2 SOUR @S_LAA_B252_SAGER_DAUGHTERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_AMINOFF_KALITIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 HUSB @I_LAA_B252_AMINOFF_KALITIN@",
+        "1 WIFE @I_LAA_B252_AMINOFF_NATALIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_AMINOFF_KARPOVSKI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@",
+        "1 HUSB @I_LAA_B252_AMINOFF_KARPOVSKI@",
+        "1 WIFE @I_LAA_B252_AMINOFF_MARIA@",
+        "1 MARR\n2 DATE BEF 12 OCT 1617\n2 SOUR @S_LAA_B252_AMINOFF_RIDDAR2026@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_LUDWIK_SZYBA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_LUDWIK_SZYBA_MARR@",
+        "1 HUSB @I_LAA_B250_LUDWIK_NAMYS@",
+        "1 WIFE @I_LAA_B252_MARIANNA_SZYBA@",
+        "1 CHIL @I_LAA_B252_LUDWIK_LUDWIG@",
+        "1 CHIL @I_LAA_B252_LUDWIK_EDMUND@",
+        "1 MARR\n2 DATE FEB 1900\n2 PLAC Lubinia Mała, Poland\n2 SOUR @S_LAA_B252_LUDWIK_ORIGINAL_1900@"
+      ]
+    },
+    {
+      "id": "F_LAA_B252_BRITA_KOCKO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B252_PEHR_BRITA_MARR@",
+        "1 HUSB @I_LAA_B252_THOMAS_KOCKO@",
+        "1 WIFE @I_LAA_B252_ELDER_PEHR_BRITA@",
+        "1 MARR\n2 DATE 14 APR 1751\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_PEHR_BRITA_MARR@"
       ]
     },
     {
@@ -224100,6 +224868,16 @@
       "add": [
         "1 TITL Elgenstierna V p675, Pereswetoff-Morath 559, table 1: Philip and Anna, Per and Agata",
         "1 WWW https://runeberg.org/elgenst/5/0691.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_AMINOFF_RIDDAR2026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Riddarhuset Aminoff 2026 pp6–9 names Audotja Pahomovna Lomakov daughter of Pahom Lomakov, mother unnamed; died between23 Jul and22 Aug1634; Feodor testament28 Mar1628; Mikael died1654 and daughters Agata, Natalia, Johanna, Maria. Earlier pedigrees characterized as fabricated on p1.",
+        "1 WWW https://minerva.riddarhuset.se/wp-content/uploads/2026/04/Aminoff-A-456-F-Oint-v-01-2026.pdf#page=7"
       ]
     },
     {
@@ -268421,6 +269199,26 @@
       ]
     },
     {
+      "id": "S_LAA_B252_LUDWIK_SZYBA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA4234996 Lubinia Mała civil marriage1900 775/2/81 scan18: Ludwik Namysłowski son of Simon and Marianna Krygier, spouse Marianna Szyba age19 daughter of Martin Szyba and Antonina Ulatowska.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962797#scan18"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_LUDWIK_ORIGINAL_1900",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Lubinia Mała marriage act16, Feb1900 scan18, Ludwik born Jul1872 Żerniki, son Simon Namysłowski and deceased Marianna Krygier; bride Marianna Szyba born Jul1881, daughter Martin and Antonina Ulatowska. Marginal annotation: Ludwik died8 Dec1958 Żerniki, Żerków civil death act73/58. Exact marriage day unread.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962797#scan18"
+      ]
+    },
+    {
       "id": "S_LAA_B250_ANNE_GIROUARD1742",
       "kind": "SOUR",
       "before": null,
@@ -268448,6 +269246,26 @@
       "add": [
         "1 TITL Original Vihanti IC:4 p222 scan113, 1813 register immediately before March: son Henrik of Simon Hendilä died23 Feb; son Jacob died24 Feb. Ages in hours, burial dates unclear.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/vihanti/syntyneet-vihityt-kuolleet_1812-1832_ik400/113.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_KOTAMAA_ERIK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola burial register MKO2–3 p29 scan29: Gamla husbonden Eric Kotama died28 Oct1780 age76, buried12 Nov1780. RK1781 p103 widow Carin.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/kuolleet_1756-1786_mko2-3/29.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_CARIN_KOTAMAA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola RK1788–94 MKO15–24 pp521–522 scan263, widow Carin Carlsdr, last communion entries1788 and marked Död by end of book; burial series missing1787–1807.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1781-1794_mko15-24/263.htm"
       ]
     },
     {
@@ -268771,6 +269589,16 @@
       ]
     },
     {
+      "id": "S_LAA_B252_PEHR1732",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Liminka communion register 1732–37, Arfwola p50 MKO1–6 pp229–230 scan117, elder Pehr, son Pehr, son Påhl, daughters Margeta and Anna.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/liminka/rippikirja_1725-1737_mko1-6/117.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B251_PEHKONEN_SONS",
       "kind": "SOUR",
       "before": null,
@@ -268798,6 +269626,16 @@
       "add": [
         "1 TITL Original Paavola MKO1–2 p51 scan28, 7 Jun1743 birth, 12 Jun baptism Pål, father Pär Pärsson Pehkola, mother Elin Henricsdotter.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1733-1755_mko1-2/28.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_ANTONINA_1929",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kurjer Poznański 17 Jun1929 p12 obituary: Antonina Namysłowska née Pietryga died15 Jun1929 at9, in 70th year, requiem together with Szymon18 Jun Swarzędz parish; precise death place not stated; age approximate differs from stated birth in original marriage.",
+        "1 WWW https://www.wbc.poznan.pl/Content/50545/33328.pdf#page=12"
       ]
     },
     {
@@ -268878,6 +269716,256 @@
       "add": [
         "1 TITL BaSIA5295444 Żerków civil marriage1919 773/2/204 scan15 Stanislaus Namysłowski and Magdalena Szyba age33, parents Simon and Sophia Kubiak.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450313#scan15"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PEHR1732_TR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing transcription Liminka RK1732 p50; twins Påhl and Margeta 17May1714 Ristijärvi, Anna 1May1719 Ristijärvi; maternity not proved.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=liminka_rk1732"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PAHL_TOLONEN_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO1 p133 scan3 right page, Pål Tolonen died9 Jan1739 buried14 Jan1739.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/kuolleet_1733-1755_mko1/3.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_KROLAK_JOHANN_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA4532971 Żerków civil birth1902 773/1/89 scan82: Johann Królak, parents Jan Królak and Marianna Namysłowska.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962497#scan82"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_KROLAK_JOHANN_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA4878008 Żerków civil death1903 age1 773/3/94 scan63; exact parent pair.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962603#scan63"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_TOROPAINEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Veli Pekka Toropainen, Päättäväiset porvarskat, Appendix1 p301 court-record-based study: Elin’s father merchant/mayor Petter Plagman elder, mother N.N. (unknown); burial12 May1667, husband Johan Såger elder buried27 Mar1632.",
+        "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_NETWORK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen, Turun porvariston keskinäiset verkostot sosiaalisen kontrollin välineenä vuosina1549–1660, cites Carpelan1890 pp57–61: Elin and Barbara sisters, father Petter elder; brother Hans’s son Petter younger.",
+        "1 WWW https://www.academia.edu/11863930/TURUN_PORVARISTON_KESKIN%C3%84ISET_VERKOSTOT_SOSIAALISEN_KONTROLLIN_V%C3%84LINEEN%C3%84_VUOSINA_1549_1660"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_REIHER_ELGEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VI p229 Reiher tab1, male Helsinki burgomaster Casper Reiher, death1620 and burial17 Dec1621 Reval St Nicholas, actual spouse Märta Larsdotter burial17 Dec1651.",
+        "1 WWW https://runeberg.org/elgenst/6/0245.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_REIHER_HELSINKI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki historian Piritta Puranen identifies male Helsinki burgomaster Casper Caspersson Reiher, wife Märta Larsdotter, death1619–21 and burial17 Dec1621.",
+        "1 WWW https://blogs.helsinki.fi/historia/tag/casper-caspersson-reiher/"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_SAGER_TOROPAINEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen 2016 pp255–256 fn729 cites KA261 Turku Cathedral accounts p25 for first wife burial25 Feb1610. Elin Plagman subsequent wife; court/business record activity1632–1667. No verified exact marriage day.",
+        "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_MINOR_SON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen p202 cites TKA TRO BIa17 17 Feb1645 p136: Elin Plagman petitioned court to appoint guardian for her minor son Johan overseas, Gottfrid Rosskamp appointed. Appendix pp301–302 confirms F1252 marriage12 Nov1648 to Sofia Rancken; daughter Elin first child born1614 (p255).",
+        "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_MERCHANT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen 2016 pp255–256 and court TKA TRO BIa5 pp60–61v, 1633 estate distribution shop assets approximately8500 copper dalers; widow Elin remained active in court and merchant business 1632–1667; proceedings in German and Swedish.",
+        "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_ANNA_PEHR_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola marriage register MKO1 p121 scan3 first entry, Anna Pehrsdotter and Johan Johansson Paackola 20 Feb1745.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vihityt_1734-1755_mko1/3.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PAHL_PEHR_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Siikajoki marriage register IK50 scan63, 29 Feb1736, bondesonen ifrån Limingo Pål Persson Arvola and Brita Isaksdotter Pietola.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/siikajoki/syntyneet-vihityt-kuolleet_1722-1743_ik50/63.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_BARBARA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VIII p220 names Barbara Plagman, died1671, first husband Henrik Jönsson (distinct from Careel) died Apr1628 Viborg; married Christian Simonsson Tallberg 1634.",
+        "1 WWW https://runeberg.org/elgenst/8/0236.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PLAGMAN_TALLBERG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VIII p127 Christian Simonsson Tallberg, living1642, died before1649; married Barbara Plagman.",
+        "1 WWW https://runeberg.org/elgenst/8/0143.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_BARBARA_SIGRID",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VI p620 Sigrid Henriksdotter buried23 Aug1674 Turku, wife of Hans Ruuth then Johan Wassenius/Lagermarck Aug1667.",
+        "1 WWW https://runeberg.org/elgenst/6/0636.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_RIBBING_ULFSPARRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna VIII p532: Marina Nilsdotter Ribbing married Göran Eriksson Ulfsparre in 1570s; their son Erik born1577 Öjared, eight children; distinct Swedish union during Audotja’s approximate birth era.",
+        "1 WWW https://runeberg.org/elgenst/8/0548.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_RIBBING_WIDOW",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Historical Finnish fief register index p273 records Maria Nilsdotter Ribbing as widow of Jöran in1612 Västergötland.",
+        "1 WWW https://www.doria.fi/bitstream/handle/10024/184593/9_Fj%C3%A4rde%20delen_aukeama.pdf?sequence=9#page=140"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_SAGER_DAUGHTERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen 2016 Appendix1 pp301–302 and p255, court-account evidence: Anna Såger d1657 married Gottfried Rosskamp d1659; Brita alive1633–1661 d before1674 married Kristoffer Franck b1612 d1684; firstborn Elin b30Jun1614 d11Aug1669 married Petter Thorwöste9Dec1631 d1659.",
+        "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_LUDWIK_LUDWIG_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil birth 1906 Żerków scan92 exact parents Ludwik Namysłowski and Marianna Szyba.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962439#scan92"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_LUDWIK_LUDWIG_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil death 1906 Żerków scan60 exact parent pair; age 3 weeks.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962552#scan60"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_LUDWIK_EDMUND_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil birth 1914 Żerków scan131 exact parents Ludwik Namysłowski and Marianna Szyba.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962472#scan131"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_LUDWIK_EDMUND_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil death 1915 Żerków scan35 exact parent pair; age 6 months.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450315#scan35"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PEHR_BRITA_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1758 p31 and population1755–62 p29 source-citing transcription identify elder Pehr’s daughter Brita born1729 Liminka.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1755-1762"
+      ]
+    },
+    {
+      "id": "S_LAA_B252_PEHR_BRITA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola MKO1 p124 scan4 bottom right: 14 Apr1751 Thomas Jöransson Kocko and Brita Pehrsdr Pehkola.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vihityt_1734-1755_mko1/4.htm"
       ]
     },
     {
@@ -273348,6 +274436,30 @@
       "retire": true
     },
     {
+      "id": "I352459910129",
+      "kind": "INDI",
+      "before": "63dfce72d0512e580326f131e6e095344c28fabc30b15bc04d5bc09ce9fd8bea",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I352048613733",
+      "kind": "INDI",
+      "before": "03b161b386e69ae8cb74984b9d8f102588234a5effbcdca74c7fa9711e866bc1",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F3014",
+      "kind": "FAM",
+      "before": "74632ea64e4796cc6a148f9e4789efbca9ca9651648f7f3da34f69d614a94b62",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -274035,6 +275147,10 @@
     [
       "I352459910195",
       "I352048616179"
+    ],
+    [
+      "I352048613733",
+      "I350037377260"
     ]
   ],
   "aliasHistoricalYears": [

@@ -129824,6 +129824,361 @@
       ]
     },
     {
+      "id": "I350147383103",
+      "kind": "INDI",
+      "before": "f600b3746cdb1af9a966557fc69b75707fd249c91076d9d5cad2c7ca9ae94fb5",
+      "drop": [
+        "1 NAME Richard  /de Bretagne/ II, of Brittany \"The Good\"",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Richard II the Good /de Normandie/",
+        "1 DEAT\n2 DATE 23 AUG 1026\n2 PLAC Fécamp, Normandy, France",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard I /de Normandie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 960",
+        "1 DEAT\n2 DATE 21 NOV 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_I@",
+        "1 FAMS @F_LAA_B188_RICHARD_GUNNOR@",
+        "1 FAMC @F_LAA_B188_WILLIAM_SPROTA@",
+        "1 SOUR @S_LAA_B188_FLODOARD405@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_GUNNOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gunnor //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMS @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_WILLIAM_LONGSWORD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William Longsword /de Normandie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 960",
+        "1 SOUR @S_LAA_B188_FLODOARD405@",
+        "1 FAMS @F_LAA_B188_WILLIAM_SPROTA@",
+        "1 FAMC @F_LAA_B188_ROLLO_POPPA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_SPROTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sprota //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 960",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_I@",
+        "1 FAMS @F_LAA_B188_WILLIAM_SPROTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_ROLLO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rollo /de Normandie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 928",
+        "1 SOUR @S_LAA_B188_ROLLO@",
+        "1 FAMS @F_LAA_B188_ROLLO_POPPA@",
+        "1 FAMS @F_LAA_B188_ROLLO_GERLOC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_POPPA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Poppa //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 933",
+        "1 SOUR @S_LAA_B188_ROLLO@",
+        "1 FAMS @F_LAA_B188_ROLLO_POPPA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_GERLOC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerloc (Adela) /de Normandie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 963",
+        "1 SOUR @S_LAA_B188_ROLLO@",
+        "1 FAMC @F_LAA_B188_ROLLO_GERLOC@",
+        "1 FAMS @F_LAA_B188_WILLIAM_GERLOC@",
+        "1 SOUR @S_LAA_B188_AQUITAINE_WILLIAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_WILLIAM_III_AQUITAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume III Tête d’Étoupe /d’Aquitaine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 963",
+        "1 SOUR @S_LAA_B188_AQUITAINE_WILLIAM@",
+        "1 FAMS @F_LAA_B188_WILLIAM_GERLOC@"
+      ]
+    },
+    {
+      "id": "I352548096070",
+      "kind": "INDI",
+      "before": "90259ef8cb693d9b0024890fd0aa596a141a68d44504bc271ab990ab185e2cc1",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B188_WILLIAM_GERLOC@",
+        "1 SOUR @S_LAA_B188_AQUITAINE_WILLIAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_ROBERT_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert Archbishop of Rouen /de Normandie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_MAUGER_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mauger Count of Corbeil /de Normandie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_EMMA_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emma /de Normandie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HAWISE_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hawise /de Normandie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_MATHILDE_RICHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /de Normandie/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 996",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+      ]
+    },
+    {
+      "id": "I352459908119",
+      "kind": "INDI",
+      "before": "3cf0405213b2a72e1f2edb6a2c3bbd8dd4d4ad9f13627d6a55c1596ce8d0acb2",
+      "drop": [
+        "1 NAME Joran (Jacob) Jaakonpoika /Ylisenoja I. Jaakola/"
+      ],
+      "add": [
+        "1 NAME Jacob Jacobsson /Ylisenoja Jaakola/",
+        "1 SOUR @S_LAA_B188_PYHAJOKI_MARR1713@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1727_JAAKOLA@",
+        "1 FAMS @F_LAA_B188_JACOB_JULIANA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI_BRITA_DEATH1724@"
+      ]
+    },
+    {
+      "id": "I352459908163",
+      "kind": "INDI",
+      "before": "48773112ac75eaaa37bbb6c993b0941022efdd02eda9be3af0a064fbe4192e9b",
+      "drop": [
+        "1 NAME Brita Juliana Simontytar /Kittila/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Brita Simonsdotter /Kittilä/",
+        "1 BIRT\n2 DATE ABT 1682",
+        "1 SOUR @S_LAA_B188_PYHAJOKI_MARR1713@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1727_JAAKOLA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI_BRITA_DEATH1724@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_JULIANA_SARPOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juliana Eriksdotter /Sarpola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1685",
+        "1 DEAT\n2 DATE 19 MAR 1753\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1727_JAAKOLA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1736_JAAKOLA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMS @F_LAA_B188_JACOB_JULIANA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_JAAKOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Jacobsson /Jaakola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1724\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1736_JAAKOLA@",
+        "1 FAMC @F1853@",
+        "1 FAMS @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_MARGETA_ANTTILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Jacobsdotter /Anttila Helakoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 FEB 1726\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMS @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Henriksson /Jaakola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 OCT 1747\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Henriksdotter /Jaakola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 AUG 1749\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Henriksson /Jaakola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAY 1753\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Henriksdotter /Jaakola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 OCT 1754\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Henriksson /Jaakola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 JAN 1756\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 20 JAN 1756\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B188_HENRIK_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon Henriksson /Jaakola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 APR 1757\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -177778,6 +178133,113 @@
         "1 HUSB @I_LAA_B187_NILS_HAKKINEN@",
         "1 WIFE @I_LAA_B187_MARGARETA_NILS@",
         "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_RICHARD_GUNNOR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_RICHARD_I@",
+        "1 WIFE @I_LAA_B188_GUNNOR@",
+        "1 CHIL @I350147383103@",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
+        "1 CHIL @I_LAA_B188_ROBERT_RICHARD_I@",
+        "1 CHIL @I_LAA_B188_MAUGER_RICHARD_I@",
+        "1 CHIL @I_LAA_B188_EMMA_RICHARD_I@",
+        "1 CHIL @I_LAA_B188_HAWISE_RICHARD_I@",
+        "1 CHIL @I_LAA_B188_MATHILDE_RICHARD_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_WILLIAM_SPROTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_WILLIAM_LONGSWORD@",
+        "1 WIFE @I_LAA_B188_SPROTA@",
+        "1 CHIL @I_LAA_B188_RICHARD_I@",
+        "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_ROLLO_POPPA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_ROLLO@",
+        "1 WIFE @I_LAA_B188_POPPA@",
+        "1 CHIL @I_LAA_B188_WILLIAM_LONGSWORD@",
+        "1 SOUR @S_LAA_B188_ROLLO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_ROLLO_GERLOC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_ROLLO@",
+        "1 CHIL @I_LAA_B188_GERLOC@",
+        "1 SOUR @S_LAA_B188_ROLLO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_WILLIAM_GERLOC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_WILLIAM_III_AQUITAINE@",
+        "1 WIFE @I_LAA_B188_GERLOC@",
+        "1 CHIL @I352548096070@",
+        "1 SOUR @S_LAA_B188_AQUITAINE_WILLIAM@"
+      ]
+    },
+    {
+      "id": "F1853",
+      "kind": "FAM",
+      "before": "5b1afd2020b1dff69cbd6a6aba2c031150c75aec2e4fbbecdef2132d8dfbf192",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 23 FEB 1713\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI_MARR1713@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1727_JAAKOLA@",
+        "1 CHIL @I_LAA_B188_HENRIK_JAAKOLA@",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_JACOB_JULIANA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352459908119@",
+        "1 WIFE @I_LAA_B188_JULIANA_SARPOLA@",
+        "1 MARR\n2 DATE 22 NOV 1724\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1727_JAAKOLA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B188_HENRIK_MARGETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_HENRIK_JAAKOLA@",
+        "1 WIFE @I_LAA_B188_MARGETA_ANTTILA@",
+        "1 MARR\n2 DATE 7 DEC 1746\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
+        "1 CHIL @I_LAA_B188_HENRIK_JACOB@",
+        "1 CHIL @I_LAA_B188_HENRIK_BRITA@",
+        "1 CHIL @I_LAA_B188_HENRIK_ERIK@",
+        "1 CHIL @I_LAA_B188_HENRIK_MARIA@",
+        "1 CHIL @I_LAA_B188_HENRIK_HENRIK@",
+        "1 CHIL @I_LAA_B188_HENRIK_SIMON@"
       ]
     },
     {
@@ -230381,6 +230843,106 @@
       "add": [
         "1 TITL BaSIA 410248 Kretków 1857 Stephanus Szóstak, parents Adalbertus Szóstak and Anna Waś (variant of Woś), AP Poznań 3360/-/12 scan24; scan not inspected",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479746#scan24"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_NORMANDY_RICHARD_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Richard II, citing Guillaume de Jumièges GND IV.18 (van Houts 1992 I pp128–131) names Richard II, son of Richard I and Gunnor, siblings; death 23 Aug1026 supported GND V.17 and RHF23 pp421,579",
+        "1 WWW https://fasg.org/projects/henryproject/data/richa001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_NORMANDY_RICHARD_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Richard I, citing Flodoard Annales 960 MGH SS3 p405 and GND III.2 father William Longsword and mother Sprota; death 21 Nov996 RHF23 pp422,570",
+        "1 WWW https://fasg.org/projects/henryproject/data/richa000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_FLODOARD405",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales 960 MGH SS3 p405 names Richard son of William Longsword",
+        "1 WWW https://www.dmgh.de/mgh_ss_3/index.htm#page/405/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_ROLLO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Rollo, citing Guillaume de Jumièges GND II.6 van Houts I pp64–65 identifies William Longsword and Gerloc as Rollo’s children; Dudo II.16 p39 William’s mother Poppa, Gerloc maternity less secure; Flodoard 928 and 933 historically attests Rollo and William",
+        "1 WWW https://fasg.org/projects/henryproject/data/rollo000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_AQUITAINE_WILLIAM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands AQUITAINE refs365–375, Adémar de Chabannes III.30 p150 names Guillaume IV son of Guillaume III; ca971 Saint-Jean d’Angély charter CXCII p231 names mother Addela and wife Emma; GND III.3 and Cluny II 963 no1164 identify Gerloc/Adela wife of Guillaume",
+        "1 WWW https://fmg.ac/Projects/MedLands/AQUITAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_PYHAJOKI_MARR1713",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriages 1691–1733 MKO1 scan10 p310: Jacob Jacobsson Ylisenoja and Brita Simonsdotter married 23 Feb1713",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/10.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_PYHAJOKI1727_JAAKOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1727 p017-A, cited transcription establishes Jacob Jacobsson b1680, first wife Brita Simonsdotter b1682 d6 Jan1724 and second wife Juliana Eriksdotter Sarpola b1685 m22 Nov1724",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1727"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_PYHAJOKI_BRITA_DEATH1724",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths 1691–1733 MKO1 scan39 p241: 6 Jan1724 Jacob Ylisenoja’s wife Brita died aged42, supports birth ca1682, not 1697",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1691-1733_mko1/39.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_PYHAJOKI1736_JAAKOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1736–41 MKO4–8 scan84 p83: Jacob Jacobsson Ylisenoja, wife Juliana Eriksdotter, daughter Brita and son Henrik",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/84.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B188_PYHAJOKI1756_JAAKOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p085, source-cited transcription: first-wife son Henrik b4 Jan1724, wife Margeta Jacobsdotter Anttila/Helakoski and their six children; Juliana death 19 Mar1753",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
       ]
     },
     {

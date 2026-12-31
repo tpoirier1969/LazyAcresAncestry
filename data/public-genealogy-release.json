@@ -98296,7 +98296,8 @@
       "add": [
         "1 SOUR @S_LAA_DEEP_LOUIS_PIUS@",
         "1 FAMS @F_LAA_B159_LOUIS_JUDITH@",
-        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+        "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "1 FAMS @F_LAA_B197_LOUIS_ERMENGARDE@"
       ]
     },
     {
@@ -132933,7 +132934,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 859",
         "1 SOUR @S_LAA_B196_HUBERT_BOSO@",
-        "1 FAMC @F_LAA_B196_BOSO_HUBERT@"
+        "1 FAMC @F_LAA_B196_BOSO_HUBERT@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_THEUTBERGE@"
       ]
     },
     {
@@ -133062,9 +133064,13 @@
         "1 NAME Lothair II /of Lotharingia/",
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 869",
-        "1 DEAT\n2 DATE 869",
         "1 SOUR @S_LAA_B196_BERTHA_TUSCANY@",
-        "1 FAMS @F_LAA_B196_LOTHAIR_BERTHA@"
+        "1 FAMS @F_LAA_B196_LOTHAIR_BERTHA@",
+        "1 DEAT\n2 DATE 8 AUG 869\n2 PLAC Piacenza, Italy",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_THEUTBERGE@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_WALDRADE@"
       ]
     },
     {
@@ -133092,6 +133098,535 @@
         "1 BIRT\n2 DATE BEF 925",
         "1 SOUR @S_LAA_B196_BERTHA_TUSCANY@",
         "1 FAMC @F1731@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_LOTHAIR_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lothair I /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 795",
+        "1 DEAT\n2 DATE BET 28 SEP 855 AND 29 SEP 855\n2 PLAC Prüm",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "1 FAMC @F_LAA_B197_LOUIS_ERMENGARDE@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_ERMENGARDE_TOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde /of Tours/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 821",
+        "1 DEAT\n2 DATE 20 MAR 851",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_TOURS@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "1 FAMC @F_LAA_B197_HUGH_EVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_LOUIS_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis II /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 851",
+        "1 DEAT\n2 DATE 12 AUG 875",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_CHARLES_PROVENCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Carolingian/ of Provence",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 851",
+        "1 DEAT\n2 DATE 24 JAN 863",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_ERMENGARDE_HESBAYE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 795",
+        "1 DEAT\n2 DATE 3 OCT 818",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 FAMS @F_LAA_B197_LOUIS_ERMENGARDE@",
+        "1 FAMC @F_LAA_B197_INGRAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_PIPPIN_AQUITAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pippin /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 818",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 FAMC @F_LAA_B197_LOUIS_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_LUDWIG_GERMAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis (Ludwig) the German /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 818",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 FAMC @F_LAA_B197_LOUIS_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_INGRAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ingram //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 818",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 FAMS @F_LAA_B197_INGRAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_WALDRADE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Waldrade //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 863",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMS @F_LAA_B197_LOTHAIR_WALDRADE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_HUGUES_LOTHAIR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 18 MAY 863",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_WALDRADE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_GISELA_LOTHAIR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 FAMC @F_LAA_B196_LOTHAIR_BERTHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_HUGH_TOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /of Tours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 821",
+        "1 DEAT\n2 DATE 837",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@",
+        "1 FAMS @F_LAA_B197_HUGH_EVE@",
+        "1 FAMS @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_EVE_TOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ève (Ava) //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 821",
+        "1 DEAT\n2 DATE BET 4 SEP 839 AND 5 SEP 839",
+        "1 SOUR @S_LAA_B197_EVE_TOURS@",
+        "1 FAMS @F_LAA_B197_HUGH_EVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_LIUTFRID_TOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liutfrid /of Tours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 865",
+        "1 DEAT\n2 DATE BEF 19 MAR 866",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@",
+        "1 FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_HUGH_TOURS_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /of Tours/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 835",
+        "1 DEAT\n2 DATE BEF 24 JAN 835",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@",
+        "1 FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_ADELAIDE_TOURS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélaïde /of Tours/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 864",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@",
+        "1 FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BERTHA_ABBESS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertha /Carolingian/ Abbess",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 851",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_GISELA_LOTHAIR_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 848",
+        "1 DEAT\n2 DATE BEF 861",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_ROTRUDE_LOTHAIR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rotrude /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BET 835 AND 840",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_HELLETRUDE_LOTHAIR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helletrude /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 855",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 FAMC @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_1762454",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignatz /Krawczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1883\n2 PLAC Kórnik, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 1883",
+        "1 SOUR @S_LAA_B197_BASIA_1762454@",
+        "1 FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_413519",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Krawczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1891\n2 PLAC Kórnik, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 30 SEP 1958",
+        "1 SOUR @S_LAA_B197_BASIA_413519@",
+        "1 FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_94194",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszka /Krawczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1902\n2 PLAC Kórnik, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 21 AUG 1957",
+        "1 SOUR @S_LAA_B197_BASIA_94194@",
+        "1 FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_ANTONINA_KRAWCZYK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonina /Krawczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1881\n2 PLAC Kórnik, Wielkopolskie, Poland",
+        "1 SOUR @S_LAA_B197_ANTONINA_KRAWCZYK@",
+        "1 FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@",
+        "1 SOUR @S_LAA_B197_MROZINSKI_MARR_1906@",
+        "1 FAMS @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_WLADYSLAW_MROZINSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Władysław /Mroziński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1882",
+        "1 SOUR @S_LAA_B197_MROZINSKI_MARR_1906@",
+        "1 FAMS @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_4257099",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Mroziński/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1908\n2 PLAC Swarzędz, Poland",
+        "1 DEAT\n2 DATE 14 FEB 1983",
+        "1 SOUR @S_LAA_B197_BASIA_4257099@",
+        "1 FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_3250738",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Czesław /Mroziński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1909\n2 PLAC Babin, Poland",
+        "1 DEAT\n2 DATE 11 NOV 1983",
+        "1 SOUR @S_LAA_B197_BASIA_3250738@",
+        "1 FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_BASIA_7770772",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wiktor /Mroziński/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1912",
+        "1 DEAT\n2 DATE 1934",
+        "1 SOUR @S_LAA_B197_BASIA_7770772@",
+        "1 FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ]
+    },
+    {
+      "id": "I352053173360",
+      "kind": "INDI",
+      "before": "0f5503c331f6516e4905b070d852e1a0232736846d992bd97b05d8ef015d7e2d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B197_PIETILA_MARR@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@"
+      ]
+    },
+    {
+      "id": "I352053173373",
+      "kind": "INDI",
+      "before": "f648bca1c5c8f4b6cb4d085fdf2fad4be1128c01c58485d836225141c47edaae",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B197_PIETILA_MARR@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Pietilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 DEC 1703\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMC @F771@",
+        "1 FAMS @F_LAA_B197_ANNA_ANTTILA@",
+        "1 FAMS @F_LAA_B197_ANNA_MANNISTO@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Johansdotter /Pietilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 NOV 1706\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMC @F771@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Johansdotter /Pietilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 NOV 1721\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMC @F771@",
+        "1 FAMS @F_LAA_B197_MARGETA_WAIHOJA@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Johansson /Pietilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 OCT 1725\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMC @F771@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_JOHAN_ANTTILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Jöransson /Anttila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE JUL 1701\n2 PLAC Oulainen, Finland",
+        "1 DEAT\n2 DATE 13 JAN 1736",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 FAMS @F_LAA_B197_ANNA_ANTTILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_MATTS_ANTTILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Johansson /Anttila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 FEB 1729",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 FAMC @F_LAA_B197_ANNA_ANTTILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_MATTS_MANNISTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Olofsson /Männistö/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMS @F_LAA_B197_ANNA_MANNISTO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B197_HENRIK_WAIHOJA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Påhlsson /Waihoja/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 JAN 1723",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 FAMS @F_LAA_B197_MARGETA_WAIHOJA@",
+        "1 NAME Henrik Påhlsson /Oravaisjärvi/"
       ]
     },
     {
@@ -134868,7 +135403,15 @@
         "1 HUSB @I_LAA_VALENTIN_KRAWCZYK_1858@",
         "1 WIFE @I_LAA_CATHARINA_OWCZARZAK_1859@",
         "1 MARR\n2 DATE 1880\n2 PLAC Środa Wielkopolska, Poland\n2 SOUR @S_LAA_BASIA_1677385@",
-        "1 SOUR @S_LAA_BASIA_1677385@"
+        "1 SOUR @S_LAA_BASIA_1677385@",
+        "1 CHIL @I_LAA_B197_BASIA_1762454@",
+        "1 SOUR @S_LAA_B197_BASIA_1762454@",
+        "1 CHIL @I_LAA_B197_BASIA_413519@",
+        "1 SOUR @S_LAA_B197_BASIA_413519@",
+        "1 CHIL @I_LAA_B197_BASIA_94194@",
+        "1 SOUR @S_LAA_B197_BASIA_94194@",
+        "1 CHIL @I_LAA_B197_ANTONINA_KRAWCZYK@",
+        "1 SOUR @S_LAA_B197_ANTONINA_KRAWCZYK@"
       ]
     },
     {
@@ -182147,7 +182690,9 @@
       "add": [
         "1 HUSB @I_LAA_B196_LOTHAIR_II@",
         "1 CHIL @I350147384443@",
-        "1 SOUR @S_LAA_B196_BERTHA_TUSCANY@"
+        "1 SOUR @S_LAA_B196_BERTHA_TUSCANY@",
+        "1 CHIL @I_LAA_B197_GISELA_LOTHAIR@",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@"
       ]
     },
     {
@@ -182159,6 +182704,187 @@
         "1 CHIL @I_LAA_B196_GUIDO_TUSCANY@",
         "1 SOUR @S_LAA_B196_BERTHA_TUSCANY@",
         "1 CHIL @I_LAA_B196_LAMBERT_TUSCANY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_LOTHAIR_I@",
+        "1 WIFE @I_LAA_B197_ERMENGARDE_TOURS@",
+        "1 CHIL @I_LAA_B196_LOTHAIR_II@",
+        "1 CHIL @I_LAA_B197_LOUIS_II@",
+        "1 CHIL @I_LAA_B197_CHARLES_PROVENCE@",
+        "1 MARR\n2 DATE OCT 821",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_TOURS@",
+        "1 CHIL @I_LAA_B197_BERTHA_ABBESS@",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@",
+        "1 CHIL @I_LAA_B197_GISELA_LOTHAIR_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_LOUIS_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331805@",
+        "1 WIFE @I_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 CHIL @I_LAA_B197_LOTHAIR_I@",
+        "1 CHIL @I_LAA_B197_PIPPIN_AQUITAINE@",
+        "1 CHIL @I_LAA_B197_LUDWIG_GERMAN@",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_INGRAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_INGRAM@",
+        "1 CHIL @I_LAA_B197_ERMENGARDE_HESBAYE@",
+        "1 SOUR @S_LAA_B197_ERMENGARDE_HESBAYE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_THEUTBERGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B196_LOTHAIR_II@",
+        "1 WIFE @I_LAA_B196_THEUTBERGE@",
+        "1 MARR\n2 DATE 855",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_WALDRADE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B196_LOTHAIR_II@",
+        "1 WIFE @I_LAA_B197_WALDRADE@",
+        "1 CHIL @I_LAA_B197_HUGUES_LOTHAIR@",
+        "1 SOUR @S_LAA_B197_LOTHAIR_II@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_HUGH_EVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_HUGH_TOURS@",
+        "1 WIFE @I_LAA_B197_EVE_TOURS@",
+        "1 CHIL @I_LAA_B197_ERMENGARDE_TOURS@",
+        "1 SOUR @S_LAA_B197_EVE_TOURS@",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_HUGH_TOURS_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_HUGH_TOURS@",
+        "1 CHIL @I_LAA_B197_LIUTFRID_TOURS@",
+        "1 CHIL @I_LAA_B197_HUGH_TOURS_JR@",
+        "1 CHIL @I_LAA_B197_ADELAIDE_TOURS@",
+        "1 SOUR @S_LAA_B197_HUGH_TOURS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_I_DAUGHTERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_LOTHAIR_I@",
+        "1 CHIL @I_LAA_B197_ROTRUDE_LOTHAIR@",
+        "1 CHIL @I_LAA_B197_HELLETRUDE_LOTHAIR@",
+        "1 SOUR @S_LAA_B197_LOTHAIR_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_MROZINSKI_ANTONINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_WLADYSLAW_MROZINSKI@",
+        "1 WIFE @I_LAA_B197_ANTONINA_KRAWCZYK@",
+        "1 MARR\n2 DATE 1906\n2 PLAC Krerowo, Poland",
+        "1 SOUR @S_LAA_B197_MROZINSKI_MARR_1906@",
+        "1 CHIL @I_LAA_B197_BASIA_4257099@",
+        "1 SOUR @S_LAA_B197_BASIA_4257099@",
+        "1 CHIL @I_LAA_B197_BASIA_3250738@",
+        "1 SOUR @S_LAA_B197_BASIA_3250738@",
+        "1 CHIL @I_LAA_B197_BASIA_7770772@",
+        "1 SOUR @S_LAA_B197_BASIA_7770772@"
+      ]
+    },
+    {
+      "id": "F771",
+      "kind": "FAM",
+      "before": "82ac724e89b572a2515935f26b2f98deb4c643d0fb7062bfde3274b25cf0a943",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B197_PIETILA_MARR@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 CHIL @I_LAA_B197_PIETILA_ANNA@",
+        "1 CHIL @I_LAA_B197_PIETILA_BRITA@",
+        "1 CHIL @I_LAA_B197_PIETILA_MARGETA@",
+        "1 CHIL @I_LAA_B197_PIETILA_JOHAN@",
+        "1 MARR\n2 DATE 16 NOV 1702\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_ANNA_ANTTILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_JOHAN_ANTTILA@",
+        "1 WIFE @I_LAA_B197_PIETILA_ANNA@",
+        "1 CHIL @I_LAA_B197_MATTS_ANTTILA@",
+        "1 MARR\n2 DATE 22 NOV 1725\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_ANNA_MANNISTO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_MATTS_MANNISTO@",
+        "1 WIFE @I_LAA_B197_PIETILA_ANNA@",
+        "1 MARR\n2 DATE 3 NOV 1743\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 SOUR @S_LAA_B197_PIETILA_MARR_1741_1743@"
+      ]
+    },
+    {
+      "id": "F_LAA_B197_MARGETA_WAIHOJA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B197_HENRIK_WAIHOJA@",
+        "1 WIFE @I_LAA_B197_PIETILA_MARGETA@",
+        "1 MARR\n2 DATE 22 NOV 1741\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "1 SOUR @S_LAA_B197_PIETILA_MARR_1741_1743@"
       ]
     },
     {
@@ -235905,6 +236631,196 @@
       ]
     },
     {
+      "id": "S_LAA_B197_LOTHAIR_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annales Bertiniani 869 p101 and Regino Chronicon851 p75, Lothair II and siblings, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/lotha001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_LOTHAIR_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thegan Vita Hludowici c4 MGH SS2 p591; Regino and Annales Bertiniani, Lothair I and parents, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/lotha000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_ERMENGARDE_TOURS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ARF821 p156 and 836 Lothair charter Frisi II p7 no4, Monza necrology, Ermengarde Tours and parents",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen005.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_ERMENGARDE_HESBAYE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thegan Vita Hludowici c4 MGH SS2 p591 names Louis wife Ermengarde and father Ingram, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen006.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_HUGH_TOURS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ARF811/821, 10Aug836 Lothair charter and 835 original grants identify Hugh count Tours and children; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/hugh0005.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_EVE_TOURS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Lothair I 10Aug836 charter Frisi II p7 no4, Monza necrology III p131 and Wandelbert, wife Eve mother-in-law, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/eve00000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_1762454",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact archive index 1762454, Kórnik death age6mo, AP Poznan1876/4/33 scan137; birth duplicate issue held; parents Walenty Krawczyk/Catharina Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3Nl80XzMzXzEzN18xX19fMTg4M181MDM3MjFlNzVmYmNjYzFjZDBiODRkZTAwNmIwMTBjMl91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_413519",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact archive index 413519, Dachowa Kórnik birth; Oborniki70/1958 marginal death AP Poznan1876/1/55 scan104; parents Walenty Krawczyk/Catharina Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3Nl8xXzU1XzEwNF8xX19fMTg5MV9mYjVlZWVjZjE1M2E2ZmZkN2VhYWM3MjYzOWEzMjllYV91c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_94194",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact archive index 94194, Dachowa Kórnik birth; Poznań3220/57 marginal death AP Poznan1876/1/175 scan40; parents Walenty Krawczyk/Catharina Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3Nl8xXzE3NV80MF8xX19fMTkwMl9hNzI3MDA3ZWFkNTg4ZTYxMGY1Y2I0YTI5NWEzYzY1Nl91c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_ANTONINA_KRAWCZYK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA birth1881 index1882834 Kórnik, exact parents, original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3Nl8xXzI1XzI4MF8xX19fMTg4MV81MTg0YTU3NDRjNGM2NWZiYjA5NWM3ZDU0Y2Y4MGIxN191c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_MROZINSKI_MARR_1906",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA Krerowo 1906 marriage400877, AP Poznań1877/3/190 scan26 names same bride parents and groom aged24, original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzE5MF8yNl8xMl9fXzE5MDZfYWQxZDk4NjU2MWNhMTg5MWQ3MmY5YzI3YmIwYjlkZDhfdXNjX2I"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_4257099",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact civil index 4257099, AP Poznań1955/1/192 scan178; Władysław Mroziński and Antonina Krawczyk parents; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk1NV8xXzE5Ml8xNzlfMV9fXzE5MDhfMThjM2VjN2Y3MTc1NjhlZGZmY2VkMmI1NjBiODFlYzVfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_3250738",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact civil index 3250738, AP Poznań1965/1/112 scan350; death act5937/83; Władysław Mroziński and Antonina Krawczyk parents; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzExMl8zNTBfMV9fXzE5MDlfODg3ZDM2MTk1ZjQwMzJkZDgyYWIwNTJjNDdiZTYzYzZfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_BASIA_7770772",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA exact civil index 7770772, AP Poznań1926/3/1662 scan224 age22; Władysław Mroziński and Antonina Krawczyk parents; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkyNl8zXzE2NjJfMjI0XzFfX18xOTM0XzA5NjU1ODIyODNmMTk0YjU5NWMxNTYzMTg1ZTIxYTQzX3VzY19j"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriages MKO1 scan6 p303, 16 Nov1702 Johan Thomasson Pietilä and Margeta Johansdotter Silvola, both Parhalahti",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/6.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_RK1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1736 p056 and RK1727 p012-B, source-citing transcription, Pietilä family",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1736"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_RK1742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1742 p066 and RK1756 p056 source-citing transcriptions",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_RK1736_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1736–41 MKO4–8 scan55 p54 Johan Thomasson and wife Margeta, son-in-law Johan Jöransson and wife Anna, Thomas, Margeta and Johan/Matts",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/55.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_RK1727_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1727–31 scan12 p12, daughter Brita; Carin entry relationship ambiguous, not attached",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1727-1731_mko2/12.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -236272,6 +237188,16 @@
       "add": [
         "1 TITL Original Raahe marriage 30 Oct1730 IK57 scan24 entry6 confirms groom Henrik Henriksson Hannuksela from Salo and bride Gertrud",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/raahe/syntyneet-vihityt-kuolleet_1690-1734_ik57/24.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B197_PIETILA_MARR_1741_1743",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki MKO2 scan4 p387/388 confirms 22 Nov1741 Henrik Påhlsson Oravaisjärvi and Margeta Johansdotter Silvola, 3 Nov1743 Anna widow of Johan Jöransson and Matts Olofsson Männistö",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/4.htm"
       ]
     },
     {

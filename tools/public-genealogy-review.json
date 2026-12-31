@@ -34679,7 +34679,8 @@
       "take": [
         "SOUR @S_LAA_DEEP_LOUIS_PIUS@",
         "FAMS @F_LAA_B159_LOUIS_JUDITH@",
-        "SOUR @S_LAA_B159_GISELA_CAROLINGIAN@"
+        "SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
+        "FAMS @F_LAA_B197_LOUIS_ERMENGARDE@"
       ],
       "drop": []
     },
@@ -55367,7 +55368,8 @@
     {
       "id": "I_LAA_B196_THEUTBERGE",
       "take": [
-        "FAMC @F_LAA_B196_BOSO_HUBERT@"
+        "FAMC @F_LAA_B196_BOSO_HUBERT@",
+        "FAMS @F_LAA_B197_LOTHAIR_THEUTBERGE@"
       ],
       "drop": []
     },
@@ -55443,9 +55445,16 @@
     {
       "id": "I_LAA_B196_LOTHAIR_II",
       "take": [
-        "FAMS @F_LAA_B196_LOTHAIR_BERTHA@"
+        "FAMS @F_LAA_B196_LOTHAIR_BERTHA@",
+        "DEAT",
+        "SOUR @S_LAA_B197_LOTHAIR_II@",
+        "FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "FAMS @F_LAA_B197_LOTHAIR_THEUTBERGE@",
+        "FAMS @F_LAA_B197_LOTHAIR_WALDRADE@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B196_GUIDO_TUSCANY",
@@ -55458,6 +55467,300 @@
       "id": "I_LAA_B196_LAMBERT_TUSCANY",
       "take": [
         "FAMC @F1731@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_LOTHAIR_I",
+      "take": [
+        "FAMS @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "FAMC @F_LAA_B197_LOUIS_ERMENGARDE@",
+        "FAMS @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_ERMENGARDE_TOURS",
+      "take": [
+        "FAMS @F_LAA_B197_LOTHAIR_ERMENGARDE@",
+        "FAMC @F_LAA_B197_HUGH_EVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_LOUIS_II",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_CHARLES_PROVENCE",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_ERMENGARDE_HESBAYE",
+      "take": [
+        "FAMS @F_LAA_B197_LOUIS_ERMENGARDE@",
+        "FAMC @F_LAA_B197_INGRAM@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_PIPPIN_AQUITAINE",
+      "take": [
+        "FAMC @F_LAA_B197_LOUIS_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_LUDWIG_GERMAN",
+      "take": [
+        "FAMC @F_LAA_B197_LOUIS_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_INGRAM",
+      "take": [
+        "FAMS @F_LAA_B197_INGRAM@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_WALDRADE",
+      "take": [
+        "FAMS @F_LAA_B197_LOTHAIR_WALDRADE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_HUGUES_LOTHAIR",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_WALDRADE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_GISELA_LOTHAIR",
+      "take": [
+        "FAMC @F_LAA_B196_LOTHAIR_BERTHA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_HUGH_TOURS",
+      "take": [
+        "FAMS @F_LAA_B197_HUGH_EVE@",
+        "FAMS @F_LAA_B197_HUGH_TOURS_CHILDREN@",
+        "NOTE Thegan 821 names descent from Duke Etih/Adalric; intermediate generations unknown, no direct parent asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_EVE_TOURS",
+      "take": [
+        "FAMS @F_LAA_B197_HUGH_EVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_LIUTFRID_TOURS",
+      "take": [
+        "FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_HUGH_TOURS_JR",
+      "take": [
+        "FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_ADELAIDE_TOURS",
+      "take": [
+        "FAMC @F_LAA_B197_HUGH_TOURS_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BERTHA_ABBESS",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_GISELA_LOTHAIR_I",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_ROTRUDE_LOTHAIR",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_HELLETRUDE_LOTHAIR",
+      "take": [
+        "FAMC @F_LAA_B197_LOTHAIR_I_DAUGHTERS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_1762454",
+      "take": [
+        "FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_413519",
+      "take": [
+        "FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_94194",
+      "take": [
+        "FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_ANTONINA_KRAWCZYK",
+      "take": [
+        "FAMC @F_LAA_KRAWCZYK_CATHARINA_1880@",
+        "SOUR @S_LAA_B197_MROZINSKI_MARR_1906@",
+        "FAMS @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_WLADYSLAW_MROZINSKI",
+      "take": [
+        "FAMS @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_4257099",
+      "take": [
+        "FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_3250738",
+      "take": [
+        "FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_BASIA_7770772",
+      "take": [
+        "FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352053173360",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_MARR@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "SOUR @S_LAA_B197_PIETILA_RK1742@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352053173373",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_MARR@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "SOUR @S_LAA_B197_PIETILA_RK1742@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_ANNA",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "FAMC @F771@",
+        "FAMS @F_LAA_B197_ANNA_ANTTILA@",
+        "FAMS @F_LAA_B197_ANNA_MANNISTO@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_BRITA",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "FAMC @F771@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_MARGETA",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "FAMC @F771@",
+        "FAMS @F_LAA_B197_MARGETA_WAIHOJA@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_PIETILA_JOHAN",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "FAMC @F771@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_JOHAN_ANTTILA",
+      "take": [
+        "FAMS @F_LAA_B197_ANNA_ANTTILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_MATTS_ANTTILA",
+      "take": [
+        "FAMC @F_LAA_B197_ANNA_ANTTILA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_MATTS_MANNISTO",
+      "take": [
+        "FAMS @F_LAA_B197_ANNA_MANNISTO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B197_HENRIK_WAIHOJA",
+      "take": [
+        "FAMS @F_LAA_B197_MARGETA_WAIHOJA@",
+        "NAME Henrik Påhlsson /Oravaisjärvi/"
       ],
       "drop": []
     }
@@ -56542,7 +56845,15 @@
         "HUSB @I_LAA_VALENTIN_KRAWCZYK_1858@",
         "WIFE @I_LAA_CATHARINA_OWCZARZAK_1859@",
         "MARR",
-        "SOUR @S_LAA_BASIA_1677385@"
+        "SOUR @S_LAA_BASIA_1677385@",
+        "CHIL @I_LAA_B197_BASIA_1762454@",
+        "SOUR @S_LAA_B197_BASIA_1762454@",
+        "CHIL @I_LAA_B197_BASIA_413519@",
+        "SOUR @S_LAA_B197_BASIA_413519@",
+        "CHIL @I_LAA_B197_BASIA_94194@",
+        "SOUR @S_LAA_B197_BASIA_94194@",
+        "CHIL @I_LAA_B197_ANTONINA_KRAWCZYK@",
+        "SOUR @S_LAA_B197_ANTONINA_KRAWCZYK@"
       ]
     },
     {
@@ -74450,7 +74761,10 @@
     },
     {
       "id": "F_LAA_B196_LOTHAIR_BERTHA",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B197_GISELA_LOTHAIR@",
+        "SOUR @S_LAA_B197_LOTHAIR_II@"
+      ],
       "drop": []
     },
     {
@@ -74459,6 +74773,102 @@
         "CHIL @I_LAA_B196_GUIDO_TUSCANY@",
         "SOUR @S_LAA_B196_BERTHA_TUSCANY@",
         "CHIL @I_LAA_B196_LAMBERT_TUSCANY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_ERMENGARDE",
+      "take": [
+        "SOUR @S_LAA_B197_ERMENGARDE_TOURS@",
+        "CHIL @I_LAA_B197_BERTHA_ABBESS@",
+        "SOUR @S_LAA_B197_LOTHAIR_I@",
+        "CHIL @I_LAA_B197_GISELA_LOTHAIR_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_LOUIS_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_INGRAM",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_THEUTBERGE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_WALDRADE",
+      "take": [
+        "NOTE Partnership not recognized as valid marriage; son’s maternity explicit in 18 May863 charter."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_HUGH_EVE",
+      "take": [
+        "SOUR @S_LAA_B197_HUGH_TOURS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_HUGH_TOURS_CHILDREN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_LOTHAIR_I_DAUGHTERS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_MROZINSKI_ANTONINA",
+      "take": [
+        "CHIL @I_LAA_B197_BASIA_4257099@",
+        "SOUR @S_LAA_B197_BASIA_4257099@",
+        "CHIL @I_LAA_B197_BASIA_3250738@",
+        "SOUR @S_LAA_B197_BASIA_3250738@",
+        "CHIL @I_LAA_B197_BASIA_7770772@",
+        "SOUR @S_LAA_B197_BASIA_7770772@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F771",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_MARR@",
+        "SOUR @S_LAA_B197_PIETILA_RK1736@",
+        "SOUR @S_LAA_B197_PIETILA_RK1742@",
+        "CHIL @I_LAA_B197_PIETILA_ANNA@",
+        "CHIL @I_LAA_B197_PIETILA_BRITA@",
+        "CHIL @I_LAA_B197_PIETILA_MARGETA@",
+        "CHIL @I_LAA_B197_PIETILA_JOHAN@",
+        "MARR",
+        "SOUR @S_LAA_B197_PIETILA_RK1736_ORIG@",
+        "SOUR @S_LAA_B197_PIETILA_RK1727_ORIG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_ANNA_ANTTILA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_ANNA_MANNISTO",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_MARR_1741_1743@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B197_MARGETA_WAIHOJA",
+      "take": [
+        "SOUR @S_LAA_B197_PIETILA_MARR_1741_1743@"
       ],
       "drop": []
     }

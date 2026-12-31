@@ -76128,7 +76128,8 @@
         "1 SEX F",
         "1 DEAT\n2 DATE 21 MAR 1992\n2 PLAC Rozdrażew, Wielkopolskie, Poland",
         "1 FAMS @F_LAA_H0945D_JAN_MUS@",
-        "1 SOUR @S_LAA_H0945D_BASIA_6541605@"
+        "1 SOUR @S_LAA_H0945D_BASIA_6541605@",
+        "1 FAMS @F_LAA_B195_MARIAN_PELAGIA@"
       ]
     },
     {
@@ -98262,7 +98263,8 @@
       ],
       "add": [
         "1 DEAT\n2 DATE 15 JUN 923\n2 PLAC Soissons, Aisne, France",
-        "1 SOUR @S_LAA_DEEP_ROBERT_I@"
+        "1 SOUR @S_LAA_DEEP_ROBERT_I@",
+        "1 FAMS @F_LAA_B195_ROBERT_DAUGHTER@"
       ]
     },
     {
@@ -130517,7 +130519,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 974",
         "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@",
-        "1 FAMS @F_LAA_B190_GEOFFROY_ADELE@"
+        "1 FAMS @F_LAA_B190_GEOFFROY_ADELE@",
+        "1 FAMC @F_LAA_B195_ROBERT_WERRA@",
+        "1 SOUR @S_LAA_B195_ADELE_TROYES@"
       ]
     },
     {
@@ -132274,6 +132278,500 @@
         "1 DEAT\n2 DATE SEP 1962\n2 PLAC Detroit, Wayne, Michigan, USA",
         "1 SOUR @S_LAA_B194_DYSARZ_BERNARD_CARD@",
         "1 SOUR @S_LAA_B194_DYSARZ_SSDI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ROBERT_DAUGHTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /of Robert I/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 931",
+        "1 SOUR @S_LAA_B195_ROBERT_DAUGHTER@",
+        "1 FAMC @F_LAA_B195_ROBERT_DAUGHTER@",
+        "1 FAMS @F_LAA_B194_HERBERT_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_EUDES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes /de Vermandois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_HERBERT_VETULUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herbert the Elder /de Vermandois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 DEAT\n2 DATE BET 980 AND 984",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ROBERT_TROYES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert of Troyes /de Vermandois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@",
+        "1 FAMS @F_LAA_B195_ROBERT_WERRA@",
+        "1 SOUR @S_LAA_B195_ROBERT_TROYES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ALBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Albert (Adalbert) /de Vermandois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 DEAT\n2 DATE AFT 8 SEP 987",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_HUGUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues, Archbishop /de Vermandois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 DEAT\n2 DATE ABT 962",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ADELAIDE_WERRA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélaïde Werra //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 959",
+        "1 SOUR @S_LAA_B195_ADELE_TROYES@",
+        "1 FAMS @F_LAA_B195_ROBERT_WERRA@",
+        "1 FAMC @F_LAA_B195_GISELBERT_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_HERBERT_JUVENUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herbert the Younger /de Troyes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 959",
+        "1 DEAT\n2 DATE BET 28 JAN 995 AND 28 JAN 996",
+        "1 SOUR @S_LAA_B195_ROBERT_TROYES@",
+        "1 FAMC @F_LAA_B195_ROBERT_WERRA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_GISELBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Giselbert /of Burgundy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 931",
+        "1 DEAT\n2 DATE 8 APR 956\n2 PLAC Paris, France",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMS @F_LAA_B195_GISELBERT_ERMENGARDE@",
+        "1 FAMS @F_LAA_B195_GISELBERT_LIEGARDE@",
+        "1 FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ERMENGARDE_WERRA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 942",
+        "1 SOUR @S_LAA_B195_ADELAIDE_WERRA@",
+        "1 FAMS @F_LAA_B195_GISELBERT_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_LIEGARDE_GISELBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liégarde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 956",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMC @F_LAA_B195_GISELBERT_LIEGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MANASSES_ELDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manassès //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 918",
+        "1 DEAT\n2 DATE BET 918 AND 920",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ERMENGARDE_MANASSES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 920",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_WALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walo //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 920",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MANASSES_YOUNGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manassès the Younger //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 920",
+        "1 SOUR @S_LAA_B195_GISELBERT@",
+        "1 FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I350190118262",
+      "kind": "INDI",
+      "before": "12b05e3bd74b609e267c1cd9228c185b3f42870aa26648645e1c4d6871182795",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_HANNUKSELA_RK1738@"
+      ]
+    },
+    {
+      "id": "I40538615411",
+      "kind": "INDI",
+      "before": "0ed85d4549d1d338a36ee5f039bea3acf5bf06ed9dae0a4a62e13013388295fe",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1673",
+        "1 DEAT\n2 DATE 12 JUN 1749\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MARGETA_PYHALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Mattsdotter /Pyhälä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1714",
+        "1 DEAT\n2 DATE 19 AUG 1773",
+        "1 SOUR @S_LAA_B195_ISAK_MARR_1734@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@",
+        "1 FAMS @F_LAA_B195_ISAK_MARGETA@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MATTS_ISAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Isaksson /Eilola I. Härölä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAR 1743\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B195_ISAK_RK1756@",
+        "1 FAMC @F_LAA_B195_ISAK_MARGETA@",
+        "1 FAMS @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_JOHAN_ISAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Isaksson /Sainsalo I. Eilola I. Härö/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 AUG 1754\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B195_ISAK_RK1756@",
+        "1 FAMC @F_LAA_B195_ISAK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I40538616651",
+      "kind": "INDI",
+      "before": "cc7f949fb44bb7eb3d49a751a7f86e7ae390332c3d7a552640738f8ce00714d4",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B195_ISAK_MARGETA@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_ANNA_ASPSTROM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Påhlsdotter /Aspström/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 DEC 1739\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 FAMS @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_ISAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Mattsson /Eilola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 SEP 1763",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@",
+        "1 FAMC @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Mattsdotter /Eilola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 DEC 1764",
+        "1 DEAT\n2 DATE 28 MAY 1769",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@",
+        "1 FAMC @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Eilola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 APR 1767",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@",
+        "1 FAMC @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Mattsson /Eilola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 SEP 1768",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@",
+        "1 FAMC @F_LAA_B195_MATTS_ANNA@"
+      ]
+    },
+    {
+      "id": "I40538616641",
+      "kind": "INDI",
+      "before": "cf248186c7c632f5fc323c7989482cd4e5a6e1f47f6799be9b0eec9c2fb9fa84",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_OLOF_BEATA_MARR@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "I40538616247",
+      "kind": "INDI",
+      "before": "76cb136fb424f8ecea62b6be8c3953cc9ef49534069d28959c17db59dc2924ee",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_OLOF_BEATA_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3272407",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed stillborn child /Frąckowiak/",
+        "1 SEX U",
+        "1 BIRT\n2 DATE 1890\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 1890",
+        "1 SOUR @S_LAA_B195_BASIA_3272407@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3202297",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisława /Frąckowiak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1894\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 20 JAN 1970",
+        "1 SOUR @S_LAA_B195_BASIA_3202297@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3261512",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Frąckowiak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1897\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 1897",
+        "1 SOUR @S_LAA_B195_BASIA_3261512@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3213808",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoni /Frąckowiak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1898\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 23 JAN 1984",
+        "1 SOUR @S_LAA_B195_BASIA_3213808@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3217977",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józef /Frąckowiak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1900\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 20 JAN 1969",
+        "1 SOUR @S_LAA_B195_BASIA_3217977@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3328513",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aniela /Frąckowiak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1907\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 23 MAY 1979",
+        "1 SOUR @S_LAA_B195_BASIA_3328513@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3333646",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed stillborn child /Frąckowiak/",
+        "1 SEX U",
+        "1 BIRT\n2 DATE 1908\n2 PLAC Środa, Wielkopolskie, Poland",
+        "1 DEAT\n2 DATE 1908",
+        "1 SOUR @S_LAA_B195_BASIA_3333646@",
+        "1 FAMC @F1348@"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MARIAN_ZENON_SZOSTAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marian Zenon /Szóstak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1928",
+        "1 DEAT\n2 DATE 1928\n2 PLAC Rozdrażew, Poland",
+        "1 SOUR @S_LAA_B195_BASIA_7189205@",
+        "1 FAMC @F_LAA_B195_MARIAN_PELAGIA@"
+      ]
+    },
+    {
+      "id": "I40538615362",
+      "kind": "INDI",
+      "before": "f872b9ac06d8dd63dedfe043c1afd21613d458c5af6c241196bcb46e574e54b7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@",
+        "1 SOUR @S_LAA_B195_SAMUEL_EILOLA_DEATH@"
       ]
     },
     {
@@ -134073,7 +134571,21 @@
       "drop": [],
       "add": [
         "1 MARR\n2 DATE 1888\n2 PLAC Środa Wielkopolska, Poland\n2 SOUR @S_LAA_BASIA_3361617@",
-        "1 SOUR @S_LAA_BASIA_3361617@"
+        "1 SOUR @S_LAA_BASIA_3361617@",
+        "1 CHIL @I_LAA_B195_BASIA_3272407@",
+        "1 SOUR @S_LAA_B195_BASIA_3272407@",
+        "1 CHIL @I_LAA_B195_BASIA_3202297@",
+        "1 SOUR @S_LAA_B195_BASIA_3202297@",
+        "1 CHIL @I_LAA_B195_BASIA_3261512@",
+        "1 SOUR @S_LAA_B195_BASIA_3261512@",
+        "1 CHIL @I_LAA_B195_BASIA_3213808@",
+        "1 SOUR @S_LAA_B195_BASIA_3213808@",
+        "1 CHIL @I_LAA_B195_BASIA_3217977@",
+        "1 SOUR @S_LAA_B195_BASIA_3217977@",
+        "1 CHIL @I_LAA_B195_BASIA_3328513@",
+        "1 SOUR @S_LAA_B195_BASIA_3328513@",
+        "1 CHIL @I_LAA_B195_BASIA_3333646@",
+        "1 SOUR @S_LAA_B195_BASIA_3333646@"
       ]
     },
     {
@@ -181012,7 +181524,15 @@
       "add": [
         "1 HUSB @I_LAA_B189_HERBERT_TROYES@",
         "1 CHIL @I_LAA_B194_ADELE_VERMANDOIS@",
-        "1 SOUR @S_LAA_B194_BALDWIN_III@"
+        "1 SOUR @S_LAA_B194_BALDWIN_III@",
+        "1 WIFE @I_LAA_B195_ROBERT_DAUGHTER@",
+        "1 CHIL @I_LAA_B195_EUDES@",
+        "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "1 CHIL @I_LAA_B195_HERBERT_VETULUS@",
+        "1 CHIL @I_LAA_B195_ROBERT_TROYES@",
+        "1 CHIL @I_LAA_B195_ALBERT@",
+        "1 CHIL @I_LAA_B195_HUGUES@",
+        "1 SOUR @S_LAA_B195_ROBERT_DAUGHTER@"
       ]
     },
     {
@@ -181066,6 +181586,143 @@
         "1 HUSB @I_LAA_B194_VALENTIN_ASZYK@",
         "1 CHIL @I_LAA_FRANCISCA_ASZYK_WYSIN@",
         "1 SOUR @S_LAA_B194_FRANCES_DEATH_IMAGE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_ROBERT_DAUGHTER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350133288624@",
+        "1 CHIL @I_LAA_B195_ROBERT_DAUGHTER@",
+        "1 SOUR @S_LAA_B195_ROBERT_DAUGHTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_ROBERT_WERRA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_ROBERT_TROYES@",
+        "1 WIFE @I_LAA_B195_ADELAIDE_WERRA@",
+        "1 CHIL @I_LAA_B190_ADELE_TROYES@",
+        "1 CHIL @I_LAA_B195_HERBERT_JUVENUS@",
+        "1 SOUR @S_LAA_B195_ADELE_TROYES@",
+        "1 SOUR @S_LAA_B195_ROBERT_TROYES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_GISELBERT_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_GISELBERT@",
+        "1 WIFE @I_LAA_B195_ERMENGARDE_WERRA@",
+        "1 CHIL @I_LAA_B195_ADELAIDE_WERRA@",
+        "1 SOUR @S_LAA_B195_ADELAIDE_WERRA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_GISELBERT_LIEGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_GISELBERT@",
+        "1 CHIL @I_LAA_B195_LIEGARDE_GISELBERT@",
+        "1 SOUR @S_LAA_B195_GISELBERT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_MANASSES_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_MANASSES_ELDER@",
+        "1 WIFE @I_LAA_B195_ERMENGARDE_MANASSES@",
+        "1 CHIL @I_LAA_B195_GISELBERT@",
+        "1 CHIL @I_LAA_B195_WALO@",
+        "1 CHIL @I_LAA_B195_MANASSES_YOUNGER@",
+        "1 SOUR @S_LAA_B195_GISELBERT@"
+      ]
+    },
+    {
+      "id": "F1877",
+      "kind": "FAM",
+      "before": "5cad208834e58eed80f3722526a91c18e1ab03e4eb824c41a14d7c076b798d1f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_HANNUKSELA_RK1738@",
+        "1 SOUR @S_LAA_B195_HANNUKSELA_MARR@"
+      ]
+    },
+    {
+      "id": "F2442",
+      "kind": "FAM",
+      "before": "6b1affcb1cd323cfbcaeb595f1e6eadfd837b05fe11fc340de57946099d5d2ba",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_ISAK_MARGETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I40538616651@",
+        "1 WIFE @I_LAA_B195_MARGETA_PYHALA@",
+        "1 CHIL @I_LAA_B195_MATTS_ISAK@",
+        "1 CHIL @I_LAA_B195_JOHAN_ISAK@",
+        "1 MARR\n2 DATE 7 APR 1734\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B195_ISAK_MARR_1734@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1756@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_MATTS_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_MATTS_ISAK@",
+        "1 WIFE @I_LAA_B195_ANNA_ASPSTROM@",
+        "1 CHIL @I_LAA_B195_MATTS_CHILD_ISAK@",
+        "1 CHIL @I_LAA_B195_MATTS_CHILD_MARGETA@",
+        "1 CHIL @I_LAA_B195_MATTS_CHILD_MATTS@",
+        "1 CHIL @I_LAA_B195_MATTS_CHILD_ANDERS@",
+        "1 MARR\n2 DATE 16 DEC 1762\n2 PLAC Alavieska, Finland",
+        "1 SOUR @S_LAA_B195_ISAK_RK1763@",
+        "1 SOUR @S_LAA_B195_ISAK_RK1769@"
+      ]
+    },
+    {
+      "id": "F442",
+      "kind": "FAM",
+      "before": "5dc6f097bc440e3aac8294aab0282734b5a9aec8fef552468e623567276dd615",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 13 DEC 1730\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B195_OLOF_BEATA_MARR@",
+        "1 SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B195_MARIAN_PELAGIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_H0945D_PELAGIA_MUS@",
+        "1 CHIL @I_LAA_B195_MARIAN_ZENON_SZOSTAK@",
+        "1 SOUR @S_LAA_B195_BASIA_7189205@"
       ]
     },
     {
@@ -233972,6 +234629,16 @@
       ]
     },
     {
+      "id": "S_LAA_B195_ADELE_TROYES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Aubin Angevin genealogy (Poupardin1900 p207), 6Mar974 charter Cart.S-Aubin pp7–10, Adèle of Troyes daughter Robert and Adélaïde Werra",
+        "1 WWW https://fasg.org/projects/henryproject/data/adele001.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B190_SAINT_AUBIN_966",
       "kind": "SOUR",
       "before": null,
@@ -234502,6 +235169,226 @@
       ]
     },
     {
+      "id": "S_LAA_B195_ROBERT_DAUGHTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Unnamed daughter Robert I, wife of Herbert II, alive 931; Flodoard and Folcwine, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/nn000002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_HERBERT_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales 943 p88, 946 p100, 952 p134 names nephews of Hugues, Folcwine c101 MGH SS13 p625 son-in-law of Robert I; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/herib002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ROBERT_TROYES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 940 Cluny charter I p496 n1 names son Robert; 6Aug959 Montiéramey no14 names Robert, wife Adelaide and son Herbert; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober005.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_GISELBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales931 p48 names Giselbert father Manassès; 31Oct920 Autun pp42–44 no26 and June924 Saint-Marcel pp28–29 no27 names mother and sons",
+        "1 WWW https://fasg.org/projects/henryproject/data/gisel103.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ADELAIDE_WERRA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 11Dec942 charter Werner1960 p112 n95, names Giselbert and Ermengarde parents; Odorannus RHF8 p237 identifies Robert spouse of Werra",
+        "1 WWW https://fasg.org/projects/henryproject/data/adela001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_HANNUKSELA_RK1738",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saloinen RK1738–51 VA1–2 scan9 p9; household lists Henrik Hannuxela, wife Gertrud, mother Margetha, son Matts, Hans, daughters Carin and Anna; reference of son ambiguous",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saloinen/rippikirja_1738-1751_va1-2/9.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_MARGETA_OLOFSDR_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths MKO2–3 scan14 p286, 12 Jun1749 Samuel Andersson Ranta Eilola wife Margeta Olofsdotter age76",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/14.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ISAK_MARR_1734",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage 7 Apr1734 MKO2 scan1 p382, Isaac Samuelsson Eilola from Merijärvi and Margeta Mattsdotter Pyhälä",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/1.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ISAK_RK1769",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1769 p133 source-citing transcription, Margeta death and Matts children",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1769"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_RANTA_EILOLA_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1756–63 MKO14–19 scan108 p108 Samuel, sons Olof/Isak, wives Beata/Margeta and their children",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/108.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ISAK_RK1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p107 source-citing transcription, Isak/Margeta sons Matts and Johan",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_ISAK_RK1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1763 p123 source-citing transcription, Isak household and Matts marriage/children",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_OLOF_BEATA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage 13 Dec1730 MKO1 scan13 p316 Olof Samuelsson Eilola and Beata Eriksdotter Annala",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/13.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3272407",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3272407, AP Poznań 1965/4/51 scan103, stillborn 1890; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzUxXzEwM18xX19fMTg5MF9kMmRkNmViMzQ1ZjFiZWI5OWEyZDM3ZTNiZGFhOGVkNl91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3202297",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3202297, AP Poznań 1965/1/61 scan119, marginal death Środa USC12/1970; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzYxXzExOV8xX19fMTg5NF81MDVmMGY1ZWViZTYwOTFjOGM5ZTBlZjJmZGEwZTY1ZF91c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3261512",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3261512, AP Poznań 1965/4/72 scan281, age 19 hours; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzcyXzI4MV8xX19fMTg5N183Y2Q2MjJjM2NmYjVjM2UyZGMwZGUwZjAzZmIyYjdlY191c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3213808",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3213808, AP Poznań 1965/1/73 scan453, marginal death Śnieciska USC Zaniemyśl5/84; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzczXzQ1M18xX19fMTg5OF85ZGNmNzkzZjA3YjAwMWUyMWZmZjJiMDM0NjVmY2RkNV91c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3217977",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3217977, AP Poznań 1965/1/79 scan116, marginal death Środa USC11/1969; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzc5XzExNl8xX19fMTkwMF9lZjA4MGU2MmU1ZGViZWU1ZDAyODEwYjc4MzMxNTc5ZV91c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3328513",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3328513, AP Poznań 1965/1/100 scan256, marginal death Janowo USC Środa145/1979; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzEwMF8yNTZfMV9fXzE5MDdfZDUzYzVlMjkwZjU3ZWM3YjZkMjA1ZjA3NDhlOWEyNzRfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_3333646",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA indexed civil record 3333646, AP Poznań 1965/4/107 scan51, stillborn 1908; exact parents Stanisław Frąckowiak and Agnieszka Owczarzak; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzEwN181MV8xX19fMTkwOF9kMmUxMDkyOGM1YzU3N2U5ZWYzZDgwZGVhNDM4ZTc3MF91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_BASIA_7189205",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA Rozdrażew death1928 Marian Zenon Szóstak age12 weeks, mother Pelagia Szóstak née Musielińska; AP Kalisz 686/3/160 scan30, original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/MTFfNjg2XzNfMTYwXzMwXzFfX18xOTI4X2JlYjI2Y2Q3MmZiMjk4YmMzM2UzNjMxNmI0ZmE3MDI1X3VzY19j"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_SAMUEL_EILOLA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki death MKO4–6 scan14 p482, 16 Jun1766 Samuel Andersson Ranta Eilola age88",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1763-1793_mko4-6/14.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -234859,6 +235746,16 @@
       "add": [
         "1 TITL Pyhäjoki marriages 1691–1733 MKO1 scan9 p309, 1711 entry for Anders Lucas Pollus; bride patronymic appears Thomasdotter, not Mårtensdotter; reading and linkage unresolved",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/9.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B195_HANNUKSELA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Raahe marriage 30 Oct1730 IK57 scan24 entry6 confirms groom Henrik Henriksson Hannuksela from Salo and bride Gertrud",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/raahe/syntyneet-vihityt-kuolleet_1690-1734_ik57/24.htm"
       ]
     },
     {

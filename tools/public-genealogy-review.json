@@ -28173,7 +28173,11 @@
       "id": "I_LAA_H0945D_MICHAL_SZ"
     },
     {
-      "id": "I_LAA_H0945D_PELAGIA_MUS"
+      "id": "I_LAA_H0945D_PELAGIA_MUS",
+      "take": [
+        "FAMS @F_LAA_B195_MARIAN_PELAGIA@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_H0945D_WOJCIECH_BOR"
@@ -34645,7 +34649,8 @@
       "id": "I350133288624",
       "take": [
         "SOUR @S_LAA_DEEP_ROBERT_I@",
-        "DEAT"
+        "DEAT",
+        "FAMS @F_LAA_B195_ROBERT_DAUGHTER@"
       ],
       "drop": [
         "DEAT"
@@ -53929,7 +53934,9 @@
     {
       "id": "I_LAA_B190_ADELE_TROYES",
       "take": [
-        "FAMS @F_LAA_B190_GEOFFROY_ADELE@"
+        "FAMS @F_LAA_B190_GEOFFROY_ADELE@",
+        "FAMC @F_LAA_B195_ROBERT_WERRA@",
+        "SOUR @S_LAA_B195_ADELE_TROYES@"
       ],
       "drop": []
     },
@@ -54984,6 +54991,288 @@
         "DEAT",
         "SOUR @S_LAA_B194_DYSARZ_BERNARD_CARD@",
         "SOUR @S_LAA_B194_DYSARZ_SSDI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ROBERT_DAUGHTER",
+      "take": [
+        "FAMC @F_LAA_B195_ROBERT_DAUGHTER@",
+        "FAMS @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_EUDES",
+      "take": [
+        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_HERBERT_VETULUS",
+      "take": [
+        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ROBERT_TROYES",
+      "take": [
+        "FAMC @F_LAA_B194_HERBERT_ADELE@",
+        "FAMS @F_LAA_B195_ROBERT_WERRA@",
+        "SOUR @S_LAA_B195_ROBERT_TROYES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ALBERT",
+      "take": [
+        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_HUGUES",
+      "take": [
+        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ADELAIDE_WERRA",
+      "take": [
+        "FAMS @F_LAA_B195_ROBERT_WERRA@",
+        "FAMC @F_LAA_B195_GISELBERT_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_HERBERT_JUVENUS",
+      "take": [
+        "FAMC @F_LAA_B195_ROBERT_WERRA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_GISELBERT",
+      "take": [
+        "FAMS @F_LAA_B195_GISELBERT_ERMENGARDE@",
+        "FAMS @F_LAA_B195_GISELBERT_LIEGARDE@",
+        "FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ERMENGARDE_WERRA",
+      "take": [
+        "FAMS @F_LAA_B195_GISELBERT_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_LIEGARDE_GISELBERT",
+      "take": [
+        "FAMC @F_LAA_B195_GISELBERT_LIEGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MANASSES_ELDER",
+      "take": [
+        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ERMENGARDE_MANASSES",
+      "take": [
+        "FAMS @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_WALO",
+      "take": [
+        "FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MANASSES_YOUNGER",
+      "take": [
+        "FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350190118262",
+      "take": [
+        "SOUR @S_LAA_B195_HANNUKSELA_RK1738@",
+        "NOTE Saloinen 1738 household roles are ambiguous: Matts may be son of listed mother Margetha rather than of head Henrik. Birth year varies 1711/1720 in communion transcriptions. Parentage remains under review."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615411",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@",
+        "NOTE Age 76 in original death register suggests about 1673; communion register 1736 p100 and 1742 p117 gives 1678. Baptism not established."
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B195_MARGETA_PYHALA",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@",
+        "FAMS @F_LAA_B195_ISAK_MARGETA@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MATTS_ISAK",
+      "take": [
+        "FAMC @F_LAA_B195_ISAK_MARGETA@",
+        "FAMS @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_JOHAN_ISAK",
+      "take": [
+        "FAMC @F_LAA_B195_ISAK_MARGETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538616651",
+      "take": [
+        "FAMS @F_LAA_B195_ISAK_MARGETA@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_ANNA_ASPSTROM",
+      "take": [
+        "FAMS @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_ISAK",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@",
+        "FAMC @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_MARGETA",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@",
+        "FAMC @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_MATTS",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@",
+        "FAMC @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MATTS_CHILD_ANDERS",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@",
+        "FAMC @F_LAA_B195_MATTS_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538616641",
+      "take": [
+        "SOUR @S_LAA_B195_OLOF_BEATA_MARR@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538616247",
+      "take": [
+        "SOUR @S_LAA_B195_OLOF_BEATA_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3272407",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3202297",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3261512",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3213808",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3217977",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3328513",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_BASIA_3333646",
+      "take": [
+        "FAMC @F1348@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B195_MARIAN_ZENON_SZOSTAK",
+      "take": [
+        "FAMC @F_LAA_B195_MARIAN_PELAGIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615362",
+      "take": [
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@",
+        "SOUR @S_LAA_B195_SAMUEL_EILOLA_DEATH@"
       ],
       "drop": []
     }
@@ -56087,7 +56376,21 @@
       "drop": [],
       "take": [
         "MARR",
-        "SOUR @S_LAA_BASIA_3361617@"
+        "SOUR @S_LAA_BASIA_3361617@",
+        "CHIL @I_LAA_B195_BASIA_3272407@",
+        "SOUR @S_LAA_B195_BASIA_3272407@",
+        "CHIL @I_LAA_B195_BASIA_3202297@",
+        "SOUR @S_LAA_B195_BASIA_3202297@",
+        "CHIL @I_LAA_B195_BASIA_3261512@",
+        "SOUR @S_LAA_B195_BASIA_3261512@",
+        "CHIL @I_LAA_B195_BASIA_3213808@",
+        "SOUR @S_LAA_B195_BASIA_3213808@",
+        "CHIL @I_LAA_B195_BASIA_3217977@",
+        "SOUR @S_LAA_B195_BASIA_3217977@",
+        "CHIL @I_LAA_B195_BASIA_3328513@",
+        "SOUR @S_LAA_B195_BASIA_3328513@",
+        "CHIL @I_LAA_B195_BASIA_3333646@",
+        "SOUR @S_LAA_B195_BASIA_3333646@"
       ]
     },
     {
@@ -73799,7 +74102,17 @@
     },
     {
       "id": "F_LAA_B194_HERBERT_ADELE",
-      "take": [],
+      "take": [
+        "WIFE @I_LAA_B195_ROBERT_DAUGHTER@",
+        "CHIL @I_LAA_B195_EUDES@",
+        "SOUR @S_LAA_B195_HERBERT_CHILDREN@",
+        "CHIL @I_LAA_B195_HERBERT_VETULUS@",
+        "CHIL @I_LAA_B195_ROBERT_TROYES@",
+        "CHIL @I_LAA_B195_ALBERT@",
+        "CHIL @I_LAA_B195_HUGUES@",
+        "SOUR @S_LAA_B195_ROBERT_DAUGHTER@",
+        "NOTE Flodoard calls Hugues maternal uncle to sons; contemporary Witger calls Adèle niece of kings Odo and Robert. Ledgarde remains in father-only family pending explicit separate maternity proof."
+      ],
       "drop": []
     },
     {
@@ -73828,6 +74141,80 @@
     {
       "id": "F_LAA_B194_VALENTIN_ASZYK",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_ROBERT_DAUGHTER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_ROBERT_WERRA",
+      "take": [
+        "SOUR @S_LAA_B195_ROBERT_TROYES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_GISELBERT_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_GISELBERT_LIEGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_MANASSES_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1877",
+      "take": [
+        "SOUR @S_LAA_B195_HANNUKSELA_RK1738@",
+        "SOUR @S_LAA_B195_HANNUKSELA_MARR@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2442",
+      "take": [
+        "SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_ISAK_MARGETA",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1756@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_MATTS_ANNA",
+      "take": [
+        "SOUR @S_LAA_B195_ISAK_RK1769@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F442",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B195_OLOF_BEATA_MARR@",
+        "SOUR @S_LAA_B195_RANTA_EILOLA_ORIGINAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B195_MARIAN_PELAGIA",
+      "take": [
+        "NOTE Death index names mother only. She was married to Jan Szóstek at the time; father not independently established."
+      ],
       "drop": []
     }
   ],

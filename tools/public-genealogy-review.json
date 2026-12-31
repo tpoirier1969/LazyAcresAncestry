@@ -58205,14 +58205,26 @@
       "id": "I_LAA_B213_JOHAN_MATHESIUS",
       "take": [
         "OCCU Pastor of Pyhäjoki",
-        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMC @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "SOUR @S_LAA_B214_LITHOVIUS_NIEMI@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B213_ANNA_LITHOVIUS",
       "take": [
-        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMC @F_LAA_B214_JOSEF_ANNA@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "SOUR @S_LAA_B214_HELLMAN_MATHESIUS@"
       ],
       "drop": []
     },
@@ -58373,7 +58385,9 @@
       "id": "I_LAA_B213_ATENOLF",
       "take": [
         "OCCU Prince of Capua and Benevento",
-        "FAMS @F_LAA_B213_ATENOLF@"
+        "FAMS @F_LAA_B213_ATENOLF@",
+        "FAMC @F_LAA_B214_LANDONOLF@",
+        "SOUR @S_LAA_B214_ERCHEMPERT@"
       ],
       "drop": []
     },
@@ -58429,6 +58443,175 @@
       "take": [
         "OCCU Pastor",
         "FAMC @F_LAA_B212_CAJANUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_JOSEF",
+      "take": [
+        "OCCU Pastor",
+        "FAMS @F_LAA_B214_JOSEF_ANNA@",
+        "FAMS @F_LAA_B214_JOSEF_BRITA@",
+        "FAMC @F_LAA_B214_HENRIK_LAURI@",
+        "SOUR @S_LAA_B214_MAT_375@",
+        "SOUR @S_LAA_B214_KORPIOLA@",
+        "NOTE Sources report death1647/48, alternative1657 uncertain; exact date not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_ANNA_LARS",
+      "take": [
+        "FAMS @F_LAA_B214_JOSEF_ANNA@",
+        "SOUR @S_LAA_B214_MAT_375@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_HENRIK_LAURI",
+      "take": [
+        "FAMS @F_LAA_B214_HENRIK_LAURI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_MATTHIAS_GEORGII",
+      "take": [
+        "OCCU Pastor of Saloinen",
+        "FAMS @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "SOUR @S_LAA_B214_SALOINEN_CLERGY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_MARGARETHA",
+      "take": [
+        "FAMS @F_LAA_B214_MATHESIUS_MARGARETHA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_HENRIK_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_BRITA_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_BRITA@",
+        "FAMS @F_LAA_B214_ANDERS_BRITA@",
+        "NOTE Compilations disagree whether her mother was Anna Larsdotter or second wife Margaretha Hansdotter; paternal placement only."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_ANDERS_MATH",
+      "take": [
+        "FAMC @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "FAMS @F_LAA_B214_ANDERS_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_ISAK_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_KARL_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_SAMUEL_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_LARS_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_KATARINA_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_SARA_LITH",
+      "take": [
+        "FAMC @F_LAA_B214_JOSEF_ANNA@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_ANDERS_SON",
+      "take": [
+        "FAMC @F_LAA_B214_ANDERS_BRITA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_LANDONOLF",
+      "take": [
+        "OCCU Gastald of Teano",
+        "FAMS @F_LAA_B214_LANDONOLF@",
+        "FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_LANDOLF_ELDER",
+      "take": [
+        "OCCU Count of Capua",
+        "FAMS @F_LAA_B214_LANDOLF_ELDER@",
+        "SOUR @S_LAA_B214_LANDOLF_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_LANDO",
+      "take": [
+        "OCCU Count of Capua",
+        "FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_PANDO",
+      "take": [
+        "OCCU Marepahis",
+        "FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B214_LANDOLF_BISHOP",
+      "take": [
+        "OCCU Bishop",
+        "FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352464435263",
+      "take": [
+        "SOUR @S_LAA_NARA_1910_DETROIT_OWCZARZAK@",
+        "NOTE Original 1910 census Detroit Ward9 ED139 sheet2A family18 line12 reads Eliza, daughter, female, age12; identity distinct from Alois not yet established beyond census, no merge.",
+        "SOUR @S_LAA_B214_ELIZA_CENSUS@"
       ],
       "drop": []
     }
@@ -78501,6 +78684,45 @@
     },
     {
       "id": "F_LAA_B213_ROFRIT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_JOSEF_ANNA",
+      "take": [
+        "SOUR @S_LAA_B214_MAT_375@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_JOSEF_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_HENRIK_LAURI",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_MATHESIUS_MARGARETHA",
+      "take": [
+        "SOUR @S_LAA_B214_LITHOVIUS_NIEMI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_ANDERS_BRITA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_LANDONOLF",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B214_LANDOLF_ELDER",
       "take": [],
       "drop": []
     }

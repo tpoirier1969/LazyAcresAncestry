@@ -137532,9 +137532,13 @@
       "add": [
         "1 NAME Johan /Mathesius/",
         "1 SEX M",
-        "1 DEAT\n2 DATE 1663",
         "1 SOUR @S_LAA_B213_MATHESIUS_791@",
-        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMC @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "1 BIRT\n2 DATE 1607\n2 PLAC Saloinen, Finland",
+        "1 DEAT\n2 DATE 9 MAR 1663\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@"
       ]
     },
     {
@@ -137546,7 +137550,12 @@
         "1 NAME Anna Josefsdotter /Lithovius/",
         "1 SEX F",
         "1 SOUR @S_LAA_B213_MATHESIUS_791@",
-        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@",
+        "1 BIRT\n2 DATE ABT 1610\n2 PLAC Liminka, Finland",
+        "1 DEAT\n2 DATE 1685\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@"
       ]
     },
     {
@@ -137814,7 +137823,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE 910",
         "1 SOUR @S_LAA_B213_LANDOLF@",
-        "1 FAMS @F_LAA_B213_ATENOLF@"
+        "1 FAMS @F_LAA_B213_ATENOLF@",
+        "1 FAMC @F_LAA_B214_LANDONOLF@",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@"
       ]
     },
     {
@@ -137903,6 +137914,288 @@
         "1 DEAT\n2 DATE 1723",
         "1 SOUR @S_LAA_B213_MAT_U351@",
         "1 FAMC @F_LAA_B212_CAJANUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_JOSEF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Josef Henrikinpoika /Limingius Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1569",
+        "1 DEAT\n2 DATE ABT 1647",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMS @F_LAA_B214_JOSEF_ANNA@",
+        "1 FAMS @F_LAA_B214_JOSEF_BRITA@",
+        "1 FAMC @F_LAA_B214_HENRIK_LAURI@",
+        "1 SOUR @S_LAA_B214_MAT_375@",
+        "1 SOUR @S_LAA_B214_KORPIOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_ANNA_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Larsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1580",
+        "1 DEAT\n2 DATE 1650\n2 PLAC Liminka, Finland",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMS @F_LAA_B214_JOSEF_ANNA@",
+        "1 SOUR @S_LAA_B214_MAT_375@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_HENRIK_LAURI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Laurinpoika //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B214_KORPIOLA@",
+        "1 FAMS @F_LAA_B214_HENRIK_LAURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_MATTHIAS_GEORGII",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathias Georgii /Mathesius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1622",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "1 FAMS @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "1 SOUR @S_LAA_B214_SALOINEN_CLERGY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_MARGARETHA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margaretha //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "1 FAMS @F_LAA_B214_MATHESIUS_MARGARETHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_HENRIK_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Josefinpoika /Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1621",
+        "1 DEAT\n2 DATE 1677",
+        "1 SOUR @S_LAA_B214_MAT_375@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_BRITA_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Josefsdotter /Lithovius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B214_MAT_839@",
+        "1 FAMC @F_LAA_B214_JOSEF_BRITA@",
+        "1 FAMS @F_LAA_B214_ANDERS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_ANDERS_MATH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Mathesius/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "1 FAMC @F_LAA_B214_MATHESIUS_MARGARETHA@",
+        "1 FAMS @F_LAA_B214_ANDERS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_ISAK_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Josefsson /Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1602",
+        "1 DEAT\n2 DATE 1652",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_KARL_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karl Josefsson /Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1603",
+        "1 DEAT\n2 DATE BEF 1674",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_SAMUEL_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Samuel Josefsson /Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1608",
+        "1 DEAT\n2 DATE 1 MAY 1659",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_LARS_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lars Josefsson /Lithovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1608",
+        "1 DEAT\n2 DATE 1665",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_KATARINA_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katariina Josefsdotter /Lithovius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1609",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_SARA_LITH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sara Josefsdotter /Lithovius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1629",
+        "1 DEAT\n2 DATE BEF 2 JUN 1684",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 FAMC @F_LAA_B214_JOSEF_ANNA@",
+        "1 BURI\n2 DATE 1 JUN 1684"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_ANDERS_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Mathesius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1689",
+        "1 SOUR @S_LAA_B214_MAT_839@",
+        "1 FAMC @F_LAA_B214_ANDERS_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_LANDONOLF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landonolf /of Teano/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 858",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@",
+        "1 FAMS @F_LAA_B214_LANDONOLF@",
+        "1 FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_LANDOLF_ELDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf the Elder /of Capua/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 843",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@",
+        "1 FAMS @F_LAA_B214_LANDOLF_ELDER@",
+        "1 SOUR @S_LAA_B214_LANDOLF_ELDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_LANDO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lando /of Capua/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@",
+        "1 FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_PANDO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pando /of Capua/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@",
+        "1 FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B214_LANDOLF_BISHOP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf /of Capua/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@",
+        "1 FAMC @F_LAA_B214_LANDOLF_ELDER@"
+      ]
+    },
+    {
+      "id": "I352464435263",
+      "kind": "INDI",
+      "before": "588d590a58377b75864bf65b0f03cf169c322879e4b11dba56115134fc31a742",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_NARA_1910_DETROIT_OWCZARZAK@",
+        "1 SOUR @S_LAA_B214_ELIZA_CENSUS@"
       ]
     },
     {
@@ -188782,6 +189075,99 @@
         "1 HUSB @I_LAA_B213_ROFRIT@",
         "1 CHIL @I_LAA_B213_GAITELGRIMA@",
         "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_JOSEF_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_JOSEF@",
+        "1 WIFE @I_LAA_B214_ANNA_LARS@",
+        "1 CHIL @I_LAA_B213_ANNA_LITHOVIUS@",
+        "1 CHIL @I_LAA_B214_HENRIK_LITH@",
+        "1 CHIL @I_LAA_B214_ISAK_LITH@",
+        "1 CHIL @I_LAA_B214_KARL_LITH@",
+        "1 CHIL @I_LAA_B214_SAMUEL_LITH@",
+        "1 CHIL @I_LAA_B214_LARS_LITH@",
+        "1 CHIL @I_LAA_B214_KATARINA_LITH@",
+        "1 CHIL @I_LAA_B214_SARA_LITH@",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@",
+        "1 SOUR @S_LAA_B214_MAT_375@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_JOSEF_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_JOSEF@",
+        "1 CHIL @I_LAA_B214_BRITA_LITH@",
+        "1 SOUR @S_LAA_B214_MAT_839@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_HENRIK_LAURI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_HENRIK_LAURI@",
+        "1 CHIL @I_LAA_B214_JOSEF@",
+        "1 SOUR @S_LAA_B214_KORPIOLA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_MATHESIUS_MARGARETHA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_MATTHIAS_GEORGII@",
+        "1 WIFE @I_LAA_B214_MARGARETHA@",
+        "1 CHIL @I_LAA_B213_JOHAN_MATHESIUS@",
+        "1 CHIL @I_LAA_B214_ANDERS_MATH@",
+        "1 SOUR @S_LAA_B214_HELLMAN_MATHESIUS@",
+        "1 SOUR @S_LAA_B214_LITHOVIUS_NIEMI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_ANDERS_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_ANDERS_MATH@",
+        "1 WIFE @I_LAA_B214_BRITA_LITH@",
+        "1 CHIL @I_LAA_B214_ANDERS_SON@",
+        "1 SOUR @S_LAA_B214_MAT_839@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_LANDONOLF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_LANDONOLF@",
+        "1 CHIL @I_LAA_B213_ATENOLF@",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B214_LANDOLF_ELDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B214_LANDOLF_ELDER@",
+        "1 CHIL @I_LAA_B214_LANDONOLF@",
+        "1 CHIL @I_LAA_B214_LANDO@",
+        "1 CHIL @I_LAA_B214_PANDO@",
+        "1 CHIL @I_LAA_B214_LANDOLF_BISHOP@",
+        "1 SOUR @S_LAA_B214_ERCHEMPERT@"
       ]
     },
     {
@@ -244528,6 +244914,26 @@
       ]
     },
     {
+      "id": "S_LAA_B214_HELLMAN_MATHESIUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Hellman family historical compilation, entries1597–1619, cites Bergholm Sukukirja I p809, Leinberg clergy register 1903, Kojonen and Liminka history; Anna Lithovius and Johan Mathesius household, Mathias Georgii and Margaretha his parents.",
+        "1 WWW https://www.oulunhellman.fi/suku/puu/mat.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_LITHOVIUS_NIEMI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Source-citing Niemi household 15-16109: Anna Lithovius c1610–1685, wife of Johan Mathesius; parents Josef Henrikinpoika Lithovius and Anna Larsdotter; corroborating Helsinki matriculation679/375 and 839 collateral family. Original Paimenmuisto entries cited but not accessed.",
+        "1 WWW https://karin.kapsi.fi/Niemi/15-16109.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B213_MAT_1064",
       "kind": "SOUR",
       "before": null,
@@ -244638,6 +245044,16 @@
       ]
     },
     {
+      "id": "S_LAA_B214_ERCHEMPERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Erchempert, Historia Langabardorum Beneventanorum ch21,25–27,42,45,53, contemporary account names Landonolf and father Landolf the Elder and brothers; Atenolf son of Landonolf.",
+        "1 WWW https://thelatinlibrary.com/erchempert.html"
+      ]
+    },
+    {
       "id": "S_LAA_B213_MAT_2860",
       "kind": "SOUR",
       "before": null,
@@ -244655,6 +245071,66 @@
       "add": [
         "1 TITL University of Helsinki Ylioppilasmatrikkeli U351, explicit same parents Johan Cajanus and Anna Mathesius",
         "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=U351"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_MAT_375",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Helsinki matrikel375, Henrik Lithovius, explicitly Josef Lithovius and Anna Larsdotter as parents; supports collateral connection.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=375"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_KORPIOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mia Korpiola scholarly article citing Jouko Vahtola 1977 pp217,223, identifies Josef Lithovius as son of Henrik Laurinpoika.",
+        "1 WWW https://tidsskrift.dk/fundogforskning/article/download/133001/178160/284368#page=1"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_SALOINEN_CLERGY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Genealogical Society of Finland Saloinen clergy roster, Mathias Georgii Mathesius pastor1604–1622.",
+        "1 WWW https://seurakunnat.genealogia.fi/post/saloinen"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_MAT_839",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University Helsinki matrikel839, Anders Mathesius, parents Anders Mathesius and Brita Josefsdotter Lithovius, maternal uncle Henrik and cousin Henrik Mathesius of Anna/Johan household.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=839"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_LANDOLF_ELDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Treccani Dizionario Biografico Landolfo, father of four sons, origins obscure and death year843 a hypothesis.",
+        "1 WWW https://www.treccani.it/enciclopedia/landolfo_res-8078f935-87ee-11dc-8e9d-0016357eee51_%28Dizionario-Biografico%29/"
+      ]
+    },
+    {
+      "id": "S_LAA_B214_ELIZA_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1910 US census original Detroit Ward 9 ED139 sheet2A family18 line12, Eliza daughter female age12.",
+        "1 WWW https://archive.org/details/13thcensus1910po684unit/page/n238/mode/1up"
       ]
     },
     {

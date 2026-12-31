@@ -143971,6 +143971,538 @@
       ]
     },
     {
+      "id": "I40538616616",
+      "kind": "INDI",
+      "before": "f8ba3daa9c6e9c586ba8ce277b38539e5d9ce853081f4e1556c2adcdd6e50d0c",
+      "drop": [
+        "1 BIRT",
+        "1 BAPM"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1646\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 BAPM\n2 DATE 23 DEC 1646\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 SOUR @S_LAA_B235_PROU_BAPT@",
+        "1 SOUR @S_LAA_B235_PROU_GFAN@",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Proust/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BURI\n2 DATE 14 MAY 1662\n2 PLAC Saumur Notre-Dame-de-Nantilly, France",
+        "1 FAMC @F_LAA_B235_PROU_MARTIN@",
+        "1 FAMS @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Vallée/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BURI\n2 DATE 14 OCT 1661\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_VALLEE_ANGERS@",
+        "1 FAMS @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_JEAN_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Proust/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BURI\n2 DATE 10 MAR 1663\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMS @F_LAA_B235_PROU_MARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_DENISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denise /Martin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BURI\n2 DATE 18 AUG 1661\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMS @F_LAA_B235_PROU_MARTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Vallée/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 FAMS @F_LAA_B235_VALLEE_ANGERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_RENEE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /Angers/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 FAMS @F_LAA_B235_VALLEE_ANGERS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_DENISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denise /Proust/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BAPM\n2 DATE 5 APR 1648\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_PERRINE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Perrine /Proust/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BAPM\n2 DATE 19 JUL 1650\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 BURI\n2 DATE 25 FEB 1654\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_PERRINE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Perrine /Proust/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BAPM\n2 DATE 14 MAR 1657\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Proust/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BAPM\n2 DATE 11 MAR 1659\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 BURI\n2 DATE 18 MAR 1659\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Proust/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BAPM\n2 DATE 2 OCT 1661\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 BURI\n2 DATE 14 OCT 1661\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_PROU_UNNAMED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /Proust/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 BURI\n2 DATE 5 MAR 1663\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 FAMC @F_LAA_B235_PROU_VALLEE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Proulx/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 AUG 1679\n2 PLAC Neuville, Québec, Canada",
+        "1 DEAT\n2 DATE BET 13 JUL 1722 AND 6 APR 1728",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 15 OCT 1679\n2 PLAC Neuville, Québec, Canada",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Proulx/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 JUN 1681\n2 PLAC Montmagny, Québec, Canada",
+        "1 DEAT\n2 DATE 10 MAY 1757",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 16 JUN 1681\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 11 MAY 1757",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_MARIE_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Barbe /Proulx/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 MAR 1685\n2 PLAC Rivière-Ouelle, Québec, Canada",
+        "1 DEAT\n2 DATE 17 MAR 1765\n2 PLAC Saint-Pierre-du-Sud, Québec, Canada",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 26 MAR 1685\n2 PLAC Rivière-Ouelle, Québec, Canada",
+        "1 BURI\n2 DATE 19 MAR 1765\n2 PLAC Saint-Pierre-du-Sud, Québec, Canada",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas /Proulx/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 AUG 1686\n2 PLAC Montmagny, Québec, Canada",
+        "1 DEAT\n2 DATE 9 JUN 1753",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 8 SEP 1686\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 10 JUN 1753",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Proulx/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 SEP 1690\n2 PLAC Montmagny, Québec, Canada",
+        "1 DEAT\n2 DATE 3 NOV 1693",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 25 SEP 1690\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 5 NOV 1693",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Proulx/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 12 JUL 1692\n2 PLAC Montmagny, Québec, Canada",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 13 JUL 1692\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 13 JUL 1692",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Proulx/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 SEP 1693\n2 PLAC Montmagny, Québec, Canada",
+        "1 DEAT\n2 DATE 6 DEC 1749",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 20 SEP 1693\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 7 DEC 1749",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_QPROU_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Proulx/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 6 OCT 1748",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 BAPM\n2 DATE 3 APR 1696\n2 PLAC Montmagny, Québec, Canada",
+        "1 BURI\n2 DATE 7 OCT 1748",
+        "1 FAMC @F669@"
+      ]
+    },
+    {
+      "id": "I40538616618",
+      "kind": "INDI",
+      "before": "671948162036302b81fa5fd1e04172333eb2867f473733f20236052ece41e0a3",
+      "drop": [
+        "1 BIRT",
+        "1 BAPM"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 24 APR 1676",
+        "1 BAPM\n2 DATE 7 MAY 1676\n2 PLAC Québec, Québec, Canada",
+        "1 SOUR @S_LAA_B235_PROU_TRI@"
+      ]
+    },
+    {
+      "id": "I40538616617",
+      "kind": "INDI",
+      "before": "3c3934df5cbfdf9ae1d0c221c2ccc118f4d33a7655a78b602e9ba986e33ed7ab",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 27 JAN 1763\n2 PLAC L’Islet, Québec, Canada",
+        "1 BURI\n2 DATE 28 JAN 1763\n2 PLAC L’Islet, Québec, Canada",
+        "1 SOUR @S_LAA_B235_PROU_TRI@"
+      ]
+    },
+    {
+      "id": "I40538615447",
+      "kind": "INDI",
+      "before": "51ea5cb71e1234f6c27b6cdbc12ad5c5939c0e3db8b315b391eef2ad8dcab0fa",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 13 MAR 1724\n2 PLAC Pyhäjärvi, Finland",
+        "1 SOUR @S_LAA_B235_ELSILA1736@",
+        "1 SOUR @S_LAA_B235_ELSILA1742@",
+        "1 SOUR @S_LAA_B235_THOMAS_ORIG@"
+      ]
+    },
+    {
+      "id": "I40538615443",
+      "kind": "INDI",
+      "before": "834f8dfb6d62d74038dd946cc925b021bac6b4a4e7c62e7e1a12be2121581693",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 14 NOV 1725\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_ELSILA1736@",
+        "1 SOUR @S_LAA_B235_ELSILA1742@"
+      ]
+    },
+    {
+      "id": "I40538615438",
+      "kind": "INDI",
+      "before": "51f548258b9054c05f9bb4d611755a41d9256aceb31720e38fe9dab2def67ae4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 19 JAN 1728\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_ELSILA1736@",
+        "1 SOUR @S_LAA_B235_ELSILA1742@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Eliasdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 MAR 1733\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_ELSILA1742@",
+        "1 FAMC @F733@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Eliasson /Elsilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 MAR 1741\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_ELSILA1756@",
+        "1 FAMC @F733@",
+        "1 FAMS @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_APOLLONIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Apollonia Philipsdotter /Karkulahti/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 JUN 1747",
+        "1 SOUR @S_LAA_B235_HENRIK_MARR@",
+        "1 FAMS @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 OCT 1766\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 OCT 1769\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_HENRIK_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 SEP 1772\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Henriksson /Elsilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1775\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 7 MAR 1775\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_CARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 MAR 1776\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 13 OCT 1777\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_LENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lena Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 JAN 1779\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 DEC 1781\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B235_ELS_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Henriksdotter /Elsilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 SEP 1784\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B235_MERIJARVI1781@",
+        "1 FAMC @F_LAA_B235_ELS_APOL@"
+      ]
+    },
+    {
+      "id": "I40538616735",
+      "kind": "INDI",
+      "before": "f59ecb38f504f115fc79c1d3b85b5ce6bded2ccd6b4ef1f8f67528e9746783f0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B235_ELSILA1756@"
+      ]
+    },
+    {
+      "id": "I40538616737",
+      "kind": "INDI",
+      "before": "95d4e3ffd94481963f28235816f6bae225420e435c0c5f1a94dcaf8b92613683",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B235_ELSILA1742@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -196747,6 +197279,102 @@
         "1 CHIL @I_LAA_B233_KNUT_BEATA@",
         "1 SOUR @S_LAA_B233_RANDALA_ORIG@",
         "1 SOUR @S_LAA_B233_STRANDENIUS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B235_PROU_MARTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B235_JEAN_SR@",
+        "1 WIFE @I_LAA_B235_DENISE@",
+        "1 CHIL @I_LAA_B235_JEAN@",
+        "1 SOUR @S_LAA_B235_PROU_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B235_VALLEE_ANGERS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B235_CHARLES@",
+        "1 WIFE @I_LAA_B235_RENEE@",
+        "1 CHIL @I_LAA_B235_LOUISE@",
+        "1 SOUR @S_LAA_B235_PROU_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B235_PROU_VALLEE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B235_JEAN@",
+        "1 WIFE @I_LAA_B235_LOUISE@",
+        "1 CHIL @I40538616616@",
+        "1 MARR\n2 DATE 8 FEB 1646\n2 PLAC Distré, Maine-et-Loire, France",
+        "1 SOUR @S_LAA_B235_PROU_FO@",
+        "1 CHIL @I_LAA_B235_PROU_DENISE@",
+        "1 CHIL @I_LAA_B235_PROU_PERRINE1@",
+        "1 CHIL @I_LAA_B235_PROU_PERRINE2@",
+        "1 CHIL @I_LAA_B235_PROU_THOMAS@",
+        "1 CHIL @I_LAA_B235_PROU_LOUISE@",
+        "1 CHIL @I_LAA_B235_PROU_UNNAMED@"
+      ]
+    },
+    {
+      "id": "F669",
+      "kind": "FAM",
+      "before": "fab24ed5916bbba0c551972d8cdfad347c22f749807d8b133d9744fae417c09e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B235_QPROU_LOUISE@",
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 CHIL @I_LAA_B235_QPROU_PIERRE@",
+        "1 CHIL @I_LAA_B235_QPROU_MARIE_BARBE@",
+        "1 CHIL @I_LAA_B235_QPROU_THOMAS@",
+        "1 CHIL @I_LAA_B235_QPROU_JOSEPH@",
+        "1 CHIL @I_LAA_B235_QPROU_CATHERINE@",
+        "1 CHIL @I_LAA_B235_QPROU_ANNE@",
+        "1 CHIL @I_LAA_B235_QPROU_LOUIS@",
+        "1 SOUR @S_LAA_B235_PROU_GFAN@"
+      ]
+    },
+    {
+      "id": "F733",
+      "kind": "FAM",
+      "before": "a2486834c48d2a2a003763863576eb0fbf8e02434d82631ef374a6c580bb1867",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B235_ELS_MARIA@",
+        "1 SOUR @S_LAA_B235_ELSILA1742@",
+        "1 CHIL @I_LAA_B235_ELS_HENRIK@",
+        "1 SOUR @S_LAA_B235_ELSILA1756@",
+        "1 SOUR @S_LAA_B235_THOMAS_ORIG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B235_ELS_APOL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B235_ELS_HENRIK@",
+        "1 WIFE @I_LAA_B235_APOLLONIA@",
+        "1 CHIL @I_LAA_B235_ELS_ANNA@",
+        "1 CHIL @I_LAA_B235_ELS_LISA@",
+        "1 CHIL @I_LAA_B235_HENRIK_MARIA@",
+        "1 CHIL @I_LAA_B235_ELS_MATTS@",
+        "1 CHIL @I_LAA_B235_ELS_CARIN@",
+        "1 CHIL @I_LAA_B235_ELS_LENA@",
+        "1 CHIL @I_LAA_B235_ELS_BRITA@",
+        "1 CHIL @I_LAA_B235_ELS_MARGETA@",
+        "1 MARR\n2 DATE 12 DEC 1765\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B235_HENRIK_MARR@",
+        "1 SOUR @S_LAA_B235_HENRIK_CHILD@",
+        "1 SOUR @S_LAA_B235_MERIJARVI1781@"
       ]
     },
     {
@@ -254590,6 +255218,116 @@
       "add": [
         "1 TITL Esko Karisalmi source-citing transcription of Hämeenlinna church cash accounts1663–1728 image35: burial fee paid for Cnut Andersson 17 Feb1691, not exact death or burial date.",
         "1 WWW https://astia.narc.fi/uusiastia/viewer/?fileId=5811777009&aineistoId=1155938230"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_PROU_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 243415, L’Ancêtre vol29 pp121–128/vol31 p40, AD49 Distré parish: Jean Proust baptized23 Dec1646, parents Jean Proust/Louise Vallée, paternal and maternal grandparents, siblings. Source original day ink difficult after 2; 23 per FO transcript. Birth day not separately stated.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/proulx/-proust"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_PROU_BAPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine reproduction of original AD49 baptism, December1646 explicitly son of Jean Proust and Louise Vallée; day partly obscured, FO transcribes 23.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243415.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_PROU_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene GFAN1690 source-citing family record, named parents and Quebec marriage; TRI0161 lists Quebec children with birth/baptism/death/burial dates.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1690"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_PROU_TRI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Francogene TRI0161, compiled PRDH/Jetté family children for Jean Prou and Jacquette Fournier, differentiates birth/baptism and death/burial.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0161.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_ELSILA1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki communion register 1736 p102 source-citing transcription: Elias Thomasson and Lisa Larsdotter, Thomas 13 Mar1724 Pyhäjärvi, Gertrud14 Nov1725, Lars19 Jan1728 Pyhäjoki.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1736"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_ELSILA1742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1742–48 MKO9–13 scan123 p119, Elsilä, Elias Thomasson and wife Lisa Larsdr with children Tommas, Lars, Gertrud, Elias and Maria.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1742-1748_mko9-13/123.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_THOMAS_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjärvi births/marriages/deaths IK12 scan9, March1724 right-hand entry day13, names Elias Röytiö and wife Lisa, son Thomas born13 March1724. Exact baptism day unclear, not asserted.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajarvi/syntyneet-vihityt-kuolleet_1719-1759_ik12/9.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_ELSILA1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1756–63 MKO14–19 scan112 p112, Elias death14 Apr1762, son Henrik among named household children; date transcription p111.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/112.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_HENRIK_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage register MKO3 scan2 December: Henrik Eliasson Elsila married Apollonia Philipsdotter Karkulahti 12 Dec1765.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1763-1793_mko3/2.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_HENRIK_CHILD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1775 p130 and Merijärvi RK1781 p30 source-citing household transcriptions, Henrik and Apollonia and their children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B235_MERIJARVI1781",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1781 p30 household transcription, Henrik and Apollonia’s children, Margeta born 7 Sep1784 Merijärvi.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijarvi_rk1781"
       ]
     },
     {

@@ -66298,6 +66298,7 @@
       "before": "17844a31c4e5ef0d7ec4a8781e1d9af5304c702e884e686f9659de1a5e4545e4",
       "drop": [],
       "add": [
+        "1 SOUR @S_LAA_B187_SZOSTEK_BALBINA@",
         "1 SOUR @S_LAA_H1945D_3207971@",
         "1 SOUR @S_LAA_H1945D_3208301@",
         "1 SOUR @S_LAA_H1945D_5210611@",
@@ -129481,6 +129482,348 @@
       ]
     },
     {
+      "id": "I_LAA_B187_HUMBERT_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Humbert I /de Savoie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1022",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@",
+        "1 FAMS @F_LAA_B187_HUMBERT_SONS@",
+        "1 FAMS @F_LAA_B187_HUMBERT_AUXILIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_AUXILIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Auxilia //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1030",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@",
+        "1 FAMS @F_LAA_B187_HUMBERT_AUXILIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_AMADEUS_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amadeus I /de Savoie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1022",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@",
+        "1 FAMC @F_LAA_B187_HUMBERT_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_BURCHARD_SAVOY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Burchard /de Savoie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1022",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@",
+        "1 FAMC @F_LAA_B187_HUMBERT_SONS@"
+      ]
+    },
+    {
+      "id": "I350157017214",
+      "kind": "INDI",
+      "before": "fe1729575d7953be8c276208a1f05a0e0353f8175bab3bb530cec34b48f39394",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@",
+        "1 FAMC @F_LAA_B187_HUMBERT_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_MANFRED_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manfred II /of Susa/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_SUSA_1064@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 FAMS @F_LAA_B187_MANFRED_BERTA@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_BERTA_SUSA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Berta //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 SOUR @S_LAA_B187_SUSA_1064@",
+        "1 FAMS @F_LAA_B187_MANFRED_BERTA@",
+        "1 FAMC @F_LAA_B187_OBERT@"
+      ]
+    },
+    {
+      "id": "I350157018047",
+      "kind": "INDI",
+      "before": "a8395b22e0b9ed8b33cd3e5b08aa190926f4825738f13cc430891508c8d93bb7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B187_SUSA_1064@",
+        "1 FAMC @F_LAA_B187_MANFRED_BERTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_MANFRED_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manfred I /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 DEAT\n2 DATE BEF 12 MAY 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 FAMS @F_LAA_B187_MANFRED_I@",
+        "1 FAMC @F_LAA_B187_ARDOIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_ADALRIC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalric /of Asti/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 SOUR @S_LAA_B187_SUSA_1064@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_ODO_TURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Odo /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_ATTO_TURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Atto /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_UGO_TURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ugo /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_GUIDO_TURIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guido /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_MANFRED_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_ARDOIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ardoin Glabrio /of Turin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_NOVALICENSE112@",
+        "1 FAMS @F_LAA_B187_ARDOIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_OBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Obert (marquis) //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 DEAT\n2 DATE BEF 12 MAY 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 FAMS @F_LAA_B187_OBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_ADELBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelbert (marquis) //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1029",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 FAMC @F_LAA_B187_OBERT@"
+      ]
+    },
+    {
+      "id": "I352546287646",
+      "kind": "INDI",
+      "before": "6cb32f2f25a3ecc671a3df85dd632739fdc37675e832ab507097874a876b5c76",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 28 JUL 1038",
+        "1 SOUR @S_LAA_B187_WIPO_HERMANN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_LARS_NILSSON_HAKKINEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lars Nilsson /Häkkinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1710",
+        "1 DEAT\n2 DATE BEF 1753",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1739@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1726@",
+        "1 FAMS @F_LAA_B187_HAKKINEN_FATHER@",
+        "1 FAMS @F_LAA_B187_HAKKINEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_MARIA_HAKKINEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1726",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
+        "1 FAMS @F_LAA_B187_HAKKINEN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_NILS_HAKKINEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nils Larsson /Häkkinen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1726",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1726@",
+        "1 FAMC @F_LAA_B187_HAKKINEN_FATHER@",
+        "1 FAMS @F_LAA_B187_NILS_MARGARETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_MARGARETA_NILS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1726",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
+        "1 FAMS @F_LAA_B187_NILS_MARGARETA@"
+      ]
+    },
+    {
+      "id": "I350034762866",
+      "kind": "INDI",
+      "before": "a2018c410f59e37f37bc276852a53241de0bc7e77a0a5b56dd270d7479192924",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1739@",
+        "1 FAMC @F_LAA_B187_HAKKINEN_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_MARIANNA_SZOSTEK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Szostek/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1815",
+        "1 DEAT\n2 DATE 1819\n2 PLAC Wilkowyja, Wielkopolskie, Poland",
+        "1 SOUR @S_LAA_B187_SZOSTEK_MARIANNA@",
+        "1 FAMC @F2289@"
+      ]
+    },
+    {
+      "id": "I352464366355",
+      "kind": "INDI",
+      "before": "8558131a56892aa36f32cb79a18d9c400253d181038de915abbebc6dd58c371e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B187_SZOSTEK_ROSA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B187_STEFAN_SZOSTEK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stefan /Szóstak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1857\n2 PLAC Kretków, Wielkopolskie, Poland",
+        "1 SOUR @S_LAA_B187_SZOSTEK_STEFAN@",
+        "1 FAMC @F_LAA_SZOSTEK_0845_SECOND@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -142285,7 +142628,9 @@
         "1 CHIL @I_LAA_SZOSTEK_0845_ADALBERT@",
         "1 CHIL @I_LAA_SZOSTEK_0845_ANTON@",
         "1 MARR\n2 DATE 1853\n2 PLAC Wilkowyja, Wielkopolskie, Poland\n2 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
-        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@"
+        "1 SOUR @S_LAA_SZOSTEK_0845_MAIN@",
+        "1 CHIL @I_LAA_B187_STEFAN_SZOSTEK@",
+        "1 SOUR @S_LAA_B187_SZOSTEK_STEFAN@"
       ]
     },
     {
@@ -142359,7 +142704,9 @@
         "1 MARR"
       ],
       "add": [
-        "1 MARR\n2 DATE 1813\n2 PLAC Wilkowyja Catholic parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_SZOSTEK_WILKOWYJA_1813@"
+        "1 MARR\n2 DATE 1813\n2 PLAC Wilkowyja Catholic parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_SZOSTEK_WILKOWYJA_1813@",
+        "1 CHIL @I_LAA_B187_MARIANNA_SZOSTEK@",
+        "1 SOUR @S_LAA_B187_SZOSTEK_MARIANNA@"
       ]
     },
     {
@@ -177323,6 +177670,117 @@
       ]
     },
     {
+      "id": "F_LAA_B187_HUMBERT_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_HUMBERT_I@",
+        "1 CHIL @I350157017214@",
+        "1 CHIL @I_LAA_B187_AMADEUS_I@",
+        "1 CHIL @I_LAA_B187_BURCHARD_SAVOY@",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_HUMBERT_AUXILIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_HUMBERT_I@",
+        "1 WIFE @I_LAA_B187_AUXILIA@",
+        "1 SOUR @S_LAA_B187_SAVOY_HUMBERT_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_MANFRED_BERTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_MANFRED_II@",
+        "1 WIFE @I_LAA_B187_BERTA_SUSA@",
+        "1 CHIL @I350157018047@",
+        "1 SOUR @S_LAA_B187_SUSA_1064@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_MANFRED_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_MANFRED_I@",
+        "1 CHIL @I_LAA_B187_MANFRED_II@",
+        "1 CHIL @I_LAA_B187_ADALRIC@",
+        "1 CHIL @I_LAA_B187_ODO_TURIN@",
+        "1 CHIL @I_LAA_B187_ATTO_TURIN@",
+        "1 CHIL @I_LAA_B187_UGO_TURIN@",
+        "1 CHIL @I_LAA_B187_GUIDO_TURIN@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_ARDOIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_ARDOIN@",
+        "1 CHIL @I_LAA_B187_MANFRED_I@",
+        "1 SOUR @S_LAA_B187_NOVALICENSE112@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_OBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_OBERT@",
+        "1 CHIL @I_LAA_B187_BERTA_SUSA@",
+        "1 CHIL @I_LAA_B187_ADELBERT@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1229@",
+        "1 SOUR @S_LAA_B187_EPISTOLAE1228@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_HAKKINEN_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_LARS_NILSSON_HAKKINEN@",
+        "1 CHIL @I350034762866@",
+        "1 CHIL @I_LAA_B187_NILS_HAKKINEN@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_HAKKINEN_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_LARS_NILSSON_HAKKINEN@",
+        "1 WIFE @I_LAA_B187_MARIA_HAKKINEN@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B187_NILS_MARGARETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B187_NILS_HAKKINEN@",
+        "1 WIFE @I_LAA_B187_MARGARETA_NILS@",
+        "1 SOUR @S_LAA_B187_SAARIJARVI_HAKKI1736@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -203515,6 +203973,16 @@
       "add": [
         "1 TITL BaSIA 4302252, 773/2/87, scan 9: Żerków 1901 marriage Stanisław Szewczyk age 24, parents Andreas Szewczyk and Marianna Waszak; Józefa Smułczyńska; original scan uninspected.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962546#scan9"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SZOSTEK_BALBINA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA birth index 1788528, Balbina 1819, parents Jan Szóstak and Rosalia, AP Poznań 3550/1/2 scan5; scan not inspected",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1491553#scan5"
       ]
     },
     {
@@ -229793,6 +230261,126 @@
       "add": [
         "1 TITL Original Karstula deaths 1793–1816 UK600 scan21, entry1 Jan1804: Anders Ericsson age84, Wähä Nopola, died 9 Jan1804, buried 15 Jan",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/karstula/kuolleet_1793-1816_uk600/21.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SAVOY_HUMBERT_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands SAVOY refs16,21,30, citing Humbert I charter 10 Jun1042 Chevalier Cartulaire Saint-Chaffre appendix CCCCXXXV p175 (sons Amadeus and Otto), Carutti 1888 Doc XXXV p203 (1051 Otto names father Humbert), 8 Apr1022 Doc IX p182 (sons Amadeus and Burchard), 22 Oct1030 Doc X p183 names Humbert wife Auxilia. Maternity not asserted.",
+        "1 WWW https://fmg.ac/Projects/MedLands/SAVOY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SUSA_1064",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands SAVOY refs69,77, citing original 8 Sep1064 charter Cipolla 1899 Il gruppo dei diplomi Adelaidini, BSSS II noII p318 (Adelaide names father Manfred, mother Berta, paternal uncle Adalric, husband Otto and sons); 23 Jul1075 noIV p334",
+        "1 WWW https://fmg.ac/Projects/MedLands/SAVOY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_EPISTOLAE1228",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 12 May1029 charter, Columbia Epistolae transcription/translation: Manfred and bishop Adalric sons of deceased Manfred; Manfred’s wife Berta daughter of deceased Marquis Obert.",
+        "1 WWW https://epistolae.ctl.columbia.edu/letter/1228.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_EPISTOLAE1229",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 9 July1029 testament, Columbia Epistolae transcript/translation: Manfred and Adalric name their grandfather Ardoin and brothers; Berta’s brother Marquis Adelbert.",
+        "1 WWW https://epistolae.ctl.columbia.edu/letter/1229.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_NOVALICENSE112",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chronicon Novaliciense V.8 MGH SS7 p112 names Manfred son of Ardoin; cited contemporary 1014 imperial confirmation and 1029 testament establish distinct brothers.",
+        "1 WWW https://www.dmgh.de/mgh_ss_7/index.htm#page/112/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_WIPO_HERMANN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Wipo Vita Chuonradi II imperatoris ch37 MGH SS11 p273 and St Gall necrology p462, V Kal Aug=28 July1038, Hermann IV death; Hermann of Reichenau Chronicon 1034, MGH SS5 p122 names father-in-law Manfred",
+        "1 WWW https://www.dmgh.de/mgh_ss_11/index.htm#page/273/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SAARIJARVI_HAKKI1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1726–39 UK622 scan88 Kangas Häcki: Lars Nilsson, wife Maria, son Nils with wife Margareta, son Lars Larsson with wife Brita. Exact maternity not specified.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1726-1739_uk622/88.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SAARIJARVI_HAKKI1739",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1739–52 UK622 scan21: older Lars Häcki with wife Maria, son Lars with wife Brita Staffansdotter and daughter Maria; older Lars marked deceased.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1739-1752_uk622/21.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SAARIJARVI_HAKKI1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1726–39 UK622 scan48 p39 names Lars Häcki, wife Maria, son Nils and wife Margareta; other household members’ precise relationship not proved",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1726-1739_uk622/48.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SZOSTEK_MARIANNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA death index 1678326, Wilkowyja 1819, Marianna Szostek age4, parents Jan and Rozalia, AP Poznań 3550/5/4 scan3; original scan not inspected",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1491555#scan3"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SZOSTEK_ROSA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3898842 Żerków act92 1823 Rosa, daughter Joannes Szostek and Rosina Rosicianka, AP Poznań 3570/4/6 scan7; scan not inspected",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1493345#scan7"
+      ]
+    },
+    {
+      "id": "S_LAA_B187_SZOSTEK_STEFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 410248 Kretków 1857 Stephanus Szóstak, parents Adalbertus Szóstak and Anna Waś (variant of Woś), AP Poznań 3360/-/12 scan24; scan not inspected",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1479746#scan24"
       ]
     },
     {

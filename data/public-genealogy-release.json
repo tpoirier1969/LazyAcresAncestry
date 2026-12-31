@@ -4586,7 +4586,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1822\n2 PLAC Bieganowo , Krerowo Parish, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_5187305@",
         "1 FAMC @F2456@",
-        "1 SOUR @S_LAA_BASIA_5187305@"
+        "1 SOUR @S_LAA_BASIA_5187305@",
+        "1 DEAT\n2 DATE 1822\n2 PLAC Bieganowo, Krerowo, Poland",
+        "1 SOUR @S_LAA_B201_BASIA_5187391@"
       ]
     },
     {
@@ -128939,7 +128941,8 @@
       "before": "69483bdca7d02ea612fa313f1880c00431180aec14d71acbc527720c288910ba",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B185_WITGER303@"
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 SOUR @S_LAA_B201_ERMENTRUDE@"
       ]
     },
     {
@@ -132080,7 +132083,8 @@
         "1 SOUR @S_LAA_B194_ARNULF_II@",
         "1 FAMS @F_LAA_B194_BALDWIN_MATHILDE@",
         "1 FAMC @F_LAA_B194_HERMANN_MATHILDE@",
-        "1 SOUR @S_LAA_B194_MATHILDE_BILLUNG@"
+        "1 SOUR @S_LAA_B194_MATHILDE_BILLUNG@",
+        "1 FAMS @F_LAA_B201_GODEFRID_MATHILDE@"
       ]
     },
     {
@@ -135033,6 +135037,168 @@
         "1 BIRT\n2 DATE 24 FEB 1761\n2 PLAC Merijarvi, Oulu, Finland",
         "1 SOUR @S_LAA_B200_ELSILA_RK1756@",
         "1 SOUR @S_LAA_B200_ELSILA_RK1756_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "I352033295715",
+      "kind": "INDI",
+      "before": "3186645335b8f33e6e195939b787017e2a32ffd3feaafa809fd243a7dd57ad54",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 19 JAN 916 AND 15 NOV 923",
+        "1 BURI\n2 PLAC Hastières, Belgium",
+        "1 SOUR @S_LAA_B201_WIGERIC@"
+      ]
+    },
+    {
+      "id": "I352033295803",
+      "kind": "INDI",
+      "before": "fc5ba68aabb2209789579b5cf0acf68db361dcec7de597f5f8fa7c02db8921bb",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 6 OCT 944",
+        "1 SOUR @S_LAA_B201_CUNIGUNDA@",
+        "1 FAMS @F_LAA_B201_RICHWIN_CUNIGUNDA@"
+      ]
+    },
+    {
+      "id": "I352033295511",
+      "kind": "INDI",
+      "before": "d2d143af1e1f643c95925c1e307367828a6efd407c2177e7b1ce3b107cf7fd47",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B201_WIGERIC@",
+        "1 DEAT\n2 DATE AFT 8 APR 960",
+        "1 FAMS @F_LAA_B201_EBERHARD_LIUTGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_ADALBERO_METZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalbero I /of Metz/ Bishop of Metz",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 916",
+        "1 DEAT\n2 DATE 26 APR 962\n2 PLAC Metz, France",
+        "1 SOUR @S_LAA_B201_CUNIGUNDA@",
+        "1 FAMC @F2267@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_RICHWIN_VERDUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richwin (Ricuin) /of Verdun/ Count of Verdun",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 923",
+        "1 SOUR @S_LAA_B201_RICHWIN@",
+        "1 FAMS @F_LAA_B201_RICHWIN_CUNIGUNDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_EBERHARD_LIUTGARDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eberhard //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B201_WIGERIC@",
+        "1 FAMS @F_LAA_B201_EBERHARD_LIUTGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_GOZLIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gozlin /of the Ardennes/ Count",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 18 OCT 942",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMC @F2267@",
+        "1 FAMS @F_LAA_B201_GOZLIN_UDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_UDA_GOZLIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Uda //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 943",
+        "1 DEAT\n2 DATE AFT 18 MAY 963",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMS @F_LAA_B201_GOZLIN_UDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_HENRICUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henricus /of the Ardennes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 18 MAY 963",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMC @F_LAA_B201_GOZLIN_UDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_REGINHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reginher /of the Ardennes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 18 MAY 963",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMC @F_LAA_B201_GOZLIN_UDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_GODEFRIDUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godefridus (Godfrey the Captive) /of the Ardennes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 18 MAY 963",
+        "1 DEAT\n2 DATE AFT 6 APR 997",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMC @F_LAA_B201_GOZLIN_UDA@",
+        "1 SOUR @S_LAA_B201_GODEFRID_MATHILDE@",
+        "1 FAMS @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_ADALBERO_REIMS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalbero, Archbishop of Reims /of the Ardennes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 18 MAY 963",
+        "1 DEAT\n2 DATE 23 JAN 989",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 FAMC @F_LAA_B201_GOZLIN_UDA@"
       ]
     },
     {
@@ -182758,7 +182924,8 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_B185_CHARLES_SIMPLE@",
-        "1 SOUR @S_LAA_B185_WITGER303@"
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 SOUR @S_LAA_B201_ERMENTRUDE@"
       ]
     },
     {
@@ -184709,6 +184876,89 @@
         "1 SOUR @S_LAA_B200_ELSILA_RK1756@",
         "1 CHIL @I_LAA_B200_ELSILA_HENRIK1758@",
         "1 CHIL @I_LAA_B200_ELSILA_THOMAS1759@"
+      ]
+    },
+    {
+      "id": "F2267",
+      "kind": "FAM",
+      "before": "329c453fb0def86727581a4131b2dd91e8d788faf48c1561158047f291fd98ca",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B201_WIGERIC@",
+        "1 CHIL @I_LAA_B201_ADALBERO_METZ@",
+        "1 SOUR @S_LAA_B201_CUNIGUNDA@",
+        "1 CHIL @I_LAA_B201_GOZLIN@",
+        "1 SOUR @S_LAA_B201_GOZLIN@"
+      ]
+    },
+    {
+      "id": "F2992",
+      "kind": "FAM",
+      "before": "a7c7d0b6d8b120f82770cb95947daffdce3c5a119e2426bad000712aebfff056",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B201_CUNIGUNDA@",
+        "1 SOUR @S_LAA_B201_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B201_RICHWIN_CUNIGUNDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B201_RICHWIN_VERDUN@",
+        "1 WIFE @I352033295803@",
+        "1 MARR\n2 DATE BET 916 AND 923",
+        "1 SOUR @S_LAA_B201_RICHWIN@"
+      ]
+    },
+    {
+      "id": "F2209",
+      "kind": "FAM",
+      "before": "33ee960431ad06f7fc99d7bb9c31cf1684e2b9f13de299292e3bd486f5cda07a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B201_WIGERIC@",
+        "1 SOUR @S_LAA_B201_LIUTGARDE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B201_EBERHARD_LIUTGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B201_EBERHARD_LIUTGARDE@",
+        "1 WIFE @I352033295511@",
+        "1 SOUR @S_LAA_B201_WIGERIC@",
+        "1 SOUR @S_LAA_B201_LIUTGARDE_MARRIAGES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B201_GOZLIN_UDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B201_GOZLIN@",
+        "1 WIFE @I_LAA_B201_UDA_GOZLIN@",
+        "1 SOUR @S_LAA_B201_GOZLIN@",
+        "1 CHIL @I_LAA_B201_HENRICUS@",
+        "1 CHIL @I_LAA_B201_REGINHER@",
+        "1 CHIL @I_LAA_B201_GODEFRIDUS@",
+        "1 CHIL @I_LAA_B201_ADALBERO_REIMS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B201_GODEFRID_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B201_GODEFRIDUS@",
+        "1 WIFE @I_LAA_B194_MATHILDE_SAXONY@",
+        "1 SOUR @S_LAA_B201_GODEFRID_MATHILDE@"
       ]
     },
     {
@@ -188010,6 +188260,16 @@
       "add": [
         "1 TITL Krerowo indexed infant death Teressia Filary, 1816",
         "1 WWW https://www.basia.famula.pl/en/record/QUFQX1BNIDEzOV8tXzRNXzBfNF9fXzE4MTZfZTliYTU1YTc4ZmYzOGQ0MDMzMDRiMTFmODc2OGMxNGFfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_BASIA_5187391",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5187391, Krerowo death1822 act10 AP Poznan3359/-/7 scan10 Norbertus Filary age1mo Bieganowo exact parents Filary/Huba, matches existing baptism28; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM1OV8tXzdfMTBfMTBfX18xODIyX2JhZWI0MzVmYTBiM2VjMjZmMjRiYTVmM2QwMWU3YzNlX2thdF9j"
       ]
     },
     {
@@ -237085,6 +237345,16 @@
       ]
     },
     {
+      "id": "S_LAA_B201_ERMENTRUDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Witger MGH SS9 p303 names Louis II and Adelaide as parents of Ermentrude; 11th-century genealogy MGH SS2 p314 identifies Cunigunda, father not named",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen102.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B185_LOUISVII_CAPET",
       "kind": "SOUR",
       "before": null,
@@ -239465,6 +239735,56 @@
       ]
     },
     {
+      "id": "S_LAA_B201_WIGERIC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Wampach Urkunden I pp216–219 no168 original 8 Apr960 Liutgarde charter names parents Wigeric and Cunigunda; 6 Oct944 no158 son charter names deceased parents, Hastières burial; full source transcription Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/wiger000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_CUNIGUNDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Charles Simple 908–915 charter Wampach I pp164–166 no144 Adalbero son of both; Regino continuation MGH SS1 p625 and Gesta Trudonensis MGH SS10 p378 bishop of Metz death26Apr962 (alternative year964); Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/kunig000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_RICHWIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vita Iohannis Gorziensis c105 pp134–135 calls Richwin stepfather of Adalbero; Flodoard Annales 923 pp12–13 death; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/richw000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_GOZLIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vita Iohannis Gorziensis c99 p128 calls Gozlin brother of Adalbero; Wampach I 943 no156 pp193–197 widow Uda and son Reginher; 18 May963 no172 pp227–230 Uda names four sons; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/gozli000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_GODEFRID_MATHILDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Genealogia comitum Flandriae Bertiniana MGH SS9 p306 names Mathildis widow of Baldwin III and husband Godfrey; Vita Richardi MGH SS11 p285 sons; MGH DD OIII p656 no238 alive6Apr997, Saint-Vanne necrology p145 death3Sep year unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/godef002.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -239852,6 +240172,16 @@
       "add": [
         "1 TITL Original Pyhäjoki marriages MKO3 scan9 p687, 7 Dec1773 Henrik Thomasson Silvola and Walborg Jacobsdotter",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1763-1793_mko3/9.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B201_LIUTGARDE_MARRIAGES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG MedLands Alsace refs106–107, Liutgarde charter husbands and alternative Eberhard identifications, count Metz death944 citation",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/ALSACE.htm"
       ]
     },
     {

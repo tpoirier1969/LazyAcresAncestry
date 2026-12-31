@@ -3020,7 +3020,9 @@
         "SEX M",
         "BIRT",
         "FAMC @F2456@",
-        "SOUR @S_LAA_BASIA_5187305@"
+        "SOUR @S_LAA_BASIA_5187305@",
+        "DEAT",
+        "SOUR @S_LAA_B201_BASIA_5187391@"
       ]
     },
     {
@@ -52943,7 +52945,8 @@
     {
       "id": "I352033295945",
       "take": [
-        "SOUR @S_LAA_B185_WITGER303@"
+        "SOUR @S_LAA_B185_WITGER303@",
+        "SOUR @S_LAA_B201_ERMENTRUDE@"
       ],
       "drop": []
     },
@@ -54882,7 +54885,8 @@
       "take": [
         "FAMS @F_LAA_B194_BALDWIN_MATHILDE@",
         "FAMC @F_LAA_B194_HERMANN_MATHILDE@",
-        "SOUR @S_LAA_B194_MATHILDE_BILLUNG@"
+        "SOUR @S_LAA_B194_MATHILDE_BILLUNG@",
+        "FAMS @F_LAA_B201_GODEFRID_MATHILDE@"
       ],
       "drop": []
     },
@@ -56576,6 +56580,114 @@
       "drop": [
         "BIRT"
       ]
+    },
+    {
+      "id": "I352033295715",
+      "take": [
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B201_WIGERIC@",
+        "NOTE Earlier inherited death before919 is possible, not secure. Hastières is attested burial, not proven place of death. Birth year870 and Trier are inherited and unverified."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352033295803",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B201_CUNIGUNDA@",
+        "NOTE Earlier inherited death923 in Aachen not established. Born approximately 885–895; inherited birth place unverified.",
+        "FAMS @F_LAA_B201_RICHWIN_CUNIGUNDA@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352033295511",
+      "take": [
+        "SOUR @S_LAA_B201_WIGERIC@",
+        "DEAT",
+        "NOTE Alive at own charter on 8 Apr960. Imported death986 Nordgau and birth915 Luxembourg lack documentation. Charter names husbands Albertus and Everhardus.",
+        "FAMS @F_LAA_B201_EBERHARD_LIUTGARDE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B201_ADALBERO_METZ",
+      "take": [
+        "NOTE Bishop by929. Year of death disputed, 964 alternative; 962 preferred.",
+        "FAMC @F2267@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_RICHWIN_VERDUN",
+      "take": [
+        "FAMS @F_LAA_B201_RICHWIN_CUNIGUNDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_EBERHARD_LIUTGARDE",
+      "take": [
+        "NOTE 960 charter names Everhardus, second husband. Identification with count of Nordgau (d972/973) is probable but not certain.",
+        "FAMS @F_LAA_B201_EBERHARD_LIUTGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_GOZLIN",
+      "take": [
+        "NOTE Death 18 October 942 preferred, 943 possible. Paternity by Wigeric inferred from chronology, four adult sons before his death; mother Cunigunda and brother Adalbero documented.",
+        "FAMC @F2267@",
+        "FAMS @F_LAA_B201_GOZLIN_UDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_UDA_GOZLIN",
+      "take": [
+        "FAMS @F_LAA_B201_GOZLIN_UDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_HENRICUS",
+      "take": [
+        "FAMC @F_LAA_B201_GOZLIN_UDA@",
+        "NOTE Saint-Maximin necrology gives 6 September, year unproved. Alive 18 May963."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_REGINHER",
+      "take": [
+        "FAMC @F_LAA_B201_GOZLIN_UDA@",
+        "NOTE Alive 18 May963."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_GODEFRIDUS",
+      "take": [
+        "FAMC @F_LAA_B201_GOZLIN_UDA@",
+        "SOUR @S_LAA_B201_GODEFRID_MATHILDE@",
+        "FAMS @F_LAA_B201_GODEFRID_MATHILDE@",
+        "NOTE Died 3 September in 997 or later; alive 6 April 997. Married Mathilde, widow of Baldwin III."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B201_ADALBERO_REIMS",
+      "take": [
+        "FAMC @F_LAA_B201_GOZLIN_UDA@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -74842,7 +74954,8 @@
       "id": "F2108",
       "take": [
         "CHIL @I_LAA_B185_CHARLES_SIMPLE@",
-        "SOUR @S_LAA_B185_WITGER303@"
+        "SOUR @S_LAA_B185_WITGER303@",
+        "SOUR @S_LAA_B201_ERMENTRUDE@"
       ],
       "drop": []
     },
@@ -75968,6 +76081,62 @@
         "CHIL @I_LAA_B200_ELSILA_HENRIK1758@",
         "CHIL @I_LAA_B200_ELSILA_THOMAS1759@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F2267",
+      "take": [
+        "SOUR @S_LAA_B201_WIGERIC@",
+        "CHIL @I_LAA_B201_ADALBERO_METZ@",
+        "SOUR @S_LAA_B201_CUNIGUNDA@",
+        "CHIL @I_LAA_B201_GOZLIN@",
+        "SOUR @S_LAA_B201_GOZLIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2992",
+      "take": [
+        "SOUR @S_LAA_B201_CUNIGUNDA@",
+        "SOUR @S_LAA_B201_ERMENTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B201_RICHWIN_CUNIGUNDA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2209",
+      "take": [
+        "SOUR @S_LAA_B201_WIGERIC@",
+        "SOUR @S_LAA_B201_LIUTGARDE_MARRIAGES@",
+        "NOTE Albertus in 960 charter probably identified as existing Count Adalbert of Metz; exact title and inherited child provenance not established by this charter alone."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B201_EBERHARD_LIUTGARDE",
+      "take": [
+        "SOUR @S_LAA_B201_LIUTGARDE_MARRIAGES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B201_GOZLIN_UDA",
+      "take": [
+        "CHIL @I_LAA_B201_HENRICUS@",
+        "SOUR @S_LAA_B201_GOZLIN@",
+        "CHIL @I_LAA_B201_REGINHER@",
+        "CHIL @I_LAA_B201_GODEFRIDUS@",
+        "CHIL @I_LAA_B201_ADALBERO_REIMS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B201_GODEFRID_MATHILDE",
+      "take": [],
       "drop": []
     }
   ],

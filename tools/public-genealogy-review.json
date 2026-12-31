@@ -3366,7 +3366,13 @@
         "SEX M",
         "BIRT",
         "FAMS @F_LAA_NOWAK_GORKA_1904@",
-        "SOUR @S_LAA_BASIA_358819@"
+        "SOUR @S_LAA_BASIA_358819@",
+        "DEAT",
+        "MILI Military service: 4th Company, 30th (4th Rhenish) Infantry Regiment Count Werder; killed in action in Argonne, reported 1916.",
+        "NOTE Civil death reported 1916; precise date not indexed. Death age32 suggests birth about1884 versus marriage age22 (about1882). Retain earlier estimated birth and discrepancy.",
+        "SOUR @S_LAA_B204_BASIA_7500324@",
+        "SOUR @S_LAA_B204_BASIA_358819@",
+        "FAMC @F_LAA_B204_NOWAK_GORKA_PARENTS@"
       ]
     },
     {
@@ -52938,9 +52944,15 @@
     {
       "id": "I_LAA_B185_CHARLES_SIMPLE",
       "take": [
-        "FAMC @F2108@"
+        "FAMC @F2108@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B204_CHARLES_SIMPLE@",
+        "FAMS @F_LAA_B204_CHARLES_EADGIFU@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I352033296361",
@@ -55033,7 +55045,8 @@
     {
       "id": "I_LAA_B195_HERBERT_VETULUS",
       "take": [
-        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+        "FAMC @F_LAA_B194_HERBERT_ADELE@",
+        "FAMS @F_LAA_B204_HERBERT_EADGIFU@"
       ],
       "drop": []
     },
@@ -56778,7 +56791,8 @@
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
         "NAME Philip Jöransson /Olkkola/",
         "SOUR @S_LAA_B203_OLKKOLA_RK1726@",
-        "FAMC @F_LAA_B203_OLKKOLA_FATHER@"
+        "FAMC @F_LAA_B203_OLKKOLA_FATHER@",
+        "SOUR @S_LAA_B204_OLKKOLA_MARR1721@"
       ],
       "drop": []
     },
@@ -56882,7 +56896,9 @@
     {
       "id": "I_LAA_B203_LOUIS_IV",
       "take": [
-        "FAMS @F_LAA_B203_LOUIS_GERBERGA@"
+        "FAMS @F_LAA_B203_LOUIS_GERBERGA@",
+        "FAMC @F_LAA_B204_CHARLES_EADGIFU@",
+        "SOUR @S_LAA_B204_CHARLES_SIMPLE@"
       ],
       "drop": []
     },
@@ -56890,7 +56906,9 @@
       "id": "I_LAA_B203_MARGARETA_SIGFRIDSDOTTER",
       "take": [
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "FAMS @F1550@"
+        "FAMS @F1550@",
+        "SOUR @S_LAA_B204_OLKKOLA_MARR1721@",
+        "NOTE Marriage record describes bride from Juokslahti; not proof of birthplace. Exact day 30 or31 July uncertain."
       ],
       "drop": []
     },
@@ -56930,7 +56948,114 @@
       "id": "I_LAA_B203_WALBORG_JACOB",
       "take": [
         "FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@",
+        "NOTE Wife of Jacob in household; surname and 1722 proposed marriage not verified. Not conflated with the inherited Valpuri or 1739 witness.",
+        "NAME",
+        "SOUR @S_LAA_B204_OLKKOLA_MARR1722@",
+        "NOTE Original marriage proves Bertilsdotter, distinct from 1739 witness Walborg Sigfridsdotter. Inherited Valpuri profile unresolved; no conflation or media reassignment."
+      ],
+      "drop": [
+        "NAME",
         "NOTE Wife of Jacob in household; surname and 1722 proposed marriage not verified. Not conflated with the inherited Valpuri or 1739 witness."
+      ]
+    },
+    {
+      "id": "I_LAA_B204_LOTHAIRE",
+      "take": [
+        "NOTE Flodoard941 p82; 954 MGH SS3 p402; Gerbert letters73–75.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_MATHILDE",
+      "take": [
+        "NOTE Likely baptism943, death 25 or26 November, 981 or later; exact year uncertain.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_CHARLES945",
+      "take": [
+        "NOTE Flodoard945 pp95–96, presumed died before younger Charles name reused in953.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_LOUIS948",
+      "take": [
+        "NOTE Flodoard948 p121 and954 p138.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_CHARLES953",
+      "take": [
+        "NOTE Flodoard953 p136 and Richer IV49 pp214–215.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_HENRI953",
+      "take": [
+        "NOTE Twin of Charles, Flodoard953 p136.",
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_EADGIFU_EDWARD",
+      "take": [
+        "FAMC @F_LAA_B165_EDWARD_AELFFLAED@",
+        "NOTE Mother Ælfflæd accepted from later William of Malmesbury roster, father Edward explicitly contemporary Æthelweard. Distinct from Edward’s later wife Eadgifu.",
+        "FAMS @F_LAA_B204_CHARLES_EADGIFU@",
+        "FAMS @F_LAA_B204_HERBERT_EADGIFU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_MICHAEL_NOWAK",
+      "take": [
+        "FAMS @F_LAA_B204_NOWAK_GORKA_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_FRANCISCA_GORKA",
+      "take": [
+        "FAMS @F_LAA_B204_NOWAK_GORKA_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497627",
+      "take": [
+        "FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497832",
+      "take": [
+        "FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7495028",
+      "take": [
+        "FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497731",
+      "take": [
+        "FAMC @F_LAA_NOWAK_GORKA_1904@",
+        "SOUR @S_LAA_B204_BASIA_7500658@"
       ],
       "drop": []
     }
@@ -58147,7 +58272,15 @@
         "HUSB @I_LAA_LORENZ_NOWAK_1882@",
         "WIFE @I_LAA_MARIANNA_GORKA_1883@",
         "MARR",
-        "SOUR @S_LAA_BASIA_358819@"
+        "SOUR @S_LAA_BASIA_358819@",
+        "CHIL @I_LAA_B204_BASIA_7497627@",
+        "SOUR @S_LAA_B204_BASIA_7497627@",
+        "CHIL @I_LAA_B204_BASIA_7497832@",
+        "SOUR @S_LAA_B204_BASIA_7497832@",
+        "CHIL @I_LAA_B204_BASIA_7495028@",
+        "SOUR @S_LAA_B204_BASIA_7495028@",
+        "CHIL @I_LAA_B204_BASIA_7497731@",
+        "SOUR @S_LAA_B204_BASIA_7497731@"
       ]
     },
     {
@@ -73565,7 +73698,10 @@
     },
     {
       "id": "F_LAA_B165_EDWARD_AELFFLAED",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B204_EADGIFU_EDWARD@",
+        "SOUR @S_LAA_B204_EADGIFU@"
+      ],
       "drop": []
     },
     {
@@ -76413,7 +76549,9 @@
         "NOTE 1739 baptism explicitly names father Philip Jöransson. Mother/witness handwriting requires independent household or marriage corroboration; inherited Valpuri maternity not confirmed from this scan.",
         "WIFE @I_LAA_B203_MARGARETA_SIGFRIDSDOTTER@",
         "SOUR @S_LAA_B203_OLKKOLA_RK1726@",
-        "NOTE Original RK1726 scan179 corroborates Margareta as wife of Philip and entry26 1739 baptism names Margareta Sigfridsdotter as mother. Inherited Valpuri maternity superseded; witness Walborg distinct, unresolved identity."
+        "NOTE Original RK1726 scan179 corroborates Margareta as wife of Philip and entry26 1739 baptism names Margareta Sigfridsdotter as mother. Inherited Valpuri maternity superseded; witness Walborg distinct, unresolved identity.",
+        "MARR",
+        "SOUR @S_LAA_B204_OLKKOLA_MARR1721@"
       ],
       "drop": [
         "WIFE @I350036578533@",
@@ -76464,7 +76602,15 @@
     },
     {
       "id": "F_LAA_B203_LOUIS_GERBERGA",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B204_LOTHAIRE@",
+        "SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "CHIL @I_LAA_B204_MATHILDE@",
+        "CHIL @I_LAA_B204_CHARLES945@",
+        "CHIL @I_LAA_B204_LOUIS948@",
+        "CHIL @I_LAA_B204_CHARLES953@",
+        "CHIL @I_LAA_B204_HENRI953@"
+      ],
       "drop": []
     },
     {
@@ -76481,7 +76627,27 @@
     },
     {
       "id": "F_LAA_B203_OLKKOLA_JACOB_WALBORG",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B204_OLKKOLA_MARR1722@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B204_CHARLES_EADGIFU",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B204_HERBERT_EADGIFU",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B204_NOWAK_GORKA_PARENTS",
+      "take": [
+        "SOUR @S_LAA_B204_BASIA_7500324@"
+      ],
       "drop": []
     }
   ],

@@ -4990,7 +4990,11 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1882\n2 PLAC Poland\n2 SOUR @S_LAA_BASIA_358819@",
         "1 FAMS @F_LAA_NOWAK_GORKA_1904@",
-        "1 SOUR @S_LAA_BASIA_358819@"
+        "1 SOUR @S_LAA_BASIA_358819@",
+        "1 DEAT\n2 DATE BEF 1 JAN 1917\n2 PLAC Argonne, France",
+        "1 SOUR @S_LAA_B204_BASIA_7500324@",
+        "1 SOUR @S_LAA_B204_BASIA_358819@",
+        "1 FAMC @F_LAA_B204_NOWAK_GORKA_PARENTS@"
       ]
     },
     {
@@ -128927,9 +128931,12 @@
       "add": [
         "1 NAME Charles III the Simple /Carolingian/",
         "1 SEX M",
-        "1 BIRT\n2 DATE 879",
         "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
-        "1 FAMC @F2108@"
+        "1 FAMC @F2108@",
+        "1 BIRT\n2 DATE 17 SEP 879",
+        "1 DEAT\n2 DATE 7 OCT 929\n2 PLAC Péronne, France",
+        "1 SOUR @S_LAA_B204_CHARLES_SIMPLE@",
+        "1 FAMS @F_LAA_B204_CHARLES_EADGIFU@"
       ]
     },
     {
@@ -132338,7 +132345,8 @@
         "1 BIRT\n2 DATE BEF 943",
         "1 DEAT\n2 DATE BET 980 AND 984",
         "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
-        "1 FAMC @F_LAA_B194_HERBERT_ADELE@"
+        "1 FAMC @F_LAA_B194_HERBERT_ADELE@",
+        "1 FAMS @F_LAA_B204_HERBERT_EADGIFU@"
       ]
     },
     {
@@ -135334,7 +135342,8 @@
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
         "1 NAME Philip Jöransson /Olkkola/",
         "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
-        "1 FAMC @F_LAA_B203_OLKKOLA_FATHER@"
+        "1 FAMC @F_LAA_B203_OLKKOLA_FATHER@",
+        "1 SOUR @S_LAA_B204_OLKKOLA_MARR1721@"
       ]
     },
     {
@@ -135482,7 +135491,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE 10 SEP 954",
         "1 SOUR @S_LAA_B203_HEINRICH@",
-        "1 FAMS @F_LAA_B203_LOUIS_GERBERGA@"
+        "1 FAMS @F_LAA_B203_LOUIS_GERBERGA@",
+        "1 FAMC @F_LAA_B204_CHARLES_EADGIFU@",
+        "1 SOUR @S_LAA_B204_CHARLES_SIMPLE@"
       ]
     },
     {
@@ -135496,7 +135507,8 @@
         "1 BIRT\n2 DATE BEF 1739",
         "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "1 FAMS @F1550@"
+        "1 FAMS @F1550@",
+        "1 SOUR @S_LAA_B204_OLKKOLA_MARR1721@"
       ]
     },
     {
@@ -135555,11 +135567,196 @@
       "before": null,
       "drop": [],
       "add": [
+        "1 NAME Walborg Bertilsdotter /Olkkola/",
         "1 NAME Walborg //",
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1746",
         "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
-        "1 FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@"
+        "1 FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@",
+        "1 SOUR @S_LAA_B204_OLKKOLA_MARR1722@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_LOTHAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lothaire /of France/ King of France",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 941",
+        "1 DEAT\n2 DATE 2 MAR 986",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_MATHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde (Mahaut) /of France/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 943",
+        "1 DEAT\n2 DATE AFT 980",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_CHARLES945",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /of France/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 945\n2 PLAC Laon, France",
+        "1 DEAT\n2 DATE BEF 953",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_LOUIS948",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /of France/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 948",
+        "1 DEAT\n2 DATE 954\n2 PLAC Laon, France",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_CHARLES953",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /of Lower Lorraine/ Duke",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 953\n2 PLAC Laon, France",
+        "1 DEAT\n2 DATE AFT 30 MAR 991",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_HENRI953",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri /of France/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 953\n2 PLAC Laon, France",
+        "1 DEAT\n2 DATE 953",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_EADGIFU_EDWARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eadgifu (Ottogeba) /of Wessex/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 919",
+        "1 DEAT\n2 DATE AFT 951",
+        "1 SOUR @S_LAA_B204_EADGIFU@",
+        "1 FAMC @F_LAA_B165_EDWARD_AELFFLAED@",
+        "1 FAMS @F_LAA_B204_CHARLES_EADGIFU@",
+        "1 FAMS @F_LAA_B204_HERBERT_EADGIFU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_MICHAEL_NOWAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michael /Nowak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1882",
+        "1 SOUR @S_LAA_B204_BASIA_358819@",
+        "1 FAMS @F_LAA_B204_NOWAK_GORKA_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_FRANCISCA_GORKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Francisca /Górka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1882",
+        "1 SOUR @S_LAA_B204_BASIA_358819@",
+        "1 FAMS @F_LAA_B204_NOWAK_GORKA_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497627",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Leo /Nowak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1912\n2 PLAC Krzyżowniki, Krerowo, Poland",
+        "1 DEAT\n2 DATE 26 JAN 2003\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B204_BASIA_7497627@",
+        "1 FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497832",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stephan /Nowak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1914\n2 PLAC Krzyżowniki, Krerowo, Poland",
+        "1 DEAT\n2 DATE 1 MAY 1996\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B204_BASIA_7497832@",
+        "1 FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7495028",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislaus /Nowak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1909\n2 PLAC Krzyżowniki, Krerowo, Poland",
+        "1 DEAT\n2 DATE 16 APR 1975\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B204_BASIA_7495028@",
+        "1 FAMC @F_LAA_NOWAK_GORKA_1904@"
+      ]
+    },
+    {
+      "id": "I_LAA_B204_BASIA_7497731",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Valentin /Nowak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1913\n2 PLAC Krzyżowniki, Krerowo, Poland",
+        "1 DEAT\n2 DATE 1914\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B204_BASIA_7497731@",
+        "1 FAMC @F_LAA_NOWAK_GORKA_1904@",
+        "1 SOUR @S_LAA_B204_BASIA_7500658@"
       ]
     },
     {
@@ -137486,7 +137683,15 @@
         "1 HUSB @I_LAA_LORENZ_NOWAK_1882@",
         "1 WIFE @I_LAA_MARIANNA_GORKA_1883@",
         "1 MARR\n2 DATE 1904\n2 PLAC Krerowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_358819@",
-        "1 SOUR @S_LAA_BASIA_358819@"
+        "1 SOUR @S_LAA_BASIA_358819@",
+        "1 CHIL @I_LAA_B204_BASIA_7497627@",
+        "1 SOUR @S_LAA_B204_BASIA_7497627@",
+        "1 CHIL @I_LAA_B204_BASIA_7497832@",
+        "1 SOUR @S_LAA_B204_BASIA_7497832@",
+        "1 CHIL @I_LAA_B204_BASIA_7495028@",
+        "1 SOUR @S_LAA_B204_BASIA_7495028@",
+        "1 CHIL @I_LAA_B204_BASIA_7497731@",
+        "1 SOUR @S_LAA_B204_BASIA_7497731@"
       ]
     },
     {
@@ -180144,7 +180349,9 @@
         "1 WIFE @I_LAA_B165_AELFFLAED@",
         "1 CHIL @I_LAA_B165_EADGYTH@",
         "1 MARR\n2 DATE BEF 901",
-        "1 SOUR @S_LAA_B165_EDWARD@"
+        "1 SOUR @S_LAA_B165_EDWARD@",
+        "1 CHIL @I_LAA_B204_EADGIFU_EDWARD@",
+        "1 SOUR @S_LAA_B204_EADGIFU@"
       ]
     },
     {
@@ -185372,7 +185579,9 @@
       "add": [
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
         "1 WIFE @I_LAA_B203_MARGARETA_SIGFRIDSDOTTER@",
-        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 MARR\n2 DATE JUL 1721\n2 PLAC Jämsä, Finland",
+        "1 SOUR @S_LAA_B204_OLKKOLA_MARR1721@"
       ]
     },
     {
@@ -185449,7 +185658,14 @@
         "1 HUSB @I_LAA_B203_LOUIS_IV@",
         "1 WIFE @I350147383555@",
         "1 MARR\n2 DATE 939",
-        "1 SOUR @S_LAA_B203_GERBERGA@"
+        "1 SOUR @S_LAA_B203_GERBERGA@",
+        "1 CHIL @I_LAA_B204_LOTHAIRE@",
+        "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
+        "1 CHIL @I_LAA_B204_MATHILDE@",
+        "1 CHIL @I_LAA_B204_CHARLES945@",
+        "1 CHIL @I_LAA_B204_LOUIS948@",
+        "1 CHIL @I_LAA_B204_CHARLES953@",
+        "1 CHIL @I_LAA_B204_HENRI953@"
       ]
     },
     {
@@ -185483,7 +185699,47 @@
       "add": [
         "1 HUSB @I_LAA_B203_JACOB_JORANSSON@",
         "1 WIFE @I_LAA_B203_WALBORG_JACOB@",
-        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 MARR\n2 DATE 14 MAY 1722\n2 PLAC Jämsä, Finland",
+        "1 SOUR @S_LAA_B204_OLKKOLA_MARR1722@"
+      ]
+    },
+    {
+      "id": "F_LAA_B204_CHARLES_EADGIFU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B185_CHARLES_SIMPLE@",
+        "1 WIFE @I_LAA_B204_EADGIFU_EDWARD@",
+        "1 CHIL @I_LAA_B203_LOUIS_IV@",
+        "1 MARR\n2 DATE 919",
+        "1 SOUR @S_LAA_B204_EADGIFU@"
+      ]
+    },
+    {
+      "id": "F_LAA_B204_HERBERT_EADGIFU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B195_HERBERT_VETULUS@",
+        "1 WIFE @I_LAA_B204_EADGIFU_EDWARD@",
+        "1 MARR\n2 DATE 951",
+        "1 SOUR @S_LAA_B204_EADGIFU@"
+      ]
+    },
+    {
+      "id": "F_LAA_B204_NOWAK_GORKA_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B204_MICHAEL_NOWAK@",
+        "1 WIFE @I_LAA_B204_FRANCISCA_GORKA@",
+        "1 CHIL @I_LAA_LORENZ_NOWAK_1882@",
+        "1 SOUR @S_LAA_B204_BASIA_358819@",
+        "1 SOUR @S_LAA_B204_BASIA_7500324@"
       ]
     },
     {
@@ -189125,6 +189381,26 @@
       "add": [
         "1 TITL Krerowo civil birth index — Stanisława Górka, 1896",
         "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzY3Xzk4XzFfX18xODk2X2E3ZGQ5ZmZkYzFkNjQxYWU4MTg0YWVjNjFkOTVhYzU5X3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7500324",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7500324, Krerowo civil death registration1916 AP1877/3/231 scan53, age32 born Nagradowice exact parents Michael Nowak/Francisca Górka, wife Marie Górka; explicitly fell in Argonne. Notification 4th Company 30th Infantry Regiment Count Werder; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzIzMV81M18xX19fMTkxNl80YTAzODYxMWQ5OTA1MWNhMGRiM2NlOTZlMTY0M2I0MV91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_358819",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 358819, 1904 Krerowo marriage exact groom parents Michael Nowak/Francisca Górka and bride parents Franz Górka/Konstancya Owczarzak AP1877/3/187 scan18; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzE4N18xOF84X19fMTkwNF85ZDBkOTk4OWI3MDBhYzMwZDBlNjY5YjcxZjBmNmU1OF91c2NfYg"
       ]
     },
     {
@@ -237900,6 +238176,16 @@
       ]
     },
     {
+      "id": "S_LAA_B204_CHARLES_SIMPLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Louis II family; Charles III charter28May917 RHF9 p531 birthday St Lambert, Flodoard929 p44 and Hugues Flavigny MGH SS8 p287 death; Flodoard936 son of Charles and 951 mother Eadgifu",
+        "1 WWW https://fasg.org/projects/henryproject/data/louis001.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B201_ERMENTRUDE",
       "kind": "SOUR",
       "before": null,
@@ -240390,6 +240676,16 @@
       ]
     },
     {
+      "id": "S_LAA_B204_OLKKOLA_MARR1721",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä TK452 scan153 left, July1721 marriage: Philip Jöransson from Olkkola and maid Margareta Sigfridsdotter from Juokslahti; day ambiguous 30/31 July",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1707-1730_tk452/153.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B203_REGINAR_I",
       "kind": "SOUR",
       "before": null,
@@ -240417,6 +240713,86 @@
       "add": [
         "1 TITL Henry Project Heinrich I, cited Flodoard and Continuatio Reginonis on Gerberga’s two marriages and Louis IV death10Sep954",
         "1 WWW https://fasg.org/projects/henryproject/data/heinr001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_OLKKOLA_MARR1722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä TK452 scan155 right entry12: Jacob Jöransson from Olkkola married Walborg Bertilsdotter there on14May1722",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1707-1730_tk452/155.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_GERBERGA_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Witger MGH SS9 p303 names Lothaire, Charles, Louis, Mathilde; Flodoard941/943/945/948/953/954 and letter of Siegfried to Poppo 1043 Giesebrecht II pp714–715 no10; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/gerbe000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_EADGIFU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Æthelweard prologue p2 names Eadgyfu daughter Edward and wife Charles; William of Malmesbury Gesta Regum c126 I pp136–137 roster, Ælfflæd mother accepted from later source; Flodoard951 p132 remarriage to Herbert",
+        "1 WWW https://fasg.org/projects/henryproject/data/edwar001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7497627",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7497627, AP1877/1/226 scan210 marginal death Poznań act486/2003 exact parents Lorenz Nowak and Marie Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzIyNl8yMTBfMV9fXzE5MTJfMjg1Y2RlMjg2ZmM1YTYxYmM3MDI0YjQ3M2UxNWUzNWJfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7497832",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7497832, AP1877/1/226 scan415 marginal death Krzyżowniki act12/1996 Kleszczewo, marriage16Apr1946 act15/46 spouse unspecified exact parents Lorenz Nowak and Marie Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzIyNl80MTVfMV9fXzE5MTRfMTZiZGQ2NjM2YjRhMmU4YjEzMzBmNzRhZWVjMzY5NjlfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7495028",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7495028, AP1877/1/201 scan137 death Krzyżowniki Kleszczewo act5/1975 exact parents Lorenz Nowak and Marie Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzIwMV8xMzdfMV9fXzE5MDlfM2JjMjZjYzI0ZGUyNTc0ODlkMWM5MDMxYTJhZTlkMTlfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7497731",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7497731, AP1877/1/226 scan314 birth exact parents Lorenz Nowak and Marie Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzIyNl8zMTRfMV9fXzE5MTNfYjkzMzEyYzIzN2RmYTNiNjQyMWE4YjQ4M2Q0NGI2M2ZfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B204_BASIA_7500658",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7500658, AP1877/3/228 scan185 Valentin death1914 age1 same village and parent pair, informant Franz Gorka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzIyOF8xODVfMV9fXzE5MTRfOGM0YTA5NmYwNTBiNjIzYWZhZDllNWQwODExMmNmM2JfdXNjX2M"
       ]
     },
     {

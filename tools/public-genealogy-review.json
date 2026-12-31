@@ -47082,7 +47082,9 @@
       "id": "I350157019232",
       "take": [
         "SOUR @S_LAA_B165_HICHA@",
-        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record."
+        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record.",
+        "SOUR @S_LAA_B206_SALIAN@",
+        "NOTE The 946 charter proves Conrad’s father was named Count Werner. Identification with the inherited Werner V and his older pedigree, and the proposed mother Hicha, remain conjectural."
       ],
       "drop": []
     },
@@ -57271,6 +57273,106 @@
       "id": "I_LAA_B205_MICHAEL_TURZ",
       "take": [
         "FAMS @F_LAA_B205_TURZ_GORKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157019553",
+      "take": [
+        "SOUR @S_LAA_B206_SALIAN@",
+        "NOTE The 946 charter proves Conrad’s father was named Count Werner. Identification with the inherited Werner V and his older pedigree, and the proposed mother Hicha, remain conjectural."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018486",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@",
+        "FAMS @F_LAA_B206_OTTO_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018348",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@",
+        "SOUR @S_LAA_B206_CHARTER1034@",
+        "FAMS @F_LAA_B206_HEINRICH_DAUGHTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018120",
+      "take": [
+        "SOUR @S_LAA_B206_CHARTER1034@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018775",
+      "take": [
+        "SOUR @S_LAA_B206_CHARTER1034@",
+        "NOTE Judith is named as Conrad II’s grandmother in his charter of 1034. Her proposed Bavarian family and birthplace are not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B206_BRUNO",
+      "take": [
+        "OCCU Pope Gregory V, elected 996",
+        "NOTE Wipo explicitly names Otto as father; exact mother is not established by this source.",
+        "FAMC @F_LAA_B206_OTTO_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B206_KONRAD",
+      "take": [
+        "OCCU Duke of Carinthia",
+        "NOTE Wipo explicitly names Otto as father; exact mother is not established by this source.",
+        "FAMC @F_LAA_B206_OTTO_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B206_WILHELM",
+      "take": [
+        "OCCU Bishop of Strasbourg",
+        "NOTE Wipo explicitly names Otto as father; exact mother is not established by this source.",
+        "FAMC @F_LAA_B206_OTTO_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B206_JUDITH",
+      "take": [
+        "NOTE Named sister of Conrad II in the 1034 charter; paternal placement is inferred from the documented Salian family, mother not established.",
+        "FAMC @F_LAA_B206_HEINRICH_DAUGHTER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B206_GEBHARD",
+      "take": [
+        "OCCU Bishop of Regensburg",
+        "FAMC @F_LAA_B206_ADELHEID_SECOND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018394",
+      "take": [
+        "FAMS @F_LAA_B206_ADELHEID_SECOND@",
+        "SOUR @S_LAA_B206_WIPO@",
+        "NOTE Adelheid was sister of Gerhard and Adalbert. Her father’s identity is conjectural (different published pedigrees propose Richard or Gerhard); inherited parentage is not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352033294698",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@",
+        "NOTE Adelheid was sister of Gerhard and Adalbert. Her father’s identity is conjectural (different published pedigrees propose Richard or Gerhard); inherited parentage is not established."
       ],
       "drop": []
     }
@@ -73966,7 +74068,9 @@
       "id": "F875",
       "take": [
         "SOUR @S_LAA_B165_HICHA@",
-        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record."
+        "NOTE The identification of Werner and Hicha as parents of Conrad the Red is a published scholarly hypothesis, not proven by a contemporary record.",
+        "SOUR @S_LAA_B206_SALIAN@",
+        "NOTE The 946 charter proves Conrad’s father was named Count Werner. Identification with the inherited Werner V and his older pedigree, and the proposed mother Hicha, remain conjectural."
       ],
       "drop": []
     },
@@ -76938,6 +77042,51 @@
     {
       "id": "F_LAA_B205_TURZ_GORKA",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1633",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1746",
+      "take": [
+        "SOUR @S_LAA_B206_CHARTER1034@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B206_OTTO_SONS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B206_HEINRICH_DAUGHTER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B206_ADELHEID_SECOND",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2707",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@",
+        "NOTE Adelheid was sister of Gerhard and Adalbert. Her father’s identity is conjectural (different published pedigrees propose Richard or Gerhard); inherited parentage is not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2300",
+      "take": [
+        "SOUR @S_LAA_B206_WIPO@",
+        "NOTE Inherited pedigree and exact birth year are not established; the proposed maternal chronology is problematic."
+      ],
       "drop": []
     }
   ],

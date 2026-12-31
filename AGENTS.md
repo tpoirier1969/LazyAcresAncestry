@@ -7,6 +7,10 @@
 - After every material batch, update the rolling checkpoint below in place (replace stale state rather than accumulating a transcript), even if blocked. Record the version/commit, changed files, tests and deployment status, unfinished work, and precise next action. Keep this file short. Use Git history for older changes. Recheck HEAD before writes. Do not change app version for documentation alone.
 - After each verified live ancestry deployment, tell Tod the exact current version and what changed. Do not call a docs-only commit a release or report a superseded version as latest. Otherwise report only material changes, failures and decisions. Distinguish committed, tested, deployed and visually verified; do not claim one implies the others. Preserve existing app features and genealogical evidence. Do not place private personal/photo information, credentials, or restricted images in this public repo or checkpoint.
 
+## Dec. 31 Mikołajczak and Elsilä households (data only)
+- Exact BaSIA 1864 baptism, 1884 marriage and linked Michałowo birth/death records establish Josepha Antkowiak and Michael Mikołajczak, six deceased children and Anton's marriage to Antonie Korcz. The 1960 marginal death notation is not assigned to a spouse; avoid inference. No living details published.
+- Original Pyhäjoki RK1756 scan112 and cited transcript restore three infant children of Maria Bengtilä and Thomas Eliasson, twins Thomas/Henrik (26 Feb1758), Thomas (28 Nov1759); Lisa's 24 Feb1761 birth confirmed; alternate inherited 1764 retained in provenance only. App v0.4.620 unchanged.
+
 ## Dec. 31 Wulfhard, Bengtilä and Owczarzak households (data only)
 - The 889 Saint-Benoît charter identifies Wulfhard, Susanna and five children. Adalhard count identification and Adelaide father remain explicitly conjectural; prior Wulfhard parents unverified. Distinguish Rothilde of Faremoutiers from Rotaid/Hruodhaid, using Einhard and Henry Project.
 - Original Pyhäjoki RK1736 scan80, RK1742 scan92, burial scan2 and exact cited transcripts establish Maria Bengtilä's parents Henrik and Lisa, six siblings, and stepfather Thomas. Source-citing marriage 1751 confirms existing Maria.

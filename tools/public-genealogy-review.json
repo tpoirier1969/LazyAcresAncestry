@@ -56462,6 +56462,120 @@
         "FAMC @F_LAA_B199_ZBIERSKI_OWCZARZAK@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B200_JOSEPHA_ANTKOWIAK",
+      "take": [
+        "FAMC @F_LAA_B198_SIMON_MARCIANNA@",
+        "FAMS @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_MICHAEL_MIKOLAJCZAK",
+      "take": [
+        "FAMS @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_571555",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_630404@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_579576",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_636153@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_580810",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_634157@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_582519",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_636155@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_599327",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_662003@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_BASIA_606100",
+      "take": [
+        "SOUR @S_LAA_B200_BASIA_667012@",
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_ANTON_MIKOLAJCZAK",
+      "take": [
+        "FAMC @F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK@",
+        "FAMS @F_LAA_B200_MIKOLAJCZAK_KORCZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_ANTONIE_KORCZ",
+      "take": [
+        "FAMS @F_LAA_B200_MIKOLAJCZAK_KORCZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_ELSILA_THOMAS1758",
+      "take": [
+        "SOUR @S_LAA_B200_ELSILA_RK1756_TRANSCRIPT@",
+        "FAMC @F2398@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_ELSILA_HENRIK1758",
+      "take": [
+        "SOUR @S_LAA_B200_ELSILA_RK1756_TRANSCRIPT@",
+        "FAMC @F2398@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B200_ELSILA_THOMAS1759",
+      "take": [
+        "SOUR @S_LAA_B200_ELSILA_RK1756_TRANSCRIPT@",
+        "FAMC @F2398@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615444",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B200_ELSILA_RK1756@",
+        "SOUR @S_LAA_B200_ELSILA_RK1756_TRANSCRIPT@",
+        "NOTE Original Pyhäjoki RK1756 scan112 lists birth 24 Feb 1761. Imported alternate 2 Jun 1764 is unsupported in this register. Birthplace retained as inherited."
+      ],
+      "drop": [
+        "BIRT"
+      ]
     }
   ],
   "families": [
@@ -75662,7 +75776,9 @@
         "CHIL @I_LAA_B198_BASIA_7467467@",
         "SOUR @S_LAA_B198_BASIA_7467467@",
         "CHIL @I_LAA_B198_BASIA_7469781@",
-        "SOUR @S_LAA_B198_BASIA_7469781@"
+        "SOUR @S_LAA_B198_BASIA_7469781@",
+        "CHIL @I_LAA_B200_JOSEPHA_ANTKOWIAK@",
+        "SOUR @S_LAA_B200_BASIA_7458419@"
       ],
       "drop": []
     },
@@ -75815,6 +75931,43 @@
     {
       "id": "F_LAA_B199_ZBIERSKI_NORKIEWICZ",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B200_MIKOLAJCZAK_ANTKOWIAK",
+      "take": [
+        "CHIL @I_LAA_B200_BASIA_571555@",
+        "SOUR @S_LAA_B200_BASIA_571555@",
+        "CHIL @I_LAA_B200_BASIA_579576@",
+        "SOUR @S_LAA_B200_BASIA_579576@",
+        "CHIL @I_LAA_B200_BASIA_580810@",
+        "SOUR @S_LAA_B200_BASIA_580810@",
+        "CHIL @I_LAA_B200_BASIA_582519@",
+        "SOUR @S_LAA_B200_BASIA_582519@",
+        "CHIL @I_LAA_B200_BASIA_599327@",
+        "SOUR @S_LAA_B200_BASIA_599327@",
+        "CHIL @I_LAA_B200_BASIA_606100@",
+        "SOUR @S_LAA_B200_BASIA_606100@",
+        "CHIL @I_LAA_B200_ANTON_MIKOLAJCZAK@",
+        "SOUR @S_LAA_B200_BASIA_582358@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B200_MIKOLAJCZAK_KORCZ",
+      "take": [
+        "NOTE Marriage margin death 19 Mar 1960 Środa no42/60, index does not identify spouse; no death assigned."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2398",
+      "take": [
+        "CHIL @I_LAA_B200_ELSILA_THOMAS1758@",
+        "SOUR @S_LAA_B200_ELSILA_RK1756@",
+        "CHIL @I_LAA_B200_ELSILA_HENRIK1758@",
+        "CHIL @I_LAA_B200_ELSILA_THOMAS1759@"
+      ],
       "drop": []
     }
   ],

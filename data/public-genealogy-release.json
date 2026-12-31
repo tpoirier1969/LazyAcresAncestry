@@ -140410,7 +140410,10 @@
         "1 NAME Guillaume IV /d’Angoulême/",
         "1 SEX M",
         "1 SOUR @S_LAA_B221_GEOFFROY@",
-        "1 FAMS @F_LAA_B221_GUILLAUME_GERBERGE@"
+        "1 FAMS @F_LAA_B221_GUILLAUME_GERBERGE@",
+        "1 FAMS @F_LAA_B225_GUILLAUME_PATERNAL@",
+        "1 DEAT\n2 DATE 6 APR 1028",
+        "1 SOUR @S_LAA_B225_HILDUIN@"
       ]
     },
     {
@@ -140914,6 +140917,329 @@
       "drop": [],
       "add": [
         "1 FAMS @F_LAA_B224_ADAM_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_HILDUIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilduin II /d’Angoulême/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1031",
+        "1 SOUR @S_LAA_B225_ANGO@",
+        "1 FAMC @F_LAA_B221_GUILLAUME_GERBERGE@",
+        "1 FAMS @F_LAA_B225_HIL_ALAIZIE@",
+        "1 FAMS @F_LAA_B225_HIL_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_GEOFFROY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_ANGO@",
+        "1 FAMC @F_LAA_B221_GUILLAUME_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_ARNAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arnaud /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_ANGO@",
+        "1 FAMC @F_LAA_B225_GUILLAUME_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_ANGO@",
+        "1 FAMC @F_LAA_B225_GUILLAUME_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_ALAIZIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alaizie //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B225_GUITRES@",
+        "1 FAMS @F_LAA_B225_HIL_ALAIZIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_HIL_ARNAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arnaud /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_GUITRES@",
+        "1 FAMC @F_LAA_B225_HIL_ALAIZIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_HIL_GUIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /d’Angoulême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_GUITRES@",
+        "1 FAMC @F_LAA_B225_HIL_ALAIZIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_ACTILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Actilde /d’Angoulême/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B225_HILDUIN@",
+        "1 FAMC @F_LAA_B225_HIL_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_MORIELLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Moriella //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMS @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_IRONARM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William Iron Arm /of Hauteville/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1046",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 SOUR @S_LAA_B225_HAUTEVILLE@",
+        "1 FAMC @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_DROGO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Drogo /of Hauteville/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AUG 1051",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 SOUR @S_LAA_B225_HAUTEVILLE@",
+        "1 FAMC @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_HUMPHREY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Humphrey /of Hauteville/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 1056 AND 1057",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 SOUR @S_LAA_B225_HAUTEVILLE@",
+        "1 FAMC @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_GEOFFHAUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffrey /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_SERLO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Serlo /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F_LAA_B225_TANCRED_MORIELLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_MAUGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mauger /of Hauteville/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE SEP 1064",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 SOUR @S_LAA_B225_HAUTEVILLE@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_WILLIAMHAUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_AUBREY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubrey /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_HUBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hubert /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_TANCREDHAUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tancred /of Hauteville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I_LAA_B225_ROGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roger I /of Hauteville/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 22 JUN 1101",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 SOUR @S_LAA_B225_HAUTEVILLE@",
+        "1 FAMC @F631@"
+      ]
+    },
+    {
+      "id": "I350156940712",
+      "kind": "INDI",
+      "before": "ade5e16fb535985989cbb2f9d356e97237c39d8f83dfe18cd75da72da2009515",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B225_TANCRED_MORIELLA@",
+        "1 SOUR @S_LAA_B225_MALATERRA@"
+      ]
+    },
+    {
+      "id": "I350156940729",
+      "kind": "INDI",
+      "before": "a3c19ea2ac466054c274469a54caefd057d99b3a259be8867177cb80f9a0fb11",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B225_MALATERRA@"
+      ]
+    },
+    {
+      "id": "I350156909093",
+      "kind": "INDI",
+      "before": "0d26d935777c4ba5b18b38251d1d7ced19e66428a7e69c50695118c4fda15145",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B225_MALATERRA@"
+      ]
+    },
+    {
+      "id": "I350036583969",
+      "kind": "INDI",
+      "before": "286e6a860051b1133dfba1a644b896e73bc0c550595605a07aac7a22aa453582",
+      "drop": [],
+      "add": [
+        "1 NAME Matts Danielsson /Ohramäki/",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA2@"
+      ]
+    },
+    {
+      "id": "I350036584052",
+      "kind": "INDI",
+      "before": "87cdb5120605d3b22c02adb35372f879723b587b6b3ec4bf7e305e096e2443e1",
+      "drop": [],
+      "add": [
+        "1 NAME Sophia /Michelsdotter/",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@"
+      ]
+    },
+    {
+      "id": "I350034351038",
+      "kind": "INDI",
+      "before": "9cac02196bbb0e4edf161614cb5199ab1808d13f9c3a0d45a6957183fcf27303",
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Matsson /Ohramäki/",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@"
+      ]
+    },
+    {
+      "id": "I350034351171",
+      "kind": "INDI",
+      "before": "611a86840145165cee3d701860f989c784b63b149ef2b7587a62a06daf037e2d",
+      "drop": [],
+      "add": [
+        "1 NAME Christin Simonsdotter /Mulikka/",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@",
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA2@"
       ]
     },
     {
@@ -192659,7 +192985,10 @@
       "add": [
         "1 HUSB @I_LAA_B221_GUILLAUME_ANGO@",
         "1 WIFE @I_LAA_B221_GERBERGE_ANJOU@",
-        "1 SOUR @S_LAA_B221_GEOFFROY@"
+        "1 SOUR @S_LAA_B221_GEOFFROY@",
+        "1 CHIL @I_LAA_B225_HILDUIN@",
+        "1 SOUR @S_LAA_B225_ANGO@",
+        "1 CHIL @I_LAA_B225_GEOFFROY@"
       ]
     },
     {
@@ -192819,6 +193148,91 @@
         "1 WIFE @I_LAA_B224_MARIA_KNUT@",
         "1 MARR\n2 DATE 1739\n2 PLAC Saarijärvi, Finland",
         "1 SOUR @S_LAA_B224_ADAM_MARIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B225_GUILLAUME_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B221_GUILLAUME_ANGO@",
+        "1 CHIL @I_LAA_B225_ARNAUD@",
+        "1 CHIL @I_LAA_B225_GUILLAUME@",
+        "1 SOUR @S_LAA_B225_ANGO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B225_HIL_ALAIZIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B225_HILDUIN@",
+        "1 WIFE @I_LAA_B225_ALAIZIE@",
+        "1 CHIL @I_LAA_B225_HIL_ARNAUD@",
+        "1 CHIL @I_LAA_B225_HIL_GUIL@",
+        "1 SOUR @S_LAA_B225_GUITRES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B225_HIL_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B225_HILDUIN@",
+        "1 CHIL @I_LAA_B225_ACTILDE@",
+        "1 SOUR @S_LAA_B225_HILDUIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B225_TANCRED_MORIELLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350156940712@",
+        "1 WIFE @I_LAA_B225_MORIELLA@",
+        "1 CHIL @I_LAA_B225_IRONARM@",
+        "1 CHIL @I_LAA_B225_DROGO@",
+        "1 CHIL @I_LAA_B225_HUMPHREY@",
+        "1 CHIL @I_LAA_B225_GEOFFHAUT@",
+        "1 CHIL @I_LAA_B225_SERLO@",
+        "1 SOUR @S_LAA_B225_MALATERRA@"
+      ]
+    },
+    {
+      "id": "F631",
+      "kind": "FAM",
+      "before": "7de204c31186c9a65099f74993b226295f3c4ed11aea1b93f09cbeb90589501e",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B225_MAUGER@",
+        "1 SOUR @S_LAA_B225_MALATERRA@",
+        "1 CHIL @I_LAA_B225_WILLIAMHAUT@",
+        "1 CHIL @I_LAA_B225_AUBREY@",
+        "1 CHIL @I_LAA_B225_HUBERT@",
+        "1 CHIL @I_LAA_B225_TANCREDHAUT@",
+        "1 CHIL @I_LAA_B225_ROGER@"
+      ]
+    },
+    {
+      "id": "F2192",
+      "kind": "FAM",
+      "before": "fafb6bbd733344db67c580534782bf18e84f3cce1d01808c6290527b08fb00bd",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@"
+      ]
+    },
+    {
+      "id": "F1326",
+      "kind": "FAM",
+      "before": "a30028850e51a356ae7034b04a87db9f3330ac40358390d969b4826e33ffbe5f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B225_ISOMOTTOLA@"
       ]
     },
     {
@@ -249555,6 +249969,16 @@
       ]
     },
     {
+      "id": "S_LAA_B225_HILDUIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Depoin, pp.27-28 nn.54–55: bishop Rohon charter and Actilde’s Melle property charter identify Hilduin’s three children. No inferred mother for Actilde.",
+        "1 WWW https://shop.fmg.ac/phocadownload/userupload/scanned-sources/depoin/S-0828.pdf#page=28"
+      ]
+    },
+    {
       "id": "S_LAA_B222_KYRRA",
       "kind": "SOUR",
       "before": null,
@@ -249632,6 +250056,66 @@
       "add": [
         "1 TITL Heikki Vuorimies, Suomen Sukututkimusseuran Vuosikirja48 (2015) p304, KA8232:3094 mf LT918 Saarijärvi1739 Keljo Bonden Adam Hindersson married Maria Knutzdr.",
         "1 WWW https://journal.fi/ssvk/article/download/53312/16582#page=36"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_ANGO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Depoin, Les comtes héréditaires d’Angoulême (1904), pp.22-27: Vindelle charter names four sons; the two older deceased sons’ maternity is not explicit. Conditional ancestry through disputed Coutu–Roucy gateway.",
+        "1 WWW https://shop.fmg.ac/phocadownload/userupload/scanned-sources/depoin/S-0828.pdf#page=24"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_GUITRES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Guitres charter (1021–1024) quoted by Depoin names Hilduin, wife Alaizie and sons Arnaud and Guillaume; her origins disputed.",
+        "1 WWW https://shop.fmg.ac/phocadownload/userupload/scanned-sources/depoin/S-0826.pdf#page=94"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_MALATERRA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Geoffrey Malaterra, De rebus gestis I.4, Graham Loud trans., University of Leeds: Tancred’s two wives and their twelve sons explicitly enumerated.",
+        "1 WWW https://eprints.whiterose.ac.uk/id/eprint/213517/1/Deeds%20of%20Count%20Roger%20part%20one.pdf#page=7"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_HAUTEVILLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands, Sicily: sourced Hauteville accounts and chronology, including Mauger and Roger I.",
+        "1 WWW https://shop.fmg.ac/Projects/MedLands/SICILY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_ISOMOTTOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saarijärvi communion register 1767–1772, UK622 scan 8, Kiminki Isomöttölä: Matts Danielsson, Sophia Michelsdotter, Henrik Matsson, Christin Simonsdotter; birth dates and Sophia’s death confirmed.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1767-1776_uk622/8.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B225_ISOMOTTOLA2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saarijärvi communion register 1773–1776 UK623 scan 5 confirms Matts Danielsson and daughter-in-law Christin Simonsdotter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1773-1776_uk623/5.htm"
       ]
     },
     {

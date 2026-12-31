@@ -3535,7 +3535,8 @@
         "FAMS @F_LAA_RODOWSKI_OWCZARZAK_1910@",
         "DEAT",
         "SOUR @S_LAA_BASIA_7509771@",
-        "SOUR @S_LAA_BASIA_7529785@"
+        "SOUR @S_LAA_BASIA_7529785@",
+        "FAMC @F_LAA_B209_OWCZ_SZWED@"
       ]
     },
     {
@@ -16369,7 +16370,9 @@
       "take": [
         "NAME",
         "DEAT",
-        "SOUR @S_LAA_HUGUES_GRAND_HENRYPROJECT@"
+        "SOUR @S_LAA_HUGUES_GRAND_HENRYPROJECT@",
+        "FAMS @F_LAA_B209_HUGH_CHILDREN@",
+        "FAMS @F_LAA_B209_HUGH_RAINGARDE@"
       ],
       "drop": [
         "DEAT"
@@ -34669,7 +34672,8 @@
       "take": [
         "SOUR @S_LAA_DEEP_ROBERT_I@",
         "DEAT",
-        "FAMS @F_LAA_B195_ROBERT_DAUGHTER@"
+        "FAMS @F_LAA_B195_ROBERT_DAUGHTER@",
+        "SOUR @S_LAA_B209_ROBERT_FORTIS@"
       ],
       "drop": [
         "DEAT"
@@ -34678,15 +34682,26 @@
     {
       "id": "I350133288828",
       "take": [
-        "SOUR @S_LAA_DEEP_ROBERT_STRONG@"
+        "SOUR @S_LAA_DEEP_ROBERT_STRONG@",
+        "BIRT",
+        "DEAT",
+        "OCCU Count of Anjou, Blois, Auxerre and Nevers; marquis of Neustria",
+        "NOTE Killed at Brissarthe in 866; possible 15 Sep not certain. Birthplace unknown, likely East Francia; inherited Albon is not supported.",
+        "SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "FAMS @F_LAA_B209_ROBERT_EUDES@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I350133288829",
       "take": [
         "SOUR @S_LAA_DEEP_ROBERT_STRONG@",
-        "FAMC"
+        "FAMC",
+        "SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "NOTE The inherited name Adelaide and maternity are conjectural; Henry Project rejects equivalence with the documented Adélaïde of Tours."
       ],
       "drop": [
         "DEAT",
@@ -53554,7 +53569,8 @@
       "take": [
         "FAMS @F_LAA_B188_RICHARD_GUNNOR@",
         "FAMC @F_LAA_B188_WILLIAM_SPROTA@",
-        "SOUR @S_LAA_B188_FLODOARD405@"
+        "SOUR @S_LAA_B188_FLODOARD405@",
+        "FAMS @F_LAA_B209_RICHARD_EMME@"
       ],
       "drop": []
     },
@@ -57601,14 +57617,18 @@
       "id": "I_LAA_B208_JACOB_SR",
       "take": [
         "FAMS @F_LAA_B208_JACOB_FATHER@",
-        "FAMS @F_LAA_B208_JACOB_STEP@"
+        "FAMS @F_LAA_B208_JACOB_STEP@",
+        "SOUR @S_LAA_B209_OULU_MARRIAGE1727@",
+        "OCCU Burgher"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B208_BEATA_KARCK",
       "take": [
-        "FAMS @F_LAA_B208_JACOB_STEP@"
+        "FAMS @F_LAA_B208_JACOB_STEP@",
+        "SOUR @S_LAA_B209_OULU_MARRIAGE1727@",
+        "NOTE Original marriage entry in 1727 identifies her as a widow; earlier husband not established."
       ],
       "drop": []
     },
@@ -57682,6 +57702,101 @@
       "id": "I352287066700",
       "take": [
         "SOUR @S_LAA_B208_OULU_RK1760@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_OTTO",
+      "take": [
+        "OCCU Duke of Burgundy",
+        "FAMC @F1525@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_EUDES_HENRI",
+      "take": [
+        "OCCU Duke of Burgundy",
+        "FAMC @F_LAA_B209_HUGH_CHILDREN@",
+        "FAMS @F_LAA_B209_EUDES_GERBERGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_BEATRIX",
+      "take": [
+        "FAMC @F_LAA_B209_HUGH_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_EMME",
+      "take": [
+        "FAMC @F_LAA_B209_HUGH_CHILDREN@",
+        "FAMS @F_LAA_B209_RICHARD_EMME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_HERIBERT",
+      "take": [
+        "OCCU Bishop of Auxerre",
+        "FAMC @F_LAA_B209_HUGH_RAINGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_RAINGARDE",
+      "take": [
+        "FAMS @F_LAA_B209_HUGH_RAINGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147383433",
+      "take": [
+        "FAMS @F_LAA_B209_EUDES_GERBERGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039331113",
+      "take": [
+        "SOUR @S_LAA_B209_HUGH_CAPET@",
+        "NOTE Documentary chronology places birth about 940, birthplace unknown. Inherited Jan 941 Angoulême and Paris birthplaces and two deathplaces are not established. Death 24 Oct 996 is probable, sources range 23–25 Oct."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_EUDES_KING",
+      "take": [
+        "OCCU King of West Francia",
+        "FAMC @F_LAA_B209_ROBERT_EUDES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_JOHANN_OWCZ",
+      "take": [
+        "FAMS @F_LAA_B209_OWCZ_SZWED@",
+        "BIRT",
+        "SOUR @S_LAA_B209_BASIA_6586937@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_MARIANNA_SZWED",
+      "take": [
+        "FAMS @F_LAA_B209_OWCZ_SZWED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B209_FRANCISZEK_OWCZ",
+      "take": [
+        "FAMC @F_LAA_B209_OWCZ_SZWED@"
       ],
       "drop": []
     }
@@ -69995,7 +70110,9 @@
     {
       "id": "F2238",
       "take": [
-        "SOUR @S_LAA_DEEP_ROBERT_I@"
+        "SOUR @S_LAA_DEEP_ROBERT_I@",
+        "SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "NOTE Wife’s identity and children’s mother remain disputed; proposed Adelaide of Tours is not securely the same woman. Do not merge with the separately documented Adélaïde of Tours."
       ],
       "drop": []
     },
@@ -77480,7 +77597,8 @@
     {
       "id": "F_LAA_B208_JACOB_STEP",
       "take": [
-        "NOTE Marriage after the son Jacob’s 1702 birth; Beata is stepmother, his birth mother not established."
+        "NOTE Marriage after the son Jacob’s 1702 birth; Beata is stepmother, his birth mother not established.",
+        "SOUR @S_LAA_B209_OULU_MARRIAGE1727@"
       ],
       "drop": []
     },
@@ -77494,6 +77612,57 @@
     {
       "id": "F_LAA_B208_HENRIK_CHRISTINA",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1525",
+      "take": [
+        "CHIL @I_LAA_B209_OTTO@",
+        "SOUR @S_LAA_B209_HUGH_GREAT@",
+        "MARR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_HUGH_CHILDREN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_HUGH_RAINGARDE",
+      "take": [
+        "NOTE Parentage explicitly named; no marriage asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_RICHARD_EMME",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_EUDES_GERBERGE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F2088",
+      "take": [
+        "SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "NOTE Inherited Rupert and Waltrada parentage widely proposed but not established; 834/836–837 documents are indirect evidence."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_ROBERT_EUDES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B209_OWCZ_SZWED",
+      "take": [
+        "SOUR @S_LAA_B209_BASIA_8501230@"
+      ],
       "drop": []
     }
   ],

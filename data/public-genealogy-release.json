@@ -5180,7 +5180,8 @@
         "1 FAMS @F_LAA_RODOWSKI_OWCZARZAK_1910@",
         "1 DEAT\n2 DATE 28 JUN 1967\n2 PLAC Września, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_7509771@",
         "1 SOUR @S_LAA_BASIA_7509771@",
-        "1 SOUR @S_LAA_BASIA_7529785@"
+        "1 SOUR @S_LAA_BASIA_7529785@",
+        "1 FAMC @F_LAA_B209_OWCZ_SZWED@"
       ]
     },
     {
@@ -30935,7 +30936,9 @@
         "1 NAME Hugues /Robertien/\n2 GIVN Hugues\n2 SURN Robertien",
         "1 NAME Hugues Magnus Of The /Franks/\n2 GIVN Hugues Magnus Of The\n2 SURN Franks",
         "1 DEAT\n2 DATE BET 16 JUN 956 AND 17 JUN 956\n2 SOUR @S_LAA_HUGUES_GRAND_HENRYPROJECT@",
-        "1 SOUR @S_LAA_HUGUES_GRAND_HENRYPROJECT@"
+        "1 SOUR @S_LAA_HUGUES_GRAND_HENRYPROJECT@",
+        "1 FAMS @F_LAA_B209_HUGH_CHILDREN@",
+        "1 FAMS @F_LAA_B209_HUGH_RAINGARDE@"
       ]
     },
     {
@@ -98278,16 +98281,24 @@
       "add": [
         "1 DEAT\n2 DATE 15 JUN 923\n2 PLAC Soissons, Aisne, France",
         "1 SOUR @S_LAA_DEEP_ROBERT_I@",
-        "1 FAMS @F_LAA_B195_ROBERT_DAUGHTER@"
+        "1 FAMS @F_LAA_B195_ROBERT_DAUGHTER@",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@"
       ]
     },
     {
       "id": "I350133288828",
       "kind": "INDI",
       "before": "b1caf70f463b62521fe3904e2ece11bbcedc7d395addafa573576f3e84e8f43d",
-      "drop": [],
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_DEEP_ROBERT_STRONG@"
+        "1 SOUR @S_LAA_DEEP_ROBERT_STRONG@",
+        "1 BIRT\n2 DATE BEF 866",
+        "1 DEAT\n2 DATE 866\n2 PLAC Brissarthe, Anjou, France",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "1 FAMS @F_LAA_B209_ROBERT_EUDES@"
       ]
     },
     {
@@ -98299,7 +98310,8 @@
         "1 DEAT"
       ],
       "add": [
-        "1 SOUR @S_LAA_DEEP_ROBERT_STRONG@"
+        "1 SOUR @S_LAA_DEEP_ROBERT_STRONG@",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@"
       ]
     },
     {
@@ -129893,7 +129905,8 @@
         "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_I@",
         "1 FAMS @F_LAA_B188_RICHARD_GUNNOR@",
         "1 FAMC @F_LAA_B188_WILLIAM_SPROTA@",
-        "1 SOUR @S_LAA_B188_FLODOARD405@"
+        "1 SOUR @S_LAA_B188_FLODOARD405@",
+        "1 FAMS @F_LAA_B209_RICHARD_EMME@"
       ]
     },
     {
@@ -136588,7 +136601,8 @@
         "1 SEX M",
         "1 SOUR @S_LAA_B208_OULU_RK1731_238@",
         "1 FAMS @F_LAA_B208_JACOB_FATHER@",
-        "1 FAMS @F_LAA_B208_JACOB_STEP@"
+        "1 FAMS @F_LAA_B208_JACOB_STEP@",
+        "1 SOUR @S_LAA_B209_OULU_MARRIAGE1727@"
       ]
     },
     {
@@ -136600,7 +136614,8 @@
         "1 NAME Beata Andersdotter /Karck/",
         "1 SEX F",
         "1 SOUR @S_LAA_B208_OULU_RK1731_238@",
-        "1 FAMS @F_LAA_B208_JACOB_STEP@"
+        "1 FAMS @F_LAA_B208_JACOB_STEP@",
+        "1 SOUR @S_LAA_B209_OULU_MARRIAGE1727@"
       ]
     },
     {
@@ -136722,6 +136737,157 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B208_OULU_RK1760@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_OTTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto /Robertien/ Duke of Burgundy",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 23 FEB 965",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMC @F1525@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_EUDES_HENRI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes Henri /Robertien/ Duke of Burgundy",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 15 OCT 1002",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMC @F_LAA_B209_HUGH_CHILDREN@",
+        "1 FAMS @F_LAA_B209_EUDES_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_BEATRIX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Béatrix /Robertien/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 23 SEP 987",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMC @F_LAA_B209_HUGH_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_EMME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Emme /Robertien/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 18 MAR 968",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMC @F_LAA_B209_HUGH_CHILDREN@",
+        "1 FAMS @F_LAA_B209_RICHARD_EMME@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_HERIBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heribert /Robertien/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 23 AUG 996",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMC @F_LAA_B209_HUGH_RAINGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_RAINGARDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raingarde //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 FAMS @F_LAA_B209_HUGH_RAINGARDE@"
+      ]
+    },
+    {
+      "id": "I350147383433",
+      "kind": "INDI",
+      "before": "eb5959d30345d077771eb1e7baa0a7efd108aed1d7ee62fbe5890889beb5fb4b",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B209_EUDES_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I350039331113",
+      "kind": "INDI",
+      "before": "33f0fdcef5d78ff461ae81f6112186ec40beee88f8801eb6f84ffe66b061a23b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B209_HUGH_CAPET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_EUDES_KING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes /Robertien/ King of West Francia",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 898",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@",
+        "1 FAMC @F_LAA_B209_ROBERT_EUDES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_JOHANN_OWCZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johann /Owczarzak/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B209_BASIA_7521833@",
+        "1 FAMS @F_LAA_B209_OWCZ_SZWED@",
+        "1 BIRT\n2 DATE 1862\n2 PLAC Targowa Górka, Poland",
+        "1 SOUR @S_LAA_B209_BASIA_6586937@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_MARIANNA_SZWED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Szwed/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1870\n2 PLAC Poland",
+        "1 SOUR @S_LAA_B209_BASIA_7521833@",
+        "1 FAMS @F_LAA_B209_OWCZ_SZWED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B209_FRANCISZEK_OWCZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszek /Owczarzak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1905\n2 PLAC Poland",
+        "1 DEAT\n2 DATE 12 DEC 1984\n2 PLAC Targowa Górka, Poland",
+        "1 SOUR @S_LAA_B209_BASIA_8501230@",
+        "1 FAMC @F_LAA_B209_OWCZ_SZWED@"
       ]
     },
     {
@@ -173295,7 +173461,8 @@
       "before": "ed593f79f8475736e8641c55bbea179bd1a3f4eef4f1d7bad83b4213c4dbd93b",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_DEEP_ROBERT_I@"
+        "1 SOUR @S_LAA_DEEP_ROBERT_I@",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@"
       ]
     },
     {
@@ -187084,7 +187251,8 @@
         "1 HUSB @I_LAA_B208_JACOB_SR@",
         "1 WIFE @I_LAA_B208_BEATA_KARCK@",
         "1 MARR\n2 DATE 12 MAR 1727\n2 PLAC Oulu, Finland",
-        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT1731@"
+        "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT1731@",
+        "1 SOUR @S_LAA_B209_OULU_MARRIAGE1727@"
       ]
     },
     {
@@ -187114,6 +187282,100 @@
         "1 CHIL @I_LAA_B208_JOHAN_H@",
         "1 CHIL @I_LAA_B208_ANNA_H@",
         "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "F1525",
+      "kind": "FAM",
+      "before": "e0df3f968fba7b9ba07b5ed129ef5ed1e326f85f2759b57155eaf2dba1fbc12f",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B209_OTTO@",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@",
+        "1 MARR\n2 DATE BEF 15 SEP 937"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_HUGH_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331153@",
+        "1 CHIL @I_LAA_B209_EUDES_HENRI@",
+        "1 CHIL @I_LAA_B209_BEATRIX@",
+        "1 CHIL @I_LAA_B209_EMME@",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_HUGH_RAINGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331153@",
+        "1 WIFE @I_LAA_B209_RAINGARDE@",
+        "1 CHIL @I_LAA_B209_HERIBERT@",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_RICHARD_EMME",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_RICHARD_I@",
+        "1 WIFE @I_LAA_B209_EMME@",
+        "1 MARR\n2 DATE 960",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_EUDES_GERBERGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B209_EUDES_HENRI@",
+        "1 WIFE @I350147383433@",
+        "1 SOUR @S_LAA_B209_HUGH_GREAT@"
+      ]
+    },
+    {
+      "id": "F2088",
+      "kind": "FAM",
+      "before": "3e77411c28c3096edf13cd7f07e1351db98fb322da02fa8463681296afe208b5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_ROBERT_EUDES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350133288828@",
+        "1 CHIL @I_LAA_B209_EUDES_KING@",
+        "1 SOUR @S_LAA_B209_ROBERT_FORTIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B209_OWCZ_SZWED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B209_JOHANN_OWCZ@",
+        "1 WIFE @I_LAA_B209_MARIANNA_SZWED@",
+        "1 CHIL @I_LAA_JOZEFA_OWCZARZAK_1891@",
+        "1 CHIL @I_LAA_B209_FRANCISZEK_OWCZ@",
+        "1 MARR\n2 DATE 1888\n2 PLAC Nekla, Poland",
+        "1 SOUR @S_LAA_B209_BASIA_7521833@",
+        "1 SOUR @S_LAA_B209_BASIA_8501230@"
       ]
     },
     {
@@ -226070,6 +226332,16 @@
       ]
     },
     {
+      "id": "S_LAA_B209_ROBERT_FORTIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annales Bertiniani 866 p.84 and Regino Chronicon 867 pp.92–93: Robert killed at Brissarthe in 866 and left two sons, Eudes and Robert. Henry Project distinguishes uncertain parentage and disputed wife Adelaide.",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober100.htm"
+      ]
+    },
+    {
       "id": "S_LAA_DEEP_ROBERT_STRONG",
       "kind": "SOUR",
       "before": null,
@@ -242560,6 +242832,16 @@
       ]
     },
     {
+      "id": "S_LAA_B209_OULU_MARRIAGE1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Oulu marriage IK136 scan107 right, 12 March 1727, burgher Jacob Jacobsson Niska married widow Beata Karck.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulu/syntyneet-vihityt-kuolleet_1722-1729_tksrk_ik136/107.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B208_OULU_TRANSCRIPT1731",
       "kind": "SOUR",
       "before": null,
@@ -242567,6 +242849,56 @@
       "add": [
         "1 TITL Oulu RK1731 pp169 and238 detailed source-citing transcription: Anna Isaksdotter Sinius b1689 Sotkamo, stepwife Beata Andersdotter Karck marriage 12 Mar 1727.",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulu_rk1731"
+      ]
+    },
+    {
+      "id": "S_LAA_B209_HUGH_GREAT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales 954 p.139, 960 pp.148–149, 965 p.156; Gesta pontificum Autissiodorensium ch.47 pp.382–383 identify Hugues le Grand’s children and Heribert’s mother. Henry Project documentary reconstruction.",
+        "1 WWW https://fasg.org/projects/henryproject/data/hugh1001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B209_HUGH_CAPET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Hugh Capet chronology: birth about 940, birthplace unknown; death 23–25 Oct 996 (24 probable), burial Saint-Denis.",
+        "1 WWW https://fasg.org/projects/henryproject/data/hugh1002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B209_BASIA_7521833",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7521833, Nekla 1888 marriage Johann Owczarzak age26 and Marianna Szwed age18, 53/1908/3/44 scan46; exact parents from daughter birth and 1910 marriage; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkwOF8zXzQ0XzQ2XzFfX18xODg4XzVmZmU5YTA2OTExODZiNWYxOWRkM2Y1MDJjZWVhMjUzX3VzY19i"
+      ]
+    },
+    {
+      "id": "S_LAA_B209_BASIA_6586937",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 6586937, 1862 Targowa Górka baptism act26, 3529/1/132 scan5, parents match 1888 marriage; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzUyOV8xXzEzMl81XzNfX18xODYyXzZlMjVmN2JjZDdhZTJlY2NiOTFjNDMxYWZjZWY0MDViX2thdF9h"
+      ]
+    },
+    {
+      "id": "S_LAA_B209_BASIA_8501230",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 8501230, 1931 marriage Franciszek Owczarzak age26, parents Johann and Marianna, marginal death12 Dec1984 Targowa Górka act46/1984, 1908/3/341 scan43; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkwOF8zXzM0MV80M18xX19fMTkzMV80NjljZmYzZmQ1ODg4MTUxMzdiNDUxZjRkMTQyM2YyMF91c2NfYg"
       ]
     },
     {

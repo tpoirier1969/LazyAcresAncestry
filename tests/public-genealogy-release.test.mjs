@@ -12,6 +12,22 @@ const after=parseGedcomFamilies(afterText), before=parseGedcomFamilies(raw);
 assert.equal(after.individuals.size,before.individuals.size+patch.entries.filter(e=>e.kind==='INDI'&&e.before===null).length-patch.entries.filter(e=>e.kind==='INDI'&&e.retire).length);
 assert.equal(after.families.size,before.families.size+patch.entries.filter(e=>e.kind==='FAM'&&e.before===null).length-patch.entries.filter(e=>e.kind==='FAM'&&e.retire).length);
 assert.deepEqual(validateGedcomFamilyGraph(after),[]);
+assert(!after.individuals.has('I352054759572')&&!after.families.has('F2595'));
+assert(patch.aliases.some(([a,b])=>a==='I352054759572'&&b==='I40538616718'));
+assert(after.families.get('F51').children.includes('I40538616719'));
+assert(after.individuals.get('I40538616719').famc.some(f=>f.familyId==='F51'));
+assert(!after.individuals.get('I40538616719').famc.some(f=>f.familyId==='F2595'));
+for(const id of ['I40538615588','I40538615593','I40538615591']){
+ assert(after.families.get('F_LAA_B248_SAKKO_PEHR').children.includes(id));
+ assert(!after.families.get('F380').children.includes(id));
+ assert(after.individuals.get(id).famc.some(f=>f.familyId==='F_LAA_B248_SAKKO_PEHR'));
+}
+assert(after.families.get('F_LAA_B248_SAKKO_PEHR').wife==='I40538616295');
+assert(after.families.get('F1234').children.includes('I40538616295'));
+assert(!after.families.get('F1459').children.includes('I40538616295'));
+assert(after.families.get('F_LAA_B248_CUSSON_FR').children.includes('I352460269363'));
+assert(after.families.get('F_LAA_B248_FOUBERT_FR').children.includes('I352460269372'));
+
 assert.equal(after.families.get('F_LAA_B148_DAVID_BUJOLD').husb,'I_LAA_H1445_CHICHE_2');
 assert.deepEqual(after.families.get('F_LAA_B148_DAVID_BUJOLD').children,['I_LAA_B148_571681','I_LAA_B148_2071709','I_LAA_B148_2071713','I_LAA_B148_904279','I_LAA_B148_482697','I_LAA_B148_1608054']);
 assert.deepEqual(after.families.get('F_LAA_B148_482696').children,[]);

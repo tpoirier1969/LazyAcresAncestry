@@ -53704,7 +53704,9 @@
         "1 DEAT\n2 DATE 13 OCT 1717\n2 PLAC Varennes, Québec",
         "1 BURI\n2 DATE 14 OCT 1717\n2 PLAC Varennes, Québec",
         "1 SOUR @S_LAA_H0745H_FRANCOISE@",
-        "1 FAMS @F_LAA_H0745H_CUSSON@"
+        "1 FAMS @F_LAA_H0745H_CUSSON@",
+        "1 FAMC @F2044@",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
       ]
     },
     {
@@ -68280,7 +68282,9 @@
         "1 BAPM\n2 DATE 25 SEP 1725\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H2345R_ELIZABETH@",
         "1 BURI\n2 DATE 12 FEB 1806\n2 PLAC Saint-Sulpice, Québec, Canada\n2 SOUR @S_LAA_H2345R_ELIZABETH@",
         "1 SOUR @S_LAA_H2345R_ELIZABETH@",
-        "1 FAMS @F_LAA_H2345R_ELIZABETH@"
+        "1 FAMS @F_LAA_H2345R_ELIZABETH@",
+        "1 FAMC @F_LAA_B248_MICHELRIV@",
+        "1 SOUR @S_LAA_B248_MICHELRIVET1725@"
       ]
     },
     {
@@ -96589,12 +96593,18 @@
       "kind": "INDI",
       "before": "8aa8566e1f47fceefc2580525c218608a47380a86187e3a60172c675b9fa69a9",
       "drop": [
+        "1 NAME Jean Baptiste /Cusson dit Desormiers/",
         "1 BIRT",
         "1 DEAT"
       ],
       "add": [
-        "1 BIRT\n2 DATE 11 NOV 1630\n2 PLAC St Marguerite,Rouen,Normandie,France",
-        "1 DEAT\n2 DATE 8 APR 1718\n2 PLAC St Sulpice,,Quebec,Canada"
+        "1 DEAT\n2 DATE 8 APR 1718\n2 PLAC St Sulpice,,Quebec,Canada",
+        "1 NAME Jean /Cusson dit Désormiers/",
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Sainte-Marguerite-sur-Duclair, France\n2 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 BAPM\n2 DATE 11 NOV 1630\n2 PLAC Sainte-Marguerite-sur-Duclair, France\n2 SOUR @S_LAA_B248_CUSSON_ORIG@",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 SOUR @S_LAA_B248_CUSSON_ORIG@",
+        "1 FAMC @F_LAA_B248_CUSSON_FR@"
       ]
     },
     {
@@ -149109,6 +149119,1232 @@
       ]
     },
     {
+      "id": "I40538616719",
+      "kind": "INDI",
+      "before": "e0492e73798162d10ef55b3889c8666f23413cfcdc81d5dc69b0773b2946b568",
+      "drop": [
+        "1 FAMC @F2595@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I40538616718",
+      "kind": "INDI",
+      "before": "2963778169ce921e430a7e0b95d4a4a191fec00843c14cdb1b87c4a2b455817f",
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Rivet/",
+        "1 SOUR @S_LAA_B248_RIV_PIERRE@"
+      ]
+    },
+    {
+      "id": "I40538616729",
+      "kind": "INDI",
+      "before": "f6ce8fc284e2d49a5a720caadd6938838fad5ad6647bab5c0d697bcd9d9eb754",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT",
+        "1 BURI"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1684\n2 PLAC Québec\n2 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 DEAT\n2 DATE BEF 6 JAN 1777\n2 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 BURI\n2 DATE 6 JAN 1777\n2 PLAC Saint-Sulpice, Québec\n2 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 SOUR @S_LAA_B248_RIV_NIC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JOSEPH_RIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JAN 1727\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMC @F34@",
+        "1 FAMS @F_LAA_B248_JOSEPHAG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CATH_RIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Rivet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1734\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMC @F34@",
+        "1 FAMS @F_LAA_B248_CATHLAT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_LOUIS_RIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 OCT 1736\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 25 JUN 1786",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMC @F34@",
+        "1 FAMS @F_LAA_B248_LOUISGOU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JOSEPHTE_RIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephte /Rivet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 AUG 1741\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 6 JUN 1827",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMC @F34@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CATHLAT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Latouche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMS @F_LAA_B248_CATHLAT@"
+      ]
+    },
+    {
+      "id": "I40538616728",
+      "kind": "INDI",
+      "before": "9fcf8887e617fc93ddaacc24c004e5e6059a12474382ec0f1a4700eb093a0514",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1642\n2 PLAC La Rochelle, France\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 BAPM\n2 DATE 14 FEB 1642\n2 PLAC Sainte-Marguerite, La Rochelle, France\n2 SOUR @S_LAA_B248_RIV_ORIG@",
+        "1 DEAT\n2 DATE BET 2 MAR 1710 AND 30 JAN 1712\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_ORIG@"
+      ]
+    },
+    {
+      "id": "I352460269347",
+      "kind": "INDI",
+      "before": "25019c89a54406d27d3075ce12c3c922e53ba394f50d89aa8f45637b1d5f3ec8",
+      "drop": [
+        "1 NAME Nicolas Jacques /Rivest I. Rivet I. Rivais I. Rive/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Jacques /Rivet/",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 DEAT\n2 DATE BEF 1667\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_ORIG@"
+      ]
+    },
+    {
+      "id": "I352460269359",
+      "kind": "INDI",
+      "before": "40bd45bd1c12764f855b85c1d52f60cf7518624682afad6369dea397135fe739",
+      "drop": [
+        "1 NAME Marie /Dieury Dore - Rivet/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marie /Guéret/",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 DEAT\n2 DATE BEF 1667\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_ORIG@",
+        "1 NAME Marie /Guerie/"
+      ]
+    },
+    {
+      "id": "I40538615334",
+      "kind": "INDI",
+      "before": "5fd2bd5d6e2fbb3b726d20ca84266fe5e2e70bca444a6838422688c5ee9a23c6",
+      "drop": [
+        "1 NAME Marie Madeleine Moise /Cusson Severin/"
+      ],
+      "add": [
+        "1 NAME Marie-Madeleine /Cusson/",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARIEFR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Rivet/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 16 JAN 1639\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMC @F2049@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JEANFR1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Rivet/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 8 JAN 1640\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMC @F2049@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_RENEEFR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /Rivet/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 27 MAR 1644\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMC @F2049@",
+        "1 FAMS @F_LAA_B248_LUCAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JEANNEFR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Rivet/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 20 OCT 1647\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMC @F2049@",
+        "1 FAMS @F_LAA_B248_ALLAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JEANFR2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Rivet/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 2 NOV 1650\n2 PLAC La Rochelle, France",
+        "1 BURI\n2 DATE 4 OCT 1652",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMC @F2049@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_LUCAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Germain /Lucas/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMS @F_LAA_B248_LUCAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_ALLAIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Allain/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 FAMS @F_LAA_B248_ALLAIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARIERIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Rivet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1674\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_MARIERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARIERIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Deneau dit Detailly/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_MARIERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_RENERIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 AUG 1678\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 6 AUG 1678\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BURI\n2 DATE 30 JAN 1735",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_RENERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_RENERIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Deneau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_RENERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARGUERITERIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Rivet/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1683\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 19 AUG 1732",
+        "1 BURI\n2 DATE 20 AUG 1732",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_MARGUERITERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARGUERITERIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Normandin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_MARGUERITERIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PIERRERIV1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Rivet/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 19 MAY 1683\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CHARLESRIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 AUG 1685\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 16 AUG 1685\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BURI\n2 DATE 5 SEP 1760",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_CHARLESRIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CHARLESRIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josèphe /Marais/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_CHARLESRIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PIERRERIV2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 NOV 1687\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 29 NOV 1687\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 DEAT\n2 DATE 24 NOV 1753",
+        "1 BURI\n2 DATE 25 NOV 1753",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_PIERRERIV2@",
+        "1 FAMS @F_LAA_B248_PIERRERIV2_2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PIERRERIV2_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Morisseau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_PIERRERIV2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MICHELRIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 NOV 1689\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 30 NOV 1689\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BURI\n2 DATE 5 FEB 1753",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_MICHELRIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MICHELRIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Urbain dit Foucro/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_MICHELRIV@",
+        "1 NAME Marie-Hélène /Foucrault/",
+        "1 BIRT\n2 DATE 14 FEB 1696\n2 PLAC Québec\n2 SOUR @S_LAA_B248_MICHELRIVET1725@",
+        "1 DEAT\n2 DATE 12 DEC 1736\n2 PLAC Québec\n2 SOUR @S_LAA_B248_MICHELRIVET1725@",
+        "1 SOUR @S_LAA_B248_MICHELRIVET1725@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_ALEXISRIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1692\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 17 SEP 1757",
+        "1 BURI\n2 DATE 19 SEP 1757",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@",
+        "1 FAMS @F_LAA_B248_ALEXISRIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_ALEXISRIV_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Migneron/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_ALEXISRIV@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PAULRIV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Paul /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 MAY 1697\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 27 MAY 1697\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MAURICERIV_1678",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maurice /Rivet/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1678",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMC @F732@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PIERRERIV2_SP2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Philippe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 FAMS @F_LAA_B248_PIERRERIV2_2@"
+      ]
+    },
+    {
+      "id": "I40538616724",
+      "kind": "INDI",
+      "before": "3969ed2a6c648c76faf86ec34986dccbbd1992d3fc135423227fb2e7d54e3c02",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_H0645H_RIVET@",
+        "1 SOUR @S_LAA_B248_RIV_MAD@"
+      ]
+    },
+    {
+      "id": "I352460269372",
+      "kind": "INDI",
+      "before": "a0d95a7077ad521ee81efd00e14e6895553bc55853fe85df5a19be63b20ebbbe",
+      "drop": [
+        "1 NAME Marie Marguerite /Foubert/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Marie /Foubert/",
+        "1 BIRT\n2 DATE ABT 1640\n2 PLAC Rouen, France\n2 SOUR @S_LAA_B248_FOUBERT@",
+        "1 BAPM\n2 DATE 13 JUL 1640\n2 PLAC Saint-Vivien, Rouen, France\n2 SOUR @S_LAA_B248_FOUBERT@",
+        "1 DEAT\n2 DATE AFT 21 JAN 1715\n2 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 SOUR @S_LAA_B248_FOUBERT@",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F_LAA_B248_FOUBERT_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JEAN_CUSSON_FR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Cusson/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMS @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JACQUELINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacqueline /Pépin ou Pupin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1610",
+        "1 BURI\n2 DATE 29 APR 1664",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMS @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSONFR_ROB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /Cusson/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 9 FEB 1634\n2 PLAC Sainte-Marguerite-sur-Duclair, France",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMC @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSONFR_DEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denis /Cusson/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 25 MAR 1636\n2 PLAC Sainte-Marguerite-sur-Duclair, France",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMC @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSONFR_MIC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Cusson/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 14 APR 1643\n2 PLAC Sainte-Marguerite-sur-Duclair, France",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMC @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSONFR_MAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martin /Cusson/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 FAMC @F_LAA_B248_CUSSON_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PHILIPPE_FOUB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Philippe /Foubert/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_FOUBERT@",
+        "1 FAMS @F_LAA_B248_FOUBERT_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_JEFFINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeffine /Rivière/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1611",
+        "1 DEAT\n2 DATE 24 APR 1680",
+        "1 SOUR @S_LAA_B248_FOUBERT@",
+        "1 FAMS @F_LAA_B248_FOUBERT_FR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_MARIE_FOUB_SIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Foubert/",
+        "1 SEX F",
+        "1 BAPM\n2 DATE 8 JAN 1647\n2 PLAC Rouen, France",
+        "1 SOUR @S_LAA_B248_FOUBERT@",
+        "1 FAMC @F_LAA_B248_FOUBERT_FR@"
+      ]
+    },
+    {
+      "id": "I352460271054",
+      "kind": "INDI",
+      "before": "a669eddb1efbb2e7f80e3b8d0a8208b669433fafb530443da65af25022457143",
+      "drop": [],
+      "add": [
+        "1 FAMC @F2044@",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1660\n2 PLAC Québec",
+        "1 BURI\n2 DATE 18 DEC 1712",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEAN_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Aubuchon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1662\n2 PLAC Québec",
+        "1 BURI\n2 DATE 19 DEC 1720",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_MM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MM_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ange /Lefebvre dit Descoteaux/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_MM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1663\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 19 MAR 1738",
+        "1 BURI\n2 DATE 20 MAR 1738",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE2@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE3@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEANNE_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Briault dit Barreau/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_ELIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1665\n2 PLAC Québec",
+        "1 BURI\n2 DATE 28 MAY 1711",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_ELIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_ELIS_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Aubuchon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_ELIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MICHELLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michelle /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1666\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 9 APR 1751",
+        "1 BURI\n2 DATE 10 APR 1751",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_MICHELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MICHELLE_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Adhémar/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_MICHELLE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1667\n2 PLAC Québec",
+        "1 DEAT\n2 DATE BEF 1681",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1670\n2 PLAC Québec",
+        "1 BURI\n2 DATE 15 AUG 1689",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_MARG@",
+        "1 FAMS @F_LAA_B248_CUSSON_MARG2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MARG_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Aubuchon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_MARG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1671\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 8 FEB 1740",
+        "1 BURI\n2 DATE 10 FEB 1740",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JB_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Rochereau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JB@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Jeanne /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 JAN 1674\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 4 JAN 1674\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_MJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MJ_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Joliet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_MJ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 OCT 1675\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 BAPM\n2 DATE 10 OCT 1675\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 DEAT\n2 DATE 30 JAN 1701",
+        "1 BURI\n2 DATE 31 JAN 1701",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_ANTOINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antoine /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1677\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_ANGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ange /Cusson/",
+        "1 SEX M",
+        "1 BAPM\n2 DATE 7 APR 1679\n2 PLAC Cap-de-la-Madeleine, Québec",
+        "1 DEAT\n2 DATE 21 JAN 1748",
+        "1 BURI\n2 DATE 22 JAN 1748",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_ANGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_ANGE_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Bariteau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_ANGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Cusson/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1682\n2 PLAC Québec",
+        "1 BURI\n2 DATE 12 APR 1760",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JOSEPH_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Bousquet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JOSEPH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_CATH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Cusson/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1683\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 19 AUG 1767",
+        "1 BURI\n2 DATE 20 AUG 1767",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMC @F2044@",
+        "1 FAMS @F_LAA_B248_CUSSON_CATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_CATH_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Thibierge/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_CATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEANNE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joachim /Leber/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_JEANNE3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Guérin dit Lafontaine/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_JEANNE3@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_CUSSON_MARG2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Barbier/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 FAMS @F_LAA_B248_CUSSON_MARG2@"
+      ]
+    },
+    {
+      "id": "I40538615554",
+      "kind": "INDI",
+      "before": "e93112fb445558136ab87c670f580f23dfc5920a4bdc4dc52a24600be411b75a",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 14 JUN 1866\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B248_HELLMANDEATH@",
+        "1 BURI\n2 DATE 16 JUN 1866\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B248_HELLMANDEATH@",
+        "1 SOUR @S_LAA_B248_HELLMANDEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_HARONEN_SOFIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sofia Katarina /Härönen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 MAY 1883\n2 PLAC Liminka, Finland",
+        "1 BAPM\n2 DATE 23 MAY 1883\n2 PLAC Liminka, Finland",
+        "1 SOUR @S_LAA_B248_LIMINKA46@",
+        "1 FAMC @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_HARONEN_WAINO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wäinö Isak /Härönen/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 NOV 1885\n2 PLAC Liminka, Finland",
+        "1 BAPM\n2 DATE 6 DEC 1885\n2 PLAC Liminka, Finland",
+        "1 SOUR @S_LAA_B248_LIMINKA76@",
+        "1 FAMC @F_LAA_JOHAN_HARONEN_BEATA_HELLMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PAHL_SAKKO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Påhl Påhlsson /Sakko/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 FEB 1766",
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 FAMS @F_LAA_B248_SAKKO_PEHR@"
+      ]
+    },
+    {
+      "id": "I40538615588",
+      "kind": "INDI",
+      "before": "8774b3e60d8d32b21839d5d2c6dd5e6252fb47bdd33debe768e6932120e54789",
+      "drop": [
+        "1 FAMC @F380@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 FAMC @F_LAA_B248_SAKKO_PEHR@"
+      ]
+    },
+    {
+      "id": "I40538615593",
+      "kind": "INDI",
+      "before": "5658b18e3f44f106ba55558371fdafd43dd8e46658699b89e24e92d2eedc84ea",
+      "drop": [
+        "1 FAMC @F380@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 FAMC @F_LAA_B248_SAKKO_PEHR@"
+      ]
+    },
+    {
+      "id": "I40538615591",
+      "kind": "INDI",
+      "before": "2a02d6ddde16319f02ba064773836bfe3a174f74d0d2ef855e46b8ede91d3c91",
+      "drop": [
+        "1 FAMC @F380@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 FAMC @F_LAA_B248_SAKKO_PEHR@"
+      ]
+    },
+    {
+      "id": "I40538616295",
+      "kind": "INDI",
+      "before": "ceac8966797df146575ef6d7fe91389573a321f5fe177ce42092c8360c6a6715",
+      "drop": [
+        "1 FAMC @F1459@"
+      ],
+      "add": [
+        "1 FAMS @F_LAA_B248_SAKKO_PEHR@",
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 FAMC @F1234@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1763SCAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_SAKKO_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Påhlsdotter /Sakko/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JUL 1804\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 28 OCT 1807",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 FAMC @F_LAA_B248_SAKKO_PEHR@"
+      ]
+    },
+    {
+      "id": "I350191919987",
+      "kind": "INDI",
+      "before": "2e6f5d0050eb6a33c3ce2fedb35b45963b3311c5fa707b0e6c16e0c449816a60",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@"
+      ]
+    },
+    {
+      "id": "I350191909240",
+      "kind": "INDI",
+      "before": "81b59f2893d144c102ebb670677b086c59428f472c7ed6f04d1f8c2b42ba6a40",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_PEHKONEN_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Pehrsdotter /Pehkonen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 NOV 1773\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@",
+        "1 FAMC @F1234@"
+      ]
+    },
+    {
+      "id": "I352251009468",
+      "kind": "INDI",
+      "before": "5828c1cfe7f72141130446d81526ca4c44132135fce6f8fc53061443881498d7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B248_AGATHE1736@",
+        "1 BURI\n2 DATE 29 NOV 1759\n2 PLAC Varennes, Québec\n2 SOUR @S_LAA_B248_AGATHE1736@",
+        "1 FAMS @F_LAA_B248_JOSEPHAG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B248_LOUISGOU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Goulet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 FAMS @F_LAA_B248_LOUISGOU@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -150102,7 +151338,9 @@
         "1 CHIL @I_LAA_HARONEN_JOHAN_1878@",
         "1 CHIL @I_LAA_HARONEN_JAKOB_EMIL_1880@",
         "1 SOUR @S_LAA_LIMINKA_LASTENKIRJA_HARONEN_1875@",
-        "1 MARR\n2 DATE 31 OCT 1875\n2 PLAC Liminka, Finland\n2 SOUR @S_LAA_LIMINKA_COMMUNION_BEATA_HELLMAN_HARONEN@"
+        "1 MARR\n2 DATE 31 OCT 1875\n2 PLAC Liminka, Finland\n2 SOUR @S_LAA_LIMINKA_COMMUNION_BEATA_HELLMAN_HARONEN@",
+        "1 CHIL @I_LAA_B248_HARONEN_SOFIA@",
+        "1 CHIL @I_LAA_B248_HARONEN_WAINO@"
       ]
     },
     {
@@ -166836,9 +168074,23 @@
       "id": "F732",
       "kind": "FAM",
       "before": "38d707d11670e5b423768165cc2906ed022afaa3882a2ed26c6115bfb8159b0e",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
-        "1 CHIL @I_LAA_H0645H_MAURICE_RIVET@"
+        "1 CHIL @I_LAA_H0645H_MAURICE_RIVET@",
+        "1 MARR\n2 DATE ABT 1671\n2 PLAC Québec\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 CHIL @I_LAA_B248_MARIERIV@",
+        "1 CHIL @I_LAA_B248_RENERIV@",
+        "1 CHIL @I_LAA_B248_MARGUERITERIV@",
+        "1 CHIL @I_LAA_B248_PIERRERIV1@",
+        "1 CHIL @I_LAA_B248_CHARLESRIV@",
+        "1 CHIL @I_LAA_B248_PIERRERIV2@",
+        "1 CHIL @I_LAA_B248_MICHELRIV@",
+        "1 CHIL @I_LAA_B248_ALEXISRIV@",
+        "1 CHIL @I_LAA_B248_PAULRIV@",
+        "1 CHIL @I_LAA_B248_MAURICERIV_1678@"
       ]
     },
     {
@@ -166851,7 +168103,8 @@
         "1 WIFE @I350134541690@",
         "1 MARR\n2 DATE 24 NOV 1722\n2 PLAC Repentigny, Québec",
         "1 SOUR @S_LAA_H0645H_MARG@",
-        "1 SOUR @S_LAA_H0545_GFAN6917@"
+        "1 SOUR @S_LAA_H0545_GFAN6917@",
+        "1 CHIL @I40538616724@"
       ]
     },
     {
@@ -203241,6 +204494,485 @@
       ]
     },
     {
+      "id": "F51",
+      "kind": "FAM",
+      "before": "ce5bd49a595c392658a49e50845ab94e4bc76f0923f182eca3a27a55eb15320b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B248_RIV_PIERRE@"
+      ]
+    },
+    {
+      "id": "F34",
+      "kind": "FAM",
+      "before": "55375385cdb3b2c40765c027bbed1d933bcccd93921df425570f0d243b8e4ee1",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 MARR\n2 DATE 19 JUN 1719\n2 PLAC Repentigny, Québec\n2 SOUR @S_LAA_B248_RIV_NIC@",
+        "1 CHIL @I_LAA_B248_JOSEPH_RIV@",
+        "1 CHIL @I_LAA_B248_CATH_RIV@",
+        "1 CHIL @I_LAA_B248_LOUIS_RIV@",
+        "1 CHIL @I_LAA_B248_JOSEPHTE_RIV@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CATHLAT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CATHLAT@",
+        "1 WIFE @I_LAA_B248_CATH_RIV@",
+        "1 SOUR @S_LAA_B248_RIV_NIC@"
+      ]
+    },
+    {
+      "id": "F2049",
+      "kind": "FAM",
+      "before": "b4db1441aab2e0097bc46040db2d386cbaaadc544ffb1499840c254185537a30",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 25 AUG 1637\n2 PLAC Sainte-Marguerite, La Rochelle, France\n2 SOUR @S_LAA_B248_RIV_FO@",
+        "1 SOUR @S_LAA_B248_RIV_FO@",
+        "1 CHIL @I_LAA_B248_MARIEFR@",
+        "1 CHIL @I_LAA_B248_JEANFR1@",
+        "1 CHIL @I_LAA_B248_RENEEFR@",
+        "1 CHIL @I_LAA_B248_JEANNEFR@",
+        "1 CHIL @I_LAA_B248_JEANFR2@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_LUCAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_LUCAS@",
+        "1 WIFE @I_LAA_B248_RENEEFR@",
+        "1 MARR\n2 DATE ABT 1667\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_ALLAIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_ALLAIN@",
+        "1 WIFE @I_LAA_B248_JEANNEFR@",
+        "1 MARR\n2 DATE ABT 1674\n2 PLAC La Rochelle, France",
+        "1 SOUR @S_LAA_B248_RIV_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_MARIERIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_MARIERIV_SP@",
+        "1 WIFE @I_LAA_B248_MARIERIV@",
+        "1 MARR\n2 DATE 18 APR 1690\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_RENERIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_RENERIV@",
+        "1 WIFE @I_LAA_B248_RENERIV_SP@",
+        "1 MARR\n2 DATE 2 MAR 1710\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_MARGUERITERIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_MARGUERITERIV_SP@",
+        "1 WIFE @I_LAA_B248_MARGUERITERIV@",
+        "1 MARR\n2 DATE 30 JAN 1712\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CHARLESRIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CHARLESRIV@",
+        "1 WIFE @I_LAA_B248_CHARLESRIV_SP@",
+        "1 MARR\n2 DATE 1 FEB 1717\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_PIERRERIV2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_PIERRERIV2@",
+        "1 WIFE @I_LAA_B248_PIERRERIV2_SP@",
+        "1 MARR\n2 DATE 7 MAY 1715\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_MICHELRIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_MICHELRIV@",
+        "1 WIFE @I_LAA_B248_MICHELRIV_SP@",
+        "1 MARR\n2 DATE 18 JAN 1718\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@",
+        "1 CHIL @I_LAA_H2345R_RIVET@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_ALEXISRIV",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_ALEXISRIV@",
+        "1 WIFE @I_LAA_B248_ALEXISRIV_SP@",
+        "1 MARR\n2 DATE 25 FEB 1721\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_PIERRERIV2_2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_PIERRERIV2@",
+        "1 WIFE @I_LAA_B248_PIERRERIV2_SP2@",
+        "1 MARR\n2 DATE 24 JAN 1725\n2 PLAC Montréal, Québec",
+        "1 SOUR @S_LAA_B248_RIV_GFAN@"
+      ]
+    },
+    {
+      "id": "F2044",
+      "kind": "FAM",
+      "before": "3efacc901b1f892cfb1e4c6faa7d6983d3df00b56781bc417a0edb37157da222",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 16 SEP 1656\n2 PLAC Trois-Rivières, Québec\n2 SOUR @S_LAA_B248_CUSSON_FO@",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@",
+        "1 CHIL @I_LAA_H0745H_CUSSON@",
+        "1 CHIL @I352460271054@",
+        "1 CHIL @I_LAA_B248_CUSSON_JEAN@",
+        "1 CHIL @I_LAA_B248_CUSSON_MM@",
+        "1 CHIL @I_LAA_B248_CUSSON_JEANNE@",
+        "1 CHIL @I_LAA_B248_CUSSON_ELIS@",
+        "1 CHIL @I_LAA_B248_CUSSON_MICHELLE@",
+        "1 CHIL @I_LAA_B248_CUSSON_MICHEL@",
+        "1 CHIL @I_LAA_B248_CUSSON_MARG@",
+        "1 CHIL @I_LAA_B248_CUSSON_JB@",
+        "1 CHIL @I_LAA_B248_CUSSON_MJ@",
+        "1 CHIL @I_LAA_B248_CUSSON_PIERRE@",
+        "1 CHIL @I_LAA_B248_CUSSON_ANTOINE@",
+        "1 CHIL @I_LAA_B248_CUSSON_ANGE@",
+        "1 CHIL @I_LAA_B248_CUSSON_JOSEPH@",
+        "1 CHIL @I_LAA_B248_CUSSON_CATH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_FR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_JEAN_CUSSON_FR@",
+        "1 WIFE @I_LAA_B248_JACQUELINE@",
+        "1 CHIL @I352460269363@",
+        "1 CHIL @I_LAA_B248_CUSSONFR_ROB@",
+        "1 CHIL @I_LAA_B248_CUSSONFR_DEN@",
+        "1 CHIL @I_LAA_B248_CUSSONFR_MIC@",
+        "1 CHIL @I_LAA_B248_CUSSONFR_MAR@",
+        "1 SOUR @S_LAA_B248_CUSSON_FO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_FOUBERT_FR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_PHILIPPE_FOUB@",
+        "1 WIFE @I_LAA_B248_JEFFINE@",
+        "1 CHIL @I352460269372@",
+        "1 CHIL @I_LAA_B248_MARIE_FOUB_SIS@",
+        "1 SOUR @S_LAA_B248_FOUBERT@"
+      ]
+    },
+    {
+      "id": "F2431",
+      "kind": "FAM",
+      "before": "9351b0f1ce80229282194b5c3152ae35a285d2f40067eecb7d4de3c7b8eb6b35",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 15 OCT 1708\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JEAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JEAN@",
+        "1 WIFE @I_LAA_B248_CUSSON_JEAN_SP@",
+        "1 MARR\n2 DATE 22 SEP 1689\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_MM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_MM_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_MM@",
+        "1 MARR\n2 DATE ABT 1680\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JEANNE_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_JEANNE@",
+        "1 MARR\n2 DATE 9 NOV 1679\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_ELIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_ELIS_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_ELIS@",
+        "1 MARR\n2 DATE 20 MAR 1688\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_MICHELLE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_MICHELLE_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_MICHELLE@",
+        "1 MARR\n2 DATE 20 JAN 1687\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_MARG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_MARG_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_MARG@",
+        "1 MARR\n2 DATE 18 MAR 1687\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JB",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JB@",
+        "1 WIFE @I_LAA_B248_CUSSON_JB_SP@",
+        "1 MARR\n2 DATE 15 NOV 1700\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_MJ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_MJ_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_MJ@",
+        "1 MARR\n2 DATE 1695\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_ANGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_ANGE@",
+        "1 WIFE @I_LAA_B248_CUSSON_ANGE_SP@",
+        "1 MARR\n2 DATE BEF 1706\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JOSEPH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JOSEPH@",
+        "1 WIFE @I_LAA_B248_CUSSON_JOSEPH_SP@",
+        "1 MARR\n2 DATE 21 JAN 1715\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_CATH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_CATH_SP@",
+        "1 WIFE @I_LAA_B248_CUSSON_CATH@",
+        "1 MARR\n2 DATE 15 FEB 1700\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JEANNE2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JEANNE2@",
+        "1 WIFE @I_LAA_B248_CUSSON_JEANNE@",
+        "1 MARR\n2 DATE 28 JAN 1692\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_JEANNE3",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_JEANNE3@",
+        "1 WIFE @I_LAA_B248_CUSSON_JEANNE@",
+        "1 MARR\n2 DATE 19 NOV 1696\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_CUSSON_MARG2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_CUSSON_MARG2@",
+        "1 WIFE @I_LAA_B248_CUSSON_MARG@",
+        "1 MARR\n2 DATE 25 OCT 1688\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B248_CUSSON_GFAN@"
+      ]
+    },
+    {
+      "id": "F380",
+      "kind": "FAM",
+      "before": "bf9f337799ff01a69faf808d0cdfd30d066b4431159493c060c712572bf10e87",
+      "drop": [
+        "1 CHIL @I40538615588@",
+        "1 CHIL @I40538615593@",
+        "1 CHIL @I40538615591@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_SAKKO_PEHR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_PAHL_SAKKO@",
+        "1 WIFE @I40538616295@",
+        "1 CHIL @I40538615588@",
+        "1 CHIL @I40538615593@",
+        "1 CHIL @I40538615591@",
+        "1 SOUR @S_LAA_B248_VIHANTI1808@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1805@",
+        "1 CHIL @I_LAA_B248_SAKKO_BRITA@"
+      ]
+    },
+    {
+      "id": "F1459",
+      "kind": "FAM",
+      "before": "1390ff05a356c140abf90db26c5c08c5bfe5a359c34c98d16d1f5cc24f1329da",
+      "drop": [
+        "1 CHIL @I40538616295@"
+      ],
+      "add": []
+    },
+    {
+      "id": "F1234",
+      "kind": "FAM",
+      "before": "a7ee98babe30d9e0faa7b2d57feaf3784aac07796f8401af7cc6405333989733",
+      "drop": [],
+      "add": [
+        "1 CHIL @I40538616295@",
+        "1 SOUR @S_LAA_B248_PAAVOLA1763@",
+        "1 MARR\n2 DATE 17 MAY 1769\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B248_PAAVOLA1763@",
+        "1 CHIL @I_LAA_B248_PEHKONEN_BRITA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_JOSEPHAG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_JOSEPH_RIV@",
+        "1 WIFE @I352251009468@",
+        "1 MARR\n2 DATE 22 JAN 1753\n2 PLAC Saint-Sulpice, Québec",
+        "1 SOUR @S_LAA_B248_AGATHE1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B248_LOUISGOU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B248_LOUIS_RIV@",
+        "1 WIFE @I_LAA_B248_LOUISGOU@",
+        "1 MARR\n2 DATE 8 FEB 1762\n2 PLAC Saint-Sulpice, Québec",
+        "1 SOUR @S_LAA_B248_RIV_NIC@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -223446,6 +225178,16 @@
       ]
     },
     {
+      "id": "S_LAA_B248_CUSSON_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN358 / TRI0828 parish repertory, 18 children of Jean Cusson and Marie Foubert, cited dates and marriage unions.",
+        "1 WWW https://francogene.com/triangulation/TRI0828.php"
+      ]
+    },
+    {
       "id": "S_LAA_B126_GFAN7380",
       "kind": "SOUR",
       "before": null,
@@ -230343,6 +232085,16 @@
       "add": [
         "1 TITL NosOrigines 1264285, PRDH birth, death 21 March and burial 22 March 1776; Saint-Sulpice marriage 7 Feb 1752",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=1264285"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_MICHELRIVET1725",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines1264284, PRDH cited parent pair Michel Rivet b25 Nov1689 and Marie-Hélène Foucrault b14 Feb1696 d12 Dec1736; son Michel b24 Sep1725, marriage7 Feb1752 Elisabeth.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivet_Michel&pid=1264284"
       ]
     },
     {
@@ -241721,6 +243473,26 @@
       "add": [
         "1 TITL Detroit Public Library Burton Historical Collection, Wayne County Death Records Index 1945-49, p389, Albert Wilney 26 Jan 1949, Eloise, age 65, box107 file20; original record not inspected.",
         "1 WWW https://d2qp1eesgvzzix.cloudfront.net/uploads/files/Wayne-County-Deaths-1945-49.pdf#page=389"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_CUSSON_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241088, AD76 baptism 11 Nov1630 Sainte-Marguerite-sur-Duclair, parents Jean Cusson and Jacqueline Pépin and four brothers; pre-marriage contract August1656.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/cusson"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_CUSSON_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original baptism 11 Nov1630, Jehan son of Jehan Cusson and Jacqueline, FO241088, AD76 digital image.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241088.jpg"
       ]
     },
     {
@@ -262144,6 +263916,156 @@
       ]
     },
     {
+      "id": "S_LAA_B248_RIV_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 112994, St-Sulpice and 14 Nov 1757 L’Assomption marriage of Pierre Rivet and Thérèse Laperche; cited repertory.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivet_Pierre&pid=112994"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_RIV_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1710, Maurice Rivet and Marie-Madeleine Cusson, children and distinct Pierre born 28 Nov1687; cited parish repertory.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1710"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_RIV_NIC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 44343, cited PRDH and FamilySearch Repentigny 19 Jun 1719 marriage film005470852 image163 fol16; compiled register citations distinguish Nicolas and children.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivet_Nicolas&pid=44343"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_RIV_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 243569, AD17 La Rochelle Sainte-Marguerite, Maurice baptism 14 Feb1642, parents Jacques Rivet and Marie Guéret, siblings, parents’ 25 Aug1637 marriage; contract7 Jan1671.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/rivet/-rivest"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_RIV_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original AD17 La Rochelle Sainte-Marguerite baptism 14 Feb1642 names Jacques Rivet and Marie Guerie; Fichier Origine digital facsimile.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243569.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_RIV_MAD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 110142: Madeleine Rivet, born 4 Nov1727 and spouse Nicolas Perrault, parents Maurice Rivet and Marie Marguerite Langlois.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Rivet_Madeleine&pid=110142"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_FOUBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN4724: Marie Foubert baptized 13 Jul1640 Rouen Saint-Vivien, her parents Philippe Foubert, miller, and Jeffine Rivière; sister Marie 1647.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4724"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_HELLMANDEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola IF:1 p224 scan111 original death register: tenant Simon Hellman died 14 Jun1866 and buried 16 Jun1866.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/kuolleet_1808-1871_mko4-8/111.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_LIMINKA46",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Liminka birth/baptism register p90 scan46 Sofia Katarina, born and baptized 23 May1883, Juho Härönen and Beata Lovisa.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/liminka/syntyneet_1880-1886_mko6-8/46.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_LIMINKA76",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Liminka birth/baptism register p149 scan76 Wäinö Isak, born 28 Nov1885, baptized 6 Dec1885; Juho Härönen and Beata Lovisa.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/liminka/syntyneet_1880-1886_mko6-8/76.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_VIHANTI1808",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vihanti RK1808 p9 Alaperet source-citing transcription: widow Carin Pehrsdr and former husband Påhl Påhlsson Sakko; three first-union children, second husband Simon and his children. Original scan not inspected.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=vihanti_rk1808"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_PAAVOLA1805",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1805 p16 source-citing household transcription: widow Carin, Påhl and Simon; child names and dates; original register index.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1805-1812_mko25-30/hakemisto_1.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_PAAVOLA1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola population register 1763–75 p29 scan38 source-citing transcription lists Pehr Pehrsson and two wives; Carin and Brita daughters of Beata Eriksdr, not wife Elin who died1768. Original scan not visually inspected.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1763-1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_PAAVOLA1763SCAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original population register locator, Paavola VA1755–75 IK408 scan38, p29. Source not visually inspected in this pass.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/vaestoluettelo_1755-1775_ik408/38.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B248_AGATHE1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines884519, source-citing family record: Agathe Laperche born 8 Feb1736, died28 Nov1759, burial29 Nov Varennes, parents Jean-Baptiste Laperche and Agathe Goulet; m22 Jan1753 Joseph Rivet, later m12 Dec1756 Joseph-Antoine Gauthier.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=884520&pid=884519"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -266553,6 +268475,22 @@
       "retire": true
     },
     {
+      "id": "I352054759572",
+      "kind": "INDI",
+      "before": "0273ec8ce2c093da3b642f981d14014f7f61f34f7615306f43b937e55cd31de9",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2595",
+      "kind": "FAM",
+      "before": "7d32a13a9c87c29dbb6f49e305f68c45d1e033ab5351d6bf7ee56f39c1bb055a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -267219,6 +269157,10 @@
     [
       "I352010851009",
       "I352010851271"
+    ],
+    [
+      "I352054759572",
+      "I40538616718"
     ]
   ],
   "aliasHistoricalYears": [

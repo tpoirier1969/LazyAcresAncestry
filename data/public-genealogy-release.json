@@ -51896,7 +51896,9 @@
         "1 BAPM\n2 DATE 30 JUN 1650\n2 PLAC Québec, Canada",
         "1 BURI\n2 DATE 3 OCT 1710\n2 PLAC Québec, Canada",
         "1 FAMS @F_LAA_H0445_BELANGER@",
-        "1 SOUR @S_LAA_H0445_LANGLOIS_JEAN_AINE@"
+        "1 SOUR @S_LAA_H0445_LANGLOIS_JEAN_AINE@",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
       ]
     },
     {
@@ -144688,7 +144690,9 @@
         "1 DEAT\n2 DATE 26 AUG 1769",
         "1 SOUR @S_LAA_B236_GAM@",
         "1 BAPM\n2 DATE 14 JAN 1698\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
-        "1 FAMC @F2741@"
+        "1 FAMC @F2741@",
+        "1 FAMS @F2961@",
+        "1 SOUR @S_LAA_B242_GAM_AUBIN@"
       ]
     },
     {
@@ -145099,7 +145103,10 @@
         "1 DEAT\n2 DATE 16 OCT 1690",
         "1 SOUR @S_LAA_B236_CLOUT_SR@",
         "1 BAPM\n2 DATE 13 MAY 1620\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
-        "1 FAMC @F2941@"
+        "1 FAMC @F2941@",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BURI\n2 DATE 16 OCT 1690\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_JCLOUT@"
       ]
     },
     {
@@ -145427,7 +145434,8 @@
         "1 BURI\n2 DATE 10 NOV 1724\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
         "1 SOUR @S_LAA_B240_THIB_FO@",
         "1 SOUR @S_LAA_B240_THIB_GF@",
-        "1 FAMC @F_LAA_B240_THIB_SR@"
+        "1 FAMC @F_LAA_B240_THIB_SR@",
+        "1 SOUR @S_LAA_B242_THIB_ORIGINAL@"
       ]
     },
     {
@@ -145576,7 +145584,8 @@
         "1 DEAT\n2 DATE 12 JUN 1756\n2 PLAC L’Islet, Québec, Nouvelle-France",
         "1 SOUR @S_LAA_B240_THIB_GF@",
         "1 BAPM\n2 DATE 20 MAR 1673\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
-        "1 FAMC @F2003@"
+        "1 FAMC @F2003@",
+        "1 FAMS @F_LAA_B242_JACQUES_ELISABETH@"
       ]
     },
     {
@@ -145727,7 +145736,8 @@
         "1 BAPM\n2 DATE 29 MAR 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
         "1 DEAT\n2 DATE BEF 14 FEB 1726\n2 PLAC L’Islet, Québec, Nouvelle-France",
         "1 BURI\n2 DATE 14 FEB 1726\n2 PLAC L’Islet, Québec, Nouvelle-France",
-        "1 SOUR @S_LAA_B240_THIB_GF@"
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 SOUR @S_LAA_B242_BEL6127@"
       ]
     },
     {
@@ -145754,7 +145764,8 @@
         "1 DEAT\n2 DATE BET 18 JUN 1689 AND 25 OCT 1691\n2 PLAC Québec, Nouvelle-France",
         "1 SOUR @S_LAA_B240_FORTIN@",
         "1 BAPM\n2 DATE 9 FEB 1621\n2 PLAC Saint-Cosme-en-Vairais, Sarthe, France",
-        "1 FAMS @F_LAA_B240_FORTIN@"
+        "1 FAMS @F_LAA_B240_FORTIN@",
+        "1 SOUR @S_LAA_B242_FORTIN_ORIG@"
       ]
     },
     {
@@ -145933,6 +145944,1240 @@
         "1 BAPM\n2 DATE 5 JUN 1677\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
         "1 BURI\n2 DATE 15 JAN 1703\n2 PLAC Québec, Nouvelle-France",
         "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BEL_JUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean François /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1675\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 15 FEB 1728\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BURI\n2 DATE 16 FEB 1728\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMS @F2957@",
+        "1 FAMS @F_LAA_B242_BELJUN2@",
+        "1 FAMC @F_LAA_B242_BELSR@"
+      ]
+    },
+    {
+      "id": "I350187306668",
+      "kind": "INDI",
+      "before": "e4d8ce4180a93f86e76d42d1c3bfbfe5aa26ff17b783b8875c93d106b74aa4e3",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 27 MAY 1710\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 BAPM\n2 DATE 27 MAY 1710\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 12 JAN 1790\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 14 JAN 1790\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 SOUR @S_LAA_B242_GAM_AUBIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_LOUIS1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 AUG 1700\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 9 SEP 1700",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 25 AUG 1700\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 9 SEP 1700",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_GIRL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 APR 1701\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF JUN 1701",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BURI\n2 DATE MAY 1701",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_FRAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 APR 1702\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 24 MAY 1702\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_JB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 3 AUG 1704\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 31 MAY 1731",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 3 AUG 1704\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 2 JUN 1731",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_JF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean François /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 JUL 1706\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 21 NOV 1771",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 14 JUL 1706\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 23 NOV 1771",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_LOUIS2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Bélanger/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 FAMC @F2957@",
+        "1 FAMS @F_LAA_B242_BELLOUIS2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 MAY 1712\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 6 MAY 1712\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_IGNACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace dit Demolier /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1714\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE BET 14 MAY 1714 AND 1 AUG 1714\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_AUGUSTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1716\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 24 MAY 1716\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 JUN 1718\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 4 JUN 1718\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELCH_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1720\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 BAPM\n2 DATE 25 JUL 1720\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2957@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_VAILL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Vaillancourt/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 FAMS @F_LAA_B242_BELLOUIS2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUILLET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Guillet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 FAMS @F_LAA_B242_BELJUN2@"
+      ]
+    },
+    {
+      "id": "I350187306752",
+      "kind": "INDI",
+      "before": "1382b5ee58cecb6ef00c2e87bed61160a033aeaa6c1befcffe230c07c643e835",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1 MAR 1748\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BAPM\n2 DATE 2 MAR 1748\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 21 NOV 1838\n2 PLAC Napierville, Québec, Canada",
+        "1 BURI\n2 DATE 23 NOV 1838\n2 PLAC Napierville, Québec, Canada",
+        "1 SOUR @S_LAA_B242_GAM_AUBIN@",
+        "1 SOUR @S_LAA_B242_AUBIN_BURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_GEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Gamache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUN 1735\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_GEN@",
+        "1 BAPM\n2 DATE 8 JUN 1735\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_ROSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Rose /Gamache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 MAR 1737\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_ROSE@",
+        "1 BAPM\n2 DATE 14 MAR 1737\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gamache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 9 FEB 1739\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_PIERRE@",
+        "1 BAPM\n2 DATE 10 FEB 1739\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_PASCHAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paschal /Gamache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 APR 1740\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 17 AUG 1741\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_PASCHAL@",
+        "1 BAPM\n2 DATE 13 APR 1740\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 17 AUG 1741\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@",
+        "1 SOUR @S_LAA_B242_PASCHAL_BURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_LAZARE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lazare /Gamache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JAN 1744\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_LAZARE@",
+        "1 BAPM\n2 DATE 8 JAN 1744\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite Ursule /Gamache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 31 JAN 1746\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_MARG@",
+        "1 BAPM\n2 DATE 31 JAN 1746\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Gamache/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 DEC 1749\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_ANNE@",
+        "1 BAPM\n2 DATE 28 DEC 1749\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_JEROME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jérôme /Gamache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1753\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_JEROME@",
+        "1 BAPM\n2 DATE 30 OCT 1753\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GAM_AUG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin George /Gamache/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUL 1757\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_AUG@",
+        "1 BAPM\n2 DATE 8 JUL 1757\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2961@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BEL_SEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean François /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1648\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 5 FEB 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 15 FEB 1648\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 6 FEB 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_BELSR@",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_M_CLOUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 FEB 1655\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 25 MAR 1655\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_BELSR@",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELSR_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAR 1673\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 17 MAR 1673\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_BELSR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELSR_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 NOV 1677\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 14 JAN 1750\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 12 FEB 1678\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 14 JAN 1750\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_BELSR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELSR_IGNACE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignace /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 4 MAR 1680\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 13 MAR 1680\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_BELSR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELSR_AGATHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agathe /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 9 OCT 1749\n2 PLAC Saint-Vallier, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@",
+        "1 BAPM\n2 DATE 24 FEB 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 9 OCT 1749\n2 PLAC Saint-Vallier, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_BELSR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MARIE_MARTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1635\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 25 APR 1699\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 10 APR 1635\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 26 APR 1699\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_JCLOUT@",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_GIRL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unnamed daughter /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 OCT 1650\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 7 OCT 1650",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BURI\n2 DATE 7 OCT 1650",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Cloutier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 FEB 1652\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 4 DEC 1709",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 20 FEB 1652\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 5 DEC 1709",
+        "1 FAMC @F_LAA_B242_JCLOUT@",
+        "1 FAMS @F_LAA_B242_JEAN_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 FEB 1656\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 12 MAR 1656\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1658",
+        "1 DEAT\n2 DATE BEF 23 FEB 1733",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BURI\n2 DATE 23 FEB 1733",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 MAY 1659\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 29 JUN 1659\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_SAINTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sainte /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1661\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 22 SEP 1725",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BURI\n2 DATE 22 SEP 1725",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Cloutier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 AUG 1663\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 7 APR 1671",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 15 AUG 1663\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 8 APR 1671",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_PIERREPAUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Paul /Cloutier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 SEP 1665\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 25 SEP 1665",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 19 SEP 1665\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 25 SEP 1665",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Cloutier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 APR 1667\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 16 APR 1667\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_FRAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 SEP 1669\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 12 APR 1721",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BURI\n2 DATE 12 APR 1721",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_ANGGEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique Geneviève /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 JAN 1672\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 15 APR 1699",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 19 JAN 1672\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 16 APR 1699",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_AGNES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 NOV 1673\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 18 NOV 1673\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_CLO_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAY 1676\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 25 APR 1699",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 BAPM\n2 DATE 7 MAY 1676\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 26 APR 1699",
+        "1 FAMC @F_LAA_B242_JCLOUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_FRAN_BEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1612\n2 PLAC Diocese of Lisieux, France",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 FAMS @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MARIE_GUYON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Guyon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1624\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 DEAT\n2 DATE 29 AUG 1696\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 18 MAR 1624\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 BURI\n2 DATE 1 SEP 1696\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_FRAN_BEL@",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1640\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 14 DEC 1692",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 19 AUG 1640\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 15 DEC 1692",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1643\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 15 FEB 1643\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1645\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 22 JAN 1703",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 23 NOV 1645\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 22 JAN 1703",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_MATH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurine /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 JUN 1652\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 18 JAN 1698",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 28 OCT 1652\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 18 JAN 1698",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis de Bonsecours et de L’Islet /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1654\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 1 OCT 1724",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 9 JAN 1655\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 1 OCT 1724",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_LOUISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1657\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 5 JUL 1726",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BURI\n2 DATE 5 JUL 1726",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@",
+        "1 FAMS @F_LAA_B242_JEAN_LOUISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_GEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1659",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_GUIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 MAR 1661\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 4 APR 1661\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Bélanger/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 JUL 1662\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 17 AUG 1699",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 30 JUL 1662\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 17 AUG 1699",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@",
+        "1 FAMS @F_LAA_B242_JACQUES_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_BELGP_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Bélanger/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 JUL 1664\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 24 AUG 1665",
+        "1 SOUR @S_LAA_B242_BEL134@",
+        "1 BAPM\n2 DATE 27 JUL 1664\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 24 AUG 1665",
+        "1 FAMC @F_LAA_B242_FRAN_BEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_ABRAHAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Abraham /Martin dit l’Écossais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1589\n2 PLAC France",
+        "1 DEAT\n2 DATE 8 SEP 1664\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BURI\n2 DATE 8 SEP 1664\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_ABRAHAM_DCB@",
+        "1 FAMS @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MARG_LANG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Langlois/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 17 DEC 1665\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BURI\n2 DATE 19 DEC 1665\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_ABRAHAM_DCB@",
+        "1 FAMS @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_EUSTACHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustache /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1621\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 24 OCT 1621\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1624\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 25 NOV 1679\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 4 JAN 1624\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 26 NOV 1679\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_HELENE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hélène /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1627\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 21 JUN 1627\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1630\n2 PLAC Dieppe, France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 1 AUG 1630\n2 PLAC Dieppe, France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_ADRIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adrien /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 22 NOV 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1640\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 22 FEB 1688\n2 PLAC Lachenaie, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 13 SEP 1640\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1643\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 4 OCT 1660\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 4 JAN 1643\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 5 OCT 1660\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Martin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1645\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 14 JAN 1717\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 23 MAR 1645\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 15 JAN 1717\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MART_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Amador /Martin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 MAR 1648\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 19 JUN 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 BAPM\n2 DATE 7 MAR 1648\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 19 JUN 1711\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_ABRAHAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_JEAN_GUYON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1592\n2 PLAC Tourouvre, France",
+        "1 DEAT\n2 DATE 30 MAY 1663\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 18 SEP 1592\n2 PLAC Tourouvre, France",
+        "1 BURI\n2 DATE 31 MAY 1663\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_GUYON@",
+        "1 FAMC @F_LAA_B242_GUY_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_MATH_ROBIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurine /Robin/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 16 APR 1662\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BURI\n2 DATE 17 APR 1662\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMS @F_LAA_B242_GUYON@",
+        "1 FAMC @F_LAA_B242_ROBIN_GP@"
+      ]
+    },
+    {
+      "id": "I352484826436",
+      "kind": "INDI",
+      "before": "1f2e013a36c9c23d538f11900e34997dbc1a972aa7fcfb4d51e991280d34a9f4",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Guyon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1617\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 DEAT\n2 DATE 27 NOV 1700\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 19 APR 1617\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 BURI\n2 DATE 29 NOV 1700\n2 PLAC Saint-Pierre, Île d’Orléans, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1621\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 DEAT\n2 DATE 8 FEB 1682\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 2 SEP 1621\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 BURI\n2 DATE 9 FEB 1682\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_MARIE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Guyon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1627\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 29 JAN 1627\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_CLAUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1629\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 DEAT\n2 DATE BEF 23 FEB 1694\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 22 APR 1629\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 BURI\n2 DATE 23 FEB 1694\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_DENIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denis /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1631\n2 PLAC Mortagne-au-Perche, France",
+        "1 DEAT\n2 DATE 30 AUG 1685\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 30 JUN 1631\n2 PLAC Mortagne-au-Perche, France",
+        "1 BURI\n2 DATE 31 AUG 1685\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel de Rouvray /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1634\n2 PLAC Mortagne-au-Perche, France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 3 MAR 1634\n2 PLAC Mortagne-au-Perche, France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_NOEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 11 SEP 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 27 AUG 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 11 SEP 1638\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_GUY_FRAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François dit Després /Guyon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1639\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 5 MAR 1718\n2 PLAC Beauport, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 BAPM\n2 DATE 7 DEC 1639\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 6 MAR 1718\n2 PLAC Beauport, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B242_GUYON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_JACQUES_GUYON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Guyon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 FAMS @F_LAA_B242_GUY_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_HUET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Huet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 FAMS @F_LAA_B242_GUY_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_EUSTACHE_ROBIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustache /Robin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 FAMS @F_LAA_B242_ROBIN_GP@"
+      ]
+    },
+    {
+      "id": "I_LAA_B242_AVRARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathurine /Avrard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B242_GUY65@",
+        "1 FAMS @F_LAA_B242_ROBIN_GP@"
       ]
     },
     {
@@ -199151,6 +200396,242 @@
       ]
     },
     {
+      "id": "F2957",
+      "kind": "FAM",
+      "before": "03e507e81cdece7098061dbfc02842d9848698fbf3d3617c521d8e5a57a5adf7",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_BEL_JUN@",
+        "1 MARR\n2 DATE 16 NOV 1699\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL6127@",
+        "1 CHIL @I_LAA_B242_BELCH_LOUIS1@",
+        "1 CHIL @I_LAA_B242_BELCH_GIRL@",
+        "1 CHIL @I_LAA_B242_BELCH_FRAN@",
+        "1 CHIL @I_LAA_B242_BELCH_JB@",
+        "1 CHIL @I_LAA_B242_BELCH_JF@",
+        "1 CHIL @I_LAA_B242_BELCH_LOUIS2@",
+        "1 CHIL @I_LAA_B242_BELCH_JOSEPH@",
+        "1 CHIL @I_LAA_B242_BELCH_IGNACE@",
+        "1 CHIL @I_LAA_B242_BELCH_AUGUSTIN@",
+        "1 CHIL @I_LAA_B242_BELCH_MARIE@",
+        "1 CHIL @I_LAA_B242_BELCH_JACQUES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_BELLOUIS2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_BELCH_LOUIS2@",
+        "1 WIFE @I_LAA_B242_VAILL@",
+        "1 MARR\n2 DATE 3 MAY 1734",
+        "1 SOUR @S_LAA_B242_BEL6127@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_BELJUN2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_BEL_JUN@",
+        "1 WIFE @I_LAA_B242_GUILLET@",
+        "1 MARR\n2 DATE 3 FEB 1728\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@"
+      ]
+    },
+    {
+      "id": "F2961",
+      "kind": "FAM",
+      "before": "22d2f51ea3c5f72a26c9ed44efd7b603c87e767b7dea690213a61b0d84cc9d61",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B236_PIERRE@",
+        "1 MARR\n2 DATE 11 AUG 1734\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_GAM_AUBIN@",
+        "1 CHIL @I_LAA_B242_GAM_GEN@",
+        "1 SOUR @S_LAA_B242_GAM_GEN@",
+        "1 CHIL @I_LAA_B242_GAM_ROSE@",
+        "1 SOUR @S_LAA_B242_GAM_ROSE@",
+        "1 CHIL @I_LAA_B242_GAM_PIERRE@",
+        "1 SOUR @S_LAA_B242_GAM_PIERRE@",
+        "1 CHIL @I_LAA_B242_GAM_PASCHAL@",
+        "1 SOUR @S_LAA_B242_GAM_PASCHAL@",
+        "1 CHIL @I_LAA_B242_GAM_LAZARE@",
+        "1 SOUR @S_LAA_B242_GAM_LAZARE@",
+        "1 CHIL @I_LAA_B242_GAM_MARG@",
+        "1 SOUR @S_LAA_B242_GAM_MARG@",
+        "1 CHIL @I_LAA_B242_GAM_ANNE@",
+        "1 SOUR @S_LAA_B242_GAM_ANNE@",
+        "1 CHIL @I_LAA_B242_GAM_JEROME@",
+        "1 SOUR @S_LAA_B242_GAM_JEROME@",
+        "1 CHIL @I_LAA_B242_GAM_AUG@",
+        "1 SOUR @S_LAA_B242_GAM_AUG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_BELSR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_BEL_SEN@",
+        "1 WIFE @I_LAA_B242_M_CLOUT@",
+        "1 CHIL @I_LAA_B242_BEL_JUN@",
+        "1 CHIL @I_LAA_B242_BELSR_MADELEINE@",
+        "1 CHIL @I_LAA_B242_BELSR_CHARLES@",
+        "1 CHIL @I_LAA_B242_BELSR_IGNACE@",
+        "1 CHIL @I_LAA_B242_BELSR_AGATHE@",
+        "1 MARR\n2 DATE 17 NOV 1671\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL1277@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_JCLOUT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B236_CLOUJEANSR@",
+        "1 WIFE @I_LAA_B242_MARIE_MARTIN@",
+        "1 CHIL @I_LAA_B242_M_CLOUT@",
+        "1 CHIL @I_LAA_B242_CLO_GIRL@",
+        "1 CHIL @I_LAA_B242_CLO_JEAN@",
+        "1 CHIL @I_LAA_B242_CLO_MARG@",
+        "1 CHIL @I_LAA_B242_CLO_LOUISE@",
+        "1 CHIL @I_LAA_B242_CLO_ANNE@",
+        "1 CHIL @I_LAA_B242_CLO_SAINTE@",
+        "1 CHIL @I_LAA_B242_CLO_JOSEPH@",
+        "1 CHIL @I_LAA_B242_CLO_PIERREPAUL@",
+        "1 CHIL @I_LAA_B242_CLO_PIERRE@",
+        "1 CHIL @I_LAA_B242_CLO_FRAN@",
+        "1 CHIL @I_LAA_B242_CLO_ANGGEN@",
+        "1 CHIL @I_LAA_B242_CLO_AGNES@",
+        "1 CHIL @I_LAA_B242_CLO_MADELEINE@",
+        "1 MARR\n2 DATE 21 JAN 1648\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_FRAN_BEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_FRAN_BEL@",
+        "1 WIFE @I_LAA_B242_MARIE_GUYON@",
+        "1 CHIL @I_LAA_B242_BEL_SEN@",
+        "1 CHIL @I_LAA_H0445_CHARLOTTE@",
+        "1 CHIL @I_LAA_B242_BELGP_CHARLES@",
+        "1 CHIL @I_LAA_B242_BELGP_MADELEINE@",
+        "1 CHIL @I_LAA_B242_BELGP_MARG@",
+        "1 CHIL @I_LAA_B242_BELGP_MATH@",
+        "1 CHIL @I_LAA_B242_BELGP_LOUIS@",
+        "1 CHIL @I_LAA_B242_BELGP_LOUISE@",
+        "1 CHIL @I_LAA_B242_BELGP_GEN@",
+        "1 CHIL @I_LAA_B242_BELGP_GUIL@",
+        "1 CHIL @I_LAA_B242_BELGP_JACQUES@",
+        "1 CHIL @I_LAA_B242_BELGP_ANNE@",
+        "1 MARR\n2 DATE 12 JUL 1637\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL134@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_JEAN_LOUISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_CLO_JEAN@",
+        "1 WIFE @I_LAA_B242_BELGP_LOUISE@",
+        "1 MARR\n2 DATE 14 NOV 1679\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_CLO149@",
+        "1 SOUR @S_LAA_B242_BEL134@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_JACQUES_ELISABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_BELGP_JACQUES@",
+        "1 WIFE @I_LAA_B240_THIBCH_ELISABETH@",
+        "1 MARR\n2 DATE 22 NOV 1691\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B242_BEL134@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_ABRAHAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_ABRAHAM@",
+        "1 WIFE @I_LAA_B242_MARG_LANG@",
+        "1 CHIL @I_LAA_B242_MARIE_MARTIN@",
+        "1 CHIL @I_LAA_B242_MART_EUSTACHE@",
+        "1 CHIL @I_LAA_B242_MART_MARG@",
+        "1 CHIL @I_LAA_B242_MART_HELENE@",
+        "1 CHIL @I_LAA_B242_MART_PIERRE@",
+        "1 CHIL @I_LAA_B242_MART_ADRIEN@",
+        "1 CHIL @I_LAA_B242_MART_MADELEINE@",
+        "1 CHIL @I_LAA_B242_MART_BARBE@",
+        "1 CHIL @I_LAA_B242_MART_ANNE@",
+        "1 CHIL @I_LAA_B242_MART_CHARLES@",
+        "1 MARR\n2 DATE BEF 1620\n2 PLAC France",
+        "1 SOUR @S_LAA_B242_MART89@",
+        "1 SOUR @S_LAA_B242_ABRAHAM_DCB@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_GUYON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_JEAN_GUYON@",
+        "1 WIFE @I_LAA_B242_MATH_ROBIN@",
+        "1 CHIL @I_LAA_B242_MARIE_GUYON@",
+        "1 CHIL @I352484826436@",
+        "1 CHIL @I_LAA_B242_GUY_BARBE@",
+        "1 CHIL @I_LAA_B242_GUY_SIMON@",
+        "1 CHIL @I_LAA_B242_GUY_MARIE2@",
+        "1 CHIL @I_LAA_B242_GUY_CLAUDE@",
+        "1 CHIL @I_LAA_B242_GUY_DENIS@",
+        "1 CHIL @I_LAA_B242_GUY_MICHEL@",
+        "1 CHIL @I_LAA_B242_GUY_NOEL@",
+        "1 CHIL @I_LAA_B242_GUY_FRAN@",
+        "1 MARR\n2 DATE 2 JUN 1615\n2 PLAC Saint-Jean, Mortagne-au-Perche, France",
+        "1 SOUR @S_LAA_B242_GUY65@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_GUY_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_JACQUES_GUYON@",
+        "1 WIFE @I_LAA_B242_HUET@",
+        "1 CHIL @I_LAA_B242_JEAN_GUYON@",
+        "1 SOUR @S_LAA_B242_GUY65@"
+      ]
+    },
+    {
+      "id": "F_LAA_B242_ROBIN_GP",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B242_EUSTACHE_ROBIN@",
+        "1 WIFE @I_LAA_B242_AVRARD@",
+        "1 CHIL @I_LAA_B242_MATH_ROBIN@",
+        "1 SOUR @S_LAA_B242_GUY65@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -218893,6 +220374,16 @@
       "add": [
         "1 TITL Langlois household: register and notarial citations, NosOrigines AIMEE",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?partID=5373&pid=5372"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_BEL134",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 134 / TRI0055: François Bélanger, militia captain and seigneur, birth estimates1612 or1621; French baptism uncertain. Wife Marie Guyon, twelve children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=000134"
       ]
     },
     {
@@ -257174,6 +258665,16 @@
       ]
     },
     {
+      "id": "S_LAA_B242_GAM_AUBIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Drouin Cap-Saint-Ignace 1748 folio2r baptism and translation, Aubin born1Mar baptized2Mar, father Pierre Gamache and mother Geneviève Bélanger.",
+        "1 WWW https://stephendanko.com/blog/2220"
+      ]
+    },
+    {
       "id": "S_LAA_B236_GAM_SR_GF",
       "kind": "SOUR",
       "before": null,
@@ -257221,6 +258722,16 @@
       "add": [
         "1 TITL GFAN 32: Zacharie Cloutier and Xainte Dupont, marriage, children and parents",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=32"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_CLO149",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 149 (PRDH-RAB, Parchemin): Jean Cloutier born about1620, wife Marie Martin, marriage21Jan1648, 14 children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=149"
       ]
     },
     {
@@ -257374,6 +258885,16 @@
       ]
     },
     {
+      "id": "S_LAA_B242_THIB_ORIGINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL AD17 film1957165 Fichier Origine dossier 243926: marriage29Oct1643 (p2), child baptisms pp3–9; François28Jun1647 p4 names both parents.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/243926.pdf"
+      ]
+    },
+    {
       "id": "S_LAA_B240_LEFEBVRE",
       "kind": "SOUR",
       "before": null,
@@ -257381,6 +258902,176 @@
       "add": [
         "1 TITL GFAN4662: Fille du Roi Élisabeth Agnès Lefebvre, daughter of Guillaume Lefebvre and Barbe Viot; Landry336 Dumas276.",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=004662"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_BEL6127",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6127 (PRDH-RAB): Jean François Bélanger and Geneviève Thibault, 16Nov1699 marriage, contract15Nov, twelve children, exact daughter Marie Geneviève.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6127"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_FORTIN_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL AD72 original baptism image 9Feb1621 Julien son of Julien Fortin and Marie Lavye.",
+        "1 WWW https://cdn.ca.yapla.com/company/CPYzTMIWcEgoOw4JBCqrGZfhP/object/34522/241549.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_BEL1277",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 1277 (PRDH-RAB): Jean François Bélanger senior, parents François and Marie Guyon; wife Marie Cloutier, parents Jean and Marie Martin; five children, 1671 marriage.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1277"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_AUBIN_BURI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Napierville Saint-Cyprien burial82 folio39v: Aubin Gamache, widower of Thérèse Sylvestre, died21Nov1838 buried23Nov.",
+        "1 WWW https://stephendanko.com/blog/2270"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_GEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Marie Geneviève 7 JUN 1735.",
+        "1 WWW https://stephendanko.com/blog/2139"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_ROSE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Marie Rose 13 MAR 1737.",
+        "1 WWW https://stephendanko.com/blog/2252"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_PIERRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Pierre 9 FEB 1739.",
+        "1 WWW https://stephendanko.com/blog/2243"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_PASCHAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Paschal 13 APR 1740.",
+        "1 WWW https://stephendanko.com/blog/2229"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_PASCHAL_BURI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace burial Paschal Gamache 17Aug1741 fol21r.",
+        "1 WWW https://stephendanko.com/blog/2265"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_LAZARE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Lazare 7 JAN 1744.",
+        "1 WWW https://stephendanko.com/blog/2137"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_MARG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Marguerite Ursule 31 JAN 1746.",
+        "1 WWW https://stephendanko.com/blog/2257"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_ANNE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Marie Anne 27 DEC 1749.",
+        "1 WWW https://stephendanko.com/blog/2226"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_JEROME",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Jérôme 24 OCT 1753.",
+        "1 WWW https://stephendanko.com/blog/2223"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GAM_AUG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Cap-Saint-Ignace Drouin baptism image and transcription identifying Pierre Gamache and Geneviève Bélanger, Augustin George 7 JUL 1757.",
+        "1 WWW https://stephendanko.com/blog/2249"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_MART89",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 89: Abraham Martin dit l’Écossais and Marguerite Langlois married before1620, ten documented children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=89"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_ABRAHAM_DCB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Henry B.M. Best: Abraham Martin, early Québec pilot and landholder; Plains of Abraham likely named for him, Scottish descent unproved, 1649 accusation recorded.",
+        "1 WWW https://www.biographi.ca/en/bio/martin_abraham_1E.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B242_GUY65",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 65: Jean Guyon master mason and Mathurine Robin, marriage2Jun1615, parents and ten children.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=65"
       ]
     },
     {

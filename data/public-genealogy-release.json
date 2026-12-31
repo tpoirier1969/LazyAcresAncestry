@@ -130209,7 +130209,8 @@
       ],
       "add": [
         "1 DEAT\n2 DATE BET 1 JUL 1035 AND 3 JUL 1035\n2 PLAC Nicaea, Byzantine Empire",
-        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@",
+        "1 FAMS @F_LAA_B191_ROBERT_HERLEVA@"
       ]
     },
     {
@@ -130549,7 +130550,8 @@
         "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
         "1 SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
         "1 FAMS @F_LAA_B190_FOULQUES_GERBERGE@",
-        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "1 FAMS @F_LAA_B191_FOULQUES_ADELAIDE@"
       ]
     },
     {
@@ -130702,6 +130704,694 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ERIK_MUICKULA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Eriksson /Muickula/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAY 1672\n2 PLAC Rautalampi, Finland",
+        "1 DEAT\n2 DATE 29 DEC 1752",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 FAMS @F_LAA_B191_ERIK_MUICKULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MARGARETA_OLOFSDR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Olofsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1674",
+        "1 DEAT\n2 DATE 12 APR 1762",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 FAMS @F_LAA_B191_ERIK_MUICKULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MATTS_MUICKULA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Eriksson /Vuotila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 FEB 1704",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 FAMC @F_LAA_B191_ERIK_MUICKULA@"
+      ]
+    },
+    {
+      "id": "I352287066665",
+      "kind": "INDI",
+      "before": "77f9b81fb2ae107d499a986e848c3d2c491d11ab05a983d14be12e949a28ddb8",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B191_ERIK_MUICKULA@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@"
+      ]
+    },
+    {
+      "id": "I352287066626",
+      "kind": "INDI",
+      "before": "207fc0af92d91a929b72296bf36a1676da9c19339b5fe1e0e8db3abc66fa4622",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MUICKULA_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Jonasdotter /Lahden/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 FEB 1746\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 FAMC @F1568@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MUICKULA_JONAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jonas Jonasson /Lahden/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JAN 1752\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 FAMC @F1568@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MUICKULA_HANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans Jonasson /Lahden/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 DEC 1754\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 FAMC @F1568@"
+      ]
+    },
+    {
+      "id": "I352465264966",
+      "kind": "INDI",
+      "before": "fd5408e98fe6e58bd603f2dffa8a20bcb7fa81d6892316422512ed62bff5846f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B191_GABRIEL_BORON_FALCONS@",
+        "1 SOUR @S_LAA_B191_POLISH_AMERICAN_JOURNAL_FALCONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_WILLIAM_CONQUEROR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William I the Conqueror /of Normandy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1028\n2 PLAC Falaise, Normandy, France",
+        "1 DEAT\n2 DATE 9 SEP 1087\n2 PLAC Rouen, Normandy, France",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_ROBERT_HERLEVA@",
+        "1 FAMS @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MATILDA_FLANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matilda /of Flanders/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1053",
+        "1 DEAT\n2 DATE 2 NOV 1083",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
+        "1 FAMS @F_LAA_B191_WILLIAM_MATILDA@",
+        "1 FAMC @F_LAA_B191_BALDWIN_ADELE@"
+      ]
+    },
+    {
+      "id": "I352548625763",
+      "kind": "INDI",
+      "before": "7cc05325be59a7b50c63c7b30527410b4408f2ab4e797c8ffee4e3b04909c05d",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B191_ROBERT_HERLEVA@"
+      ]
+    },
+    {
+      "id": "I352548638654",
+      "kind": "INDI",
+      "before": "16ce9359b296d3ab5746bb594841192480ae95daa6b778d45e9c7902fab2fe1f",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@",
+        "1 SOUR @S_LAA_B191_HENRY_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_BALDWIN_V",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Baldwin V /of Flanders/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1053",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
+        "1 FAMS @F_LAA_B191_BALDWIN_ADELE@"
+      ]
+    },
+    {
+      "id": "I350132696317",
+      "kind": "INDI",
+      "before": "10177fa24c9429f58e7d9d96ade8811b6f061fd781b7963b9b9c2f421cfc7e37",
+      "drop": [
+        "1 NAME Alix /de France/",
+        "1 FAMC @F1551@",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Adèle (Alix) /de France/",
+        "1 NAME Alix /de France/\n2 GIVN Alix\n2 SURN de France",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
+        "1 FAMS @F_LAA_B191_BALDWIN_ADELE@",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@",
+        "1 DEAT\n2 DATE 8 JAN 1079\n2 PLAC Messines (Mesen), Flanders"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_BALDWIN_VI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Baldwin VI /of Flanders/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1083",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
+        "1 FAMC @F_LAA_B191_BALDWIN_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ROBERT_FRISIAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert the Frisian /of Flanders/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1083",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
+        "1 FAMC @F_LAA_B191_BALDWIN_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MALCOLM_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Malcolm III /of Scotland/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1071",
+        "1 DEAT\n2 DATE 13 NOV 1093",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMS @F_LAA_B191_MALCOLM_MARGARET@",
+        "1 FAMC @F_LAA_B191_DUNCAN_MALCOLM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MARGARET_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Saint Margaret /of Scotland/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1071",
+        "1 DEAT\n2 DATE NOV 1093",
+        "1 SOUR @S_LAA_B191_MATILDA_SCOTLAND@",
+        "1 FAMS @F_LAA_B191_MALCOLM_MARGARET@",
+        "1 FAMC @F_LAA_B191_EDWARD_AGATHA@"
+      ]
+    },
+    {
+      "id": "I352548638795",
+      "kind": "INDI",
+      "before": "ae557ca77e15175e668c0684de8dc69b6e80ae3f1a0b48f9af62d04dd4c5c2ff",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@",
+        "1 SOUR @S_LAA_B191_MATILDA_SCOTLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_WILLIAM_ATHELING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William Ætheling /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 23 NOV 1103",
+        "1 DEAT\n2 DATE 25 NOV 1120",
+        "1 SOUR @S_LAA_B191_HENRY_I@",
+        "1 FAMC @F926@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_DUNCAN_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Duncan I /of Scotland/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1093",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMS @F_LAA_B191_DUNCAN_MALCOLM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDWARD_EXILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward the Exile /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1016 AND 1017",
+        "1 DEAT\n2 DATE 19 APR 1057\n2 PLAC London, England",
+        "1 SOUR @S_LAA_B191_EDWARD_EXILE@",
+        "1 FAMS @F_LAA_B191_EDWARD_AGATHA@",
+        "1 FAMC @F_LAA_B191_EDMUND_EALDGYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_AGATHA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agatha //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1067",
+        "1 SOUR @S_LAA_B191_EDWARD_EXILE@",
+        "1 FAMS @F_LAA_B191_EDWARD_AGATHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDGAR_ATHELING",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edgar Ætheling /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1067",
+        "1 SOUR @S_LAA_B191_EDWARD_EXILE@",
+        "1 FAMC @F_LAA_B191_EDWARD_AGATHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_CHRISTINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christina /of England/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1067",
+        "1 SOUR @S_LAA_B191_EDWARD_EXILE@",
+        "1 FAMC @F_LAA_B191_EDWARD_AGATHA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDMUND_IRONSIDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund II Ironside /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1016",
+        "1 DEAT\n2 DATE 30 NOV 1016\n2 PLAC London, England",
+        "1 SOUR @S_LAA_B191_EDMUND_IRONSIDE@",
+        "1 FAMS @F_LAA_B191_EDMUND_EALDGYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EALDGYTH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ealdgyth //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B191_EDMUND_IRONSIDE@",
+        "1 FAMS @F_LAA_B191_EDMUND_EALDGYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDMUND_EXILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund /of England/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BET 1016 AND 1017",
+        "1 DEAT\n2 DATE BEF 1057",
+        "1 SOUR @S_LAA_B191_EDMUND_IRONSIDE@",
+        "1 FAMC @F_LAA_B191_EDMUND_EALDGYTH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_CONSTANCE_ARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Constance /d’Arles/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 985",
+        "1 DEAT\n2 DATE 22 JUL 1034\n2 PLAC Melun, France",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 FAMS @F_LAA_B191_ROBERT_CONSTANCE@",
+        "1 FAMC @F_LAA_B191_GUILLAUME_ADELAIDE@"
+      ]
+    },
+    {
+      "id": "I350039331018",
+      "kind": "INDI",
+      "before": "6e8b8ab42d9b2b1ec00b15defadb3d7ff2723e10efe00cbe0c46b4025e6d50c4",
+      "drop": [
+        "1 FAMC @F1551@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+      ]
+    },
+    {
+      "id": "I350132696316",
+      "kind": "INDI",
+      "before": "77addc908de22ce6b0b333be19ba8ea0efade69aac9eb00729197d0ee8eb3d44",
+      "drop": [
+        "1 FAMC @F1551@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+      ]
+    },
+    {
+      "id": "I350039331064",
+      "kind": "INDI",
+      "before": "1c9d3df6058d5ec5634300ea5303a31da87e9de275d3838b57a3500f7ea65e9c",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B191_ROBERT_CONSTANCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_HUGUES_CAPET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de France/ Associate King",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1025",
+        "1 DEAT\n2 DATE 28 AUG 1025",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EUDES_CAPET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes /de France/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1054",
+        "1 DEAT\n2 DATE AFT 1054",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_GUILLAUME_PROVENCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume I /de Provence/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 993",
+        "1 DEAT\n2 DATE AFT 29 AUG 993",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 FAMS @F_LAA_B191_GUILLAUME_ADELAIDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ADELAIDE_BLANCHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélaïde Blanche /d’Anjou/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1001",
+        "1 DEAT\n2 DATE 1026",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 FAMS @F_LAA_B191_GUILLAUME_ADELAIDE@",
+        "1 FAMC @F_LAA_B191_FOULQUES_ADELAIDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ROBERT_CURTHOSE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert Curthose /of Normandy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 10 FEB 1134",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_RICHARD_WILLIAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /of Normandy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 1069 AND 1074",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ADELAIDE_NUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adelaide /of Normandy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_CECILY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cecily /of Normandy/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1127",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_WILLIAM_RUFUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William II Rufus /of Normandy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 2 AUG 1100",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MATILDA_DAUGHTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matilda /of Normandy/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_CONSTANCE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Constance /of Normandy/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1090",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ADELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adela /of Normandy/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1137",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 FAMC @F_LAA_B191_WILLIAM_MATILDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDWARD_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward /of Scotland/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 13 NOV 1093 AND 15 NOV 1093",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDMUND_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edmund /of Scotland/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_EDGAR_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edgar /of Scotland/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 6 JAN 1107 AND 13 JAN 1107",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_ALEXANDER_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexander I /of Scotland/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 23 APR 1124 AND 26 APR 1124",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_AETHELRED_DUNKELD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Æthelred, abbot of Dunkeld /of Scotland/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_DAVID_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME David I /of Scotland/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 24 MAY 1153",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B191_MARY_SCOTLAND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mary /of Scotland/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 31 MAY 1116",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
       ]
     },
     {
@@ -175422,7 +176112,14 @@
       "drop": [
         "1 CHIL @I352287067227@"
       ],
-      "add": []
+      "add": [
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@",
+        "1 SOUR @S_LAA_B191_MUICKULA_TRANSCRIPTION@",
+        "1 CHIL @I_LAA_B191_MUICKULA_ANNA@",
+        "1 CHIL @I_LAA_B191_MUICKULA_JONAS@",
+        "1 CHIL @I_LAA_B191_MUICKULA_HANS@"
+      ]
     },
     {
       "id": "F_LAA_B165_ANNA_NIEMI",
@@ -178991,6 +179688,194 @@
         "1 HUSB @I_LAA_B190_GARNIER@",
         "1 WIFE @I_LAA_B190_TESCENDA@",
         "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_ERIK_MUICKULA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_ERIK_MUICKULA@",
+        "1 WIFE @I_LAA_B191_MARGARETA_OLOFSDR@",
+        "1 CHIL @I352287066665@",
+        "1 CHIL @I_LAA_B191_MATTS_MUICKULA@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1742@",
+        "1 SOUR @S_LAA_B191_MUICKULA_RK1756@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_ROBERT_HERLEVA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352545058711@",
+        "1 WIFE @I352548625763@",
+        "1 CHIL @I_LAA_B191_WILLIAM_CONQUEROR@",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_WILLIAM_MATILDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_WILLIAM_CONQUEROR@",
+        "1 WIFE @I_LAA_B191_MATILDA_FLANDERS@",
+        "1 CHIL @I352548638654@",
+        "1 MARR\n2 DATE BET 1049 AND 1053",
+        "1 SOUR @S_LAA_B191_HENRY_I@",
+        "1 SOUR @S_LAA_B191_WILLIAM_I@",
+        "1 CHIL @I_LAA_B191_ROBERT_CURTHOSE@",
+        "1 CHIL @I_LAA_B191_RICHARD_WILLIAM@",
+        "1 CHIL @I_LAA_B191_ADELAIDE_NUN@",
+        "1 CHIL @I_LAA_B191_CECILY@",
+        "1 CHIL @I_LAA_B191_WILLIAM_RUFUS@",
+        "1 CHIL @I_LAA_B191_MATILDA_DAUGHTER@",
+        "1 CHIL @I_LAA_B191_CONSTANCE@",
+        "1 CHIL @I_LAA_B191_ADELA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_BALDWIN_ADELE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_BALDWIN_V@",
+        "1 WIFE @I350132696317@",
+        "1 CHIL @I_LAA_B191_MATILDA_FLANDERS@",
+        "1 CHIL @I_LAA_B191_BALDWIN_VI@",
+        "1 CHIL @I_LAA_B191_ROBERT_FRISIAN@",
+        "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_MALCOLM_MARGARET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_MALCOLM_III@",
+        "1 WIFE @I_LAA_B191_MARGARET_SCOTLAND@",
+        "1 CHIL @I352548638795@",
+        "1 MARR\n2 DATE BET 1070 AND 1071",
+        "1 SOUR @S_LAA_B191_MALCOLM@",
+        "1 SOUR @S_LAA_B191_MATILDA_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_EDWARD_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_EDMUND_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_EDGAR_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_ALEXANDER_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_AETHELRED_DUNKELD@",
+        "1 CHIL @I_LAA_B191_DAVID_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_MARY_SCOTLAND@"
+      ]
+    },
+    {
+      "id": "F926",
+      "kind": "FAM",
+      "before": "da3c16aac4db47ae5f097ec66efae9872d4b140934e900b16a0a8cf6b14c6c86",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 11 NOV 1100\n2 PLAC Westminster, London, England",
+        "1 SOUR @S_LAA_B191_MATILDA_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_WILLIAM_ATHELING@",
+        "1 SOUR @S_LAA_B191_HENRY_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_DUNCAN_MALCOLM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_DUNCAN_I@",
+        "1 CHIL @I_LAA_B191_MALCOLM_III@",
+        "1 SOUR @S_LAA_B191_MALCOLM@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_EDWARD_AGATHA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_EDWARD_EXILE@",
+        "1 WIFE @I_LAA_B191_AGATHA@",
+        "1 CHIL @I_LAA_B191_MARGARET_SCOTLAND@",
+        "1 CHIL @I_LAA_B191_EDGAR_ATHELING@",
+        "1 CHIL @I_LAA_B191_CHRISTINA@",
+        "1 SOUR @S_LAA_B191_EDWARD_EXILE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_EDMUND_EALDGYTH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_EDMUND_IRONSIDE@",
+        "1 WIFE @I_LAA_B191_EALDGYTH@",
+        "1 CHIL @I_LAA_B191_EDWARD_EXILE@",
+        "1 CHIL @I_LAA_B191_EDMUND_EXILE@",
+        "1 MARR\n2 DATE 1015",
+        "1 SOUR @S_LAA_B191_EDMUND_IRONSIDE@"
+      ]
+    },
+    {
+      "id": "F1551",
+      "kind": "FAM",
+      "before": "03b7e2bf29387d352c4e8b46c7cdabbf7c15fc7a56745623e6d150e5e6405a74",
+      "drop": [
+        "1 CHIL @I350039331018@",
+        "1 CHIL @I350132696317@",
+        "1 CHIL @I350132696316@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B191_ROBERT_II@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_ROBERT_CONSTANCE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331064@",
+        "1 WIFE @I_LAA_B191_CONSTANCE_ARLES@",
+        "1 CHIL @I350039331018@",
+        "1 CHIL @I350132696317@",
+        "1 CHIL @I350132696316@",
+        "1 MARR\n2 DATE ABT 1005",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
+        "1 SOUR @S_LAA_B191_ROBERT_II@",
+        "1 CHIL @I_LAA_B191_HUGUES_CAPET@",
+        "1 CHIL @I_LAA_B191_EUDES_CAPET@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_GUILLAUME_ADELAIDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B191_GUILLAUME_PROVENCE@",
+        "1 WIFE @I_LAA_B191_ADELAIDE_BLANCHE@",
+        "1 CHIL @I_LAA_B191_CONSTANCE_ARLES@",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B191_FOULQUES_ADELAIDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_FOULQUES_II@",
+        "1 CHIL @I_LAA_B191_ADELAIDE_BLANCHE@",
+        "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@"
       ]
     },
     {
@@ -231904,6 +232789,146 @@
       "add": [
         "1 TITL 929–930 Saint-Aubin charter, Broussillon I pp203–204; Foulques with wife Roscilla, sons Guy/Foulques, deceased father and son Ingelger, father-in-law Warner",
         "1 WWW https://telma.irht.cnrs.fr/chartes/120902"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MUICKULA_TRANSCRIPTION",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p013, exact source-citing transcription, Muickula / Vuotila household",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MUICKULA_RK1742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1742–48 MKO9–13 scan14 p14 original, Muickula Yppäri household names Erik Eriksson, wife Margareta Olofsdotter, daughter Margareta and son Matts",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1742-1748_mko9-13/14.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MUICKULA_RK1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756–63 MKO14–19 scan14 p14, widow Margareta Olofsdotter and children/son-in-law household",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1756-1763_mko14-19/14.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_GABRIEL_BORON_FALCONS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL John Bodnar, The Italians and Slavs of New Castle, p274; Gabriel Boron and John Tamseyk organized Polish Falcon Club in 1909",
+        "1 WWW https://journals.psu.edu/wph/article/download/3177/3008/0#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_POLISH_AMERICAN_JOURNAL_FALCONS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Polish American Journal May2017 p6, 4 Apr1909 organizational meeting in Walenty Cekowski’s Hall, Gabriel Boron and John Tomaszek",
+        "1 WWW https://polamjournal.com/Polish_American_Journal_May_2017.pdf#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_WILLIAM_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL William I, GND and Orderic Vitalis, father Robert I and mother Herleva, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/willi001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MATILDA_FLANDERS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anglo-Saxon Chronicle E1083 and MGH SS9 p306 / SS13 p257, Matilda of Flanders and her family, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/matil000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_HENRY_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Orderic Vitalis III.6 IV.5 VII.2 and GND VII.9, Henry I parents William and Matilda, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/henry001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_CONSTANCE_ARLES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Philippe I charter15 Jun1068 Actes p111 no39 identifies Constance mother of Henri; contemporary Glaber, necrology and genealogies; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/const000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_ROBERT_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Robert II family, contemporary chronicles and sources cite Constance as wife and mother of children Henri, Hugues, Robert, Eudes, Adèle; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober102.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MALCOLM",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Simeon Durham c156 II p192 and AU1093; Malcolm III and Margaret, children, father Duncan, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/malco002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_MATILDA_SCOTLAND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Anglo-Saxon Chronicle E1100 p236, wedding 11 Nov1100 Westminster, parents of Edith/Matilda, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/matil001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_EDWARD_EXILE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Crowland Psalter and ASC D1067; Edward Exile, wife Agatha and named children; ASC E1057 names father Edmund Ironside, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/edwar000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B191_EDMUND_IRONSIDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ASC D/E/F1016 and John of Worcester 1015/1017, Edmund Ironside wife Ealdgyth and sons Edmund and Edward, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/edmun002.htm"
       ]
     },
     {

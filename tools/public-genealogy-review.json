@@ -16896,10 +16896,25 @@
       "id": "I_LAA_DU7_JJ_MG"
     },
     {
-      "id": "I_LAA_CARMELA_CAUCHI_BORG"
+      "id": "I_LAA_CARMELA_CAUCHI_BORG",
+      "take": [
+        "BIRT",
+        "RESI",
+        "SOUR @S_LAA_B189_BORG_1950@",
+        "NOTE Recorded as naturalized in the 1950 United States census."
+      ],
+      "drop": []
     },
     {
-      "id": "I_LAA_CARMELLO_BORG"
+      "id": "I_LAA_CARMELLO_BORG",
+      "take": [
+        "BIRT",
+        "RESI",
+        "SOUR @S_LAA_B189_BORG_1950@",
+        "NOTE Recorded as naturalized in the 1950 United States census.",
+        "OCCU Automobile factory worker in 1950"
+      ],
+      "drop": []
     },
     {
       "id": "I352464670369",
@@ -53471,7 +53486,8 @@
         "NAME",
         "DEAT",
         "SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
-        "FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "FAMS @F_LAA_B189_RICHARD_PAPIA@"
       ],
       "drop": [
         "NAME",
@@ -53536,7 +53552,9 @@
     {
       "id": "I_LAA_B188_WILLIAM_III_AQUITAINE",
       "take": [
-        "FAMS @F_LAA_B188_WILLIAM_GERLOC@"
+        "FAMS @F_LAA_B188_WILLIAM_GERLOC@",
+        "SOUR @S_LAA_B189_EBALUS_AQUITAINE@",
+        "FAMC @F_LAA_B189_EBALUS_POITOU@"
       ],
       "drop": []
     },
@@ -53674,6 +53692,153 @@
       "id": "I_LAA_B188_HENRIK_SIMON",
       "take": [
         "FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147383130",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352545058711",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352545058712",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_PAPIA_NORMANDY",
+      "take": [
+        "FAMS @F_LAA_B189_RICHARD_PAPIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352545058710",
+      "take": [
+        "FAMC @F_LAA_B189_RICHARD_PAPIA@",
+        "SOUR @S_LAA_B189_NORMANDY_FAMILY@",
+        "OCCU Archbishop of Rouen (1037–1054/55)"
+      ],
+      "drop": [
+        "FAMC @F1154@"
+      ]
+    },
+    {
+      "id": "I352548096256",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "SOUR @S_LAA_B189_EMMA_AQUITAINE@",
+        "NOTE Vendôme necrology gives 1 August, year unknown; 27 December 1003 is a documented donation, not death.",
+        "FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_THIBAUT_BLOIS",
+      "take": [
+        "SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "FAMS @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_LEDGARDE",
+      "take": [
+        "FAMS @F_LAA_B189_THIBAUT_LEDGARDE@",
+        "FAMC @F_LAA_B189_HERBERT_TROYES@",
+        "SOUR @S_LAA_B189_HERBERT_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_HUGO_BLOIS",
+      "take": [
+        "FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_ODO_BLOIS",
+      "take": [
+        "FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_HERBERT_TROYES",
+      "take": [
+        "FAMS @F_LAA_B189_HERBERT_TROYES@",
+        "DEAT",
+        "SOUR @S_LAA_B189_HERBERT_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_EBALUS_MANCER",
+      "take": [
+        "FAMS @F_LAA_B189_EBALUS_POITOU@",
+        "FAMC @F_LAA_B189_RAINULF_EBALUS@",
+        "SOUR @S_LAA_B189_RAINULF_POITOU@",
+        "DEAT",
+        "NOTE Documentary chronology is inconsistent; exact death year not established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_EBLE_BISHOP",
+      "take": [
+        "FAMC @F_LAA_B189_EBALUS_POITOU@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B189_RAINULF_II",
+      "take": [
+        "FAMS @F_LAA_B189_RAINULF_EBALUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350117766602",
+      "take": [
+        "SOUR @S_LAA_B189_SIEVI_RK1734@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350117766605",
+      "take": [
+        "SOUR @S_LAA_B189_SIEVI_RK1734@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350117766609",
+      "take": [
+        "SOUR @S_LAA_B189_SIEVI_RK1734@"
       ],
       "drop": []
     }
@@ -58861,7 +59026,11 @@
       "id": "F_LAA_DU7_MAG_JOACHIM"
     },
     {
-      "id": "F_LAA_CARMELLA_CARMELLO_BORG"
+      "id": "F_LAA_CARMELLA_CARMELLO_BORG",
+      "take": [
+        "SOUR @S_LAA_B189_BORG_1950@"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_CARMELA_BORG_CHILDREN"
@@ -72111,6 +72280,50 @@
         "CHIL @I_LAA_B188_HENRIK_MARIA@",
         "CHIL @I_LAA_B188_HENRIK_HENRIK@",
         "CHIL @I_LAA_B188_HENRIK_SIMON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1154",
+      "take": [
+        "SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ],
+      "drop": [
+        "CHIL @I352545058710@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_RICHARD_PAPIA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B189_THIBAUT_LEDGARDE",
+      "take": [
+        "SOUR @S_LAA_B189_EMMA_AQUITAINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B189_HERBERT_TROYES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B189_EBALUS_POITOU",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B189_RAINULF_EBALUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F293",
+      "take": [
+        "SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "NOTE The 1734–39 household names Maria Mårtensdotter; the 1711 bride appears to have a different patronymic. Earlier children’s maternity remains under review."
       ],
       "drop": []
     }

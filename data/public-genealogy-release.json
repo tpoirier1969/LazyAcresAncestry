@@ -32511,7 +32511,9 @@
         "1 FAMS @F_LAA_CARMELA_BORG_CHILDREN@",
         "1 FAMS @F_LAA_CARMELLA_CARMELLO_BORG@",
         "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
-        "1 SOUR @S_LAA_CAUCHI_SZWJEK_OBIT_2016@"
+        "1 SOUR @S_LAA_CAUCHI_SZWJEK_OBIT_2016@",
+        "1 BIRT\n2 DATE ABT 1913\n2 PLAC Malta",
+        "1 SOUR @S_LAA_B189_BORG_1950@"
       ]
     },
     {
@@ -32524,7 +32526,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE BEF 11 JAN 1998\n2 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
         "1 FAMS @F_LAA_CARMELLA_CARMELLO_BORG@",
-        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
+        "1 BIRT\n2 DATE ABT 1896\n2 PLAC Malta",
+        "1 SOUR @S_LAA_B189_BORG_1950@"
       ]
     },
     {
@@ -129835,7 +129839,8 @@
         "1 NAME Richard II the Good /de Normandie/",
         "1 DEAT\n2 DATE 23 AUG 1026\n2 PLAC Fécamp, Normandy, France",
         "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
-        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "1 FAMS @F_LAA_B189_RICHARD_PAPIA@"
       ]
     },
     {
@@ -129946,7 +129951,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 963",
         "1 SOUR @S_LAA_B188_AQUITAINE_WILLIAM@",
-        "1 FAMS @F_LAA_B188_WILLIAM_GERLOC@"
+        "1 FAMS @F_LAA_B188_WILLIAM_GERLOC@",
+        "1 SOUR @S_LAA_B189_EBALUS_AQUITAINE@",
+        "1 FAMC @F_LAA_B189_EBALUS_POITOU@"
       ]
     },
     {
@@ -130176,6 +130183,221 @@
         "1 BIRT\n2 DATE 16 APR 1757\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B188_PYHAJOKI1756_JAAKOLA@",
         "1 FAMC @F_LAA_B188_HENRIK_MARGETA@"
+      ]
+    },
+    {
+      "id": "I350147383130",
+      "kind": "INDI",
+      "before": "1a204a79f38038424c36308f17953a3dd016e27312de185011fe1f017c3237e2",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 28 JUN 1017\n2 PLAC Rouen, Seine-Maritime, Normandie, France",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "I352545058711",
+      "kind": "INDI",
+      "before": "13741cc6bc46874b1ba0e60ce504d46cdd5673caf0f5e6815ba31b131e05a6ff",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 1 JUL 1035 AND 3 JUL 1035\n2 PLAC Nicaea, Byzantine Empire",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "I352545058712",
+      "kind": "INDI",
+      "before": "432e07762acd80879b56e41cc61174285043d78674e3476d333a10aaf163d4bd",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BET 5 AUG 1027 AND 6 AUG 1027\n2 PLAC Rouen, Normandy, France",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_PAPIA_NORMANDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Papia // Duchess of Normandy",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1017",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@",
+        "1 FAMS @F_LAA_B189_RICHARD_PAPIA@"
+      ]
+    },
+    {
+      "id": "I352545058710",
+      "kind": "INDI",
+      "before": "f32e5ad39a30a127db8dee8c2f8e38189db3c83b4bf834abbcd757998fcf07d3",
+      "drop": [
+        "1 FAMC @F1154@"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B189_RICHARD_PAPIA@",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "I352548096256",
+      "kind": "INDI",
+      "before": "0437cbdf4bc530457210b11f7bf3523d8732677a52e90fa28a37335e8080343b",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 27 DEC 1003",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 SOUR @S_LAA_B189_EMMA_AQUITAINE@",
+        "1 FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_THIBAUT_BLOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thibaut I /de Blois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 978",
+        "1 DEAT\n2 DATE BEF 5 FEB 978",
+        "1 SOUR @S_LAA_B189_EMMA_AQUITAINE@",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 FAMS @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_LEDGARDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ledgarde /de Vermandois/ Countess of Blois",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 978",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 FAMS @F_LAA_B189_THIBAUT_LEDGARDE@",
+        "1 FAMC @F_LAA_B189_HERBERT_TROYES@",
+        "1 SOUR @S_LAA_B189_HERBERT_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_HUGO_BLOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de Blois/ Archbishop",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 978",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_ODO_BLOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes (Odo) I /de Blois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 978",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 FAMC @F_LAA_B189_THIBAUT_LEDGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_HERBERT_TROYES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herbert II /de Vermandois/ Count",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 978",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 FAMS @F_LAA_B189_HERBERT_TROYES@",
+        "1 DEAT\n2 DATE 943",
+        "1 SOUR @S_LAA_B189_HERBERT_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_EBALUS_MANCER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ebalus Mancer /de Poitou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 942",
+        "1 SOUR @S_LAA_B189_EBALUS_AQUITAINE@",
+        "1 FAMS @F_LAA_B189_EBALUS_POITOU@",
+        "1 FAMC @F_LAA_B189_RAINULF_EBALUS@",
+        "1 SOUR @S_LAA_B189_RAINULF_POITOU@",
+        "1 DEAT\n2 DATE ABT 934"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_EBLE_BISHOP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eble /de Poitou/ Bishop",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 942",
+        "1 SOUR @S_LAA_B189_EBALUS_AQUITAINE@",
+        "1 FAMC @F_LAA_B189_EBALUS_POITOU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B189_RAINULF_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rainulf II /de Poitou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 892",
+        "1 SOUR @S_LAA_B189_RAINULF_POITOU@",
+        "1 FAMS @F_LAA_B189_RAINULF_EBALUS@"
+      ]
+    },
+    {
+      "id": "I350117766602",
+      "kind": "INDI",
+      "before": "6289d43e5efaad236c28153922dbe9733bc2d515bd151933fa7e813b82384b33",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+      ]
+    },
+    {
+      "id": "I350117766605",
+      "kind": "INDI",
+      "before": "01b6484be9267fe58665351cfed89db83e224c40466a1b82a17e9958b58886ac",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+      ]
+    },
+    {
+      "id": "I350117766609",
+      "kind": "INDI",
+      "before": "609e2ad1a8794540d5d6923e0da55df1053784d05363d4d6ef72c2964fb00360",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
       ]
     },
     {
@@ -140718,7 +140940,8 @@
       "add": [
         "1 HUSB @I_LAA_CARMELLO_BORG@",
         "1 WIFE @I_LAA_CARMELA_CAUCHI_BORG@",
-        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@"
+        "1 SOUR @S_LAA_CARMELA_BORG_OBIT_1998@",
+        "1 SOUR @S_LAA_B189_BORG_1950@"
       ]
     },
     {
@@ -178243,6 +178466,88 @@
       ]
     },
     {
+      "id": "F1154",
+      "kind": "FAM",
+      "before": "263ffe1afdd44e346fc8f864edf2563e13a521f7cb0098de3743d74184821b7c",
+      "drop": [
+        "1 CHIL @I352545058710@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_RICHARD_PAPIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350147383103@",
+        "1 WIFE @I_LAA_B189_PAPIA_NORMANDY@",
+        "1 CHIL @I352545058710@",
+        "1 MARR\n2 DATE AFT 1017",
+        "1 SOUR @S_LAA_B189_NORMANDY_FAMILY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_THIBAUT_LEDGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B189_THIBAUT_BLOIS@",
+        "1 WIFE @I_LAA_B189_LEDGARDE@",
+        "1 CHIL @I352548096256@",
+        "1 CHIL @I_LAA_B189_HUGO_BLOIS@",
+        "1 CHIL @I_LAA_B189_ODO_BLOIS@",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
+        "1 SOUR @S_LAA_B189_EMMA_AQUITAINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_HERBERT_TROYES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B189_HERBERT_TROYES@",
+        "1 CHIL @I_LAA_B189_LEDGARDE@",
+        "1 SOUR @S_LAA_B189_EMMA_CHARTRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_EBALUS_POITOU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B189_EBALUS_MANCER@",
+        "1 CHIL @I_LAA_B188_WILLIAM_III_AQUITAINE@",
+        "1 CHIL @I_LAA_B189_EBLE_BISHOP@",
+        "1 SOUR @S_LAA_B189_EBALUS_AQUITAINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B189_RAINULF_EBALUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B189_RAINULF_II@",
+        "1 CHIL @I_LAA_B189_EBALUS_MANCER@",
+        "1 SOUR @S_LAA_B189_RAINULF_POITOU@"
+      ]
+    },
+    {
+      "id": "F293",
+      "kind": "FAM",
+      "before": "587ed94afa8b121b6a177cc4e108db1d7281e735fb4c488175cc1c748aa67cf5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -193316,6 +193621,16 @@
       "add": [
         "1 TITL Macomb Daily obituary of Rose Szwejk, October 2016; confirms birth surname Cauchi of sister Carmela Borg",
         "1 WWW https://www.legacy.com/us/obituaries/macombdaily/name/rose-szwejk-obituary?id=11911865"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_BORG_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL United States 1950 census Detroit ED85-647 sheet12 21 Apr 1950 dwelling92 lines21–27, original NARA image",
+        "1 WWW https://1950census.archives.gov/iiif/2/1950census%2F43290879-Michigan%2F43290879-Michigan-136901%2F43290879-Michigan-136901-0013.jpg/full/full/0/default.jpg"
       ]
     },
     {
@@ -230896,6 +231211,16 @@
       ]
     },
     {
+      "id": "S_LAA_B189_EBALUS_AQUITAINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Adémar Chronique III.25 p146 and 5 Jan 942 charter Saint-Hilaire XIX p23; Jan965/66 Saint-Maixent I XXXIII p48 names brothers Guillaume and Eble",
+        "1 WWW https://fmg.ac/Projects/MedLands/AQUITAINE.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B188_PYHAJOKI_MARR1713",
       "kind": "SOUR",
       "before": null,
@@ -230943,6 +231268,66 @@
       "add": [
         "1 TITL Pyhäjoki RK1756 p085, source-cited transcription: first-wife son Henrik b4 Jan1724, wife Margeta Jacobsdotter Anttila/Helakoski and their six children; Juliana death 19 Mar1753",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_NORMANDY_FAMILY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Normannorum Ducum IV.13, II pp28–29,102–103 and Annals of Rouen, cited Henry Project; Richard II wives and children",
+        "1 WWW https://fasg.org/projects/henryproject/data/richa001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_EMMA_CHARTRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ledgarde charter 5 Feb 978, Cartulaire Saint-Père Chartres I p63; names son Hugo, Odo, Emma and father Herbert",
+        "1 WWW https://epistolae.ctl.columbia.edu/letter/838.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_EMMA_AQUITAINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Adémar Chronique III.30 p150; 978 charter; 27 Dec 1003 donation and Vendôme necrology 1 Aug without year, cited MedLands Aquitaine refs383–393",
+        "1 WWW https://fmg.ac/Projects/MedLands/AQUITAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_HERBERT_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales 943 p87 and Historia Remensis IV.33 MGH SS13 p584; Herbert II of Vermandois and Ledgarde, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/herib002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_RAINULF_POITOU",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ebalus charter dated 10 Oct 890 or 892 calls Rainulf his father, cited MedLands Aquitaine",
+        "1 WWW https://fmg.ac/Projects/MedLands/AQUITAINE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B189_SIEVI_RK1734",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sievi RK1734–39 MKO2–3 scan32 pp61–62, original, soldier Anders Öfverman, wife Maria Mårtensdotter and son Simon",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/sievi/rippikirja_1734-1739_mko2-3/32.htm"
       ]
     },
     {

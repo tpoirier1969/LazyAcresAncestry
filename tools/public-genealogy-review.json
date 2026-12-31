@@ -38036,10 +38036,15 @@
         "OCCU School teacher in Michigan",
         "SOUR @S_LAA_B181_JESSMAN_COURT1990@",
         "SOUR @S_LAA_B207_HELENA_SCHOOL@",
-        "OCCU Biology teacher, Ecorse High School, Michigan, 1935–1936"
+        "OCCU Biology teacher, Ecorse High School, Michigan, 1935–1936",
+        "BIRT",
+        "SOUR @S_LAA_B213_HELENA_BIRTH@",
+        "SOUR @S_LAA_B213_HELENA_SSDI@",
+        "NOTE Recorded date 7 Jun1896 in cemetery compilation and SSDI-derived index; 1920 census suggests1895 and original birth registration not inspected."
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "BIRT"
       ]
     },
     {
@@ -58058,7 +58063,10 @@
     {
       "id": "I_LAA_B212_ANNA_MATHESIUS",
       "take": [
-        "FAMS @F_LAA_B212_CAJANUS_MATHESIUS@"
+        "FAMS @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "SOUR @S_LAA_B213_MATHESIUS_791@",
+        "SOUR @S_LAA_B213_FROSTERUS_CAJANUS@"
       ],
       "drop": []
     },
@@ -58073,7 +58081,8 @@
     {
       "id": "I_LAA_B212_AGNETA_MATTS",
       "take": [
-        "FAMS @F_LAA_B212_ANDERS_AGNETA@"
+        "FAMS @F_LAA_B212_ANDERS_AGNETA@",
+        "NOTE Published noble and Laatikainen attributions are disputed; funeral sermon gives Agneta Mattsdotter only. No earlier parent asserted."
       ],
       "drop": []
     },
@@ -58189,6 +58198,237 @@
       "id": "I352503210567",
       "take": [
         "SOUR @S_LAA_B212_BASIA_3523080@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_MATHESIUS",
+      "take": [
+        "OCCU Pastor of Pyhäjoki",
+        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ANNA_LITHOVIUS",
+      "take": [
+        "FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_HENRIK_MATHESIUS",
+      "take": [
+        "OCCU Chaplain of Oulainen and Pyhäjoki",
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_BEATA_MATHESIUS",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "NOTE Court and tax relief records confirm blindness and survival in 1686."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_MATIAS",
+      "take": [
+        "OCCU Chaplain of Pyhäjoki",
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_SON",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_KARIN",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMS @F_LAA_B213_HOURENIUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_HOURENIUS",
+      "take": [
+        "OCCU Chaplain",
+        "FAMS @F_LAA_B213_HOURENIUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_SUSANNA",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMS @F_LAA_B213_AHLHOLM_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_AHLHOLM",
+      "take": [
+        "FAMS @F_LAA_B213_AHLHOLM_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_MARGARETA",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMS @F_LAA_B213_TEUDSCHOVIUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_TEUDSCHOVIUS",
+      "take": [
+        "FAMS @F_LAA_B213_TEUDSCHOVIUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_BRITA",
+      "take": [
+        "FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "FAMS @F_LAA_B213_FALANDER_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_FALANDER",
+      "take": [
+        "OCCU Pastor of Kokkola",
+        "FAMS @F_LAA_B213_FALANDER_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ERIK_CAJANUS",
+      "take": [
+        "OCCU Pastor",
+        "FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ANDERS_CAJANUS",
+      "take": [
+        "OCCU Pastor of Pielisjärvi",
+        "FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_GUSTAF_CAJANUS",
+      "take": [
+        "OCCU Pastor of Lohtaja",
+        "FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_III",
+      "take": [
+        "OCCU Co-prince of Benevento and Capua",
+        "FAMS @F_LAA_B213_LANDOLF_III@",
+        "FAMC @F_LAA_B213_LANDOLF_II@",
+        "FAMS @F_LAA_B213_LANDOLF_III_GAITELGRIMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_II",
+      "take": [
+        "OCCU Prince of Benevento and Capua",
+        "FAMS @F_LAA_B213_LANDOLF_II@",
+        "FAMC @F_LAA_B213_LANDOLF_I_GEMMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_I",
+      "take": [
+        "OCCU Prince of Benevento and Capua",
+        "FAMS @F_LAA_B213_LANDOLF_I_GEMMA@",
+        "FAMC @F_LAA_B213_ATENOLF@",
+        "SOUR @S_LAA_B213_LANDOLF_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_GEMMA",
+      "take": [
+        "FAMS @F_LAA_B213_LANDOLF_I_GEMMA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ATENOLF",
+      "take": [
+        "OCCU Prince of Capua and Benevento",
+        "FAMS @F_LAA_B213_ATENOLF@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_PANDOLF_IRONHEAD",
+      "take": [
+        "OCCU Prince of Capua and Benevento",
+        "FAMC @F_LAA_B213_LANDOLF_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_SANTAGATA",
+      "take": [
+        "FAMC @F_LAA_B213_LANDOLF_III@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_GAITELGRIMA",
+      "take": [
+        "FAMS @F_LAA_B213_LANDOLF_III_GAITELGRIMA@",
+        "FAMC @F_LAA_B213_ROFRIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ROFRIT",
+      "take": [
+        "FAMS @F_LAA_B213_ROFRIT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156977812",
+      "take": [
+        "FAMC @F_LAA_B213_LANDOLF_III@",
+        "SOUR @S_LAA_B213_LANDOLF@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_CAJANUS_SON",
+      "take": [
+        "OCCU Professor of philosophy and hymn author",
+        "FAMC @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "SOUR @S_LAA_B213_FROSTERUS_CAJANUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B213_ERIK_CAJANUS_SON",
+      "take": [
+        "OCCU Pastor",
+        "FAMC @F_LAA_B212_CAJANUS_MATHESIUS@"
       ],
       "drop": []
     }
@@ -78143,13 +78383,24 @@
     {
       "id": "F_LAA_B212_CAJANUS_MATHESIUS",
       "take": [
-        "SOUR @S_LAA_B212_SINIUS_1954@"
+        "SOUR @S_LAA_B212_SINIUS_1954@",
+        "CHIL @I_LAA_B213_JOHAN_CAJANUS_SON@",
+        "SOUR @S_LAA_B213_MAT_2860@",
+        "CHIL @I_LAA_B213_ERIK_CAJANUS_SON@",
+        "SOUR @S_LAA_B213_MAT_U351@"
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B212_ANDERS_AGNETA",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B213_ERIK_CAJANUS@",
+        "SOUR @S_LAA_B213_MAT_541@",
+        "CHIL @I_LAA_B213_ANDERS_CAJANUS@",
+        "SOUR @S_LAA_B213_MAT_805@",
+        "CHIL @I_LAA_B213_GUSTAF_CAJANUS@",
+        "SOUR @S_LAA_B213_MAT_1320@"
+      ],
       "drop": []
     },
     {
@@ -78181,6 +78432,76 @@
       "take": [
         "SOUR @S_LAA_B212_BASIA_3523080@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_MATHESIUS_LITHOVIUS",
+      "take": [
+        "CHIL @I_LAA_B213_MATIAS@",
+        "SOUR @S_LAA_B213_MAT_1064@",
+        "CHIL @I_LAA_B213_JOHAN_SON@",
+        "SOUR @S_LAA_B213_MAT_1139@",
+        "CHIL @I_LAA_B213_KARIN@",
+        "SOUR @S_LAA_B213_MAT_1145@",
+        "CHIL @I_LAA_B213_SUSANNA@",
+        "SOUR @S_LAA_B213_MAT_2112@",
+        "CHIL @I_LAA_B213_MARGARETA@",
+        "SOUR @S_LAA_B213_MAT_357@",
+        "CHIL @I_LAA_B213_BRITA@",
+        "SOUR @S_LAA_B213_MAT_793@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_HOURENIUS_MATHESIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_AHLHOLM_MATHESIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_TEUDSCHOVIUS_MATHESIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_FALANDER_MATHESIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_III",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_I_GEMMA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_ATENOLF",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_III_GAITELGRIMA",
+      "take": [
+        "NOTE Epitaph identifies spouse and father; 991/992 charter suggests she was Pandolf’s mother, maternal link not separately established."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B213_ROFRIT",
+      "take": [],
       "drop": []
     }
   ],

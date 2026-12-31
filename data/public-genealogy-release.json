@@ -104107,13 +104107,15 @@
       "add": [
         "1 NAME Helena M /Jessman/",
         "1 SEX F",
-        "1 BIRT\n2 DATE ABT 1896",
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
         "1 FAMC @F_LAA_B137_JESSMAN@",
         "1 DEAT\n2 DATE 27 JUL 1985",
         "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
         "1 SOUR @S_LAA_B181_JESSMAN_COURT1990@",
-        "1 SOUR @S_LAA_B207_HELENA_SCHOOL@"
+        "1 SOUR @S_LAA_B207_HELENA_SCHOOL@",
+        "1 BIRT\n2 DATE 7 JUN 1896",
+        "1 SOUR @S_LAA_B213_HELENA_BIRTH@",
+        "1 SOUR @S_LAA_B213_HELENA_SSDI@"
       ]
     },
     {
@@ -137290,7 +137292,10 @@
         "1 SEX F",
         "1 DEAT\n2 DATE 1668",
         "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
-        "1 FAMS @F_LAA_B212_CAJANUS_MATHESIUS@"
+        "1 FAMS @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 SOUR @S_LAA_B213_FROSTERUS_CAJANUS@"
       ]
     },
     {
@@ -137517,6 +137522,387 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B212_BASIA_3523080@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_MATHESIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Mathesius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1663",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ANNA_LITHOVIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Josefsdotter /Lithovius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 FAMS @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_HENRIK_MATHESIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik /Mathesius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1630",
+        "1 DEAT\n2 DATE BEF 21 JUL 1670",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_BEATA_MATHESIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 23 OCT 1686",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_MATIAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matias /Mathesius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1671",
+        "1 SOUR @S_LAA_B213_MAT_1064@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Mathesius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1660",
+        "1 SOUR @S_LAA_B213_MAT_1139@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_KARIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karin (Catharina) Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_MAT_1145@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMS @F_LAA_B213_HOURENIUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_HOURENIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik /Hourenius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1675",
+        "1 SOUR @S_LAA_B213_MAT_1145@",
+        "1 FAMS @F_LAA_B213_HOURENIUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_MAT_2112@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMS @F_LAA_B213_AHLHOLM_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_AHLHOLM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik /Ahlholm/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1695",
+        "1 SOUR @S_LAA_B213_MAT_2112@",
+        "1 FAMS @F_LAA_B213_AHLHOLM_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_MARGARETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 1701",
+        "1 SOUR @S_LAA_B213_MAT_357@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMS @F_LAA_B213_TEUDSCHOVIUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_TEUDSCHOVIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jakob /Teudschovius/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1626",
+        "1 DEAT\n2 DATE 1675\n2 PLAC Kalajoki, Finland",
+        "1 SOUR @S_LAA_B213_MAT_357@",
+        "1 FAMS @F_LAA_B213_TEUDSCHOVIUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_MAT_793@",
+        "1 FAMC @F_LAA_B213_MATHESIUS_LITHOVIUS@",
+        "1 FAMS @F_LAA_B213_FALANDER_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_FALANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak /Falander/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 13 MAY 1693",
+        "1 SOUR @S_LAA_B213_MAT_793@",
+        "1 FAMS @F_LAA_B213_FALANDER_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ERIK_CAJANUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Andersson /Cajanus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1628",
+        "1 DEAT\n2 DATE 1691\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B213_MAT_541@",
+        "1 FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ANDERS_CAJANUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Andersson /Cajanus/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1657",
+        "1 SOUR @S_LAA_B213_MAT_805@",
+        "1 FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_GUSTAF_CAJANUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustaf Andersson /Cajanus/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1710",
+        "1 SOUR @S_LAA_B213_MAT_1320@",
+        "1 FAMC @F_LAA_B212_ANDERS_AGNETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf III /of Benevento/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 968",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_LANDOLF_III@",
+        "1 FAMC @F_LAA_B213_LANDOLF_II@",
+        "1 FAMS @F_LAA_B213_LANDOLF_III_GAITELGRIMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf II /of Benevento/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 961",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_LANDOLF_II@",
+        "1 FAMC @F_LAA_B213_LANDOLF_I_GEMMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf I (Antipater) /of Benevento/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 943",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_LANDOLF_I_GEMMA@",
+        "1 FAMC @F_LAA_B213_ATENOLF@",
+        "1 SOUR @S_LAA_B213_LANDOLF_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_GEMMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gemma //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_LANDOLF_I_GEMMA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ATENOLF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Atenolf I /of Capua/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 910",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_ATENOLF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_PANDOLF_IRONHEAD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pandolf Ironhead /of Capua/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE MAR 981",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMC @F_LAA_B213_LANDOLF_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_LANDOLF_SANTAGATA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landolf /of Sant’Agata/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1007",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMC @F_LAA_B213_LANDOLF_III@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_GAITELGRIMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gaitelgrima //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_LANDOLF_III_GAITELGRIMA@",
+        "1 FAMC @F_LAA_B213_ROFRIT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ROFRIT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rofrit //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B213_LANDOLF@",
+        "1 FAMS @F_LAA_B213_ROFRIT@"
+      ]
+    },
+    {
+      "id": "I350156977812",
+      "kind": "INDI",
+      "before": "a5d08ad7c0c7a508b3bd7a48bf9f5178f9a9c895dbcb7905d7a0e3c059a9a50d",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B213_LANDOLF_III@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_JOHAN_CAJANUS_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Johannis /Cajanus/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1681",
+        "1 SOUR @S_LAA_B213_MAT_2860@",
+        "1 FAMC @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "1 SOUR @S_LAA_B213_FROSTERUS_CAJANUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B213_ERIK_CAJANUS_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Johannis /Cajanus/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1723",
+        "1 SOUR @S_LAA_B213_MAT_U351@",
+        "1 FAMC @F_LAA_B212_CAJANUS_MATHESIUS@"
       ]
     },
     {
@@ -188180,7 +188566,11 @@
         "1 CHIL @I_LAA_B212_MARGARETA_CAJANUS@",
         "1 MARR\n2 DATE 1652",
         "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
-        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 CHIL @I_LAA_B213_JOHAN_CAJANUS_SON@",
+        "1 SOUR @S_LAA_B213_MAT_2860@",
+        "1 CHIL @I_LAA_B213_ERIK_CAJANUS_SON@",
+        "1 SOUR @S_LAA_B213_MAT_U351@"
       ]
     },
     {
@@ -188192,7 +188582,13 @@
         "1 HUSB @I_LAA_B212_ANDERS_ERIKSSON@",
         "1 WIFE @I_LAA_B212_AGNETA_MATTS@",
         "1 CHIL @I_LAA_B212_JOHAN_CAJANUS@",
-        "1 SOUR @S_LAA_B212_MATRIKKEL_656@"
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 CHIL @I_LAA_B213_ERIK_CAJANUS@",
+        "1 SOUR @S_LAA_B213_MAT_541@",
+        "1 CHIL @I_LAA_B213_ANDERS_CAJANUS@",
+        "1 SOUR @S_LAA_B213_MAT_805@",
+        "1 CHIL @I_LAA_B213_GUSTAF_CAJANUS@",
+        "1 SOUR @S_LAA_B213_MAT_1320@"
       ]
     },
     {
@@ -188247,6 +188643,145 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B212_BASIA_3523080@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_MATHESIUS_LITHOVIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_JOHAN_MATHESIUS@",
+        "1 WIFE @I_LAA_B213_ANNA_LITHOVIUS@",
+        "1 CHIL @I_LAA_B212_ANNA_MATHESIUS@",
+        "1 CHIL @I_LAA_B213_HENRIK_MATHESIUS@",
+        "1 CHIL @I_LAA_B213_BEATA_MATHESIUS@",
+        "1 SOUR @S_LAA_B213_MATHESIUS_791@",
+        "1 CHIL @I_LAA_B213_MATIAS@",
+        "1 SOUR @S_LAA_B213_MAT_1064@",
+        "1 CHIL @I_LAA_B213_JOHAN_SON@",
+        "1 SOUR @S_LAA_B213_MAT_1139@",
+        "1 CHIL @I_LAA_B213_KARIN@",
+        "1 SOUR @S_LAA_B213_MAT_1145@",
+        "1 CHIL @I_LAA_B213_SUSANNA@",
+        "1 SOUR @S_LAA_B213_MAT_2112@",
+        "1 CHIL @I_LAA_B213_MARGARETA@",
+        "1 SOUR @S_LAA_B213_MAT_357@",
+        "1 CHIL @I_LAA_B213_BRITA@",
+        "1 SOUR @S_LAA_B213_MAT_793@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_HOURENIUS_MATHESIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_HOURENIUS@",
+        "1 WIFE @I_LAA_B213_KARIN@",
+        "1 SOUR @S_LAA_B213_MAT_1145@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_AHLHOLM_MATHESIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_AHLHOLM@",
+        "1 WIFE @I_LAA_B213_SUSANNA@",
+        "1 SOUR @S_LAA_B213_MAT_2112@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_TEUDSCHOVIUS_MATHESIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_TEUDSCHOVIUS@",
+        "1 WIFE @I_LAA_B213_MARGARETA@",
+        "1 SOUR @S_LAA_B213_MAT_357@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_FALANDER_MATHESIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_FALANDER@",
+        "1 WIFE @I_LAA_B213_BRITA@",
+        "1 SOUR @S_LAA_B213_MAT_793@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_III",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_LANDOLF_III@",
+        "1 CHIL @I350156977812@",
+        "1 CHIL @I_LAA_B213_LANDOLF_SANTAGATA@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_LANDOLF_II@",
+        "1 CHIL @I_LAA_B213_LANDOLF_III@",
+        "1 CHIL @I_LAA_B213_PANDOLF_IRONHEAD@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_I_GEMMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_LANDOLF_I@",
+        "1 WIFE @I_LAA_B213_GEMMA@",
+        "1 CHIL @I_LAA_B213_LANDOLF_II@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_ATENOLF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_ATENOLF@",
+        "1 CHIL @I_LAA_B213_LANDOLF_I@",
+        "1 SOUR @S_LAA_B213_LANDOLF_I@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_LANDOLF_III_GAITELGRIMA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_LANDOLF_III@",
+        "1 WIFE @I_LAA_B213_GAITELGRIMA@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B213_ROFRIT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B213_ROFRIT@",
+        "1 CHIL @I_LAA_B213_GAITELGRIMA@",
+        "1 SOUR @S_LAA_B213_LANDOLF@"
       ]
     },
     {
@@ -230143,6 +230678,26 @@
       ]
     },
     {
+      "id": "S_LAA_B213_HELENA_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Evergreen Cemetery compilation (2014), p42, and SSDI-derived index show Helena M Jessman birth7 Jun1896; original birth record uninspected, 1920 census-derived estimate1895 differs.",
+        "1 WWW https://www.yumpu.com/en/document/view/54212375/evergreen-cemetery"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_HELENA_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL AncientFaces SSDI-derived Jessman history, independently lists Helena birth7 Jun1896.",
+        "1 WWW https://www.ancientfaces.com/surname/jessman-family-history/295429"
+      ]
+    },
+    {
       "id": "S_LAA_B139_JESSMAN_EVERGREEN",
       "kind": "SOUR",
       "before": null,
@@ -243903,6 +244458,26 @@
       ]
     },
     {
+      "id": "S_LAA_B213_MATHESIUS_791",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki matrikel791, Henrik Mathesius, explicitly names father Pastor Johan Mathesius, mother Anna Josefsdotter Lithovius and brother-in-law Johan Cajanus. Cites KA ES2031 Pyhäjoki court20–21Jul1664 f543v and 1–4Aug1684 p130 heirs.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=791"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_FROSTERUS_CAJANUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Frosterus 1821 biography of Johannes Cajanus explicitly names mother Anna Mathesia, daughter of Pyhäjoki pastor Johan Mathesius.",
+        "1 WWW https://fi.wikisource.org/wiki/Johannes_Cajanus"
+      ]
+    },
+    {
       "id": "S_LAA_B212_MATRIKKEL_5219",
       "kind": "SOUR",
       "before": null,
@@ -243950,6 +244525,136 @@
       "add": [
         "1 TITL BaSIA archive index 3523080, Szymanowice 1810 birth act128 Wojciech Pakulski of Prusinowo, parents Jan Pakulski and Brygida Janicka, 53/3717/1.1/4 scan45; original not inspected",
         "1 WWW https://www.basia.famula.pl/record/NTNfMzcxN18xLjFfNF80NV8yX19fMTgxMF9hZjA5YTA3NjRmZjkwZjFkODU0NmFiYTIyNzk0NTFmNV9rYXRfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_1064",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 1064, identified as son of Johan Mathesius and sibling of the documented household",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=1064"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_1139",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 1139, identified as son of Johan Mathesius and sibling of the documented household",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=1139"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_1145",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 1145, named spouse and Mathesius family, corroborating probate and court references",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=1145"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_2112",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 2112, named spouse and Mathesius family, corroborating probate and court references",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=2112"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_357",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 357, named spouse and Mathesius family, corroborating probate and court references",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=357"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_793",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 793, named spouse and Mathesius family, corroborating probate and court references",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=793"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_541",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 541, same named parents Anders Eriksson and Agneta Mattsdotter",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=541"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_805",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 805, same named parents Anders Eriksson and Agneta Mattsdotter",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=805"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_1320",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 1320, same named parents Anders Eriksson and Agneta Mattsdotter",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=1320"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_LANDOLF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annales Beneventani 968/982 MGH SS III p176; Catalogus Principum Capuae MGH SS III p210; Chronicon Monasterii Beneventani Muratori I p436, charter960 Chronicon Vulturnense. Ruler numbering differs by edition.",
+        "1 WWW https://fmg.ac/Projects/MedLands/SOUTHERN%20ITALY,%20PRE-NORMAN.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_LANDOLF_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Annales Beneventani 902 MGH SS III p175 and Catalogus Principum Capuae p210, names Landolf son of Atenolf; Treccani Landolfo I biographical entry.",
+        "1 WWW https://www.treccani.it/enciclopedia/landolfo-i-principe-di-benevento/"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_2860",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 2860, explicit same parents Johan Cajanus and Anna Mathesius",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=2860"
+      ]
+    },
+    {
+      "id": "S_LAA_B213_MAT_U351",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli U351, explicit same parents Johan Cajanus and Anna Mathesius",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=U351"
       ]
     },
     {

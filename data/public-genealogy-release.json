@@ -36064,7 +36064,8 @@
         "1 BIRT\n2 DATE BET 747 AND 748",
         "1 DEAT\n2 DATE 28 JAN 814\n2 PLAC Aachen, Germany",
         "1 SOUR @S_LAA_PEPIN_HENRY@",
-        "1 SOUR @S_LAA_PEPIN_CAM@"
+        "1 SOUR @S_LAA_PEPIN_CAM@",
+        "1 FAMS @F_LAA_B199_CHARLEMAGNE_ROTAID@"
       ]
     },
     {
@@ -134384,6 +134385,455 @@
       ]
     },
     {
+      "id": "I352033296586",
+      "kind": "INDI",
+      "before": "d257a1d679783a967c55b11bef47afc10d792bd6a693de5aaef763c85ba87f27",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 SOUR @S_LAA_B199_WULFHARD_RESEARCH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_SUSANNA_WULFHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 889",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 FAMS @F2857@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_WULFHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wulfhard //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 2 NOV 889",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 FAMC @F2857@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_VULGRIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vulgrin //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 2 NOV 889",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 FAMC @F2857@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_IMO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Imo //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 2 NOV 889",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 FAMC @F2857@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_HILDEBURG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hildeburg //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 2 NOV 889",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 FAMC @F2857@"
+      ]
+    },
+    {
+      "id": "I352033296493",
+      "kind": "INDI",
+      "before": "df8194255590d1bc6b4bb5bb73becaeb44e352f0515a26dd90b41c5a12fd3bc3",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 SOUR @S_LAA_B199_ADALHARD_RESEARCH@",
+        "1 DEAT\n2 DATE AFT 10 OCT 890"
+      ]
+    },
+    {
+      "id": "I350147489180",
+      "kind": "INDI",
+      "before": "73078a9095092f343ad2d9682a20d73cbe6c6e430f95c43050fbbc1cd0da9df1",
+      "drop": [
+        "1 NAME Roudhaid /d'Faremoutiers/ abbess"
+      ],
+      "add": [
+        "1 NAME Rothilde /of Faremoutiers/ Abbess",
+        "1 NAME Roudhaid /d'Faremoutiers/ abbess\n2 GIVN Roudhaid\n2 SURN d'Faremoutiers",
+        "1 DEAT\n2 DATE BET 22 MAR 852 AND 24 MAR 852",
+        "1 SOUR @S_LAA_B199_ROTHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_ROTAID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rotaid (Hruodhaid) /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 784",
+        "1 DEAT\n2 DATE AFT 800",
+        "1 SOUR @S_LAA_B199_ROTHILDE@",
+        "1 FAMC @F_LAA_B199_CHARLEMAGNE_ROTAID@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_MARTINUS_OWCZARZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Martinus /Owczarzak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1819\n2 PLAC Mączniki, Poland",
+        "1 DEAT\n2 DATE 1819\n2 PLAC Mączniki, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_5161209@",
+        "1 SOUR @S_LAA_B199_BASIA_5161335@",
+        "1 FAMC @F2400@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BARBARA_OWCZARZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbara /Owczarzak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1810",
+        "1 SOUR @S_LAA_B199_BASIA_5161701@",
+        "1 FAMC @F2400@"
+      ]
+    },
+    {
+      "id": "I352503389842",
+      "kind": "INDI",
+      "before": "3d38ebf7f0bc5ef8349bb99ab0d226d7aed0e265ba7cdaf1f953d5842caffec5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B199_BASIA_3269016@",
+        "1 FAMS @F_LAA_B199_JAKUB_MARIANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_MARIANNA_FRACKOWIAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Frąckowiak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1818\n2 PLAC Ulejno, Poland",
+        "1 DEAT\n2 DATE 1882\n2 PLAC Janowo, Środa, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_5173009@",
+        "1 SOUR @S_LAA_B199_BASIA_1827508@",
+        "1 FAMS @F_LAA_B199_JAKUB_MARIANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BASIA_5125436",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Antonius /Owczarzak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1839\n2 PLAC Mączniki, Poland",
+        "1 DEAT\n2 DATE 1839",
+        "1 SOUR @S_LAA_B199_BASIA_5125436@",
+        "1 FAMC @F_LAA_B199_JAKUB_MARIANNA@",
+        "1 SOUR @S_LAA_B199_BASIA_5121148@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BASIA_5107928",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina /Owczarzak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1847\n2 PLAC Mączniki, Poland",
+        "1 DEAT\n2 DATE 1849",
+        "1 SOUR @S_LAA_B199_BASIA_5107928@",
+        "1 FAMC @F_LAA_B199_JAKUB_MARIANNA@",
+        "1 SOUR @S_LAA_B199_BASIA_5106643@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BASIA_5107109",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolaus /Owczarzak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1849\n2 PLAC Mączniki, Poland",
+        "1 DEAT\n2 DATE 1851",
+        "1 SOUR @S_LAA_B199_BASIA_5107109@",
+        "1 FAMC @F_LAA_B199_JAKUB_MARIANNA@",
+        "1 SOUR @S_LAA_B199_BASIA_5120722@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BASIA_5125503",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciscus (Franz) /Owczarzak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1840\n2 PLAC Mączniki, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_5125503@",
+        "1 FAMC @F_LAA_B199_JAKUB_MARIANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_HENRIK_BENGTILA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Mårtensson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1683",
+        "1 DEAT\n2 DATE 11 FEB 1736\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1736@",
+        "1 SOUR @S_LAA_B199_BENGTILA_BURIAL@",
+        "1 FAMS @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_LISA_POLUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Henriksdotter /Polus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 18 MAY 1697",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1736@",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1742@",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 FAMS @F_LAA_B199_BENGTILA_POLUS@",
+        "1 FAMS @F_LAA_B199_SARPOLA_POLUS@"
+      ]
+    },
+    {
+      "id": "I40538615063",
+      "kind": "INDI",
+      "before": "6d08ce7dc12e62e39c4031e816f85037fbe3d1788c7f424d5c6e1d6f29d9cfe4",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1756@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_MARTEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mårten Henriksson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 11 FEB 1728",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Henriksson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 JUL 1729",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Henriksson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 JAN 1731",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henriksdotter /Bengtilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1724",
+        "1 DEAT\n2 DATE BEF 1742",
+        "1 SOUR @S_LAA_B199_BENGTILA_T1736@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel Henriksson /Bengtilä/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1742",
+        "1 SOUR @S_LAA_B199_BENGTILA_T1736@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_BENGTILA_MARGETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Henriksdotter /Bengtilä/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JUL 1725",
+        "1 DEAT\n2 DATE BEF 1742",
+        "1 SOUR @S_LAA_B199_BENGTILA_T1736@",
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_THOMAS_SARPOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Mattsson /Sarpola Pyy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1721",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1742@",
+        "1 FAMS @F_LAA_B199_SARPOLA_POLUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_CATHARINA1862",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina /Owczarzak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1862\n2 PLAC Janowo, Poland",
+        "1 DEAT\n2 DATE 1897\n2 PLAC Środa, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_5174867@",
+        "1 SOUR @S_LAA_B199_BASIA_1682576@",
+        "1 SOUR @S_LAA_B199_BASIA_3261436@",
+        "1 FAMC @F_LAA_B199_JAKUB_MARIANNA@",
+        "1 FAMS @F_LAA_B199_ZBIERSKI_OWCZARZAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_ANTON_ZBIERSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anton /Zbierski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1860",
+        "1 SOUR @S_LAA_B199_BASIA_1682576@",
+        "1 FAMS @F_LAA_B199_ZBIERSKI_OWCZARZAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_CASIMIR_ZBIERSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Casimir /Zbierski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1883",
+        "1 DEAT\n2 DATE 1885",
+        "1 SOUR @S_LAA_B199_BASIA_1764961@",
+        "1 SOUR @S_LAA_B199_BASIA_6873885@",
+        "1 FAMC @F_LAA_B199_ZBIERSKI_OWCZARZAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_STANISLAUS_ZBIERSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislaus /Zbierski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1887\n2 PLAC Środa, Poland",
+        "1 DEAT\n2 DATE 25 JUL 1972\n2 PLAC Poznań, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_3186461@",
+        "1 FAMC @F_LAA_B199_ZBIERSKI_OWCZARZAK@",
+        "1 FAMS @F_LAA_B199_ZBIERSKI_NORKIEWICZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_PELAGIA_NORKIEWICZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pelagia /Norkiewicz/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1893",
+        "1 SOUR @S_LAA_B199_BASIA_2777125@",
+        "1 FAMS @F_LAA_B199_ZBIERSKI_NORKIEWICZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B199_FRANZ_ZBIERSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franz /Zbierski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1890",
+        "1 DEAT\n2 DATE 1910\n2 PLAC Środa, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_3337317@",
+        "1 FAMC @F_LAA_B199_ZBIERSKI_OWCZARZAK@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -183854,6 +184304,157 @@
         "1 MARR\n2 DATE 6 DEC 1770\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B198_CARIN_RK1775@",
         "1 SOUR @S_LAA_B198_CARIN_DEATH@"
+      ]
+    },
+    {
+      "id": "F1353",
+      "kind": "FAM",
+      "before": "c8d1574b792a9d4eb320e9ae13ed9f3035da6ab558c086ac66bff76fea024642",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B199_WULFHARD_RESEARCH@"
+      ]
+    },
+    {
+      "id": "F2857",
+      "kind": "FAM",
+      "before": "7bb37028d87c5f6305b8ce4099e677564923252caa5db745eae2458713df07e9",
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B199_SUSANNA_WULFHARD@",
+        "1 SOUR @S_LAA_B199_WULFHARD_CHARTER@",
+        "1 CHIL @I_LAA_B199_WULFHARD@",
+        "1 CHIL @I_LAA_B199_VULGRIN@",
+        "1 CHIL @I_LAA_B199_IMO@",
+        "1 CHIL @I_LAA_B199_HILDEBURG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_CHARLEMAGNE_ROTAID",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350039331543@",
+        "1 CHIL @I_LAA_B199_ROTAID@",
+        "1 SOUR @S_LAA_B199_ROTHILDE@"
+      ]
+    },
+    {
+      "id": "F1324",
+      "kind": "FAM",
+      "before": "f82befa70b973d96251f3187a7f9f5502ffc835927ad2446ee30bd1265a8ce15",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B199_ROTHILDE@"
+      ]
+    },
+    {
+      "id": "F2972",
+      "kind": "FAM",
+      "before": "61484babefb4c7fcb563a3a8a676e64720a22506ceeb46621de6fb82711ecae6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B199_ADALHARD_RESEARCH@"
+      ]
+    },
+    {
+      "id": "F2400",
+      "kind": "FAM",
+      "before": "7651e5c46aa80071f41930e71afa85138259c3ad57620a7922209e1f6bc956be",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B199_MARTINUS_OWCZARZAK@",
+        "1 SOUR @S_LAA_B199_BASIA_5161209@",
+        "1 CHIL @I_LAA_B199_BARBARA_OWCZARZAK@",
+        "1 SOUR @S_LAA_B199_BASIA_5161701@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_JAKUB_MARIANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352503389842@",
+        "1 WIFE @I_LAA_B199_MARIANNA_FRACKOWIAK@",
+        "1 MARR\n2 DATE 1837\n2 PLAC Mączniki, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_5173009@",
+        "1 SOUR @S_LAA_B199_BASIA_1827508@",
+        "1 CHIL @I_LAA_B199_BASIA_5125436@",
+        "1 SOUR @S_LAA_B199_BASIA_5125436@",
+        "1 CHIL @I_LAA_B199_BASIA_5107928@",
+        "1 SOUR @S_LAA_B199_BASIA_5107928@",
+        "1 CHIL @I_LAA_B199_BASIA_5107109@",
+        "1 SOUR @S_LAA_B199_BASIA_5107109@",
+        "1 CHIL @I_LAA_B199_BASIA_5125503@",
+        "1 SOUR @S_LAA_B199_BASIA_5125503@",
+        "1 CHIL @I_LAA_B199_CATHARINA1862@",
+        "1 SOUR @S_LAA_B199_BASIA_5174867@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_BENGTILA_POLUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B199_HENRIK_BENGTILA@",
+        "1 WIFE @I_LAA_B199_LISA_POLUS@",
+        "1 CHIL @I40538615063@",
+        "1 MARR\n2 DATE 26 DEC 1720\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1736@",
+        "1 SOUR @S_LAA_B199_BENGTILA_RK1742@",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
+        "1 CHIL @I_LAA_B199_BENGTILA_MARTEN@",
+        "1 CHIL @I_LAA_B199_BENGTILA_HENRIK@",
+        "1 CHIL @I_LAA_B199_BENGTILA_MATTS@",
+        "1 CHIL @I_LAA_B199_BENGTILA_ANNA@",
+        "1 SOUR @S_LAA_B199_BENGTILA_T1736@",
+        "1 CHIL @I_LAA_B199_BENGTILA_MICHEL@",
+        "1 CHIL @I_LAA_B199_BENGTILA_MARGETA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_SARPOLA_POLUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B199_THOMAS_SARPOLA@",
+        "1 WIFE @I_LAA_B199_LISA_POLUS@",
+        "1 MARR\n2 DATE 12 JUL 1741",
+        "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_ZBIERSKI_OWCZARZAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B199_ANTON_ZBIERSKI@",
+        "1 WIFE @I_LAA_B199_CATHARINA1862@",
+        "1 MARR\n2 DATE 1882\n2 PLAC Środa, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_1682576@",
+        "1 CHIL @I_LAA_B199_CASIMIR_ZBIERSKI@",
+        "1 SOUR @S_LAA_B199_BASIA_1764961@",
+        "1 CHIL @I_LAA_B199_STANISLAUS_ZBIERSKI@",
+        "1 SOUR @S_LAA_B199_BASIA_3186461@",
+        "1 CHIL @I_LAA_B199_FRANZ_ZBIERSKI@",
+        "1 SOUR @S_LAA_B199_BASIA_3337317@"
+      ]
+    },
+    {
+      "id": "F_LAA_B199_ZBIERSKI_NORKIEWICZ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B199_STANISLAUS_ZBIERSKI@",
+        "1 WIFE @I_LAA_B199_PELAGIA_NORKIEWICZ@",
+        "1 MARR\n2 DATE 1910\n2 PLAC Szlachcin, Poland",
+        "1 SOUR @S_LAA_B199_BASIA_2777125@"
       ]
     },
     {
@@ -238117,6 +238718,316 @@
       "add": [
         "1 TITL Pyhäjoki RK1742 p066 Brita Johansdotter and Henrik Jöransson Perälä marriage and children; source-citing transcription",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_WULFHARD_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 2 Nov889 charter Prou/Vidier Saint-Benoît-sur-Loire I p86 noXXXI, names Wulfhard father, Susanna mother, sons Wulfhard Adalhard Vulgrin Imo and daughter Hildeburg; CNRS full Latin",
+        "1 WWW https://telma-chartes.irht.cnrs.fr/133164"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_WULFHARD_RESEARCH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Wulfhard parents and dates unknown; 889 charter named family",
+        "1 WWW https://fasg.org/projects/henryproject/data/wulfh000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_ADALHARD_RESEARCH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Adalhard possible identification with count active875–890, father of queen Adelaide is conjectural; 10Oct890 last attestation not death",
+        "1 WWW https://fasg.org/projects/henryproject/data/adalh000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_ROTHILDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Einhard Vita Caroli c18 MGH SS2 p453, Rothilde daughter of Madelgard and Rotaid by unnamed concubine distinct; Obit.Sens I pp254,312,345 and Faremoutiers, Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/charl000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5161209",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5161209, Mączniki 1819 baptism act26 AP3393/6/2 scan6 exact parents Mateusz and Katarzyna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M182XzJfNl8xX19fMTgxOV82NWFlM2E5OWQ5NmZkOWIzOTUyZjMzOWEzNTgyNDk2Zl9rYXRfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5161335",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5161335, Mączniki 1819 death act20 scan12 7weeks exact parents; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M182XzJfMTJfN19fXzE4MTlfMzAxMGU0MGNjZTlhYTBlYmYzMTNjMDlkYjc3ODgyYjRfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5161701",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5161701, 1820 confirmation Mączniki AP3393/6/3 scan10 Barbara age10 parents Mateusz/Katarzyna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M182XzNfMTBfNV9fXzE4MjBfMjkyZGEyYjJmZjE3OWM1YjRiMzM1MjM5NzBmZTE4NjVfa2F0X2Q"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_3269016",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3269016, 1888 death age75 Środa AP1965/4/45 scan86 confirms parents Mathias Owczarzak/Catharina Szpach and late spouse Marie Frąckowiak, reporting son Franz; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzQ1Xzg2XzFfX18xODg4X2YzNWVmZjI5ZGFiMzQ4MGIwZTRjMDVhNTBiNjA1NDk3X3VzY19j"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5173009",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5173009, Mączniki 1837 marriage act5 ages25/18 AP3393/4/34 scan4 Jakub and Marianna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M180XzM0XzRfNV9fXzE4MzdfMmQxN2I0MzFlZGVhY2QxODQxZDEyZmY4YTE1MmE1NDFfa2F0X2I"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_1827508",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 1827508, Środa 1882 death AP1965/4/27 scan4, Marianna age65 Ulejno, spouse Jacob and son Franz; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzI3XzRfMV9fXzE4ODJfM2MxMmJmOTFiZmZmMjliODEzNTk1MzBiZjkyYjk3ZGFfdXNjX2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5125436",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5125436, AP3393/1/36 scan6 baptism, d age9mo; exact parents Jakub and Marianna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzM2XzZfNl9fXzE4MzlfZmUxZDdjNzVjNGEzYzY2NTliNDljZjE5MDQ5OTcxZTBfa2F0X2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5121148",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5121148, death1839 age9mo AP3393/5/38 scan5; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M181XzM4XzVfMTFfX18xODM5XzEzOGM3NmUwYmUyMThiYTg3ZTRhMTM2NTBmNTFiNGJkX2thdF9j"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5107928",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5107928, AP3393/1/54 scan6 birth; exact parents Jakub and Marianna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzU0XzZfM19fXzE4NDdfMzVlMjBhZDhjN2EzMzM3MzhkYTdhNTgzNzgwMGU5MjZfa2F0X2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5106643",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5106643, death1849 age1 AP3393/5/62 scan4; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M181XzYyXzRfOV9fXzE4NDlfMTEyNjNkODU4NjdhZWIwMmI0ODdhYWZjMWY1YjJhYTJfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5107109",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5107109, AP3393/1/60 scan7 birth; exact parents Jakub and Marianna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzYwXzdfNl9fXzE4NDlfZTFjMDYyN2QzNmJiYmI5MmFjYmQzMmRhMzkzOTQ1Y2Nfa2F0X2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5120722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5120722, death1851 age2 AP3393/5/68 scan5; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M181XzY4XzVfNF9fXzE4NTFfOGM4N2ExZTFkMzYzNDU4YTE0M2MxZDQ2MWI2OGU1ZDZfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5125503",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5125503, AP3393/1/36 scan12 birth; reporting son Franz in both parents death entries; exact parents Jakub and Marianna; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzM2XzEyXzJfXzE4NDBfMmJjYzY4NTYxZmVmYTIxMzE3YTIzYzcxMDlkN2RkOWFkX2thdF9h"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_RK1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1736–41 MKO4–8 original scan80, p79, Henrik, Lisa and children",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/80.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_BURIAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki original burial 1734–62 MKO2–3 scan2 p262 Henrik died11Feb1736 age53",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/2.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_RK1742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1742–48 MKO9–13 original scan92, p88, Lisa, Thomas and children",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1742-1748_mko9-13/92.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_TRANSCRIPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1742 p090 precise source-citing transcript, Maria born12May1732, parents and siblings",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_RK1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p111 transcript Maria 12May1732 and marriage28Nov1751 Thomas Eliasson Elsilä",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BENGTILA_T1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1736 p081 exact transcript, deceased children Anna Michel Margeta",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1736"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_5174867",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5174867, AP3393/1/99 scan4 birth1862 Janowo Mączniki; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzk5XzRfMTNfX18xODYyXzhlZDA1MDllOGM4NzI1YjI2MTU1YWYzOGMxYTZjZTZhX2thdF9h"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_1682576",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 1682576, AP1965/3/26 scan47 marriage1882 age20 Anton22 exact parents Jakob/Maryanna Frąckowiak deceased; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8zXzI2XzQ3XzFfX18xODgyXzg0NGJlYTkwOTcwMGY2OTIwZDJiMTgxY2NlNWFiNWFiX3VzY19i"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_3261436",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3261436, AP1965/4/72 scan205 death1897 age32 same parents spouse birthplace Janowo; age conflicts with birth; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzcyXzIwNV8xX19fMTg5N181MjUxNjkwYWZkNjAyMzIyNGY0NWZhYTJmMDMyOTU1N191c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_1764961",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 1764961, AP1965/1/28 scan42 birth1883; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzI4XzQyXzFfX18xODgzX2I5Mjg3ZjY1NmYwNjU1MGIwNWZiZThmOGJiZWQxOGUwX3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_6873885",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 6873885, AP1965/3/36 scan213 death1885 age2; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8zXzM2XzIxM18xX19fMTg4NV81YjVmMzYzZWZmM2U4ZDhhMjBjNGUzYWU2ZDM1NTQ2YV91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_3186461",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3186461, AP1965/1/40 scan307 birth1887 Środa, marginal death act214/1972; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8xXzQwXzMwN18xX19fMTg4N18xMDNjNzFmOWY5OTMwYTE1ZWUwNjIxODIyY2Y3OGRkY191c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_2777125",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 2777125, AP1960/3/202 scan16 marriage1910 Stanislaus Pelagia Norkiewicz age17; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2MF8zXzIwMl8xNl8xX19fMTkxMF80ZTA5YjA3NTMzNDU0NmFjMDYxZGI1YTIxM2I2OGQyMF91c2NfYg"
+      ]
+    },
+    {
+      "id": "S_LAA_B199_BASIA_3337317",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3337317, AP1965/4/119 scan205 death1910 age20 Środa; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV80XzExOV8yMDVfMV9fXzE5MTBfMjhjYjFmZDRiYzg2YThjNTE1ZjBiNTdiYjI5NjQ1OTVfdXNjX2M"
       ]
     },
     {

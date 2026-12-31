@@ -7,6 +7,9 @@
 - After every material batch, update the rolling checkpoint below in place (replace stale state rather than accumulating a transcript), even if blocked. Record the version/commit, changed files, tests and deployment status, unfinished work, and precise next action. Keep this file short. Use Git history for older changes. Recheck HEAD before writes. Do not change app version for documentation alone.
 - After each verified live ancestry deployment, tell Tod the exact current version and what changed. Do not call a docs-only commit a release or report a superseded version as latest. Otherwise report only material changes, failures and decisions. Distinguish committed, tested, deployed and visually verified; do not claim one implies the others. Preserve existing app features and genealogical evidence. Do not place private personal/photo information, credentials, or restricted images in this public repo or checkpoint.
 
+## Dec. 31 Mâcon–Narbonne and Baugency (data only)
+- Mâcon count list and Liétaud charters support Tolosane as Raculf’s daughter, and name Humbert and Attala as siblings. Aubry I is likely the son named in the 911 Narbonne charter; Mayeul/Raimonde attribution explicitly inferred, not proven, no forged Wessex connection. Éremburge’s mother Mathilde named in Château-du-Loir charter; Landry’s brothers Jean and Hervé named in 1022 charter. Overall Coutu–Roucy link remains speculative. App v0.4.620 unchanged.
+
 ## Dec. 31 Chalon–Mâcon possible duplicate (data only)
 - Autun charter 31 Oct920 names Bishop Hervé and brothers Giselbert, Walo and Manassès; Hervé restored to the existing B195 family. Wife Ermengarde attested June924. The 935 Cluny parent pair of younger Ermengarde is a strong but indirect identification with B195 Count Manassès and wife; source-linked potential duplicate remains distinct until positive proof. No invented older parents or unsupported merger. App v0.4.620 unchanged.
 

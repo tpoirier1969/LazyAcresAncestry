@@ -138626,7 +138626,9 @@
         "1 NAME Aubry I /de Mâcon/",
         "1 SEX M",
         "1 SOUR @S_LAA_B216_LIETAUD@",
-        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@",
+        "1 FAMC @F_LAA_B220_MAYEUL_RAIMONDE@",
+        "1 SOUR @S_LAA_B220_AUBRY@"
       ]
     },
     {
@@ -138638,7 +138640,9 @@
         "1 NAME Tolosane (Etolane) //",
         "1 SEX F",
         "1 SOUR @S_LAA_B216_LIETAUD@",
-        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@",
+        "1 FAMC @F_LAA_B220_RACULF@",
+        "1 SOUR @S_LAA_B220_TOLOSANE@"
       ]
     },
     {
@@ -138828,7 +138832,8 @@
         "1 SEX F",
         "1 DEAT\n2 DATE BET 1086 AND 1097",
         "1 SOUR @S_LAA_B217_GERVAISE@",
-        "1 FAMS @F_LAA_B215_GERVAISE@"
+        "1 FAMS @F_LAA_B215_GERVAISE@",
+        "1 FAMC @F_LAA_B220_MATHILDE@"
       ]
     },
     {
@@ -140063,6 +140068,118 @@
         "1 DEAT\n2 DATE ABT 929",
         "1 SOUR @S_LAA_B219_ERMENGARDE@",
         "1 FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_RACULF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raculf /de Mâcon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 914",
+        "1 SOUR @S_LAA_B220_RACULF@",
+        "1 FAMS @F_LAA_B220_RACULF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_HUMBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Humbert I /de Salins/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 943",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_ATTALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Attala //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_MAYEUL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mayeul /de Narbonne/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 FAMS @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_RAIMONDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raimonde //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 FAMS @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_VUALCHARIO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vualchario /de Narbonne/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 FAMC @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_MATHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B220_MATHILDE@",
+        "1 FAMS @F_LAA_B220_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de Baugency/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1021",
+        "1 SOUR @S_LAA_B220_LANDRY@",
+        "1 FAMC @F_LAA_B217_LANDRY_S@"
+      ]
+    },
+    {
+      "id": "I_LAA_B220_HERVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hervé (Héric) /de Baugency/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1021",
+        "1 SOUR @S_LAA_B220_LANDRY@",
+        "1 FAMC @F_LAA_B217_LANDRY_S@"
       ]
     },
     {
@@ -191228,7 +191345,10 @@
         "1 HUSB @I_LAA_B216_AUBRY_I@",
         "1 WIFE @I_LAA_B216_TOLOSANE@",
         "1 CHIL @I_LAA_B216_LIETAUD_MACON@",
-        "1 SOUR @S_LAA_B216_LIETAUD@"
+        "1 SOUR @S_LAA_B216_LIETAUD@",
+        "1 CHIL @I_LAA_B220_HUMBERT@",
+        "1 SOUR @S_LAA_B220_AUBRY@",
+        "1 CHIL @I_LAA_B220_ATTALA@"
       ]
     },
     {
@@ -191395,7 +191515,10 @@
       "add": [
         "1 HUSB @I_LAA_B217_LANDRY_S@",
         "1 CHIL @I_LAA_B217_LANDRY@",
-        "1 SOUR @S_LAA_B217_LANCELIN@"
+        "1 SOUR @S_LAA_B217_LANCELIN@",
+        "1 CHIL @I_LAA_B220_JEAN@",
+        "1 SOUR @S_LAA_B220_LANDRY@",
+        "1 CHIL @I_LAA_B220_HERVE@"
       ]
     },
     {
@@ -191717,6 +191840,41 @@
         "1 WIFE @I_LAA_B218_KATARZYNA@",
         "1 CHIL @I_LAA_B179_ANTON_BLASZCZYK@",
         "1 SOUR @S_LAA_B218_BLASZCZYK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B220_RACULF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B220_RACULF@",
+        "1 CHIL @I_LAA_B216_TOLOSANE@",
+        "1 SOUR @S_LAA_B220_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B220_MAYEUL_RAIMONDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B220_MAYEUL@",
+        "1 WIFE @I_LAA_B220_RAIMONDE@",
+        "1 CHIL @I_LAA_B216_AUBRY_I@",
+        "1 CHIL @I_LAA_B220_VUALCHARIO@",
+        "1 SOUR @S_LAA_B220_AUBRY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B220_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B220_MATHILDE@",
+        "1 CHIL @I_LAA_B217_EREMBURGE@",
+        "1 SOUR @S_LAA_B220_MATHILDE@"
       ]
     },
     {
@@ -247933,6 +248091,26 @@
       ]
     },
     {
+      "id": "S_LAA_B220_AUBRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Aubry I: Histoire générale de Languedoc V no38 cols130–131, 15 June 911 names Mayeul, Raimonde and sons Aubry/Vualchario; identity of son Aubry with later Mâcon count strongly inferred, not directly proven",
+        "1 WWW https://fasg.org/projects/henryproject/data/aubry001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B220_TOLOSANE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Tolosane: Cartulaire Mâcon p6 no7 names daughter of Raculf with Aubry from Narbonne; identity inferred from Liétaud charters Cluny1 no432 p420, Cluny2 no976 pp72–73, Mâcon no488 pp283–284",
+        "1 WWW https://fasg.org/projects/henryproject/data/tolos000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B217_JEAN",
       "kind": "SOUR",
       "before": null,
@@ -248210,6 +248388,36 @@
       "add": [
         "1 TITL BaSIA3244341, Czermin civil marriage1881, 670/2/23 scan10 names Anton Błaszczyk parents Bartłomiej and Katarzyna Stachowiak; original not inspected",
         "1 WWW https://www.basia.famula.pl/record/MTFfNjcwXzJfMjNfMTBfMV9fXzE4ODFfNWJjOGU3ZmM2M2Q1ZWNhMGRjNDhkNDgzMmIyYWM1ZjlfdXNjX2I"
+      ]
+    },
+    {
+      "id": "S_LAA_B220_RACULF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Raculf viscount Mâcon: Cluny1 nos53 and65, 893 and898; council Chalon Mansi18 p325, 915 alive",
+        "1 WWW https://fasg.org/projects/henryproject/data/racul000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B220_MATHILDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Mathilde: Cartulaire Château-du-Loir p29 charter 1085–1095 names mother of Éremburge; spouse and parents unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/mathi002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B220_LANDRY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Landry of Baugency: Robert II charter RHF10 p607 and Renard charter Lex1892 no18 pp150–152 name sons Landry/Lancelin, Jean and Hervé/Héric, alive1022",
+        "1 WWW https://fasg.org/projects/henryproject/data/lande000.htm"
       ]
     },
     {

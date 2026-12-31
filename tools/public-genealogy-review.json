@@ -58893,14 +58893,19 @@
     {
       "id": "I_LAA_B216_AUBRY_I",
       "take": [
-        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@",
+        "FAMC @F_LAA_B220_MAYEUL_RAIMONDE@",
+        "SOUR @S_LAA_B220_AUBRY@",
+        "NOTE Identification of Aubry of 911 Narbonne charter with later Mâcon count strong inference, not explicit. No precise death date established."
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B216_TOLOSANE",
       "take": [
-        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@",
+        "FAMC @F_LAA_B220_RACULF@",
+        "SOUR @S_LAA_B220_TOLOSANE@"
       ],
       "drop": []
     },
@@ -59016,7 +59021,8 @@
     {
       "id": "I_LAA_B217_EREMBURGE",
       "take": [
-        "FAMS @F_LAA_B215_GERVAISE@"
+        "FAMS @F_LAA_B215_GERVAISE@",
+        "FAMC @F_LAA_B220_MATHILDE@"
       ],
       "drop": []
     },
@@ -59733,6 +59739,69 @@
       "take": [
         "OCCU Bishop of Autun",
         "FAMC @F_LAA_B195_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_RACULF",
+      "take": [
+        "FAMS @F_LAA_B220_RACULF@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_HUMBERT",
+      "take": [
+        "FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_ATTALA",
+      "take": [
+        "FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_MAYEUL",
+      "take": [
+        "FAMS @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_RAIMONDE",
+      "take": [
+        "FAMS @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_VUALCHARIO",
+      "take": [
+        "FAMC @F_LAA_B220_MAYEUL_RAIMONDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_MATHILDE",
+      "take": [
+        "FAMS @F_LAA_B220_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_JEAN",
+      "take": [
+        "FAMC @F_LAA_B217_LANDRY_S@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B220_HERVE",
+      "take": [
+        "FAMC @F_LAA_B217_LANDRY_S@"
       ],
       "drop": []
     }
@@ -79936,7 +80005,11 @@
     },
     {
       "id": "F_LAA_B216_AUBRY_TOLOSANE",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B220_HUMBERT@",
+        "SOUR @S_LAA_B220_AUBRY@",
+        "CHIL @I_LAA_B220_ATTALA@"
+      ],
       "drop": []
     },
     {
@@ -80003,7 +80076,11 @@
     },
     {
       "id": "F_LAA_B217_LANDRY_S",
-      "take": [],
+      "take": [
+        "CHIL @I_LAA_B220_JEAN@",
+        "SOUR @S_LAA_B220_LANDRY@",
+        "CHIL @I_LAA_B220_HERVE@"
+      ],
       "drop": []
     },
     {
@@ -80136,6 +80213,21 @@
     },
     {
       "id": "F_LAA_B218_BARTLOMIEJ_KATARZYNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B220_RACULF",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B220_MAYEUL_RAIMONDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B220_MATHILDE",
       "take": [],
       "drop": []
     }

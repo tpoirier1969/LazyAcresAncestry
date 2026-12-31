@@ -125482,7 +125482,10 @@
         "1 BIRT\n2 DATE BEF 1081",
         "1 DEAT\n2 DATE AFT 1081",
         "1 SOUR @S_LAA_B176_SULPICE_I_CHARTER@",
-        "1 FAMS @F_LAA_B176_SULPICE_I@"
+        "1 FAMS @F_LAA_B176_SULPICE_I@",
+        "1 SOUR @S_LAA_B183_GESTA_CANACH@",
+        "1 SOUR @S_LAA_B183_GESTA_DENISE_DEATH@",
+        "1 FAMC @F_LAA_B183_CANA_MOTHER@"
       ]
     },
     {
@@ -127489,7 +127492,8 @@
         "1 SOUR @S_LAA_B182_PYHAJOKI1763_MATTS@",
         "1 SOUR @S_LAA_B182_PYHAJOKI_MARR1757@",
         "1 SOUR @S_LAA_B182_PYHAJOKI1795_MATTS@",
-        "1 FAMS @F_LAA_B182_MATTS_SUSANNA@"
+        "1 FAMS @F_LAA_B182_MATTS_SUSANNA@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_DEATH1740@"
       ]
     },
     {
@@ -127874,7 +127878,354 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1060",
         "1 SOUR @S_LAA_B182_GESTA_BUZANCAIS@",
-        "1 FAMS @F_LAA_B182_ARCHAMBAUD@"
+        "1 FAMS @F_LAA_B182_ARCHAMBAUD@",
+        "1 FAMC @F_LAA_B183_ROBERT@",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@"
+      ]
+    },
+    {
+      "id": "I350090438304",
+      "kind": "INDI",
+      "before": "ff71af00c4bfe80d716e30f98edc75a17a8676e34b8ec5861a9d1ed2c00fc8fb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B183_PYHAJOKI_MARR1726_28@",
+        "1 FAMS @F_LAA_B183_JOHAN_BRITA@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_DEATH1727@"
+      ]
+    },
+    {
+      "id": "I350090438306",
+      "kind": "INDI",
+      "before": "1a414b4146855e0291b1937c8a04dc9b55bb92acf91b5ff619924a2e4ef12432",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B183_PYHAJOKI_MARR1726_28@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_BRITA_PRAMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Staffansdotter /Prami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1689",
+        "1 DEAT\n2 DATE 21 AUG 1727\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B183_PYHAJOKI1727@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_MARR1726_28@",
+        "1 FAMS @F_LAA_B183_JOHAN_BRITA@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_DEATH1727@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ERIK_PRAMI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Johansson /Prami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 MAY 1730\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE BEF 1742\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B183_PYHAJOKI1736@",
+        "1 FAMC @F945@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_HOUSEHOLD1736@"
+      ]
+    },
+    {
+      "id": "I352059634075",
+      "kind": "INDI",
+      "before": "aad905db75dd1334bb7cbd4d6c19e224678d9a5c1c0b36ca4191275631a75954",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B183_PYHAJOKI_DEATH1740@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_CANA_CHAUMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Cana /de Chaumont/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_CANACH@",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@",
+        "1 FAMC @F_LAA_B183_GELDUIN@",
+        "1 FAMS @F_LAA_B183_CANA_MOTHER@",
+        "1 FAMS @F_LAA_B183_CANA_FRANGALO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_GELDUIN_CHAUMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gelduin /de Chaumont/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@",
+        "1 FAMS @F_LAA_B183_GELDUIN@",
+        "1 SOUR @S_LAA_B183_GELDUIN_CHARTER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_GEOFFROY_CHAUMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy Puella /de Chaumont/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_CANACH@",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@",
+        "1 FAMC @F_LAA_B183_GELDUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_FRANGALO_FOUGERES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frangalo /de Fougères/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@",
+        "1 FAMS @F_LAA_B183_CANA_FRANGALO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_HAIMO_BUZANCAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Haimo /de Buzançais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@",
+        "1 FAMS @F_LAA_B183_HAIMO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_SULPICE_MILLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sulpice Mille Clipeos /de Buzançais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@",
+        "1 FAMC @F_LAA_B183_HAIMO@",
+        "1 FAMS @F_LAA_B183_SULPICE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ROBERT_BUZANCAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Buzançais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@",
+        "1 FAMC @F_LAA_B183_SULPICE@",
+        "1 FAMS @F_LAA_B183_ROBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_SULPICE_TREASURER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sulpice /de Buzançais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@",
+        "1 FAMC @F_LAA_B183_ROBERT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ROBERT_BUZANCAIS_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Buzançais/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@",
+        "1 FAMC @F_LAA_B182_ARCHAMBAUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_LISOIS_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisois /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B176_LISOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_EUPHEMIA_AMBOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Euphemia /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B176_LISOIS@",
+        "1 FAMS @F_LAA_B183_EUPHEMIA_BOUCHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_SIBILLA_AMBOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sibilla /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B176_LISOIS@",
+        "1 FAMS @F_LAA_B183_SIBILLA_THIBAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ELISABETH_AMBOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B176_LISOIS@",
+        "1 FAMS @F_LAA_B183_ELISABETH_FULCO@",
+        "1 FAMS @F_LAA_B183_ELISABETH_ORRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_BOUCHARD_MONTRESOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bouchard /de Montrésor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMS @F_LAA_B183_EUPHEMIA_BOUCHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_AUBRI_MONTRESOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubri /de Montrésor/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B183_EUPHEMIA_BOUCHARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_THIBAUT_CORBON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thibaut fils Corbon //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMS @F_LAA_B183_SIBILLA_THIBAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ROBERT_RUPIBUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Rupibus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B183_SIBILLA_THIBAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_FULCO_THORIGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Foucois (Fulcoius Juvenis) /de Thorigné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMS @F_LAA_B183_ELISABETH_FULCO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_CORLIA_THORIGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Corlia /de Thorigné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMC @F_LAA_B183_ELISABETH_FULCO@",
+        "1 FAMS @F_LAA_B183_CORLIA_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_ORRY_PEJOREM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Orry Pejorem Lupo (Pire-loup) //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMS @F_LAA_B183_ELISABETH_ORRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B183_GEOFFROY_BURELLUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /Burellus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 FAMS @F_LAA_B183_CORLIA_GEOFFROY@"
       ]
     },
     {
@@ -174529,7 +174880,12 @@
         "1 HUSB @I_LAA_B176_LISOIS@",
         "1 WIFE @I_LAA_B176_HERSENDE@",
         "1 CHIL @I_LAA_B176_SULPICE_I@",
-        "1 SOUR @S_LAA_B176_LISOIS_CHARTER@"
+        "1 SOUR @S_LAA_B176_LISOIS_CHARTER@",
+        "1 CHIL @I_LAA_B183_LISOIS_JR@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@",
+        "1 CHIL @I_LAA_B183_EUPHEMIA_AMBOISE@",
+        "1 CHIL @I_LAA_B183_SIBILLA_AMBOISE@",
+        "1 CHIL @I_LAA_B183_ELISABETH_AMBOISE@"
       ]
     },
     {
@@ -175242,7 +175598,162 @@
       "add": [
         "1 HUSB @I_LAA_B182_ARCHAMBAUD_BUZANCAIS@",
         "1 CHIL @I_LAA_B176_HERSENDE@",
-        "1 SOUR @S_LAA_B182_GESTA_BUZANCAIS@"
+        "1 SOUR @S_LAA_B182_GESTA_BUZANCAIS@",
+        "1 CHIL @I_LAA_B183_ROBERT_BUZANCAIS_JR@",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@"
+      ]
+    },
+    {
+      "id": "F945",
+      "kind": "FAM",
+      "before": "69e1b620e714c03eef091e5810caba01a6982274e87952d9c56beb1cec861e40",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 16 JUN 1728\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_MARR1726_28@",
+        "1 CHIL @I_LAA_B183_ERIK_PRAMI@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI1736@",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_HOUSEHOLD1736@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_JOHAN_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350090438304@",
+        "1 WIFE @I_LAA_B183_BRITA_PRAMI@",
+        "1 MARR\n2 DATE 12 DEC 1726\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B183_PYHAJOKI_MARR1726_28@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_GELDUIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_GELDUIN_CHAUMONT@",
+        "1 CHIL @I_LAA_B183_CANA_CHAUMONT@",
+        "1 CHIL @I_LAA_B183_GEOFFROY_CHAUMONT@",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_CANA_MOTHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B183_CANA_CHAUMONT@",
+        "1 CHIL @I_LAA_B176_DENISE_CHAUMONT@",
+        "1 SOUR @S_LAA_B183_GESTA_CANACH@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_CANA_FRANGALO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_FRANGALO_FOUGERES@",
+        "1 WIFE @I_LAA_B183_CANA_CHAUMONT@",
+        "1 SOUR @S_LAA_B183_GESTA_GELDUIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_HAIMO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_HAIMO_BUZANCAIS@",
+        "1 CHIL @I_LAA_B183_SULPICE_MILLE@",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_SULPICE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_SULPICE_MILLE@",
+        "1 CHIL @I_LAA_B183_ROBERT_BUZANCAIS@",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_ROBERT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_ROBERT_BUZANCAIS@",
+        "1 CHIL @I_LAA_B182_ARCHAMBAUD_BUZANCAIS@",
+        "1 CHIL @I_LAA_B183_SULPICE_TREASURER@",
+        "1 SOUR @S_LAA_B183_GESTA_BUZANCAIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_EUPHEMIA_BOUCHARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_BOUCHARD_MONTRESOR@",
+        "1 WIFE @I_LAA_B183_EUPHEMIA_AMBOISE@",
+        "1 CHIL @I_LAA_B183_AUBRI_MONTRESOR@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_SIBILLA_THIBAUT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_THIBAUT_CORBON@",
+        "1 WIFE @I_LAA_B183_SIBILLA_AMBOISE@",
+        "1 CHIL @I_LAA_B183_ROBERT_RUPIBUS@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_ELISABETH_FULCO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_FULCO_THORIGNE@",
+        "1 WIFE @I_LAA_B183_ELISABETH_AMBOISE@",
+        "1 CHIL @I_LAA_B183_CORLIA_THORIGNE@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_ELISABETH_ORRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_ORRY_PEJOREM@",
+        "1 WIFE @I_LAA_B183_ELISABETH_AMBOISE@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B183_CORLIA_GEOFFROY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B183_GEOFFROY_BURELLUS@",
+        "1 WIFE @I_LAA_B183_CORLIA_THORIGNE@",
+        "1 SOUR @S_LAA_B183_GESTA_LISOIS_CHILDREN@"
       ]
     },
     {
@@ -226688,6 +227199,26 @@
       ]
     },
     {
+      "id": "S_LAA_B183_GESTA_CANACH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium (1856) printed p173, PDF p187: Geoffroy of Chaumont son of Gelduin gave his niece Denise, daughter of his sister Cana, in marriage to Sulpice. Retrospective medieval chronicle, conditional ancestry.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=187"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_GESTA_DENISE_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium (1856) printed p185 PDF p199, Denise died 28 April, buried Pontlevoy by her parents, year unrecorded.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=199"
+      ]
+    },
+    {
       "id": "S_LAA_B176_LISOIS_CHARTER",
       "kind": "SOUR",
       "before": null,
@@ -227318,6 +227849,16 @@
       ]
     },
     {
+      "id": "S_LAA_B183_PYHAJOKI_DEATH1740",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths 1734–62 MKO2–3 scan5 p268: 1 Aug1740 entry belongs to Thomas Henriksson Kitinprami’s son Henric, not Matts. Existing Henrik dates retained.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/5.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B182_PYHAJOKI1802_MATTS",
       "kind": "SOUR",
       "before": null,
@@ -227335,6 +227876,96 @@
       "add": [
         "1 TITL Pyhäjoki RK1775 p004: source-cited household transcription, children",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_GESTA_BUZANCAIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium (1856) printed p172, PDF p186: traditional medieval lineage of Buzançais, Haimo, Sulpice Mille Clipeos, Robert, Archambaud and Sulpice the treasurer. Retrospective chronicle, not independently proven earlier pedigree.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=186"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_PYHAJOKI_MARR1726_28",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriages 1691–1733 MKO1 scan12 pp314–315: Johan Abrahamsson married Brita Staffansdotter Prami 12 Dec1726, then Maria Johansdotter Pyy 16 Jun1728",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_PYHAJOKI_DEATH1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths 1691–1733 MKO1 scan40 p242: Johan Abrahamsson Prami’s wife Brita died 21 Aug 1727 aged 38",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1691-1733_mko1/40.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_PYHAJOKI1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1727 p012-C and cited RK1736 p078, source-cited transcriptions document Johan’s two distinct wives and first wife’s death, 21 Aug1727",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1727"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_PYHAJOKI1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1736 p078, cited household transcription establishes child Erik Johansson b18 May1730 and deceased by household register",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1736"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_PYHAJOKI_HOUSEHOLD1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1736–41 MKO4–8 scan77 p76: Johan Abrahamsson, wife Maria Johansdr, son Eric marked dead, son Abraham",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/77.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_GESTA_GELDUIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium (1856) printed p166, PDF p180: Gelduin’s son Geoffroy Puella and daughter Cana of same unnamed mother; Cana married Frangalo of Fougères. Denise’s father not specified.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=180"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_GELDUIN_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original charter TELMA 3140, Eudes II count of Blois confirms Eudes I’s Chamars gift, Mabille 1874 Dunois no4 pp5–6; witness Gelduini Salmurensis, archival date ca1036. Distinct from 966 namesake.",
+        "1 WWW https://telma.irht.cnrs.fr/outils/originaux/charte3140/"
+      ]
+    },
+    {
+      "id": "S_LAA_B183_GESTA_LISOIS_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium (1856), printed p172, PDF p186: children of Lisois and Hersende: Sulpice, Lisois, Euphemia, Sibilla and Elisabeth; named spouses and children. Retrospective chronicle.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=186"
       ]
     },
     {

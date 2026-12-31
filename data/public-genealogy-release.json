@@ -130514,7 +130514,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 972",
         "1 SOUR @S_LAA_B190_CONAN@",
-        "1 FAMS @F_LAA_B190_JUHEL_CONAN@"
+        "1 FAMS @F_LAA_B190_JUHEL_CONAN@",
+        "1 SOUR @S_LAA_B222_JUHEL@"
       ]
     },
     {
@@ -130527,7 +130528,9 @@
       "add": [
         "1 DEAT\n2 DATE 27 JUN 992\n2 PLAC France",
         "1 SOUR @S_LAA_B190_CONAN@",
-        "1 FAMC @F_LAA_B190_JUHEL_CONAN@"
+        "1 FAMC @F_LAA_B190_JUHEL_CONAN@",
+        "1 SOUR @S_LAA_B222_CONAN@",
+        "1 FAMS @F_LAA_B222_CONAN_PATERNAL@"
       ]
     },
     {
@@ -132407,7 +132410,9 @@
         "1 SOUR @S_LAA_B195_HERBERT_CHILDREN@",
         "1 FAMC @F_LAA_B194_HERBERT_ADELE@",
         "1 FAMS @F_LAA_B195_ROBERT_WERRA@",
-        "1 SOUR @S_LAA_B195_ROBERT_TROYES@"
+        "1 SOUR @S_LAA_B195_ROBERT_TROYES@",
+        "1 SOUR @S_LAA_B222_ROBERT@",
+        "1 DEAT\n2 DATE AFT 18 JUN 966"
       ]
     },
     {
@@ -135383,7 +135388,9 @@
       "add": [
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
         "1 BAPM\n2 DATE 6 APR 1739\n2 PLAC Olkkola, Jämsä, Finland",
-        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 SOUR @S_LAA_B222_VERTAALA@",
+        "1 SOUR @S_LAA_B222_AHLQVIST@"
       ]
     },
     {
@@ -140574,6 +140581,138 @@
         "1 DEAT\n2 DATE 24 MAY 1822",
         "1 SOUR @S_LAA_B221_PURMOJARVI@",
         "1 FAMS @F_LAA_B221_ANTTI_KAISA@"
+      ]
+    },
+    {
+      "id": "I350034349184",
+      "kind": "INDI",
+      "before": "332acd263d725993c05c326dce586e3befdb94fefed633b9a89d493196983bad",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1776\n2 PLAC Kyyrä, Kiimasjärvi, Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B222_KYRRA@"
+      ]
+    },
+    {
+      "id": "I350034762421",
+      "kind": "INDI",
+      "before": "8414a4f2e93036c55075835982c0658961a0cc40b340674053e05067242eb5e7",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B222_KYRRA@"
+      ]
+    },
+    {
+      "id": "I350034762508",
+      "kind": "INDI",
+      "before": "aa991590362a5d4102cdf9e6ef0faf5a6562e6c187c895972912e24db9db8ea8",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B222_KYRRA@"
+      ]
+    },
+    {
+      "id": "I350036578570",
+      "kind": "INDI",
+      "before": "0189080e37c7082db6a30e70ed1c19836f31b4a8f1b0e8ecb91a7c31f93a40a2",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Mickel Jacobsson /Vertaala/",
+        "1 BIRT\n2 DATE 16 FEB 1704",
+        "1 SOUR @S_LAA_B222_VERTAALA@",
+        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_CHRISTIN_SIMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christin Simonsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 22 MAY 1727",
+        "1 SOUR @S_LAA_B222_VERTAALA@",
+        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+      ]
+    },
+    {
+      "id": "I350036578447",
+      "kind": "INDI",
+      "before": "77e671fe60577204e222185a4d6616ad20111927f11264292c63fe02765191fa",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B222_VERTAALA@",
+        "1 SOUR @S_LAA_B222_VERTAALA1773@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_AHLQVIST_MICKEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mickel Jonasson /Ahlqvist/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1762",
+        "1 SOUR @S_LAA_B222_AHLQVIST@",
+        "1 FAMC @F1535@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_AHLQVIST_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Jonasson /Ahlqvist/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1763",
+        "1 SOUR @S_LAA_B222_AHLQVIST@",
+        "1 FAMC @F1535@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_JUDICAEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judicaël /de Bretagne/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1037",
+        "1 SOUR @S_LAA_B222_CONAN@",
+        "1 FAMC @F_LAA_B222_CONAN_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_CATUALLON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catuallon /de Bretagne/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1039",
+        "1 SOUR @S_LAA_B222_CONAN@",
+        "1 FAMC @F_LAA_B222_CONAN_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_URVOD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Urvod /de Bretagne/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1025",
+        "1 SOUR @S_LAA_B222_CONAN@",
+        "1 FAMC @F_LAA_B222_CONAN_PATERNAL@"
       ]
     },
     {
@@ -188801,7 +188940,8 @@
       "add": [
         "1 HUSB @I_LAA_B190_JUHEL_BERENGER@",
         "1 CHIL @I352545058709@",
-        "1 SOUR @S_LAA_B190_CONAN@"
+        "1 SOUR @S_LAA_B190_CONAN@",
+        "1 SOUR @S_LAA_B222_JUHEL@"
       ]
     },
     {
@@ -192360,6 +192500,50 @@
         "1 WIFE @I_LAA_B221_KAISA@",
         "1 CHIL @I_LAA_B221_VALPURI@",
         "1 SOUR @S_LAA_B221_PURMOJARVI@"
+      ]
+    },
+    {
+      "id": "F993",
+      "kind": "FAM",
+      "before": "1acd5355b0e6e531043f30ab70a56dc048637adbad45a3d994cbf960a8591805",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B222_KYRRA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B222_MICKEL_CHRISTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350036578570@",
+        "1 WIFE @I_LAA_B222_CHRISTIN_SIMON@",
+        "1 SOUR @S_LAA_B222_VERTAALA@"
+      ]
+    },
+    {
+      "id": "F1535",
+      "kind": "FAM",
+      "before": "0ac363aa0be52997321ba03385d5b10a08514d95153162166b1343d0dbc8b287",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B222_AHLQVIST_MICKEL@",
+        "1 SOUR @S_LAA_B222_AHLQVIST@",
+        "1 CHIL @I_LAA_B222_AHLQVIST_MATTS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B222_CONAN_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352545058709@",
+        "1 CHIL @I_LAA_B222_JUDICAEL@",
+        "1 CHIL @I_LAA_B222_CATUALLON@",
+        "1 CHIL @I_LAA_B222_URVOD@",
+        "1 SOUR @S_LAA_B222_CONAN@"
       ]
     },
     {
@@ -245486,6 +245670,26 @@
       ]
     },
     {
+      "id": "S_LAA_B222_JUHEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Juhel Bérenger: papal John XIII letter 965–972 PL135 p990 names father/son; Vita Gildae Lot1907 p462 same Juhel/Bérenger; Pascweten possible only, unproven",
+        "1 WWW https://fasg.org/projects/henryproject/data/juhel000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_CONAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Conan I: Alain III charter22Mar1026 Cart.Redon p309 names Geoffroy’s brothers Judicaël, Catuallon and Urvod; mother of these sons unproven; separate from documented children of Ermengarde",
+        "1 WWW https://fasg.org/projects/henryproject/data/conan000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B190_REDON",
       "kind": "SOUR",
       "before": null,
@@ -246112,6 +246316,16 @@
       "drop": [],
       "add": [
         "1 TITL 940 Cluny charter I p496 n1 names son Robert; 6Aug959 Montiéramey no14 names Robert, wife Adelaide and son Herbert; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober005.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_ROBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Robert count Troyes; Cluny940 vol1 p496n1 father Heribert II; attested alive19Jun966 Saint-Aubin p7, exact death968 unproved",
         "1 WWW https://fasg.org/projects/henryproject/data/rober005.htm"
       ]
     },
@@ -247503,6 +247717,26 @@
       "add": [
         "1 TITL Original Jämsä RK1726–1746 TK445 scan179 p2 Olkola: Jöran Philipsson, Maria wife, Jacob son, Walborg wife, Philip son, Margareta wife; corroborates 1739 original baptism entry26",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/rippikirja_1726-1746_tk445/179.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_VERTAALA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1767–1772 UK622 scan10: tenant Mickel Jacobsson Vertaala b16Feb1704, wife Christin Simonsdotter22May1727, soldier Jonas Ahlqvist and wife Christin Michelsdotter1741. Wife not proven mother of daughter.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1767-1776_uk622/10.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_AHLQVIST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1778–1780 UK623 scan41 names Jonas Ahlqvist and Stina Michelsdotter, sons Mickel1762 and Matts1763",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1778-1780_uk623/41.htm"
       ]
     },
     {
@@ -249043,6 +249277,26 @@
       "add": [
         "1 TITL Henry Project Geoffroy I: Ademar iii41 MGH SS4 p134, Depoin1904 p22 daughter Gerberge married Guillaume IV Angouleme; later son Maurice brother Fulk in1003 Cart.St-Aubin I pp157–158",
         "1 WWW https://fasg.org/projects/henryproject/data/geoff001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_KYRRA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi children book UK626 p82 scan43: Matts Thomasson’s children Matthias1774, Anders1776, Maria1778, Kyyrä; Isaac absent from later book but not removed",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/lastenkirja_1783-1798_uk626/43.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B222_VERTAALA1773",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1773–1776 UK623 scan7 corroborates Jonas and Christin and separate older widow Susanna (birth discrepancy, no relationship inferred)",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1773-1776_uk623/7.htm"
       ]
     },
     {

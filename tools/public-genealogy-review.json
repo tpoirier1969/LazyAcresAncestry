@@ -53969,7 +53969,8 @@
     {
       "id": "I_LAA_B190_JUHEL_BERENGER",
       "take": [
-        "FAMS @F_LAA_B190_JUHEL_CONAN@"
+        "FAMS @F_LAA_B190_JUHEL_CONAN@",
+        "SOUR @S_LAA_B222_JUHEL@"
       ],
       "drop": []
     },
@@ -53978,7 +53979,9 @@
       "take": [
         "DEAT",
         "SOUR @S_LAA_B190_CONAN@",
-        "FAMC @F_LAA_B190_JUHEL_CONAN@"
+        "FAMC @F_LAA_B190_JUHEL_CONAN@",
+        "SOUR @S_LAA_B222_CONAN@",
+        "FAMS @F_LAA_B222_CONAN_PATERNAL@"
       ],
       "drop": [
         "DEAT"
@@ -55122,7 +55125,9 @@
       "take": [
         "FAMC @F_LAA_B194_HERBERT_ADELE@",
         "FAMS @F_LAA_B195_ROBERT_WERRA@",
-        "SOUR @S_LAA_B195_ROBERT_TROYES@"
+        "SOUR @S_LAA_B195_ROBERT_TROYES@",
+        "SOUR @S_LAA_B222_ROBERT@",
+        "DEAT"
       ],
       "drop": []
     },
@@ -56855,7 +56860,10 @@
       "take": [
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
         "BAPM",
-        "SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+        "SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "SOUR @S_LAA_B222_VERTAALA@",
+        "SOUR @S_LAA_B222_AHLQVIST@",
+        "OCCU Soldier"
       ],
       "drop": []
     },
@@ -60059,6 +60067,95 @@
       "id": "I_LAA_B221_KAISA",
       "take": [
         "FAMS @F_LAA_B221_ANTTI_KAISA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350034349184",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B222_KYRRA@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I350034762421",
+      "take": [
+        "SOUR @S_LAA_B222_KYRRA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350034762508",
+      "take": [
+        "SOUR @S_LAA_B222_KYRRA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036578570",
+      "take": [
+        "NAME Mickel Jacobsson /Vertaala/",
+        "BIRT",
+        "SOUR @S_LAA_B222_VERTAALA@",
+        "OCCU Tenant",
+        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I_LAA_B222_CHRISTIN_SIMON",
+      "take": [
+        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036578447",
+      "take": [
+        "SOUR @S_LAA_B222_VERTAALA@",
+        "SOUR @S_LAA_B222_VERTAALA1773@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B222_AHLQVIST_MICKEL",
+      "take": [
+        "FAMC @F1535@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B222_AHLQVIST_MATTS",
+      "take": [
+        "FAMC @F1535@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B222_JUDICAEL",
+      "take": [
+        "OCCU Bishop of Vannes",
+        "FAMC @F_LAA_B222_CONAN_PATERNAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B222_CATUALLON",
+      "take": [
+        "OCCU Abbot of Redon",
+        "FAMC @F_LAA_B222_CONAN_PATERNAL@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B222_URVOD",
+      "take": [
+        "FAMC @F_LAA_B222_CONAN_PATERNAL@"
       ],
       "drop": []
     }
@@ -78619,7 +78716,9 @@
     },
     {
       "id": "F_LAA_B190_JUHEL_CONAN",
-      "take": [],
+      "take": [
+        "SOUR @S_LAA_B222_JUHEL@"
+      ],
       "drop": []
     },
     {
@@ -80535,6 +80634,32 @@
     },
     {
       "id": "F_LAA_B221_ANTTI_KAISA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F993",
+      "take": [
+        "SOUR @S_LAA_B222_KYRRA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B222_MICKEL_CHRISTIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1535",
+      "take": [
+        "CHIL @I_LAA_B222_AHLQVIST_MICKEL@",
+        "SOUR @S_LAA_B222_AHLQVIST@",
+        "CHIL @I_LAA_B222_AHLQVIST_MATTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B222_CONAN_PATERNAL",
       "take": [],
       "drop": []
     }

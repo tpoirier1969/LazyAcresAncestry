@@ -4414,7 +4414,9 @@
         "1 FAMS @F_LAA_GORKA_KONSTANCJA_1882@",
         "1 SOUR @S_LAA_BASIA_1719436@",
         "1 SOUR @S_LAA_BASIA_5151287@",
-        "1 NAME Konstantia /Gierszał/"
+        "1 NAME Konstantia /Gierszał/",
+        "1 FAMS @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@"
       ]
     },
     {
@@ -4925,7 +4927,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1885\n2 PLAC Krerowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_198302@",
         "1 FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
-        "1 SOUR @S_LAA_BASIA_198302@"
+        "1 SOUR @S_LAA_BASIA_198302@",
+        "1 FAMS @F_LAA_B205_GALEZEWSKI_GORKA@"
       ]
     },
     {
@@ -4951,7 +4954,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1889\n2 PLAC Krerowo, Wielkopolskie, Poland\n2 SOUR @S_LAA_BASIA_199866@",
         "1 FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
-        "1 SOUR @S_LAA_BASIA_199866@"
+        "1 SOUR @S_LAA_BASIA_199866@",
+        "1 FAMS @F_LAA_B205_GORKA_MALUSI@"
       ]
     },
     {
@@ -135554,11 +135558,13 @@
       "before": null,
       "drop": [],
       "add": [
+        "1 NAME Maria Eliasdotter //",
         "1 NAME Maria //",
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1746",
         "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
-        "1 FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+        "1 FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@",
+        "1 SOUR @S_LAA_B205_JORAN_MARIA_MARR@"
       ]
     },
     {
@@ -135757,6 +135763,369 @@
         "1 SOUR @S_LAA_B204_BASIA_7497731@",
         "1 FAMC @F_LAA_NOWAK_GORKA_1904@",
         "1 SOUR @S_LAA_B204_BASIA_7500658@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_PIPPIN_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pippin II (the Fat) /of Herstal/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 16 DEC 714",
+        "1 SOUR @S_LAA_B205_PIPPINIDS@",
+        "1 FAMS @F_LAA_B205_PIPPIN_ALPAIDA@",
+        "1 FAMC @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "1 FAMS @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ALPAIDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alpaida (Chalpaida) //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B205_PIPPIN_CHARLES@",
+        "1 FAMS @F_LAA_B205_PIPPIN_ALPAIDA@"
+      ]
+    },
+    {
+      "id": "I350039832566",
+      "kind": "INDI",
+      "before": "7432004aa776fc9e6baa4587fdcf4509d0818e63f1b4cfffeec8e96a957e91d7",
+      "drop": [
+        "1 NAME Charles Martel /Le Gros/"
+      ],
+      "add": [
+        "1 NAME Charles Martel /Carolingian/",
+        "1 NAME Charles Martel /Le Gros/\n2 GIVN Charles Martel\n2 SURN Le Gros",
+        "1 FAMC @F_LAA_B205_PIPPIN_ALPAIDA@",
+        "1 SOUR @S_LAA_B205_PIPPIN_CHARLES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ANSEGISEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ansegisel //",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 691",
+        "1 SOUR @S_LAA_B205_PIPPINIDS@",
+        "1 FAMS @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "1 FAMC @F_LAA_B205_ARNULF_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_BEGGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Begga //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 710",
+        "1 SOUR @S_LAA_B205_PIPPINIDS@",
+        "1 FAMS @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "1 FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ARNULF_METZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Arnulf /of Metz/ Bishop of Metz",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 640",
+        "1 SOUR @S_LAA_B205_ARNULF@",
+        "1 FAMS @F_LAA_B205_ARNULF_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_CHLODULF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Chlodulf /of Metz/ Bishop of Metz",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B205_ARNULF@",
+        "1 FAMC @F_LAA_B205_ARNULF_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_PIPPIN_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pippin I /of Landen/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 640",
+        "1 SOUR @S_LAA_B205_BEGGA_PARENTAGE@",
+        "1 FAMS @F_LAA_B205_PIPPIN_ITTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ITTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Itta (Iduberga) //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B205_BEGGA_PARENTAGE@",
+        "1 FAMS @F_LAA_B205_PIPPIN_ITTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_GERTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrude /of Nivelles/ Abbess",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B205_BEGGA_PARENTAGE@",
+        "1 FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_GRIMOALD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grimoald I /Pippinid/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B205_BEGGA_PARENTAGE@",
+        "1 FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_PLECTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Plectrudis //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 717",
+        "1 SOUR @S_LAA_B205_PLECTRUDE@",
+        "1 FAMS @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_DROGO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Drogo /Pippinid/ Duke",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 24 MAR 708",
+        "1 SOUR @S_LAA_B205_PLECTRUDE@",
+        "1 FAMC @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_GRIMOALD_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Grimoald II /Pippinid/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 714",
+        "1 SOUR @S_LAA_B205_PLECTRUDE@",
+        "1 FAMC @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_WOJCIECH_GIERSZAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wojciech (Adalbert) /Gierszał/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1833",
+        "1 DEAT\n2 DATE 1881\n2 PLAC Krerowo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@",
+        "1 FAMS @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "1 FAMC @F_LAA_B205_GIERSZAL_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_SEBASTIAN_GIERSZAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sebastian /Gierszał/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1833",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@",
+        "1 FAMS @F_LAA_B205_GIERSZAL_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_MAGDALENA_SCHALAMACHA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena /Schałamacha/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1833",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@",
+        "1 FAMS @F_LAA_B205_GIERSZAL_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_MARIANNA_GIERSZAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Gierszał/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1872",
+        "1 DEAT\n2 DATE 1875\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_424076@",
+        "1 FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_MICHAEL_GIERSZAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michael /Gierszał/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1875\n2 PLAC Krzyżowniki, Poland",
+        "1 DEAT\n2 DATE 1875\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_198516@",
+        "1 FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "1 SOUR @S_LAA_B205_BASIA_424119@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ADALBERT_GIERSZAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalbert /Gierszał/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1878\n2 PLAC Krzyżowniki, Poland",
+        "1 DEAT\n2 DATE 1878\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_2219227@",
+        "1 FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "1 SOUR @S_LAA_B205_BASIA_2158203@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_KATHARINA_MALUSI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katharina /Malusi/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1888",
+        "1 SOUR @S_LAA_B205_BASIA_7499121@",
+        "1 FAMS @F_LAA_B205_GORKA_MALUSI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_CESLAUS_GORKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ceslaus /Górka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1911\n2 PLAC Krzyżowniki, Poland",
+        "1 DEAT\n2 DATE 1911\n2 PLAC Krzyżowniki, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_7497584@",
+        "1 FAMC @F_LAA_B205_GORKA_MALUSI@",
+        "1 SOUR @S_LAA_B205_BASIA_7500546@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ANDRZEJ_GALEZEWSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Andrzej /Gałęzewski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1874",
+        "1 SOUR @S_LAA_B205_BASIA_400911@",
+        "1 FAMS @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_IGNATZ_GALEZEWSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ignatz /Gałęzewski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1908",
+        "1 DEAT\n2 DATE 1909\n2 PLAC Garaszewo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_5154195@",
+        "1 FAMC @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_STANISLAUS_GALEZEWSKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanislaus /Gałęzewski/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1912",
+        "1 DEAT\n2 DATE 1912\n2 PLAC Garaszewo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_5154491@",
+        "1 FAMC @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_JULIA_GORKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julia /Górka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1894",
+        "1 SOUR @S_LAA_B205_BASIA_7499073@",
+        "1 FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
+        "1 FAMS @F_LAA_B205_TURZ_GORKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_MICHAEL_TURZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michael /Turz/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1890",
+        "1 SOUR @S_LAA_B205_BASIA_7499073@",
+        "1 FAMS @F_LAA_B205_TURZ_GORKA@"
       ]
     },
     {
@@ -137521,7 +137890,9 @@
         "1 CHIL @I_LAA_STANISLAUS_GORKA_1887@",
         "1 CHIL @I_LAA_ADALBERT_GORKA_1889@",
         "1 CHIL @I_LAA_IGNATZ_GORKA_1890@",
-        "1 CHIL @I_LAA_STANISLAWA_GORKA_1896@"
+        "1 CHIL @I_LAA_STANISLAWA_GORKA_1896@",
+        "1 CHIL @I_LAA_B205_JULIA_GORKA@",
+        "1 SOUR @S_LAA_B205_BASIA_7499073@"
       ]
     },
     {
@@ -185688,7 +186059,9 @@
       "add": [
         "1 HUSB @I_LAA_B203_JORAN_PHILIPSSON@",
         "1 WIFE @I_LAA_B203_MARIA_OLKKOLA@",
-        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 MARR\n2 DATE 16 JUN 1724\n2 PLAC Jämsä, Finland",
+        "1 SOUR @S_LAA_B205_JORAN_MARIA_MARR@"
       ]
     },
     {
@@ -185740,6 +186113,141 @@
         "1 CHIL @I_LAA_LORENZ_NOWAK_1882@",
         "1 SOUR @S_LAA_B204_BASIA_358819@",
         "1 SOUR @S_LAA_B204_BASIA_7500324@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_ALPAIDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_PIPPIN_II@",
+        "1 WIFE @I_LAA_B205_ALPAIDA@",
+        "1 CHIL @I350039832566@",
+        "1 SOUR @S_LAA_B205_PIPPIN_CHARLES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_ANSEGISEL_BEGGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_ANSEGISEL@",
+        "1 WIFE @I_LAA_B205_BEGGA@",
+        "1 CHIL @I_LAA_B205_PIPPIN_II@",
+        "1 SOUR @S_LAA_B205_PIPPINIDS@",
+        "1 SOUR @S_LAA_B205_MCKITTERICK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_ARNULF_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_ARNULF_METZ@",
+        "1 CHIL @I_LAA_B205_ANSEGISEL@",
+        "1 CHIL @I_LAA_B205_CHLODULF@",
+        "1 SOUR @S_LAA_B205_ARNULF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_ITTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_PIPPIN_I@",
+        "1 WIFE @I_LAA_B205_ITTA@",
+        "1 CHIL @I_LAA_B205_BEGGA@",
+        "1 CHIL @I_LAA_B205_GERTRUDE@",
+        "1 CHIL @I_LAA_B205_GRIMOALD_I@",
+        "1 SOUR @S_LAA_B205_BEGGA_PARENTAGE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_PLECTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_PIPPIN_II@",
+        "1 WIFE @I_LAA_B205_PLECTRUDE@",
+        "1 CHIL @I_LAA_B205_DROGO@",
+        "1 CHIL @I_LAA_B205_GRIMOALD_II@",
+        "1 SOUR @S_LAA_B205_PLECTRUDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_GIERSZAL_OWCZARZAK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_WOJCIECH_GIERSZAL@",
+        "1 WIFE @I352503389855@",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@",
+        "1 CHIL @I_LAA_B205_MARIANNA_GIERSZAL@",
+        "1 SOUR @S_LAA_B205_BASIA_424076@",
+        "1 CHIL @I_LAA_B205_MICHAEL_GIERSZAL@",
+        "1 SOUR @S_LAA_B205_BASIA_198516@",
+        "1 CHIL @I_LAA_B205_ADALBERT_GIERSZAL@",
+        "1 SOUR @S_LAA_B205_BASIA_2219227@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_GIERSZAL_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_SEBASTIAN_GIERSZAL@",
+        "1 WIFE @I_LAA_B205_MAGDALENA_SCHALAMACHA@",
+        "1 CHIL @I_LAA_B205_WOJCIECH_GIERSZAL@",
+        "1 SOUR @S_LAA_B205_BASIA_2154928@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_GORKA_MALUSI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_ADALBERT_GORKA_1889@",
+        "1 WIFE @I_LAA_B205_KATHARINA_MALUSI@",
+        "1 MARR\n2 DATE 1910\n2 PLAC Krerowo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_7499121@",
+        "1 CHIL @I_LAA_B205_CESLAUS_GORKA@",
+        "1 SOUR @S_LAA_B205_BASIA_7497584@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_GALEZEWSKI_GORKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_ANDRZEJ_GALEZEWSKI@",
+        "1 WIFE @I_LAA_PELAGIA_GORKA_1885@",
+        "1 MARR\n2 DATE 1907\n2 PLAC Krerowo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_400911@",
+        "1 CHIL @I_LAA_B205_IGNATZ_GALEZEWSKI@",
+        "1 SOUR @S_LAA_B205_BASIA_5154195@",
+        "1 CHIL @I_LAA_B205_STANISLAUS_GALEZEWSKI@",
+        "1 SOUR @S_LAA_B205_BASIA_5154491@"
+      ]
+    },
+    {
+      "id": "F_LAA_B205_TURZ_GORKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B205_MICHAEL_TURZ@",
+        "1 WIFE @I_LAA_B205_JULIA_GORKA@",
+        "1 MARR\n2 DATE 1915\n2 PLAC Krerowo, Poland",
+        "1 SOUR @S_LAA_B205_BASIA_7499073@"
       ]
     },
     {
@@ -188901,6 +189409,16 @@
       "add": [
         "1 TITL Mączniki baptism index — Constantia Owczarzak, 1853",
         "1 WWW https://www.basia.famula.pl/record/NTNfMzM5M18xXzcyXzRfNl9fXzE4NTNfNjU0ZDgzOTg0MTkyMmM5ODFhMzgwZmU4ZDNmZTEzZDFfa2F0X2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_2154928",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 2154928, Krerowo death1881 age48 named wife Konstantia Owczarzak, parents Sebastian Gierszal and Magdalena Schałamacha AP1877/4/24 scan31; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N180XzI0XzMxXzFfX18xODgxXzQ4MzBmOTViNzA4OWUwNWM3NGZlMWE5MzFiMGJkZTU4X3VzY19j"
       ]
     },
     {
@@ -240716,6 +241234,16 @@
       ]
     },
     {
+      "id": "S_LAA_B205_JORAN_MARIA_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä TK452 scan159 right entry6 16 Jun1724: Jöran Philipsson from Olkkola married widow Maria Eliasdotter from Hangala",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1707-1730_tk452/159.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B204_OLKKOLA_MARR1722",
       "kind": "SOUR",
       "before": null,
@@ -240793,6 +241321,176 @@
       "add": [
         "1 TITL BaSIA archive index 7500658, AP1877/3/228 scan185 Valentin death1914 age1 same village and parent pair, informant Franz Gorka; original not inspected",
         "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzIyOF8xODVfMV9fXzE5MTRfOGM0YTA5NmYwNTBiNjIzYWZhZDllNWQwODExMmNmM2JfdXNjX2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_PIPPINIDS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG MedLands Maiordomi: Pippin charter20Feb691 MGH DD Mer no2 pp91–92 names father Ansegisel, Paul Deacon Gesta Episcoporum Mettensium SS2 pp264–65, Vita Arnulfi SRM2 p433, Chronicon Sancti Huberti 3(7) SS8 p570, Ann Mettenses SS1 p322",
+        "1 WWW https://fmg.ac/Projects/MedLands/FRANKSMaiordomi.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_PIPPIN_CHARLES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Liber Historiae Francorum c49 MGH SRM2 p324 names Pippin’s other wife and son Charles; Fredegar Continuation c6 MGH SRM2 p172 explicitly names Chalpaida",
+        "1 WWW https://text.surf/works/liber-historiae-francorum/49?language=latin&script=latin&version=mgh-krusch-1888"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_ARNULF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paul Deacon Gesta episcoporum Mettensium MGH SS2 p264 and Vita Arnulfi c5 SRM2 p433 name sons Ansegisel/Chlodulf; Deutsche Biographie death18Jul640 or641",
+        "1 WWW https://www.deutsche-biographie.de/downloadPDF?url=sfz39035.pdf"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BEGGA_PARENTAGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vita Beggæ cI §1 Ghesquière Acta Sanctorum Belgii V 1789 p113 names Pipinus/Yduberga and daughters Begga/Gertrude; Sigebert Chronica640 MGH SS6 p324 names Begga sister of Grimoald wife of Ansegisel; FMG MedLands",
+        "1 WWW https://fmg.ac/Projects/MedLands/FRANKSMaiordomi.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_PLECTRUDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Liber Historiae Francorum c48 SRM2 p323 names Plectrudis and sons Drogo/Grimoald; c50 Grimoald death714, Annales Mettenses708 p321 and St-Arnoul necrology Revue Mabillon VI p264 Drogo death24Mar708",
+        "1 WWW https://fmg.ac/Projects/MedLands/FRANKSMaiordomi.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_424076",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 424076, Krzyżowniki death1875 age3 parent pair AP1877/4/6 scan5; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N180XzZfNV8yX19fMTg3NV9lODYwMjZjYzlhYjNiMzRhODNlMjg5MzAwODY1OGI1Yl91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_198516",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 198516, Krzyżowniki birth1875 AP1877/1/4 scan71; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzRfNzFfMV9fXzE4NzVfOTBjYjBjYWJkYmEyZWIxNTcwM2FjODE5NTQwMTEyZmRfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_424119",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 424119, Krzyżowniki death1875 age3weeks AP1877/4/6 scan52; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N180XzZfNTJfNDlfX18xODc1X2IwZDVlNjVjZmJmNzRmYTc5ODk3YzI1MmZjZGM5ZmE3X3VzY19j"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_2219227",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 2219227, Krzyżowniki birth1878 AP1877/1/13 scan31; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzEzXzMxXzFfX18xODc4X2M5YjY3Mzc3Y2E3OTA1MjBmYWQyN2ZiOTEzYzU5ZWM3X3VzY19h"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_2158203",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 2158203, Krzyżowniki death1878 age6mo AP1877/4/15 scan45; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N180XzE1XzQ1XzFfX18xODc4XzI4ZDg2YzZmYzJjNjY1ODYwYzI3MDg2NjAyYTI5NTgyX3VzY19j"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_7499121",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7499121, Krerowo 1910 marriage ages21/22, exact parent pairs, husband Adalbert Górka bride Katharina Malusi AP1877/2/227 scan25; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18yXzIyN18yNV8xX19fMTkxMF83MDEyOWYzZmQ2MTY4ZjNiNWFlY2ZjYmE2NDBkZGZhMV91c2NfYg"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_7497584",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7497584, Krzyżowniki birth1911 AP1877/1/226 scan167 exact parents Adalbert Górka and Katharina Malusi; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18xXzIyNl8xNjdfMV9fXzE5MTFfYTc2NzlhNjhkZDBhMjA5NjliMjRiZTEwYTA3ZjI5MDVfdXNjX2E"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_7500546",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7500546, Krzyżowniki death1911 age13days AP1877/3/228 scan73; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzIyOF83M18xX19fMTkxMV85N2M4OWVjOWQyMTM0Yzc0ODM0ZGIwZWRlYTdiODNjNV91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_400911",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 400911, Krerowo 1907 marriage ages22/33, Pelagia Górka and Andrzej Gałęzewski AP1877/3/190 scan72; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18zXzE5MF83Ml8xOF9fXzE5MDdfN2ZmNTQxOTJmMDI1MWVmODBjYWJiYmVmODRmNGI0ZDZfdXNjX2I"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_5154195",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5154195, Garaszewo Piotrowo death age9mo AP1932/4/207 scan59 exact parents Andrzej Gałęzewski and Pelagia Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkzMl80XzIwN181OV8yX19fMTkwOV9hMzBkZTI0MTE0Yjc5NzgzZDFlYjI1ZTdhNGUxMThlMF91c2NfYw"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_5154491",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5154491, Garaszewo death age6weeks AP1932/4/207 scan117 exact parents Andrzej Gałęzewski and Pelagia Górka; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkzMl80XzIwN18xMTdfMl9fXzE5MTJfZmI3ZmMxY2RlNjBkN2RiYjVhNGY4YjVhMmVmNGJkYTVfdXNjX2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_BASIA_7499073",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 7499073, Krerowo 1915 marriage Julia Górka age21 parents Franciszek Górka/Konstancya Owczarzak, Michael Turz age25 AP1877/2/229 scan3; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTg3N18yXzIyOV8zXzFfX18xOTE1X2Q3YjgyYzZiNDc1NGFhYjgyNWE2NDEyMDQwZTNlYTExX3VzY19i"
       ]
     },
     {
@@ -241193,6 +241891,16 @@
       "add": [
         "1 TITL FMG MedLands Alsace refs106–107, Liutgarde charter husbands and alternative Eberhard identifications, count Metz death944 citation",
         "1 WWW https://shop.fmg.ac/Projects/MedLands/ALSACE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B205_MCKITTERICK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Rosamond McKitterick Cambridge 2008 ch2 Pippinids, Arnulfings and Agilolfings, scholarly family synthesis",
+        "1 WWW https://www.cambridge.org/core/books/abs/charlemagne/pippinids-arnulfings-and-agilolfings-the-creation-of-a-dynasty/3CE177D240430D1DCF4B838B6664CDDA"
       ]
     },
     {

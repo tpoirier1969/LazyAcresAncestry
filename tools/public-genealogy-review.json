@@ -2869,12 +2869,17 @@
     },
     {
       "id": "I352503389855",
-      "drop": [],
+      "drop": [
+        "NOTE 1882 civil marriage reports prior married surname Gierszał. First husband has not been identified; do not create a placeholder or assert specific marriage."
+      ],
       "take": [
         "FAMS @F_LAA_GORKA_KONSTANCJA_1882@",
         "SOUR @S_LAA_BASIA_1719436@",
         "SOUR @S_LAA_BASIA_5151287@",
-        "NAME Konstantia /Gierszał/"
+        "NAME Konstantia /Gierszał/",
+        "FAMS @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "SOUR @S_LAA_B205_BASIA_2154928@",
+        "NOTE 1881 death names husband Wojciech Gierszał and widow Konstantia Owczarzak, corroborating 1882 marriage record. Exact first marriage date not indexed."
       ]
     },
     {
@@ -3311,7 +3316,8 @@
         "SEX F",
         "BIRT",
         "FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
-        "SOUR @S_LAA_BASIA_198302@"
+        "SOUR @S_LAA_BASIA_198302@",
+        "FAMS @F_LAA_B205_GALEZEWSKI_GORKA@"
       ]
     },
     {
@@ -3333,7 +3339,8 @@
         "SEX M",
         "BIRT",
         "FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
-        "SOUR @S_LAA_BASIA_199866@"
+        "SOUR @S_LAA_BASIA_199866@",
+        "FAMS @F_LAA_B205_GORKA_MALUSI@"
       ]
     },
     {
@@ -56940,9 +56947,13 @@
     {
       "id": "I_LAA_B203_MARIA_OLKKOLA",
       "take": [
-        "FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+        "FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@",
+        "NAME",
+        "SOUR @S_LAA_B205_JORAN_MARIA_MARR@"
       ],
-      "drop": []
+      "drop": [
+        "NAME"
+      ]
     },
     {
       "id": "I_LAA_B203_WALBORG_JACOB",
@@ -57056,6 +57067,210 @@
       "take": [
         "FAMC @F_LAA_NOWAK_GORKA_1904@",
         "SOUR @S_LAA_B204_BASIA_7500658@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_PIPPIN_II",
+      "take": [
+        "FAMS @F_LAA_B205_PIPPIN_ALPAIDA@",
+        "FAMC @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "FAMS @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_ALPAIDA",
+      "take": [
+        "FAMS @F_LAA_B205_PIPPIN_ALPAIDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350039832566",
+      "take": [
+        "FAMC @F_LAA_B205_PIPPIN_ALPAIDA@",
+        "NAME",
+        "SOUR @S_LAA_B205_PIPPIN_CHARLES@",
+        "NOTE Le Gros belongs to father Pippin II; imported alternate preserved. Parentage documented in contemporary Liber Historiae Francorum and Fredegar Continuation."
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_B205_ANSEGISEL",
+      "take": [
+        "FAMS @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "FAMC @F_LAA_B205_ARNULF_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_BEGGA",
+      "take": [
+        "NOTE Death year disputed: Ann Xantenses698, Ann Laubienses709, traditional693; conservative before710.",
+        "FAMS @F_LAA_B205_ANSEGISEL_BEGGA@",
+        "FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_ARNULF_METZ",
+      "take": [
+        "FAMS @F_LAA_B205_ARNULF_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_CHLODULF",
+      "take": [
+        "FAMC @F_LAA_B205_ARNULF_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_PIPPIN_I",
+      "take": [
+        "FAMS @F_LAA_B205_PIPPIN_ITTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_ITTA",
+      "take": [
+        "FAMS @F_LAA_B205_PIPPIN_ITTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_GERTRUDE",
+      "take": [
+        "FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_GRIMOALD_I",
+      "take": [
+        "FAMC @F_LAA_B205_PIPPIN_ITTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_PLECTRUDE",
+      "take": [
+        "FAMS @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_DROGO",
+      "take": [
+        "FAMC @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_GRIMOALD_II",
+      "take": [
+        "FAMC @F_LAA_B205_PIPPIN_PLECTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_WOJCIECH_GIERSZAL",
+      "take": [
+        "FAMS @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "FAMC @F_LAA_B205_GIERSZAL_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_SEBASTIAN_GIERSZAL",
+      "take": [
+        "FAMS @F_LAA_B205_GIERSZAL_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_MAGDALENA_SCHALAMACHA",
+      "take": [
+        "FAMS @F_LAA_B205_GIERSZAL_PARENTS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_MARIANNA_GIERSZAL",
+      "take": [
+        "FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_MICHAEL_GIERSZAL",
+      "take": [
+        "FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "SOUR @S_LAA_B205_BASIA_424119@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_ADALBERT_GIERSZAL",
+      "take": [
+        "FAMC @F_LAA_B205_GIERSZAL_OWCZARZAK@",
+        "SOUR @S_LAA_B205_BASIA_2158203@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_KATHARINA_MALUSI",
+      "take": [
+        "FAMS @F_LAA_B205_GORKA_MALUSI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_CESLAUS_GORKA",
+      "take": [
+        "FAMC @F_LAA_B205_GORKA_MALUSI@",
+        "SOUR @S_LAA_B205_BASIA_7500546@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_ANDRZEJ_GALEZEWSKI",
+      "take": [
+        "FAMS @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_IGNATZ_GALEZEWSKI",
+      "take": [
+        "FAMC @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_STANISLAUS_GALEZEWSKI",
+      "take": [
+        "FAMC @F_LAA_B205_GALEZEWSKI_GORKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_JULIA_GORKA",
+      "take": [
+        "FAMC @F_LAA_GORKA_KONSTANCJA_1882@",
+        "FAMS @F_LAA_B205_TURZ_GORKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B205_MICHAEL_TURZ",
+      "take": [
+        "FAMS @F_LAA_B205_TURZ_GORKA@"
       ],
       "drop": []
     }
@@ -58130,7 +58345,9 @@
         "CHIL @I_LAA_STANISLAUS_GORKA_1887@",
         "CHIL @I_LAA_ADALBERT_GORKA_1889@",
         "CHIL @I_LAA_IGNATZ_GORKA_1890@",
-        "CHIL @I_LAA_STANISLAWA_GORKA_1896@"
+        "CHIL @I_LAA_STANISLAWA_GORKA_1896@",
+        "CHIL @I_LAA_B205_JULIA_GORKA@",
+        "SOUR @S_LAA_B205_BASIA_7499073@"
       ]
     },
     {
@@ -76616,13 +76833,17 @@
     {
       "id": "F_LAA_B203_OLKKOLA_FATHER",
       "take": [
-        "NOTE Original household explicitly lists Jacob and Philip as sons of Jöran. Maria is wife, maternity unproved; kept separate."
+        "NOTE Original household explicitly lists Jacob and Philip as sons of Jöran. Maria is wife, maternity unproved; kept separate.",
+        "NOTE Maria Eliasdotter married Jöran 16 Jun1724 after his sons were already married, so she is stepmother, not their documented mother."
       ],
       "drop": []
     },
     {
       "id": "F_LAA_B203_OLKKOLA_JORAN_MARIA",
-      "take": [],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B205_JORAN_MARIA_MARR@"
+      ],
       "drop": []
     },
     {
@@ -76648,6 +76869,75 @@
       "take": [
         "SOUR @S_LAA_B204_BASIA_7500324@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_ALPAIDA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_ANSEGISEL_BEGGA",
+      "take": [
+        "SOUR @S_LAA_B205_MCKITTERICK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_ARNULF_SONS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_ITTA",
+      "take": [
+        "NOTE Parent pair explicitly named in late Vita Beggæ c1080–90 and supported by accepted scholarly genealogy; not contemporary direct evidence."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_PIPPIN_PLECTRUDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_GIERSZAL_OWCZARZAK",
+      "take": [
+        "CHIL @I_LAA_B205_MARIANNA_GIERSZAL@",
+        "SOUR @S_LAA_B205_BASIA_424076@",
+        "CHIL @I_LAA_B205_MICHAEL_GIERSZAL@",
+        "SOUR @S_LAA_B205_BASIA_198516@",
+        "CHIL @I_LAA_B205_ADALBERT_GIERSZAL@",
+        "SOUR @S_LAA_B205_BASIA_2219227@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_GIERSZAL_PARENTS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_GORKA_MALUSI",
+      "take": [
+        "CHIL @I_LAA_B205_CESLAUS_GORKA@",
+        "SOUR @S_LAA_B205_BASIA_7497584@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_GALEZEWSKI_GORKA",
+      "take": [
+        "CHIL @I_LAA_B205_IGNATZ_GALEZEWSKI@",
+        "SOUR @S_LAA_B205_BASIA_5154195@",
+        "CHIL @I_LAA_B205_STANISLAUS_GALEZEWSKI@",
+        "SOUR @S_LAA_B205_BASIA_5154491@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B205_TURZ_GORKA",
+      "take": [],
       "drop": []
     }
   ],

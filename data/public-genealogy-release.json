@@ -104096,7 +104096,8 @@
         "1 FAMC @F_LAA_B137_JESSMAN@",
         "1 DEAT\n2 DATE 27 JUL 1985",
         "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
-        "1 SOUR @S_LAA_B181_JESSMAN_COURT1990@"
+        "1 SOUR @S_LAA_B181_JESSMAN_COURT1990@",
+        "1 SOUR @S_LAA_B207_HELENA_SCHOOL@"
       ]
     },
     {
@@ -105152,7 +105153,8 @@
         "1 FAMC @F_LAA_B138_SALOMIA_KIZAS_CHILDREN@",
         "1 SOUR @S_LAA_B149_KIZAS_ATTORNEY@",
         "1 SOUR @S_LAA_B149_KIZAS_JUSTICE@",
-        "1 SOUR @S_LAA_B149_KIZAS_JUDGE@"
+        "1 SOUR @S_LAA_B149_KIZAS_JUDGE@",
+        "1 SOUR @S_LAA_B207_KIZAS_DIR@"
       ]
     },
     {
@@ -135608,7 +135610,9 @@
         "1 BIRT\n2 DATE ABT 943",
         "1 DEAT\n2 DATE AFT 980",
         "1 SOUR @S_LAA_B204_GERBERGA_CHILDREN@",
-        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+        "1 FAMC @F_LAA_B203_LOUIS_GERBERGA@",
+        "1 FAMS @F_LAA_B207_CONRAD_MATHILDE@",
+        "1 SOUR @S_LAA_B207_ABBOT_SIEGFRIED@"
       ]
     },
     {
@@ -136259,6 +136263,159 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B206_WIPO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_CONRAD_BURGUNDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Conrad /of Burgundy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 19 OCT 993",
+        "1 SOUR @S_LAA_B207_BURGUNDY@",
+        "1 FAMS @F_LAA_B207_CONRAD_MATHILDE@",
+        "1 FAMC @F_LAA_B207_RUDOLF_BERTA@",
+        "1 SOUR @S_LAA_B207_ABBOT_SIEGFRIED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_GERBERGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerberga /of Burgundy/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE ABT 1018",
+        "1 SOUR @S_LAA_B207_ABBOT_SIEGFRIED@",
+        "1 FAMS @F_LAA_B207_GISELA_PARENTS@",
+        "1 FAMC @F_LAA_B207_CONRAD_MATHILDE@",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_HERMANN_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermann II /of Swabia/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE MAY 1003",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@",
+        "1 FAMS @F_LAA_B207_GISELA_PARENTS@",
+        "1 FAMC @F_LAA_B207_HERMANN_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_CONRAD_SWABIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Conrad /of Swabia/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 997",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@",
+        "1 FAMS @F_LAA_B207_HERMANN_PARENT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_RUDOLF_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolf II /of Burgundy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 937",
+        "1 SOUR @S_LAA_B207_BURGUNDY@",
+        "1 FAMS @F_LAA_B207_RUDOLF_BERTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_BERTA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Berta /of Swabia/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 2 JAN 966",
+        "1 SOUR @S_LAA_B207_BERTA@",
+        "1 FAMS @F_LAA_B207_RUDOLF_BERTA@",
+        "1 FAMC @F_LAA_B207_BURCHARD_BERTA@",
+        "1 SOUR @S_LAA_B207_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_RUDOLF_BROTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rudolf /of Burgundy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 8 APR 962",
+        "1 SOUR @S_LAA_B207_BURGUNDY@",
+        "1 FAMC @F_LAA_B207_RUDOLF_BERTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B207_BURCHARD_BISHOP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Burchard /of Burgundy/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1 APR 961",
+        "1 SOUR @S_LAA_B207_BURGUNDY@",
+        "1 FAMC @F_LAA_B207_RUDOLF_BERTA@"
+      ]
+    },
+    {
+      "id": "I350157018248",
+      "kind": "INDI",
+      "before": "02a4d36bc1e7237fdea4394b6d9b4ead9802def375660d8eb1d75467229ebdbb",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B207_GISELA_PARENTS@",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@"
+      ]
+    },
+    {
+      "id": "I350157026186",
+      "kind": "INDI",
+      "before": "ba6b21706a8c703f7f6ac7ff15d587a6b2f953cde3916b79dd7720198b091c73",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B207_BURCHARD_BERTA@",
+        "1 SOUR @S_LAA_B207_BERTA@"
+      ]
+    },
+    {
+      "id": "I352459908350",
+      "kind": "INDI",
+      "before": "04aca6e6de5adbe3f53c44993c810f052c433585b4f8a7bb35c9e8b8774839df",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B207_SORVARI_RK@"
+      ]
+    },
+    {
+      "id": "I350036580675",
+      "kind": "INDI",
+      "before": "87a3d4d1efb7d6b58928a3eb94bfd57c2484118861f7531795c977a9b4428b47",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1668",
+        "1 BURI\n2 DATE 13 JUN 1742\n2 PLAC Alvajärvi, Viitasaari, Finland",
+        "1 SOUR @S_LAA_B207_PUURUNEN_DEATH@"
       ]
     },
     {
@@ -175151,7 +175308,8 @@
         "1 CHIL @I_LAA_B137_JESSMAN_JOHN_JR@",
         "1 CHIL @I_LAA_B137_JESSMAN_HELENA@",
         "1 CHIL @I_LAA_B137_JESSMAN_KATHERINE@",
-        "1 CHIL @I_LAA_B137_JESSMAN_AMELIA@"
+        "1 CHIL @I_LAA_B137_JESSMAN_AMELIA@",
+        "1 SOUR @S_LAA_B207_JESSMAN_OBIT@"
       ]
     },
     {
@@ -186453,6 +186611,76 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B206_WIPO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B207_GISELA_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B207_HERMANN_II@",
+        "1 WIFE @I_LAA_B207_GERBERGA@",
+        "1 CHIL @I350157018248@",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B207_CONRAD_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B207_CONRAD_BURGUNDY@",
+        "1 WIFE @I_LAA_B204_MATHILDE@",
+        "1 CHIL @I_LAA_B207_GERBERGA@",
+        "1 MARR\n2 DATE BET 963 AND 966",
+        "1 SOUR @S_LAA_B207_ABBOT_SIEGFRIED@"
+      ]
+    },
+    {
+      "id": "F_LAA_B207_HERMANN_PARENT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B207_CONRAD_SWABIA@",
+        "1 CHIL @I_LAA_B207_HERMANN_II@",
+        "1 SOUR @S_LAA_B207_WIPO_SWABIA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B207_RUDOLF_BERTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B207_RUDOLF_II@",
+        "1 WIFE @I_LAA_B207_BERTA@",
+        "1 CHIL @I_LAA_B207_CONRAD_BURGUNDY@",
+        "1 CHIL @I_LAA_B207_RUDOLF_BROTHER@",
+        "1 CHIL @I_LAA_B207_BURCHARD_BISHOP@",
+        "1 SOUR @S_LAA_B207_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B207_BURCHARD_BERTA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350157026186@",
+        "1 CHIL @I_LAA_B207_BERTA@",
+        "1 SOUR @S_LAA_B207_BERTA@"
+      ]
+    },
+    {
+      "id": "F1882",
+      "kind": "FAM",
+      "before": "115f2cee47a4dc7a2e4bf695cb24f75e4ea3a5a5f7e9748b92ba5297a8733f83",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B207_SORVARI_RK@"
       ]
     },
     {
@@ -228319,6 +228547,16 @@
       ]
     },
     {
+      "id": "S_LAA_B207_HELENA_SCHOOL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ecorse High School local history faculty roster for 1935–36, identifies Helena Jessman as biology teacher; compiled source, not original yearbook.",
+        "1 WWW https://ecorsealongthedetroitriver.weebly.com/ecorse-high-school---1935-and-1936.html"
+      ]
+    },
+    {
       "id": "S_LAA_B139_JESSMAN_EVERGREEN",
       "kind": "SOUR",
       "before": null,
@@ -229026,6 +229264,16 @@
       "add": [
         "1 TITL 1961 Illinois Supreme Court 21 Ill.2d 224 identifies Louis W. Kizas as Cicero town court judge.",
         "1 WWW https://openjurist.org/21/ill2d/224/people-ex-rel-town-court-of-cicero-v-harrington-2148005"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_KIZAS_DIR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1936 Chicagoland Lithuanian-American telephone directory transcription, K: Louis Kizas lawyer, business directory listing in Cicero.",
+        "1 WWW https://lithuaniangenealogy.org/static_db/IL-1936ChicagoPhone2.php?letter=K"
       ]
     },
     {
@@ -241479,6 +241727,16 @@
       ]
     },
     {
+      "id": "S_LAA_B207_ABBOT_SIEGFRIED",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Letter of Abbot Siegfried to Poppo, 1043, Giesebrecht II pp.714–715 no.10: Mathilde daughter of Louis IV and Gerberga, wife of King Conrad, mother of Gerberga.",
+        "1 WWW https://fasg.org/projects/henryproject/data/alber000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B204_EADGIFU",
       "kind": "SOUR",
       "before": null,
@@ -241739,6 +241997,56 @@
       ]
     },
     {
+      "id": "S_LAA_B207_BURGUNDY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Conrad of Burgundy charter 23 Apr 943 names father Rudolf; charter 8 Apr 962 names mother Berta and siblings Adelais and Rudolf; Berta’s charter 1 Apr 961 names husband Rudolf and three sons, including deceased Bishop Burchard. MedLands references 131–158.",
+        "1 WWW https://mail.fmg.ac/Projects/MedLands/BURGUNDY%20KINGS.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_WIPO_SWABIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Wipo Gesta Chuonradi II ch.4, MGH SS XI p.261, names Gisela’s father Hermann II and mother Gerberga, daughter of King Conrad of Burgundy; Annales Einsidlenses 997 MGH SS III p.144 identifies Hermann’s father Conrad.",
+        "1 WWW https://fmg.ac/Projects/MedLands/SWABIA.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_BERTA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Liutprand, Antapodosis, names Berta as daughter of Burchard II of Swabia. Henry Project scholarly documentation; exact maternity not established.",
+        "1 WWW https://fasg.org/projects/henryproject/data/berth000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_SORVARI_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK 1788–1810 IK335–336 scan22 p16: Thomas, wife Carin Andersdotter, children including Carin 1790; confirms 1 Nov 1791 death; inherited birth day differs by one in transcriptions.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/22.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_PUURUNEN_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Viitasaari death register 1731–1780 UK594 scan13 entry83: Eric Puurunen, farmer, Alvajärvi, died 6 Jun 1742, buried 13 Jun, age74.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/viitasaari/kuolleet_1731-1780_uk594/13.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -241976,6 +242284,16 @@
       "add": [
         "1 TITL Lafayette Parish marriage index, Ferlus Granger and Eugenie Bergeron, 7 January 1884 Youngsville. Original parish image uninspected.",
         "1 WWW https://ahgp.org/la/LaMarriages/lafayette1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B207_JESSMAN_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Express 13 Jul 1944 obituary transcription, Evergreen Cemetery compilation p.48: seven children, three boys died as infants, John Jr died age14 and three daughters survived.",
+        "1 WWW https://www.kinmundyhistoricalsociety.org/Cemeteries/Cem%20-%20Evergreen.pdf#page=48"
       ]
     },
     {

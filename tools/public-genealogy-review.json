@@ -38015,7 +38015,9 @@
         "DEAT",
         "SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
         "OCCU School teacher in Michigan",
-        "SOUR @S_LAA_B181_JESSMAN_COURT1990@"
+        "SOUR @S_LAA_B181_JESSMAN_COURT1990@",
+        "SOUR @S_LAA_B207_HELENA_SCHOOL@",
+        "OCCU Biology teacher, Ecorse High School, Michigan, 1935–1936"
       ],
       "drop": [
         "DEAT"
@@ -38644,7 +38646,9 @@
         "SOUR @S_LAA_B149_KIZAS_ATTORNEY@",
         "SOUR @S_LAA_B149_KIZAS_JUSTICE@",
         "SOUR @S_LAA_B149_KIZAS_JUDGE@",
-        "OCCU Attorney, 1937; Cook County justice of the peace, 1954; Cicero town court judge, 1961"
+        "OCCU Attorney, 1937; Cook County justice of the peace, 1954; Cicero town court judge, 1961",
+        "SOUR @S_LAA_B207_KIZAS_DIR@",
+        "OCCU Lawyer, documented in 1936 Cicero directory"
       ],
       "drop": []
     },
@@ -56983,7 +56987,9 @@
       "id": "I_LAA_B204_MATHILDE",
       "take": [
         "NOTE Likely baptism943, death 25 or26 November, 981 or later; exact year uncertain.",
-        "FAMC @F_LAA_B203_LOUIS_GERBERGA@"
+        "FAMC @F_LAA_B203_LOUIS_GERBERGA@",
+        "FAMS @F_LAA_B207_CONRAD_MATHILDE@",
+        "SOUR @S_LAA_B207_ABBOT_SIEGFRIED@"
       ],
       "drop": []
     },
@@ -57375,6 +57381,114 @@
         "NOTE Adelheid was sister of Gerhard and Adalbert. Her father’s identity is conjectural (different published pedigrees propose Richard or Gerhard); inherited parentage is not established."
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B207_CONRAD_BURGUNDY",
+      "take": [
+        "OCCU King of Burgundy",
+        "FAMS @F_LAA_B207_CONRAD_MATHILDE@",
+        "FAMC @F_LAA_B207_RUDOLF_BERTA@",
+        "SOUR @S_LAA_B207_ABBOT_SIEGFRIED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_GERBERGA",
+      "take": [
+        "FAMS @F_LAA_B207_GISELA_PARENTS@",
+        "FAMC @F_LAA_B207_CONRAD_MATHILDE@",
+        "SOUR @S_LAA_B207_WIPO_SWABIA@",
+        "NOTE Marchtal necrology gives 7 July; year 1018 uncertain."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_HERMANN_II",
+      "take": [
+        "OCCU Duke of Swabia",
+        "FAMS @F_LAA_B207_GISELA_PARENTS@",
+        "FAMC @F_LAA_B207_HERMANN_PARENT@",
+        "NOTE Death in May 1003 is attested, exact date varies. Proposed mother Richlint rests on a spurious charter and is not attached."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_CONRAD_SWABIA",
+      "take": [
+        "OCCU Duke of Swabia",
+        "FAMS @F_LAA_B207_HERMANN_PARENT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_RUDOLF_II",
+      "take": [
+        "OCCU King of Burgundy",
+        "FAMS @F_LAA_B207_RUDOLF_BERTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_BERTA",
+      "take": [
+        "FAMS @F_LAA_B207_RUDOLF_BERTA@",
+        "FAMC @F_LAA_B207_BURCHARD_BERTA@",
+        "SOUR @S_LAA_B207_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_RUDOLF_BROTHER",
+      "take": [
+        "OCCU Duke",
+        "FAMC @F_LAA_B207_RUDOLF_BERTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B207_BURCHARD_BISHOP",
+      "take": [
+        "OCCU Bishop",
+        "FAMC @F_LAA_B207_RUDOLF_BERTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157018248",
+      "take": [
+        "FAMC @F_LAA_B207_GISELA_PARENTS@",
+        "SOUR @S_LAA_B207_WIPO_SWABIA@",
+        "NOTE Birth and death days differ among epitaph and necrology sources; inherited dates retained pending resolution. Wipo establishes both parents."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350157026186",
+      "take": [
+        "FAMS @F_LAA_B207_BURCHARD_BERTA@",
+        "SOUR @S_LAA_B207_BERTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352459908350",
+      "take": [
+        "SOUR @S_LAA_B207_SORVARI_RK@",
+        "NOTE Birth day is disputed: original baptism needed to resolve inherited 2 April versus 3 April in source-citing household transcriptions."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036580675",
+      "take": [
+        "BIRT",
+        "BURI",
+        "OCCU Farmer",
+        "SOUR @S_LAA_B207_PUURUNEN_DEATH@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     }
   ],
   "families": [
@@ -71059,7 +71173,9 @@
         "SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
         "CHIL @I_LAA_B137_JESSMAN_HELENA@",
         "CHIL @I_LAA_B137_JESSMAN_KATHERINE@",
-        "CHIL @I_LAA_B137_JESSMAN_AMELIA@"
+        "CHIL @I_LAA_B137_JESSMAN_AMELIA@",
+        "SOUR @S_LAA_B207_JESSMAN_OBIT@",
+        "NOTE The 1944 obituary states the couple had seven children. Besides the four named here, three unnamed sons died in infancy; individual names and dates not yet documented."
       ],
       "drop": []
     },
@@ -77086,6 +77202,38 @@
       "take": [
         "SOUR @S_LAA_B206_WIPO@",
         "NOTE Inherited pedigree and exact birth year are not established; the proposed maternal chronology is problematic."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B207_GISELA_PARENTS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B207_CONRAD_MATHILDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B207_HERMANN_PARENT",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B207_RUDOLF_BERTA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B207_BURCHARD_BERTA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1882",
+      "take": [
+        "SOUR @S_LAA_B207_SORVARI_RK@"
       ],
       "drop": []
     }

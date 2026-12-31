@@ -62863,6 +62863,78 @@
         "FAMC @F2941@"
       ],
       "drop": []
+    },
+    {
+      "id": "I352048486336",
+      "take": [
+        "SOUR @S_LAA_B238_HENRIK@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350194506115",
+      "take": [
+        "SOUR @S_LAA_B238_MARR1@",
+        "SOUR @S_LAA_B238_MARR2@"
+      ],
+      "drop": [
+        "FAMS @F2811@"
+      ]
+    },
+    {
+      "id": "I352099344771",
+      "take": [
+        "SOUR @S_LAA_B238_SIGFRID@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352048486394",
+      "take": [
+        "FAMC @F43@",
+        "SOUR @S_LAA_B238_NISIUS@"
+      ],
+      "drop": [
+        "FAMC @F2811@"
+      ]
+    },
+    {
+      "id": "I352048486348",
+      "take": [
+        "SOUR @S_LAA_B238_HENRIC@",
+        "BAPM"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352048486352",
+      "take": [
+        "SOUR @S_LAA_B238_MARIA@",
+        "BAPM"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352048486353",
+      "take": [
+        "SOUR @S_LAA_B238_MARG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B238_PUDASANDERS",
+      "take": [
+        "FAMC @F1561@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B238_PUDASHANS",
+      "take": [
+        "FAMC @F1561@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -81171,7 +81243,11 @@
         "CHIL @I_LAA_B185_JOHAN_PUDAS@",
         "CHIL @I_LAA_B185_HENRIK_PUDAS@",
         "SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
-        "CHIL @I_LAA_B185_CARIN_PUDAS@"
+        "CHIL @I_LAA_B185_CARIN_PUDAS@",
+        "CHIL @I_LAA_B238_PUDASANDERS@",
+        "SOUR @S_LAA_B238_PUDAS1755@",
+        "CHIL @I_LAA_B238_PUDASHANS@",
+        "SOUR @S_LAA_B238_PUDAS1763@"
       ],
       "drop": []
     },
@@ -84038,6 +84114,29 @@
         "CHIL @I_LAA_B236_CLOULOUSR@"
       ],
       "drop": []
+    },
+    {
+      "id": "F1672",
+      "take": [
+        "SOUR @S_LAA_B238_MARR1@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F43",
+      "take": [
+        "SOUR @S_LAA_B238_MARR2@",
+        "CHIL @I352048486394@",
+        "SOUR @S_LAA_B238_NISIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F58",
+      "take": [
+        "SOUR @S_LAA_B238_MARG@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -84477,7 +84576,9 @@
     "I352053173899",
     "F2855",
     "I350058608175",
-    "F1901"
+    "F1901",
+    "I352048486337",
+    "F2811"
   ],
   "retainAliasNames": [
     "I40539090803",

@@ -145122,6 +145122,106 @@
       ]
     },
     {
+      "id": "I352048486336",
+      "kind": "INDI",
+      "before": "e013e65ef0b6253ce79013c4370eae2ad44b4a350da791be14f2043ade19ce30",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_HENRIK@",
+        "1 BURI\n2 DATE 17 MAR 1695\n2 PLAC Ylivieska, Oulu, Finland"
+      ]
+    },
+    {
+      "id": "I350194506115",
+      "kind": "INDI",
+      "before": "21bc1a025fd48d93cb70d7ef826c7cbcd5a57cf475910286707c4d99f431d2f8",
+      "drop": [
+        "1 FAMS @F2811@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARR1@",
+        "1 SOUR @S_LAA_B238_MARR2@"
+      ]
+    },
+    {
+      "id": "I352099344771",
+      "kind": "INDI",
+      "before": "bc294d5d39ed51c6e7845627358b6e45b85946e8dc9963a40de3211881dee99f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_SIGFRID@"
+      ]
+    },
+    {
+      "id": "I352048486394",
+      "kind": "INDI",
+      "before": "74813d0290993ad57beec938a0bce334731a19205588f9feba7163e49d2f181c",
+      "drop": [
+        "1 FAMC @F2811@"
+      ],
+      "add": [
+        "1 FAMC @F43@",
+        "1 SOUR @S_LAA_B238_NISIUS@"
+      ]
+    },
+    {
+      "id": "I352048486348",
+      "kind": "INDI",
+      "before": "1c66ec8b662428aa99b8b75e8431529f10715305ca7a977608c0e93c872a9235",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_HENRIC@",
+        "1 BAPM\n2 DATE 6 SEP 1703\n2 PLAC Ylivieska, Oulu, Finland"
+      ]
+    },
+    {
+      "id": "I352048486352",
+      "kind": "INDI",
+      "before": "92339d2ddfdeb25cd132aa19c207cdb1936ab5d0d0f673d13384231996bb9dba",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARIA@",
+        "1 BAPM\n2 DATE 1 JAN 1705\n2 PLAC Ylivieska, Oulu, Finland"
+      ]
+    },
+    {
+      "id": "I352048486353",
+      "kind": "INDI",
+      "before": "b4afcabedbae831213995b2f63565ae21d383f51caec51c52eeb7b7e0ae32235",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B238_PUDASANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Johansson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 JUN 1761\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 30 JUN 1761\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B238_PUDAS1755@",
+        "1 FAMC @F1561@"
+      ]
+    },
+    {
+      "id": "I_LAA_B238_PUDASHANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans Johansson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JAN 1764\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 10 APR 1766\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B238_PUDAS1763@",
+        "1 FAMC @F1561@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -192883,7 +192983,11 @@
         "1 CHIL @I_LAA_B185_JOHAN_PUDAS@",
         "1 CHIL @I_LAA_B185_HENRIK_PUDAS@",
         "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
-        "1 CHIL @I_LAA_B185_CARIN_PUDAS@"
+        "1 CHIL @I_LAA_B185_CARIN_PUDAS@",
+        "1 CHIL @I_LAA_B238_PUDASANDERS@",
+        "1 SOUR @S_LAA_B238_PUDAS1755@",
+        "1 CHIL @I_LAA_B238_PUDASHANS@",
+        "1 SOUR @S_LAA_B238_PUDAS1763@"
       ]
     },
     {
@@ -198133,6 +198237,35 @@
         "1 CHIL @I_LAA_B236_CLOUJEANSR@",
         "1 CHIL @I_LAA_B236_CLOUSAINTE@",
         "1 CHIL @I_LAA_B236_CLOULOUSR@"
+      ]
+    },
+    {
+      "id": "F1672",
+      "kind": "FAM",
+      "before": "c1046b6db483ce429c7175a938df065d205c3d65788ed5ac86539f49297a837a",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARR1@"
+      ]
+    },
+    {
+      "id": "F43",
+      "kind": "FAM",
+      "before": "2c63c67aeb854cb2e0447aecc6e30220e837260fbfe4330f2bc937fb761c4f9e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARR2@",
+        "1 CHIL @I352048486394@",
+        "1 SOUR @S_LAA_B238_NISIUS@"
+      ]
+    },
+    {
+      "id": "F58",
+      "kind": "FAM",
+      "before": "9e0983bb851240c5906523f9a1ae11d0aa672a48550c5aa66e9dd86e5699f492",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B238_MARG@"
       ]
     },
     {
@@ -256149,6 +256282,106 @@
       ]
     },
     {
+      "id": "S_LAA_B238_HENRIK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska death register MKO1 p277 scan15: Hendrich Nisiusson Nisula, 9 Mar1695 death, 73y7m, 17 Mar burial",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/kuolleet_1683-1729_mko1/15.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_MARR1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska marriage record MKO1 p234 scan2: Jacob Hindrichsson Nisula and Brijtha Sigfridsdr Rahkola, 6 Dec1685",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/vihityt_1683-1729_mko1/2.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_MARR2",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska marriage record MKO1 p236 scan4: widower Jacob Hindrichsson Nisula and Beata Pehrsdr Kippola, 1690; exact month requires corroboration",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/vihityt_1683-1729_mko1/4.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_SIGFRID",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska baptism register MKO1–4 p14 scan15: 9 Oct1686 Sigfrid son of Jacob Nisula, terse entry mother not named; two inherited records identical date, father, death and source",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/syntyneet_1683-1729_mko1-4/15.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_NISIUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska baptism register MKO1–4 p96 scan97: 25 Aug1700 Nisius Jacobsson Nisula, mother Beata Pehrsdr, baptized26 Aug",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/syntyneet_1683-1729_mko1-4/97.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_HENRIC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska baptism register MKO1–4 p116 scan117: 3 Sep1703 Henric Jacobsson, mother Beata, baptized6 Sep",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/syntyneet_1683-1729_mko1-4/117.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_MARIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska baptism register MKO1–4 pp124–125 scan123: 31 Dec1704 Maria Jacobsdotter, mother Beata Pehrsdr, baptized1 Jan1705",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/syntyneet_1683-1729_mko1-4/123.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_MARG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Ylivieska death register MKO1 p283 scan21: Margaretha Andersdr Ollila died 30 Mar1697 age36; spouse not named, inherited marriage not established",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/ylivieska/kuolleet_1683-1729_mko1/21.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_PUDAS1755",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola source-citing resident register 1755–1762 p93, Johan Hansson Pudas and Margeta Samuelsdr: Anders born19 Jun1761, died30 Jun1761",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1755-1762"
+      ]
+    },
+    {
+      "id": "S_LAA_B238_PUDAS1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola source-citing resident register 1763–1775 p96: Hans born1 Jan1764, died10 Apr1766",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_asukasluettelo_1763-1775"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -260484,6 +260717,22 @@
       "retire": true
     },
     {
+      "id": "I352048486337",
+      "kind": "INDI",
+      "before": "c852fd32343c69519bd25f3f799ad869fc0b0bc73f99b71336ac16268b190644",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2811",
+      "kind": "FAM",
+      "before": "27fa1b9332765f7c45f160007bc55528f1ff6c4a819009d5d4f6e8752b17b6a2",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -261119,6 +261368,10 @@
     [
       "I350058608175",
       "I352477595800"
+    ],
+    [
+      "I352048486337",
+      "I352099344771"
     ]
   ],
   "aliasHistoricalYears": [

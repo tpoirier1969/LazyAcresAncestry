@@ -60101,7 +60101,8 @@
         "BIRT",
         "SOUR @S_LAA_B222_VERTAALA@",
         "OCCU Tenant",
-        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@",
+        "SOUR @S_LAA_B224_MICKEL_STINA@"
       ],
       "drop": [
         "BIRT"
@@ -60110,7 +60111,8 @@
     {
       "id": "I_LAA_B222_CHRISTIN_SIMON",
       "take": [
-        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+        "FAMS @F_LAA_B222_MICKEL_CHRISTIN@",
+        "SOUR @S_LAA_B224_MICKEL_STINA@"
       ],
       "drop": []
     },
@@ -60275,6 +60277,20 @@
       "id": "I_LAA_B223_WALBORG",
       "take": [
         "FAMS @F_LAA_B223_MICKEL_WALBORG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B224_MARIA_KNUT",
+      "take": [
+        "FAMS @F_LAA_B224_ADAM_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350034767492",
+      "take": [
+        "FAMS @F_LAA_B224_ADAM_MARIA@"
       ],
       "drop": []
     }
@@ -80765,7 +80781,10 @@
     },
     {
       "id": "F_LAA_B222_MICKEL_CHRISTIN",
-      "take": [],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B224_MICKEL_STINA@"
+      ],
       "drop": []
     },
     {
@@ -80808,6 +80827,14 @@
     },
     {
       "id": "F_LAA_B223_MICKEL_WALBORG",
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B224_MICKEL_WALBORG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B224_ADAM_MARIA",
       "take": [],
       "drop": []
     }

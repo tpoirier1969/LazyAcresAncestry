@@ -140624,7 +140624,8 @@
         "1 NAME Mickel Jacobsson /Vertaala/",
         "1 BIRT\n2 DATE 16 FEB 1704",
         "1 SOUR @S_LAA_B222_VERTAALA@",
-        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@",
+        "1 SOUR @S_LAA_B224_MICKEL_STINA@"
       ]
     },
     {
@@ -140637,7 +140638,8 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 22 MAY 1727",
         "1 SOUR @S_LAA_B222_VERTAALA@",
-        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@"
+        "1 FAMS @F_LAA_B222_MICKEL_CHRISTIN@",
+        "1 SOUR @S_LAA_B224_MICKEL_STINA@"
       ]
     },
     {
@@ -140891,6 +140893,27 @@
         "1 BIRT\n2 DATE 1721",
         "1 SOUR @S_LAA_B223_KELJO1773@",
         "1 FAMS @F_LAA_B223_MICKEL_WALBORG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B224_MARIA_KNUT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Knutsdotter //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B224_ADAM_MARIA@",
+        "1 FAMS @F_LAA_B224_ADAM_MARIA@"
+      ]
+    },
+    {
+      "id": "I350034767492",
+      "kind": "INDI",
+      "before": "2284aa68af1745dc337858c151ce69950c8f57f7016fcff6c72c02a536cb566f",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B224_ADAM_MARIA@"
       ]
     },
     {
@@ -192697,7 +192720,9 @@
       "add": [
         "1 HUSB @I350036578570@",
         "1 WIFE @I_LAA_B222_CHRISTIN_SIMON@",
-        "1 SOUR @S_LAA_B222_VERTAALA@"
+        "1 SOUR @S_LAA_B222_VERTAALA@",
+        "1 MARR\n2 DATE 1746\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B224_MICKEL_STINA@"
       ]
     },
     {
@@ -192779,7 +192804,21 @@
       "add": [
         "1 HUSB @I350034767974@",
         "1 WIFE @I_LAA_B223_WALBORG@",
-        "1 SOUR @S_LAA_B223_KELJO1773@"
+        "1 SOUR @S_LAA_B223_KELJO1773@",
+        "1 MARR\n2 DATE 1747\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B224_MICKEL_WALBORG@"
+      ]
+    },
+    {
+      "id": "F_LAA_B224_ADAM_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350034767492@",
+        "1 WIFE @I_LAA_B224_MARIA_KNUT@",
+        "1 MARR\n2 DATE 1739\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B224_ADAM_MARIA@"
       ]
     },
     {
@@ -249526,6 +249565,16 @@
       ]
     },
     {
+      "id": "S_LAA_B224_MICKEL_STINA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Heikki Vuorimies, Suomen Sukututkimusseuran Vuosikirja48 (2015) p307, KA8263:2950 Saarijärvi1746 item13: tenant Michel Jacobsson married maiden Stina Simonsdotter. Marriage is five years after Christina1741 birth; maternity not proved.",
+        "1 WWW https://journal.fi/ssvk/article/download/53312/16582#page=39"
+      ]
+    },
+    {
       "id": "S_LAA_B222_VERTAALA1773",
       "kind": "SOUR",
       "before": null,
@@ -249573,6 +249622,16 @@
       "add": [
         "1 TITL Original Saarijärvi RK1778–80 UK623 scan80 confirms Thomas and Maria; Henric household son Isaac Henriksson born1760s, last digit overwritten",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1778-1780_uk623/80.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B224_ADAM_MARIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Heikki Vuorimies, Suomen Sukututkimusseuran Vuosikirja48 (2015) p304, KA8232:3094 mf LT918 Saarijärvi1739 Keljo Bonden Adam Hindersson married Maria Knutzdr.",
+        "1 WWW https://journal.fi/ssvk/article/download/53312/16582#page=36"
       ]
     },
     {
@@ -249993,6 +250052,16 @@
       "add": [
         "1 TITL Rosamond McKitterick Cambridge 2008 ch2 Pippinids, Arnulfings and Agilolfings, scholarly family synthesis",
         "1 WWW https://www.cambridge.org/core/books/abs/charlemagne/pippinids-arnulfings-and-agilolfings-the-creation-of-a-dynasty/3CE177D240430D1DCF4B838B6664CDDA"
+      ]
+    },
+    {
+      "id": "S_LAA_B224_MICKEL_WALBORG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Heikki Vuorimies, Suomen Sukututkimusseuran Vuosikirja48 (2015) p308, KA8267:4546 Saarijärvi1747: Michel Hindricksson married Wallborg Matzdotter; matches original Keljo household exactly.",
+        "1 WWW https://journal.fi/ssvk/article/download/53312/16582#page=40"
       ]
     },
     {

@@ -104053,9 +104053,11 @@
         "1 NAME John Jr /Jessman/",
         "1 SEX M",
         "1 BIRT\n2 DATE 1 JUN 1901",
-        "1 DEAT\n2 DATE JUL 1916",
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
-        "1 FAMC @F_LAA_B137_JESSMAN@"
+        "1 FAMC @F_LAA_B137_JESSMAN@",
+        "1 DEAT\n2 DATE 14 JUL 1916\n2 PLAC Kinmundy Township, Marion County, Illinois, USA",
+        "1 SOUR @S_LAA_B181_JESSMAN_JOHN_DEATH@",
+        "1 SOUR @S_LAA_B181_KINMUNDY_EXPRESS1916@"
       ]
     },
     {
@@ -104070,7 +104072,8 @@
         "1 SOUR @S_LAA_B137_VERONICA_KINMUNDY@",
         "1 FAMC @F_LAA_B137_JESSMAN@",
         "1 DEAT\n2 DATE 27 JUL 1985",
-        "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@"
+        "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
+        "1 SOUR @S_LAA_B181_JESSMAN_COURT1990@"
       ]
     },
     {
@@ -104087,7 +104090,10 @@
         "1 SOUR @S_LAA_B139_HELENA_JESSMAN_PROBATE@",
         "1 BIRT\n2 DATE 10 MAR 1900",
         "1 DEAT\n2 DATE 23 DEC 1987",
-        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@"
+        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@",
+        "1 SOUR @S_LAA_B181_KATHERINE_JESSMAN_OBIT@",
+        "1 SOUR @S_LAA_B181_JESSMAN_COURT1990@",
+        "1 FAMS @F_LAA_B181_JESSMAN_GORDON@"
       ]
     },
     {
@@ -104103,8 +104109,9 @@
         "1 FAMC @F_LAA_B137_JESSMAN@",
         "1 FAMS @F_LAA_B139_AMELIA_HULTS@",
         "1 SOUR @S_LAA_B139_HULTS_OBIT@",
-        "1 BIRT\n2 DATE 1901",
-        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@"
+        "1 SOUR @S_LAA_B139_JESSMAN_EVERGREEN@",
+        "1 BIRT\n2 DATE 1 JUN 1901",
+        "1 SOUR @S_LAA_B181_AMELIA_TWIN@"
       ]
     },
     {
@@ -125749,7 +125756,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1015",
         "1 SOUR @S_LAA_B177_CLUNY_2693@",
-        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@",
+        "1 SOUR @S_LAA_B181_MARCIGNY1@",
+        "1 SOUR @S_LAA_B181_SAVIGNY435@",
+        "1 FAMC @F_LAA_B181_JOCERAN_RICHOARA@"
       ]
     },
     {
@@ -125762,7 +125772,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 1015",
         "1 SOUR @S_LAA_B177_CLUNY_2693@",
-        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@",
+        "1 SOUR @S_LAA_B181_CLUNY2722@",
+        "1 FAMC @F_LAA_B181_LAMBERT_ADELAIDE@"
       ]
     },
     {
@@ -126919,6 +126931,503 @@
         "1 DEAT\n2 DATE 1819\n2 PLAC Kalajoki",
         "1 SOUR @S_LAA_B180_KALAJOKI_1813@",
         "1 FAMC @F2503@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_LAMBERT_CHALON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lambert /de Chalon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 958",
+        "1 SOUR @S_LAA_B181_FLEURY52@",
+        "1 SOUR @S_LAA_B181_CLUNY2722@",
+        "1 FAMS @F_LAA_B181_LAMBERT_ADELAIDE@",
+        "1 FAMC @F_LAA_B181_ROBERT_INGELTRUDE@",
+        "1 SOUR @S_LAA_B181_CLUNY2484@",
+        "1 DEAT\n2 DATE BEF 999"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_ADELAIDE_CHALON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adélaïde //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1019",
+        "1 SOUR @S_LAA_B181_CLUNY2722@",
+        "1 FAMS @F_LAA_B181_LAMBERT_ADELAIDE@",
+        "1 SOUR @S_LAA_B181_CLUNY2484@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_HUGUES_AUXERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de Chalon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1019",
+        "1 SOUR @S_LAA_B181_CLUNY2722@",
+        "1 FAMC @F_LAA_B181_LAMBERT_ADELAIDE@",
+        "1 SOUR @S_LAA_B181_CLUNY2484@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_ROBERT_DIJON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Dijon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 958",
+        "1 SOUR @S_LAA_B181_FLEURY52@",
+        "1 FAMS @F_LAA_B181_ROBERT_INGELTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_INGELTRUDE_DIJON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ingeltrude //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 958",
+        "1 SOUR @S_LAA_B181_FLEURY52@",
+        "1 FAMS @F_LAA_B181_ROBERT_INGELTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_JOCERAN_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joceran /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1000",
+        "1 DEAT\n2 DATE BEF 1 AUG 1000",
+        "1 SOUR @S_LAA_B181_SAVIGNY527@",
+        "1 SOUR @S_LAA_B181_SAVIGNY435@",
+        "1 SOUR @S_LAA_B181_MARCIGNY1@",
+        "1 FAMS @F_LAA_B181_JOCERAN_RICHOARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_RICHOARA_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richoara //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1000",
+        "1 SOUR @S_LAA_B181_SAVIGNY527@",
+        "1 SOUR @S_LAA_B181_SAVIGNY435@",
+        "1 SOUR @S_LAA_B181_MARCIGNY1@",
+        "1 FAMS @F_LAA_B181_JOCERAN_RICHOARA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_ARTAUD_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Artaud /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1000",
+        "1 SOUR @S_LAA_B181_SAVIGNY527@",
+        "1 FAMC @F_LAA_B181_JOCERAN_RICHOARA@"
+      ]
+    },
+    {
+      "id": "I352059633427",
+      "kind": "INDI",
+      "before": "153af8ee7c9ab5eb9f1b60632b7219dd1e4ccd574e42364a625b65e1d42fe26e",
+      "drop": [
+        "1 NAME Maria Erichsdotter /Laitala/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Maria Eriksdotter /Koskela/",
+        "1 BIRT\n2 DATE JUN 1698\n2 PLAC Lohtaja, Finland",
+        "1 DEAT\n2 DATE 27 MAR 1752\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1736@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1727@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI_DEATH1752@"
+      ]
+    },
+    {
+      "id": "I352059633354",
+      "kind": "INDI",
+      "before": "640adbe37e296c9118bb3974ecc1befb56904d5b54cb9667ce5cc20fadae1716",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B181_PYHAJOKI1736@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMS @F_LAA_B181_THOMAS_CARIN@",
+        "1 FAMS @F_LAA_B181_THOMAS_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_CARIN_ISAKSDR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Isaksdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 JAN 1708\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 17 APR 1767\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 FAMS @F_LAA_B181_THOMAS_CARIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_ANNA_VUOTI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Jöransdotter /Vuoti/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 JAN 1713\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMS @F_LAA_B181_THOMAS_ANNA@"
+      ]
+    },
+    {
+      "id": "I352059634073",
+      "kind": "INDI",
+      "before": "18d619ceda6c79fe6e162d525ba3509c55c2179a690ecee875657920f87904d4",
+      "drop": [
+        "1 NAME Beata Henrichsdotter /Kitinpramis/",
+        "1 FAMC @F2031@"
+      ],
+      "add": [
+        "1 NAME Beata Henriksdotter /Alatalo/",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 FAMC @F_LAA_B181_ALATALO_PARENTS@",
+        "1 FAMS @F_LAA_B181_THOMAS_BEATA@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI_MARR1751@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_HENRIK_ALATALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Thomasson /Alatalo/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1683\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 FAMS @F_LAA_B181_ALATALO_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_MARGETA_ESKILSDR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Eskilsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1688\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 FAMS @F_LAA_B181_ALATALO_PARENTS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_LISA_ALATALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Henriksdotter /Alatalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 SEP 1723\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 FAMC @F_LAA_B181_ALATALO_PARENTS@",
+        "1 FAMS @F_LAA_B181_ERIK_LISA@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_MARGETA_ALATALO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Henriksdotter /Alatalo/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 JUL 1727\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 9 JUN 1752\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 FAMC @F_LAA_B181_ALATALO_PARENTS@",
+        "1 FAMS @F_LAA_B181_JOHAN_MARGETA@"
+      ]
+    },
+    {
+      "id": "I352059634076",
+      "kind": "INDI",
+      "before": "cd6d011a92691f98093b6c43ad9814eea6146f78e56d6c451dabd9ef44cbe5a7",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B181_THOMAS_BEATA@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI_MARR1751@"
+      ]
+    },
+    {
+      "id": "I352059634072",
+      "kind": "INDI",
+      "before": "dcbcd07a9e1f66a9b3f3337b4459ad2c8ca1ba16c247a1390efc988f0860027b",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I350061148440",
+      "kind": "INDI",
+      "before": "802f3643a0a1aaedf90cff8752372cfeda842707309066871bb96ac99a51f918",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B181_JOHAN_MARGETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_CARIN_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Thomassdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 AUG 1752\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_MARIA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Thomassdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 10 SEP 1757\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 10 AUG 1758\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_MARGETA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margeta Thomassdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 NOV 1759\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_BRITA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Thomassdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 SEP 1762\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 22 APR 1764\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_HENRIK_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Thomasson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 JUL 1765\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 6 NOV 1765\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_THOMAS_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Thomasson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 31 OCT 1766\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_BEATA_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Thomassdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAY 1770\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1763@",
+        "1 FAMC @F_LAA_B181_THOMAS_BEATA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_THOMAS_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Eriksson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 NOV 1748\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_HENRIK_ERIK_1755",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Eriksson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 OCT 1755\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 12 APR 1756\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_LISA_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Eriksdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 APR 1757\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 28 OCT 1763\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_ERIK_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Eriksson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 DEC 1760\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_HENRIK_ERIK_1763",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Eriksson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 OCT 1763\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 23 MAY 1764\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_PEHR_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Eriksson /Kitinprami/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JAN 1766\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 DEAT\n2 DATE 24 FEB 1766\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_BEATA_ERIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Eriksdotter /Kitinprami/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 FEB 1768\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@",
+        "1 FAMC @F_LAA_B181_ERIK_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B181_GEORGE_GORDON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME George B. /Gordon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 23 DEC 1987",
+        "1 SOUR @S_LAA_B181_KATHERINE_JESSMAN_OBIT@",
+        "1 FAMS @F_LAA_B181_JESSMAN_GORDON@"
       ]
     },
     {
@@ -174027,6 +174536,161 @@
       ]
     },
     {
+      "id": "F_LAA_B181_LAMBERT_ADELAIDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B181_LAMBERT_CHALON@",
+        "1 WIFE @I_LAA_B181_ADELAIDE_CHALON@",
+        "1 CHIL @I_LAA_B177_MATHILDE_CHALON@",
+        "1 CHIL @I_LAA_B181_HUGUES_AUXERRE@",
+        "1 SOUR @S_LAA_B181_CLUNY2722@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_ROBERT_INGELTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B181_ROBERT_DIJON@",
+        "1 WIFE @I_LAA_B181_INGELTRUDE_DIJON@",
+        "1 CHIL @I_LAA_B181_LAMBERT_CHALON@",
+        "1 SOUR @S_LAA_B181_FLEURY52@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_JOCERAN_RICHOARA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B181_JOCERAN_SEMUR@",
+        "1 WIFE @I_LAA_B181_RICHOARA_SEMUR@",
+        "1 CHIL @I_LAA_B177_GEOFFROY_SEMUR@",
+        "1 CHIL @I_LAA_B181_ARTAUD_SEMUR@",
+        "1 SOUR @S_LAA_B181_MARCIGNY1@",
+        "1 SOUR @S_LAA_B181_SAVIGNY527@"
+      ]
+    },
+    {
+      "id": "F2031",
+      "kind": "FAM",
+      "before": "bd9b8173f808871d337e0bfad6175ee1a1dfc57d8cf45f5c36c780a41781b45a",
+      "drop": [
+        "1 CHIL @I352059634073@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B181_PYHAJOKI1736@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 MARR\n2 DATE 23 JAN 1723\n2 PLAC Pyhäjoki, Oulu, Finland"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_THOMAS_CARIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352059633354@",
+        "1 WIFE @I_LAA_B181_CARIN_ISAKSDR@",
+        "1 MARR\n2 DATE 31 OCT 1753\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_THOMAS_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352059633354@",
+        "1 WIFE @I_LAA_B181_ANNA_VUOTI@",
+        "1 MARR\n2 DATE 8 DEC 1767\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1769@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_ALATALO_PARENTS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B181_HENRIK_ALATALO@",
+        "1 WIFE @I_LAA_B181_MARGETA_ESKILSDR@",
+        "1 CHIL @I352059634073@",
+        "1 CHIL @I_LAA_B181_LISA_ALATALO@",
+        "1 CHIL @I_LAA_B181_MARGETA_ALATALO@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1742@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_THOMAS_BEATA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352059634076@",
+        "1 WIFE @I352059634073@",
+        "1 MARR\n2 DATE 17 NOV 1751\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 CHIL @I_LAA_B181_CARIN_THOMAS@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1788@",
+        "1 CHIL @I_LAA_B181_MARIA_THOMAS@",
+        "1 CHIL @I_LAA_B181_MARGETA_THOMAS@",
+        "1 CHIL @I_LAA_B181_BRITA_THOMAS@",
+        "1 CHIL @I_LAA_B181_HENRIK_THOMAS@",
+        "1 CHIL @I_LAA_B181_THOMAS_THOMAS@",
+        "1 CHIL @I_LAA_B181_BEATA_THOMAS@",
+        "1 SOUR @S_LAA_B181_PYHAJOKI_MARR1751@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_ERIK_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352059634072@",
+        "1 WIFE @I_LAA_B181_LISA_ALATALO@",
+        "1 MARR\n2 DATE 2 DEC 1746\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@",
+        "1 CHIL @I_LAA_B181_THOMAS_ERIK@",
+        "1 CHIL @I_LAA_B181_HENRIK_ERIK_1755@",
+        "1 CHIL @I_LAA_B181_LISA_ERIK@",
+        "1 CHIL @I_LAA_B181_ERIK_ERIK@",
+        "1 CHIL @I_LAA_B181_HENRIK_ERIK_1763@",
+        "1 CHIL @I_LAA_B181_PEHR_ERIK@",
+        "1 CHIL @I_LAA_B181_BEATA_ERIK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_JOHAN_MARGETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350061148440@",
+        "1 WIFE @I_LAA_B181_MARGETA_ALATALO@",
+        "1 MARR\n2 DATE 30 NOV 1748\n2 PLAC Pyhäjoki, Oulu, Finland",
+        "1 SOUR @S_LAA_B181_PYHAJOKI1756@"
+      ]
+    },
+    {
+      "id": "F_LAA_B181_JESSMAN_GORDON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B181_GEORGE_GORDON@",
+        "1 WIFE @I_LAA_B137_JESSMAN_KATHERINE@",
+        "1 MARR\n2 DATE 1969",
+        "1 SOUR @S_LAA_B181_KATHERINE_JESSMAN_OBIT@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -215769,12 +216433,42 @@
       ]
     },
     {
+      "id": "S_LAA_B181_JESSMAN_JOHN_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Illinois State Archives death index transcribed by ILGenWeb, John Jessman Jr., 14 July 1916, Kinmundy Township, cert 0024931",
+        "1 WWW https://marion.illinoisgenweb.org/deaths/deaths1916j.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_KINMUNDY_EXPRESS1916",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Express July 20 1916, accident and death of John Jessman Jr., newspaper transcription",
+        "1 WWW https://www.ford-mobley.com/dafm/express/exp1916.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B139_HELENA_JESSMAN_PROBATE",
       "kind": "SOUR",
       "before": null,
       "drop": [],
       "add": [
         "1 TITL In re Estate of Helena Jessman, 197 Ill App3d414 (1990), original published appellate decision, died 27 July 1985 aged90, sister Katherine Jessman also Katherine Gordon deceased by suit; other will beneficiaries not relatives.",
+        "1 WWW https://www.leagle.com/decision/1990611197illapp3d4141562"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_JESSMAN_COURT1990",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Illinois appellate decision In re Estate of Helena Jessman (1990), 197 Ill.App.3d 414, confirms Katherine Gordon also known as Katherine Jessman and sister Helena Jessman",
         "1 WWW https://www.leagle.com/decision/1990611197illapp3d4141562"
       ]
     },
@@ -215789,6 +216483,16 @@
       ]
     },
     {
+      "id": "S_LAA_B181_KATHERINE_JESSMAN_OBIT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Historical Society Evergreen Cemetery p41 (PDF p47), citing Katherine Jessman Gordon’s obituary: married George B. Gordon in 1969; husband predeceased her death 23 Dec 1987",
+        "1 WWW https://www.kinmundyhistoricalsociety.org/Cemeteries/Cem%20-%20Evergreen.pdf#page=47"
+      ]
+    },
+    {
       "id": "S_LAA_B139_HULTS_OBIT",
       "kind": "SOUR",
       "before": null,
@@ -215796,6 +216500,16 @@
       "add": [
         "1 TITL Kinmundy Historical Society Hults genealogy, transcribed obituary 15 September 1955: Lucius E Lutie Hults b11 May1892 Alma Twp, died8 Sep1955 Marion County, wife Amelia Jessman. Amelia birth on this compilation conflicting with existing June1901 date; no change.",
         "1 WWW https://kinmundyhistoricalsociety.org/Stephen%20Frakes%20collection/Family%20Genealogies/Hults%20Family%20by%20Stephen%20Frakes%20-%20modified.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_AMELIA_TWIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kinmundy Historical Society Evergreen Cemetery PDF p47: Amelia and John Jessman twins born 1 June 1901",
+        "1 WWW https://www.kinmundyhistoricalsociety.org/Cemeteries/Cem%20-%20Evergreen.pdf#page=47"
       ]
     },
     {
@@ -225539,6 +226253,36 @@
       ]
     },
     {
+      "id": "S_LAA_B181_MARCIGNY1",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marcigny priory genealogy (1144, surviving later copy) identifies Geoffroy de Semur as child of Joceran and Richoara; corroborated by Savigny charter evidence, retrospective relationship; Tod connection conditional",
+        "1 WWW https://telma-chartes.irht.cnrs.fr/en/132693"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_SAVIGNY435",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Savigny charter 435 (1 Aug 1000), Joceran’s brother Fredelandus and wife Richoara, witnesses Artaud and Geoffroy",
+        "1 WWW https://telma.irht.cnrs.fr/chartes/115159"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_CLUNY2722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cluny III charter 2722 (1019), bishop Hugues names parents Lambert and Adelaide, sister Mathilde and her husband Geoffroy; conditional older pedigree, connection to Tod not established",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/02162722"
+      ]
+    },
+    {
       "id": "S_LAA_B178_NAHKALA_ORIG",
       "kind": "SOUR",
       "before": null,
@@ -225766,6 +226510,126 @@
       "add": [
         "1 TITL Original Kalajoki RK1813–19 MKO42–52 scan251 pp495–496 lists Samuel and Susanna with Anders, Maria, Greta Lisa, Carl, Susanna, Nils. Nils death mark1819; exact day not asserted.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1813-1819_mko42-52/251.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_FLEURY52",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fleury charter LII (Dec 958), Robert and Ingeltrude named as parents of Lambert; original text transcription",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/05390052"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_CLUNY2484",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cluny III charter 2484 (999), bishop Hugues names his deceased father Lambert and mother Adelaide and documents Paray-le-Monial foundation and donation",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/02162484"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_SAVIGNY527",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Savigny charter 527 (ca. 1000), deceased Joceran and wife Richoara, son Artaud and Joceran’s brother Abbot Hugues",
+        "1 WWW https://telma.irht.cnrs.fr/chartes/en/115251"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki household register 1736–41 MKO4–8 scan 76, p75 names Thomas Henriksson and Maria Ericsdotter, with children",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/76.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1742",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1742 p069 Alatalo household, p085 Kitinprami household: source-cited register transcription",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1742"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1756",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p075: source-cited register transcription establishes distinct wives Maria and Carin and marriages of Thomas’s sons",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1756"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1727",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1727 p015B: source-cited register transcription identifies Maria Eriksdotter Koskela born June 1698; original marriage scan unavailable",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1727"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI_DEATH1752",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths 1734–62 MKO2–3 scan17 p291: Thomas Henriksson Kitinprami’s wife Maria Ericsdotter died 27 March 1752 aged 53 years 9 months; birthplace appears Lochteå (Lohtaja).",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/17.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1763",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki household register 1763–68 MKO20–25 scan91 p89: Thomas Henriksson’s wife Carin Isaksdotter 25 Jan1708–17 Apr1767 and son Thomas with wife Beata Henricsdotter 24 Jul1730",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1763-1768_mko20-25/91.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1769",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1769 p092: source-cited register transcription identifies Anna Jöransdotter Vuoti as Thomas’s later wife and Lisa Alatalo as Erik’s wife",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1769"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI1788",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1788 p125: source-cited register transcription names Beata Alatalo as Thomas’s wife, later records and death",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B181_PYHAJOKI_MARR1751",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriages 1734–62 MKO2 scan9 p398: Thomas Thomasson Kitinprami and Beata Henriksdotter Alatalo married 17 November 1751",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1734-1762_mko2/9.htm"
       ]
     },
     {

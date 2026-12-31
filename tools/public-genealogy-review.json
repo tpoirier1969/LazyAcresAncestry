@@ -1375,7 +1375,8 @@
       "take": [
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_ROUCY_ALBRADA_EPITAPH@"
+        "SOUR @S_LAA_ROUCY_ALBRADA_EPITAPH@",
+        "SOUR @S_LAA_B203_GISELBERT@"
       ]
     },
     {
@@ -47084,7 +47085,11 @@
       "id": "I350147383555",
       "take": [
         "FAMC @F989@",
-        "SOUR @S_LAA_B165_HENRY@"
+        "SOUR @S_LAA_B165_HENRY@",
+        "FAMS @F_LAA_B203_LOUIS_GERBERGA@",
+        "DEAT",
+        "SOUR @S_LAA_B203_GERBERGA@",
+        "NOTE Abbess of Notre-Dame de Soissons by 25 Apr959; alive at son Lothaire’s charter 17 May968. Exact death year not asserted."
       ],
       "drop": [
         "FAMC @F2079@"
@@ -55677,9 +55682,13 @@
     {
       "id": "I_LAA_B197_BASIA_7770772",
       "take": [
-        "FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+        "FAMC @F_LAA_B197_MROZINSKI_ANTONINA@",
+        "BIRT",
+        "SOUR @S_LAA_B203_BASIA_5366841@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I352053173360",
@@ -56758,7 +56767,8 @@
       "id": "I350036578328",
       "take": [
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "BAPM"
+        "BAPM",
+        "SOUR @S_LAA_B203_OLKKOLA_RK1726@"
       ],
       "drop": []
     },
@@ -56766,7 +56776,161 @@
       "id": "I350036578515",
       "take": [
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "NAME Philip Jöransson /Olkkola/"
+        "NAME Philip Jöransson /Olkkola/",
+        "SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "FAMC @F_LAA_B203_OLKKOLA_FATHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350147383618",
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_B203_REGINAR_I@",
+        "NOTE 968 charter and Richer identify Reginar I, not imported II. Earlier name retained as inherited alternate, not separate identity.",
+        "FAMS @F_LAA_B203_REGINAR_I_II@"
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I350147383755",
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_B203_REGINAR_I@"
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I350147383535",
+      "take": [
+        "NAME",
+        "DEAT",
+        "SOUR @S_LAA_B203_REGINAR_I@",
+        "SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_REGINAR_II",
+      "take": [
+        "FAMC @F_LAA_B203_REGINAR_I_II@",
+        "NOTE Flodoard924 names brother of Giselbert. Mother Alberada probable but not independently named for Reginar II.",
+        "FAMS @F_LAA_B203_REGINAR_II_III@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_REGINAR_III",
+      "take": [
+        "FAMC @F_LAA_B203_REGINAR_II_III@",
+        "FAMS @F_LAA_B203_REGINAR_III_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_LAMBERT_LOUVAIN",
+      "take": [
+        "FAMC @F_LAA_B203_REGINAR_III_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350156943637",
+      "take": [
+        "FAMC @F_LAA_B203_REGINAR_III_SONS@",
+        "SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "DEAT"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350132696165",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "NOTE Gembloux charter no15 p32 attests alive1013; inherited exact death1013 unproved."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_HENRI_GISELBERT",
+      "take": [
+        "FAMC @F2023@",
+        "NOTE Widukind calls him deceased duke’s young son and royal nephew."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_HADUIDIS_GISELBERT",
+      "take": [
+        "FAMC @F2023@",
+        "NOTE Probable daughter from Remiremont Liber Memorialis grouping; identity and later marriage unproved."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_LOUIS_IV",
+      "take": [
+        "FAMS @F_LAA_B203_LOUIS_GERBERGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_MARGARETA_SIGFRIDSDOTTER",
+      "take": [
+        "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "FAMS @F1550@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036578533",
+      "take": [
+        "NOTE Previously imported as Valpuri, mother of Jonas; two original records prove Margareta as mother. Exact identity of Valpuri remains unverified, and legacy linked screenshots O1033/O1704 preserved without reassignment. No supported spouse or child link."
+      ],
+      "drop": [
+        "FAMS @F1550@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_JORAN_PHILIPSSON",
+      "take": [
+        "FAMS @F_LAA_B203_OLKKOLA_FATHER@",
+        "FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_JACOB_JORANSSON",
+      "take": [
+        "FAMC @F_LAA_B203_OLKKOLA_FATHER@",
+        "FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_MARIA_OLKKOLA",
+      "take": [
+        "FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B203_WALBORG_JACOB",
+      "take": [
+        "FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@",
+        "NOTE Wife of Jacob in household; surname and 1722 proposed marriage not verified. Not conflated with the inherited Valpuri or 1739 witness."
       ],
       "drop": []
     }
@@ -76246,8 +76410,78 @@
       "id": "F1550",
       "take": [
         "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "NOTE 1739 baptism explicitly names father Philip Jöransson. Mother/witness handwriting requires independent household or marriage corroboration; inherited Valpuri maternity not confirmed from this scan."
+        "NOTE 1739 baptism explicitly names father Philip Jöransson. Mother/witness handwriting requires independent household or marriage corroboration; inherited Valpuri maternity not confirmed from this scan.",
+        "WIFE @I_LAA_B203_MARGARETA_SIGFRIDSDOTTER@",
+        "SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "NOTE Original RK1726 scan179 corroborates Margareta as wife of Philip and entry26 1739 baptism names Margareta Sigfridsdotter as mother. Inherited Valpuri maternity superseded; witness Walborg distinct, unresolved identity."
       ],
+      "drop": [
+        "WIFE @I350036578533@",
+        "NOTE 1739 baptism explicitly names father Philip Jöransson. Mother/witness handwriting requires independent household or marriage corroboration; inherited Valpuri maternity not confirmed from this scan."
+      ]
+    },
+    {
+      "id": "F2058",
+      "take": [
+        "SOUR @S_LAA_B203_REGINAR_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2023",
+      "take": [
+        "SOUR @S_LAA_B203_REGINAR_I@",
+        "MARR",
+        "SOUR @S_LAA_B203_GISELBERT@",
+        "CHIL @I_LAA_B203_HENRI_GISELBERT@",
+        "CHIL @I_LAA_B203_HADUIDIS_GISELBERT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_I_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_II_III",
+      "take": [
+        "NOTE Reginar II to III traditionally accepted but explicit parentage rests on late Annales Hanoniae VIII12, not contemporary evidence."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_III_SONS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1717",
+      "take": [
+        "SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_LOUIS_GERBERGA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_FATHER",
+      "take": [
+        "NOTE Original household explicitly lists Jacob and Philip as sons of Jöran. Maria is wife, maternity unproved; kept separate."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_JORAN_MARIA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_JACOB_WALBORG",
+      "take": [],
       "drop": []
     }
   ],

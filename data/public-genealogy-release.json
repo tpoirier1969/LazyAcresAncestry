@@ -2185,7 +2185,8 @@
       "add": [
         "1 DEAT\n2 DATE BEF 1100",
         "1 BURI\n2 PLAC Saint-Remi de Reims, France",
-        "1 SOUR @S_LAA_ROUCY_ALBRADA_EPITAPH@"
+        "1 SOUR @S_LAA_ROUCY_ALBRADA_EPITAPH@",
+        "1 SOUR @S_LAA_B203_GISELBERT@"
       ]
     },
     {
@@ -118916,7 +118917,10 @@
       ],
       "add": [
         "1 FAMC @F989@",
-        "1 SOUR @S_LAA_B165_HENRY@"
+        "1 SOUR @S_LAA_B165_HENRY@",
+        "1 FAMS @F_LAA_B203_LOUIS_GERBERGA@",
+        "1 DEAT\n2 DATE AFT 17 MAY 968",
+        "1 SOUR @S_LAA_B203_GERBERGA@"
       ]
     },
     {
@@ -133488,10 +133492,11 @@
       "add": [
         "1 NAME Wiktor /Mroziński/",
         "1 SEX M",
-        "1 BIRT\n2 DATE ABT 1912",
         "1 DEAT\n2 DATE 1934",
         "1 SOUR @S_LAA_B197_BASIA_7770772@",
-        "1 FAMC @F_LAA_B197_MROZINSKI_ANTONINA@"
+        "1 FAMC @F_LAA_B197_MROZINSKI_ANTONINA@",
+        "1 BIRT\n2 DATE 1912\n2 PLAC Cerekwica, Poland",
+        "1 SOUR @S_LAA_B203_BASIA_5366841@"
       ]
     },
     {
@@ -135316,7 +135321,8 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "1 BAPM\n2 DATE 6 APR 1739\n2 PLAC Olkkola, Jämsä, Finland"
+        "1 BAPM\n2 DATE 6 APR 1739\n2 PLAC Olkkola, Jämsä, Finland",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
       ]
     },
     {
@@ -135326,7 +135332,234 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
-        "1 NAME Philip Jöransson /Olkkola/"
+        "1 NAME Philip Jöransson /Olkkola/",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 FAMC @F_LAA_B203_OLKKOLA_FATHER@"
+      ]
+    },
+    {
+      "id": "I350147383618",
+      "kind": "INDI",
+      "before": "a975f7c8d4b0e2b379790434630f0d55d5b9b26570c37fa042aa65e77b1911ad",
+      "drop": [
+        "1 NAME Raynier /de Haynaux/ II"
+      ],
+      "add": [
+        "1 NAME Reginar I (Longneck) /of Hainaut/",
+        "1 NAME Raynier /de Haynaux/ II\n2 GIVN Raynier\n2 SURN de Haynaux",
+        "1 DEAT\n2 DATE BET 25 AUG 915 AND 19 JAN 916\n2 PLAC Meersen, Netherlands",
+        "1 SOUR @S_LAA_B203_REGINAR_I@",
+        "1 FAMS @F_LAA_B203_REGINAR_I_II@"
+      ]
+    },
+    {
+      "id": "I350147383755",
+      "kind": "INDI",
+      "before": "49ac7e1af8d5f27d479bb0718ebd880855ead275de85328d24d069f58522ebc9",
+      "drop": [
+        "1 NAME Albrade /Unk./"
+      ],
+      "add": [
+        "1 NAME Alberada (Albrada) //",
+        "1 NAME Albrade /Unk./\n2 GIVN Albrade\n2 SURN Unk.",
+        "1 SOUR @S_LAA_B203_REGINAR_I@"
+      ]
+    },
+    {
+      "id": "I350147383535",
+      "kind": "INDI",
+      "before": "a60655a8d164ee799fba476013f8e30595373d6244de860a6a2193f0e8570763",
+      "drop": [
+        "1 NAME Gilbert /de Saxe/"
+      ],
+      "add": [
+        "1 NAME Giselbert /of Lorraine/ Duke",
+        "1 NAME Gilbert /de Saxe/\n2 GIVN Gilbert\n2 SURN de Saxe",
+        "1 DEAT\n2 DATE 2 OCT 939\n2 PLAC Rhine near Andernach, Germany",
+        "1 SOUR @S_LAA_B203_REGINAR_I@",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_REGINAR_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reginar II /of Hainaut/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 924",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "1 FAMC @F_LAA_B203_REGINAR_I_II@",
+        "1 FAMS @F_LAA_B203_REGINAR_II_III@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_REGINAR_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reginar III /of Hainaut/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 973",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "1 FAMC @F_LAA_B203_REGINAR_II_III@",
+        "1 FAMS @F_LAA_B203_REGINAR_III_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_LAMBERT_LOUVAIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lambert I /of Louvain/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 12 SEP 1015\n2 PLAC Florennes, Belgium",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "1 FAMC @F_LAA_B203_REGINAR_III_SONS@"
+      ]
+    },
+    {
+      "id": "I350156943637",
+      "kind": "INDI",
+      "before": "931cf803d6f11f5406a444445932ae8eee2fda4b784ff4abf0f3ffa09424c46f",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMC @F_LAA_B203_REGINAR_III_SONS@",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@",
+        "1 DEAT\n2 DATE 1013"
+      ]
+    },
+    {
+      "id": "I350132696165",
+      "kind": "INDI",
+      "before": "c74360bb53826cd63df6b8342d50c1e2b76c6c26aa1039c3304770fe69da51dd",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE AFT 1013",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_HENRI_GISELBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henri (Heinrich) /of Lorraine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 939",
+        "1 DEAT\n2 DATE ABT 944",
+        "1 SOUR @S_LAA_B203_GISELBERT@",
+        "1 FAMC @F2023@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_HADUIDIS_GISELBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Haduidis //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B203_GISELBERT@",
+        "1 FAMC @F2023@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_LOUIS_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis IV /of France/ King of France",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 10 SEP 954",
+        "1 SOUR @S_LAA_B203_HEINRICH@",
+        "1 FAMS @F_LAA_B203_LOUIS_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_MARGARETA_SIGFRIDSDOTTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Sigfridsdotter /Olkkola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1739",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "1 FAMS @F1550@"
+      ]
+    },
+    {
+      "id": "I350036578533",
+      "kind": "INDI",
+      "before": "06f3aca3fc5469ac5e1756247b11752eb404f7b514a57520e476a4c1e0068555",
+      "drop": [
+        "1 FAMS @F1550@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I_LAA_B203_JORAN_PHILIPSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jöran Philipsson /Olkkola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1726",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 FAMS @F_LAA_B203_OLKKOLA_FATHER@",
+        "1 FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_JACOB_JORANSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacob Jöransson /Olkkola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1746",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 FAMC @F_LAA_B203_OLKKOLA_FATHER@",
+        "1 FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_MARIA_OLKKOLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1746",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 FAMS @F_LAA_B203_OLKKOLA_JORAN_MARIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B203_WALBORG_JACOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Walborg //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1746",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@",
+        "1 FAMS @F_LAA_B203_OLKKOLA_JACOB_WALBORG@"
       ]
     },
     {
@@ -185133,9 +185366,124 @@
       "id": "F1550",
       "kind": "FAM",
       "before": "1519b4b490e9fbed2467b539e176a1be642c144cd88a51f123dad77bef1b2438",
+      "drop": [
+        "1 WIFE @I350036578533@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "1 WIFE @I_LAA_B203_MARGARETA_SIGFRIDSDOTTER@",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+      ]
+    },
+    {
+      "id": "F2058",
+      "kind": "FAM",
+      "before": "6b8e441b92fb7e506106a85f2d0efce04bf76b73bd7be5d740c823cdd55d9736",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@"
+        "1 SOUR @S_LAA_B203_REGINAR_I@"
+      ]
+    },
+    {
+      "id": "F2023",
+      "kind": "FAM",
+      "before": "debfeb92da3b79df15885cc32aeca8bdabc297c40ec9c7407988a91728efdde5",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B203_REGINAR_I@",
+        "1 MARR\n2 DATE 929",
+        "1 SOUR @S_LAA_B203_GISELBERT@",
+        "1 CHIL @I_LAA_B203_HENRI_GISELBERT@",
+        "1 CHIL @I_LAA_B203_HADUIDIS_GISELBERT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_I_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350147383618@",
+        "1 CHIL @I_LAA_B203_REGINAR_II@",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_II_III",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_REGINAR_II@",
+        "1 CHIL @I_LAA_B203_REGINAR_III@",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_REGINAR_III_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_REGINAR_III@",
+        "1 CHIL @I350156943637@",
+        "1 CHIL @I_LAA_B203_LAMBERT_LOUVAIN@",
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "F1717",
+      "kind": "FAM",
+      "before": "f49a86db56c294ae9303578df6f1971b8b480340b7b53c89399de872c5c4d1a9",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B203_REGINAR_HAINAUT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_LOUIS_GERBERGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_LOUIS_IV@",
+        "1 WIFE @I350147383555@",
+        "1 MARR\n2 DATE 939",
+        "1 SOUR @S_LAA_B203_GERBERGA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_JORAN_PHILIPSSON@",
+        "1 CHIL @I350036578515@",
+        "1 CHIL @I_LAA_B203_JACOB_JORANSSON@",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_JORAN_MARIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_JORAN_PHILIPSSON@",
+        "1 WIFE @I_LAA_B203_MARIA_OLKKOLA@",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
+      ]
+    },
+    {
+      "id": "F_LAA_B203_OLKKOLA_JACOB_WALBORG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B203_JACOB_JORANSSON@",
+        "1 WIFE @I_LAA_B203_WALBORG_JACOB@",
+        "1 SOUR @S_LAA_B203_OLKKOLA_RK1726@"
       ]
     },
     {
@@ -186787,6 +187135,16 @@
       "add": [
         "1 TITL Saint-Remi epitaph and the 1043 Siegfried letter, with source references",
         "1 WWW https://fasg.org/projects/henryproject/data/alber000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B203_GISELBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Continuatio Reginonis929 p158 marriage; Widukind II5 MGH SS3 p445 names son Heinricum in care of Otto son Ricuin; Remiremont Liber Memorialis I p9 fol6r family group Haduidis probable; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/gisel101.htm"
       ]
     },
     {
@@ -234452,6 +234810,16 @@
       ]
     },
     {
+      "id": "S_LAA_B203_GERBERGA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Flodoard Annales939 p74 marriage of king Louis IV and Gerberga widow of Giselbert; RHF9 p665 abbess959 and p622 no22 alive17May968; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/gerbe000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B165_KRAPU_RK1801",
       "kind": "SOUR",
       "before": null,
@@ -239052,6 +239420,16 @@
       ]
     },
     {
+      "id": "S_LAA_B203_BASIA_5366841",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 5366841, 1912 Cerekwica birth AP Poznan1836/1/158 scan49 exact parents Wladislaus Mroziński and Antonina Krawczyk; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTgzNl8xXzE1OF80OV8xX19fMTkxMl82ODEyNWMyYjhkYzkyNDhlMmI1ZWQ5MWY1ZmY2MWMzYl91c2NfYQ"
+      ]
+    },
+    {
       "id": "S_LAA_B197_PIETILA_MARR",
       "kind": "SOUR",
       "before": null,
@@ -239999,6 +240377,46 @@
       "add": [
         "1 TITL Original Jämsä birth register 1732–1754 TK452 scan85 manuscript p75 entry26: Jonas born4 Apr, baptized6 Apr1739 Olkola; father Philip Jöransson; handwriting ambiguous on mother/witness",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1732-1754_tk452/85.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B203_OLKKOLA_RK1726",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä RK1726–1746 TK445 scan179 p2 Olkola: Jöran Philipsson, Maria wife, Jacob son, Walborg wife, Philip son, Margareta wife; corroborates 1739 original baptism entry26",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/rippikirja_1726-1746_tk445/179.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B203_REGINAR_I",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gerberga charter10Feb968 RHF9 p666 explicitly names Giselbert’s parents Ragenerus and Albrada; Richer I34 MGH SS3 p579; charters 25Aug915/19Jan916 RHF9 p523 Wampach I no146 establish death bound; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/regin001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B203_REGINAR_HAINAUT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG MedLands Hainaut refs31–61, Flodoard924 MGH SS3 p373 names Reginar II brother of Giselbert; Gesta Episcoporum Cameracensium I95 MGH SS7 p439, Sigebert973 MGH SS6 p351 and Thietmar VII32 MGH SS3 p851 name Reginar III’s sons Reginar/Lambert; II–III link from late Annales Hanoniae VIII12 SS30.1 p114",
+        "1 WWW https://fmg.ac/Projects/MedLands/HAINAUT.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B203_HEINRICH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Heinrich I, cited Flodoard and Continuatio Reginonis on Gerberga’s two marriages and Louis IV death10Sep954",
+        "1 WWW https://fasg.org/projects/henryproject/data/heinr001.htm"
       ]
     },
     {

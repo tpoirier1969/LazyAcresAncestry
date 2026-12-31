@@ -4185,7 +4185,9 @@
       "take": [
         "SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
         "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
-        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@",
+        "DEAT",
+        "SOUR @S_LAA_B210_BASIA_3375301@"
       ]
     },
     {
@@ -4194,7 +4196,9 @@
       "take": [
         "SOUR @S_LAA_NIETRZANOWO_ANTONINA_OLEJNICZAK_1832_21@",
         "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_BOGDANSKA_1821_2@",
-        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@",
+        "DEAT",
+        "SOUR @S_LAA_B210_BASIA_3375301@"
       ]
     },
     {
@@ -57799,6 +57803,140 @@
         "FAMC @F_LAA_B209_OWCZ_SZWED@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B210_VLADIMIR",
+      "take": [
+        "OCCU Grand Prince of Kyiv",
+        "FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_ROGNEDA",
+      "take": [
+        "FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@",
+        "FAMC @F_LAA_B210_ROGVOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_ROGVOLD",
+      "take": [
+        "OCCU Prince of Polotsk",
+        "FAMS @F_LAA_B210_ROGVOLD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_IZIASLAV",
+      "take": [
+        "FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_MSTISLAV",
+      "take": [
+        "FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_VSEVOLOD",
+      "take": [
+        "FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_OLOF",
+      "take": [
+        "OCCU King of Sweden",
+        "FAMS @F_LAA_B210_OLOF_ESTRID@",
+        "FAMC @F_LAA_B210_ERIK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_ESTRID",
+      "take": [
+        "FAMS @F_LAA_B210_OLOF_ESTRID@",
+        "NOTE Adam names Estrid; proposed Obotrite ancestry not established here."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_ERIK",
+      "take": [
+        "OCCU King of Sweden",
+        "FAMS @F_LAA_B210_ERIK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_JACOB",
+      "take": [
+        "OCCU King of Sweden",
+        "FAMC @F_LAA_B210_OLOF_ESTRID@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350058608053",
+      "take": [
+        "FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@",
+        "DEAT",
+        "SOUR @S_LAA_B210_PRIMARY_CHRONICLE@",
+        "NOTE Hypatian text gives 20 February 1054, Cross edition gives 19 February. Inherited October date is incorrect. Buried at St Sophia, Kyiv."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I352477595800",
+      "take": [
+        "FAMC @F_LAA_B210_OLOF_ESTRID@",
+        "SOUR @S_LAA_B210_INGEGERD@",
+        "NOTE Daughter of Swedish King Olof and Estrid; wife of Yaroslav of Kyiv (not Queen of Sweden). Imported Ingrid variant I350058608175 appears to be the same historical person; retain IDs pending media and dependency audit.",
+        "NAME Ingegerd /Olofsdotter/ of Sweden, Princess of Kyiv"
+      ],
+      "drop": [
+        "NAME Ingegerd /Olofsdotter/ Queen of Sweden"
+      ]
+    },
+    {
+      "id": "I350058608175",
+      "take": [
+        "SOUR @S_LAA_B210_INGEGERD@",
+        "NOTE Duplicate candidate for documented Ingegerd Olofsdotter I352477595800, same historical wife of Yaroslav. Existing spouse pointers retained pending dependency-safe consolidation."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_MARGARETA_NISKA",
+      "take": [
+        "FAMC @F_LAA_B208_JOHAN_ANNA@",
+        "FAMS @F_LAA_B210_NYLANDER_NISKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_ANDERS_NYLANDER",
+      "take": [
+        "OCCU Merchant",
+        "FAMS @F_LAA_B210_NYLANDER_NISKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B210_MAGDALENA_NISKA",
+      "take": [
+        "CHR",
+        "FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -59260,7 +59398,8 @@
         "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_XAVERIUS_1839@",
         "CHIL @I_LAA_SIMON_OLEJNICZAK_1842@",
         "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_SIMON_1842@",
-        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@"
+        "SOUR @S_LAA_NIETRZANOWO_SIMON_OLEJNICZAK_1857_71@",
+        "SOUR @S_LAA_B210_BASIA_3375301@"
       ]
     },
     {
@@ -77605,7 +77744,11 @@
     {
       "id": "F_LAA_B208_JOHAN_ANNA",
       "take": [
-        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@"
+        "SOUR @S_LAA_B208_OULU_TRANSCRIPT@",
+        "CHIL @I_LAA_B210_MARGARETA_NISKA@",
+        "SOUR @S_LAA_B210_NISKA_RK1723@",
+        "CHIL @I_LAA_B210_MAGDALENA_NISKA@",
+        "SOUR @S_LAA_B210_NISKA_MAGDALENA@"
       ],
       "drop": []
     },
@@ -77663,6 +77806,48 @@
       "take": [
         "SOUR @S_LAA_B209_BASIA_8501230@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B210_VLADIMIR_ROGNEDA",
+      "take": [
+        "NOTE Chronicle also mentions two unnamed daughters. Their identities not asserted."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B210_ROGVOLD",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B210_OLOF_ESTRID",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B210_ERIK",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1902",
+      "take": [
+        "SOUR @S_LAA_B210_INGEGERD@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1901",
+      "take": [
+        "SOUR @S_LAA_B210_INGEGERD@",
+        "NOTE Duplicate candidate for F1902; inherited husband/wife roles reversed. Do not interpret this as an additional historical marriage. Pending dependency audit."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B210_NYLANDER_NISKA",
+      "take": [],
       "drop": []
     }
   ],

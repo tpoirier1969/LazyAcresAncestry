@@ -7440,7 +7440,8 @@
         "BIRT",
         "SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
         "DEAT",
-        "SOUR @S_LAA_LAUKAA_KAUTTO_1726_1737_HOUSEHOLD@"
+        "SOUR @S_LAA_LAUKAA_KAUTTO_1726_1737_HOUSEHOLD@",
+        "SOUR @S_LAA_B243_JUHO@"
       ]
     },
     {
@@ -63770,7 +63771,9 @@
     {
       "id": "I_LAA_B242_FRAN_BEL",
       "take": [
-        "FAMS @F_LAA_B242_FRAN_BEL@"
+        "FAMS @F_LAA_B242_FRAN_BEL@",
+        "SOUR @S_LAA_B243_BEL_GOV@",
+        "DEAT"
       ],
       "drop": []
     },
@@ -63971,7 +63974,9 @@
         "BAPM",
         "BURI",
         "FAMS @F_LAA_B242_GUYON@",
-        "FAMC @F_LAA_B242_GUY_GP@"
+        "FAMC @F_LAA_B242_GUY_GP@",
+        "SOUR @S_LAA_B243_GUY_GOV@",
+        "SOUR @S_LAA_B243_GUY_DCB@"
       ],
       "drop": []
     },
@@ -64087,6 +64092,134 @@
       "id": "I_LAA_B242_AVRARD",
       "take": [
         "FAMS @F_LAA_B242_ROBIN_GP@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352459909352",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036586451",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036585757",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_ERKKI",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "SOUR @S_LAA_B243_ERIK1722@",
+        "FAMC @F1639@",
+        "FAMS @F_LAA_B243_ERKKI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_KERTTU",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "FAMC @F_LAA_B243_LIIM@",
+        "FAMS @F_LAA_B243_ERKKI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_PEKKA_LIIM",
+      "take": [
+        "FAMS @F_LAA_B243_LIIM@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_LAURI",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "FAMC @F_LAA_B243_ERKKI@",
+        "NAME Lars /Cauto/",
+        "FAMS @F_LAA_B243_LAURI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_ESTER",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "FAMS @F_LAA_B243_LAURI@",
+        "SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "BIRT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_CATH",
+      "take": [
+        "FAMC @F_LAA_B243_LAURI@",
+        "FAMS @F_LAA_B243_CATH@",
+        "SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "BIRT"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_ERIC",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "FAMC @F_LAA_B243_LAURI@",
+        "FAMS @F_LAA_B243_ERIC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_ELIAS",
+      "take": [
+        "FAMS @F_LAA_B243_CATH@",
+        "SOUR @S_LAA_B243_KAUTTO_CAULOLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_MARIA",
+      "take": [
+        "FAMC @F_LAA_B243_ADAM@",
+        "FAMS @F_LAA_B243_ERIC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_ADAM",
+      "take": [
+        "FAMS @F_LAA_B243_ADAM@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_INGEBORG",
+      "take": [
+        "FAMC @F_LAA_B243_LAURI@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B243_MARIA_LARS",
+      "take": [
+        "FAMC @F_LAA_B243_LAURI@"
       ],
       "drop": []
     }
@@ -85490,6 +85623,51 @@
     },
     {
       "id": "F_LAA_B242_ROBIN_GP",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1639",
+      "take": [
+        "CHIL @I_LAA_B243_ERKKI@",
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_LIIM",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_ERKKI",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_LAURI",
+      "take": [
+        "SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "CHIL @I_LAA_B243_INGEBORG@",
+        "SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "CHIL @I_LAA_B243_MARIA_LARS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_CATH",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_ADAM",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B243_ERIC",
       "take": [],
       "drop": []
     }

@@ -9631,7 +9631,8 @@
         "1 BIRT\n2 DATE BEF 1705\n2 PLAC Pyyrinlahti, Finland\n2 SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
         "1 SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
         "1 DEAT\n2 DATE 1731\n2 PLAC Laukaa, Finland\n2 SOUR @S_LAA_KAUTTO_HISTORICAL_ASSOCIATION_1998@",
-        "1 SOUR @S_LAA_LAUKAA_KAUTTO_1726_1737_HOUSEHOLD@"
+        "1 SOUR @S_LAA_LAUKAA_KAUTTO_1726_1737_HOUSEHOLD@",
+        "1 SOUR @S_LAA_B243_JUHO@"
       ]
     },
     {
@@ -146626,7 +146627,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1612\n2 PLAC Diocese of Lisieux, France",
         "1 SOUR @S_LAA_B242_BEL134@",
-        "1 FAMS @F_LAA_B242_FRAN_BEL@"
+        "1 FAMS @F_LAA_B242_FRAN_BEL@",
+        "1 SOUR @S_LAA_B243_BEL_GOV@",
+        "1 DEAT\n2 DATE ABT 1686\n2 PLAC L’Islet-de-Bonsecours, Québec, Nouvelle-France"
       ]
     },
     {
@@ -146980,7 +146983,9 @@
         "1 BAPM\n2 DATE 18 SEP 1592\n2 PLAC Tourouvre, France",
         "1 BURI\n2 DATE 31 MAY 1663\n2 PLAC Québec, Nouvelle-France",
         "1 FAMS @F_LAA_B242_GUYON@",
-        "1 FAMC @F_LAA_B242_GUY_GP@"
+        "1 FAMC @F_LAA_B242_GUY_GP@",
+        "1 SOUR @S_LAA_B243_GUY_GOV@",
+        "1 SOUR @S_LAA_B243_GUY_DCB@"
       ]
     },
     {
@@ -147178,6 +147183,206 @@
         "1 SEX F",
         "1 SOUR @S_LAA_B242_GUY65@",
         "1 FAMS @F_LAA_B242_ROBIN_GP@"
+      ]
+    },
+    {
+      "id": "I352459909352",
+      "kind": "INDI",
+      "before": "a09717dfdbfbb5539644eb1f6d926c16381a983a25135efd752ed54cf644a9e2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ]
+    },
+    {
+      "id": "I350036586451",
+      "kind": "INDI",
+      "before": "087f0cf575454ebfc19ee14bee897e122f6096af11d90cb9778a312173d07d88",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ]
+    },
+    {
+      "id": "I350036585757",
+      "kind": "INDI",
+      "before": "50e7ad745ba82f0022a178c409edcbd40fcafd8d7c0ef4cc7c2f428a579ee8db",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_ERKKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erkki Matinpoika /Kautto/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1670\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE BET 1731 AND 1735\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 SOUR @S_LAA_B243_ERIK1722@",
+        "1 FAMC @F1639@",
+        "1 FAMS @F_LAA_B243_ERKKI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_KERTTU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kerttu (Gertrud) Pekantytär /Liimatainen/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1671",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 FAMC @F_LAA_B243_LIIM@",
+        "1 FAMS @F_LAA_B243_ERKKI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_PEKKA_LIIM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pekka Markunpoika /Liimatainen/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 FAMS @F_LAA_B243_LIIM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_LAURI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lauri Erkinpoika /Kautto/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1701\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 FAMC @F_LAA_B243_ERKKI@",
+        "1 NAME Lars /Cauto/",
+        "1 FAMS @F_LAA_B243_LAURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_ESTER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ester Christofersdotter /Palkén/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 FAMS @F_LAA_B243_LAURI@",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "1 BIRT\n2 DATE 1710\n2 PLAC Saarijärvi, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_CATH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina /Cauton/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 FAMC @F_LAA_B243_LAURI@",
+        "1 FAMS @F_LAA_B243_CATH@",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "1 BIRT\n2 DATE 1733\n2 PLAC Saarijärvi, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_ERIC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eric /Cauton/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 FAMC @F_LAA_B243_LAURI@",
+        "1 FAMS @F_LAA_B243_ERIC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_ELIAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elias /Woivalenius/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 FAMS @F_LAA_B243_CATH@",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Kijhl/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 FAMC @F_LAA_B243_ADAM@",
+        "1 FAMS @F_LAA_B243_ERIC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_ADAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam /Kijhl/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 FAMS @F_LAA_B243_ADAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_INGEBORG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ingeborg Larsdotter /Cauton/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 FEB 1737\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "1 FAMC @F_LAA_B243_LAURI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B243_MARIA_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Larsdotter /Cauton/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1742\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "1 FAMC @F_LAA_B243_LAURI@"
       ]
     },
     {
@@ -200632,6 +200837,90 @@
       ]
     },
     {
+      "id": "F1639",
+      "kind": "FAM",
+      "before": "52cbd6119beb3f24adae2927806fdd51d6c188b09755fe2110d47defb0cc92ef",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B243_ERKKI@",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_LIIM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_PEKKA_LIIM@",
+        "1 CHIL @I_LAA_B243_KERTTU@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_ERKKI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_ERKKI@",
+        "1 WIFE @I_LAA_B243_KERTTU@",
+        "1 CHIL @I_LAA_B243_LAURI@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 SOUR @S_LAA_B243_KAUTTO_WALTA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_LAURI",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_LAURI@",
+        "1 WIFE @I_LAA_B243_ESTER@",
+        "1 CHIL @I_LAA_B243_CATH@",
+        "1 CHIL @I_LAA_B243_ERIC@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
+        "1 CHIL @I_LAA_B243_INGEBORG@",
+        "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
+        "1 CHIL @I_LAA_B243_MARIA_LARS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_CATH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_ELIAS@",
+        "1 WIFE @I_LAA_B243_CATH@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_ADAM",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_ADAM@",
+        "1 CHIL @I_LAA_B243_MARIA@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+      ]
+    },
+    {
+      "id": "F_LAA_B243_ERIC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B243_ERIC@",
+        "1 WIFE @I_LAA_B243_MARIA@",
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -207324,6 +207613,16 @@
       "add": [
         "1 TITL Laukaa communion book 1726–1737 UK400 p21 scan26",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/laukaa/rippikirja_1726-1737_uk400/26.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_JUHO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kautot ja Topia local history citing church registers and 1707 tax roll: Juho Matinpoika, son of Matti and Liisa, Pyyrinlahti to Laukaa Mämmenniemi, farmholder1705–1727, died1731; wife Anna Marketta Moras.",
+        "1 WWW https://vaksy.com/pukkimaki/kautto/"
       ]
     },
     {
@@ -259045,6 +259344,16 @@
       ]
     },
     {
+      "id": "S_LAA_B243_BEL_GOV",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec cultural heritage register: François Bélanger mason, immigrant1634, syndic1653, militia captain1669, seigneur of L’Islet-de-Bonsecours1677, died c1686; proposed French parentage in this source conflicts with GFAN uncertainty, not asserted.",
+        "1 WWW https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=25587&methode=consulter&type=pge"
+      ]
+    },
+    {
       "id": "S_LAA_B242_MART89",
       "kind": "SOUR",
       "before": null,
@@ -259072,6 +259381,76 @@
       "add": [
         "1 TITL GFAN 65: Jean Guyon master mason and Mathurine Robin, marriage2Jun1615, parents and ten children.",
         "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=65"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_GUY_GOV",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Québec cultural heritage register: master mason Jean Guyon, staircase Saint-Aubin Tourouvre1615, emigrated1634, du Buisson sub-fief1637; parents and spouse corroborated.",
+        "1 WWW https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=24741&methode=consulter&type=pge"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_GUY_DCB",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dictionary of Canadian Biography, Guyon du Buisson Jean senior, contract14Mar1634, master mason, Beauport pioneer, archival references.",
+        "1 WWW https://www.biographi.ca/en/bio.php?BioId=34393"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_KAUTTO_HIST",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Konginkangas local history, Pyyrinlahti hallinnollinen keskus pp3–4: court8–10Feb and19–22Sep1706 named sheriff/prosecutor Matti Matinpoika Kautto; sons Juho and successor Erkki; Kerttu daughter of parish sheriff and 1660 Parliament representative Pekka Markunpoika Liimatainen; son Lauri and his family.",
+        "1 WWW https://www.konginkangas.fi/uploads/muisteloita/Pyyrinlahti%2C%20hallinnollinen%20keskus.pdf#page=4"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_KAUTTO_WALTA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Finnish Genealogy Society forum source-citing transcription 7Jul2011, Matti Walta Lääninhallinnon virkamiehet 1721–1808: Erik Cauto b1670 Saarijärvi, father Matti Matinpoika, mother Lisa, wife Gertrud b1671, sheriff1706–1732; Lars born1701, both parents, sheriff1732–1758.",
+        "1 WWW https://suku.genealogia.fi/archive/index.php/t-14663.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_KAUTTO_ORIG",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1726–1739 UK622 scan31, Liimatala: länsman Erik Cautto, wife Gertrud, son Lars and wife Esther. Lower 1732–35 section records Erik deceased, Gertrud widow and son Lars plus grandson Erik.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1726-1739_uk622/31.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_ERIK1722",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyyrinlahden hohdokas aika p3 cites 1722 letter on Erik Kautto, successor sheriff.",
+        "1 WWW https://www.konginkangas.fi/uploads/muisteloita/Pyyrinlahden%20hohdokas%20aika.pdf#page=3"
+      ]
+    },
+    {
+      "id": "S_LAA_B243_KAUTTO_CAULOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Saarijärvi RK1767–1776 UK622 scan108 top Caulola: Elias Woivalenius and wife Catharina Cauton b1733, mother Ester Christoffersdotter b1710, Ingeborg Larsdr b24Feb1737 and Maria Larsdr b1742.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/saarijarvi/rippikirja_1767-1776_uk622/108.htm"
       ]
     },
     {

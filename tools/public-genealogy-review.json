@@ -30612,7 +30612,14 @@
       "id": "I_LAA_B96D_JOZEF"
     },
     {
-      "id": "I_LAA_B96D_MARIANNA_GOLINSKA"
+      "id": "I_LAA_B96D_MARIANNA_GOLINSKA",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B177_BASIA_7796525@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B96D_SEWERYNA_BLASZAK"
@@ -50332,9 +50339,13 @@
     {
       "id": "I_LAA_B175_JORAN_HANGA",
       "take": [
-        "FAMS @F_LAA_B175_HANGA_KILPUA@"
+        "FAMS @F_LAA_B175_HANGA_KILPUA@",
+        "DEAT",
+        "SOUR @S_LAA_B177_HANGA_1771@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B175_MARIA_KILPUA",
@@ -50846,7 +50857,8 @@
     {
       "id": "I_LAA_B176_AGNES_DONZY",
       "take": [
-        "FAMS @F_LAA_B176_SULPICE_II@"
+        "FAMS @F_LAA_B176_SULPICE_II@",
+        "FAMC @F_LAA_B177_HERVE_II@"
       ],
       "drop": []
     },
@@ -50861,7 +50873,8 @@
     {
       "id": "I_LAA_B176_ELISABETH_JALIGNY",
       "take": [
-        "FAMS @F_LAA_B176_HUGUES_I@"
+        "FAMS @F_LAA_B176_HUGUES_I@",
+        "FAMC @F_LAA_B177_GUILLAUME_ERMENGARDE@"
       ],
       "drop": []
     },
@@ -50892,6 +50905,183 @@
       "id": "I_LAA_B176_HERSENDE",
       "take": [
         "FAMS @F_LAA_B176_LISOIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_MARIAN_PANCZAK",
+      "take": [
+        "SOUR @S_LAA_B177_BASIA_7796687@",
+        "FAMC @F_LAA_B96D_JOZEF_GOLINSKA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_MARCYANNA_PILARCZYK",
+      "take": [
+        "FAMS @F_LAA_B177_STANISLAUS_MARCYANNA@",
+        "BIRT",
+        "SOUR @S_LAA_B177_BASIA_1230388@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
+    },
+    {
+      "id": "I352464381734",
+      "take": [
+        "FAMS @F_LAA_B177_STANISLAUS_MARCYANNA@",
+        "SOUR @S_LAA_B177_BASIA_1507623@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GUILLAUME_JALIGNY",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
+        "FAMC @F_LAA_B177_ELDIN_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_ERMENGARDE_BOURBON",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
+        "FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_ELDIN_JALIGNY",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "FAMC @F_LAA_B177_GUILLAUME_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_ELDIN_BARBAE",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "FAMS @F_LAA_B177_ELDIN_GUILLAUME@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_ARCHAMBAUD_IV",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "FAMS @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_HERVE_II",
+      "take": [
+        "FAMS @F_LAA_B177_HERVE_II@",
+        "FAMC @F_LAA_B177_GEOFFROY_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_III",
+      "take": [
+        "FAMC @F_LAA_B177_HERVE_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_II",
+      "take": [
+        "FAMS @F_LAA_B177_GEOFFROY_II@",
+        "FAMC @F_LAA_B177_HERVE_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_RENAUD_DONZY",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GUILLAUME_DONZY",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_II@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_HERVE_I",
+      "take": [
+        "FAMS @F_LAA_B177_HERVE_I@",
+        "FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_RENAUD_SON_HERVE",
+      "take": [
+        "FAMC @F_LAA_B177_HERVE_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_HERVE_SON_HERVE",
+      "take": [
+        "FAMC @F_LAA_B177_HERVE_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_HUGUES_SON_HERVE",
+      "take": [
+        "FAMC @F_LAA_B177_HERVE_I@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_SEMUR",
+      "take": [
+        "FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_MATHILDE_CHALON",
+      "take": [
+        "FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_SEMUR_JR",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_ODO_SEMUR",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_THIBAUT_SEMUR",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B177_LAMBERT_SEMUR",
+      "take": [
+        "FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
       ],
       "drop": []
     }
@@ -61660,7 +61850,12 @@
       "id": "F_LAA_B96D_FRANZ_GRZELAK"
     },
     {
-      "id": "F_LAA_B96D_JOZEF_GOLINSKA"
+      "id": "F_LAA_B96D_JOZEF_GOLINSKA",
+      "take": [
+        "CHIL @I_LAA_B177_MARIAN_PANCZAK@",
+        "SOUR @S_LAA_B177_BASIA_8400221@"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_B96D_JOZEF_BLASZAK"
@@ -68572,6 +68767,48 @@
     },
     {
       "id": "F_LAA_B176_LISOIS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_STANISLAUS_MARCYANNA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_GUILLAUME_ERMENGARDE",
+      "take": [
+        "SOUR @S_LAA_B177_JALIGNY_BOURBON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_ELDIN_GUILLAUME",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_ARCHAMBAUD_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_HERVE_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_GEOFFROY_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_HERVE_I",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B177_GEOFFROY_MATHILDE",
       "take": [],
       "drop": []
     }

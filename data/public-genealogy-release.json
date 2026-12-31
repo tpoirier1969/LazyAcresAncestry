@@ -87013,7 +87013,9 @@
         "1 SEX F",
         "1 BIRT\n2 DATE ABT 1896\n2 SOUR @S_LAA_B96D_7795801@",
         "1 FAMS @F_LAA_B96D_JOZEF_GOLINSKA@",
-        "1 SOUR @S_LAA_B96D_7795801@"
+        "1 SOUR @S_LAA_B96D_7795801@",
+        "1 DEAT\n2 DATE 1924\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B177_BASIA_7796525@"
       ]
     },
     {
@@ -124445,7 +124447,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 2 AUG 1721",
         "1 SOUR @S_LAA_B175_OULAINEN_1758@",
-        "1 FAMS @F_LAA_B175_HANGA_KILPUA@"
+        "1 FAMS @F_LAA_B175_HANGA_KILPUA@",
+        "1 DEAT\n2 DATE 4 JUL 1773\n2 PLAC Oulainen",
+        "1 SOUR @S_LAA_B177_HANGA_1771@"
       ]
     },
     {
@@ -125395,7 +125399,8 @@
         "1 BIRT\n2 DATE BEF 1153",
         "1 DEAT\n2 DATE AFT 1155",
         "1 SOUR @S_LAA_B176_SULPICE_II_CHARTER@",
-        "1 FAMS @F_LAA_B176_SULPICE_II@"
+        "1 FAMS @F_LAA_B176_SULPICE_II@",
+        "1 FAMC @F_LAA_B177_HERVE_II@"
       ]
     },
     {
@@ -125424,7 +125429,8 @@
         "1 BIRT\n2 DATE BEF 1108",
         "1 DEAT\n2 DATE 12 OCT 1154",
         "1 SOUR @S_LAA_B176_HUGUES_I_CHARTER@",
-        "1 FAMS @F_LAA_B176_HUGUES_I@"
+        "1 FAMS @F_LAA_B176_HUGUES_I@",
+        "1 FAMC @F_LAA_B177_GUILLAUME_ERMENGARDE@"
       ]
     },
     {
@@ -125481,6 +125487,318 @@
         "1 BIRT\n2 DATE BEF 1060",
         "1 SOUR @S_LAA_B176_LISOIS_CHARTER@",
         "1 FAMS @F_LAA_B176_LISOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_MARIAN_PANCZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marian /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1922\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1922\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B177_BASIA_8400221@",
+        "1 SOUR @S_LAA_B177_BASIA_7796687@",
+        "1 FAMC @F_LAA_B96D_JOZEF_GOLINSKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_MARCYANNA_PILARCZYK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marcyanna /Pilarczyk/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B177_BASIA_2898759@",
+        "1 FAMS @F_LAA_B177_STANISLAUS_MARCYANNA@",
+        "1 BIRT\n2 DATE 1879\n2 PLAC Pleszew, Poland",
+        "1 SOUR @S_LAA_B177_BASIA_1230388@"
+      ]
+    },
+    {
+      "id": "I352464381734",
+      "kind": "INDI",
+      "before": "f9991f0415e713f65c127743eff430ead662538c7403606a4fbab3f16b3f99e5",
+      "drop": [],
+      "add": [
+        "1 FAMS @F_LAA_B177_STANISLAUS_MARCYANNA@",
+        "1 SOUR @S_LAA_B177_BASIA_1507623@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GUILLAUME_JALIGNY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Jaligny/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "1 FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
+        "1 FAMC @F_LAA_B177_ELDIN_GUILLAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_ERMENGARDE_BOURBON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde /de Bourbon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "1 FAMS @F_LAA_B177_GUILLAUME_ERMENGARDE@",
+        "1 FAMC @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_ELDIN_JALIGNY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eldin /de Jaligny/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "1 FAMC @F_LAA_B177_GUILLAUME_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_ELDIN_BARBAE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eldin /Barbæ/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "1 FAMS @F_LAA_B177_ELDIN_GUILLAUME@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_ARCHAMBAUD_IV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Archambaud IV le Fort /de Bourbon/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@",
+        "1 FAMS @F_LAA_B177_ARCHAMBAUD_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_HERVE_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hervé II /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1120",
+        "1 DEAT\n2 DATE 1120",
+        "1 SOUR @S_LAA_B177_DONZY_AGNES@",
+        "1 FAMS @F_LAA_B177_HERVE_II@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy III /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1120",
+        "1 DEAT\n2 DATE 29 APR 1157",
+        "1 SOUR @S_LAA_B177_DONZY_AGNES@",
+        "1 FAMC @F_LAA_B177_HERVE_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy II /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1086",
+        "1 SOUR @S_LAA_B177_DONZY_1086@",
+        "1 FAMS @F_LAA_B177_GEOFFROY_II@",
+        "1 FAMC @F_LAA_B177_HERVE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_RENAUD_DONZY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renaud /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1086",
+        "1 SOUR @S_LAA_B177_DONZY_1086@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GUILLAUME_DONZY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1086",
+        "1 SOUR @S_LAA_B177_DONZY_1086@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_HERVE_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hervé I /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1055",
+        "1 DEAT\n2 DATE AFT 25 MAR 1055",
+        "1 SOUR @S_LAA_B177_CLUNY_3348@",
+        "1 FAMS @F_LAA_B177_HERVE_I@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_RENAUD_SON_HERVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renaud /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1055",
+        "1 SOUR @S_LAA_B177_CLUNY_3348@",
+        "1 FAMC @F_LAA_B177_HERVE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_HERVE_SON_HERVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hervé /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1055",
+        "1 SOUR @S_LAA_B177_CLUNY_3348@",
+        "1 FAMC @F_LAA_B177_HERVE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_HUGUES_SON_HERVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de Donzy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1055",
+        "1 SOUR @S_LAA_B177_CLUNY_3348@",
+        "1 FAMC @F_LAA_B177_HERVE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_MATHILDE_CHALON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /de Chalon/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMS @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_GEOFFROY_SEMUR_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_ODO_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Odo /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_THIBAUT_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thibaut /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B177_LAMBERT_SEMUR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lambert /de Semur/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1015",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@",
+        "1 FAMC @F_LAA_B177_GEOFFROY_MATHILDE@"
       ]
     },
     {
@@ -158066,7 +158384,9 @@
         "1 HUSB @I_LAA_B96D_JOZEF@",
         "1 WIFE @I_LAA_B96D_MARIANNA_GOLINSKA@",
         "1 MARR\n2 DATE 1921\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_7795801@",
-        "1 SOUR @S_LAA_B96D_7795801@"
+        "1 SOUR @S_LAA_B96D_7795801@",
+        "1 CHIL @I_LAA_B177_MARIAN_PANCZAK@",
+        "1 SOUR @S_LAA_B177_BASIA_8400221@"
       ]
     },
     {
@@ -172130,6 +172450,109 @@
         "1 WIFE @I_LAA_B176_HERSENDE@",
         "1 CHIL @I_LAA_B176_SULPICE_I@",
         "1 SOUR @S_LAA_B176_LISOIS_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_STANISLAUS_MARCYANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352464381734@",
+        "1 WIFE @I_LAA_B177_MARCYANNA_PILARCZYK@",
+        "1 MARR\n2 DATE 1904\n2 PLAC Pleszew, Poland",
+        "1 SOUR @S_LAA_B177_BASIA_2898759@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_GUILLAUME_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_GUILLAUME_JALIGNY@",
+        "1 WIFE @I_LAA_B177_ERMENGARDE_BOURBON@",
+        "1 CHIL @I_LAA_B176_ELISABETH_JALIGNY@",
+        "1 CHIL @I_LAA_B177_ELDIN_JALIGNY@",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@",
+        "1 SOUR @S_LAA_B177_JALIGNY_BOURBON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_ELDIN_GUILLAUME",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_ELDIN_BARBAE@",
+        "1 CHIL @I_LAA_B177_GUILLAUME_JALIGNY@",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_ARCHAMBAUD_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_ARCHAMBAUD_IV@",
+        "1 CHIL @I_LAA_B177_ERMENGARDE_BOURBON@",
+        "1 SOUR @S_LAA_B177_JALIGNY_GESTA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_HERVE_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_HERVE_II@",
+        "1 CHIL @I_LAA_B176_AGNES_DONZY@",
+        "1 CHIL @I_LAA_B177_GEOFFROY_III@",
+        "1 SOUR @S_LAA_B177_DONZY_AGNES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_GEOFFROY_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_GEOFFROY_II@",
+        "1 CHIL @I_LAA_B177_HERVE_II@",
+        "1 CHIL @I_LAA_B177_RENAUD_DONZY@",
+        "1 CHIL @I_LAA_B177_GUILLAUME_DONZY@",
+        "1 SOUR @S_LAA_B177_DONZY_1086@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_HERVE_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_HERVE_I@",
+        "1 CHIL @I_LAA_B177_GEOFFROY_II@",
+        "1 CHIL @I_LAA_B177_RENAUD_SON_HERVE@",
+        "1 CHIL @I_LAA_B177_HERVE_SON_HERVE@",
+        "1 CHIL @I_LAA_B177_HUGUES_SON_HERVE@",
+        "1 SOUR @S_LAA_B177_CLUNY_3348@"
+      ]
+    },
+    {
+      "id": "F_LAA_B177_GEOFFROY_MATHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B177_GEOFFROY_SEMUR@",
+        "1 WIFE @I_LAA_B177_MATHILDE_CHALON@",
+        "1 CHIL @I_LAA_B177_HERVE_I@",
+        "1 CHIL @I_LAA_B177_GEOFFROY_SEMUR_JR@",
+        "1 CHIL @I_LAA_B177_ODO_SEMUR@",
+        "1 CHIL @I_LAA_B177_THIBAUT_SEMUR@",
+        "1 CHIL @I_LAA_B177_LAMBERT_SEMUR@",
+        "1 SOUR @S_LAA_B177_CLUNY_2693@"
       ]
     },
     {
@@ -206737,6 +207160,16 @@
       ]
     },
     {
+      "id": "S_LAA_B177_BASIA_7796525",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7796525 Żerków civil death1924 age28 773/3/230 scan44, spouse Józef Pańczak, parents Szczepan Gogiński (index spelling) and Jadwiga Walczykowska. Original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594444#scan44"
+      ]
+    },
+    {
       "id": "S_LAA_B96H_1268359",
       "kind": "SOUR",
       "before": null,
@@ -223135,6 +223568,16 @@
       ]
     },
     {
+      "id": "S_LAA_B177_HANGA_1771",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulainen RK1771 p32, RK1777 p42, RK1783 p42 and RK1790 p51 cite Jöran Hånga died4 Jul1773; unsourced online trees give January; original death register not inspected.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulainen_rk1771"
+      ]
+    },
+    {
       "id": "S_LAA_B175_SAINTEMAURE_1270",
       "kind": "SOUR",
       "before": null,
@@ -223462,6 +223905,116 @@
       "add": [
         "1 TITL Gesta Ambaziensium and ca1060 charter FMG refs552–553 name Sulpice I parents Lisois de Bazoges and Hersende de Buzançais.",
         "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_BASIA_8400221",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 8400221 Żerków civil birth1922 773/1/305 scan22; Marian son of Józef Pańczak and Marianna Golińska; original image uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/40844696#scan22"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_BASIA_7796687",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 7796687 Żerków death1922 aged2 months 773/3/228 scan32; same parents.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/25594442#scan32"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_BASIA_2898759",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 2898759 Pleszew rural civil marriage1904 736/2/92 scan46: Stanislaus Izydorczyk age27, son Ignatz and Anna Namysłowska; Marcyanna Pilarczyk age25, daughter Anton and Teodora Wawrzyniak.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11957612#scan46"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_BASIA_1230388",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1230388 Pleszew civil birth1879 736/1/16 scan315, Marcyanna Pilarczyk parents Anton and Teodora Wawrzyniak; exact same parent pair as marriage1904.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11957542#scan315"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_BASIA_1507623",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 1507623 Kretków civil birth1877 708/1/10 scan12, Stanislaus Izydorczyk parents Ignatz and Anna Namysłowska; confirms groom identity, prior exact date retained.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11952319#scan12"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_JALIGNY_GESTA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chroniques d’Anjou p191 medieval Gesta names Guillaume son of Eldin Barbæ, Ermengarde daughter of Archambaud le Fort and children Eldin and Elisabeth.",
+        "1 WWW https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6873735_000/pages/ldpd_6873735_000_00000321.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_JALIGNY_BOURBON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Bourbon refs375–384, Gesta and Marmoutier Blésois I CXXVII p123 (1108 donation names Elisabeth spouse Hugues and son Sulpice).",
+        "1 WWW https://fmg.ac/Projects/MedLands/BOURBON.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_DONZY_AGNES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Nevers refs401–403: Gesta for Sulpice II/Agnès marriage and Marmoutier history in Duchesne Vergy (1625) Preuves p86 expressly identifies Agnès father Hervé II; sibling Geoffroy III died29Apr1157.",
+        "1 WWW https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_DONZY_1086",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1086 charter cited Bouchard 1987 p327 and Richard Annales de Bourgogne 18 (1946) p116, FMG refs376,379–381,385, names Geoffroy II and sons Renaud, Guillaume and Hervé.",
+        "1 WWW https://fmg.ac/Projects/MedLands/burgdnevers.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_CLUNY_3348",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cluny IV no3348 p444, 26 March1055: soldier Hervé and sons Renaud, Geoffroy, Hervé, Hugues. FMG refs373–374,382–383.",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/02173348"
+      ]
+    },
+    {
+      "id": "S_LAA_B177_CLUNY_2693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cluny III no2693 p721 approx1015: Geoffroy and spouse Maheldis expressly name sons Geoffroy, Hervé, Odo, Thibaut, Lambert; FMG ref371.",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/02162693"
       ]
     },
     {

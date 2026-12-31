@@ -86663,7 +86663,9 @@
         "1 NAME Franz Xaver /Chojecki/",
         "1 SEX M",
         "1 FAMS @F_LAA_B95D_ANNA_UNION@",
-        "1 SOUR @S_LAA_B95D_3906552@"
+        "1 SOUR @S_LAA_B95D_3906552@",
+        "1 BIRT\n2 DATE ABT 1869",
+        "1 SOUR @S_LAA_B179_BASIA_3906552@"
       ]
     },
     {
@@ -86718,7 +86720,9 @@
         "1 NAME Ignatz /Wielinski/",
         "1 SEX M",
         "1 FAMS @F_LAA_B95D_JOSEFA_UNION@",
-        "1 SOUR @S_LAA_B95D_4302309@"
+        "1 SOUR @S_LAA_B95D_4302309@",
+        "1 BIRT\n2 DATE ABT 1875",
+        "1 SOUR @S_LAA_B179_BASIA_4302309@"
       ]
     },
     {
@@ -86746,7 +86750,9 @@
         "1 NAME Stanislaus /Woś/",
         "1 SEX M",
         "1 FAMS @F_LAA_B95D_HEDWIG_UNION@",
-        "1 SOUR @S_LAA_B95D_4302224@"
+        "1 SOUR @S_LAA_B95D_4302224@",
+        "1 BIRT\n2 DATE ABT 1865",
+        "1 SOUR @S_LAA_B179_BASIA_4302224@"
       ]
     },
     {
@@ -123741,9 +123747,17 @@
       "id": "I40538616024",
       "kind": "INDI",
       "before": "e06de045d4215965a70b15f11cc0a79d528a9adda966d97266a97773d2c99761",
-      "drop": [],
+      "drop": [
+        "1 BIRT"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@"
+        "1 SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "1 BIRT\n2 DATE 28 AUG 1736\n2 PLAC Raahe, Finland",
+        "1 BAPM\n2 DATE 29 AUG 1736\n2 PLAC Raahe, Finland",
+        "1 NAME Elisabeth Hemmingsdotter /Langi/",
+        "1 SOUR @S_LAA_B179_RAAHE_LISA@",
+        "1 SOUR @S_LAA_B179_PYHAJOKI_LISA@",
+        "1 FAMC @F_LAA_B179_LANGI_CATHARINA@"
       ]
     },
     {
@@ -126173,7 +126187,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1111",
         "1 SOUR @S_LAA_B178_VENDOME_1102@",
-        "1 FAMS @F_LAA_B178_HUGUES_MATHILDE@"
+        "1 FAMS @F_LAA_B178_HUGUES_MATHILDE@",
+        "1 DEAT\n2 DATE 1110",
+        "1 SOUR @S_LAA_B179_CHATEAUDUN_1092@",
+        "1 FAMC @F_LAA_B179_ROTROU_ADELIZ@"
       ]
     },
     {
@@ -126240,6 +126257,315 @@
         "1 BIRT\n2 DATE BEF 1097",
         "1 SOUR @S_LAA_B178_PREUILLY_1097@",
         "1 FAMC @F_LAA_B178_GEOFFROY_ALMODIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_KATARZYNA_OLEJNICZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Katarzyna /Olejniczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1861",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_M@",
+        "1 FAMC @F_LAA_H1045D_OLEJNICZAK@",
+        "1 FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_ANTON_BLASZCZYK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anton /Błaszczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1857",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_M@",
+        "1 FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_PIOTR_OLEJNICZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Piotr /Olejniczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1875",
+        "1 DEAT\n2 DATE 1886\n2 PLAC Czermin, Poland",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_D@",
+        "1 FAMC @F_LAA_H1045D_OLEJNICZAK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_HEMMING_LANGI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hemming /Langi/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1736",
+        "1 SOUR @S_LAA_B179_RAAHE_LISA@",
+        "1 FAMS @F_LAA_B179_LANGI_CATHARINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_CATHARINA_LANGI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catharina //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1736",
+        "1 SOUR @S_LAA_B179_RAAHE_LISA@",
+        "1 FAMS @F_LAA_B179_LANGI_CATHARINA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_AGNES_FRETEVAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès Comtesse /de Fréteval/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B179_CHATEAUDUN_1092@",
+        "1 FAMS @F_LAA_B178_HUGUES_MATHILDE@",
+        "1 FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_CHATEAUDUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1100",
+        "1 SOUR @S_LAA_B179_CHATEAUDUN_1092@",
+        "1 FAMC @F_LAA_B178_HUGUES_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_ROTROU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rotrou /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1078",
+        "1 DEAT\n2 DATE ABT 1080",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMS @F_LAA_B179_ROTROU_ADELIZ@",
+        "1 FAMC @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_ADELIZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adeliz //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1065",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMS @F_LAA_B179_ROTROU_ADELIZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_ROTROU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1078",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_ROTROU_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rotrou /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1078",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_FULCOIS_ROTROU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fulcois /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1078",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_HELVISE_ROTROU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helvise /de Châteaudun/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1078",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_SENIOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1032",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@",
+        "1 FAMS @F_LAA_B179_GEOFFROY_ELEUSIA@",
+        "1 FAMC @F_LAA_B179_FULCOIS_GEOFFROY@",
+        "1 SOUR @S_LAA_B179_CLUNY_3517@",
+        "1 FAMC @F_LAA_B179_MELESINDE_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_ELEUSIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eleusia /Helvis/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1032",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@",
+        "1 FAMS @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_HUGUES_ROTROU_BROTHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de Châteaudun/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1032",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@",
+        "1 FAMC @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_FULCOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Fulcois /de Nogent/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1032",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@",
+        "1 FAMS @F_LAA_B179_FULCOIS_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_MELESINDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mélisende //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1032",
+        "1 SOUR @S_LAA_B179_CLUNY_3517@",
+        "1 FAMS @F_LAA_B179_MELESINDE_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_FOUCHER_FRETEVAL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Foucher /de Fréteval/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1084",
+        "1 SOUR @S_LAA_B179_FRETEVAL@",
+        "1 FAMS @F_LAA_B179_FOUCHER_CHILDREN@",
+        "1 FAMC @F_LAA_B179_NIVELON_FOUCHER@",
+        "1 FAMS @F_LAA_B179_FOUCHER_HILDEBURGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_PAGANE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pagane /de Fréteval/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1084",
+        "1 SOUR @S_LAA_B179_FRETEVAL@",
+        "1 FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_NIVELON_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nivelon /de Fréteval/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1101",
+        "1 SOUR @S_LAA_B179_FRETEVAL@",
+        "1 FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_NIVELON_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nivelon I /de Fréteval/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1048",
+        "1 SOUR @S_LAA_B179_FRETEVAL@",
+        "1 FAMS @F_LAA_B179_NIVELON_FOUCHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B179_HILDEBURGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hildeburge /Goët/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1084",
+        "1 SOUR @S_LAA_B179_FRETEVAL@",
+        "1 FAMS @F_LAA_B179_FOUCHER_HILDEBURGE@"
       ]
     },
     {
@@ -145683,7 +146009,11 @@
         "1 MARR\n2 DATE 1855\n2 PLAC Kretków, Wielkopolskie, Poland",
         "1 SOUR @S_LAA_H1045D_BASIA_412329@",
         "1 SOUR @S_LAA_H1045D_BASIA_410207@",
-        "1 SOUR @S_LAA_H1045D_BASIA_1075390@"
+        "1 SOUR @S_LAA_H1045D_BASIA_1075390@",
+        "1 CHIL @I_LAA_B179_KATARZYNA_OLEJNICZAK@",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_M@",
+        "1 CHIL @I_LAA_B179_PIOTR_OLEJNICZAK@",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_D@"
       ]
     },
     {
@@ -173115,7 +173445,10 @@
       "add": [
         "1 HUSB @I_LAA_B178_HUGUES_CHATEAUDUN@",
         "1 CHIL @I_LAA_B178_MATHILDE_CHATEAUDUN@",
-        "1 SOUR @S_LAA_B178_VENDOME_1102@"
+        "1 SOUR @S_LAA_B178_VENDOME_1102@",
+        "1 WIFE @I_LAA_B179_AGNES_FRETEVAL@",
+        "1 CHIL @I_LAA_B179_GEOFFROY_CHATEAUDUN@",
+        "1 SOUR @S_LAA_B179_CHATEAUDUN_1092@"
       ]
     },
     {
@@ -173141,6 +173474,117 @@
         "1 CHIL @I_LAA_B178_GEOFFROY_JOURDAIN@",
         "1 CHIL @I_LAA_B178_BEATRIX_PREUILLY@",
         "1 SOUR @S_LAA_B178_PREUILLY_1097@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_KATARZYNA_ANTON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_ANTON_BLASZCZYK@",
+        "1 WIFE @I_LAA_B179_KATARZYNA_OLEJNICZAK@",
+        "1 MARR\n2 DATE 1881\n2 PLAC Czermin, Poland",
+        "1 SOUR @S_LAA_B179_OLEJNICZAK_M@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_LANGI_CATHARINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_HEMMING_LANGI@",
+        "1 WIFE @I_LAA_B179_CATHARINA_LANGI@",
+        "1 CHIL @I40538616024@",
+        "1 SOUR @S_LAA_B179_RAAHE_LISA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_ROTROU_ADELIZ",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_ROTROU@",
+        "1 WIFE @I_LAA_B179_ADELIZ@",
+        "1 CHIL @I_LAA_B178_HUGUES_CHATEAUDUN@",
+        "1 CHIL @I_LAA_B179_GEOFFROY_ROTROU@",
+        "1 CHIL @I_LAA_B179_ROTROU_JR@",
+        "1 CHIL @I_LAA_B179_FULCOIS_ROTROU@",
+        "1 CHIL @I_LAA_B179_HELVISE_ROTROU@",
+        "1 SOUR @S_LAA_B179_ROTROU_1078@",
+        "1 SOUR @S_LAA_B179_CLUNY_3517@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_GEOFFROY_ELEUSIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_GEOFFROY_SENIOR@",
+        "1 WIFE @I_LAA_B179_ELEUSIA@",
+        "1 CHIL @I_LAA_B179_ROTROU@",
+        "1 CHIL @I_LAA_B179_HUGUES_ROTROU_BROTHER@",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_FULCOIS_GEOFFROY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_FULCOIS@",
+        "1 CHIL @I_LAA_B179_GEOFFROY_SENIOR@",
+        "1 SOUR @S_LAA_B179_GEOFFROY_1031@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_MELESINDE_GEOFFROY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B179_MELESINDE@",
+        "1 CHIL @I_LAA_B179_GEOFFROY_SENIOR@",
+        "1 SOUR @S_LAA_B179_CLUNY_3517@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_FOUCHER_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_FOUCHER_FRETEVAL@",
+        "1 CHIL @I_LAA_B179_AGNES_FRETEVAL@",
+        "1 CHIL @I_LAA_B179_PAGANE@",
+        "1 CHIL @I_LAA_B179_NIVELON_JR@",
+        "1 SOUR @S_LAA_B179_FRETEVAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_NIVELON_FOUCHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_NIVELON_I@",
+        "1 CHIL @I_LAA_B179_FOUCHER_FRETEVAL@",
+        "1 SOUR @S_LAA_B179_FRETEVAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B179_FOUCHER_HILDEBURGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B179_FOUCHER_FRETEVAL@",
+        "1 WIFE @I_LAA_B179_HILDEBURGE@",
+        "1 SOUR @S_LAA_B179_FRETEVAL@"
       ]
     },
     {
@@ -207538,6 +207982,16 @@
       ]
     },
     {
+      "id": "S_LAA_B179_BASIA_3906552",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 3906552 marriage index: Franz Xaver Chojecki age27 at1896 marriage, parents Ignatz and Agnes Wojciechowska; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962540#scan35"
+      ]
+    },
+    {
       "id": "S_LAA_B95D_4126113",
       "kind": "SOUR",
       "before": null,
@@ -207578,6 +208032,16 @@
       ]
     },
     {
+      "id": "S_LAA_B179_BASIA_4302309",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4302309 marriage index: Ignatz Wielinski age26 at1901 marriage, parents Adalbert and Franziska Sarbinowska; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962546#scan30"
+      ]
+    },
+    {
       "id": "S_LAA_B95D_4125792",
       "kind": "SOUR",
       "before": null,
@@ -207595,6 +208059,16 @@
       "add": [
         "1 TITL BaSIA 4302224, marriage register 1902: Jadwiga Pańczak, child of Franz Pańczak and Agnes Izydorczyk, spouse Stanislaus Woś; original uninspected.",
         "1 WWW https://www.basia.famula.pl/en/?q=Pa%C5%84czak+Izydorczyk"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_BASIA_4302224",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4302224 marriage index: Stanislaus Woś age37 at1902 marriage, parents Adalbert and Marianna Troinska; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962547#scan48"
       ]
     },
     {
@@ -223836,6 +224310,26 @@
       ]
     },
     {
+      "id": "S_LAA_B179_RAAHE_LISA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Raahe IC:2 IK56 scan12 top right: Hemming Langis and wife Catharina daughter Elisabetha born28 Aug1736, baptized29 Aug.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/raahe/syntyneet-kuolleet_1735-1762_ik56/12.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_PYHAJOKI_LISA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1763 p127 family c and p124 register-citing transcription identifies Lisa 28 Aug1736 Raahe, widow of Elias Röytiö, later Lars Olofsson Eilola marriage.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1763"
+      ]
+    },
+    {
       "id": "S_LAA_B172_THOMAS_HORN",
       "kind": "SOUR",
       "before": null,
@@ -224686,6 +225180,16 @@
       ]
     },
     {
+      "id": "S_LAA_B179_CHATEAUDUN_1092",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Léonard de Bellême charter 1092–1100 names Hugues III, wife Agnès/Comtesse de Fréteval and children Geoffroy, Mathilde; FMG cfrachacha ref1120 and Normandy nobility ref2262.",
+        "1 WWW https://fmg.ac/Projects/MedLands/cfrachacha.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B178_PREUILLY_1092",
       "kind": "SOUR",
       "before": null,
@@ -224703,6 +225207,66 @@
       "add": [
         "1 TITL 1 Aug1097 Preuilly charter Carré de Busserolle 1883 V p201 names Geoffroy Jourdain father Geoffroy and mother Almodis, sister Beatrix; 1068 La Trinité I p345 n1 quotes BnF Lat12878 f213v also names Almodis.",
         "1 WWW https://fmg.ac/Projects/MedLands/vendome.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_OLEJNICZAK_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA3244341 Czermin 1881 marriage Kalisz670/2/23 scan10: Katarzyna Olejniczak age20 daughter Antoni and Józefa Pakulska; Anton Błaszczyk age24 son Bartholomeus and Katharina Stachowiak.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11947664#scan10"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_OLEJNICZAK_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA1465170 Czermin 1886 death Kalisz670/3/39 scan64: Piotr Olejniczak age11 son of Antoni and Józefa Pakulska; original uninspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11947735#scan64"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_ROTROU_1078",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 11 Jan1078 Saint-Denis de Nogent charter names Rotrou father Geoffroy and children Geoffroy, Hugues, Rotrou, Fulcois and Helvise; 1065 Saint-Vincent du Mans names wife Adeliz and children. FMG Normandy nobility refs2197,2198,2235.",
+        "1 WWW https://fmg.ac/Projects/MedLands/NORMANDY%20NOBILITY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_GEOFFROY_1031",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1031–32 founding charter names Geoffroy, wife Eleusia/Helvis and sons Rotrou and Hugues, FMG Normandy nobility refs2195–2196. 1065 Saint-Vincent du Mans charter ref2198 names grandfather Fulcuich and uncle Hugues. No earlier parent attached.",
+        "1 WWW https://fmg.ac/Projects/MedLands/NORMANDY%20NOBILITY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_CLUNY_3517",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cluny IV no3517 p633 / Nogent VI p19, 11 Jan1078, original transcription explicitly names Rotrou father Geoffroy, five children and Geoffroy’s mother Melesinde (Mortua denique Melesinde matre sua), uncle Burchard. No asserted marriage of Melesinde to Fulcois.",
+        "1 WWW https://deeds.utsc.utoronto.ca/charters/02173517"
+      ]
+    },
+    {
+      "id": "S_LAA_B179_FRETEVAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1072/84 Marmoutier-Dunois LXXXVI p76 Foucher daughters Comtesse and Pagane; 1096/1101 LXIV p56 confirms Agnes alias as Nivelon’s sister. 1041/48 V p6 names Foucher father Nivelon I; IX p10 names wife Hildeburge daughter Guillaume Goët, not proved maternity.",
+        "1 WWW https://fmg.ac/Projects/MedLands/cfrachacha.htm"
       ]
     },
     {

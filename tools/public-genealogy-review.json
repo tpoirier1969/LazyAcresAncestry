@@ -30504,7 +30504,12 @@
       "id": "I_LAA_B95D_FRANCISZEK_PANCZAK"
     },
     {
-      "id": "I_LAA_B95D_ANNA_SPOUSE"
+      "id": "I_LAA_B95D_ANNA_SPOUSE",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B179_BASIA_3906552@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_B95D_ANNA_PANCZAK"
@@ -30516,13 +30521,23 @@
       "id": "I_LAA_B95D_MARIANNA_PANCZAK"
     },
     {
-      "id": "I_LAA_B95D_JOSEFA_SPOUSE"
+      "id": "I_LAA_B95D_JOSEFA_SPOUSE",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B179_BASIA_4302309@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_B95D_JOSEFA_PANCZAK"
     },
     {
-      "id": "I_LAA_B95D_HEDWIG_SPOUSE"
+      "id": "I_LAA_B95D_HEDWIG_SPOUSE",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B179_BASIA_4302224@"
+      ],
+      "drop": []
     },
     {
       "id": "I_LAA_B95D_HEDWIG_PANCZAK"
@@ -49938,9 +49953,18 @@
     {
       "id": "I40538616024",
       "take": [
-        "SOUR @S_LAA_B172_PYHAJOKI_1763@"
+        "SOUR @S_LAA_B172_PYHAJOKI_1763@",
+        "BIRT",
+        "BAPM",
+        "NAME Elisabeth Hemmingsdotter /Langi/",
+        "SOUR @S_LAA_B179_RAAHE_LISA@",
+        "SOUR @S_LAA_B179_PYHAJOKI_LISA@",
+        "FAMC @F_LAA_B179_LANGI_CATHARINA@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT",
+        "BAPM"
+      ]
     },
     {
       "id": "I_LAA_B172_ELSILA_THOMAS",
@@ -51291,9 +51315,14 @@
     {
       "id": "I_LAA_B178_HUGUES_CHATEAUDUN",
       "take": [
-        "FAMS @F_LAA_B178_HUGUES_MATHILDE@"
+        "FAMS @F_LAA_B178_HUGUES_MATHILDE@",
+        "DEAT",
+        "SOUR @S_LAA_B179_CHATEAUDUN_1092@",
+        "FAMC @F_LAA_B179_ROTROU_ADELIZ@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B178_GEOFFROY_JOURDAIN",
@@ -51328,6 +51357,175 @@
       "id": "I_LAA_B178_BEATRIX_PREUILLY",
       "take": [
         "FAMC @F_LAA_B178_GEOFFROY_ALMODIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_KATARZYNA_OLEJNICZAK",
+      "take": [
+        "FAMC @F_LAA_H1045D_OLEJNICZAK@",
+        "FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_ANTON_BLASZCZYK",
+      "take": [
+        "FAMS @F_LAA_B179_KATARZYNA_ANTON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_PIOTR_OLEJNICZAK",
+      "take": [
+        "FAMC @F_LAA_H1045D_OLEJNICZAK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_HEMMING_LANGI",
+      "take": [
+        "FAMS @F_LAA_B179_LANGI_CATHARINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_CATHARINA_LANGI",
+      "take": [
+        "FAMS @F_LAA_B179_LANGI_CATHARINA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_AGNES_FRETEVAL",
+      "take": [
+        "FAMS @F_LAA_B178_HUGUES_MATHILDE@",
+        "FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_CHATEAUDUN",
+      "take": [
+        "FAMC @F_LAA_B178_HUGUES_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_ROTROU",
+      "take": [
+        "FAMS @F_LAA_B179_ROTROU_ADELIZ@",
+        "FAMC @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_ADELIZ",
+      "take": [
+        "FAMS @F_LAA_B179_ROTROU_ADELIZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_ROTROU",
+      "take": [
+        "FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_ROTROU_JR",
+      "take": [
+        "FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_FULCOIS_ROTROU",
+      "take": [
+        "FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_HELVISE_ROTROU",
+      "take": [
+        "FAMC @F_LAA_B179_ROTROU_ADELIZ@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_GEOFFROY_SENIOR",
+      "take": [
+        "FAMS @F_LAA_B179_GEOFFROY_ELEUSIA@",
+        "FAMC @F_LAA_B179_FULCOIS_GEOFFROY@",
+        "SOUR @S_LAA_B179_CLUNY_3517@",
+        "FAMC @F_LAA_B179_MELESINDE_GEOFFROY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_ELEUSIA",
+      "take": [
+        "FAMS @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_HUGUES_ROTROU_BROTHER",
+      "take": [
+        "FAMC @F_LAA_B179_GEOFFROY_ELEUSIA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_FULCOIS",
+      "take": [
+        "FAMS @F_LAA_B179_FULCOIS_GEOFFROY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_MELESINDE",
+      "take": [
+        "FAMS @F_LAA_B179_MELESINDE_GEOFFROY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_FOUCHER_FRETEVAL",
+      "take": [
+        "FAMS @F_LAA_B179_FOUCHER_CHILDREN@",
+        "FAMC @F_LAA_B179_NIVELON_FOUCHER@",
+        "FAMS @F_LAA_B179_FOUCHER_HILDEBURGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_PAGANE",
+      "take": [
+        "FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_NIVELON_JR",
+      "take": [
+        "FAMC @F_LAA_B179_FOUCHER_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_NIVELON_I",
+      "take": [
+        "FAMS @F_LAA_B179_NIVELON_FOUCHER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B179_HILDEBURGE",
+      "take": [
+        "FAMS @F_LAA_B179_FOUCHER_HILDEBURGE@"
       ],
       "drop": []
     }
@@ -58888,7 +59086,14 @@
       "id": "F_LAA_H1045D_ODASZ"
     },
     {
-      "id": "F_LAA_H1045D_OLEJNICZAK"
+      "id": "F_LAA_H1045D_OLEJNICZAK",
+      "take": [
+        "CHIL @I_LAA_B179_KATARZYNA_OLEJNICZAK@",
+        "SOUR @S_LAA_B179_OLEJNICZAK_M@",
+        "CHIL @I_LAA_B179_PIOTR_OLEJNICZAK@",
+        "SOUR @S_LAA_B179_OLEJNICZAK_D@"
+      ],
+      "drop": []
     },
     {
       "id": "F_LAA_H1145R_CPRP"
@@ -69111,7 +69316,11 @@
     },
     {
       "id": "F_LAA_B178_HUGUES_MATHILDE",
-      "take": [],
+      "take": [
+        "WIFE @I_LAA_B179_AGNES_FRETEVAL@",
+        "CHIL @I_LAA_B179_GEOFFROY_CHATEAUDUN@",
+        "SOUR @S_LAA_B179_CHATEAUDUN_1092@"
+      ],
       "drop": []
     },
     {
@@ -69121,6 +69330,53 @@
     },
     {
       "id": "F_LAA_B178_GEOFFROY_ALMODIS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_KATARZYNA_ANTON",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_LANGI_CATHARINA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_ROTROU_ADELIZ",
+      "take": [
+        "SOUR @S_LAA_B179_CLUNY_3517@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_GEOFFROY_ELEUSIA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_FULCOIS_GEOFFROY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_MELESINDE_GEOFFROY",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_FOUCHER_CHILDREN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_NIVELON_FOUCHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B179_FOUCHER_HILDEBURGE",
       "take": [],
       "drop": []
     }

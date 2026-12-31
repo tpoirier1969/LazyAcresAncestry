@@ -378,7 +378,13 @@ assert.equal(after.individuals.get('I40538615161').death.date,'BEF 1746');
 assert.equal(after.families.get('F_LAA_PIERRE_BROSSARD_MARGUERITE_BOURG').children.length,7);
 assert(after.families.get('F645').children.includes('I40538615161'));
 assert(!after.families.get('F645').children.includes('I40538615145'));
-assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756'],['I352460266611','I40538616669','O2450'],['I40538616698','I350179551857','O2334'],['I40538616698','I350179551857','O962'],['I40569435448','I40538615303','O3019'],['I350039396149','I350039331800','O1157'],['I350039396149','I350039331800','O24'],['I350039396149','I350039331800','O90'],['I352460267506','I352460267498','O1958'],['I352484823467','I350154896784','O641'],['I352484823493','I350154896877','O1988']]);
+// Louis VII duplicate: same king, spouse and child IDs, exact death, all old public media retained.
+assert(patch.aliases.some(([a,b])=>a==='I350146497626'&&b==='I350039330848'));
+assert(!after.individuals.has('I350146497626'));
+assert(!after.families.has('F1242')&&!after.families.has('F1243'));
+assert(after.families.get('F1565').children.includes('I350039328083'));
+assert(after.families.get('F1566').children.includes('I352548090076'));
+assert.deepEqual(patch.aliasMedia,[['I352460270301','I40538616008','O1633'],['I352459959604','I48588871993','O1756'],['I352460266611','I40538616669','O2450'],['I40538616698','I350179551857','O2334'],['I40538616698','I350179551857','O962'],['I40569435448','I40538615303','O3019'],['I350039396149','I350039331800','O1157'],['I350039396149','I350039331800','O24'],['I350039396149','I350039331800','O90'],['I352460267506','I352460267498','O1958'],['I352484823467','I350154896784','O641'],['I352484823493','I350154896877','O1988'],['I350146497626','I350039330848','O1102']]);
 assert(!after.individuals.has('I352460267506'));
 assert(!after.families.has('F1583'));
 assert.equal(after.families.get('F1582').wife,'I352460267498');

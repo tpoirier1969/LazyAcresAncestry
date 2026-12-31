@@ -5232,6 +5232,7 @@
         "1 SOUR @S_LAA_OZALAS_MICHAEL_NECROLOGY_1999@",
         "1 SOUR @S_LAA_OZALAS_MICHAEL_GARSAS_1983@",
         "1 SOUR @S_LAA_OZALAS_NARA_1920_42B@",
+        "1 SOUR @S_LAA_B185_OZALAS_1950@",
         "1 SOUR @S_LAA_KIZAS_NAUJIENOS_1949@"
       ]
     },
@@ -115820,7 +115821,10 @@
         "1 BIRT\n2 DATE 13 JUN 823",
         "1 DEAT\n2 DATE 6 OCT 877",
         "1 SOUR @S_LAA_B159_GISELA_CAROLINGIAN@",
-        "1 FAMC @F_LAA_B159_LOUIS_JUDITH@"
+        "1 FAMC @F_LAA_B159_LOUIS_JUDITH@",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 SOUR @S_LAA_B185_NITHARD_671@",
+        "1 FAMS @F_LAA_B185_CHARLES_ERMENTRUDE@"
       ]
     },
     {
@@ -128689,6 +128693,518 @@
         "1 BIRT\n2 DATE 12 MAR 1787\n2 PLAC Pyhäjoki, Oulu, Finland",
         "1 SOUR @S_LAA_B184_PYHAJOKI1788_TRANS@",
         "1 FAMC @F_LAA_B184_MICHEL_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ERMENTRUDE_ORLEANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermentrude /d’Orléans/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 842",
+        "1 DEAT\n2 DATE 6 OCT 869",
+        "1 SOUR @S_LAA_B185_NITHARD_671@",
+        "1 SOUR @S_LAA_B185_HENRY_ERMEN103@",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_EUDES_ENGELTRUDE@",
+        "1 FAMS @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_EUDES_ORLEANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eudes /d’Orléans/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 834",
+        "1 DEAT\n2 DATE 834",
+        "1 SOUR @S_LAA_B185_NITHARD_671@",
+        "1 FAMS @F_LAA_B185_EUDES_ENGELTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ENGELTRUDE_ORLEANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Engeltrude //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 842",
+        "1 SOUR @S_LAA_B185_NITHARD_671@",
+        "1 FAMS @F_LAA_B185_EUDES_ENGELTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_JUDITH_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_CHARLES_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_CARLOMAN_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carloman /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_LOTHAIR_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lothair /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_HILDEGARD_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hildegard /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ERMENTRUDE_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermentrude /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_GISELA_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gisela /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 869",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+      ]
+    },
+    {
+      "id": "I352033296086",
+      "kind": "INDI",
+      "before": "c8f656d4270d3f661e4c6d1755912aea674558dff5c6996d78ac424c4ab7fc40",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@",
+        "1 FAMS @F_LAA_B185_LOUIS_ANSGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ANSGARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ansgard //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 879",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMS @F_LAA_B185_LOUIS_ANSGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_LOUIS_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis III /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 879",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMC @F_LAA_B185_LOUIS_ANSGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_CARLOMAN_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carloman II /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 879",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMC @F_LAA_B185_LOUIS_ANSGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_HILDEGARD_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hildegard /Carolingian/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 879",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMC @F_LAA_B185_LOUIS_ANSGARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_CHARLES_SIMPLE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles III the Simple /Carolingian/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 879",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@",
+        "1 FAMC @F2108@"
+      ]
+    },
+    {
+      "id": "I352033296361",
+      "kind": "INDI",
+      "before": "bbe990f82d477752fadf2b362e1850be6674635a5102f5c94eb2d28dc50363ed",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_WITGER303@"
+      ]
+    },
+    {
+      "id": "I352033295945",
+      "kind": "INDI",
+      "before": "69483bdca7d02ea612fa313f1880c00431180aec14d71acbc527720c288910ba",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_WITGER303@"
+      ]
+    },
+    {
+      "id": "I350039330848",
+      "kind": "INDI",
+      "before": "42e17ebdd712db59f277b0239a6f21ac96e29416809dd4a3efead06495a37cbc",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B185_LOUISVII_CAPET@",
+        "1 SOUR @S_LAA_B185_LOUISVII_BIRTH@",
+        "1 BIRT\n2 DATE ABT 1120",
+        "1 DEAT\n2 DATE 18 SEP 1180\n2 PLAC Paris, France",
+        "1 NAME Louis \"The Younger\" /of France/ VII, King\n2 GIVN Louis \"The Younger\"\n2 SURN of France",
+        "1 SOUR @S_LAA_PRIOR_PUBLIC_CITATION_I350146497626@"
+      ]
+    },
+    {
+      "id": "I350039328083",
+      "kind": "INDI",
+      "before": "3e9a5a26ddcc6b3b80aaef5b016b541a97b8736cf8828aea6e633679149cdd5c",
+      "drop": [
+        "1 FAMC @F1242@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I350057371033",
+      "kind": "INDI",
+      "before": "044393c605c39925ba09cca17d09126cece361233a74933eaf845289b46bd6b0",
+      "drop": [
+        "1 FAMS @F1242@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I350146034694",
+      "kind": "INDI",
+      "before": "436de54369f0b1998dd3e5ecb7a587cddd411afe72b8955314bb9da05a0612e7",
+      "drop": [
+        "1 FAMS @F1243@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I40538616981",
+      "kind": "INDI",
+      "before": "282af939a17ee9e3bd97dfb72d2d393ffe764016a587cb747b004fee1985ecf4",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 25 MAY 1746\n2 PLAC Pehkola, Paavola (historical Siikajoki), Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1746_BAPT@"
+      ]
+    },
+    {
+      "id": "I350191853239",
+      "kind": "INDI",
+      "before": "213f69800dce9e17ffdb97fd8905b8d88e0dadbff9a4e56ac74b570fa9734d42",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1746_BAPT@"
+      ]
+    },
+    {
+      "id": "I350191855136",
+      "kind": "INDI",
+      "before": "cc1e66e30ab06165e10251cade515cb3f85bc511dca9f31ffe4fcff3a757fe08",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1746_BAPT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Samuel Johansson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 APR 1751\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_TRANS@",
+        "1 FAMC @F1561@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@",
+        "1 FAMS @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_BRITA_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Johansdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 MAY 1754\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_TRANS@",
+        "1 FAMC @F1561@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_JOHAN_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Johansson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 FEB 1756\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_TRANS@",
+        "1 FAMC @F1561@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_HENRIK_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Johansson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JUN 1758\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F1561@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_PUDAS@",
+        "1 FAMS @F_LAA_B185_HENRIK_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_CARIN_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carin Johansdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 NOV 1759\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F1561@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ELISABETH_GREUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth Larsdotter /Greus/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 OCT 1750\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_PUDAS@",
+        "1 FAMS @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 DEC 1776\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_SAMUEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Samuel Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 JAN 1778\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUN 1779\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_LARS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lars Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 OCT 1780\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 1 FEB 1782\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 FEB 1782\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_MARGARETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Samuelsdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 FEB 1784\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_SAMUEL_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel Samuelsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 DEC 1786\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_SAMUEL_ELISABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_ANNA_SAARELA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Saarela/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE MAY 1764\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMS @F_LAA_B185_HENRIK_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B185_HENRIK_MARGARETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Henriksdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 SEP 1786\n2 PLAC Paavola, Finland",
+        "1 DEAT\n2 DATE 29 AUG 1787\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 FAMC @F_LAA_B185_HENRIK_ANNA@"
       ]
     },
     {
@@ -176321,6 +176837,113 @@
       ]
     },
     {
+      "id": "F_LAA_B185_EUDES_ENGELTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B185_EUDES_ORLEANS@",
+        "1 WIFE @I_LAA_B185_ENGELTRUDE_ORLEANS@",
+        "1 CHIL @I_LAA_B185_ERMENTRUDE_ORLEANS@",
+        "1 SOUR @S_LAA_B185_NITHARD_671@"
+      ]
+    },
+    {
+      "id": "F_LAA_B185_CHARLES_ERMENTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B159_CHARLES_BALD@",
+        "1 WIFE @I_LAA_B185_ERMENTRUDE_ORLEANS@",
+        "1 CHIL @I352033296086@",
+        "1 CHIL @I_LAA_B185_JUDITH_CHARLES@",
+        "1 CHIL @I_LAA_B185_CHARLES_CHARLES@",
+        "1 CHIL @I_LAA_B185_CARLOMAN_CHARLES@",
+        "1 CHIL @I_LAA_B185_LOTHAIR_CHARLES@",
+        "1 CHIL @I_LAA_B185_HILDEGARD_CHARLES@",
+        "1 CHIL @I_LAA_B185_ERMENTRUDE_CHARLES@",
+        "1 CHIL @I_LAA_B185_GISELA_CHARLES@",
+        "1 MARR\n2 DATE DEC 842\n2 PLAC Quierzy, France",
+        "1 SOUR @S_LAA_B185_WITGER303@",
+        "1 SOUR @S_LAA_B185_NITHARD_671@"
+      ]
+    },
+    {
+      "id": "F_LAA_B185_LOUIS_ANSGARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352033296086@",
+        "1 WIFE @I_LAA_B185_ANSGARD@",
+        "1 CHIL @I_LAA_B185_LOUIS_III@",
+        "1 CHIL @I_LAA_B185_CARLOMAN_II@",
+        "1 CHIL @I_LAA_B185_HILDEGARD_LOUIS@",
+        "1 SOUR @S_LAA_B185_HENRY_LOUIS001@"
+      ]
+    },
+    {
+      "id": "F2108",
+      "kind": "FAM",
+      "before": "1cb4000379706c40f512653bf5d779757499ffe1c2041f53f300316fa494d28d",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B185_CHARLES_SIMPLE@",
+        "1 SOUR @S_LAA_B185_WITGER303@"
+      ]
+    },
+    {
+      "id": "F1561",
+      "kind": "FAM",
+      "before": "d4606a352fccb18813bf51af6b0d88709135c5942fdabe7227304f7bb1b86b97",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1746_BAPT@",
+        "1 CHIL @I_LAA_B185_SAMUEL_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1769_TRANS@",
+        "1 CHIL @I_LAA_B185_BRITA_PUDAS@",
+        "1 CHIL @I_LAA_B185_JOHAN_PUDAS@",
+        "1 CHIL @I_LAA_B185_HENRIK_PUDAS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 CHIL @I_LAA_B185_CARIN_PUDAS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B185_SAMUEL_ELISABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B185_SAMUEL_PUDAS@",
+        "1 WIFE @I_LAA_B185_ELISABETH_GREUS@",
+        "1 MARR\n2 DATE 22 OCT 1775\n2 PLAC Siikajoki, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_PUDAS@",
+        "1 CHIL @I_LAA_B185_SAMUEL_JOHAN@",
+        "1 CHIL @I_LAA_B185_SAMUEL_SAMUEL@",
+        "1 CHIL @I_LAA_B185_SAMUEL_ANDERS@",
+        "1 CHIL @I_LAA_B185_SAMUEL_LARS@",
+        "1 CHIL @I_LAA_B185_SAMUEL_HENRIK@",
+        "1 CHIL @I_LAA_B185_SAMUEL_MARGARETA@",
+        "1 CHIL @I_LAA_B185_SAMUEL_MICHEL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B185_HENRIK_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B185_HENRIK_PUDAS@",
+        "1 WIFE @I_LAA_B185_ANNA_SAARELA@",
+        "1 MARR\n2 DATE 5 JUN 1786\n2 PLAC Paavola, Finland",
+        "1 SOUR @S_LAA_B185_PAAVOLA1781_TRANS@",
+        "1 CHIL @I_LAA_B185_HENRIK_MARGARETA@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -180179,6 +180802,16 @@
       "add": [
         "1 TITL 1920 United States census original, Palmerton Borough, Carbon County PA ED35 sheet42B, T625 roll1534",
         "1 WWW https://archive.org/details/14thcensusofpopu1534unit/page/n827/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_OZALAS_1950",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original 1950 US census, Pennsylvania Lackawanna Scranton ED79-25 sheet11 dwelling108 line15, 4 Apr1950: Rev Michael Ozalas, never-married clergyman/church, rectory 116 Theodore St. Reported age35 disagrees with known 1911 birth and is not used to revise it.",
+        "1 WWW https://1950census.archives.gov/iiif/2/1950census%2F43290879-Pennsylvania%2F43290879-Pennsylvania-102705%2F43290879-Pennsylvania-102705-0012.jpg/full/full/0/default.jpg"
       ]
     },
     {
@@ -224613,6 +225246,26 @@
       ]
     },
     {
+      "id": "S_LAA_B185_WITGER303",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Witgeri Genealogia Arnulfi Comitis, MGH SS9 p303, original genealogy names Charles II and Ermentrude and their children, and Louis II’s wives and descendants; internal older pedigree, connection to Tod conditional",
+        "1 WWW https://www.dmgh.de/mgh_ss_9/index.htm#page/303/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_NITHARD_671",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nithard Histories IV.6, MGH SS2 pp671–672, names Ermentrude daughter of Eudes and Engeltrude, niece of Adalard, and Dec842 marriage to Charles at Quierzy",
+        "1 WWW https://www.dmgh.de/mgh_ss_2/index.htm#page/671/mode/1up"
+      ]
+    },
+    {
       "id": "S_LAA_B159_ANSCAR_I",
       "kind": "SOUR",
       "before": null,
@@ -228600,6 +229253,96 @@
       "add": [
         "1 TITL Pyhäjoki RK1788 pp021/049/057, source-cited register transcription; continued households of Anders, Michel and Pehr",
         "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1788"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_HENRY_ERMEN103",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Ermentrude, citing Annales Bertiniani 869 p107, death 6 Oct869; Dec842 marriage exact day differs by source",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen103.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_HENRY_LOUIS001",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Louis II the Stammerer, citing Annales Bertiniani 856 p46/867 p86 (Charles’s son Louis), Regino MGH SS1 p590, and Witger MGH SS9 p303",
+        "1 WWW https://fasg.org/projects/henryproject/data/louis001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_LOUISVII_CAPET",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Capetian pedigree, citing Orderic Vitalis, Alberic de Trois-Fontaines, Gislebert Chronicon Hanoniense and Guillaume de Tyr: Louis VII, son of Louis VI and Adélaïde, wives Eleanor and Adèle and children; birth ca1120 and death Paris Sep1180",
+        "1 WWW https://fmg.ac/Projects/MedLands/CAPET.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_LOUISVII_BIRTH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Historian’s study of Louis VII and Eleanor of Aquitaine’s ages, birth chronology from Saint-Denis chronicles and 1122 charter; approximate 1120 preferred over inherited 1119",
+        "1 WWW https://www.academia.edu/115540411/L%C3%A2ge_dAli%C3%A9nor_dAquitaine_et_de_Louis_VII"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_PAAVOLA1769_PUDAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola RK1769–80 MKO9–14 scan52 pp99–100, Johan Hansson and Margeta Samuelsdotter’s Pudas household",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1769-1780_mko9-14/52.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_PAAVOLA1746_BAPT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola births 1733–55 MKO1–2 scan35 p65, Matthias born 25 May1746 in Pehkola, baptised 30 May to Johan Hansson and Margareta Samuelsdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/syntyneet_1733-1755_mko1-2/35.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_PAAVOLA1769_TRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1769 p050, source-cited register transcription listing the children of Johan Hansson and Margeta Samuelsdotter",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1769"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_PAAVOLA1781_TRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paavola RK1781 p074, source-cited register transcription: Pudas sons Henrik and Carin, Samuel and Henrik families",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=paavola_rk1781"
+      ]
+    },
+    {
+      "id": "S_LAA_B185_PAAVOLA1781_PUDAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Paavola RK1781–94 MKO15–24 scan76 pp147–148, Wähäkangas Pudas household and sons’ wives/children",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/paavola/rippikirja_1781-1794_mko15-24/76.htm"
       ]
     },
     {
@@ -232756,6 +233499,30 @@
       "retire": true
     },
     {
+      "id": "I350146497626",
+      "kind": "INDI",
+      "before": "58cc445610ab98043e57cec266d384661c6682adfcafcc2137e8b0ec18a39a31",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1242",
+      "kind": "FAM",
+      "before": "26a5e06ba34c62710ba15ac4b0849c87860fe1fee3f5a00c6786c6178617a85e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1243",
+      "kind": "FAM",
+      "before": "6ad68f400c7469190f0fcd26ed154ffd831ee69044ae378151bba864ff0564d8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -232783,6 +233550,16 @@
       "add": [
         "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
         "1 WWW https://www.ancestry.com/discoveryui-content/view/25100705:9289"
+      ]
+    },
+    {
+      "id": "S_LAA_PRIOR_PUBLIC_CITATION_I350146497626",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
+        "1 WWW https://www.ancestry.com/discoveryui-content/view/32872752:9289"
       ]
     }
   ],
@@ -232846,6 +233623,11 @@
       "I352484823493",
       "I350154896877",
       "O1988"
+    ],
+    [
+      "I350146497626",
+      "I350039330848",
+      "O1102"
     ]
   ],
   "aliases": [
@@ -233340,6 +234122,10 @@
     [
       "I352199685371",
       "I79023450069"
+    ],
+    [
+      "I350146497626",
+      "I350039330848"
     ]
   ],
   "aliasHistoricalYears": [

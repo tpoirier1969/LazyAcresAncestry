@@ -131129,19 +131129,28 @@
       "kind": "INDI",
       "before": "77addc908de22ce6b0b333be19ba8ea0efade69aac9eb00729197d0ee8eb3d44",
       "drop": [
-        "1 FAMC @F1551@"
+        "1 FAMC @F1551@",
+        "1 DEAT"
       ],
       "add": [
         "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@",
         "1 SOUR @S_LAA_B191_ROBERT_II@",
-        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+        "1 FAMC @F_LAA_B191_ROBERT_CONSTANCE@",
+        "1 FAMS @F1708@",
+        "1 DEAT\n2 DATE BET MAR 1075 AND MAR 1076",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@",
+        "1 FAMS @F_LAA_B192_ROBERT_OTHER_CHILDREN@",
+        "1 NAME Robert \"the old\" // I, Duke of Burgundy\n2 GIVN Robert \"the old\""
       ]
     },
     {
       "id": "I350039331064",
       "kind": "INDI",
       "before": "1c9d3df6058d5ec5634300ea5303a31da87e9de275d3838b57a3500f7ea65e9c",
-      "drop": [],
+      "drop": [
+        "1 FAMS @F2717@"
+      ],
       "add": [
         "1 FAMS @F_LAA_B191_ROBERT_CONSTANCE@"
       ]
@@ -131392,6 +131401,96 @@
         "1 DEAT\n2 DATE 31 MAY 1116",
         "1 SOUR @S_LAA_B191_MALCOLM@",
         "1 FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ]
+    },
+    {
+      "id": "I350133342627",
+      "kind": "INDI",
+      "before": "914e8c44d83a13d34e3b7e2f6bb7c4338ae35c12a59b9d430f1cb0fb8daa7ee2",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "I350133342815",
+      "kind": "INDI",
+      "before": "248ed2348a993d5ccd5e5e63c566855077f7aca8523cff8f3c473e3e80897fbe",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "I352548095059",
+      "kind": "INDI",
+      "before": "ed1194e57c3c00ec73af375871d0ca9f0426093f52e4d722a96cdc71459576d0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "I352548094877",
+      "kind": "INDI",
+      "before": "67dcfd418df41fce525713ef1b592a347d679c8bd8c70388eff534be7175653d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B192_HUGUES_BURGUNDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /de Bourgogne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1 MAR 1043",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 FAMC @F1684@"
+      ]
+    },
+    {
+      "id": "I_LAA_B192_CONSTANCE_BURGUNDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Constance /de Bourgogne/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1093",
+        "1 DEAT\n2 DATE 1093",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B192_ROBERT_BURGUNDY_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Bourgogne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1113",
+        "1 DEAT\n2 DATE ABT 1113",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B192_SIMON_BURGUNDY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Simon /de Bourgogne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1087",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
       ]
     },
     {
@@ -179876,6 +179975,41 @@
         "1 HUSB @I_LAA_B190_FOULQUES_II@",
         "1 CHIL @I_LAA_B191_ADELAIDE_BLANCHE@",
         "1 SOUR @S_LAA_B191_CONSTANCE_ARLES@"
+      ]
+    },
+    {
+      "id": "F1708",
+      "kind": "FAM",
+      "before": "5941ca2f6a2e498edda69fdb073af9a74472306a48a5125f0919ec06d2c78222",
+      "drop": [
+        "1 HUSB @I352548094969@"
+      ],
+      "add": [
+        "1 HUSB @I350132696316@",
+        "1 SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "F1684",
+      "kind": "FAM",
+      "before": "e16f06000a1a3b5c362f39e1b693626604f3b075683cf274e833956c979aad11",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "1 CHIL @I_LAA_B192_HUGUES_BURGUNDY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B192_ROBERT_OTHER_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350132696316@",
+        "1 CHIL @I_LAA_B192_CONSTANCE_BURGUNDY@",
+        "1 CHIL @I_LAA_B192_ROBERT_BURGUNDY_SON@",
+        "1 CHIL @I_LAA_B192_SIMON_BURGUNDY@",
+        "1 SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
       ]
     },
     {
@@ -232932,6 +233066,26 @@
       ]
     },
     {
+      "id": "S_LAA_B192_ROBERT_BURGUNDY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Bénigne Dijon II no324 p104 (1 Mar1043), Saint-Germain-des-Prés I noLVII p87 and noLIX p95, Robert and wife Hélie, sons Hugues and Henri, death chronology; MedLands Burgundy",
+        "1 WWW https://fmg.ac/Projects/MedLands/BURGUNDY.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B192_ERMENGARDE_BURGUNDY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poupardin 1900 Généalogies angevines p206 identifies Hildegarde as daughter of Duke Robert, brother of King Henri, by Ermengarde; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen001.htm"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -237119,6 +237273,22 @@
       "retire": true
     },
     {
+      "id": "I352548094969",
+      "kind": "INDI",
+      "before": "46ce88427741351d6133b9e22c7ea8a414c2b88a086a99a6d13566cce7de531e",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2717",
+      "kind": "FAM",
+      "before": "8de95fee3fce3224c8f43695f955646c4d70817aa34b30bbcfebd1e1b111305c",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -237722,6 +237892,10 @@
     [
       "I350146497626",
       "I350039330848"
+    ],
+    [
+      "I352548094969",
+      "I350132696316"
     ]
   ],
   "aliasHistoricalYears": [

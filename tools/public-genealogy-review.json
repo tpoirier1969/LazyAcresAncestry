@@ -54291,10 +54291,18 @@
       "take": [
         "SOUR @S_LAA_B191_CONSTANCE_ARLES@",
         "SOUR @S_LAA_B191_ROBERT_II@",
-        "FAMC @F_LAA_B191_ROBERT_CONSTANCE@"
+        "FAMC @F_LAA_B191_ROBERT_CONSTANCE@",
+        "FAMS @F1708@",
+        "_LAA_ALIAS @I352548094969@",
+        "DEAT",
+        "NOTE Inherited duplicate gave 21 March 1076 and other profile Langres; historical obituaries disagree on March day/year. Death location reported differently, not asserted.",
+        "SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@",
+        "FAMS @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
       ],
       "drop": [
-        "FAMC @F1551@"
+        "FAMC @F1551@",
+        "DEAT"
       ]
     },
     {
@@ -54302,7 +54310,9 @@
       "take": [
         "FAMS @F_LAA_B191_ROBERT_CONSTANCE@"
       ],
-      "drop": []
+      "drop": [
+        "FAMS @F2717@"
+      ]
     },
     {
       "id": "I_LAA_B191_HUGUES_CAPET",
@@ -54435,6 +54445,62 @@
       "id": "I_LAA_B191_MARY_SCOTLAND",
       "take": [
         "FAMC @F_LAA_B191_MALCOLM_MARGARET@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350133342627",
+      "take": [
+        "SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350133342815",
+      "take": [
+        "SOUR @S_LAA_B192_ROBERT_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352548095059",
+      "take": [
+        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352548094877",
+      "take": [
+        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B192_HUGUES_BURGUNDY",
+      "take": [
+        "FAMC @F1684@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B192_CONSTANCE_BURGUNDY",
+      "take": [
+        "FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B192_ROBERT_BURGUNDY_SON",
+      "take": [
+        "FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B192_SIMON_BURGUNDY",
+      "take": [
+        "FAMC @F_LAA_B192_ROBERT_OTHER_CHILDREN@"
       ],
       "drop": []
     }
@@ -73104,6 +73170,29 @@
       "id": "F_LAA_B191_FOULQUES_ADELAIDE",
       "take": [],
       "drop": []
+    },
+    {
+      "id": "F1708",
+      "take": [
+        "HUSB @I350132696316@",
+        "SOUR @S_LAA_B192_ERMENGARDE_BURGUNDY@"
+      ],
+      "drop": [
+        "HUSB @I352548094969@"
+      ]
+    },
+    {
+      "id": "F1684",
+      "take": [
+        "SOUR @S_LAA_B192_ROBERT_BURGUNDY@",
+        "CHIL @I_LAA_B192_HUGUES_BURGUNDY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B192_ROBERT_OTHER_CHILDREN",
+      "take": [],
+      "drop": []
     }
   ],
   "retire": [
@@ -73537,7 +73626,9 @@
     "F1841",
     "I350146497626",
     "F1242",
-    "F1243"
+    "F1243",
+    "I352548094969",
+    "F2717"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -73614,7 +73705,8 @@
     "I352545885987",
     "I352166197889",
     "I352199685371",
-    "I350146497626"
+    "I350146497626",
+    "I352548094969"
   ],
   "retainAliasRecords": [
     {

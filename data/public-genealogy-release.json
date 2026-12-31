@@ -6659,7 +6659,8 @@
         "1 SOUR @S_LAA_BASIA_1802221@",
         "1 SOUR @S_LAA_BASIA_1154590@",
         "1 SOUR @S_LAA_BASIA_1802223@",
-        "1 SOUR @S_LAA_BASIA_1057970@"
+        "1 SOUR @S_LAA_BASIA_1057970@",
+        "1 FAMC @F_LAA_B217_FRANZ_NEPOMUCENA@"
       ]
     },
     {
@@ -138291,7 +138292,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE 11 JUL 1110",
         "1 SOUR @S_LAA_B215_EREMBURGA@",
-        "1 FAMS @F_LAA_B215_HELIE_MATHILDE@"
+        "1 FAMS @F_LAA_B215_HELIE_MATHILDE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@",
+        "1 SOUR @S_LAA_B217_HELIE@"
       ]
     },
     {
@@ -138305,7 +138308,8 @@
         "1 DEAT\n2 DATE BEF 27 MAR 1099",
         "1 SOUR @S_LAA_B215_MATHILDE@",
         "1 FAMS @F_LAA_B215_HELIE_MATHILDE@",
-        "1 FAMC @F_LAA_B215_GERVAISE@"
+        "1 FAMC @F_LAA_B215_GERVAISE@",
+        "1 SOUR @S_LAA_B217_GERVAISE@"
       ]
     },
     {
@@ -138317,7 +138321,11 @@
         "1 NAME Gervaise /de Château-du-Loir/",
         "1 SEX M",
         "1 SOUR @S_LAA_B215_MATHILDE@",
-        "1 FAMS @F_LAA_B215_GERVAISE@"
+        "1 FAMS @F_LAA_B215_GERVAISE@",
+        "1 DEAT\n2 DATE BET 1095 AND 1097",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMS @F_LAA_B217_GERVAISE_GERSENDE@",
+        "1 FAMC @F_LAA_B217_ROBERT_ELIZABETH@"
       ]
     },
     {
@@ -138669,6 +138677,640 @@
         "1 SEX M",
         "1 SOUR @S_LAA_B216_GATINAIS@",
         "1 FAMC @F_LAA_B216_GEOFFROY_BEATRIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /de La Flèche/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 13 FEB 1087",
+        "1 SOUR @S_LAA_B217_JEAN@",
+        "1 FAMS @F_LAA_B217_JEAN_PAULA@",
+        "1 FAMC @F_LAA_B217_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_PAULA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paula //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMS @F_LAA_B217_JEAN_PAULA@",
+        "1 SOUR @S_LAA_B217_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GOSBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gosbert /de La Flèche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ENOCH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Enoch /de La Flèche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GEOFFREY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffrey /de La Flèche/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 22 DEC 1087",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_LANCELIN_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lancelin /de La Flèche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_MILES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Miles /de La Flèche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de La Flèche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HELIE@",
+        "1 FAMC @F_LAA_B217_JEAN_PAULA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_LANDRY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landry (Lancelin) /de Baugency/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_JEAN@",
+        "1 DEAT\n2 DATE AFT 1049",
+        "1 FAMS @F_LAA_B217_LANDRY@",
+        "1 FAMC @F_LAA_B217_LANDRY_S@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_LANCELIN_J",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lancelin /de Baugency/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_JEAN@",
+        "1 FAMC @F_LAA_B217_LANDRY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_EREMBURGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Éremburge //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BET 1086 AND 1097",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMS @F_LAA_B215_GERVAISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GERSENDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gersende //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMS @F_LAA_B217_GERVAISE_GERSENDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ROBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert Brochard /de Château-du-Loir/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 1065 AND 1067",
+        "1 SOUR @S_LAA_B217_ROBERT@",
+        "1 FAMS @F_LAA_B217_ROBERT_ELIZABETH@",
+        "1 FAMC @F_LAA_B217_HAMON_HILDEBURGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ELIZABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elizabeth //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_ROBERT@",
+        "1 FAMS @F_LAA_B217_ROBERT_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ADAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMC @F_LAA_B217_ROBERT_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GERVAISE_Y",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gervaise /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMC @F_LAA_B217_ROBERT_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ROBERT_Y",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Robert /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_GERVAISE@",
+        "1 FAMC @F_LAA_B217_ROBERT_ELIZABETH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HAMON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hamon /de Château-du-Loir/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 15 JAN 1031",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMS @F_LAA_B217_HAMON_HILDEBURGE@",
+        "1 FAMS @F_LAA_B217_HAMON_PATERNAL@",
+        "1 FAMC @F_LAA_B217_HAMON_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HILDEBURGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hildeburge /de Bellême/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 27 OCT 1024",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMS @F_LAA_B217_HAMON_HILDEBURGE@",
+        "1 FAMC @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GERVAISE_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gervaise I /de Château-du-Loir/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 FEB 1007",
+        "1 DEAT\n2 DATE 4 JUL 1067",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMC @F_LAA_B217_HAMON_HILDEBURGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_AVESGAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Avesgaud /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMC @F_LAA_B217_HAMON_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GUILLAUME_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Château-du-Loir/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMC @F_LAA_B217_HAMON_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ROTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rotrude /de Château-du-Loir/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMC @F_LAA_B217_HAMON_PATERNAL@",
+        "1 FAMS @F_LAA_B217_GUY_ROTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GUY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guy I /de Laval/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMS @F_LAA_B217_GUY_ROTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_RORANS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rorans //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMS @F_LAA_B217_RORANS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HAMON_FATHER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Son of Rorans (name unrecorded) //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_HAMON@",
+        "1 FAMC @F_LAA_B217_RORANS@",
+        "1 FAMS @F_LAA_B217_HAMON_FATHER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_YVES_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yves I /de Bellême/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1004",
+        "1 SOUR @S_LAA_B217_YVES@",
+        "1 FAMS @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GODEHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godehilde //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_HILDEBURGE@",
+        "1 FAMS @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_AVESGAUD_B",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Avesgaud /de Bellême/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 27 OCT 1036",
+        "1 SOUR @S_LAA_B217_HILDEBURGE@",
+        "1 FAMC @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GODEHILDE_B",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godehilde /de Bellême/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B217_HILDEBURGE@",
+        "1 FAMC @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_GUILLAUME_B",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume I /de Bellême/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1027",
+        "1 SOUR @S_LAA_B217_YVES@",
+        "1 FAMC @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_YVES_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yves II /de Bellême/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B217_YVES@",
+        "1 FAMC @F_LAA_B217_YVES_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_LANDRY_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Landry /de Baugency/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 1021",
+        "1 SOUR @S_LAA_B217_LANCELIN@",
+        "1 FAMS @F_LAA_B217_LANDRY_S@"
+      ]
+    },
+    {
+      "id": "I352477842878",
+      "kind": "INDI",
+      "before": "a9bfa29409dcb403a56396370a0cc57d131de40ef028f43ba2eb0003e9df7dc3",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 7 DEC 1744\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 SOUR @S_LAA_B217_MERIJARVI@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@",
+        "1 DEAT\n2 DATE BEF 1802",
+        "1 SOUR @S_LAA_B217_ANDERS_DEATH@"
+      ]
+    },
+    {
+      "id": "I352477842880",
+      "kind": "INDI",
+      "before": "bfd965515c173df0a4e9eb1ac993b2e10ccb3b01ab8704cf9b36b94754e7091c",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 3 MAY 1761",
+        "1 SOUR @S_LAA_B217_PYHAJOKI@",
+        "1 SOUR @S_LAA_B217_MERIJARVI@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HENRIK_OJALA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Sigfredsson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 JAN 1692",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMS @F_LAA_B217_HENRIK_RACHEL@",
+        "1 DEAT\n2 DATE 26 JUN 1782",
+        "1 SOUR @S_LAA_B217_HENRIK_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_RACHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rachel Mattsdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 9 JUL 1703",
+        "1 DEAT\n2 DATE 29 APR 1781",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 SOUR @S_LAA_B217_OULAINEN1777@",
+        "1 FAMS @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_SIGFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sigfred Henriksson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 29 MAY 1729\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@",
+        "1 FAMS @F_LAA_B217_SIGFRED_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Henriksson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 APR 1736\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henriksson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 JAN 1739\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HENRIK_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Henriksson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 APR 1742\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ARON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aron Henriksson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 SEP 1747\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Henriksdotter /Ojala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 AUG 1750\n2 PLAC Oulainen, Finland",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_HENRIK_RACHEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_ANNA_HENRIK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Henrikdotter //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 11 DEC 1729",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMS @F_LAA_B217_SIGFRED_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_HENRIK_SIGFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Henrik Sigfredsson /Ojala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JUL 1753",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_SIGFRED_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_LISA_SIGFRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa Sigfredsdotter /Ojala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 20 JUN 1761",
+        "1 SOUR @S_LAA_B217_OULAINEN@",
+        "1 FAMC @F_LAA_B217_SIGFRED_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_STEFAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stefan (Stephan) /Pawlaczyk/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1877",
+        "1 DEAT\n2 DATE 1877\n2 PLAC Falkstaedt (Utrata), Nowe Miasto nad Warta",
+        "1 SOUR @S_LAA_B217_STEFAN_B@",
+        "1 SOUR @S_LAA_B217_STEFAN_D@",
+        "1 FAMC @F_LAA_FRANZ_PAWLACZYK_MARIANNA_GAUZA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_FRANZ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franz /Pawlaczyk/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_BASIA_GAUZA_PAWLACZYK_MARR_1874@",
+        "1 FAMS @F_LAA_B217_FRANZ_NEPOMUCENA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B217_NEPOMUCENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nepomucena /Musielak/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_BASIA_GAUZA_PAWLACZYK_MARR_1874@",
+        "1 FAMS @F_LAA_B217_FRANZ_NEPOMUCENA@"
       ]
     },
     {
@@ -141072,7 +141714,9 @@
         "1 CHIL @I_LAA_PAWLACZYK_FELIX1887@",
         "1 CHIL @I_LAA_PAWLACZYK_VALENTIN1889@",
         "1 CHIL @I_LAA_PAWLACZYK_VALENTINA1889@",
-        "1 CHIL @I_LAA_PAWLACZYK_WLADYSLAW1893@"
+        "1 CHIL @I_LAA_PAWLACZYK_WLADYSLAW1893@",
+        "1 CHIL @I_LAA_B217_STEFAN@",
+        "1 SOUR @S_LAA_B217_STEFAN_D@"
       ]
     },
     {
@@ -189712,7 +190356,9 @@
       "add": [
         "1 HUSB @I_LAA_B215_GERVAISE@",
         "1 CHIL @I_LAA_B215_MATHILDE@",
-        "1 SOUR @S_LAA_B215_MATHILDE@"
+        "1 SOUR @S_LAA_B215_MATHILDE@",
+        "1 WIFE @I_LAA_B217_EREMBURGE@",
+        "1 SOUR @S_LAA_B217_GERVAISE@"
       ]
     },
     {
@@ -189848,6 +190494,200 @@
         "1 WIFE @I_LAA_B216_BEATRIX@",
         "1 CHIL @I_LAA_B216_AUBRY_GATINAIS@",
         "1 SOUR @S_LAA_B216_GATINAIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_JEAN_PAULA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_JEAN@",
+        "1 WIFE @I_LAA_B217_PAULA@",
+        "1 CHIL @I_LAA_B215_HELIE@",
+        "1 CHIL @I_LAA_B217_GOSBERT@",
+        "1 CHIL @I_LAA_B217_ENOCH@",
+        "1 CHIL @I_LAA_B217_GEOFFREY@",
+        "1 CHIL @I_LAA_B217_LANCELIN_S@",
+        "1 CHIL @I_LAA_B217_MILES@",
+        "1 CHIL @I_LAA_B217_GUILLAUME@",
+        "1 SOUR @S_LAA_B217_HELIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_LANDRY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_LANDRY@",
+        "1 CHIL @I_LAA_B217_JEAN@",
+        "1 CHIL @I_LAA_B217_LANCELIN_J@",
+        "1 SOUR @S_LAA_B217_JEAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_GERVAISE_GERSENDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B215_GERVAISE@",
+        "1 WIFE @I_LAA_B217_GERSENDE@",
+        "1 SOUR @S_LAA_B217_GERVAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_ROBERT_ELIZABETH",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_ROBERT@",
+        "1 WIFE @I_LAA_B217_ELIZABETH@",
+        "1 CHIL @I_LAA_B215_GERVAISE@",
+        "1 CHIL @I_LAA_B217_ADAM@",
+        "1 CHIL @I_LAA_B217_GERVAISE_Y@",
+        "1 CHIL @I_LAA_B217_ROBERT_Y@",
+        "1 SOUR @S_LAA_B217_GERVAISE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_HAMON_HILDEBURGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_HAMON@",
+        "1 WIFE @I_LAA_B217_HILDEBURGE@",
+        "1 CHIL @I_LAA_B217_ROBERT@",
+        "1 CHIL @I_LAA_B217_GERVAISE_I@",
+        "1 SOUR @S_LAA_B217_HAMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_HAMON_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_HAMON@",
+        "1 CHIL @I_LAA_B217_AVESGAUD@",
+        "1 CHIL @I_LAA_B217_GUILLAUME_H@",
+        "1 CHIL @I_LAA_B217_ROTRUDE@",
+        "1 SOUR @S_LAA_B217_HAMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_GUY_ROTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_GUY@",
+        "1 WIFE @I_LAA_B217_ROTRUDE@",
+        "1 SOUR @S_LAA_B217_HAMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_RORANS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 WIFE @I_LAA_B217_RORANS@",
+        "1 CHIL @I_LAA_B217_HAMON_FATHER@",
+        "1 SOUR @S_LAA_B217_HAMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_HAMON_FATHER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_HAMON_FATHER@",
+        "1 CHIL @I_LAA_B217_HAMON@",
+        "1 SOUR @S_LAA_B217_HAMON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_YVES_GODEHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_YVES_I@",
+        "1 WIFE @I_LAA_B217_GODEHILDE@",
+        "1 CHIL @I_LAA_B217_HILDEBURGE@",
+        "1 CHIL @I_LAA_B217_AVESGAUD_B@",
+        "1 CHIL @I_LAA_B217_GODEHILDE_B@",
+        "1 CHIL @I_LAA_B217_GUILLAUME_B@",
+        "1 CHIL @I_LAA_B217_YVES_II@",
+        "1 SOUR @S_LAA_B217_HILDEBURGE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_LANDRY_S",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_LANDRY_S@",
+        "1 CHIL @I_LAA_B217_LANDRY@",
+        "1 SOUR @S_LAA_B217_LANCELIN@"
+      ]
+    },
+    {
+      "id": "F2349",
+      "kind": "FAM",
+      "before": "20835501d356961be7abc9aaa1cda7d64875ca7f692a831f0e773bec07aa794f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B217_MERIJARVI@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_HENRIK_RACHEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_HENRIK_OJALA@",
+        "1 WIFE @I_LAA_B217_RACHEL@",
+        "1 CHIL @I352477842878@",
+        "1 CHIL @I_LAA_B217_SIGFRED@",
+        "1 CHIL @I_LAA_B217_MATTS@",
+        "1 CHIL @I_LAA_B217_JOHAN@",
+        "1 CHIL @I_LAA_B217_HENRIK_JR@",
+        "1 CHIL @I_LAA_B217_ARON@",
+        "1 CHIL @I_LAA_B217_BRITA@",
+        "1 SOUR @S_LAA_B217_OULAINEN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_SIGFRED_ANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_SIGFRED@",
+        "1 WIFE @I_LAA_B217_ANNA_HENRIK@",
+        "1 CHIL @I_LAA_B217_HENRIK_SIGFRED@",
+        "1 CHIL @I_LAA_B217_LISA_SIGFRED@",
+        "1 SOUR @S_LAA_B217_OULAINEN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B217_FRANZ_NEPOMUCENA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B217_FRANZ@",
+        "1 WIFE @I_LAA_B217_NEPOMUCENA@",
+        "1 CHIL @I_LAA_FRANZ_PAWLACZYK_1845@",
+        "1 SOUR @S_LAA_BASIA_GAUZA_PAWLACZYK_MARR_1874@"
       ]
     },
     {
@@ -245874,6 +246714,16 @@
       ]
     },
     {
+      "id": "S_LAA_B217_HELIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Hélie de La Flèche: Orderic Vitalis x8 (Chibnall V pp228–229), Cartulaire St-Aubin I nos8 and168",
+        "1 WWW https://fasg.org/projects/henryproject/data/helia000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B215_MATHILDE",
       "kind": "SOUR",
       "before": null,
@@ -245881,6 +246731,16 @@
       "add": [
         "1 TITL Henry Project Mathilde de Château-du-Loir, Hélie donation 27Mar1099 specifically describes wife lately deceased; cartulaire pp32–33 names father Gervaise.",
         "1 WWW https://fasg.org/projects/henryproject/data/mathi001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_GERVAISE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Gervaise II de Château-du-Loir: Cartulaire de Château-du-Loir pp15–16,25,32–33; spouses and siblings named",
+        "1 WWW https://fasg.org/projects/henryproject/data/gerva000.htm"
       ]
     },
     {
@@ -246001,6 +246861,156 @@
       "add": [
         "1 TITL Henry Project, Ermengarde: Cluny charter no432 April935 names parents Manassès and Ermengarde; last and first widowhood attestations bound death",
         "1 WWW https://fasg.org/projects/henryproject/data/ermen002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_JEAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Jean de La Flèche: Montzey 1877 pp41–42; Cartulaire St-Aubin I no200; Trinité Vendôme I no22 p43",
+        "1 WWW https://fasg.org/projects/henryproject/data/john0000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_PAULA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Paula de La Flèche: contradictory accounts of Maine ancestry; parentage unproved, Hugues V impossible chronologically",
+        "1 WWW https://fasg.org/projects/henryproject/data/paula000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_ROBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Robert Brochard: Cartulaire de Château-du-Loir pp15–16,25,32–33; Le Mans necrology p147; Actus pontificum Cenomannensium c31",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_HAMON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Hamon: Annales Remenses MGH SS16 p731; Actus pontificum Cenomannensium c31 pp367–372 and Le Mans necrology p10; Cartulaire Château-du-Loir pp8–9 no22",
+        "1 WWW https://fasg.org/projects/henryproject/data/hamon000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_YVES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Yves de Bellême: Vita Gauzlini c9 p282; Cartulaire Marmoutier pp1–4; parents unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/yves0000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_HILDEBURGE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Hildeburge de Bellême: Actus pontificum Cenomannensium c30 pp356–357 names parents and siblings; Cartulaire Marmoutier no1 pp1–3",
+        "1 WWW https://fasg.org/projects/henryproject/data/hilde000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_LANCELIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Lancelin/Landry de Baugency: RHF10 p607 and Lex 1892 p152 father-son charters; Vendôme I no182 and II no307 attest sibling relationships, maternal identities unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/lance000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_OULAINEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Oulainen RK 1758–1763 MKO1–4 scan4: Henrik Sigfredsson and Rachel Mattsdotter with seven children, dates and eldest son household",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulainen/rippikirja_1758-1763_mko1-4/4.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_MERIJARVI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1781 p52 source-citing transcription: Anders Henriksson birth7 Dec1744 Oulainen and marriage15 Dec1782 Anna Andersdotter; children Henrik, Maria and later Anna",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1781"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_ANDERS_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK1795–1801 IK335–336 p61 scan146, Anders crossed out, death marked in source transcription; communion to 1799, no 1801, exact death unseen",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/146.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_PYHAJOKI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1781–1787 MKO40–45 p115 scan116: Anna Andersdotter 3 May1761, stepdaughter in Matts Jöransson/ Maria Mårtensdotter household, moved to Merijärvi at marriage",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1781-1787_mko40-45/116.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_HENRIK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK1795 p60 scan145 Henrik Sigfredsson death recorded 26 June1782; source-citing transcription",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/145.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_OULAINEN1777",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Oulainen RK1777 p5 source-citing transcription: parent household and Rachel death 29 Apr1781",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=oulainen_rk1777"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_STEFAN_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 2305020, birth 1877, Nowe Miasto nad Warta civil registry 1912/1/10 scan201; parents Franz Pawlaczyk and Marianna Gausa; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkxMl8xXzEwXzIwMV8xX19fMTg3N184NWQ3ODQxMGI0OTFmZGQxMzRiZjMyYTg0OTNkOTkxN191c2NfYQ"
+      ]
+    },
+    {
+      "id": "S_LAA_B217_STEFAN_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 2849926, death 1877 age eight days, Falkstaedt/Utrata, 1912/4/12 scan135; exact parents Franz Pawlaczyk/Marianna Gausa; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTkxMl80XzEyXzEzNV8xX19fMTg3N183ZTg5OGI2MzAzYWIwNTJiNTcxNGUwZTU0ZWRmNjBiNV91c2NfYw"
       ]
     },
     {

@@ -52825,9 +52825,14 @@
     {
       "id": "I_LAA_B185_JUDITH_CHARLES",
       "take": [
-        "FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@"
+        "FAMC @F_LAA_B185_CHARLES_ERMENTRUDE@",
+        "FAMS @F_LAA_B194_BALDWIN_JUDITH@",
+        "SOUR @S_LAA_B194_BALDWIN_I@",
+        "BIRT"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B185_CHARLES_CHARLES",
@@ -53804,7 +53809,8 @@
         "FAMS @F_LAA_B189_HERBERT_TROYES@",
         "DEAT",
         "SOUR @S_LAA_B189_HERBERT_II@",
-        "BIRT"
+        "BIRT",
+        "FAMS @F_LAA_B194_HERBERT_ADELE@"
       ],
       "drop": [
         "BIRT"
@@ -54150,9 +54156,15 @@
     {
       "id": "I_LAA_B191_BALDWIN_V",
       "take": [
-        "FAMS @F_LAA_B191_BALDWIN_ADELE@"
+        "FAMS @F_LAA_B191_BALDWIN_ADELE@",
+        "FAMC @F_LAA_B194_BALDWIN_OTGIVA@",
+        "SOUR @S_LAA_B194_BALDWIN_V@",
+        "BIRT",
+        "DEAT"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I350132696317",
@@ -54174,14 +54186,18 @@
     {
       "id": "I_LAA_B191_BALDWIN_VI",
       "take": [
-        "FAMC @F_LAA_B191_BALDWIN_ADELE@"
+        "FAMC @F_LAA_B191_BALDWIN_ADELE@",
+        "DEAT",
+        "SOUR @S_LAA_B194_BALDWIN_V@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B191_ROBERT_FRISIAN",
       "take": [
-        "FAMC @F_LAA_B191_BALDWIN_ADELE@"
+        "FAMC @F_LAA_B191_BALDWIN_ADELE@",
+        "DEAT",
+        "SOUR @S_LAA_B194_BALDWIN_V@"
       ],
       "drop": []
     },
@@ -54675,7 +54691,9 @@
       "id": "I_LAA_B193_ESKEL_MATTS",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
       "drop": []
     },
@@ -54683,7 +54701,9 @@
       "id": "I_LAA_B193_ESKEL_MALIN",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
       "drop": []
     },
@@ -54691,7 +54711,9 @@
       "id": "I_LAA_B193_ESKEL_LISA1",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
       "drop": []
     },
@@ -54699,7 +54721,10 @@
       "id": "I_LAA_B193_ESKEL_PEHR",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@",
+        "DEAT",
+        "NOTE Original register death day appears 17 June; faded year uncertain."
       ],
       "drop": []
     },
@@ -54707,7 +54732,8 @@
       "id": "I_LAA_B193_ESKEL_BEATA",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@"
       ],
       "drop": []
     },
@@ -54715,7 +54741,8 @@
       "id": "I_LAA_B193_ESKEL_JACOB",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
       "drop": []
     },
@@ -54723,7 +54750,8 @@
       "id": "I_LAA_B193_ESKEL_LISA2",
       "take": [
         "SOUR @S_LAA_B193_ESKEL_RK1763@",
-        "FAMC @F368@"
+        "FAMC @F368@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
       "drop": []
     },
@@ -54764,7 +54792,198 @@
       "id": "I_LAA_FRANCISCA_ASZYK_WYSIN",
       "take": [
         "BIRT",
-        "SOUR @S_LAA_B193_FRANCISCA_ASZYK@"
+        "SOUR @S_LAA_B193_FRANCISCA_ASZYK@",
+        "FAMC @F_LAA_B194_VALENTIN_ASZYK@",
+        "SOUR @S_LAA_B194_FRANCES_DEATH_IMAGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_BALDWIN_IV",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_OTGIVA@",
+        "FAMC @F_LAA_B194_ARNULF_ROZALA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_OTGIVA",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_OTGIVA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ARNULF_II",
+      "take": [
+        "FAMS @F_LAA_B194_ARNULF_ROZALA@",
+        "FAMC @F_LAA_B194_BALDWIN_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_MATHILDE_FLANDERS_995",
+      "take": [
+        "FAMC @F_LAA_B194_ARNULF_ROZALA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350132696313",
+      "take": [
+        "FAMS @F_LAA_B194_ARNULF_ROZALA@",
+        "SOUR @S_LAA_B194_BALDWIN_IV@",
+        "DEAT",
+        "SOUR @S_LAA_B194_WILLA_TUSCANY@",
+        "FAMC @F1932@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350147384196",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B194_WILLA_TUSCANY@",
+        "NOTE Earlier inherited death day 6 July has no verified year. Regino continuation states Willa survived husband in 966."
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B194_BALDWIN_III",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_MATHILDE@",
+        "FAMC @F_LAA_B194_ARNULF_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_MATHILDE_SAXONY",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_MATHILDE@",
+        "FAMC @F_LAA_B194_HERMANN_MATHILDE@",
+        "SOUR @S_LAA_B194_MATHILDE_BILLUNG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_HERMANN_BILLUNG",
+      "take": [
+        "FAMS @F_LAA_B194_HERMANN_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ARNULF_I",
+      "take": [
+        "FAMS @F_LAA_B194_ARNULF_ADELE@",
+        "FAMC @F_LAA_B194_BALDWIN_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ADELE_VERMANDOIS",
+      "take": [
+        "FAMS @F_LAA_B194_ARNULF_ADELE@",
+        "FAMC @F_LAA_B194_HERBERT_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_BALDWIN_II",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_AELFTHRYTH@",
+        "FAMC @F_LAA_B194_BALDWIN_JUDITH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_AELFTHRYTH_ALFRED",
+      "take": [
+        "FAMC @F_LAA_B165_ALFRED_EALHSWITH@",
+        "SOUR @S_LAA_B194_AELFTHRYTH@",
+        "FAMS @F_LAA_B194_BALDWIN_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ADALOLF",
+      "take": [
+        "FAMC @F_LAA_B194_BALDWIN_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_EALHSWID",
+      "take": [
+        "FAMC @F_LAA_B194_BALDWIN_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ERMENTRUDE",
+      "take": [
+        "FAMC @F_LAA_B194_BALDWIN_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_BALDWIN_I",
+      "take": [
+        "FAMS @F_LAA_B194_BALDWIN_JUDITH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ESKEL_SECOND_MARIA",
+      "take": [
+        "SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
+        "FAMC @F1982@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ESKEL_SECOND_ANNA",
+      "take": [
+        "SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
+        "FAMC @F1982@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_ESKEL_SECOND_MATTS",
+      "take": [
+        "SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
+        "FAMC @F1982@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B194_VALENTIN_ASZYK",
+      "take": [
+        "FAMS @F_LAA_B194_VALENTIN_ASZYK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_JAN_DYSARZ_18850911",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B194_DYSARZ_JAN_CARD@",
+        "SOUR @S_LAA_B194_DYSARZ_SSDI@",
+        "NAME John Charles /Dysarz/"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_BERNARD_DYSARZ_18870513",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B194_DYSARZ_BERNARD_CARD@",
+        "SOUR @S_LAA_B194_DYSARZ_SSDI@"
       ],
       "drop": []
     }
@@ -71383,7 +71602,9 @@
     {
       "id": "F_LAA_B165_ALFRED_EALHSWITH",
       "take": [
-        "SOUR @S_LAA_B165_EALHSWITH@"
+        "SOUR @S_LAA_B165_EALHSWITH@",
+        "CHIL @I_LAA_B194_AELFTHRYTH_ALFRED@",
+        "SOUR @S_LAA_B194_AELFTHRYTH@"
       ],
       "drop": []
     },
@@ -73366,7 +73587,10 @@
     },
     {
       "id": "F_LAA_B191_BALDWIN_ADELE",
-      "take": [],
+      "take": [
+        "MARR",
+        "SOUR @S_LAA_B194_BALDWIN_V@"
+      ],
       "drop": []
     },
     {
@@ -73532,8 +73756,78 @@
         "CHIL @I_LAA_B193_ESKEL_PEHR@",
         "CHIL @I_LAA_B193_ESKEL_BEATA@",
         "CHIL @I_LAA_B193_ESKEL_JACOB@",
-        "CHIL @I_LAA_B193_ESKEL_LISA2@"
+        "CHIL @I_LAA_B193_ESKEL_LISA2@",
+        "SOUR @S_LAA_B194_ESKEL_RK1756_ORIG@",
+        "SOUR @S_LAA_B194_ESKEL_RK1763_ORIG@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_BALDWIN_OTGIVA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_ARNULF_ROZALA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1932",
+      "take": [
+        "CHIL @I350132696313@",
+        "SOUR @S_LAA_B194_WILLA_TUSCANY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_BALDWIN_MATHILDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_HERMANN_MATHILDE",
+      "take": [
+        "SOUR @S_LAA_B194_MATHILDE_BILLUNG@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_ARNULF_ADELE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_HERBERT_ADELE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_BALDWIN_AELFTHRYTH",
+      "take": [
+        "SOUR @S_LAA_B194_AELFTHRYTH@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_BALDWIN_JUDITH",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1982",
+      "take": [
+        "CHIL @I_LAA_B194_ESKEL_SECOND_MARIA@",
+        "SOUR @S_LAA_B194_ESKEL_RK1775@",
+        "CHIL @I_LAA_B194_ESKEL_SECOND_ANNA@",
+        "CHIL @I_LAA_B194_ESKEL_SECOND_MATTS@",
+        "SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B194_VALENTIN_ASZYK",
+      "take": [],
       "drop": []
     }
   ],

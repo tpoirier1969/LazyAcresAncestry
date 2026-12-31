@@ -57639,14 +57639,20 @@
     {
       "id": "I_LAA_B208_JOHAN",
       "take": [
-        "FAMS @F_LAA_B208_JOHAN_ANNA@"
+        "FAMS @F_LAA_B208_JOHAN_ANNA@",
+        "SOUR @S_LAA_B212_SINIUS_1954@",
+        "BURI",
+        "OCCU Merchant"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B208_ANNA_SINIUS",
       "take": [
-        "FAMS @F_LAA_B208_JOHAN_ANNA@"
+        "FAMS @F_LAA_B208_JOHAN_ANNA@",
+        "FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "SOUR @S_LAA_B212_SINIUS_1954@",
+        "DEAT"
       ],
       "drop": []
     },
@@ -57890,7 +57896,8 @@
         "FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@",
         "DEAT",
         "SOUR @S_LAA_B210_PRIMARY_CHRONICLE@",
-        "NOTE Hypatian text gives 20 February 1054, Cross edition gives 19 February. Inherited October date is incorrect. Buried at St Sophia, Kyiv."
+        "NOTE Hypatian text gives 20 February 1054, Cross edition gives 19 February. Inherited October date is incorrect. Buried at St Sophia, Kyiv.",
+        "FAMS @F_LAA_B212_YAROSLAV_SONS@"
       ],
       "drop": [
         "DEAT",
@@ -58002,6 +58009,186 @@
       "id": "I_LAA_B211_OLEG",
       "take": [
         "FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ISAK_SINIUS",
+      "take": [
+        "OCCU Pastor and chaplain",
+        "FAMS @F_LAA_B212_SINIUS_CAJANUS@",
+        "FAMC @F_LAA_B212_ISAK_ELIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_MARGARETA_CAJANUS",
+      "take": [
+        "FAMS @F_LAA_B212_SINIUS_CAJANUS@",
+        "FAMC @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "SOUR @S_LAA_B212_SINIUS_1954@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ISAK_HANSSON",
+      "take": [
+        "OCCU Bailiff of Kajaani",
+        "FAMS @F_LAA_B212_ISAK_ELIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ELIN_DUVEL",
+      "take": [
+        "FAMS @F_LAA_B212_ISAK_ELIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_JOHAN_CAJANUS",
+      "take": [
+        "OCCU Pastor, provost and Diet member",
+        "FAMS @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "FAMC @F_LAA_B212_ANDERS_AGNETA@",
+        "SOUR @S_LAA_B212_SINIUS_1954@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ANNA_MATHESIUS",
+      "take": [
+        "FAMS @F_LAA_B212_CAJANUS_MATHESIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ANDERS_ERIKSSON",
+      "take": [
+        "OCCU Bailiff",
+        "FAMS @F_LAA_B212_ANDERS_AGNETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_AGNETA_MATTS",
+      "take": [
+        "FAMS @F_LAA_B212_ANDERS_AGNETA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_JOHAN_SINIUS",
+      "take": [
+        "OCCU Bailiff of Sotkamo",
+        "FAMC @F_LAA_B212_SINIUS_CAJANUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ERIK_SINIUS",
+      "take": [
+        "OCCU Chaplain",
+        "FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "SOUR @S_LAA_B212_SINIUS_1954@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_MAGDALENA_SINIUS",
+      "take": [
+        "FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "FAMS @F_LAA_B212_SCHRODERUS_SINIUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_SUSANNA_SINIUS",
+      "take": [
+        "FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "FAMS @F_LAA_B212_ARFTMAN_SINIUS@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_SCHRODERUS",
+      "take": [
+        "OCCU Bailiff",
+        "FAMS @F_LAA_B212_SCHRODERUS_SINIUS@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ARFTMAN",
+      "take": [
+        "OCCU Burgher",
+        "FAMS @F_LAA_B212_ARFTMAN_SINIUS@",
+        "BURI"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_VLADIMIR_SON",
+      "take": [
+        "FAMC @F_LAA_B212_YAROSLAV_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_IZIASLAV_SON",
+      "take": [
+        "FAMC @F1902@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_SVIATOSLAV_SON",
+      "take": [
+        "FAMC @F1902@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_VSEVOLOD_SON",
+      "take": [
+        "FAMC @F1902@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_VIACHESLAV_SON",
+      "take": [
+        "FAMC @F1902@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_IGOR_SON",
+      "take": [
+        "FAMC @F_LAA_B212_YAROSLAV_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B212_ELISABETH",
+      "take": [
+        "FAMC @F1902@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352464255193",
+      "take": [
+        "SOUR @S_LAA_B212_BASIA_6163023@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352503210567",
+      "take": [
+        "SOUR @S_LAA_B212_BASIA_3523080@"
       ],
       "drop": []
     }
@@ -77900,7 +78087,14 @@
     {
       "id": "F1902",
       "take": [
-        "SOUR @S_LAA_B210_INGEGERD@"
+        "SOUR @S_LAA_B210_INGEGERD@",
+        "CHIL @I_LAA_B212_IZIASLAV_SON@",
+        "SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "CHIL @I_LAA_B212_SVIATOSLAV_SON@",
+        "CHIL @I_LAA_B212_VSEVOLOD_SON@",
+        "CHIL @I_LAA_B212_VIACHESLAV_SON@",
+        "CHIL @I_LAA_B212_ELISABETH@",
+        "SOUR @S_LAA_B212_ELISABETH@"
       ],
       "drop": []
     },
@@ -77931,6 +78125,62 @@
     {
       "id": "F_LAA_B211_SVIATOSLAV_SONS",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_SINIUS_CAJANUS",
+      "take": [
+        "SOUR @S_LAA_B212_MATRIKKEL_U379@",
+        "NOTE Bergholm questions Elisabeth attribution; do not attach her without additional evidence. Published excerpt and corroborating academic sources, original article not inspected."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_ISAK_ELIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_CAJANUS_MATHESIUS",
+      "take": [
+        "SOUR @S_LAA_B212_SINIUS_1954@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_ANDERS_AGNETA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_SCHRODERUS_SINIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_ARFTMAN_SINIUS",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B212_YAROSLAV_SONS",
+      "take": [
+        "NOTE Mother generally identified as Ingegerd by chronology, not individually named in these sources."
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1883",
+      "take": [
+        "SOUR @S_LAA_B212_BASIA_6163023@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F1665",
+      "take": [
+        "SOUR @S_LAA_B212_BASIA_3523080@"
+      ],
       "drop": []
     }
   ],

@@ -136631,7 +136631,9 @@
         "1 NAME Johan Henriksson /Niska/",
         "1 SEX M",
         "1 SOUR @S_LAA_B208_OULU_RK1731_169@",
-        "1 FAMS @F_LAA_B208_JOHAN_ANNA@"
+        "1 FAMS @F_LAA_B208_JOHAN_ANNA@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 BURI\n2 DATE 13 OCT 1754\n2 PLAC Oulu, Finland"
       ]
     },
     {
@@ -136644,7 +136646,10 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 1689\n2 PLAC Sotkamo, Finland",
         "1 SOUR @S_LAA_B208_OULU_TRANSCRIPT1731@",
-        "1 FAMS @F_LAA_B208_JOHAN_ANNA@"
+        "1 FAMS @F_LAA_B208_JOHAN_ANNA@",
+        "1 FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 DEAT\n2 DATE 1764"
       ]
     },
     {
@@ -137036,7 +137041,8 @@
       "add": [
         "1 FAMC @F_LAA_B210_VLADIMIR_ROGNEDA@",
         "1 DEAT\n2 DATE FEB 1054\n2 PLAC Vyshhorod, Kyiv region",
-        "1 SOUR @S_LAA_B210_PRIMARY_CHRONICLE@"
+        "1 SOUR @S_LAA_B210_PRIMARY_CHRONICLE@",
+        "1 FAMS @F_LAA_B212_YAROSLAV_SONS@"
       ]
     },
     {
@@ -137202,6 +137208,315 @@
         "1 DEAT\n2 DATE 977",
         "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
         "1 FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ISAK_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Isaaci /Sinius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1727\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@",
+        "1 FAMS @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 FAMC @F_LAA_B212_ISAK_ELIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_MARGARETA_CAJANUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta Johansdotter /Cajanus/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE ABT 1734\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@",
+        "1 FAMS @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 FAMC @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ISAK_HANSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Isak Hansson /Sinius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1686",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@",
+        "1 FAMS @F_LAA_B212_ISAK_ELIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ELIN_DUVEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elin /Duvel/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@",
+        "1 FAMS @F_LAA_B212_ISAK_ELIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_JOHAN_CAJANUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Cajanus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 19 DEC 1626\n2 PLAC Paltamo, Finland",
+        "1 DEAT\n2 DATE 15 APR 1703\n2 PLAC Paltamo, Finland",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 FAMS @F_LAA_B212_CAJANUS_MATHESIUS@",
+        "1 FAMC @F_LAA_B212_ANDERS_AGNETA@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ANNA_MATHESIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Johansdotter /Mathesius/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1668",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 FAMS @F_LAA_B212_CAJANUS_MATHESIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ANDERS_ERIKSSON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Eriksson /Cajanus/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1657",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 FAMS @F_LAA_B212_ANDERS_AGNETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_AGNETA_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agneta Mattsdotter //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 FAMS @F_LAA_B212_ANDERS_AGNETA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_JOHAN_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Isaksson /Sinius/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 FAMC @F_LAA_B212_SINIUS_CAJANUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ERIK_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Isaksson /Sinius/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1726\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_5219@",
+        "1 FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_MAGDALENA_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena Isaksdotter /Sinius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 NOV 1697",
+        "1 DEAT\n2 DATE 20 SEP 1753\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 FAMS @F_LAA_B212_SCHRODERUS_SINIUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_SUSANNA_SINIUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Isaksdotter /Sinius/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1706",
+        "1 DEAT\n2 DATE BEF 30 APR 1744\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 FAMC @F_LAA_B212_SINIUS_CAJANUS@",
+        "1 FAMS @F_LAA_B212_ARFTMAN_SINIUS@",
+        "1 BURI\n2 DATE 29 APR 1744\n2 PLAC Sotkamo, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_SCHRODERUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Schroderus/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1678",
+        "1 DEAT\n2 DATE BEF 21 DEC 1741\n2 PLAC Sotkamo, Finland",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 FAMS @F_LAA_B212_SCHRODERUS_SINIUS@",
+        "1 BURI\n2 DATE 20 DEC 1741\n2 PLAC Sotkamo, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ARFTMAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Arftman/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 9 MAR 1755\n2 PLAC Oulu, Finland",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 FAMS @F_LAA_B212_ARFTMAN_SINIUS@",
+        "1 BURI\n2 DATE 8 MAR 1755\n2 PLAC Oulu, Finland"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_VLADIMIR_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vladimir /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1020",
+        "1 DEAT\n2 DATE 1052\n2 PLAC Novgorod",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F_LAA_B212_YAROSLAV_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_IZIASLAV_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Iziaslav /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1024",
+        "1 DEAT\n2 DATE 3 OCT 1078",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F1902@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_SVIATOSLAV_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sviatoslav /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1027",
+        "1 DEAT\n2 DATE 27 DEC 1076",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F1902@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_VSEVOLOD_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vsevolod /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1030",
+        "1 DEAT\n2 DATE 13 APR 1093\n2 PLAC Kyiv",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F1902@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_VIACHESLAV_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Viacheslav /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1036",
+        "1 DEAT\n2 DATE 1057\n2 PLAC Smolensk",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F1902@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_IGOR_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Igor /Yaroslavich/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1055",
+        "1 DEAT\n2 DATE 1060",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 FAMC @F_LAA_B212_YAROSLAV_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B212_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth (Ellisif) /Yaroslavna/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 25 SEP 1066",
+        "1 SOUR @S_LAA_B212_ELISABETH@",
+        "1 FAMC @F1902@"
+      ]
+    },
+    {
+      "id": "I352464255193",
+      "kind": "INDI",
+      "before": "2f3d209fcaf4ea65e25af954df9be7523eff56b2782fdec1c8ee26d90e2a4d50",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B212_BASIA_6163023@"
+      ]
+    },
+    {
+      "id": "I352503210567",
+      "kind": "INDI",
+      "before": "f3689b91f02cc9f1983eebee2b8c25887e7d982e1dba562526cffe901a168316",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B212_BASIA_3523080@"
       ]
     },
     {
@@ -187753,7 +188068,14 @@
       "before": "59d72acdca16a003eb0de4c8e7f342c822778faac398c0e3f126d172c4490d16",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B210_INGEGERD@"
+        "1 SOUR @S_LAA_B210_INGEGERD@",
+        "1 CHIL @I_LAA_B212_IZIASLAV_SON@",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@",
+        "1 CHIL @I_LAA_B212_SVIATOSLAV_SON@",
+        "1 CHIL @I_LAA_B212_VSEVOLOD_SON@",
+        "1 CHIL @I_LAA_B212_VIACHESLAV_SON@",
+        "1 CHIL @I_LAA_B212_ELISABETH@",
+        "1 SOUR @S_LAA_B212_ELISABETH@"
       ]
     },
     {
@@ -187815,6 +188137,116 @@
         "1 CHIL @I_LAA_B211_YAROPOLK@",
         "1 CHIL @I_LAA_B211_OLEG@",
         "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_SINIUS_CAJANUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_ISAK_SINIUS@",
+        "1 WIFE @I_LAA_B212_MARGARETA_CAJANUS@",
+        "1 CHIL @I_LAA_B208_ANNA_SINIUS@",
+        "1 CHIL @I_LAA_B212_JOHAN_SINIUS@",
+        "1 CHIL @I_LAA_B212_ERIK_SINIUS@",
+        "1 CHIL @I_LAA_B212_MAGDALENA_SINIUS@",
+        "1 CHIL @I_LAA_B212_SUSANNA_SINIUS@",
+        "1 MARR\n2 DATE 1685",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_ISAK_ELIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_ISAK_HANSSON@",
+        "1 WIFE @I_LAA_B212_ELIN_DUVEL@",
+        "1 CHIL @I_LAA_B212_ISAK_SINIUS@",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_U379@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_CAJANUS_MATHESIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_JOHAN_CAJANUS@",
+        "1 WIFE @I_LAA_B212_ANNA_MATHESIUS@",
+        "1 CHIL @I_LAA_B212_MARGARETA_CAJANUS@",
+        "1 MARR\n2 DATE 1652",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_ANDERS_AGNETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_ANDERS_ERIKSSON@",
+        "1 WIFE @I_LAA_B212_AGNETA_MATTS@",
+        "1 CHIL @I_LAA_B212_JOHAN_CAJANUS@",
+        "1 SOUR @S_LAA_B212_MATRIKKEL_656@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_SCHRODERUS_SINIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_SCHRODERUS@",
+        "1 WIFE @I_LAA_B212_MAGDALENA_SINIUS@",
+        "1 MARR\n2 DATE BEF 1731",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_ARFTMAN_SINIUS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B212_ARFTMAN@",
+        "1 WIFE @I_LAA_B212_SUSANNA_SINIUS@",
+        "1 MARR\n2 DATE BEF 1736",
+        "1 SOUR @S_LAA_B212_SINIUS_1954@"
+      ]
+    },
+    {
+      "id": "F_LAA_B212_YAROSLAV_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350058608053@",
+        "1 CHIL @I_LAA_B212_VLADIMIR_SON@",
+        "1 CHIL @I_LAA_B212_IGOR_SON@",
+        "1 SOUR @S_LAA_B212_YAROSLAV_CHILDREN@"
+      ]
+    },
+    {
+      "id": "F1883",
+      "kind": "FAM",
+      "before": "e39542bfd00b2b10421236656c04fb6d68517aa4557d42da93b2acc53ed62d62",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B212_BASIA_6163023@"
+      ]
+    },
+    {
+      "id": "F1665",
+      "kind": "FAM",
+      "before": "68dcb7f9ed328486b333220a1a8f8eb67934a2cf53913ab509c6856d9c574a73",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B212_BASIA_3523080@"
       ]
     },
     {
@@ -243291,6 +243723,16 @@
       ]
     },
     {
+      "id": "S_LAA_B212_SINIUS_1954",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kari Bergholm, Sinius, Genos 25 (1954), pp106–118, table II–III, reproduced excerpt in dated 19 March 2008 discussion. Original Genos inaccessible without membership. Explicit Anna b1689 d1764, wife of Oulu merchant Johan Henriksson Niska, buried13 Oct1754; parents Isak Sinius and Margareta Cajanus. Corroborated by original Oulu households and Helsinki matrikel.",
+        "1 WWW https://keskustelu.suomi24.fi/t/5521200/schroderus"
+      ]
+    },
+    {
       "id": "S_LAA_B208_OULU_TRANSCRIPT1731",
       "kind": "SOUR",
       "before": null,
@@ -243438,6 +243880,76 @@
       "add": [
         "1 TITL Constantine VII Porphyrogenitus, De Administrando Imperio ch9 Moravcsik/Jenkins pp56–57 contemporary corroboration of Sviatoslav son of Igor.",
         "1 WWW https://www.cristoraul.org/BYZANTIUM/Porphyrogenitus_De-Administrando-Imperio.pdf#page=64"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_MATRIKKEL_U379",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli U379, Isak Sinius, 1677 student at Uppsala, father bailiff Isak Hansson and Elin Duvel; married Margareta Johansdotter Cajanus 1685. Cites original archival court records, 1690 p157.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=U379"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_MATRIKKEL_656",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 656, Johan Cajanus born19Dec1626 Paltamo, died15Apr1703, parents Anders Eriksson and Agneta Mattsdotter, wives and dated court sources including son-in-law Isak Sinius.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=656"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_MATRIKKEL_5219",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki Ylioppilasmatrikkeli 5219, Erik Sinius, son of Isak Sinius, Sotkamo chaplain died1726.",
+        "1 WWW https://www.ylioppilasmatrikkeli.fi/henkilo.php?id=5219"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_YAROSLAV_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Primary Chronicle birth and death entries 1020, 1024, 1027, 1030, 1036, 1052, 1054, 1057, 1060, 1076, 1078, 1093; Yaroslav addresses sons on his deathbed, naming brothers sharing parents.",
+        "1 WWW https://en.mouseia.org/read/primary-chronicle/trn_primary_chronicle_mouseia?view=original"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_ELISABETH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Morkinskinna ch9 p131; Snorri Harald saga17–18, explicitly both parents, king of Sweden maternal uncle; sources cited in MedLands Rurik refs166–193.",
+        "1 WWW https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_BASIA_6163023",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 6163023, Radlin Catholic death register 1847, Catharina Szydorczyk age60, parents Mathaeus Ciechelski and Catharina Malińska, 53/3470/5/26 scan4; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzQ3MF81XzI2XzRfNV9fXzE4NDdfZGM3ZGI3OTY1YTEyNTkyZDg5YzAxZmQ5NWQyYTU3YzZfa2F0X2M"
+      ]
+    },
+    {
+      "id": "S_LAA_B212_BASIA_3523080",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3523080, Szymanowice 1810 birth act128 Wojciech Pakulski of Prusinowo, parents Jan Pakulski and Brygida Janicka, 53/3717/1.1/4 scan45; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMzcxN18xLjFfNF80NV8yX19fMTgxMF9hZjA5YTA3NjRmZjkwZjFkODU0NmFiYTIyNzk0NTFmNV9rYXRfYQ"
       ]
     },
     {

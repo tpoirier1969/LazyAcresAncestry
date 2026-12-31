@@ -130034,7 +130034,10 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 996",
         "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
-        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "1 DEAT\n2 DATE 1037",
+        "1 SOUR @S_LAA_B216_ROBERT@",
+        "1 FAMS @F_LAA_B216_ROBERT_HERLEVE@"
       ]
     },
     {
@@ -138234,7 +138237,9 @@
         "1 DEAT\n2 DATE BEF 30 APR 1045",
         "1 SOUR @S_LAA_B215_GEOFFROY@",
         "1 FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
-        "1 SOUR @S_LAA_B215_FULK_IV@"
+        "1 SOUR @S_LAA_B215_FULK_IV@",
+        "1 FAMC @F_LAA_B216_HUGUES_BEATRIX@",
+        "1 SOUR @S_LAA_B216_GATINAIS@"
       ]
     },
     {
@@ -138337,7 +138342,9 @@
         "1 NAME Agnes /d’Évreux/",
         "1 SEX F",
         "1 SOUR @S_LAA_B215_BERTRADE@",
-        "1 FAMS @F_LAA_B215_SIMON_AGNES@"
+        "1 FAMS @F_LAA_B215_SIMON_AGNES@",
+        "1 FAMC @F_LAA_B216_RICHARD_GODEHILDE@",
+        "1 SOUR @S_LAA_B216_AGNES@"
       ]
     },
     {
@@ -138394,6 +138401,274 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B215_ALOIS_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_RICHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Richard /d’Évreux/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 13 DEC 1067",
+        "1 SOUR @S_LAA_B216_RICHARD@",
+        "1 FAMS @F_LAA_B216_RICHARD_GODEHILDE@",
+        "1 FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_GODEHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godehilde //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 1055",
+        "1 SOUR @S_LAA_B216_GODEHILDE@",
+        "1 FAMS @F_LAA_B216_RICHARD_GODEHILDE@",
+        "1 FAMS @F_LAA_B216_ROGER_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_HERLEVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Herleve //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B216_HERLEVE@",
+        "1 FAMS @F_LAA_B216_ROBERT_HERLEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_WILLIAM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William /d’Évreux/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE APR 1118",
+        "1 SOUR @S_LAA_B216_RICHARD@",
+        "1 FAMC @F_LAA_B216_RICHARD_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_NUN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godehilde /d’Évreux/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B216_RICHARD@",
+        "1 FAMC @F_LAA_B216_RICHARD_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_RODULF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rodulf /de Gacé/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_HERLEVE@",
+        "1 FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_WILLIAM_ROBERT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME William /de Normandie/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_HERLEVE@",
+        "1 FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_ROGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roger I /de Tosny/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1040",
+        "1 SOUR @S_LAA_B216_GODEHILDE@",
+        "1 FAMS @F_LAA_B216_ROGER_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_RALPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ralph /de Tosny/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1102",
+        "1 SOUR @S_LAA_B216_GODEHILDE@",
+        "1 FAMC @F_LAA_B216_ROGER_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_HUGUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /du Perche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_GATINAIS@",
+        "1 FAMS @F_LAA_B216_HUGUES_BEATRIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_BEATRIX",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Béatrix /de Mâcon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B216_BEATRIX@",
+        "1 FAMS @F_LAA_B216_HUGUES_BEATRIX@",
+        "1 FAMC @F_LAA_B216_AUBRY_II@",
+        "1 FAMS @F_LAA_B216_GEOFFROY_BEATRIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_LIETAUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liétaud /du Perche/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_GATINAIS@",
+        "1 FAMC @F_LAA_B216_HUGUES_BEATRIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubry II /de Mâcon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE AFT 14 JAN 971",
+        "1 SOUR @S_LAA_B216_AUBRY_II@",
+        "1 FAMS @F_LAA_B216_AUBRY_II@",
+        "1 FAMC @F_LAA_B216_LIETAUD_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_LIETAUD_MACON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Liétaud /de Mâcon/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 4 JAN 958 AND 20 AUG 960",
+        "1 SOUR @S_LAA_B216_LIETAUD@",
+        "1 FAMS @F_LAA_B216_LIETAUD_ERMENGARDE@",
+        "1 FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_ERMENGARDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BET 8 APR 935 AND 21 SEP 942",
+        "1 SOUR @S_LAA_B216_ERMENGARDE@",
+        "1 FAMS @F_LAA_B216_LIETAUD_ERMENGARDE@",
+        "1 FAMC @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubry I /de Mâcon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_LIETAUD@",
+        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_TOLOSANE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tolosane (Etolane) //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B216_LIETAUD@",
+        "1 FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_MANASSES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Manassès //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_ERMENGARDE@",
+        "1 FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_ERMENGARDE_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B216_ERMENGARDE@",
+        "1 FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_GEOFFROY_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy II /of Gâtinais/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BET 991 AND 997",
+        "1 SOUR @S_LAA_B216_BEATRIX@",
+        "1 FAMS @F_LAA_B216_GEOFFROY_BEATRIX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_GATINAIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aubry /of Gâtinais/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B216_GATINAIS@",
+        "1 FAMC @F_LAA_B216_GEOFFROY_BEATRIX@"
       ]
     },
     {
@@ -189461,6 +189736,118 @@
         "1 HUSB @I_LAA_B215_LAURI@",
         "1 CHIL @I_LAA_B214_HENRIK_LAURI@",
         "1 SOUR @S_LAA_B215_LAURI_TENANT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_RICHARD_GODEHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_RICHARD@",
+        "1 WIFE @I_LAA_B216_GODEHILDE@",
+        "1 CHIL @I_LAA_B215_AGNES@",
+        "1 CHIL @I_LAA_B216_WILLIAM@",
+        "1 CHIL @I_LAA_B216_NUN@",
+        "1 SOUR @S_LAA_B216_AGNES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_ROBERT_HERLEVE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B188_ROBERT_RICHARD_I@",
+        "1 WIFE @I_LAA_B216_HERLEVE@",
+        "1 CHIL @I_LAA_B216_RICHARD@",
+        "1 CHIL @I_LAA_B216_RODULF@",
+        "1 CHIL @I_LAA_B216_WILLIAM_ROBERT@",
+        "1 SOUR @S_LAA_B216_HERLEVE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_ROGER_GODEHILDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_ROGER@",
+        "1 WIFE @I_LAA_B216_GODEHILDE@",
+        "1 CHIL @I_LAA_B216_RALPH@",
+        "1 SOUR @S_LAA_B216_GODEHILDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_HUGUES_BEATRIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_HUGUES@",
+        "1 WIFE @I_LAA_B216_BEATRIX@",
+        "1 CHIL @I_LAA_B215_GEOFFROY_GATINAIS@",
+        "1 CHIL @I_LAA_B216_LIETAUD@",
+        "1 SOUR @S_LAA_B216_GATINAIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_AUBRY_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_AUBRY_II@",
+        "1 CHIL @I_LAA_B216_BEATRIX@",
+        "1 SOUR @S_LAA_B216_BEATRIX@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_LIETAUD_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_LIETAUD_MACON@",
+        "1 WIFE @I_LAA_B216_ERMENGARDE@",
+        "1 CHIL @I_LAA_B216_AUBRY_II@",
+        "1 SOUR @S_LAA_B216_AUBRY_II@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_AUBRY_TOLOSANE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_AUBRY_I@",
+        "1 WIFE @I_LAA_B216_TOLOSANE@",
+        "1 CHIL @I_LAA_B216_LIETAUD_MACON@",
+        "1 SOUR @S_LAA_B216_LIETAUD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_MANASSES_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_MANASSES@",
+        "1 WIFE @I_LAA_B216_ERMENGARDE_M@",
+        "1 CHIL @I_LAA_B216_ERMENGARDE@",
+        "1 SOUR @S_LAA_B216_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B216_GEOFFROY_BEATRIX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B216_GEOFFROY_II@",
+        "1 WIFE @I_LAA_B216_BEATRIX@",
+        "1 CHIL @I_LAA_B216_AUBRY_GATINAIS@",
+        "1 SOUR @S_LAA_B216_GATINAIS@"
       ]
     },
     {
@@ -242347,6 +242734,16 @@
       ]
     },
     {
+      "id": "S_LAA_B216_ROBERT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Robert Archbishop of Rouen; Robert de Torigni and St Étienne Caen chronicles 1037; Dudo iv125 p164, GND iv18",
+        "1 WWW https://fasg.org/projects/henryproject/data/rober001.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B193_AETHELRED_HENRY",
       "kind": "SOUR",
       "before": null,
@@ -245457,6 +245854,16 @@
       ]
     },
     {
+      "id": "S_LAA_B216_GATINAIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Geoffroy of Château-Landon: 26 May 1028 charter of Bishop Franco names Hugues du Perche as father of Geoffroy and Liétaud; identification with later count inferred, not explicit",
+        "1 WWW https://fasg.org/projects/henryproject/data/geoff002.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B215_EREMBURGA",
       "kind": "SOUR",
       "before": null,
@@ -245487,6 +245894,16 @@
       ]
     },
     {
+      "id": "S_LAA_B216_AGNES",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Agnes d’Évreux: GND vii 2–4 (van Houts II pp94–99), viii17 pp232–233; Orderic Vitalis v13 (Chibnall III pp128–129) uterine sibling",
+        "1 WWW https://fasg.org/projects/henryproject/data/agnes000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B215_FULK_V",
       "kind": "SOUR",
       "before": null,
@@ -245514,6 +245931,76 @@
       "add": [
         "1 TITL 1920 US census original Detroit ED286 sheet10B family186 line68 records Aloy, son, male age21, Michigan-born. Eliza absent; identity relationship unresolved.",
         "1 WWW https://archive.org/details/14thcensusofpopu807unit/page/n460/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_RICHARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Richard count Évreux: GND vii 2–4; Fauroux 1961 charter 208 p396; death Douglas EHR 61 (1946) p133 citing Lot 1913 p82",
+        "1 WWW https://fasg.org/projects/henryproject/data/richa002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_GODEHILDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Godehilde: Orderic Vitalis v13 and Fauroux 1961 charter208; Ralph mother named in Musset 1978 p56 n53; parentage unknown",
+        "1 WWW https://fasg.org/projects/henryproject/data/godeh000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_HERLEVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Herleve, wife of Robert; Orderic Vitalis v9 (Chibnall III pp84–85), GND vii4 pp98–99",
+        "1 WWW https://fasg.org/projects/henryproject/data/herle001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_BEATRIX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Béatrix: Saint-Aubin genealogy Poupardin 1900 p208, Vita Gauzlini c29 pp72–73; Aubry II father explicit, mother uncertain",
+        "1 WWW https://fasg.org/projects/henryproject/data/beatr000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_AUBRY_II",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Aubry II: Jan 962 Cluny donation no1124 names parents Liétaud and Ermengarde; charters attest survival 14 Jan 971",
+        "1 WWW https://fasg.org/projects/henryproject/data/aubry002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_LIETAUD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Liétaud: Cluny no432 of 8 or 12 Apr 935 and Mâcon no488 of 942 name parents; death approximate based on Cluny nos1044 and1087",
+        "1 WWW https://fasg.org/projects/henryproject/data/letal001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B216_ERMENGARDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project, Ermengarde: Cluny charter no432 April935 names parents Manassès and Ermengarde; last and first widowhood attestations bound death",
+        "1 WWW https://fasg.org/projects/henryproject/data/ermen002.htm"
       ]
     },
     {

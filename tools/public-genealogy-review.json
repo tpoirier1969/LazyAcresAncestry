@@ -53651,7 +53651,10 @@
     {
       "id": "I_LAA_B188_ROBERT_RICHARD_I",
       "take": [
-        "FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "DEAT",
+        "SOUR @S_LAA_B216_ROBERT@",
+        "FAMS @F_LAA_B216_ROBERT_HERLEVE@"
       ],
       "drop": []
     },
@@ -58641,7 +58644,10 @@
       "take": [
         "OCCU Count of Gâtinais",
         "FAMS @F_LAA_B215_GEOFFROY_ERMENGARDE@",
-        "SOUR @S_LAA_B215_FULK_IV@"
+        "SOUR @S_LAA_B215_FULK_IV@",
+        "FAMC @F_LAA_B216_HUGUES_BEATRIX@",
+        "NOTE Identification of the young Geoffroy in 1028 with later count is strongly inferred, not expressly stated by the charter.",
+        "SOUR @S_LAA_B216_GATINAIS@"
       ],
       "drop": []
     },
@@ -58700,7 +58706,9 @@
     {
       "id": "I_LAA_B215_AGNES",
       "take": [
-        "FAMS @F_LAA_B215_SIMON_AGNES@"
+        "FAMS @F_LAA_B215_SIMON_AGNES@",
+        "FAMC @F_LAA_B216_RICHARD_GODEHILDE@",
+        "SOUR @S_LAA_B216_AGNES@"
       ],
       "drop": []
     },
@@ -58747,6 +58755,161 @@
       "take": [
         "SOUR @S_LAA_B215_ALOIS_CENSUS@",
         "NOTE Original 1920 census supports Aloy male son age21. 1910 female daughter Eliza could be separate or mistaken enumeration; no identity merge without evidence."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_RICHARD",
+      "take": [
+        "FAMS @F_LAA_B216_RICHARD_GODEHILDE@",
+        "FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_GODEHILDE",
+      "take": [
+        "FAMS @F_LAA_B216_RICHARD_GODEHILDE@",
+        "FAMS @F_LAA_B216_ROGER_GODEHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_HERLEVE",
+      "take": [
+        "FAMS @F_LAA_B216_ROBERT_HERLEVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_WILLIAM",
+      "take": [
+        "FAMC @F_LAA_B216_RICHARD_GODEHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_NUN",
+      "take": [
+        "OCCU Nun",
+        "FAMC @F_LAA_B216_RICHARD_GODEHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_RODULF",
+      "take": [
+        "FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_WILLIAM_ROBERT",
+      "take": [
+        "FAMC @F_LAA_B216_ROBERT_HERLEVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_ROGER",
+      "take": [
+        "FAMS @F_LAA_B216_ROGER_GODEHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_RALPH",
+      "take": [
+        "FAMC @F_LAA_B216_ROGER_GODEHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_HUGUES",
+      "take": [
+        "FAMS @F_LAA_B216_HUGUES_BEATRIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_BEATRIX",
+      "take": [
+        "FAMS @F_LAA_B216_HUGUES_BEATRIX@",
+        "FAMC @F_LAA_B216_AUBRY_II@",
+        "FAMS @F_LAA_B216_GEOFFROY_BEATRIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_LIETAUD",
+      "take": [
+        "FAMC @F_LAA_B216_HUGUES_BEATRIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_II",
+      "take": [
+        "FAMS @F_LAA_B216_AUBRY_II@",
+        "FAMC @F_LAA_B216_LIETAUD_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_LIETAUD_MACON",
+      "take": [
+        "FAMS @F_LAA_B216_LIETAUD_ERMENGARDE@",
+        "FAMC @F_LAA_B216_AUBRY_TOLOSANE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_ERMENGARDE",
+      "take": [
+        "FAMS @F_LAA_B216_LIETAUD_ERMENGARDE@",
+        "FAMC @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_I",
+      "take": [
+        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_TOLOSANE",
+      "take": [
+        "FAMS @F_LAA_B216_AUBRY_TOLOSANE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_MANASSES",
+      "take": [
+        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_ERMENGARDE_M",
+      "take": [
+        "FAMS @F_LAA_B216_MANASSES_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_GEOFFROY_II",
+      "take": [
+        "FAMS @F_LAA_B216_GEOFFROY_BEATRIX@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B216_AUBRY_GATINAIS",
+      "take": [
+        "FAMC @F_LAA_B216_GEOFFROY_BEATRIX@"
       ],
       "drop": []
     }
@@ -78901,6 +79064,51 @@
     },
     {
       "id": "F_LAA_B215_LAURI_FATHER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_RICHARD_GODEHILDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_ROBERT_HERLEVE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_ROGER_GODEHILDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_HUGUES_BEATRIX",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_AUBRY_II",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_LIETAUD_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_AUBRY_TOLOSANE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_MANASSES_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B216_GEOFFROY_BEATRIX",
       "take": [],
       "drop": []
     }

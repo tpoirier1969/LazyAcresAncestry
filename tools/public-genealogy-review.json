@@ -4246,7 +4246,9 @@
         "SEX M",
         "BIRT",
         "FAMC @F2126@",
-        "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@"
+        "SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@",
+        "FAMS @F_LAA_B202_WALENTY_MARIE@",
+        "SOUR @S_LAA_B202_BASIA_3375301@"
       ]
     },
     {
@@ -56678,7 +56680,8 @@
         "FAMC @F_LAA_B201_GOZLIN_UDA@",
         "SOUR @S_LAA_B201_GODEFRID_MATHILDE@",
         "FAMS @F_LAA_B201_GODEFRID_MATHILDE@",
-        "NOTE Died 3 September in 997 or later; alive 6 April 997. Married Mathilde, widow of Baldwin III."
+        "NOTE Died 3 September in 997 or later; alive 6 April 997. Married Mathilde, widow of Baldwin III.",
+        "FAMS @F_LAA_B202_GODEFRID_ERMENGARDE@"
       ],
       "drop": []
     },
@@ -56686,6 +56689,84 @@
       "id": "I_LAA_B201_ADALBERO_REIMS",
       "take": [
         "FAMC @F_LAA_B201_GOZLIN_UDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_FREDERIC",
+      "take": [
+        "NOTE Saint-Vanne necrology p135 and Saint-Vaast p10.",
+        "FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_ADALBERO",
+      "take": [
+        "NOTE Saint-Vanne139, Verdun204, Fulda Ann Nec MGH SS13 p206; alive1 Jun990 Gerbert letter173.",
+        "FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_HERMANN",
+      "take": [
+        "NOTE Saint-Vanne pp140–141 and Annales Blandinenses1029.",
+        "FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_GODEFROID",
+      "take": [
+        "NOTE Saint-Vanne p146 and Annales Blandinenses1023; Sigebert MGH SS6 p354 names father.",
+        "FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_GOZELO",
+      "take": [
+        "NOTE Merseburg necrology Althoff1984 p377 H10; Annales Laubienses/Leodienses MGH SS4 p19.",
+        "FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_ERMENGARDE_GODEFRID",
+      "take": [
+        "FAMC @F_LAA_B202_GODEFRID_ERMENGARDE@",
+        "FAMS @F_LAA_B202_HAMMERSTEIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_OTTO_HAMMERSTEIN",
+      "take": [
+        "FAMS @F_LAA_B202_HAMMERSTEIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B202_MARIE_CHALUPKA",
+      "take": [
+        "FAMS @F_LAA_B202_WALENTY_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036578328",
+      "take": [
+        "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "BAPM"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350036578515",
+      "take": [
+        "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "NAME Philip Jöransson /Olkkola/"
       ],
       "drop": []
     }
@@ -76136,7 +76217,37 @@
     },
     {
       "id": "F_LAA_B201_GODEFRID_MATHILDE",
+      "take": [
+        "CHIL @I_LAA_B202_GODEFRID_FREDERIC@",
+        "SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "CHIL @I_LAA_B202_GODEFRID_ADALBERO@",
+        "CHIL @I_LAA_B202_GODEFRID_HERMANN@",
+        "CHIL @I_LAA_B202_GODEFRID_GODEFROID@",
+        "CHIL @I_LAA_B202_GODEFRID_GOZELO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B202_GODEFRID_ERMENGARDE",
       "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B202_HAMMERSTEIN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B202_WALENTY_MARIE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F1550",
+      "take": [
+        "SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "NOTE 1739 baptism explicitly names father Philip Jöransson. Mother/witness handwriting requires independent household or marriage corroboration; inherited Valpuri maternity not confirmed from this scan."
+      ],
       "drop": []
     }
   ],

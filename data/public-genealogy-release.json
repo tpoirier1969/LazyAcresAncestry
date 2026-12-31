@@ -5977,7 +5977,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 1836\n2 PLAC Ślachcino, Posen, Prussia (now Poland)\n2 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@",
         "1 FAMC @F2126@",
-        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@"
+        "1 SOUR @S_LAA_NIETRZANOWO_OLEJNICZAK_WALENTY_1836@",
+        "1 FAMS @F_LAA_B202_WALENTY_MARIE@",
+        "1 SOUR @S_LAA_B202_BASIA_3375301@"
       ]
     },
     {
@@ -135184,7 +135186,8 @@
         "1 SOUR @S_LAA_B201_GOZLIN@",
         "1 FAMC @F_LAA_B201_GOZLIN_UDA@",
         "1 SOUR @S_LAA_B201_GODEFRID_MATHILDE@",
-        "1 FAMS @F_LAA_B201_GODEFRID_MATHILDE@"
+        "1 FAMS @F_LAA_B201_GODEFRID_MATHILDE@",
+        "1 FAMS @F_LAA_B202_GODEFRID_ERMENGARDE@"
       ]
     },
     {
@@ -135199,6 +135202,131 @@
         "1 DEAT\n2 DATE 23 JAN 989",
         "1 SOUR @S_LAA_B201_GOZLIN@",
         "1 FAMC @F_LAA_B201_GOZLIN_UDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_FREDERIC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Frédéric (Friedrich) /of Verdun/ Count of Verdun",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 6 JAN 1022",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_ADALBERO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adalbero /of Verdun/ Bishop of Verdun",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 18 APR 991",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_HERMANN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermann (Hezelo) /of Eename/ Count",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 28 MAY 1029",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_GODEFROID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Godefroid (Gottfried) /of Lower Lorraine/ Duke",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 27 SEP 1023",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_GODEFRID_GOZELO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gozelo (Gozlin I) /of Lorraine/ Duke",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 19 APR 1044",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 FAMC @F_LAA_B201_GODEFRID_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_ERMENGARDE_GODEFRID",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ermengarde //",
+        "1 SEX F",
+        "1 DEAT\n2 DATE BEF 5 JAN 1043",
+        "1 SOUR @S_LAA_B202_ERMENGARDE@",
+        "1 FAMC @F_LAA_B202_GODEFRID_ERMENGARDE@",
+        "1 FAMS @F_LAA_B202_HAMMERSTEIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_OTTO_HAMMERSTEIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto /of Hammerstein/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1036",
+        "1 SOUR @S_LAA_B202_ERMENGARDE@",
+        "1 FAMS @F_LAA_B202_HAMMERSTEIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B202_MARIE_CHALUPKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Chałupka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1842",
+        "1 SOUR @S_LAA_B202_BASIA_3375301@",
+        "1 FAMS @F_LAA_B202_WALENTY_MARIE@"
+      ]
+    },
+    {
+      "id": "I350036578328",
+      "kind": "INDI",
+      "before": "6450e687589fdc7380ea134eb618b1d433db1b6094044000b4eabbe82e76aadb",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "1 BAPM\n2 DATE 6 APR 1739\n2 PLAC Olkkola, Jämsä, Finland"
+      ]
+    },
+    {
+      "id": "I350036578515",
+      "kind": "INDI",
+      "before": "234c5360b451f3352acc72b32239dcd0155b2581896cf06df5f1e901d9bc1b62",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@",
+        "1 NAME Philip Jöransson /Olkkola/"
       ]
     },
     {
@@ -184958,7 +185086,56 @@
       "add": [
         "1 HUSB @I_LAA_B201_GODEFRIDUS@",
         "1 WIFE @I_LAA_B194_MATHILDE_SAXONY@",
-        "1 SOUR @S_LAA_B201_GODEFRID_MATHILDE@"
+        "1 SOUR @S_LAA_B201_GODEFRID_MATHILDE@",
+        "1 CHIL @I_LAA_B202_GODEFRID_FREDERIC@",
+        "1 SOUR @S_LAA_B202_GODEFRID_FIVE_SONS@",
+        "1 CHIL @I_LAA_B202_GODEFRID_ADALBERO@",
+        "1 CHIL @I_LAA_B202_GODEFRID_HERMANN@",
+        "1 CHIL @I_LAA_B202_GODEFRID_GODEFROID@",
+        "1 CHIL @I_LAA_B202_GODEFRID_GOZELO@"
+      ]
+    },
+    {
+      "id": "F_LAA_B202_GODEFRID_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B201_GODEFRIDUS@",
+        "1 CHIL @I_LAA_B202_ERMENGARDE_GODEFRID@",
+        "1 SOUR @S_LAA_B202_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B202_HAMMERSTEIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B202_OTTO_HAMMERSTEIN@",
+        "1 WIFE @I_LAA_B202_ERMENGARDE_GODEFRID@",
+        "1 SOUR @S_LAA_B202_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B202_WALENTY_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_OLEJNICZAK_WALENTY_1836@",
+        "1 WIFE @I_LAA_B202_MARIE_CHALUPKA@",
+        "1 MARR\n2 DATE 1893\n2 PLAC Środa, Poland",
+        "1 SOUR @S_LAA_B202_BASIA_3375301@"
+      ]
+    },
+    {
+      "id": "F1550",
+      "kind": "FAM",
+      "before": "1519b4b490e9fbed2467b539e176a1be642c144cd88a51f123dad77bef1b2438",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B202_JAMSA_JONAS1739@"
       ]
     },
     {
@@ -189633,6 +189810,16 @@
       "add": [
         "1 TITL Nietrzanowo baptism register — Walenty /Olejniczak/",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/1482797#scan32"
+      ]
+    },
+    {
+      "id": "S_LAA_B202_BASIA_3375301",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA archive index 3375301, Środa 1893 civil marriage age57/51 parents Franz Olejniczak and Cecilia Bogdańska deceased; Marie Chałupka parents Michael Chałupka/Julianna Kaczmarek deceased AP1965/3/59 scan60; original not inspected",
+        "1 WWW https://www.basia.famula.pl/record/NTNfMTk2NV8zXzU5XzYwXzFfX18xODkzX2NmYzFmNGRiYWMzMDgwMzAyODNjMjQxM2NlZGVjN2FjX3VzY19i"
       ]
     },
     {
@@ -239782,6 +239969,36 @@
       "add": [
         "1 TITL Genealogia comitum Flandriae Bertiniana MGH SS9 p306 names Mathildis widow of Baldwin III and husband Godfrey; Vita Richardi MGH SS11 p285 sons; MGH DD OIII p656 no238 alive6Apr997, Saint-Vanne necrology p145 death3Sep year unknown",
         "1 WWW https://fasg.org/projects/henryproject/data/godef002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B202_GODEFRID_FIVE_SONS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Vita Richardi Abb. S. Vitoni Virdunensis MGH SS11 p285 and Gesta episcoporum Virdunensium continuation c9 MGH SS4 p48 name five sons of Godfrey and Mathilde; Genealogia Flandriae SS9 p306 three; precise death citations Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/godef002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B202_ERMENGARDE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL MGH Constitutiones1 p639 and Vita Poppo c19 MGH SS11 p305 identify Ermengarde as Godfrey’s daughter; MGH DD HIII p127 no100 5Jan1043 death bound; mother not stated",
+        "1 WWW https://fasg.org/projects/henryproject/data/godef002.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B202_JAMSA_JONAS1739",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä birth register 1732–1754 TK452 scan85 manuscript p75 entry26: Jonas born4 Apr, baptized6 Apr1739 Olkola; father Philip Jöransson; handwriting ambiguous on mother/witness",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1732-1754_tk452/85.htm"
       ]
     },
     {

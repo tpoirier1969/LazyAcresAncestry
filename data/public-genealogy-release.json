@@ -141520,7 +141520,8 @@
       "add": [
         "1 DEAT\n2 DATE 1897\n2 PLAC Mieszków, Poland",
         "1 SOUR @S_LAA_B226_FRAN_DEATH@",
-        "1 FAMS @F_LAA_B226_FRAN_KUBICKA@"
+        "1 FAMS @F_LAA_B226_FRAN_KUBICKA@",
+        "1 SOUR @S_LAA_B227_WILKOWYJA@"
       ]
     },
     {
@@ -141532,7 +141533,9 @@
         "1 NAME Marianna /Kubicka/",
         "1 SEX F",
         "1 SOUR @S_LAA_B226_FRAN_DEATH@",
-        "1 FAMS @F_LAA_B226_FRAN_KUBICKA@"
+        "1 FAMS @F_LAA_B226_FRAN_KUBICKA@",
+        "1 SOUR @S_LAA_B227_WILKOWYJA@",
+        "1 BIRT\n2 DATE ABT 1827"
       ]
     },
     {
@@ -141559,7 +141562,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1855",
         "1 SOUR @S_LAA_B226_JULIANNE@",
-        "1 FAMS @F_LAA_B226_JULIANNE@"
+        "1 FAMS @F_LAA_B226_JULIANNE@",
+        "1 DEAT\n2 DATE 1904\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_STASZAK_D@"
       ]
     },
     {
@@ -141876,6 +141881,188 @@
         "1 DEAT\n2 DATE 1966",
         "1 SOUR @S_LAA_B226_TEKLA_M@",
         "1 FAMS @F_LAA_B226_TEKLA_ROS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_MARIANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Staszak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1884\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_MARIANNA_B@",
+        "1 SOUR @S_LAA_B227_MARIANNA_M@",
+        "1 FAMC @F_LAA_B226_JULIANNE@",
+        "1 FAMS @F_LAA_B227_MARIANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_MARIANNA_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anton /Kończal/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1887",
+        "1 SOUR @S_LAA_B227_MARIANNA_M@",
+        "1 FAMS @F_LAA_B227_MARIANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_JOZEF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Józef /Staszak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1892\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_JOZEF_B@",
+        "1 SOUR @S_LAA_B227_JOZEF_M@",
+        "1 FAMC @F_LAA_B226_JULIANNE@",
+        "1 FAMS @F_LAA_B227_JOZEF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_JOZEF_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Laskowska/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1891",
+        "1 SOUR @S_LAA_B227_JOZEF_M@",
+        "1 FAMS @F_LAA_B227_JOZEF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_STANISLAWA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisława /Staszak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1897\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_STANISLAWA_B@",
+        "1 SOUR @S_LAA_B227_STANISLAWA_M@",
+        "1 FAMC @F_LAA_B226_JULIANNE@",
+        "1 FAMS @F_LAA_B227_STANISLAWA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_STANISLAWA_SP",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maksymilian /Budzyń/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1892",
+        "1 SOUR @S_LAA_B227_STANISLAWA_M@",
+        "1 FAMS @F_LAA_B227_STANISLAWA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_PELAGIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pelagia /Izydorczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1894\n2 PLAC Mieszków, Poland",
+        "1 DEAT\n2 DATE 1897\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_PELAGIA_B@",
+        "1 SOUR @S_LAA_B227_PELAGIA_D@",
+        "1 FAMC @F_LAA_B226_LUDWIK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_MARIANNA_LUD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Izydorczyk/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1897\n2 PLAC Mieszków, Poland",
+        "1 DEAT\n2 DATE 1897\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_MARIANNA_LUD_B@",
+        "1 SOUR @S_LAA_B227_MARIANNA_LUD_D@",
+        "1 FAMC @F_LAA_B226_LUDWIK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_PIOTR_BAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Piotr /Banaszak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1920\n2 PLAC Mieszków, Poland",
+        "1 DEAT\n2 DATE 1920\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_PIOTR_B@",
+        "1 SOUR @S_LAA_B227_PIOTR_D@",
+        "1 FAMC @F_LAA_B226_MARIANNA_BAN@"
+      ]
+    },
+    {
+      "id": "I352459907792",
+      "kind": "INDI",
+      "before": "0cf2b1d5d55437a3b888eeda5295dd4fd02f9eec7b8f4ae4159485ccac62e956",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B227_PARHALAHTI_MARGTA@"
+      ]
+    },
+    {
+      "id": "I352459907748",
+      "kind": "INDI",
+      "before": "2075d563101854c6463b01a79a5f94b53133ab69c2693d920c818538b572776d",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B227_PARHALAHTI_THOMAS@",
+        "1 BURI\n2 DATE 15 JAN 1705\n2 PLAC Pyhäjoki, Finland",
+        "1 FAMS @F_LAA_B227_THOMAS_BRITA@",
+        "1 SOUR @S_LAA_B227_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B227_BRITA_ESKILS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Eskilsdotter/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B227_BRITA@",
+        "1 FAMS @F_LAA_B227_THOMAS_BRITA@"
+      ]
+    },
+    {
+      "id": "I352059633690",
+      "kind": "INDI",
+      "before": "895717ca3d874c6e23483940628bf894b9a53e52dba3e225b5fc67c9d8c3a5b1",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B227_HENRIK_CARIN@",
+        "1 SOUR @S_LAA_B227_HENRIK_DEATH@",
+        "1 BURI\n2 DATE 16 FEB 1746\n2 PLAC Pyhäjoki, Finland"
+      ]
+    },
+    {
+      "id": "I352059633691",
+      "kind": "INDI",
+      "before": "a3f7a24d51e5ac268cd6d5b4856bb1551f7f27b9d43207d3baeb84ad14255624",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B227_HENRIK_CARIN@"
       ]
     },
     {
@@ -193945,7 +194132,9 @@
         "1 CHIL @I_LAA_B226_LUDWIK@",
         "1 SOUR @S_LAA_B226_LUDWIK@",
         "1 CHIL @I_LAA_B226_STANISLAW@",
-        "1 SOUR @S_LAA_B226_STANISLAW@"
+        "1 SOUR @S_LAA_B226_STANISLAW@",
+        "1 MARR\n2 DATE 1846\n2 PLAC Wilkowyja, Poland",
+        "1 SOUR @S_LAA_B227_WILKOWYJA@"
       ]
     },
     {
@@ -193957,7 +194146,13 @@
         "1 HUSB @I_LAA_B226_JULIANNE_SPOUSE@",
         "1 WIFE @I_LAA_B226_JULIANNE@",
         "1 MARR\n2 DATE 1883\n2 PLAC Mieszków, Poland",
-        "1 SOUR @S_LAA_B226_JULIANNE@"
+        "1 SOUR @S_LAA_B226_JULIANNE@",
+        "1 CHIL @I_LAA_B227_MARIANNA@",
+        "1 SOUR @S_LAA_B227_MARIANNA_B@",
+        "1 CHIL @I_LAA_B227_JOZEF@",
+        "1 SOUR @S_LAA_B227_JOZEF_B@",
+        "1 CHIL @I_LAA_B227_STANISLAWA@",
+        "1 SOUR @S_LAA_B227_STANISLAWA_B@"
       ]
     },
     {
@@ -194002,7 +194197,11 @@
         "1 WIFE @I_LAA_B226_LUDWIK_SPOUSE@",
         "1 MARR\n2 DATE BET 1893 AND 1894\n2 PLAC Mieszków, Poland",
         "1 SOUR @S_LAA_B226_LUDWIK@",
-        "1 SOUR @S_LAA_B226_LUDWIK_1894@"
+        "1 SOUR @S_LAA_B226_LUDWIK_1894@",
+        "1 CHIL @I_LAA_B227_PELAGIA@",
+        "1 SOUR @S_LAA_B227_PELAGIA_B@",
+        "1 CHIL @I_LAA_B227_MARIANNA_LUD@",
+        "1 SOUR @S_LAA_B227_MARIANNA_LUD_B@"
       ]
     },
     {
@@ -194041,7 +194240,9 @@
         "1 HUSB @I_LAA_B226_TOMASZ_BAN@",
         "1 WIFE @I_LAA_B226_KID_MARIANNA@",
         "1 MARR\n2 DATE 1914\n2 PLAC Mieszków, Poland",
-        "1 SOUR @S_LAA_B226_MARIANNA_M@"
+        "1 SOUR @S_LAA_B226_MARIANNA_M@",
+        "1 CHIL @I_LAA_B227_PIOTR_BAN@",
+        "1 SOUR @S_LAA_B227_PIOTR_B@"
       ]
     },
     {
@@ -194054,6 +194255,73 @@
         "1 WIFE @I_LAA_B226_TEKLA@",
         "1 MARR\n2 DATE 1914\n2 PLAC Żerków, Poland",
         "1 SOUR @S_LAA_B226_TEKLA_M@"
+      ]
+    },
+    {
+      "id": "F_LAA_B227_MARIANNA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B227_MARIANNA_SP@",
+        "1 WIFE @I_LAA_B227_MARIANNA@",
+        "1 MARR\n2 DATE 1913\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_MARIANNA_M@"
+      ]
+    },
+    {
+      "id": "F_LAA_B227_JOZEF",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B227_JOZEF@",
+        "1 WIFE @I_LAA_B227_JOZEF_SP@",
+        "1 MARR\n2 DATE 1921\n2 PLAC Książ Wielkopolski, Poland",
+        "1 SOUR @S_LAA_B227_JOZEF_M@"
+      ]
+    },
+    {
+      "id": "F_LAA_B227_STANISLAWA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B227_STANISLAWA_SP@",
+        "1 WIFE @I_LAA_B227_STANISLAWA@",
+        "1 MARR\n2 DATE 1918\n2 PLAC Mieszków, Poland",
+        "1 SOUR @S_LAA_B227_STANISLAWA_M@"
+      ]
+    },
+    {
+      "id": "F1780",
+      "kind": "FAM",
+      "before": "78c229c50adcf16ca5fcab132013e4575a085310869aa404afb1ec0161750e44",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B227_PARHALAHTI_MARGTA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B227_THOMAS_BRITA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I352459907748@",
+        "1 WIFE @I_LAA_B227_BRITA_ESKILS@",
+        "1 MARR\n2 DATE 12 NOV 1699\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B227_BRITA@"
+      ]
+    },
+    {
+      "id": "F1122",
+      "kind": "FAM",
+      "before": "98b4ae2af88cf090ce531d55498769fa9e4067f66a038af95305ddae051a1c9a",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 20 NOV 1692\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B227_HENRIK_CARIN@"
       ]
     },
     {
@@ -251010,6 +251278,16 @@
       ]
     },
     {
+      "id": "S_LAA_B227_WILKOWYJA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poznan Project Catholic Wilkowyja entry 14/1846: Franciscus Izydorczyk age24 and Marianna Kubicka age19, index transcription; original not inspected.",
+        "1 WWW https://poznan-project.psnc.pl/"
+      ]
+    },
+    {
       "id": "S_LAA_B226_JULIANNE",
       "kind": "SOUR",
       "before": null,
@@ -251017,6 +251295,16 @@
       "add": [
         "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 1682800, 720/2/29 scan12: Julianne recorded as Frąckowiak, age27 (possible previous marriage); both parents explicit.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954558#scan12"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_STASZAK_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: Mieszków death 1904 ID4218262, 720/3/97 scan56, Bartłomiej age49, parents Fabian and Marianna, wife Julianna Izydorczyk.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954366#scan56"
       ]
     },
     {
@@ -251265,7 +251553,7 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 4596968 773/1/73 scan174; exact parent pair",
+        "1 TITL BaSIA Żerków civil register index transcription (original scan not inspected): 4596968 773/1/73 scan174; exact parent pair",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962492#scan174"
       ]
     },
@@ -251275,7 +251563,7 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 4828762 773/3/82 scan63 age1; exact parent pair",
+        "1 TITL BaSIA Żerków civil register index transcription (original scan not inspected): 4828762 773/3/82 scan63 age1; exact parent pair",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962598#scan63"
       ]
     },
@@ -251285,7 +251573,7 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 1150980 773/1/61 scan218, Tekla daughter of Zofia and Andrzej",
+        "1 TITL BaSIA Żerków civil register index transcription (original scan not inspected): 1150980 773/1/61 scan218, Tekla daughter of Zofia and Andrzej",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962487#scan218"
       ]
     },
@@ -251295,8 +251583,178 @@
       "before": null,
       "drop": [],
       "add": [
-        "1 TITL BaSIA Mieszków civil register index transcription (original scan not inspected): 5083399 773/2/193 scan5, Tekla and Antoni Rosiejka 1914, marginal index numbers 1 and 2 give death dates 23Mar1966 and 30Jan1967, respectively; groom listed first, bride second; dates recorded to year pending original scan",
+        "1 TITL BaSIA Żerków civil register index transcription (original scan not inspected): 5083399 773/2/193 scan5, Tekla and Antoni Rosiejka 1914, marginal index numbers 1 and 2 give death dates 23Mar1966 and 30Jan1967, respectively; groom listed first, bride second; dates recorded to year pending original scan",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962520#scan5"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_MARIANNA_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 1220238 720/1/31 scan126; exact Staszak parent pair",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954484#scan126"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_MARIANNA_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 7095763 720/2/228 scan26; marriage and matching parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954555#scan26"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_JOZEF_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 1098631 720/1/55 scan41; exact Staszak parent pair",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954493#scan41"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_JOZEF_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 8488848 1879/2/270 scan33; marriage and matching parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/19560696#scan33"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_STANISLAWA_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 4243904 720/1/72 scan37; exact Staszak parent pair",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954499#scan37"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_STANISLAWA_M",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 7137779 720/2/301 scan69; marriage and matching parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32124336#scan69"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PELAGIA_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 3844668 720/1/63 scan124; parents Ludwik Izydorczyk and Marianna Kaczmarek",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954495#scan124"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PELAGIA_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 4217671 720/3/74 scan53 age2; matching parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954358#scan53"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_MARIANNA_LUD_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 4243943 720/1/72 scan76; parents Ludwik Izydorczyk and Marianna Kaczmarek",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954499#scan76"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_MARIANNA_LUD_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: 4217667 720/3/74 scan49 age7wk; matching parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11954358#scan49"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PIOTR_B",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: Mieszków birth 1920 ID7607450, 720/1/330 scan63, son of Tomasz Banaszak and Marianna Izydorczyk",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/38414848#scan63"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PIOTR_D",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA civil register index transcription, original uninspected: Mieszków death 1920 ID7176917, 720/3/317 scan35, age two days, same parents",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/32132033#scan35"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PARHALAHTI_MARGTA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki death register MKO1 p211 scan9: Thomas Persson Paralax’s wife Margta died 2 Apr 1695, age49; patronymic not safely read.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1691-1733_mko1/9.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_PARHALAHTI_THOMAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki death register MKO1 p228 scan26: Thomas Pehrsson Paralax died 4 Jan 1705, buried 15 Jan 1705.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1691-1733_mko1/26.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_BRITA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage register MKO1 scan5, 12 Nov 1699: Thomas Pehrsson Paralax and widow Brita Eskilsdotter; prior husband appears Herman, no proven identity with Ylivieska namesake.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/5.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_HENRIK_CARIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki marriage register MKO1 manuscript p294 scan2: 20 Nov 1692 Henrik Thomasson of Parhalahti and Carin Mattsdotter of same place.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/2.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B227_HENRIK_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki death register MKO2–3 p280 scan11: Henrik Thomasson died 7 Feb 1746 age77 years 14 days, buried 16 Feb 1746; inherited birth day not independently proved.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/11.htm"
       ]
     },
     {

@@ -136904,7 +136904,9 @@
         "1 SEX M",
         "1 DEAT\n2 DATE 15 JUL 1015\n2 PLAC Berestovo, Kyiv",
         "1 SOUR @S_LAA_B210_PRIMARY_CHRONICLE@",
-        "1 FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@"
+        "1 FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@",
+        "1 FAMC @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@"
       ]
     },
     {
@@ -137028,6 +137030,7 @@
       "kind": "INDI",
       "before": "077130a58e854599f7ff2f22f3f6925a2b55ae515ff7bef63843559a65df6e78",
       "drop": [
+        "1 FAMS @F1901@",
         "1 DEAT"
       ],
       "add": [
@@ -137046,16 +137049,12 @@
       "add": [
         "1 NAME Ingegerd /Olofsdotter/ of Sweden, Princess of Kyiv\n2 GIVN Ingegerd\n2 SURN Olofsdotter",
         "1 FAMC @F_LAA_B210_OLOF_ESTRID@",
-        "1 SOUR @S_LAA_B210_INGEGERD@"
-      ]
-    },
-    {
-      "id": "I350058608175",
-      "kind": "INDI",
-      "before": "02fbf4efc414fb9a2cbef3d0bcd1d965fbb2c17f250597973cdb85e370104520",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_B210_INGEGERD@"
+        "1 SOUR @S_LAA_B210_INGEGERD@",
+        "1 NAME Ingrid Olafsdr Van /Zweden/\n2 GIVN Ingrid Olafsdr Van\n2 SURN Zweden",
+        "1 BIRT\n2 DATE ABT 1000\n2 PLAC Sweden",
+        "1 DEAT\n2 DATE 10 FEB 1050",
+        "1 SOUR @S_LAA_B211_INGEGERD_VITALS@",
+        "1 SOUR @S_LAA_PRIOR_PUBLIC_CITATION_I350058608175@"
       ]
     },
     {
@@ -137097,6 +137096,112 @@
         "1 SOUR @S_LAA_B210_NISKA_MAGDALENA@",
         "1 CHR\n2 DATE 9 JAN 1723\n2 PLAC Oulu, Finland",
         "1 FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_SVIATOSLAV",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sviatoslav I /of Kyiv/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 972",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMS @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "1 FAMC @F_LAA_B211_IGOR_OLGA@",
+        "1 FAMS @F_LAA_B211_SVIATOSLAV_SONS@",
+        "1 SOUR @S_LAA_B211_CONSTANTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_MALUSHA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Malusha //",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMS @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "1 FAMC @F_LAA_B211_MALKO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_MALKO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Malko /of Liubech/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMS @F_LAA_B211_MALKO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_DOBRYNIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dobrynia //",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMC @F_LAA_B211_MALKO@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_IGOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Igor /of Kyiv/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 945\n2 PLAC Iskorosten",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMS @F_LAA_B211_IGOR_OLGA@",
+        "1 SOUR @S_LAA_B211_CONSTANTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_OLGA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olga /of Kyiv/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 969",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMS @F_LAA_B211_IGOR_OLGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_YAROPOLK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yaropolk /Sviatoslavich/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 980",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B211_OLEG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Oleg /Sviatoslavich/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 977",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
       ]
     },
     {
@@ -187652,15 +187757,6 @@
       ]
     },
     {
-      "id": "F1901",
-      "kind": "FAM",
-      "before": "a42bacda211eb5ea5cfa30707a7842c0672707225c06f68a0405849efe586e78",
-      "drop": [],
-      "add": [
-        "1 SOUR @S_LAA_B210_INGEGERD@"
-      ]
-    },
-    {
       "id": "F_LAA_B210_NYLANDER_NISKA",
       "kind": "FAM",
       "before": null,
@@ -187670,6 +187766,55 @@
         "1 WIFE @I_LAA_B210_MARGARETA_NISKA@",
         "1 MARR\n2 DATE 20 APR 1729\n2 PLAC Oulu, Finland",
         "1 SOUR @S_LAA_B210_NISKA_MARGARETA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B211_SVIATOSLAV_MALUSHA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B211_SVIATOSLAV@",
+        "1 WIFE @I_LAA_B211_MALUSHA@",
+        "1 CHIL @I_LAA_B210_VLADIMIR@",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B211_MALKO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B211_MALKO@",
+        "1 CHIL @I_LAA_B211_MALUSHA@",
+        "1 CHIL @I_LAA_B211_DOBRYNIA@",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B211_IGOR_OLGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B211_IGOR@",
+        "1 WIFE @I_LAA_B211_OLGA@",
+        "1 CHIL @I_LAA_B211_SVIATOSLAV@",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@",
+        "1 SOUR @S_LAA_B211_CONSTANTINE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B211_SVIATOSLAV_SONS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B211_SVIATOSLAV@",
+        "1 CHIL @I_LAA_B211_YAROPOLK@",
+        "1 CHIL @I_LAA_B211_OLEG@",
+        "1 SOUR @S_LAA_B211_KYIV_CHRONICLE@"
       ]
     },
     {
@@ -243216,6 +243361,16 @@
       ]
     },
     {
+      "id": "S_LAA_B211_KYIV_CHRONICLE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Primary Chronicle entries 945–946, 969–972, 977–980; explicitly names Igor and Olga, son Sviatoslav, Vladimir and his mother Malusha, her father Malko of Liubech and brother Dobrynia.",
+        "1 WWW https://en.mouseia.org/read/primary-chronicle/trn_primary_chronicle_mouseia?view=original"
+      ]
+    },
+    {
       "id": "S_LAA_B210_ADAM_BREMEN",
       "kind": "SOUR",
       "before": null,
@@ -243233,6 +243388,16 @@
       "add": [
         "1 TITL Adam of Bremen Gesta II.37, Morkinskinna ch9 p.131, Snorri Olaf Haraldson III95; Ingegerd, daughter of Olof and Estrid, wife of Yaroslav of Kyiv.",
         "1 WWW https://fmg.ac/Projects/MedLands/RUSSIA,%20Rurik.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B211_INGEGERD_VITALS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Novikova et al., Starke Frauen des Mittelalters (2024), p.155, cites Hypatian Codex for 10 Feb 1050 death (1051 alternative chronology), estimated birth c1000; same variants Ingegerd/Ingigerd/Ingrid.",
+        "1 WWW https://epub.ub.uni-muenchen.de/108595/1/Novikova_et_al_Starke_Frauen_des_Mittelalters.pdf#page=155"
       ]
     },
     {
@@ -243263,6 +243428,16 @@
       "add": [
         "1 TITL Original Oulu births IK136 scan13 left last entry: Magdalena, born 7 Jan 1723, baptized 9 Jan, Johan Henriksson Niska and wife Anna Sinius.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/oulu/syntyneet-vihityt-kuolleet_1722-1729_tksrk_ik136/13.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B211_CONSTANTINE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Constantine VII Porphyrogenitus, De Administrando Imperio ch9 Moravcsik/Jenkins pp56–57 contemporary corroboration of Sviatoslav son of Igor.",
+        "1 WWW https://www.cristoraul.org/BYZANTIUM/Porphyrogenitus_De-Administrando-Imperio.pdf#page=64"
       ]
     },
     {
@@ -247545,6 +247720,22 @@
       "retire": true
     },
     {
+      "id": "I350058608175",
+      "kind": "INDI",
+      "before": "02fbf4efc414fb9a2cbef3d0bcd1d965fbb2c17f250597973cdb85e370104520",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F1901",
+      "kind": "FAM",
+      "before": "a42bacda211eb5ea5cfa30707a7842c0672707225c06f68a0405849efe586e78",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -247592,6 +247783,16 @@
       "add": [
         "1 TITL Finland, Select Baptisms, 1657-1890",
         "1 WWW https://www.ancestry.com/discoveryui-content/view/12466310:9863"
+      ]
+    },
+    {
+      "id": "S_LAA_PRIOR_PUBLIC_CITATION_I350058608175",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Web: Netherlands, GenealogieOnline Trees Index, 1000-2015",
+        "1 WWW https://www.ancestry.com/discoveryui-content/view/30435004:9289"
       ]
     }
   ],
@@ -248166,6 +248367,10 @@
     [
       "I352053173899",
       "I352053173337"
+    ],
+    [
+      "I350058608175",
+      "I352477595800"
     ]
   ],
   "aliasHistoricalYears": [

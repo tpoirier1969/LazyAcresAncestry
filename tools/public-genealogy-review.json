@@ -57808,7 +57808,9 @@
       "id": "I_LAA_B210_VLADIMIR",
       "take": [
         "OCCU Grand Prince of Kyiv",
-        "FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@"
+        "FAMS @F_LAA_B210_VLADIMIR_ROGNEDA@",
+        "FAMC @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "SOUR @S_LAA_B211_KYIV_CHRONICLE@"
       ],
       "drop": []
     },
@@ -57891,7 +57893,8 @@
         "NOTE Hypatian text gives 20 February 1054, Cross edition gives 19 February. Inherited October date is incorrect. Buried at St Sophia, Kyiv."
       ],
       "drop": [
-        "DEAT"
+        "DEAT",
+        "FAMS @F1901@"
       ]
     },
     {
@@ -57900,19 +57903,18 @@
         "FAMC @F_LAA_B210_OLOF_ESTRID@",
         "SOUR @S_LAA_B210_INGEGERD@",
         "NOTE Daughter of Swedish King Olof and Estrid; wife of Yaroslav of Kyiv (not Queen of Sweden). Imported Ingrid variant I350058608175 appears to be the same historical person; retain IDs pending media and dependency audit.",
-        "NAME Ingegerd /Olofsdotter/ of Sweden, Princess of Kyiv"
+        "NAME Ingegerd /Olofsdotter/ of Sweden, Princess of Kyiv",
+        "BIRT",
+        "DEAT",
+        "NOTE Inherited BIRT 1000 / Sweden; preserved provenance in source citation, exact birthplace/deathplace not established.",
+        "NOTE Inherited DEAT 10 Feb 1050 / Kiev, Ukraine, Russia; preserved provenance in source citation, exact birthplace/deathplace not established.",
+        "SOUR @S_LAA_B211_INGEGERD_VITALS@",
+        "_LAA_ALIAS @I350058608175@",
+        "NAME Ingrid Olafsdr Van /Zweden/"
       ],
       "drop": [
         "NAME Ingegerd /Olofsdotter/ Queen of Sweden"
       ]
-    },
-    {
-      "id": "I350058608175",
-      "take": [
-        "SOUR @S_LAA_B210_INGEGERD@",
-        "NOTE Duplicate candidate for documented Ingegerd Olofsdotter I352477595800, same historical wife of Yaroslav. Existing spouse pointers retained pending dependency-safe consolidation."
-      ],
-      "drop": []
     },
     {
       "id": "I_LAA_B210_MARGARETA_NISKA",
@@ -57935,6 +57937,71 @@
       "take": [
         "CHR",
         "FAMC @F_LAA_B208_JOHAN_ANNA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_SVIATOSLAV",
+      "take": [
+        "OCCU Prince of Kyiv",
+        "FAMS @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "FAMC @F_LAA_B211_IGOR_OLGA@",
+        "FAMS @F_LAA_B211_SVIATOSLAV_SONS@",
+        "SOUR @S_LAA_B211_CONSTANTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_MALUSHA",
+      "take": [
+        "FAMS @F_LAA_B211_SVIATOSLAV_MALUSHA@",
+        "FAMC @F_LAA_B211_MALKO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_MALKO",
+      "take": [
+        "FAMS @F_LAA_B211_MALKO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_DOBRYNIA",
+      "take": [
+        "FAMC @F_LAA_B211_MALKO@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_IGOR",
+      "take": [
+        "OCCU Prince of Kyiv",
+        "FAMS @F_LAA_B211_IGOR_OLGA@",
+        "SOUR @S_LAA_B211_CONSTANTINE@",
+        "NOTE The later Primary Chronicle identifies Rurik as father, but the early tradition is not independently corroborated. No exact parent asserted here."
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_OLGA",
+      "take": [
+        "OCCU Regent of Kyiv",
+        "FAMS @F_LAA_B211_IGOR_OLGA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_YAROPOLK",
+      "take": [
+        "FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B211_OLEG",
+      "take": [
+        "FAMC @F_LAA_B211_SVIATOSLAV_SONS@"
       ],
       "drop": []
     }
@@ -77838,15 +77905,31 @@
       "drop": []
     },
     {
-      "id": "F1901",
+      "id": "F_LAA_B210_NYLANDER_NISKA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B211_SVIATOSLAV_MALUSHA",
       "take": [
-        "SOUR @S_LAA_B210_INGEGERD@",
-        "NOTE Duplicate candidate for F1902; inherited husband/wife roles reversed. Do not interpret this as an additional historical marriage. Pending dependency audit."
+        "NOTE Parents explicitly named; no marriage asserted."
       ],
       "drop": []
     },
     {
-      "id": "F_LAA_B210_NYLANDER_NISKA",
+      "id": "F_LAA_B211_MALKO",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B211_IGOR_OLGA",
+      "take": [
+        "SOUR @S_LAA_B211_CONSTANTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B211_SVIATOSLAV_SONS",
       "take": [],
       "drop": []
     }
@@ -78286,7 +78369,9 @@
     "I352548094969",
     "F2717",
     "I352053173899",
-    "F2855"
+    "F2855",
+    "I350058608175",
+    "F1901"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -78365,7 +78450,8 @@
     "I352199685371",
     "I350146497626",
     "I352548094969",
-    "I352053173899"
+    "I352053173899",
+    "I350058608175"
   ],
   "retainAliasRecords": [
     {
@@ -78387,6 +78473,10 @@
     {
       "id": "I352053173899",
       "url": "https://www.ancestry.com/discoveryui-content/view/12466310:9863"
+    },
+    {
+      "id": "I350058608175",
+      "url": "https://www.ancestry.com/discoveryui-content/view/30435004:9289"
     }
   ],
   "publicSourceLinks": [

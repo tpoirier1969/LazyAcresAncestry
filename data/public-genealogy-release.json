@@ -130015,7 +130015,10 @@
         "1 SEX F",
         "1 BIRT\n2 DATE BEF 996",
         "1 SOUR @S_LAA_B188_NORMANDY_RICHARD_II@",
-        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "1 FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "1 FAMS @F_LAA_B190_GEOFFROY_HAWISE@",
+        "1 DEAT\n2 DATE 1034",
+        "1 SOUR @S_LAA_B190_HAWISE_GEOFFROY@"
       ]
     },
     {
@@ -130272,7 +130275,10 @@
         "1 DEAT\n2 DATE BEF 5 FEB 978",
         "1 SOUR @S_LAA_B189_EMMA_AQUITAINE@",
         "1 SOUR @S_LAA_B189_EMMA_CHARTRE@",
-        "1 FAMS @F_LAA_B189_THIBAUT_LEDGARDE@"
+        "1 FAMS @F_LAA_B189_THIBAUT_LEDGARDE@",
+        "1 FAMC @F_LAA_B190_THIBAUT_ELDER@",
+        "1 SOUR @S_LAA_B190_THIBAUT_ELDER@",
+        "1 SOUR @S_LAA_B190_LEDGARDE_RICHARD@"
       ]
     },
     {
@@ -130379,16 +130385,28 @@
       "before": "6289d43e5efaad236c28153922dbe9733bc2d515bd151933fa7e813b82384b33",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "1 SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "1 SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "1 SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
       ]
     },
     {
       "id": "I350117766605",
       "kind": "INDI",
       "before": "01b6484be9267fe58665351cfed89db83e224c40466a1b82a17e9958b58886ac",
-      "drop": [],
+      "drop": [
+        "1 NAME Maria Matintr. /Perttula/",
+        "1 NAME Maria /Martdr/"
+      ],
       "add": [
-        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "1 NAME Maria Mårtensdotter //",
+        "1 NAME Maria Matintr. /Perttula/\n2 GIVN Maria Matintr.\n2 SURN Perttula",
+        "1 NAME Maria /Martdr/\n2 GIVN Maria\n2 SURN Martdr",
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "1 SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "1 SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "1 SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
       ]
     },
     {
@@ -130397,7 +130415,293 @@
       "before": "609e2ad1a8794540d5d6923e0da55df1053784d05363d4d6ef72c2964fb00360",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "1 SOUR @S_LAA_B190_SIEVI_SIMON_1735@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_THIBAUT_ELDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thibaut l’Ancien /de Blois/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 944",
+        "1 DEAT\n2 DATE ABT 944\n2 PLAC Tours, France",
+        "1 SOUR @S_LAA_B190_THIBAUT_ELDER@",
+        "1 FAMS @F_LAA_B190_THIBAUT_ELDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_JUHEL_BERENGER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Juhel Bérenger /de Rennes/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 972",
+        "1 SOUR @S_LAA_B190_CONAN@",
+        "1 FAMS @F_LAA_B190_JUHEL_CONAN@"
+      ]
+    },
+    {
+      "id": "I352545058709",
+      "kind": "INDI",
+      "before": "792aa2bafbe962820cf012031a30448c2a73e688ecf72f9585cde49ca23bcf21",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 27 JUN 992\n2 PLAC France",
+        "1 SOUR @S_LAA_B190_CONAN@",
+        "1 FAMC @F_LAA_B190_JUHEL_CONAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_BRETAGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy I /de Bretagne/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1026",
+        "1 SOUR @S_LAA_B190_REDON@",
+        "1 FAMC @F801@",
+        "1 SOUR @S_LAA_B190_ANJOU_GENEALOGIE@",
+        "1 FAMS @F_LAA_B190_GEOFFROY_HAWISE@"
+      ]
+    },
+    {
+      "id": "I352545059150",
+      "kind": "INDI",
+      "before": "4fb0f83d1e6cd64f5f76d3a08fb0525b274c761294e9cc768990f01171db4731",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B190_ANJOU_GENEALOGIE@",
+        "1 FAMC @F_LAA_B190_GEOFFROY_ERMENGARDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_ANJOU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy I Grisegonelle /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 966",
+        "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@",
+        "1 FAMS @F_LAA_B190_GEOFFROY_ERMENGARDE@",
+        "1 FAMS @F_LAA_B190_GEOFFROY_ADELE@",
+        "1 FAMC @F_LAA_B190_FOULQUES_GERBERGE@",
+        "1 DEAT\n2 DATE 21 JUL 987\n2 PLAC Marçon, France"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_ADELE_TROYES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adèle /de Troyes/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 974",
+        "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@",
+        "1 FAMS @F_LAA_B190_GEOFFROY_ADELE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geoffroy /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 974",
+        "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@",
+        "1 FAMC @F_LAA_B190_GEOFFROY_ADELE@"
+      ]
+    },
+    {
+      "id": "I352548095537",
+      "kind": "INDI",
+      "before": "41d91f8d53730e90678b272a7e4185cc8fdaf242d436fdc9fa0a5dc2969e9332",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B190_GEOFFROY_ADELE@",
+        "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_FOULQUES_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Foulques II /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 966",
+        "1 DEAT\n2 DATE BEF 19 JUN 966",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
+        "1 FAMS @F_LAA_B190_FOULQUES_GERBERGE@",
+        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GERBERGE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerberge //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 966",
+        "1 DEAT\n2 DATE BEF 19 JUN 966",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
+        "1 FAMS @F_LAA_B190_FOULQUES_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GUY_ABBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guy (Widdo) /d’Anjou/ Abbot",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 966",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
+        "1 FAMC @F_LAA_B190_FOULQUES_GERBERGE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_FOULQUES_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Foulques I /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMS @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "1 FAMS @F_LAA_B190_FOULQUES_INGELGER@",
+        "1 FAMC @F_LAA_B190_INGELGER_FOULQUES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_ROSCILLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Roscilla //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMS @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "1 FAMC @F_LAA_B190_GARNIER_ROSCILLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GUY_FOULQUES_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guy /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_INGELGER_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ingelger /d’Anjou/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 DEAT\n2 DATE BEF 930",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMC @F_LAA_B190_FOULQUES_INGELGER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_INGELGER_ELDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ingelger //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 DEAT\n2 DATE BEF 930",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMS @F_LAA_B190_INGELGER_FOULQUES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GARNIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Garnier (Warner) //",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 DEAT\n2 DATE BEF 930",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMS @F_LAA_B190_GARNIER_ROSCILLA@",
+        "1 FAMS @F_LAA_B190_GARNIER_TESCENDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_TESCENDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tescenda //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 929",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@",
+        "1 FAMS @F_LAA_B190_GARNIER_TESCENDA@"
+      ]
+    },
+    {
+      "id": "I350117766607",
+      "kind": "INDI",
+      "before": "e560caf107725454961174f57da748c8dfc615d875efc18cbbc3bf155701e86c",
+      "drop": [
+        "1 NAME Anna Antintr. /Oferman I. Polus/",
+        "1 NAME Maria /Ofverman/",
+        "1 NAME Maria Antintr.  /Öfverman (Polus)/"
+      ],
+      "add": [
+        "1 NAME Maria Andersdotter /Öfverman (Polus)/",
+        "1 NAME Anna Antintr. /Oferman I. Polus/\n2 GIVN Anna Antintr.\n2 SURN Oferman I. Polus",
+        "1 NAME Maria /Ofverman/\n2 GIVN Maria\n2 SURN Ofverman",
+        "1 NAME Maria Antintr.  /Öfverman (Polus)/\n2 GIVN Maria Antintr. \n2 SURN Öfverman (Polus)",
+        "1 SOUR @S_LAA_B190_SIEVI_MARIA_1737@"
+      ]
+    },
+    {
+      "id": "I350117766611",
+      "kind": "INDI",
+      "before": "9e73b89f02b12bc205f29c90bd59b90645e74a2a1c6b4ed5701c45723bf81d9c",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
       ]
     },
     {
@@ -178544,7 +178848,149 @@
       "before": "587ed94afa8b121b6a177cc4e108db1d7281e735fb4c488175cc1c748aa67cf5",
       "drop": [],
       "add": [
-        "1 SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "1 SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "1 SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "1 SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "1 SOUR @S_LAA_B190_SIEVI_LUCAS_1738@",
+        "1 SOUR @S_LAA_B190_PYHAJOKI_MARR_1711@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_THIBAUT_ELDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_THIBAUT_ELDER@",
+        "1 CHIL @I_LAA_B189_THIBAUT_BLOIS@",
+        "1 SOUR @S_LAA_B190_THIBAUT_ELDER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_JUHEL_CONAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_JUHEL_BERENGER@",
+        "1 CHIL @I352545058709@",
+        "1 SOUR @S_LAA_B190_CONAN@"
+      ]
+    },
+    {
+      "id": "F801",
+      "kind": "FAM",
+      "before": "e7adbab27c08ac4b52e7fcfc2bc3385c1e1605b7e7238bad1bfbba7a9db3382b",
+      "drop": [],
+      "add": [
+        "1 CHIL @I_LAA_B190_GEOFFROY_BRETAGNE@",
+        "1 SOUR @S_LAA_B190_REDON@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_HAWISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_GEOFFROY_BRETAGNE@",
+        "1 WIFE @I_LAA_B188_HAWISE_RICHARD_I@",
+        "1 SOUR @S_LAA_B190_HAWISE_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_ERMENGARDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_GEOFFROY_ANJOU@",
+        "1 CHIL @I352545059150@",
+        "1 SOUR @S_LAA_B190_ANJOU_GENEALOGIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_ADELE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_GEOFFROY_ANJOU@",
+        "1 WIFE @I_LAA_B190_ADELE_TROYES@",
+        "1 CHIL @I352548095537@",
+        "1 CHIL @I_LAA_B190_GEOFFROY_JR@",
+        "1 SOUR @S_LAA_B190_ANGERS_GEOFFROY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_GERBERGE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_FOULQUES_II@",
+        "1 WIFE @I_LAA_B190_GERBERGE@",
+        "1 CHIL @I_LAA_B190_GEOFFROY_ANJOU@",
+        "1 CHIL @I_LAA_B190_GUY_ABBE@",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_966@",
+        "1 SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_ROSCILLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_FOULQUES_I@",
+        "1 WIFE @I_LAA_B190_ROSCILLA@",
+        "1 CHIL @I_LAA_B190_FOULQUES_II@",
+        "1 CHIL @I_LAA_B190_GUY_FOULQUES_I@",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_INGELGER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_FOULQUES_I@",
+        "1 CHIL @I_LAA_B190_INGELGER_JR@",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_INGELGER_FOULQUES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_INGELGER_ELDER@",
+        "1 CHIL @I_LAA_B190_FOULQUES_I@",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_GARNIER_ROSCILLA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_GARNIER@",
+        "1 CHIL @I_LAA_B190_ROSCILLA@",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
+      ]
+    },
+    {
+      "id": "F_LAA_B190_GARNIER_TESCENDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B190_GARNIER@",
+        "1 WIFE @I_LAA_B190_TESCENDA@",
+        "1 SOUR @S_LAA_B190_FOULQUES_CHARTER_929@"
       ]
     },
     {
@@ -231221,6 +231667,16 @@
       ]
     },
     {
+      "id": "S_LAA_B190_HAWISE_GEOFFROY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Normannorum Ducum IV.18, Hawise daughter of Richard I and Gunnor, married Geoffrey of Brittany; Henry Project",
+        "1 WWW https://fasg.org/projects/henryproject/data/richa000.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B188_PYHAJOKI_MARR1713",
       "kind": "SOUR",
       "before": null,
@@ -231301,6 +231757,26 @@
       ]
     },
     {
+      "id": "S_LAA_B190_THIBAUT_ELDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL ca944 Saint-Martin de Tours charter, Mabille Pancarte noire no143, elder Thibaut father of younger Thibaut; original transcription",
+        "1 WWW https://werkstatt.formulae.uni-hamburg.de/texts/urn:cts:formulae:pancarte_noire.mabille0143.lat001/passage/all"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_LEDGARDE_RICHARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ledgarde ca980 charter, Jubainville 1859 proofs XXVIII pp461–462; deceased bishop Richard brother of Thibaut, Richildis his mother",
+        "1 WWW https://epistolae.ctl.columbia.edu/letter/840.html"
+      ]
+    },
+    {
       "id": "S_LAA_B189_HERBERT_II",
       "kind": "SOUR",
       "before": null,
@@ -231328,6 +231804,106 @@
       "add": [
         "1 TITL Sievi RK1734–39 MKO2–3 scan32 pp61–62, original, soldier Anders Öfverman, wife Maria Mårtensdotter and son Simon",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/sievi/rippikirja_1734-1739_mko2-3/32.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_SIEVI_SIMON_1735",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sievi births 1722–36 MKO1 scan17, 17 Mar1735 Simon, soldier Anders Öfverman and Maria Mårtensdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/sievi/syntyneet_1722-1736_mko1/17.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_SIEVI_MARIA_1737",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sievi births 1736–49 MKO2 scan3 p5 no6, child born 27 Mar and baptized 29 Mar1737 Maria, Anders Öfverman and Maria Mårtensdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/sievi/syntyneet_1736-1749_mko2/3.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_SIEVI_LUCAS_1738",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Sievi births 1736–49 MKO2 scan8 p15 no20, born 15 Sep1738 Lucas, baptized 1 Oct, parents Anders and Maria Mårtensdotter",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/sievi/syntyneet_1736-1749_mko2/8.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_CONAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL John XIII papal letter 965–972 PL135 col990 and Chron. Saint-Michel RHF10 p175 identify Conan son of Juhel alias Bérenger; death 27 Jun 992",
+        "1 WWW https://fasg.org/projects/henryproject/data/conan000.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_REDON",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Redon charter 22 Mar1026 Courson1863 no296, names Conan’s son Geoffroy; Alain confirms donation",
+        "1 WWW https://telma.irht.cnrs.fr/chartes/109828"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_ANJOU_GENEALOGIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Poupardin 1900 p208, eleventh-century Angevin genealogy identifies Ermengarde and father Geoffroy I, with daughter Judith",
+        "1 WWW https://www.persee.fr/doc/mefr_0223-4874_1900_num_20_1_6217"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_ANGERS_GEOFFROY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Henry Project Geoffroy I, Rodulfus Glaber II.3; Saint-Aubin d’Angers charters 966 and 974",
+        "1 WWW https://fasg.org/projects/henryproject/data/geoff001.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_SAINT_AUBIN_966",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Saint-Aubin d’Angers charter March966 Broussillon no224 names Geoffroy and brother Guy, father Foulques II and mother Gerberge",
+        "1 WWW https://telma-chartes.irht.cnrs.fr/120949"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_SAINT_AUBIN_JUN966",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 19 Jun966 charter no2 names parents Foulques II and Gerberge; memorial",
+        "1 WWW https://telma-chartes.irht.cnrs.fr/chartae-galliae.php/120730"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_FOULQUES_CHARTER_929",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 929–930 Saint-Aubin charter, Broussillon I pp203–204; Foulques with wife Roscilla, sons Guy/Foulques, deceased father and son Ingelger, father-in-law Warner",
+        "1 WWW https://telma.irht.cnrs.fr/chartes/120902"
       ]
     },
     {
@@ -231678,6 +232254,16 @@
       "add": [
         "1 TITL Cluny III no2680 p709, 1010/11 names Archambaud II and Ermengarde.",
         "1 WWW https://deeds.utsc.utoronto.ca/charters/02162680"
+      ]
+    },
+    {
+      "id": "S_LAA_B190_PYHAJOKI_MARR_1711",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki marriages 1691–1733 MKO1 scan9 p309, 1711 entry for Anders Lucas Pollus; bride patronymic appears Thomasdotter, not Mårtensdotter; reading and linkage unresolved",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/vihityt_1691-1733_mko1/9.htm"
       ]
     },
     {

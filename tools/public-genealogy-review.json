@@ -53590,7 +53590,10 @@
     {
       "id": "I_LAA_B188_HAWISE_RICHARD_I",
       "take": [
-        "FAMC @F_LAA_B188_RICHARD_GUNNOR@"
+        "FAMC @F_LAA_B188_RICHARD_GUNNOR@",
+        "FAMS @F_LAA_B190_GEOFFROY_HAWISE@",
+        "DEAT",
+        "SOUR @S_LAA_B190_HAWISE_GEOFFROY@"
       ],
       "drop": []
     },
@@ -53760,7 +53763,11 @@
       "id": "I_LAA_B189_THIBAUT_BLOIS",
       "take": [
         "SOUR @S_LAA_B189_EMMA_CHARTRE@",
-        "FAMS @F_LAA_B189_THIBAUT_LEDGARDE@"
+        "FAMS @F_LAA_B189_THIBAUT_LEDGARDE@",
+        "FAMC @F_LAA_B190_THIBAUT_ELDER@",
+        "SOUR @S_LAA_B190_THIBAUT_ELDER@",
+        "SOUR @S_LAA_B190_LEDGARDE_RICHARD@",
+        "NOTE Ledgarde’s ca980 charter names his deceased brother bishop Richard; his brother’s mother Richildis is not established as Thibaut’s mother."
       ],
       "drop": []
     },
@@ -53824,21 +53831,202 @@
     {
       "id": "I350117766602",
       "take": [
-        "SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
       ],
       "drop": []
     },
     {
       "id": "I350117766605",
       "take": [
-        "SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "SOUR @S_LAA_B190_SIEVI_LUCAS_1738@",
+        "NAME",
+        "NOTE Three original baptisms identify patronymic Mårtensdotter. Inherited Perttula/Mattsdotter identity and early marriage remain unverified."
       ],
-      "drop": []
+      "drop": [
+        "NAME"
+      ]
     },
     {
       "id": "I350117766609",
       "take": [
-        "SOUR @S_LAA_B189_SIEVI_RK1734@"
+        "SOUR @S_LAA_B189_SIEVI_RK1734@",
+        "SOUR @S_LAA_B190_SIEVI_SIMON_1735@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_THIBAUT_ELDER",
+      "take": [
+        "FAMS @F_LAA_B190_THIBAUT_ELDER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_JUHEL_BERENGER",
+      "take": [
+        "FAMS @F_LAA_B190_JUHEL_CONAN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352545058709",
+      "take": [
+        "DEAT",
+        "SOUR @S_LAA_B190_CONAN@",
+        "FAMC @F_LAA_B190_JUHEL_CONAN@"
+      ],
+      "drop": [
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_BRETAGNE",
+      "take": [
+        "FAMC @F801@",
+        "SOUR @S_LAA_B190_ANJOU_GENEALOGIE@",
+        "FAMS @F_LAA_B190_GEOFFROY_HAWISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352545059150",
+      "take": [
+        "SOUR @S_LAA_B190_ANJOU_GENEALOGIE@",
+        "FAMC @F_LAA_B190_GEOFFROY_ERMENGARDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_ANJOU",
+      "take": [
+        "FAMS @F_LAA_B190_GEOFFROY_ERMENGARDE@",
+        "FAMS @F_LAA_B190_GEOFFROY_ADELE@",
+        "FAMC @F_LAA_B190_FOULQUES_GERBERGE@",
+        "DEAT",
+        "SOUR @S_LAA_B190_ANGERS_GEOFFROY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_ADELE_TROYES",
+      "take": [
+        "FAMS @F_LAA_B190_GEOFFROY_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GEOFFROY_JR",
+      "take": [
+        "FAMC @F_LAA_B190_GEOFFROY_ADELE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I352548095537",
+      "take": [
+        "FAMC @F_LAA_B190_GEOFFROY_ADELE@",
+        "SOUR @S_LAA_B190_ANGERS_GEOFFROY@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_FOULQUES_II",
+      "take": [
+        "SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
+        "FAMS @F_LAA_B190_FOULQUES_GERBERGE@",
+        "FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GERBERGE",
+      "take": [
+        "SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@",
+        "FAMS @F_LAA_B190_FOULQUES_GERBERGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GUY_ABBE",
+      "take": [
+        "FAMC @F_LAA_B190_FOULQUES_GERBERGE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_FOULQUES_I",
+      "take": [
+        "FAMS @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "FAMS @F_LAA_B190_FOULQUES_INGELGER@",
+        "FAMC @F_LAA_B190_INGELGER_FOULQUES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_ROSCILLA",
+      "take": [
+        "FAMS @F_LAA_B190_FOULQUES_ROSCILLA@",
+        "FAMC @F_LAA_B190_GARNIER_ROSCILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GUY_FOULQUES_I",
+      "take": [
+        "FAMC @F_LAA_B190_FOULQUES_ROSCILLA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_INGELGER_JR",
+      "take": [
+        "FAMC @F_LAA_B190_FOULQUES_INGELGER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_INGELGER_ELDER",
+      "take": [
+        "FAMS @F_LAA_B190_INGELGER_FOULQUES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_GARNIER",
+      "take": [
+        "FAMS @F_LAA_B190_GARNIER_ROSCILLA@",
+        "FAMS @F_LAA_B190_GARNIER_TESCENDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B190_TESCENDA",
+      "take": [
+        "FAMS @F_LAA_B190_GARNIER_TESCENDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I350117766607",
+      "take": [
+        "SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "NAME",
+        "NOTE Baptism explicitly names Maria; inherited Anna form and 19 February 1741 death have not been corroborated."
+      ],
+      "drop": [
+        "NAME"
+      ]
+    },
+    {
+      "id": "I350117766611",
+      "take": [
+        "SOUR @S_LAA_B190_SIEVI_LUCAS_1738@"
       ],
       "drop": []
     }
@@ -72323,8 +72511,77 @@
       "id": "F293",
       "take": [
         "SOUR @S_LAA_B189_SIEVI_RK1734@",
-        "NOTE The 1734–39 household names Maria Mårtensdotter; the 1711 bride appears to have a different patronymic. Earlier children’s maternity remains under review."
+        "NOTE The 1734–39 household names Maria Mårtensdotter; the 1711 bride appears to have a different patronymic. Earlier children’s maternity remains under review.",
+        "SOUR @S_LAA_B190_SIEVI_SIMON_1735@",
+        "SOUR @S_LAA_B190_SIEVI_MARIA_1737@",
+        "SOUR @S_LAA_B190_SIEVI_LUCAS_1738@",
+        "SOUR @S_LAA_B190_PYHAJOKI_MARR_1711@"
       ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_THIBAUT_ELDER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_JUHEL_CONAN",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F801",
+      "take": [
+        "CHIL @I_LAA_B190_GEOFFROY_BRETAGNE@",
+        "SOUR @S_LAA_B190_REDON@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_HAWISE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_ERMENGARDE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_GEOFFROY_ADELE",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_GERBERGE",
+      "take": [
+        "SOUR @S_LAA_B190_SAINT_AUBIN_JUN966@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_ROSCILLA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_FOULQUES_INGELGER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_INGELGER_FOULQUES",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_GARNIER_ROSCILLA",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B190_GARNIER_TESCENDA",
+      "take": [],
       "drop": []
     }
   ],

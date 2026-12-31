@@ -124387,7 +124387,8 @@
         "1 DEAT\n2 DATE 24 JAN 1744\n2 PLAC Pyhäjoki",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
-        "1 FAMS @F_LAA_B175_PEHR_BRITA@"
+        "1 FAMS @F_LAA_B175_PEHR_BRITA@",
+        "1 SOUR @S_LAA_B176_PEHR_DEATH@"
       ]
     },
     {
@@ -124403,7 +124404,8 @@
         "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
         "1 FAMS @F_LAA_B175_PEHR_BRITA@",
-        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@"
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@",
+        "1 SOUR @S_LAA_B176_BRITA_DEATH@"
       ]
     },
     {
@@ -124628,7 +124630,12 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 1270",
         "1 SOUR @S_LAA_B175_SAINTEMAURE_1270@",
-        "1 FAMS @F_LAA_B175_JEAN_ISABELLE@"
+        "1 FAMS @F_LAA_B175_JEAN_ISABELLE@",
+        "1 NAME Jean I /de Berrie d’Amboise/",
+        "1 DEAT\n2 DATE 6 JUL 1274\n2 PLAC Château de Berrie",
+        "1 BURI\n2 PLAC Loudun",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@",
+        "1 FAMC @F_LAA_B176_HUGUES_BERRIE@"
       ]
     },
     {
@@ -124849,6 +124856,631 @@
         "1 SOUR @S_LAA_B175_BASIA_5000942@",
         "1 SOUR @S_LAA_B175_BASIA_5204245@",
         "1 FAMC @F_LAA_B95D_JOSEFA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_FRANCISZEK_ZDROJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Franciszek /Zdrojowy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1902\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1902\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_4533266@",
+        "1 SOUR @S_LAA_B176_BASIA_4554733@",
+        "1 FAMC @F_LAA_B95D_MARIANNA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_STILLBORN_ZDROJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stillborn son /Zdrojowy/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1918\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1918\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_5184673@",
+        "1 FAMC @F_LAA_B95D_MARIANNA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_MARIANNA_ZDROJ",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianna /Zdrojowy/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1898\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_4678952@",
+        "1 FAMC @F_LAA_B95D_MARIANNA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_STANISLAW_CHOJECKI",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Stanisław /Chojecki/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1897\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_4596937@",
+        "1 FAMC @F_LAA_B95D_ANNA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_ANNA_FURMANIAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Furmaniak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1908\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1908\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_4988271@",
+        "1 SOUR @S_LAA_B176_BASIA_5238294@",
+        "1 FAMC @F_LAA_B96D_LUDWIKA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_BRONISLAWA_FURMANIAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bronisława /Furmaniak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1919\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1920\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_8150982@",
+        "1 SOUR @S_LAA_B176_BASIA_5180485@",
+        "1 FAMC @F_LAA_B96D_LUDWIKA_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_KAZIMIERZ_PANCZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kazimierz /Pańczak/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1914\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1914\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_5000856@",
+        "1 SOUR @S_LAA_B176_BASIA_5210602@",
+        "1 FAMC @F_LAA_B96D_JAN_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_WANDA_PANCZAK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wanda /Pańczak/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1919\n2 PLAC Żerków, Poland",
+        "1 DEAT\n2 DATE 1919\n2 PLAC Żerków, Poland",
+        "1 SOUR @S_LAA_B176_BASIA_8151071@",
+        "1 SOUR @S_LAA_B176_BASIA_5182509@",
+        "1 FAMC @F_LAA_B96D_JAN_UNION@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_BRITA_HARACKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Pehrsdotter /Haracka/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 AUG 1733\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 16 DEC 1776\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_HARACKA_1736@",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B175_PEHR_BRITA@",
+        "1 FAMS @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_MATTS_PUDAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Pudas Limingoja/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 APR 1733\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 30 JAN 1777\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMS @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JAN 1754\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Mattsdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 27 JAN 1757\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 18 JAN 1777\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Mattsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 FEB 1759\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_BEATA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Beata Mattsdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 JAN 1762\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 19 MAR 1765\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Mattsson /Pudas/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 DEC 1767\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_PUDAS_ANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Mattsdotter /Pudas/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 AUG 1774\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@",
+        "1 FAMC @F_LAA_B176_PUDAS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_ANDERS_HARACKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Christersson /Haracka/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUL 1758\n2 PLAC Pyhäjoki",
+        "1 DEAT\n2 DATE 4 AUG 1758\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_ANDERS_HARACKA@",
+        "1 FAMC @F_LAA_B175_CHRISTER_BRITA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_1668",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Blanchard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAY 1728\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_1668@",
+        "1 BAPM\n2 DATE 6 MAY 1728\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F825@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_1684",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Blanchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 JUL 1728\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_1684@",
+        "1 BAPM\n2 DATE 16 JUL 1728\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B161_MADELEINE_CHARLES_BL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_1975",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Blanchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 SEP 1733\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_1975@",
+        "1 BAPM\n2 DATE 6 DEC 1733\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B161_MADELEINE_CHARLES_BL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_2077",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Blanchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JAN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_2077@",
+        "1 BAPM\n2 DATE 29 JUN 1735\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B161_MADELEINE_CHARLES_BL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_2198",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Blanchard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 JAN 1737\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_2198@",
+        "1 BAPM\n2 DATE 24 MAY 1737\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B161_MADELEINE_CHARLES_BL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_NS_2389",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Blanchard/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 DEC 1739\n2 PLAC Port-Royal, Acadia",
+        "1 SOUR @S_LAA_B176_NS_2389@",
+        "1 BAPM\n2 DATE 30 DEC 1739\n2 PLAC Port-Royal, Acadia",
+        "1 FAMC @F_LAA_B161_MADELEINE_CHARLES_BL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_HUGUES_BERRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues /d’Amboise, seigneur de Berrie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1204",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@",
+        "1 FAMS @F_LAA_B176_HUGUES_BERRIE@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_MARGUERITE_BERRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite //",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1204",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@",
+        "1 FAMS @F_LAA_B176_HUGUES_BERRIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_GILBERT_BERRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gilbert /de Berrie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1204",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@",
+        "1 FAMC @F_LAA_B176_HUGUES_BERRIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_GUILLAUME_BERRIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /de Berrie/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1204",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@",
+        "1 FAMC @F_LAA_B176_HUGUES_BERRIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_HUGUES_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues II /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1184",
+        "1 DEAT\n2 DATE BET 1190 AND 1194",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMS @F_LAA_B176_HUGUES_II@",
+        "1 FAMC @F_LAA_B176_SULPICE_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_MATHILDE_VENDOME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /de Vendôme/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1184",
+        "1 DEAT\n2 DATE 3 FEB 1199",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMS @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_SULPICE_III",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sulpice III /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 DEAT\n2 DATE 19 JUN 1218",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_GUILLAUME",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 DEAT\n2 DATE BEF 1238",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 DEAT\n2 DATE BEF 1212",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_AGNES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_DENISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denise /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AMBOISE_MATHILDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathilde /d’Amboise/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1199",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@",
+        "1 FAMC @F_LAA_B176_HUGUES_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_SULPICE_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sulpice II /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1106",
+        "1 DEAT\n2 DATE 24 AUG 1153",
+        "1 SOUR @S_LAA_B176_SULPICE_II_CHARTER@",
+        "1 FAMS @F_LAA_B176_SULPICE_II@",
+        "1 FAMC @F_LAA_B176_HUGUES_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_AGNES_DONZY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agnès /de Donzy/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1153",
+        "1 DEAT\n2 DATE AFT 1155",
+        "1 SOUR @S_LAA_B176_SULPICE_II_CHARTER@",
+        "1 FAMS @F_LAA_B176_SULPICE_II@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_HUGUES_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hugues I /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 DEAT\n2 DATE ABT 1130",
+        "1 SOUR @S_LAA_B176_HUGUES_I_CHARTER@",
+        "1 FAMS @F_LAA_B176_HUGUES_I@",
+        "1 FAMC @F_LAA_B176_SULPICE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_ELISABETH_JALIGNY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabeth /de Jaligny/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1108",
+        "1 DEAT\n2 DATE 12 OCT 1154",
+        "1 SOUR @S_LAA_B176_HUGUES_I_CHARTER@",
+        "1 FAMS @F_LAA_B176_HUGUES_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_SULPICE_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Sulpice I /d’Amboise/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1081",
+        "1 DEAT\n2 DATE ABT 1081",
+        "1 SOUR @S_LAA_B176_SULPICE_I_CHARTER@",
+        "1 FAMS @F_LAA_B176_SULPICE_I@",
+        "1 FAMC @F_LAA_B176_LISOIS@",
+        "1 SOUR @S_LAA_B176_GESTA_P197@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_DENISE_CHAUMONT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denise /de Chaumont/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1081",
+        "1 DEAT\n2 DATE AFT 1081",
+        "1 SOUR @S_LAA_B176_SULPICE_I_CHARTER@",
+        "1 FAMS @F_LAA_B176_SULPICE_I@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_LISOIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisois /de Bazoges/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B176_LISOIS_CHARTER@",
+        "1 FAMS @F_LAA_B176_LISOIS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B176_HERSENDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hersende /de Buzançais/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE BEF 1060",
+        "1 SOUR @S_LAA_B176_LISOIS_CHARTER@",
+        "1 FAMS @F_LAA_B176_LISOIS@"
       ]
     },
     {
@@ -129535,7 +130167,9 @@
       "drop": [],
       "add": [
         "1 CHIL @I_LAA_ELIZABETH_BLANCHARD_ZACHARIE_WIFE@",
-        "1 SOUR @S_LAA_RICHARD_BLANC_M6@"
+        "1 SOUR @S_LAA_RICHARD_BLANC_M6@",
+        "1 CHIL @I_LAA_B176_NS_1668@",
+        "1 SOUR @S_LAA_B176_NS_1668@"
       ]
     },
     {
@@ -157259,7 +157893,9 @@
         "1 HUSB @I_LAA_B95D_ANNA_SPOUSE@",
         "1 WIFE @I_LAA_B95D_ANNA_PANCZAK@",
         "1 MARR\n2 DATE 1896\n2 SOUR @S_LAA_B95D_3906552@",
-        "1 SOUR @S_LAA_B95D_3906552@"
+        "1 SOUR @S_LAA_B95D_3906552@",
+        "1 CHIL @I_LAA_B176_STANISLAW_CHOJECKI@",
+        "1 SOUR @S_LAA_B176_BASIA_4596937@"
       ]
     },
     {
@@ -157271,7 +157907,13 @@
         "1 HUSB @I_LAA_B95D_MARIANNA_SPOUSE@",
         "1 WIFE @I_LAA_B95D_MARIANNA_PANCZAK@",
         "1 MARR\n2 DATE 1897\n2 SOUR @S_LAA_B95D_3992976@",
-        "1 SOUR @S_LAA_B95D_3992976@"
+        "1 SOUR @S_LAA_B95D_3992976@",
+        "1 CHIL @I_LAA_B176_FRANCISZEK_ZDROJ@",
+        "1 SOUR @S_LAA_B176_BASIA_4533266@",
+        "1 CHIL @I_LAA_B176_STILLBORN_ZDROJ@",
+        "1 SOUR @S_LAA_B176_BASIA_5184673@",
+        "1 CHIL @I_LAA_B176_MARIANNA_ZDROJ@",
+        "1 SOUR @S_LAA_B176_BASIA_4678952@"
       ]
     },
     {
@@ -157368,7 +158010,11 @@
         "1 HUSB @I_LAA_B96D_LUDWIKA_SPOUSE@",
         "1 WIFE @I_LAA_B96D_LUDWIKA@",
         "1 MARR\n2 DATE 1905\n2 PLAC Żerków, Poland\n2 SOUR @S_LAA_B96D_4224502@",
-        "1 SOUR @S_LAA_B96D_4224502@"
+        "1 SOUR @S_LAA_B96D_4224502@",
+        "1 CHIL @I_LAA_B176_ANNA_FURMANIAK@",
+        "1 SOUR @S_LAA_B176_BASIA_4988271@",
+        "1 CHIL @I_LAA_B176_BRONISLAWA_FURMANIAK@",
+        "1 SOUR @S_LAA_B176_BASIA_8150982@"
       ]
     },
     {
@@ -157380,7 +158026,11 @@
         "1 HUSB @I_LAA_B96D_JAN@",
         "1 WIFE @I_LAA_B96D_JAN_SPOUSE@",
         "1 MARR\n2 DATE 1912\n2 PLAC Mieszków, Poland\n2 SOUR @S_LAA_B96D_7091338@",
-        "1 SOUR @S_LAA_B96D_7091338@"
+        "1 SOUR @S_LAA_B96D_7091338@",
+        "1 CHIL @I_LAA_B176_KAZIMIERZ_PANCZAK@",
+        "1 SOUR @S_LAA_B176_BASIA_5000856@",
+        "1 CHIL @I_LAA_B176_WANDA_PANCZAK@",
+        "1 SOUR @S_LAA_B176_BASIA_8151071@"
       ]
     },
     {
@@ -168736,7 +169386,17 @@
         "1 HUSB @I40538615080@",
         "1 WIFE @I350039315683@",
         "1 MARR\n2 DATE 3 JAN 1718\n2 PLAC Port-Royal, Acadia",
-        "1 SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@"
+        "1 SOUR @S_LAA_B161_MADELEINE_GIROUARD_MARR@",
+        "1 CHIL @I_LAA_B176_NS_1684@",
+        "1 SOUR @S_LAA_B176_NS_1684@",
+        "1 CHIL @I_LAA_B176_NS_1975@",
+        "1 SOUR @S_LAA_B176_NS_1975@",
+        "1 CHIL @I_LAA_B176_NS_2077@",
+        "1 SOUR @S_LAA_B176_NS_2077@",
+        "1 CHIL @I_LAA_B176_NS_2198@",
+        "1 SOUR @S_LAA_B176_NS_2198@",
+        "1 CHIL @I_LAA_B176_NS_2389@",
+        "1 SOUR @S_LAA_B176_NS_2389@"
       ]
     },
     {
@@ -171232,7 +171892,9 @@
         "1 CHIL @I_LAA_B175_HARACKA_RACHEL@",
         "1 CHIL @I_LAA_B175_HARACKA_WALBORG@",
         "1 MARR\n2 DATE 20 DEC 1752\n2 PLAC Pyhäjoki",
-        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@"
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
+        "1 CHIL @I_LAA_B176_ANDERS_HARACKA@",
+        "1 SOUR @S_LAA_B176_ANDERS_HARACKA@"
       ]
     },
     {
@@ -171248,7 +171910,9 @@
         "1 CHIL @I_LAA_B175_PAHL_SON@",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1763@",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1727@",
-        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@"
+        "1 SOUR @S_LAA_B175_PYHAJOKI_1756@",
+        "1 CHIL @I_LAA_B176_BRITA_HARACKA@",
+        "1 SOUR @S_LAA_B176_HARACKA_1736@"
       ]
     },
     {
@@ -171365,6 +172029,107 @@
         "1 CHIL @I_LAA_B175_CHRISTERJR_PEHR@",
         "1 MARR\n2 DATE 12 DEC 1788\n2 PLAC Pyhäjoki",
         "1 SOUR @S_LAA_B175_PYHAJOKI_1788@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_PUDAS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_MATTS_PUDAS@",
+        "1 WIFE @I_LAA_B176_BRITA_HARACKA@",
+        "1 CHIL @I_LAA_B176_PUDAS_MATTS@",
+        "1 CHIL @I_LAA_B176_PUDAS_BRITA@",
+        "1 CHIL @I_LAA_B176_PUDAS_PEHR@",
+        "1 CHIL @I_LAA_B176_PUDAS_BEATA@",
+        "1 CHIL @I_LAA_B176_PUDAS_MARIA@",
+        "1 CHIL @I_LAA_B176_PUDAS_JOHAN@",
+        "1 CHIL @I_LAA_B176_PUDAS_ANNA@",
+        "1 MARR\n2 DATE 22 DEC 1752\n2 PLAC Pyhäjoki",
+        "1 SOUR @S_LAA_B176_PUDAS_1775@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_HUGUES_BERRIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_HUGUES_BERRIE@",
+        "1 WIFE @I_LAA_B176_MARGUERITE_BERRIE@",
+        "1 CHIL @I_LAA_B175_JEAN_BERRIE@",
+        "1 CHIL @I_LAA_B176_GILBERT_BERRIE@",
+        "1 CHIL @I_LAA_B176_GUILLAUME_BERRIE@",
+        "1 SOUR @S_LAA_B176_AMBOISE_BERRIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_HUGUES_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_HUGUES_II@",
+        "1 WIFE @I_LAA_B176_MATHILDE_VENDOME@",
+        "1 CHIL @I_LAA_B176_HUGUES_BERRIE@",
+        "1 CHIL @I_LAA_B176_AMBOISE_SULPICE_III@",
+        "1 CHIL @I_LAA_B176_AMBOISE_JEAN@",
+        "1 CHIL @I_LAA_B176_AMBOISE_GUILLAUME@",
+        "1 CHIL @I_LAA_B176_AMBOISE_ELISABETH@",
+        "1 CHIL @I_LAA_B176_AMBOISE_AGNES@",
+        "1 CHIL @I_LAA_B176_AMBOISE_DENISE@",
+        "1 CHIL @I_LAA_B176_AMBOISE_MATHILDE@",
+        "1 SOUR @S_LAA_B176_AMBOISE_1184@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_SULPICE_II",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_SULPICE_II@",
+        "1 WIFE @I_LAA_B176_AGNES_DONZY@",
+        "1 CHIL @I_LAA_B176_HUGUES_II@",
+        "1 SOUR @S_LAA_B176_SULPICE_II_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_HUGUES_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_HUGUES_I@",
+        "1 WIFE @I_LAA_B176_ELISABETH_JALIGNY@",
+        "1 CHIL @I_LAA_B176_SULPICE_II@",
+        "1 SOUR @S_LAA_B176_HUGUES_I_CHARTER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_SULPICE_I",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_SULPICE_I@",
+        "1 WIFE @I_LAA_B176_DENISE_CHAUMONT@",
+        "1 CHIL @I_LAA_B176_HUGUES_I@",
+        "1 SOUR @S_LAA_B176_SULPICE_I_CHARTER@",
+        "1 SOUR @S_LAA_B176_GESTA_P187@"
+      ]
+    },
+    {
+      "id": "F_LAA_B176_LISOIS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B176_LISOIS@",
+        "1 WIFE @I_LAA_B176_HERSENDE@",
+        "1 CHIL @I_LAA_B176_SULPICE_I@",
+        "1 SOUR @S_LAA_B176_LISOIS_CHARTER@"
       ]
     },
     {
@@ -222340,6 +223105,26 @@
       ]
     },
     {
+      "id": "S_LAA_B176_PEHR_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths MKO2–3 scan10 p277: Pehr Pålsson Haracka born Kuopio, died24 Jan1744 age75; burial day uncertain.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/10.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BRITA_DEATH",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths MKO2–3 scan31 p319: widow Brita Johansdotter Haracka age64 died28 Nov1758.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/31.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B175_OULAINEN_1758",
       "kind": "SOUR",
       "before": null,
@@ -222356,6 +223141,16 @@
       "drop": [],
       "add": [
         "1 TITL 1270 marriage contract, Broussillon La Maison de La Trémoille I act296 p215, Bulletin Commission historique Mayenne 1891 pp556–557: Guillaume IV son of Guillaume III, Isabelle daughter of Jean de Berrie, lord Amboise. FMG Central France ref689.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_AMBOISE_BERRIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1204 charter (FMG Central France ref684) names Hugues/Marguerite with sons Gilbert, Jean, Guillaume; Jean I lord Berrie died6Jul1274, daughter Isabelle appears 1270 marriage contract ref689.",
         "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
       ]
     },
@@ -222387,6 +223182,286 @@
       "add": [
         "1 TITL BaSIA 5204245 Żerków death1915 age6mo, 773/3/206 scan8 same parents.",
         "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450315#scan8"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_4533266",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4533266 Żerków civil birth index Franciszek /Zdrojowy/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962497#scan163"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_4554733",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4554733 Żerków civil death index Franciszek /Zdrojowy/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962602#scan62"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5184673",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5184673 Żerków civil death index Stillborn son /Zdrojowy/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450318#scan31"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_4678952",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4678952 Żerków civil birth index Marianna /Zdrojowy/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962493#scan94"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_4596937",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4596937 Żerków civil birth index Stanisław /Chojecki/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962492#scan160"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_4988271",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 4988271 Żerków civil birth index Anna /Furmaniak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962461#scan90"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5238294",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5238294 Żerków civil death index Anna /Furmaniak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962057#scan83"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_8150982",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 8150982 Żerków civil birth index Bronisława /Furmaniak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/37510956#scan56"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5180485",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5180485 Żerków civil death index Bronisława /Furmaniak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450320#scan15"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5000856",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5000856 Żerków civil birth index Kazimierz /Pańczak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962472#scan19"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5210602",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5210602 Żerków civil death index Kazimierz /Pańczak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/11962070#scan35"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_8151071",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 8151071 Żerków civil birth index Wanda /Pańczak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/37510956#scan37"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_BASIA_5182509",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL BaSIA 5182509 Żerków civil death index Wanda /Pańczak/; exact parent pair, original image not inspected.",
+        "1 WWW https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/14450319#scan58"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_HARACKA_1736",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1736–41 MKO4–8 scan73 p72 lists parents Pehr and Brita, children Pehr, Påhl, Christer and daughter Brita.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1736-1741_mko4-8/73.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_PUDAS_1775",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1756 p68/RK1775 p83 cited transcriptions identify Brita Pehrsdotter marriage22 Dec1752 and seven children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1775"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_ANDERS_HARACKA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki deaths MKO2–3 scan30 p317 Aug4 entry names Christer Pehrsson Haracka son Anders. RK1756 p73 transcription birth10 Jul1758, death4 Aug1758.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/kuolleet_1734-1762_mko2-3/30.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_1668",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID1668: Marguerite Blanchard born 6 MAY 1728, registered 6 MAY 1728, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1668"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_1684",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID1684: Charles Blanchard born 15 JUL 1728, registered 16 JUL 1728, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1684"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_1975",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID1975: Joseph Blanchard born 18 SEP 1733, registered 6 DEC 1733, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1975"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_2077",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID2077: Guillaume Blanchard born 10 JAN 1735, registered 29 JUN 1735, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2077"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_2198",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID2198: Anne Blanchard born 28 JAN 1737, registered 24 MAY 1737, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2198"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_NS_2389",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives RG1 vol26a baptism ID2389: Pierre Blanchard born 28 DEC 1739, registered 30 DEC 1739, both parents named in archive index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2389"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_AMBOISE_1184",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1184 charter names Hugues senior sons; 1198 widow Mathilde charter names sons Sulpice, Hugues, Jean and Guillaume, daughters Elisabeth, Agnès, Denise; 1196 charter names Mathilde. FMG refs651–654,683. Wife death 3Feb1199 necrologies refs593–599.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_SULPICE_II_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Contemporary Gesta Ambaziensium, FMG Central France refs567,571–574,590: Hugues II father Sulpice II died24Aug1153 prison Châteaudun, wife Agnès de Donzy died 2Mar after1155.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_HUGUES_I_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1108 charter names Hugo filius Sulpicii, Elysabeth uxor ipsius and Sulpitius filius eius; FMG refs560,565,569, Gesta ref567; Hugues died c1130, Elisabeth died12Oct1154.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_SULPICE_I_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marchegay/Salmon Chroniques d’Anjou 1856 Gesta; FMG refs552–558, earlier charter names Hugues I’s parents Sulpice and Denise.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_GESTA_P197",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Chroniques d’Anjou 1856 PDF p197 Sulpice I death Kal Jun, burial Pontlevoy; year approximate.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=197"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_LISOIS_CHARTER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gesta Ambaziensium and ca1060 charter FMG refs552–553 name Sulpice I parents Lisois de Bazoges and Hersende de Buzançais.",
+        "1 WWW https://fmg.ac/Projects/MedLands/CENTRAL%20FRANCE.htm"
       ]
     },
     {
@@ -222717,6 +223792,16 @@
       "add": [
         "1 TITL Steen Clemmensen, Ost de Flandre 1297 p27 distinguishes senior Guillaume IV (m1 Isabelle d’Amboise, m2 Agnès de Pons) and junior Guillaume married Alix. Broussillon 1892 pp93–95 and 24 Aug1300 contract no378 identify maternal Verneuil inheritance.",
         "1 WWW https://armorial.dk/french/CPF_Ost-de-Flandre.pdf#page=27"
+      ]
+    },
+    {
+      "id": "S_LAA_B176_GESTA_P187",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Marchegay/Salmon Chroniques d’Anjou 1856 PDF p187 Gesta names Sulpice primogeniture and Denise marriage.",
+        "1 WWW https://upload.wikimedia.org/wikipedia/commons/a/a5/Chroniques_d%27Anjou_%28IA_chroniquesdanjo01mabigoog%29.pdf#page=187"
       ]
     },
     {

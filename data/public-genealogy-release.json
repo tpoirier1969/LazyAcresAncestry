@@ -134750,7 +134750,11 @@
         "1 SEX M",
         "1 BIRT\n2 DATE 11 FEB 1728",
         "1 SOUR @S_LAA_B199_BENGTILA_TRANSCRIPT@",
-        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@"
+        "1 FAMC @F_LAA_B199_BENGTILA_POLUS@",
+        "1 DEAT\n2 DATE 1 DEC 1772\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGTILA@",
+        "1 SOUR @S_LAA_B246_BENGT_TRANS@",
+        "1 FAMS @F_LAA_B246_BENGTILA@"
       ]
     },
     {
@@ -147304,7 +147308,9 @@
         "1 FAMC @F_LAA_B243_LAURI@",
         "1 FAMS @F_LAA_B243_CATH@",
         "1 SOUR @S_LAA_B243_KAUTTO_CAULOLA@",
-        "1 BIRT\n2 DATE 1733\n2 PLAC Saarijärvi, Finland"
+        "1 BIRT\n2 DATE 1733\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B246_ENWALD@",
+        "1 NAME Karin /Cautón/"
       ]
     },
     {
@@ -147318,7 +147324,10 @@
         "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
         "1 SOUR @S_LAA_B243_KAUTTO_ORIG@",
         "1 FAMC @F_LAA_B243_LAURI@",
-        "1 FAMS @F_LAA_B243_ERIC@"
+        "1 FAMS @F_LAA_B243_ERIC@",
+        "1 SOUR @S_LAA_B246_KIHL_RK@",
+        "1 DEAT\n2 DATE 1813\n2 PLAC Jämsä, Finland",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@"
       ]
     },
     {
@@ -147344,7 +147353,13 @@
         "1 SEX F",
         "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
         "1 FAMC @F_LAA_B243_ADAM@",
-        "1 FAMS @F_LAA_B243_ERIC@"
+        "1 FAMS @F_LAA_B243_ERIC@",
+        "1 BIRT\n2 DATE 24 FEB 1733\n2 PLAC Kaipola, Jämsä, Finland",
+        "1 BAPM\n2 DATE 27 FEB 1733\n2 PLAC Jämsä, Finland",
+        "1 NAME Eva /Kijhl/",
+        "1 SOUR @S_LAA_B246_KIHL_BAP@",
+        "1 SOUR @S_LAA_B246_KIHL_RK@",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@"
       ]
     },
     {
@@ -147356,7 +147371,8 @@
         "1 NAME Adam /Kijhl/",
         "1 SEX M",
         "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
-        "1 FAMS @F_LAA_B243_ADAM@"
+        "1 FAMS @F_LAA_B243_ADAM@",
+        "1 SOUR @S_LAA_B246_KIHL_BAP@"
       ]
     },
     {
@@ -147881,6 +147897,676 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B244_COUL_CONTRACT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_HEDVIG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hedvig /Crantz/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_KIHL_BAP@",
+        "1 FAMS @F_LAA_B243_ADAM@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_ERIKJOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Erik Johan /Cautón/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 JUN 1764\n2 PLAC Jämsä, Finland",
+        "1 DEAT\n2 DATE 28 AUG 1800\n2 PLAC Jämsä, Finland",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@",
+        "1 FAMC @F_LAA_B243_ERIC@",
+        "1 FAMS @F_LAA_B246_ERIK_SPOUSE@",
+        "1 FAMS @F_LAA_B246_ERIK_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_VENDLA_SOFIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vendla Sofia /Palander/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1812",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@",
+        "1 FAMS @F_LAA_B246_ERIK_SPOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_VENDLA_ERIKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Vendla Erika /Cautón/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_MELEN@",
+        "1 FAMC @F_LAA_B246_ERIK_PATERNAL@",
+        "1 FAMS @F_LAA_B246_MELEN@",
+        "1 FAMS @F_LAA_B246_ROSCHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_AMALIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Amalia Lovisa /Cautón/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1875",
+        "1 SOUR @S_LAA_B246_LYRA@",
+        "1 FAMC @F_LAA_B246_ERIK_PATERNAL@",
+        "1 FAMS @F_LAA_B246_LYRA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EVA_EM",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva Emerentia /Cauton/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1877",
+        "1 SOUR @S_LAA_B246_STENBACK@",
+        "1 FAMC @F_LAA_B246_ERIK_PATERNAL@",
+        "1 FAMS @F_LAA_B246_STENBACK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_ADAM_MEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Adam /Melén/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 2 APR 1780\n2 PLAC Jämsä, Finland",
+        "1 DEAT\n2 DATE 2 JUN 1827\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B246_MELEN@",
+        "1 FAMS @F_LAA_B246_MELEN@",
+        "1 FAMS @F_LAA_B246_MELEN_PAT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_GABRIEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Roschier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 10 JUN 1796\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 10 JUL 1838\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B246_ROSCHIER@",
+        "1 FAMS @F_LAA_B246_ROSCHIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_KARL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karl Gabriel /Lyra/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 MAY 1786",
+        "1 DEAT\n2 DATE 4 SEP 1872\n2 PLAC Hollola, Finland",
+        "1 SOUR @S_LAA_B246_LYRA@",
+        "1 FAMS @F_LAA_B246_LYRA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_STENBACK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henrik /Stenbäck/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 26 FEB 1804\n2 PLAC Rautalampi, Finland",
+        "1 DEAT\n2 DATE 31 MAY 1859\n2 PLAC Saarijärvi, Finland",
+        "1 SOUR @S_LAA_B246_STENBACK@",
+        "1 FAMS @F_LAA_B246_STENBACK@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EVA_MEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva Sofia /Melén/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1848",
+        "1 SOUR @S_LAA_B246_WILSKMAN@",
+        "1 FAMC @F_LAA_B246_MELEN_PAT@",
+        "1 FAMS @F_LAA_B246_WILSKMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_VERNER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Verner Vilhelm /Wilskman/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 SEP 1813\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 29 JUN 1887\n2 PLAC Juuka, Finland",
+        "1 SOUR @S_LAA_B246_WILSKMAN@",
+        "1 FAMS @F_LAA_B246_WILSKMAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_ANDERS_EN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders Johan /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 JAN 1763\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 29 JUL 1838\n2 PLAC Leppävirta, Finland",
+        "1 SOUR @S_LAA_B246_ENWALD@",
+        "1 NAME Anders Johan /Enwall/",
+        "1 FAMC @F_LAA_B243_CATH@",
+        "1 FAMS @F_LAA_B246_ENWALD1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_MARIA_FAB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Sofia /Fabritius/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1853",
+        "1 SOUR @S_LAA_B246_ENWALD@",
+        "1 FAMS @F_LAA_B246_ENWALD1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_REINHOLD_V",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reinhold Vilhelm /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 AUG 1790\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 25 JAN 1834\n2 PLAC Leppävirta, Finland",
+        "1 SOUR @S_LAA_B246_REINHOLD_V@",
+        "1 FAMC @F_LAA_B246_ENWALD1@",
+        "1 SOUR @S_LAA_B246_ENWALD@",
+        "1 FAMS @F_LAA_B246_ENWALD2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_KAROLINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Karolina /Ervast/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1887",
+        "1 SOUR @S_LAA_B246_REINHOLD_V@",
+        "1 FAMS @F_LAA_B246_ENWALD2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_REINHOLD_E",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reinhold Emil /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JAN 1830\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 13 MAR 1903\n2 PLAC Leppävirta, Finland",
+        "1 SOUR @S_LAA_B246_REINHOLD_E@",
+        "1 FAMC @F_LAA_B246_ENWALD2@",
+        "1 FAMS @F_LAA_B246_ENWALD3@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_KURT_V",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kurt Vilhelm /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 MAR 1832\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 25 JUN 1909\n2 PLAC Savonlinna, Finland",
+        "1 SOUR @S_LAA_B246_KURT_V@",
+        "1 FAMC @F_LAA_B246_ENWALD2@",
+        "1 FAMS @F_LAA_B246_KURT_V@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_HILMA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hilma Sofia /Pehrmand/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1912",
+        "1 SOUR @S_LAA_B246_REINHOLD_E@",
+        "1 FAMS @F_LAA_B246_ENWALD3@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_JOHANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johanna Augusta /Walle/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1926",
+        "1 SOUR @S_LAA_B246_KURT_V@",
+        "1 FAMS @F_LAA_B246_KURT_V@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EN_BERNHARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Reinhold Bernhard /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAY 1860\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 19 MAR 1892\n2 PLAC Leppävirta, Finland",
+        "1 SOUR @S_LAA_B246_EN_BERNHARD@",
+        "1 FAMC @F_LAA_B246_ENWALD3@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_BERNHARD_1888@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_BERNHARD_1890@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EN_GUSTAF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustaf Wilhelm /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 JUN 1861\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 6 MAY 1946\n2 PLAC Kajaani, Finland",
+        "1 SOUR @S_LAA_B246_EN_GUSTAF@",
+        "1 FAMC @F_LAA_B246_ENWALD3@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_GUSTAF_1892@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EN_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Henrik /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JAN 1863\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 4 JUL 1925\n2 PLAC Kuopio, Finland",
+        "1 SOUR @S_LAA_B246_EN_JOHAN@",
+        "1 FAMC @F_LAA_B246_ENWALD3@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_EN_HJALMAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hjalmar Emil /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 DEC 1867\n2 PLAC Leppävirta, Finland",
+        "1 DEAT\n2 DATE 17 JAN 1943\n2 PLAC Helsinki, Finland",
+        "1 SOUR @S_LAA_B246_EN_HJALMAR@",
+        "1 FAMC @F_LAA_B246_ENWALD3@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_HJALMAR_1897@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_SPOUSE_BERNHARD_1888",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Olga /Addens/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1889",
+        "1 SOUR @S_LAA_B246_EN_BERNHARD@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_BERNHARD_1888@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_SPOUSE_BERNHARD_1890",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Vilenius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_EN_BERNHARD@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_BERNHARD_1890@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_SPOUSE_GUSTAF_1892",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Aina Matilda /Stark/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_EN_GUSTAF@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_GUSTAF_1892@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_SPOUSE_HJALMAR_1897",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elin Elisabeth /Aspegren/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_EN_HJALMAR@",
+        "1 FAMS @F_LAA_B246_EN_SPOUSE_HJALMAR_1897@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_KURT_H",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Kurt Henrik /Enwald/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 DEC 1877\n2 PLAC Savonlinna, Finland",
+        "1 DEAT\n2 DATE 24 NOV 1961\n2 PLAC Kuopio, Finland",
+        "1 SOUR @S_LAA_B246_KURT_H@",
+        "1 FAMC @F_LAA_B246_KURT_V@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_MAGDALENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magdalena Katarina /Woivalenius/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B246_TICCANDER@",
+        "1 FAMC @F_LAA_B243_CATH@",
+        "1 FAMS @F_LAA_B246_TICCANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_JAKOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jakob Tobiasson /Ticcander/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B246_TICCANDER@",
+        "1 FAMS @F_LAA_B246_TICCANDER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_TOBIAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Tobias Anders /Ticcander/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 MAY 1784\n2 PLAC Saarijärvi, Finland",
+        "1 DEAT\n2 DATE 5 JAN 1823\n2 PLAC Säkkijärvi, Finland",
+        "1 SOUR @S_LAA_B246_TICCANDER@",
+        "1 FAMC @F_LAA_B246_TICCANDER@",
+        "1 FAMS @F_LAA_B246_TICC_SPOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_MONTHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Monthan/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1862",
+        "1 SOUR @S_LAA_B246_TICCANDER@",
+        "1 FAMS @F_LAA_B246_TICC_SPOUSE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_MARIA_KALLIO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Andersdotter /Kallio/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 FEB 1727\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 7 MAR 1773\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGT_TRANS@",
+        "1 SOUR @S_LAA_B246_BENGTILA@",
+        "1 FAMS @F_LAA_B246_BENGTILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BENG_MARTEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mårten Mårtensson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 APR 1752\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGTILA@",
+        "1 FAMC @F_LAA_B246_BENGTILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BENG_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mårtensson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 APR 1757\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGTILA@",
+        "1 FAMC @F_LAA_B246_BENGTILA@",
+        "1 NAME Matts Mårtensson /Buller/",
+        "1 DEAT\n2 DATE BET 23 MAY 1802 AND 24 MAY 1802\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMS @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BENG_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Mårtensson /Bengtilä/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 DEC 1759\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGTILA@",
+        "1 FAMC @F_LAA_B246_BENGTILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_ANNA_HOF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Pehrsdotter /Hofstrand/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 MAY 1751\n2 PLAC Alatornio, Finland",
+        "1 DEAT\n2 DATE 25 DEC 1823\n2 PLAC Ylivieska, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMS @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_MATTS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Matts Mattsson /Buller/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1 JUL 1779\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 3 OCT 1779\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_THOMAS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Thomas Mattsson /Buller/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 13 SEP 1780\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 31 OCT 1780\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_MARIA1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 30 NOV 1781\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 18 FEB 1782\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 MAR 1783\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 6 JUN 1784\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_BRITALISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Lisa Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 JAN 1785\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 21 FEB 1785\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_ANNABRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Brita Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 5 OCT 1786\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 26 OCT 1786\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Susanna Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 29 NOV 1787\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 25 FEB 1788\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_MARIA2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Mattsdotter /Buller/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 DEC 1791\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 27 SEP 1792\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_PEHR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Mattsson /Buller/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 25 DEC 1792\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 28 FEB 1793\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B246_BULL_MICHEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel Mattsson /Buller/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 JUL 1795\n2 PLAC Pyhäjoki, Finland",
+        "1 DEAT\n2 DATE 2 MAY 1796\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@",
+        "1 FAMC @F_LAA_B246_BULLER@"
       ]
     },
     {
@@ -201393,7 +202079,11 @@
       "add": [
         "1 HUSB @I_LAA_B243_ELIAS@",
         "1 WIFE @I_LAA_B243_CATH@",
-        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 CHIL @I_LAA_B246_ANDERS_EN@",
+        "1 SOUR @S_LAA_B246_ENWALD@",
+        "1 CHIL @I_LAA_B246_MAGDALENA@",
+        "1 SOUR @S_LAA_B246_TICCANDER@"
       ]
     },
     {
@@ -201404,7 +202094,9 @@
       "add": [
         "1 HUSB @I_LAA_B243_ADAM@",
         "1 CHIL @I_LAA_B243_MARIA@",
-        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 WIFE @I_LAA_B246_HEDVIG@",
+        "1 SOUR @S_LAA_B246_KIHL_BAP@"
       ]
     },
     {
@@ -201415,7 +202107,9 @@
       "add": [
         "1 HUSB @I_LAA_B243_ERIC@",
         "1 WIFE @I_LAA_B243_MARIA@",
-        "1 SOUR @S_LAA_B243_KAUTTO_HIST@"
+        "1 SOUR @S_LAA_B243_KAUTTO_HIST@",
+        "1 CHIL @I_LAA_B246_ERIKJOHAN@",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@"
       ]
     },
     {
@@ -201608,6 +202302,266 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B244_COUL_CONTRACT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ERIK_SPOUSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_ERIKJOHAN@",
+        "1 WIFE @I_LAA_B246_VENDLA_SOFIA@",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ERIK_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_ERIKJOHAN@",
+        "1 CHIL @I_LAA_B246_VENDLA_ERIKA@",
+        "1 CHIL @I_LAA_B246_AMALIA@",
+        "1 CHIL @I_LAA_B246_EVA_EM@",
+        "1 SOUR @S_LAA_B246_ERIKJOHAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_MELEN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_ADAM_MEL@",
+        "1 WIFE @I_LAA_B246_VENDLA_ERIKA@",
+        "1 MARR\n2 DATE 1822",
+        "1 SOUR @S_LAA_B246_MELEN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ROSCHIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_GABRIEL@",
+        "1 WIFE @I_LAA_B246_VENDLA_ERIKA@",
+        "1 MARR\n2 DATE 1838",
+        "1 SOUR @S_LAA_B246_ROSCHIER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_LYRA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_KARL@",
+        "1 WIFE @I_LAA_B246_AMALIA@",
+        "1 MARR\n2 DATE 1819",
+        "1 SOUR @S_LAA_B246_LYRA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_STENBACK",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_STENBACK@",
+        "1 WIFE @I_LAA_B246_EVA_EM@",
+        "1 MARR\n2 DATE 1836",
+        "1 SOUR @S_LAA_B246_STENBACK@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_MELEN_PAT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_ADAM_MEL@",
+        "1 CHIL @I_LAA_B246_EVA_MEL@",
+        "1 SOUR @S_LAA_B246_WILSKMAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_WILSKMAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_VERNER@",
+        "1 WIFE @I_LAA_B246_EVA_MEL@",
+        "1 MARR\n2 DATE 1844",
+        "1 SOUR @S_LAA_B246_WILSKMAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ENWALD1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_ANDERS_EN@",
+        "1 WIFE @I_LAA_B246_MARIA_FAB@",
+        "1 CHIL @I_LAA_B246_REINHOLD_V@",
+        "1 MARR\n2 DATE 1789",
+        "1 SOUR @S_LAA_B246_ENWALD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ENWALD2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_REINHOLD_V@",
+        "1 WIFE @I_LAA_B246_KAROLINA@",
+        "1 CHIL @I_LAA_B246_REINHOLD_E@",
+        "1 CHIL @I_LAA_B246_KURT_V@",
+        "1 MARR\n2 DATE 1818",
+        "1 SOUR @S_LAA_B246_REINHOLD_V@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_ENWALD3",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_REINHOLD_E@",
+        "1 WIFE @I_LAA_B246_HILMA@",
+        "1 CHIL @I_LAA_B246_EN_BERNHARD@",
+        "1 CHIL @I_LAA_B246_EN_GUSTAF@",
+        "1 CHIL @I_LAA_B246_EN_JOHAN@",
+        "1 CHIL @I_LAA_B246_EN_HJALMAR@",
+        "1 MARR\n2 DATE 1859",
+        "1 SOUR @S_LAA_B246_REINHOLD_E@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_EN_SPOUSE_BERNHARD_1888",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_EN_BERNHARD@",
+        "1 WIFE @I_LAA_B246_SPOUSE_BERNHARD_1888@",
+        "1 MARR\n2 DATE 1888",
+        "1 SOUR @S_LAA_B246_EN_BERNHARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_EN_SPOUSE_BERNHARD_1890",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_EN_BERNHARD@",
+        "1 WIFE @I_LAA_B246_SPOUSE_BERNHARD_1890@",
+        "1 MARR\n2 DATE 1890",
+        "1 SOUR @S_LAA_B246_EN_BERNHARD@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_EN_SPOUSE_GUSTAF_1892",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_EN_GUSTAF@",
+        "1 WIFE @I_LAA_B246_SPOUSE_GUSTAF_1892@",
+        "1 MARR\n2 DATE 1892",
+        "1 SOUR @S_LAA_B246_EN_GUSTAF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_EN_SPOUSE_HJALMAR_1897",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_EN_HJALMAR@",
+        "1 WIFE @I_LAA_B246_SPOUSE_HJALMAR_1897@",
+        "1 MARR\n2 DATE 1897",
+        "1 SOUR @S_LAA_B246_EN_HJALMAR@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_KURT_V",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_KURT_V@",
+        "1 WIFE @I_LAA_B246_JOHANNA@",
+        "1 CHIL @I_LAA_B246_KURT_H@",
+        "1 MARR\n2 DATE 1863",
+        "1 SOUR @S_LAA_B246_KURT_V@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_TICCANDER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_JAKOB@",
+        "1 WIFE @I_LAA_B246_MAGDALENA@",
+        "1 CHIL @I_LAA_B246_TOBIAS@",
+        "1 SOUR @S_LAA_B246_TICCANDER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_TICC_SPOUSE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_TOBIAS@",
+        "1 WIFE @I_LAA_B246_MONTHAN@",
+        "1 MARR\n2 DATE 1814",
+        "1 SOUR @S_LAA_B246_TICCANDER@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_BENGTILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B199_BENGTILA_MARTEN@",
+        "1 WIFE @I_LAA_B246_MARIA_KALLIO@",
+        "1 CHIL @I_LAA_B246_BENG_MARTEN@",
+        "1 CHIL @I_LAA_B246_BENG_MATTS@",
+        "1 CHIL @I_LAA_B246_BENG_THOMAS@",
+        "1 MARR\n2 DATE 12 FEB 1749\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BENGT_TRANS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B246_BULLER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B246_BENG_MATTS@",
+        "1 WIFE @I_LAA_B246_ANNA_HOF@",
+        "1 CHIL @I_LAA_B246_BULL_MATTS@",
+        "1 CHIL @I_LAA_B246_BULL_THOMAS@",
+        "1 CHIL @I_LAA_B246_BULL_MARIA1@",
+        "1 CHIL @I_LAA_B246_BULL_BRITA@",
+        "1 CHIL @I_LAA_B246_BULL_BRITALISA@",
+        "1 CHIL @I_LAA_B246_BULL_ANNABRITA@",
+        "1 CHIL @I_LAA_B246_BULL_SUSANNA@",
+        "1 CHIL @I_LAA_B246_BULL_MARIA2@",
+        "1 CHIL @I_LAA_B246_BULL_PEHR@",
+        "1 CHIL @I_LAA_B246_BULL_MICHEL@",
+        "1 MARR\n2 DATE 23 JAN 1778\n2 PLAC Pyhäjoki, Finland",
+        "1 SOUR @S_LAA_B246_BULLER@"
       ]
     },
     {
@@ -256484,6 +257438,26 @@
       ]
     },
     {
+      "id": "S_LAA_B246_BENGTILA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Pyhäjoki RK1769–1774 MKO26–32 scan102: Mårten Henricsson, wife Maria Andersdr, children Mårten, Matts, Thomas, exact vital dates and parents deaths1772/1773.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/pyhajoki/rippikirja_1769-1774_mko26-32/102.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_BENGT_TRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Pyhäjoki RK1769 p102 source-citing transcription: Mårten d1Dec1772, wife Maria Andersdr Kallio b13Feb1727 d7Mar1773, married12Feb1749, three sons.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=pyhaejoki_rk1769"
+      ]
+    },
+    {
       "id": "S_LAA_B199_BENGTILA_T1736",
       "kind": "SOUR",
       "before": null,
@@ -260144,6 +261118,46 @@
       ]
     },
     {
+      "id": "S_LAA_B246_ENWALD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli9535: Anders Johan Enwall later Enwald, b28Jan1763 Saarijärvi d29Jul1838 Leppävirta, parents Elias Woivalenius and Karin Cautón, wife Maria Sofia Fabritius m1789 d1853, judge and 1806 lawman.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=9535"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_KIHL_RK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä RK1757–1771 TK445–446 scan52 p39: sheriff Eric Cauton, wife Maria Kijhl born1733. University matriculation calls her Eva; same identity, not separate spouses.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/rippikirja_1757-1771_tk445-446/52.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_ERIKJOHAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University of Helsinki matrikkeli10085: Erik Johan Cautón born7Jun1764 Jämsä, died28Aug1800; parents sheriff Erik Cauton (d1813) and Eva Kihl, wife Vendla Sofia Palander d1812; land surveyor qualification1785.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=10085"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_KIHL_BAP",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Jämsä TK452 scan18 entry11: Maria born24Feb1733, baptized27Feb, father Kronolänsman Adam Kyhl, mother Hedvig Crantz, Kaipola.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/jamsa/syntyneet-vihityt-kuolleet_1732-1754_tk452/18.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B244_GRIMARD",
       "kind": "SOUR",
       "before": null,
@@ -260221,6 +261235,156 @@
       "add": [
         "1 TITL Jean-Claude Dionne chronological marriage contract compilation Île d’Orléans p27: 7Sep1670 Louis Coullombe son of late Jacques Collonbe and Roline Drieu; bride Jeanne Boucot daughter of late Nicolas Bouccuot and Marguerite Thibault.",
         "1 WWW https://archiv-histo.com/web_assets/publications/Dionne/036%20-%20Dionne%2C%20J-C%20-%20Recension%20chronologique%20des%20contrats%20de%20mariage%20a%20l%27Ile%20d%27Orleans%20%281652-1800%29.pdf#page=27"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_MELEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli11944: Adam Melén, ordained1805, chapel priest1821, married1822 Vendla Erika Cautón, daughter of Erik Johan Cautón; subsequent marriage to Gabriel Roschier.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=11944"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_LYRA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli12098: Karl Gabriel Lyra, pastor/dean, married1819 Amalia Lovisa Cautón, daughter of Erik Johan; she died1875.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=12098"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_STENBACK",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli13788: Johan Henrik Stenbäck, staff surveyor, married1836 Eva Emerentia Cauton (d1877), daughter of Erik Johan.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=13788"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_ROSCHIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli12892: Gabriel Roschier b10Jun1796 Saarijärvi d10Jul1838; priest ordained14Dec1822, married1838 Vendla Erika Cautón.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=12892"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_WILSKMAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli14944: vicar Verner Vilhelm Wilskman married1844 Eva Sofia Melén, daughter of Adam Melén, died1848; later remarried 1849.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=14944"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_REINHOLD_V",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli11785: Reinhold Vilhelm Enwald b14Aug1790 Leppävirta d25Jan1834, parents Anders Johan and Maria Sofia Fabritius, married1818 Karolina Ervast d1887, judge, sons Reinhold Emil and Kurt Vilhelm.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=11785"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_REINHOLD_E",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli16758: Reinhold Emil Enwald b22Jan1830 Leppävirta d13Mar1903, parents Reinhold Vilhelm and Karolina Ervast, district judge1877–96, married1859 Hilma Sofia Pehrmand d1912.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=16758"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_KURT_V",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli16841: Kurt Vilhelm Enwald b12Mar1832 Leppävirta d25Jun1909 Savonlinna, parents Reinhold Vilhelm and Karolina Ervast, MD1864, district physician1865–94, married1863 Johanna Augusta Walle d1926.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=16841"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_EN_BERNHARD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Helsinki University matrikkeli 20419: Reinhold Bernhard Enwald, parents Reinhold Emil Enwald and Hilma Sofia Pehrmand, exact vital dates and career.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/1853-1899/henkilo.php?id=20419"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_EN_GUSTAF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Helsinki University matrikkeli 21126: Gustaf Wilhelm Enwald, parents Reinhold Emil Enwald and Hilma Sofia Pehrmand, exact vital dates and career.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/1853-1899/henkilo.php?id=21126"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_EN_JOHAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Helsinki University matrikkeli 21658: Johan Henrik Enwald, parents Reinhold Emil Enwald and Hilma Sofia Pehrmand, exact vital dates and career.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/1853-1899/henkilo.php?id=21658"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_EN_HJALMAR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Helsinki University matrikkeli 22095: Hjalmar Emil Enwald, parents Reinhold Emil Enwald and Hilma Sofia Pehrmand, exact vital dates and career.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/1853-1899/henkilo.php?id=22095"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_KURT_H",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli25620: Kurt Henrik Enwald b22Dec1877 Savonlinna d24Nov1961 Kuopio, parents Kurt Vilhelm and Johanna Augusta Walle; lecturer/headmaster, married1905 Ingrid Viola Ryberg.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/1853-1899/henkilo.php?id=25620"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_TICCANDER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL University matrikkeli11580: Tobias Anders Ticcander b1May1784 Saarijärvi d5Jan1823 Säkkijärvi, parents Jakob Tobiasson Ticcander and Magdalena Katarina Woivalenius; uncle Anders Johan Enwall, married1814 Maria Monthan d1862.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=11580"
+      ]
+    },
+    {
+      "id": "S_LAA_B246_BULLER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Ilpo Kojola Kruunun ruotusotilaat p83: regimental first drummer Matts Mårtensson Bengtilä Buller, service8Sep1775–1802; parish death23May1802 / military24May; wife Anna Pehrsd Hofstrand and ten children. Combat not established.",
+        "1 WWW https://asiakas.kotisivukone.com/files/ilpo.julkaisee.fi/Netti-Kirja/4._Katselmuskirjurit_ja_rumpalit3.pdf"
       ]
     },
     {

@@ -144303,7 +144303,8 @@
       "add": [
         "1 DEAT\n2 DATE 27 JAN 1763\n2 PLAC L’Islet, Québec, Canada",
         "1 BURI\n2 DATE 28 JAN 1763\n2 PLAC L’Islet, Québec, Canada",
-        "1 SOUR @S_LAA_B235_PROU_TRI@"
+        "1 SOUR @S_LAA_B235_PROU_TRI@",
+        "1 FAMS @F_LAA_B240_JEANFR2@"
       ]
     },
     {
@@ -144769,7 +144770,10 @@
         "1 DEAT\n2 DATE 5 NOV 1709\n2 PLAC L’Islet, Québec, Nouvelle-France",
         "1 SOUR @S_LAA_B236_GAM_SR@",
         "1 BAPM\n2 DATE 13 OCT 1636\n2 PLAC Bréval, Yvelines, France",
-        "1 FAMC @F_LAA_B236_GAM_SR@"
+        "1 FAMC @F_LAA_B236_GAM_SR@",
+        "1 SOUR @S_LAA_B240_FORTIN@",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 FAMS @F_LAA_B240_FORTIN@"
       ]
     },
     {
@@ -145406,6 +145410,529 @@
         "1 BIRT\n2 DATE 30 DEC 1785\n2 PLAC Kalajoki, Finland",
         "1 SOUR @S_LAA_B239_RKAPULI@",
         "1 FAMC @F_LAA_B239_THOMAS@"
+      ]
+    },
+    {
+      "id": "I350187306518",
+      "kind": "INDI",
+      "before": "6afae3ee928ced5f389dc5f567c56513f81f93f141eb8e51ed591a7004a240dd",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1647\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 BAPM\n2 DATE 28 JUN 1647\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 DEAT\n2 DATE 10 NOV 1724\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 10 NOV 1724\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I350187306520",
+      "kind": "INDI",
+      "before": "51ab29ae7e6370ec88e8a5dfa7c32e4ec8ecb1c6a73b1784afd6c38aa1d34292",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE BEF 28 JUL 1725\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 28 JUL 1725\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 SOUR @S_LAA_B240_LEFEBVRE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Thibault/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 FAMS @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_GAUTHIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Renée /Gauthier/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 FAMS @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_MARIE1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1644\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 5 DEC 1644\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1649\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 15 NOV 1649\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1652\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 27 NOV 1652\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1655\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 25 JAN 1655\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_MARIE2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1658\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 22 DEC 1658\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIB_JEHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jehan /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1660\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@",
+        "1 BAPM\n2 DATE 6 AUG 1660\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 FAMC @F_LAA_B240_THIB_SR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_LEFEBVRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Guillaume /Lefebvre/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B240_LEFEBVRE@",
+        "1 FAMS @F2958@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 MAR 1673\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 12 JUN 1756\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 20 MAR 1673\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_JEANFR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean François /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 16 DEC 1675\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 20 JAN 1676\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F2003@",
+        "1 FAMS @F_LAA_B240_JEANFR1@",
+        "1 FAMS @F_LAA_B240_JEANFR2@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_MARIEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 13 APR 1680\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 25 APR 1736\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 19 APR 1680\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 6 MAY 1684\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 8 JUN 1684\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_ANGELIQUE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 FEB 1686\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 8 FEB 1736\n2 PLAC La Pocatière, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 17 FEB 1686\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 8 FEB 1736\n2 PLAC La Pocatière, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Madeleine /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT 1688\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 6 FEB 1777\n2 PLAC Montmagny, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 20 APR 1688\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Thibault/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 MAY 1690\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 21 MAY 1690\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_JOSEPH1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 5 OCT 1692\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 21 OCT 1692\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 17 OCT 1692\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 21 OCT 1692\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_JOSEPH2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 SEP 1693\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 9 SEP 1693\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_THIBCH_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Thibault/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 18 DEC 1695\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 20 FEB 1765\n2 PLAC Saint-François-du-Sud, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 BAPM\n2 DATE 20 DEC 1695\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 FAMC @F2003@"
+      ]
+    },
+    {
+      "id": "I350187306575",
+      "kind": "INDI",
+      "before": "3ed3db3858676499f1b8a9c1063abcd9644ef1a0cffa103fb4fe2489a9ef6072",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 28 MAR 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 BAPM\n2 DATE 29 MAR 1682\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 14 FEB 1726\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 14 FEB 1726\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_GUIMOND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Guimond/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 FAMS @F_LAA_B240_JEANFR1@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORTIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julien /Fortin dit Bellefontaine/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1621\n2 PLAC Saint-Cosme-en-Vairais, Sarthe, France",
+        "1 DEAT\n2 DATE BET 18 JUN 1689 AND 25 OCT 1691\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN@",
+        "1 BAPM\n2 DATE 9 FEB 1621\n2 PLAC Saint-Cosme-en-Vairais, Sarthe, France",
+        "1 FAMS @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_BARBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Barbe /Fortin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 21 OCT 1654\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 26 AUG 1737\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 4 NOV 1654\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1656",
+        "1 DEAT\n2 DATE 22 JUN 1735\n2 PLAC L’Islet, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_EUSTACHE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eustache /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1656",
+        "1 DEAT\n2 DATE 21 JAN 1736\n2 PLAC Cap-Saint-Ignace, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_JACQUES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 JAN 1660\n2 PLAC Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 28 FEB 1730\n2 PLAC Baie-Saint-Paul, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 15 JAN 1660\n2 PLAC Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 28 FEB 1730\n2 PLAC Baie-Saint-Paul, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_GEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Fortin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 8 APR 1662\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 21 MAR 1703",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 9 APR 1662\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 MAY 1664\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 20 MAY 1664\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_MARIEANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Fortin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1 MAR 1666\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 28 DEC 1702\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 1 MAR 1666\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 28 DEC 1702\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_JULIEN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Julien /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 17 APR 1667\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 21 NOV 1687\n2 PLAC Saint-Joachim, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 22 APR 1667\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 21 MAY 1669\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 24 MAY 1669\n2 PLAC Château-Richer, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_LOUIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAR 1671\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE 8 DEC 1687\n2 PLAC Saint-Joachim, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 19 MAR 1671\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Fortin/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1674\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 1 JUL 1674\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B240_FORT_MARG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Fortin/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 28 MAY 1677\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 DEAT\n2 DATE BEF 15 JAN 1703\n2 PLAC Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 BAPM\n2 DATE 5 JUN 1677\n2 PLAC Sainte-Anne-de-Beaupré, Québec, Nouvelle-France",
+        "1 BURI\n2 DATE 15 JAN 1703\n2 PLAC Québec, Nouvelle-France",
+        "1 FAMC @F_LAA_B240_FORTIN@"
       ]
     },
     {
@@ -198524,6 +199051,103 @@
         "1 MARR\n2 DATE 9 DEC 1784\n2 PLAC Kalajoki, Finland",
         "1 SOUR @S_LAA_B239_RKTRANS@",
         "1 SOUR @S_LAA_B239_RKAPULI@"
+      ]
+    },
+    {
+      "id": "F2003",
+      "kind": "FAM",
+      "before": "cbf7425d103241cf4ac41fd69ae177655a8c1fc03b187725650c86dba6865bb6",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B240_THIB_GF@",
+        "1 CHIL @I_LAA_B240_THIBCH_ELISABETH@",
+        "1 CHIL @I_LAA_B240_THIBCH_JEANFR@",
+        "1 CHIL @I_LAA_B240_THIBCH_MARIEANNE@",
+        "1 CHIL @I_LAA_B240_THIBCH_ANNE@",
+        "1 CHIL @I_LAA_B240_THIBCH_ANGELIQUE@",
+        "1 CHIL @I_LAA_B240_THIBCH_MADELEINE@",
+        "1 CHIL @I_LAA_B240_THIBCH_BARBE@",
+        "1 CHIL @I_LAA_B240_THIBCH_JOSEPH1@",
+        "1 CHIL @I_LAA_B240_THIBCH_JOSEPH2@",
+        "1 CHIL @I_LAA_B240_THIBCH_LOUIS@"
+      ]
+    },
+    {
+      "id": "F_LAA_B240_THIB_SR",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B240_THIB_SR@",
+        "1 WIFE @I_LAA_B240_GAUTHIER@",
+        "1 CHIL @I350187306518@",
+        "1 CHIL @I_LAA_B240_THIB_MARIE1@",
+        "1 CHIL @I_LAA_B240_THIB_LOUIS@",
+        "1 CHIL @I_LAA_B240_THIB_JACQUES@",
+        "1 CHIL @I_LAA_B240_THIB_CATHERINE@",
+        "1 CHIL @I_LAA_B240_THIB_MARIE2@",
+        "1 CHIL @I_LAA_B240_THIB_JEHAN@",
+        "1 MARR\n2 DATE 29 OCT 1643\n2 PLAC La Flotte, Charente-Maritime, France",
+        "1 SOUR @S_LAA_B240_THIB_FO@"
+      ]
+    },
+    {
+      "id": "F2958",
+      "kind": "FAM",
+      "before": "fe5866bdb820e2c764b004f947393523821757963b00014f7f48fc09d880c72f",
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B240_LEFEBVRE@",
+        "1 SOUR @S_LAA_B240_LEFEBVRE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B240_JEANFR1",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B240_THIBCH_JEANFR@",
+        "1 WIFE @I_LAA_B240_GUIMOND@",
+        "1 MARR\n2 DATE 28 JUL 1704",
+        "1 SOUR @S_LAA_B240_THIB_GF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B240_JEANFR2",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B240_THIBCH_JEANFR@",
+        "1 WIFE @I40538616617@",
+        "1 MARR\n2 DATE 12 NOV 1705\n2 PLAC Montmagny, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_THIB_GF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B240_FORTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B240_FORTIN@",
+        "1 WIFE @I_LAA_B236_GAM_GEN@",
+        "1 CHIL @I_LAA_B240_FORT_BARBE@",
+        "1 CHIL @I_LAA_B240_FORT_CHARLES@",
+        "1 CHIL @I_LAA_B240_FORT_EUSTACHE@",
+        "1 CHIL @I_LAA_B240_FORT_JACQUES@",
+        "1 CHIL @I_LAA_B240_FORT_GEN@",
+        "1 CHIL @I_LAA_B240_FORT_JOSEPH@",
+        "1 CHIL @I_LAA_B240_FORT_MARIEANNE@",
+        "1 CHIL @I_LAA_B240_FORT_JULIEN@",
+        "1 CHIL @I_LAA_B240_FORT_PIERRE@",
+        "1 CHIL @I_LAA_B240_FORT_LOUIS@",
+        "1 CHIL @I_LAA_B240_FORT_JEAN@",
+        "1 CHIL @I_LAA_B240_FORT_MARG@",
+        "1 MARR\n2 DATE 11 NOV 1652\n2 PLAC Cap-Tourmente, Québec, Nouvelle-France",
+        "1 SOUR @S_LAA_B240_FORTIN_GF@",
+        "1 SOUR @S_LAA_B240_FORTIN@"
       ]
     },
     {
@@ -256560,6 +257184,26 @@
       ]
     },
     {
+      "id": "S_LAA_B240_FORTIN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 241549 AD72 and GFAN269: Julien Fortin dit Bellefontaine baptized9Feb1621 St-Cosme-en-Vairais, deceased between18Jun1689 and25Oct1691, married Geneviève Gamache11Nov1652 Cap-Tourmente.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/fortin/-bellefontaine"
+      ]
+    },
+    {
+      "id": "S_LAA_B240_FORTIN_GF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN269 and TRI0522: Julien Fortin and Geneviève Gamache marriage11Nov1652, contract23Oct1652 Claude Aubert, twelve children.",
+        "1 WWW https://francogene.com/triangulation/TRI0522.php"
+      ]
+    },
+    {
       "id": "S_LAA_B236_CLOUT",
       "kind": "SOUR",
       "before": null,
@@ -256707,6 +257351,36 @@
       "add": [
         "1 TITL Original Kalajoki RK1782–87 scan39 pp72–73 Apuli/Ahlberg: two brothers married Silvasti sisters; children Anders and Maria.",
         "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1782-1787_mko1-7/39.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B240_THIB_FO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fichier Origine 243926, AD17 La Flotte Sainte-Catherine: François Louis baptism28Jun1647, parents Louis Thibault and Renée Gauthier married29Oct1643 (non-filiative), six siblings. Contracted servant31Mar1665, death10Nov1724.",
+        "1 WWW https://www.fichierorigine.com/fr/repertoire/thibault-1"
+      ]
+    },
+    {
+      "id": "S_LAA_B240_THIB_GF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1746 and TRI0163: François Thibault and Élisabeth Agnès Lefebvre; named children and dates. François burial10Nov1724; Élisabeth burial28Jul1725. Marriage contract3Oct1670.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=001746"
+      ]
+    },
+    {
+      "id": "S_LAA_B240_LEFEBVRE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN4662: Fille du Roi Élisabeth Agnès Lefebvre, daughter of Guillaume Lefebvre and Barbe Viot; Landry336 Dumas276.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=004662"
       ]
     },
     {

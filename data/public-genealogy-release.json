@@ -152755,7 +152755,11 @@
         "1 DEAT\n2 DATE ABT 1681",
         "1 SOUR @S_LAA_B251_KLOFVER_RAM@",
         "1 SOUR @S_LAA_B251_KLOFVER_ELGEN@",
-        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+        "1 FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@",
+        "1 FAMS @F_LAA_B265_ADMIN_SOFIA@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_M446@",
+        "1 SOUR @S_LAA_B265_M1026@"
       ]
     },
     {
@@ -153160,10 +153164,20 @@
       "id": "I352459910102",
       "kind": "INDI",
       "before": "2894b3b664324eacc94ee8373e896f8d37dd515f6b1121afdf1b3f16362f7ce2",
-      "drop": [],
+      "drop": [
+        "1 DEAT"
+      ],
       "add": [
+        "1 DEAT\n2 DATE BEF 15 JAN 1627\n2 SOUR @S_LAA_B265_MELTOLA@",
+        "1 BURI\n2 DATE 14 JAN 1627\n2 PLAC Turku, Finland\n2 SOUR @S_LAA_B265_MELTOLA@",
         "1 SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
-        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@"
+        "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "1 FAMC @F_LAA_B265_SIBLINGS@",
+        "1 SOUR @S_LAA_B265_KURTEN@",
+        "1 SOUR @S_LAA_B265_MELTOLA@",
+        "1 SOUR @S_LAA_B265_GRANT@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_SKOTT@"
       ]
     },
     {
@@ -157136,6 +157150,547 @@
       "add": [
         "1 BIRT\n2 DATE ABT 1650",
         "1 SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_HANS_SENIOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans /Plagman/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_B265_SIBLINGS@",
+        "1 FAMS @F_LAA_B265_HANS_CHILDREN@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_SKOTT@",
+        "1 SOUR @S_LAA_B265_ELGEN493@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_MAYOR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Petter /Plagman/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE BEF 1633",
+        "1 FAMC @F2279@",
+        "1 FAMS @F_LAA_B265_MAYOR_CHILDREN@",
+        "1 SOUR @S_LAA_B265_KURTEN@",
+        "1 SOUR @S_LAA_B265_M445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_HELENA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Helena /Plagman/",
+        "1 SEX F",
+        "1 FAMC @F_LAA_B265_MAYOR_CHILDREN@",
+        "1 SOUR @S_LAA_B265_KURTEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel Pettersson /Plagman/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_B265_MAYOR_CHILDREN@",
+        "1 SOUR @S_LAA_B265_M445@",
+        "1 SOUR @S_LAA_B265_KURTEN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_ADMIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Petter Hansson /Plagman/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE 1651",
+        "1 FAMC @F_LAA_B265_HANS_CHILDREN@",
+        "1 FAMS @F_LAA_B265_ADMIN_SOFIA@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_SKOTT@",
+        "1 SOUR @S_LAA_B265_M446@",
+        "1 SOUR @S_LAA_B265_M1026@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JAKOB",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jakob Pettersson /Plagman/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_B265_ADMIN_SOFIA@",
+        "1 SOUR @S_LAA_B265_M1026@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_PORVOO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Pettersson /Plagman/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1683",
+        "1 FAMC @F_LAA_B265_ADMIN_SOFIA@",
+        "1 FAMS @F_LAA_B265_PORVOO@",
+        "1 SOUR @S_LAA_B265_M446@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_STACHAEUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabet /Stachaeus/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_B265_PORVOO@",
+        "1 SOUR @S_LAA_B265_M446@",
+        "1 SOUR @S_LAA_B265_M3215@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_PEHR_PRIEST",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pehr Johansson /Plagman/",
+        "1 SEX M",
+        "1 DEAT\n2 DATE ABT 1705",
+        "1 FAMC @F_LAA_B265_PORVOO@",
+        "1 FAMS @F_LAA_B265_PEHR_MARGARETA@",
+        "1 SOUR @S_LAA_B265_M3215@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_WERANDER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Margareta /Werander/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE AFT 1715",
+        "1 FAMS @F_LAA_B265_PEHR_MARGARETA@",
+        "1 SOUR @S_LAA_B265_M3215@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_HANS_COUNCIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hans Hansson /Plagman/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1601",
+        "1 DEAT\n2 DATE 1679",
+        "1 BURI\n2 DATE 7 MAR 1680",
+        "1 FAMC @F_LAA_B265_HANS_CHILDREN@",
+        "1 FAMS @F_LAA_B265_HANS_FINNO@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@",
+        "1 SOUR @S_LAA_B265_SKOTT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_FINNO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Elisabet Henriksdotter /Finno/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1679",
+        "1 BURI\n2 DATE 20 JUL 1679",
+        "1 FAMS @F_LAA_B265_HANS_FINNO@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@",
+        "1 SOUR @S_LAA_B265_SKOTT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_PETTER_STUDENT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Petter Hansson /Plagman/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_B265_HANS_FINNO@",
+        "1 SOUR @S_LAA_B265_M1589@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_EHRNROOTH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Plagman /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1623",
+        "1 DEAT\n2 DATE 1696",
+        "1 BURI\n2 DATE JAN 1697",
+        "1 FAMC @F_LAA_B265_HANS_FINNO@",
+        "1 FAMS @F_LAA_B265_EHRN_FIRST@",
+        "1 FAMS @F_LAA_B265_EHRN_SECOND@",
+        "1 FAMS @F_LAA_B265_EHRN_THIRD@",
+        "1 SOUR @S_LAA_B265_M445@",
+        "1 SOUR @S_LAA_B265_ELGEN493@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_NORDAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Unknown /Nordanväder/",
+        "1 SEX F",
+        "1 FAMS @F_LAA_B265_EHRN_FIRST@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_UGGLA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Uggla/",
+        "1 SEX F",
+        "1 DEAT\n2 DATE 1692",
+        "1 FAMS @F_LAA_B265_EHRN_SECOND@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_TAUBE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva Christina /Taube/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1677",
+        "1 DEAT\n2 DATE 1721",
+        "1 FAMS @F_LAA_B265_EHRN_THIRD@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1679",
+        "1 DEAT\n2 DATE 1697",
+        "1 FAMC @F_LAA_B265_EHRN_FIRST@",
+        "1 SOUR @S_LAA_B265_ELGEN494@",
+        "1 SOUR @S_LAA_B265_M4258@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_CARL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1682",
+        "1 DEAT\n2 DATE 1683",
+        "1 FAMC @F_LAA_B265_EHRN_SECOND@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_MARIA_ELISABET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Elisabet /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1683",
+        "1 DEAT\n2 DATE 1719",
+        "1 FAMC @F_LAA_B265_EHRN_SECOND@",
+        "1 FAMS @F_LAA_B265_MARIA_OTTO@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1685",
+        "1 DEAT\n2 DATE 11 NOV 1750",
+        "1 FAMC @F_LAA_B265_EHRN_SECOND@",
+        "1 FAMS @F_LAA_B265_BRITA_FREIJTAG@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_REINHOLD_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Reinhold /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1688",
+        "1 DEAT\n2 DATE 1689",
+        "1 FAMC @F_LAA_B265_EHRN_SECOND@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_GUSTAF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustaf Henrik /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 APR 1692",
+        "1 DEAT\n2 DATE 21 JAN 1759",
+        "1 FAMC @F_LAA_B265_EHRN_SECOND@",
+        "1 FAMS @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_REINHOLD_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan Reinhold /Ehrnrooth/",
+        "1 SEX M",
+        "1 FAMC @F_LAA_B265_EHRN_THIRD@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_OTTO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto Ernst /Taube/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1682",
+        "1 DEAT\n2 DATE 1732",
+        "1 FAMS @F_LAA_B265_MARIA_OTTO@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_FREIJTAG",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Georg Didrik /Freijtag/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1682",
+        "1 DEAT\n2 DATE 23 JUL 1742",
+        "1 FAMS @F_LAA_B265_BRITA_FREIJTAG@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_CHRISTINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Christina Catharina /Hästesko af Målagård/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 1706",
+        "1 DEAT\n2 DATE 1780",
+        "1 FAMS @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_MARIA_BRITA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Brita /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 24 DEC 1728",
+        "1 DEAT\n2 DATE 3 NOV 1731",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_MAGNUS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Magnus Johan /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 OCT 1730",
+        "1 DEAT\n2 DATE 1785",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_SAMUEL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Samuel Jakob /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 12 OCT 1732",
+        "1 DEAT\n2 DATE 25 NOV 1734",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_AGNETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agneta Sofia /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 JUL 1734",
+        "1 DEAT\n2 DATE 1762",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_MARIA_CHRISTINA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria Christina /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 JAN 1736",
+        "1 DEAT\n2 DATE 10 JAN 1801",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel Johan /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 AUG 1737",
+        "1 DEAT\n2 DATE 25 AUG 1740",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_GUSTAF_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gustaf Henrik /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 JUL 1739",
+        "1 DEAT\n2 DATE 24 AUG 1740",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel Johan /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1741",
+        "1 DEAT\n2 DATE 1783",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_BRITA_C",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Brita Catharina /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 SEP 1742",
+        "1 DEAT\n2 DATE 5 MAY 1770",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_CARL_G",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Carl Gustaf /Ehrnrooth/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1744",
+        "1 DEAT\n2 DATE 1817",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "I_LAA_B265_ULRIKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ulrika Eleonora /Ehrnrooth/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 14 SEP 1748",
+        "1 DEAT\n2 DATE 19 JUN 1783",
+        "1 FAMC @F_LAA_B265_GUSTAF_CHRISTINA@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
       ]
     },
     {
@@ -212621,7 +213176,9 @@
         "1 SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
         "1 SOUR @S_LAA_B252_REIHER_ELGEN@",
         "1 SOUR @S_LAA_B252_REIHER_HELSINKI@",
-        "1 CHIL @I_LAA_B252_BARBARA_PLAGMAN@"
+        "1 CHIL @I_LAA_B252_BARBARA_PLAGMAN@",
+        "1 CHIL @I_LAA_B265_MAYOR@",
+        "1 SOUR @S_LAA_B265_KURTEN@"
       ]
     },
     {
@@ -213734,6 +214291,190 @@
         "1 SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
         "1 HUSB @I_LAA_B263_WACHO@",
         "1 WIFE @I_LAA_B263_RAICUNDA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_SIBLINGS",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 CHIL @I352459910102@",
+        "1 CHIL @I_LAA_B265_HANS_SENIOR@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_SKOTT@",
+        "1 SOUR @S_LAA_B265_ELGEN493@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_HANS_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_HANS_SENIOR@",
+        "1 CHIL @I_LAA_B265_HANS_COUNCIL@",
+        "1 CHIL @I_LAA_B265_ADMIN@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@",
+        "1 SOUR @S_LAA_B265_SKOTT@",
+        "1 SOUR @S_LAA_B265_ELGEN493@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_MAYOR_CHILDREN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_MAYOR@",
+        "1 CHIL @I_LAA_B265_HELENA@",
+        "1 CHIL @I_LAA_B265_GABRIEL@",
+        "1 SOUR @S_LAA_B265_KURTEN@",
+        "1 SOUR @S_LAA_B265_M445@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_ADMIN_SOFIA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_ADMIN@",
+        "1 WIFE @I_LAA_B251_KLOFVER_SOFIA@",
+        "1 CHIL @I_LAA_B265_JOHAN_PORVOO@",
+        "1 CHIL @I_LAA_B265_JAKOB@",
+        "1 SOUR @S_LAA_B265_M446@",
+        "1 SOUR @S_LAA_B265_M1026@",
+        "1 SOUR @S_LAA_B265_TOROPAINEN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_PORVOO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_JOHAN_PORVOO@",
+        "1 WIFE @I_LAA_B265_STACHAEUS@",
+        "1 CHIL @I_LAA_B265_PEHR_PRIEST@",
+        "1 SOUR @S_LAA_B265_M446@",
+        "1 SOUR @S_LAA_B265_M3215@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_PEHR_MARGARETA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_PEHR_PRIEST@",
+        "1 WIFE @I_LAA_B265_WERANDER@",
+        "1 SOUR @S_LAA_B265_M3215@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_HANS_FINNO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_HANS_COUNCIL@",
+        "1 WIFE @I_LAA_B265_FINNO@",
+        "1 CHIL @I_LAA_B265_JOHAN_EHRNROOTH@",
+        "1 CHIL @I_LAA_B265_PETTER_STUDENT@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_M445@",
+        "1 SOUR @S_LAA_B265_M1589@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_EHRN_FIRST",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_JOHAN_EHRNROOTH@",
+        "1 WIFE @I_LAA_B265_NORDAN@",
+        "1 CHIL @I_LAA_B265_JOHAN_JR@",
+        "1 SOUR @S_LAA_B265_ELGEN494@",
+        "1 SOUR @S_LAA_B265_M4258@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_EHRN_SECOND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_JOHAN_EHRNROOTH@",
+        "1 WIFE @I_LAA_B265_UGGLA@",
+        "1 CHIL @I_LAA_B265_CARL@",
+        "1 CHIL @I_LAA_B265_MARIA_ELISABET@",
+        "1 CHIL @I_LAA_B265_BRITA@",
+        "1 CHIL @I_LAA_B265_JOHAN_REINHOLD_1@",
+        "1 CHIL @I_LAA_B265_GUSTAF@",
+        "1 MARR\n2 DATE 15 DEC 1681",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_EHRN_THIRD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_JOHAN_EHRNROOTH@",
+        "1 WIFE @I_LAA_B265_TAUBE@",
+        "1 CHIL @I_LAA_B265_JOHAN_REINHOLD_2@",
+        "1 SOUR @S_LAA_B265_ELGEN493@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_MARIA_OTTO",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_OTTO@",
+        "1 WIFE @I_LAA_B265_MARIA_ELISABET@",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_BRITA_FREIJTAG",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_FREIJTAG@",
+        "1 WIFE @I_LAA_B265_BRITA@",
+        "1 MARR\n2 DATE 23 MAR 1705",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
+      ]
+    },
+    {
+      "id": "F_LAA_B265_GUSTAF_CHRISTINA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B265_GUSTAF@",
+        "1 WIFE @I_LAA_B265_CHRISTINA@",
+        "1 CHIL @I_LAA_B265_MARIA_BRITA@",
+        "1 CHIL @I_LAA_B265_MAGNUS@",
+        "1 CHIL @I_LAA_B265_SAMUEL@",
+        "1 CHIL @I_LAA_B265_AGNETA@",
+        "1 CHIL @I_LAA_B265_MARIA_CHRISTINA@",
+        "1 CHIL @I_LAA_B265_GABRIEL_1@",
+        "1 CHIL @I_LAA_B265_GUSTAF_2@",
+        "1 CHIL @I_LAA_B265_GABRIEL_2@",
+        "1 CHIL @I_LAA_B265_BRITA_C@",
+        "1 CHIL @I_LAA_B265_CARL_G@",
+        "1 CHIL @I_LAA_B265_ULRIKA@",
+        "1 MARR\n2 DATE 24 JUN 1727",
+        "1 SOUR @S_LAA_B265_ELGEN494@"
       ]
     },
     {
@@ -274340,6 +275081,36 @@
       ]
     },
     {
+      "id": "S_LAA_B265_TOROPAINEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Veli Pekka Toropainen, Turun porvariston keskinäiset verkostot, p.86 n.235 (TKA TRO BIa1 27 Nov 1624 ff.54v–55; Carpelan 1890 pp.57–61): Elin and Barbara’s father Petter elder had brother Hans, whose son Petter was county administrator. Author’s mayor/burial chronology differs from Kurtén; kinship distinguished from offices.",
+        "1 WWW https://www.academia.edu/11863930/TURUN_PORVARISTON_KESKIN%C3%84ISET_VERKOSTOT_SOSIAALISEN_KONTROLLIN_V%C3%84LINEEN%C3%84_VUOSINA_1549_1660"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M446",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kotivuori, Helsinki University matriculation database 446, Johan Plagman, son of administrator Petter Hansson and Sofia Klöfverblad; Porvoo mayor 1663–83 and wife Elisabet Stachaeus; cousin Johan Ehrnrooth, brother Jakob and son Pehr.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=446"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M1026",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kotivuori matriculation database 1026: Jakob Plagman, son of Petter Hansson and Sofia Klöfverblad, wrote poem for sister’s wedding 8 Jan 1654, National bibliography no.2729.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=1026"
+      ]
+    },
+    {
       "id": "S_LAA_B251_STALHAND_ELGEN",
       "kind": "SOUR",
       "before": null,
@@ -274617,6 +275388,46 @@
       "add": [
         "1 TITL Toropainen 2016 pp255–256 and court TKA TRO BIa5 pp60–61v, 1633 estate distribution shop assets approximately8500 copper dalers; widow Elin remained active in court and merchant business 1632–1667; proceedings in German and Swedish.",
         "1 WWW https://www.academia.edu/181093249/P%C3%A4%C3%A4tt%C3%A4v%C3%A4iset_porvarskat_Turun_johtavan_porvariston_naisten_toimijuus_vuosina_1623_1670"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_MELTOLA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Paimio estate history, Meltola: Peter Hanss Plagman 1607–1626, buried 14 Jan 1627. Earlier land grant confirmed 27 May 1613.",
+        "1 WWW https://users.utu.fi/isoi/talot/paimio.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_KURTEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Love Kurtén, Plagman, Genos 39 (1968), pp.1–4; quoted in Suku Forum with 1633 and later court cases: Meltola proprietor Petter elder was father of mayor Petter younger, whose daughter Helena was Elin Såger’s niece. Original article link obsolete; court-based published reconstruction, not independent original inspection.",
+        "1 WWW https://suku.genealogia.fi/archive/index.php/t-5352.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_GRANT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Fögderiindelningen i Finland I, pp.404–405, royal grants of 7 Sep 1603, confirmation 27 May 1613, and 5 Jun 1621 in Paimio; Petter Plagman received land in compensation for loss in Kimito.",
+        "1 WWW https://www.doria.fi/bitstream/handle/10024/184593/3_Andra%20delen%20-%20H%C3%A4ft%202_aukeama.pdf?isAllowed=y&sequence=3#page=32"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_SKOTT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Toropainen, Skottirotta ja Ruotsin koira, entries 37–39: Hans Hansson and Petter Hansson younger brothers, nephew of Petter elder; Hans married Elisabet Finno; Petter married Sofia Klöfverblad.",
+        "1 WWW https://www.academia.edu/11862834/Skottirotta_ja_Ruotsin_koira_Turun_ulkomaalainen_porvaristo_1600_luvulla"
       ]
     },
     {
@@ -275727,6 +276538,66 @@
       "add": [
         "1 TITL Origo Gentis Langobardorum, MGH SRL 1 p4: Raicunda daughter of Fisud king of Thuringians and wife of Wacho. Fisud conventionally identified with Bisinus/Pissa, not explicit; mother uncertain.",
         "1 WWW https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Origo_Gentis_Langobardorum%2A.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_ELGEN493",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Gustaf Elgenstierna, Den introducerade svenska adelns ättartavlor II (1926), p.493, Ehrnrooth nr1123 table1, visually inspected printed scan; names Hans, son Hans Hansson, Elisabet Finno, son Johan and his three spouses.",
+        "1 WWW https://runeberg.org/elgenst/2/0509.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M445",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Yrjö Kotivuori, Helsinki University matriculation database 445, Johan Plagman ennobled Ehrnrooth 1687, parents Hans and Elisabet Finno; court and royal register transcriptions including ES1844 kk3 6 Mar 1643 f317, guardian Hans for Gabriel Pettersson, Herman Stamer’s stepson in Germany.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=445"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M3215",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kotivuori matriculation database 3215: Pehr, son of Johan mayor and Elisabet Stachaeus; assistant priest, died about 1705, wife Margareta Werander alive 1716.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=3215"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M1589",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kotivuori matriculation database 1589: Petter Plagman, son of Hans and Elisabet Finno, student 1662/63, brother Johan; distinct from younger 1670s namesake.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=1589"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_ELGEN494",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Elgenstierna II p.494, Ehrnrooth tables1–3, visually inspected printed scan; children grouped by first/second/third marriage, Gustaf Henrik and Christina Catharina household; Carl died 1683 and Brita 11 Nov 1750 (OCR diverges).",
+        "1 WWW https://runeberg.org/elgenst/2/0510.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B265_M4258",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Kotivuori matriculation database 4258: Johan Ehrnrooth, about 1679, son of Johan Plagman, died crossing to Sweden in 1697, unmarried; university enrollment not verified.",
+        "1 WWW https://ylioppilasmatrikkeli.fi/henkilo.php?id=4258"
       ]
     },
     {

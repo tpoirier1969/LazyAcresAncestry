@@ -67574,7 +67574,11 @@
       "id": "I_LAA_B251_KLOFVER_SOFIA",
       "take": [
         "SOUR @S_LAA_B251_KLOFVER_ELGEN@",
-        "FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@"
+        "FAMC @F_LAA_B251_KLOFVER_HANSDOTTER@",
+        "FAMS @F_LAA_B265_ADMIN_SOFIA@",
+        "SOUR @S_LAA_B265_TOROPAINEN@",
+        "SOUR @S_LAA_B265_M446@",
+        "SOUR @S_LAA_B265_M1026@"
       ],
       "drop": []
     },
@@ -67841,9 +67845,19 @@
       "id": "I352459910102",
       "take": [
         "SOUR @S_LAA_B252_PLAGMAN_TOROPAINEN@",
-        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@"
+        "SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
+        "DEAT",
+        "BURI",
+        "FAMC @F_LAA_B265_SIBLINGS@",
+        "SOUR @S_LAA_B265_KURTEN@",
+        "SOUR @S_LAA_B265_MELTOLA@",
+        "SOUR @S_LAA_B265_GRANT@",
+        "SOUR @S_LAA_B265_TOROPAINEN@",
+        "SOUR @S_LAA_B265_SKOTT@"
       ],
-      "drop": []
+      "drop": [
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B252_JOHAN_PAACKOLA",
@@ -70678,6 +70692,120 @@
       "drop": [
         "BIRT"
       ]
+    },
+    {
+      "id": "I_LAA_B265_HANS_SENIOR"
+    },
+    {
+      "id": "I_LAA_B265_MAYOR"
+    },
+    {
+      "id": "I_LAA_B265_HELENA"
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL"
+    },
+    {
+      "id": "I_LAA_B265_ADMIN"
+    },
+    {
+      "id": "I_LAA_B265_JAKOB"
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_PORVOO"
+    },
+    {
+      "id": "I_LAA_B265_STACHAEUS"
+    },
+    {
+      "id": "I_LAA_B265_PEHR_PRIEST"
+    },
+    {
+      "id": "I_LAA_B265_WERANDER"
+    },
+    {
+      "id": "I_LAA_B265_HANS_COUNCIL"
+    },
+    {
+      "id": "I_LAA_B265_FINNO"
+    },
+    {
+      "id": "I_LAA_B265_PETTER_STUDENT"
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_EHRNROOTH"
+    },
+    {
+      "id": "I_LAA_B265_NORDAN"
+    },
+    {
+      "id": "I_LAA_B265_UGGLA"
+    },
+    {
+      "id": "I_LAA_B265_TAUBE"
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_JR"
+    },
+    {
+      "id": "I_LAA_B265_CARL"
+    },
+    {
+      "id": "I_LAA_B265_MARIA_ELISABET"
+    },
+    {
+      "id": "I_LAA_B265_BRITA"
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_REINHOLD_1"
+    },
+    {
+      "id": "I_LAA_B265_GUSTAF"
+    },
+    {
+      "id": "I_LAA_B265_JOHAN_REINHOLD_2"
+    },
+    {
+      "id": "I_LAA_B265_OTTO"
+    },
+    {
+      "id": "I_LAA_B265_FREIJTAG"
+    },
+    {
+      "id": "I_LAA_B265_CHRISTINA"
+    },
+    {
+      "id": "I_LAA_B265_MARIA_BRITA"
+    },
+    {
+      "id": "I_LAA_B265_MAGNUS"
+    },
+    {
+      "id": "I_LAA_B265_SAMUEL"
+    },
+    {
+      "id": "I_LAA_B265_AGNETA"
+    },
+    {
+      "id": "I_LAA_B265_MARIA_CHRISTINA"
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL_1"
+    },
+    {
+      "id": "I_LAA_B265_GUSTAF_2"
+    },
+    {
+      "id": "I_LAA_B265_GABRIEL_2"
+    },
+    {
+      "id": "I_LAA_B265_BRITA_C"
+    },
+    {
+      "id": "I_LAA_B265_CARL_G"
+    },
+    {
+      "id": "I_LAA_B265_ULRIKA"
     }
   ],
   "families": [
@@ -93262,7 +93390,9 @@
         "SOUR @S_LAA_B252_PLAGMAN_NETWORK@",
         "SOUR @S_LAA_B252_REIHER_ELGEN@",
         "SOUR @S_LAA_B252_REIHER_HELSINKI@",
-        "CHIL @I_LAA_B252_BARBARA_PLAGMAN@"
+        "CHIL @I_LAA_B252_BARBARA_PLAGMAN@",
+        "CHIL @I_LAA_B265_MAYOR@",
+        "SOUR @S_LAA_B265_KURTEN@"
       ],
       "drop": [
         "WIFE @I352459910129@"
@@ -94084,6 +94214,45 @@
         "SOUR @S_LAA_B263_ORIGO_RAICUNDA@"
       ],
       "drop": []
+    },
+    {
+      "id": "F_LAA_B265_SIBLINGS"
+    },
+    {
+      "id": "F_LAA_B265_HANS_CHILDREN"
+    },
+    {
+      "id": "F_LAA_B265_MAYOR_CHILDREN"
+    },
+    {
+      "id": "F_LAA_B265_ADMIN_SOFIA"
+    },
+    {
+      "id": "F_LAA_B265_PORVOO"
+    },
+    {
+      "id": "F_LAA_B265_PEHR_MARGARETA"
+    },
+    {
+      "id": "F_LAA_B265_HANS_FINNO"
+    },
+    {
+      "id": "F_LAA_B265_EHRN_FIRST"
+    },
+    {
+      "id": "F_LAA_B265_EHRN_SECOND"
+    },
+    {
+      "id": "F_LAA_B265_EHRN_THIRD"
+    },
+    {
+      "id": "F_LAA_B265_MARIA_OTTO"
+    },
+    {
+      "id": "F_LAA_B265_BRITA_FREIJTAG"
+    },
+    {
+      "id": "F_LAA_B265_GUSTAF_CHRISTINA"
     }
   ],
   "retire": [

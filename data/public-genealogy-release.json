@@ -15588,7 +15588,8 @@
       "add": [
         "1 DEAT\n2 DATE BEF 20 APR 1716\n2 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
         "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
-        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
       ]
     },
     {
@@ -113890,7 +113891,9 @@
       ],
       "add": [
         "1 DEAT\n2 DATE BEF 28 OCT 1581",
-        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@"
+        "1 SOUR @S_LAA_B156_GAGNON_GODBOUT@",
+        "1 SOUR @S_LAA_B254_GAGNON_1548@",
+        "1 SOUR @S_LAA_B254_GAGNON_YDNA@"
       ]
     },
     {
@@ -132370,20 +132373,6 @@
         "1 SEX F",
         "1 BIRT\n2 DATE 18 NOV 1776\n2 PLAC Pyhäjoki, Finland",
         "1 DEAT\n2 DATE 1 JUN 1777\n2 PLAC Pyhäjoki, Finland",
-        "1 SOUR @S_LAA_B194_ESKEL_RK1775@",
-        "1 SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
-        "1 FAMC @F1982@"
-      ]
-    },
-    {
-      "id": "I_LAA_B194_ESKEL_SECOND_MATTS",
-      "kind": "INDI",
-      "before": null,
-      "drop": [],
-      "add": [
-        "1 NAME Matts Eskilsson /Kauppila/",
-        "1 SEX M",
-        "1 BIRT\n2 DATE 18 MAR 1778\n2 PLAC Pyhäjoki, Finland",
         "1 SOUR @S_LAA_B194_ESKEL_RK1775@",
         "1 SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
         "1 FAMC @F1982@"
@@ -153540,6 +153529,468 @@
         "1 SEX M",
         "1 SOUR @S_LAA_B252_PEHR_BRITA_MARR@",
         "1 FAMS @F_LAA_B252_BRITA_KOCKO@"
+      ]
+    },
+    {
+      "id": "I352179262058",
+      "kind": "INDI",
+      "before": "e3674c0367f7a6105c828e9a2d8f7c742e6b524c837613400e269207aaf57a4b",
+      "drop": [
+        "1 FAMS @F817@",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Matts Eskilsson /Elsila/\n2 GIVN Matts Eskilsson\n2 SURN Elsila",
+        "1 BIRT\n2 DATE 18 Apr 1778\n2 PLAC Merijärvi, Oulun lääni, Finland",
+        "1 BIRT\n2 DATE 18 MAR 1778\n2 PLAC Merijärvi, Pyhäjoki parish, Finland\n2 SOUR @S_LAA_B254_MERI47@",
+        "1 NAME Matts Eskilsson /Kauppila/",
+        "1 SOUR @S_LAA_B254_MERI47@",
+        "1 SOUR @S_LAA_B254_MERI44@",
+        "1 SOUR @S_LAA_B254_MERI25@",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B194_ESKEL_RK1775@",
+        "1 SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
+        "1 FAMC @F1982@"
+      ]
+    },
+    {
+      "id": "I40538616875",
+      "kind": "INDI",
+      "before": "fc001b76a38a00951d2248c077b117e0ea5c041558909537fddfa67f2223cf1d",
+      "drop": [
+        "1 FAMS @F817@"
+      ],
+      "add": []
+    },
+    {
+      "id": "I352179261782",
+      "kind": "INDI",
+      "before": "9c9114bca763ac0695d3d2a25f8d2b345081bff08aaa65b82a32ac520cebe551",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B254_MERI44@"
+      ]
+    },
+    {
+      "id": "I352249822495",
+      "kind": "INDI",
+      "before": "925af69f91e639d25f96a22b23a61640372635152643ab5517fe1e6f77baa666",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B254_MERI25@",
+        "1 SOUR @S_LAA_B254_MERI23@"
+      ]
+    },
+    {
+      "id": "I352249822209",
+      "kind": "INDI",
+      "before": "059bc5be5b6de1cd95e685f718354262de1a6f6c6993c199c93afbfc2d306c6e",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE 22 FEB 1816\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_B254_MERI25@",
+        "1 SOUR @S_LAA_B254_MERI25@"
+      ]
+    },
+    {
+      "id": "I352249822497",
+      "kind": "INDI",
+      "before": "a684e7d20adcffadc2cbbf938503cca33ca44bc49b857daab78aae89229e392d",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 14 JAN 1806\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_B254_MERIB59@",
+        "1 SOUR @S_LAA_B254_MERIB59@"
+      ]
+    },
+    {
+      "id": "I352249822500",
+      "kind": "INDI",
+      "before": "277764451e3760d7bfc3be405399531584f939332fdff4a629757af0f31ab5f1",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 6 JAN 1807\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_B254_MERIB61@",
+        "1 SOUR @S_LAA_B254_MERIB61@"
+      ]
+    },
+    {
+      "id": "I352249822502",
+      "kind": "INDI",
+      "before": "97c88df2b2cabf2967aede1564680138972de7fb2f219c220c67e32f8a858fdc",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 6 MAR 1808\n2 PLAC Merijärvi, Finland\n2 SOUR @S_LAA_B254_MERIB63@",
+        "1 SOUR @S_LAA_B254_MERIB63@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MATTS_ESKIL",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eskil /Mattsson Danskala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 28 APR 1814\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B254_MERITRANS@",
+        "1 FAMC @F1453@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MATTS_JOHAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Johan /Mattsson Danskala/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 24 FEB 1816\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B254_MERITRANS@",
+        "1 FAMC @F1453@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MATTS_CAISA_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Caisa Lisa /Mattsdotter Danskala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 FEB 1820\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B254_MERITRANS@",
+        "1 FAMC @F1453@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MATTS_ANNA_GRETA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna Greta /Mattsdotter Danskala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 2 JUN 1825\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B254_MERITRANS@",
+        "1 FAMC @F1453@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MATTS_EVA_SUSANNA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eva Susanna /Mattsdotter Danskala/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 7 MAY 1831\n2 PLAC Merijärvi, Finland",
+        "1 DEAT\n2 DATE 25 OCT 1832",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 SOUR @S_LAA_B254_MERITRANS@",
+        "1 FAMC @F1453@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_LISA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa /Eskilsdotter Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 DEC 1783\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI47@",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F1982@",
+        "1 FAMS @F_LAA_B254_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_JORAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jöran /Eskilsson Kauppila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 MAR 1790\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI47@",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F1982@",
+        "1 FAMS @F_LAA_B254_JORAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_ANDERS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Andersson Mickola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 6 OCT 1777\n2 PLAC Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMS @F_LAA_B254_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_LISA_CHILD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lisa /Andersdotter Mickola/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 AUG 1809\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F_LAA_B254_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_ANDERS_CHILD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anders /Andersson Mickola/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 DEC 1811\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F_LAA_B254_LISA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_MARIA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Maria /Samuelsdotter Pirttikoski/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 25 SEP 1792\n2 PLAC Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMS @F_LAA_B254_JORAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_ANNA_CHILD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anna /Jöransdotter Kauppila/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 4 NOV 1813\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F_LAA_B254_JORAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_ESKIL_CHILD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eskil /Jöransson Kauppila/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 FEB 1815\n2 PLAC Merijärvi, Finland",
+        "1 DEAT\n2 DATE 19 MAY 1816",
+        "1 SOUR @S_LAA_B254_MERI1811@",
+        "1 FAMC @F_LAA_B254_JORAN@"
+      ]
+    },
+    {
+      "id": "I350025264275",
+      "kind": "INDI",
+      "before": "f7d8a50f452fe53682ccb15fdd1418959b517936073df5af47d580fe5cda8f83",
+      "drop": [
+        "1 FAMC @F1574@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER@",
+        "1 SOUR @S_LAA_B254_BALAN_PARENT@"
+      ]
+    },
+    {
+      "id": "I350025265387",
+      "kind": "INDI",
+      "before": "2fc1d684189c69dc5f95c7586c7309ab649bfaef3e2f42297e395ccc915bc6df",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1589\n2 PLAC Périgueux, Dordogne, Aquitaine, France",
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER@",
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "1 BIRT\n2 DATE ABT 1722\n2 PLAC St-Jean-de-Venne, France\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+      ]
+    },
+    {
+      "id": "I350025265388",
+      "kind": "INDI",
+      "before": "bfd2d674311aa8f00218a13fb39f2e73c6f8a8f388cfb64349e4fa37fe3fecea",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1589\n2 PLAC Périgueux, Dordogne, Aquitaine, France",
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER@",
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "1 BAPM\n2 DATE 2 MAR 1724\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+      ]
+    },
+    {
+      "id": "I350025264276",
+      "kind": "INDI",
+      "before": "0f27cf21a98eefbd160354b4be94d08c0839dac54b7d3fb7a681a69992be7710",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B254_BALAN_PARENT@"
+      ]
+    },
+    {
+      "id": "I350025262565",
+      "kind": "INDI",
+      "before": "c1ad202ee37174ee10f48368451bddeb6c60479154a20836ddf5a6d7e3ee9bf3",
+      "drop": [
+        "1 FAMS @F1834@"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_MARR@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_ELISABETH_CHARTIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Chartier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 16 FEB 1690",
+        "1 DEAT\n2 DATE 10 OCT 1714",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 FAMS @F_LAA_B254_BALAN_CHARTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_BALAN_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Balan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 15 OCT 1708",
+        "1 DEAT\n2 DATE 17 DEC 1773",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 FAMC @F_LAA_B254_BALAN_CHARTIER@",
+        "1 FAMS @F1834@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_BALAN_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Balan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 14 NOV 1710",
+        "1 DEAT\n2 DATE 30 MAR 1777",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 FAMC @F_LAA_B254_BALAN_CHARTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B254_BALAN_JEAN_BAPTISTE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Balan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 23 SEP 1713",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 BURI\n2 DATE 6 OCT 1714\n2 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 FAMC @F_LAA_B254_BALAN_CHARTIER@"
+      ]
+    },
+    {
+      "id": "I350025264279",
+      "kind": "INDI",
+      "before": "5b16718dc9e3bdc8c9c22fb888275d55b257ed2f1ad7996ae579128ba820e554",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 10 Jan 1749\n2 PLAC Québec, Quebec, Canada",
+        "1 FAMS @F_LAA_B254_BALAN_CHARTIER@",
+        "1 DEAT\n2 DATE 9 JAN 1749\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 10 JAN 1749\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "I350025264288",
+      "kind": "INDI",
+      "before": "55428a652a5ba57bb607f28d5d1537e0daa1ba30fa5267b2638af0997b3a5024",
+      "drop": [
+        "1 NAME Margurite Plau /LaFleche/",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE about 1660\n2 PLAC P.Q. CANADA",
+        "1 NAME Marguerite /Pelot dit Laflèche/",
+        "1 BIRT\n2 DATE ABT 1717\n2 SOUR @S_LAA_B254_BALAN_TANGUAY@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN9868@",
+        "1 SOUR @S_LAA_B254_BALAN_TANGUAY@"
+      ]
+    },
+    {
+      "id": "I350025262567",
+      "kind": "INDI",
+      "before": "4ed806175f1a3ac20ffd32fac5061f349c96b83d4f0fa46a8c9c6b7f6b03beb6",
+      "drop": [],
+      "add": [
+        "1 DEAT\n2 DATE 24 NOV 1746\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 25 NOV 1746\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "I350025264281",
+      "kind": "INDI",
+      "before": "45ebad8a1c6482e3bb19e57826b9ac0869037ce65258d88e9849bce2835991a2",
+      "drop": [
+        "1 DEAT"
+      ],
+      "add": [
+        "1 DEAT\n2 DATE 2 Aug 1758\n2 PLAC Québec, Quebec, Canada",
+        "1 DEAT\n2 DATE 19 OCT 1758\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 20 OCT 1758\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "I350025264287",
+      "kind": "INDI",
+      "before": "746b789bb3ebf6887c65fde58ea100e16d1b4885ec8bbe9b8ffe590dffd6c845",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 1679\n2 PLAC Berthier-sur-Mer, , Quebec, Canada",
+        "1 BIRT\n2 DATE 2 OCT 1679\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BAPM\n2 DATE 13 DEC 1679\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
       ]
     },
     {
@@ -202425,8 +202876,10 @@
         "1 CHIL @I_LAA_B194_ESKEL_SECOND_MARIA@",
         "1 SOUR @S_LAA_B194_ESKEL_RK1775@",
         "1 CHIL @I_LAA_B194_ESKEL_SECOND_ANNA@",
-        "1 CHIL @I_LAA_B194_ESKEL_SECOND_MATTS@",
-        "1 SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@"
+        "1 SOUR @S_LAA_B194_ESKEL_RK1775_TRANS@",
+        "1 CHIL @I352179262058@",
+        "1 CHIL @I_LAA_B254_LISA@",
+        "1 CHIL @I_LAA_B254_JORAN@"
       ]
     },
     {
@@ -209223,6 +209676,129 @@
         "1 HUSB @I_LAA_B252_THOMAS_KOCKO@",
         "1 WIFE @I_LAA_B252_ELDER_PEHR_BRITA@",
         "1 MARR\n2 DATE 14 APR 1751\n2 PLAC Paavola, Finland\n2 SOUR @S_LAA_B252_PEHR_BRITA_MARR@"
+      ]
+    },
+    {
+      "id": "F1452",
+      "kind": "FAM",
+      "before": "3f6ca23c0dd1b0e18c9a2be2c96ee54506fcb7349772e185e8e623f49264ef6b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B254_MERI44@"
+      ]
+    },
+    {
+      "id": "F1453",
+      "kind": "FAM",
+      "before": "ae9196dc346fb8307dbfe207a93aacab4ea858b40ac87f932d3729f4c283af02",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B254_MERI25@",
+        "1 SOUR @S_LAA_B254_MERI23@",
+        "1 CHIL @I_LAA_B254_MATTS_ESKIL@",
+        "1 CHIL @I_LAA_B254_MATTS_JOHAN@",
+        "1 CHIL @I_LAA_B254_MATTS_CAISA_LISA@",
+        "1 CHIL @I_LAA_B254_MATTS_ANNA_GRETA@",
+        "1 CHIL @I_LAA_B254_MATTS_EVA_SUSANNA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B254_LISA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B254_ANDERS@",
+        "1 WIFE @I_LAA_B254_LISA@",
+        "1 CHIL @I_LAA_B254_LISA_CHILD@",
+        "1 CHIL @I_LAA_B254_ANDERS_CHILD@",
+        "1 MARR\n2 DATE 20 DEC 1805\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@"
+      ]
+    },
+    {
+      "id": "F_LAA_B254_JORAN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B254_JORAN@",
+        "1 WIFE @I_LAA_B254_MARIA@",
+        "1 CHIL @I_LAA_B254_ANNA_CHILD@",
+        "1 CHIL @I_LAA_B254_ESKIL_CHILD@",
+        "1 MARR\n2 DATE 3 JAN 1813\n2 PLAC Merijärvi, Finland",
+        "1 SOUR @S_LAA_B254_MERI1811@"
+      ]
+    },
+    {
+      "id": "F1574",
+      "kind": "FAM",
+      "before": "56f8102821aa376b6a2a7927bf1613047b95bb4dc051495fcf74f06b122837bd",
+      "drop": [
+        "1 CHIL @I350025264275@",
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 1608\n2 PLAC Cap St Ignace, Quebec, Canada",
+        "1 MARR\n2 DATE 4 May 1745\n2 PLAC Cap-Saint-Ignace",
+        "1 MARR\n2 PLAC France",
+        "1 MARR\n2 DATE 4 MAY 1745\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B254_BALAN_GAUDIER@",
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+      ]
+    },
+    {
+      "id": "F1836",
+      "kind": "FAM",
+      "before": "cce21fa6418af14de4e35394a9a1a6dd51154813aa799cfc53312a5126854bb7",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 1638\n2 PLAC Nontron, Dordogne, Aquitaine, France",
+        "1 MARR\n2 DATE 1643\n2 PLAC Cantillac, Dordogne, Aquitaine, France",
+        "1 MARR\n2 DATE 31 Dec 1646\n2 PLAC Cantillac, Perigueux, Perigord, Guyenne, France",
+        "1 MARR\n2 DATE BEF 1645\n2 PLAC Cantillac, Dordogne, France\n2 SOUR @S_LAA_B254_BALAN_PARENT@"
+      ]
+    },
+    {
+      "id": "F2233",
+      "kind": "FAM",
+      "before": "950db88b2b62a663230aa951153020b50930b51223f4dbfd5a7961dccf9b2159",
+      "drop": [
+        "1 MARR"
+      ],
+      "add": [
+        "1 MARR\n2 DATE 1649\n2 PLAC Québec, Quebec, Canada",
+        "1 MARR\n2 DATE 09 Jun 1672\n2 PLAC QUEBEC CITY, P.Q., CANADA",
+        "1 MARR\n2 DATE 9 JUN 1672\n2 PLAC Notre-Dame, Québec\n2 SOUR @S_LAA_B254_BALAN_MARR@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B254_BALAN_CHARTIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I350025264279@",
+        "1 WIFE @I_LAA_B254_ELISABETH_CHARTIER@",
+        "1 CHIL @I_LAA_B254_BALAN_PIERRE@",
+        "1 CHIL @I_LAA_B254_BALAN_JOSEPH@",
+        "1 CHIL @I_LAA_B254_BALAN_JEAN_BAPTISTE@",
+        "1 MARR\n2 DATE 17 JAN 1708\n2 PLAC Saint-François, Île d’Orléans, Québec",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "F1834",
+      "kind": "FAM",
+      "before": "fed9d3ae3f2d84cb816532de72d10164ca6c6745fc2cca67544ea880c51ad1f8",
+      "drop": [
+        "1 HUSB @I350025262565@"
+      ],
+      "add": [
+        "1 HUSB @I_LAA_B254_BALAN_PIERRE@",
+        "1 MARR\n2 DATE 10 OCT 1740\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_TANGUAY@"
       ]
     },
     {
@@ -218914,6 +219490,16 @@
       "add": [
         "1 TITL FamilySearch ID MP1N-GT5 cites Florida Marriages, 1830–1993, 29 May1950 Broward; spouse Theophilus Theodore Dysarz; birth Hamtramck and named censuses; dates corroborated cemetery. Original image not inspected.",
         "1 WWW https://ancestors.familysearch.org/en/MP1N-GT5/stella-v.-sobieski-1919-1984"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_GFAN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1261, PRDH-RAB cited family reconstruction for immigrant Pierre Balan and family, marriages and vital events.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=001261"
       ]
     },
     {
@@ -257059,6 +257645,26 @@
       ]
     },
     {
+      "id": "S_LAA_B254_GAGNON_1548",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société généalogique de Québec L’Ancêtre vol27 nos1–2 p35, June 1548 deed names Barnabé as adjoining landowner (15 June cited).",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V27-N01-02.pdf#page=35"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_GAGNON_YDNA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Dominic Gagnon May2020 p15, June 1548 deed day reported 5 June; Y-DNA suggests shared paternal ancestor c1500, not proof of Joseph or generations.",
+        "1 WWW https://www.perche-quebec.com/perche/documents/ancetre-commun-de-tous-les-gagnon.pdf#page=3"
+      ]
+    },
+    {
       "id": "S_LAA_B156_GAGNON_ESTATE_1638",
       "kind": "SOUR",
       "before": null,
@@ -269969,6 +270575,156 @@
       ]
     },
     {
+      "id": "S_LAA_B254_MERI47",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK 1788–1810 p47 scan218: Matts Eskilsson born 18 March 1778, mother Anna widow; transfer p44, siblings Lisa and Jöran.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/218.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERI44",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK 1788–1810 p44 scan215: Matts Eskilsson born 18 March 1778 from Kauppila, wife Wallborg Larsdotter and daughter Lisa.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1788-1810_ik335-336/215.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERI25",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK 1811–1831 p25 scan29: Matts Eskilsson, wife Anna, her earlier son Matts Pehrsson, daughter Lisa died 22 February 1816, sons Eskil and Johannes.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/29.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERI23",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi RK 1811–1831 p23 scan195 household of Matts Eskilsson and Anna, five children; exact birth dates corroborated by cited transcription.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/rippikirja_1811-1831_ik336/195.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERIB59",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi births IK337 scan 59: child of Matts Eskilsson Elsilä and Wallborg Larsdotter; baptism date.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/59.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERIB61",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi births IK337 scan 61: child of Matts Eskilsson Elsilä and Wallborg Larsdotter; baptism date.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/61.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERIB63",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Original Merijärvi births IK337 scan 63: child of Matts Eskilsson Elsilä and Wallborg Larsdotter; baptism date.",
+        "1 WWW https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/merijarvi/syntyneet-vihityt-kuolleet_1782-1840_ik337/63.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERITRANS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK 1825 p23 source-citing transcription, Matts Eskilsson Danskala family, exact dates.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1825"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_MERI1811",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Merijärvi RK 1811 p46 and p2 published source-citing household transcription; Lisa and Jöran Eskilsson spouses and children.",
+        "1 WWW https://perttuveikko.kapsi.fi/doku.php?id=merijaervi_rk1811"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_GAUDIER",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1976 names Pierre Nicolas Balan dit Gaudier and Charlotte Angélique Gagné, marriage 1745, not 1608; distinct eighteenth-century household.",
+        "1 WWW https://www.francogene.com/genealogie-quebec-genealogy/999/001/001976.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_PARENT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN2700 names Pierre Balan and Perrine Courier, marriage before 1645, Cantillac; documented son immigrant Pierre.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=2700"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_GAUDIER_DETAILS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines family 471911, Pierre Nicolas born about 1722, Charlotte baptised 2 March 1724; distinct parents and 1745 marriage.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Pierre-Nicolas&pid=471911"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_MARR",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL L’Ancêtre vol39 no301 p51 reproduces original 9 June 1672 Québec marriage of Pierre Balan.",
+        "1 WWW https://www.sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V39-N301.pdf#page=51"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_GFAN9868",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN9868 PRDH-cited Pierre Balan and Élisabeth Chartier children; Pierre 1708 married Marguerite Pelot-Laflèche in 1740.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9868"
+      ]
+    },
+    {
+      "id": "S_LAA_B254_BALAN_TANGUAY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Tanguay II p132 documents Pierre Balan 1708 and Marguerite Pelot-Laflèche marriage.",
+        "1 WWW https://patrimoinequebec.ca/Archive/BIBLIOTHEQUE/Tanguay%202/files/basic-html/page132.html"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -274455,6 +275211,14 @@
       "id": "F3014",
       "kind": "FAM",
       "before": "74632ea64e4796cc6a148f9e4789efbca9ca9651648f7f3da34f69d614a94b62",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F817",
+      "kind": "FAM",
+      "before": "4a7212953f1408ff6437a345c33606cc452c8b502bcc282a230ea80d0e7bb33c",
       "drop": [],
       "add": [],
       "retire": true

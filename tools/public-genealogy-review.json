@@ -273,7 +273,9 @@
       ],
       "take": [
         "NAME",
-        "BIRT"
+        "BIRT",
+        "FAMS @F_LAA_B262_NICOLAS_MARTINE@",
+        "SOUR @S_LAA_B262_GFAN38029@"
       ]
     },
     {
@@ -31250,7 +31252,16 @@
       "id": "I_LAA_B103H_1079945"
     },
     {
-      "id": "I_LAA_B103D_BERNICE_GRONSKIS"
+      "id": "I_LAA_B103D_BERNICE_GRONSKIS",
+      "take": [
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B262_BERNICE_SSDI@"
+      ],
+      "drop": [
+        "BIRT",
+        "DEAT"
+      ]
     },
     {
       "id": "I_LAA_B104_MARIE_CAISSE"
@@ -66468,9 +66479,15 @@
     {
       "id": "I_LAA_B250_AMIR_JACQUES_LORD_SP",
       "take": [
-        "FAMS @F_LAA_B250_AMIR_JACQUES_LORD@"
+        "FAMS @F_LAA_B250_AMIR_JACQUES_LORD@",
+        "SOUR @S_LAA_B262_NS_197@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
       ],
-      "drop": []
+      "drop": [
+        "BIRT"
+      ]
     },
     {
       "id": "I_LAA_B250_AMIR_CHARLES_DUGAS_SP",
@@ -66836,21 +66853,33 @@
     {
       "id": "I_LAA_B250_LORD_ALEX",
       "take": [
-        "FAMC @F1198@"
+        "FAMC @F1198@",
+        "FAMS @F_LAA_B262_ALEXANDRE_FRANCOISE@",
+        "SOUR @S_LAA_B262_WHITE_LORD@",
+        "SOUR @S_LAA_B262_GFAN38029@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B262_NS_2445@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B250_LORD_JACQUES",
       "take": [
-        "FAMC @F1198@"
+        "FAMC @F1198@",
+        "FAMS @F_LAA_B262_JACQUES_ANGELIQUE@",
+        "SOUR @S_LAA_B262_NS_1241@",
+        "FAMS @F_LAA_B262_JACQUES_CHARLOTTE@",
+        "SOUR @S_LAA_B262_NS_1354@"
       ],
       "drop": []
     },
     {
       "id": "I_LAA_B250_LORD_PIERRE",
       "take": [
-        "FAMC @F1198@"
+        "FAMC @F1198@",
+        "FAMS @F_LAA_B262_PIERRE_JEANNE@",
+        "SOUR @S_LAA_B262_NS_1315@"
       ],
       "drop": []
     },
@@ -66871,7 +66900,9 @@
     {
       "id": "I_LAA_B250_LORD_CHARLES",
       "take": [
-        "FAMC @F1198@"
+        "FAMC @F1198@",
+        "FAMS @F_LAA_B262_CHARLES_MARIE@",
+        "SOUR @S_LAA_B262_NS_1076@"
       ],
       "drop": []
     },
@@ -70090,6 +70121,480 @@
         "FAMS @F_LAA_B259_LOTHAR_PATERNAL@"
       ],
       "drop": []
+    },
+    {
+      "id": "I_LAA_B262_NICOLAS_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "BIRT",
+        "SOUR @S_LAA_B262_GFAN38029@",
+        "SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "FAMS @F_LAA_B262_NICOLAS_MARTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_FRANCOISE_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "BIRT",
+        "SOUR @S_LAA_B262_GFAN38029@",
+        "SOUR @S_LAA_B262_WHITE_LORD@",
+        "FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "FAMS @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "BIRT",
+        "FAMC @F_LAA_B262_NICOLAS_MARTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_CATHERINE_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "BIRT",
+        "FAMC @F_LAA_B262_NICOLAS_MARTINE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_MARGUERITE_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "BIRT",
+        "FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "FAMS @F_LAA_B262_DENIS_MARGUERITE@",
+        "SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "FAMS @F_LAA_B262_LOUIS_MARGUERITE@",
+        "SOUR @S_LAA_B262_GRANDPRE_1712@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_JACQUES_BARILLOT",
+      "take": [
+        "SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "FAMS @F_LAA_B262_JACQUES_TURPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_DENIS_GIROUARD",
+      "take": [
+        "SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "FAMS @F_LAA_B262_DENIS_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LOUIS_DOIRON",
+      "take": [
+        "SOUR @S_LAA_B262_GRANDPRE_1712@",
+        "FAMS @F_LAA_B262_LOUIS_MARGUERITE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_MARIANNE_TURPIN",
+      "take": [
+        "SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "FAMS @F_LAA_B262_JACQUES_TURPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_BARR_TURPIN",
+      "take": [
+        "SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "BIRT",
+        "FAMC @F_LAA_B262_JACQUES_TURPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MADELEINE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_47@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_ANNE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_81@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JEAN",
+      "take": [
+        "SOUR @S_LAA_B262_NS_276@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_388@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JOSEPH14",
+      "take": [
+        "SOUR @S_LAA_B262_NS_520@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JOSEPH16",
+      "take": [
+        "SOUR @S_LAA_B262_NS_628@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_ELISABETH",
+      "take": [
+        "SOUR @S_LAA_B262_NS_778@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_FRANCOISE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_896@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_PIERRE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1021@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MARIE_JOSEPH",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1177@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ALEX_CHARLES",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1769@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_ANGELIQUE_COMEAU",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1241@",
+        "FAMC @F1072@",
+        "DEAT",
+        "FAMS @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_CHARLOTTE_BONNEVIE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1354@",
+        "FAMS @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_DOUCET",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1315@",
+        "FAMS @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_MARIE_DOUCET",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1076@",
+        "BIRT",
+        "FAMS @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_304",
+      "take": [
+        "SOUR @S_LAA_B262_NS_304@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_394",
+      "take": [
+        "SOUR @S_LAA_B262_NS_394@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_927",
+      "take": [
+        "SOUR @S_LAA_B262_NS_927@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1017",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1017@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1654",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1654@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1793",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1793@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1979",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1979@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2224",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2224@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2366",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2366@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2579",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2579@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_607",
+      "take": [
+        "SOUR @S_LAA_B262_NS_607@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_692",
+      "take": [
+        "SOUR @S_LAA_B262_NS_692@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_812",
+      "take": [
+        "SOUR @S_LAA_B262_NS_812@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_931",
+      "take": [
+        "SOUR @S_LAA_B262_NS_931@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1020",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1020@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1658",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1658@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1810",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1810@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1172",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1172@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@",
+        "DEAT",
+        "BURI",
+        "SOUR @S_LAA_B262_NS_1597@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1820",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1820@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_1926",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1926@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2098",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2098@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2288",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2288@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B262_LORD_2481",
+      "take": [
+        "SOUR @S_LAA_B262_NS_2481@",
+        "BIRT",
+        "BAPM",
+        "FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -71878,7 +72383,8 @@
         "MARR",
         "SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@",
         "CHIL @I_LAA_H0545_MAGDELEINE_COMEAU@",
-        "CHIL @I_LAA_B250_AMIR_MADELEINE_COMEAU_SP@"
+        "CHIL @I_LAA_B250_AMIR_MADELEINE_COMEAU_SP@",
+        "CHIL @I_LAA_B262_ANGELIQUE_COMEAU@"
       ]
     },
     {
@@ -93329,6 +93835,120 @@
       "take": [
         "SOUR @S_LAA_B259_SCHWEINFURT@",
         "CHIL @I_LAA_B259_EILA_WALBECK@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_NICOLAS_MARTINE",
+      "take": [
+        "SOUR @S_LAA_B262_GFAN38029@",
+        "MARR",
+        "SOUR @S_LAA_B262_CENSUS1693@",
+        "CHIL @I_LAA_B262_FRANCOISE_BARILLOT@",
+        "CHIL @I_LAA_B262_JEANNE_BARILLOT@",
+        "CHIL @I_LAA_B262_CATHERINE_BARILLOT@",
+        "CHIL @I_LAA_B262_MARGUERITE_BARILLOT@",
+        "CHIL @I_LAA_B262_JACQUES_BARILLOT@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_DENIS_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "MARR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_LOUIS_MARGUERITE",
+      "take": [
+        "SOUR @S_LAA_B262_GRANDPRE_1712@",
+        "MARR"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_TURPIN",
+      "take": [
+        "SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "MARR",
+        "CHIL @I_LAA_B262_JEANNE_BARR_TURPIN@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_ALEXANDRE_FRANCOISE",
+      "take": [
+        "SOUR @S_LAA_B262_WHITE_LORD@",
+        "MARR",
+        "CHIL @I_LAA_B250_AMIR_JACQUES_LORD_SP@",
+        "CHIL @I_LAA_B262_ALEX_MADELEINE@",
+        "CHIL @I_LAA_B262_ALEX_ANNE@",
+        "CHIL @I_LAA_B262_ALEX_JEAN@",
+        "CHIL @I_LAA_B262_ALEX_MARGUERITE@",
+        "CHIL @I_LAA_B262_ALEX_JOSEPH14@",
+        "CHIL @I_LAA_B262_ALEX_JOSEPH16@",
+        "CHIL @I_LAA_B262_ALEX_ELISABETH@",
+        "CHIL @I_LAA_B262_ALEX_FRANCOISE@",
+        "CHIL @I_LAA_B262_ALEX_PIERRE@",
+        "CHIL @I_LAA_B262_ALEX_MARIE_JOSEPH@",
+        "CHIL @I_LAA_B262_ALEX_CHARLES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_ANGELIQUE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1241@",
+        "MARR",
+        "CHIL @I_LAA_B262_LORD_304@",
+        "CHIL @I_LAA_B262_LORD_394@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_CHARLOTTE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1354@",
+        "MARR",
+        "CHIL @I_LAA_B262_LORD_927@",
+        "CHIL @I_LAA_B262_LORD_1017@",
+        "CHIL @I_LAA_B262_LORD_1654@",
+        "CHIL @I_LAA_B262_LORD_1793@",
+        "CHIL @I_LAA_B262_LORD_1979@",
+        "CHIL @I_LAA_B262_LORD_2224@",
+        "CHIL @I_LAA_B262_LORD_2366@",
+        "CHIL @I_LAA_B262_LORD_2579@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_PIERRE_JEANNE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1315@",
+        "MARR",
+        "CHIL @I_LAA_B262_LORD_607@",
+        "CHIL @I_LAA_B262_LORD_692@",
+        "CHIL @I_LAA_B262_LORD_812@",
+        "CHIL @I_LAA_B262_LORD_931@",
+        "CHIL @I_LAA_B262_LORD_1020@",
+        "CHIL @I_LAA_B262_LORD_1658@",
+        "CHIL @I_LAA_B262_LORD_1810@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B262_CHARLES_MARIE",
+      "take": [
+        "SOUR @S_LAA_B262_NS_1076@",
+        "MARR",
+        "CHIL @I_LAA_B262_LORD_1172@",
+        "CHIL @I_LAA_B262_LORD_1820@",
+        "CHIL @I_LAA_B262_LORD_1926@",
+        "CHIL @I_LAA_B262_LORD_2098@",
+        "CHIL @I_LAA_B262_LORD_2288@",
+        "CHIL @I_LAA_B262_LORD_2481@"
       ],
       "drop": []
     }

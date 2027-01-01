@@ -514,6 +514,8 @@
         "1 NAME Martine /Hébert/\n2 GIVN Martine\n2 SURN Hébert",
         "1 NAME Martine /Bariault/\n2 GIVN Martine\n2 SURN Bariault",
         "1 BIRT\n2 DATE ABT 1665\n2 PLAC Port Royal, Annapolis County, Nova Scotia, Canada",
+        "1 FAMS @F_LAA_B262_NICOLAS_MARTINE@",
+        "1 SOUR @S_LAA_B262_GFAN38029@",
         "1 NAME Martine /Hebert/\n2 GIVN Martine\n2 SURN Hebert"
       ]
     },
@@ -89218,15 +89220,16 @@
       "add": [
         "1 NAME Bernice E. /Gronskis/",
         "1 SEX F",
-        "1 BIRT\n2 DATE ABT 1917\n2 SOUR @S_LAA_GRONSKIS_DARGIS_NAUJIENOS_1940@",
-        "1 DEAT\n2 DATE BEF 28 MAY 1998\n2 SOUR @S_LAA_B103D_BERNICE_DARGIS_1998@",
         "1 BURI\n2 PLAC Saint Casimir Catholic Cemetery, Chicago, Cook, Illinois, USA\n2 SOUR @S_LAA_B103D_BERNICE_DARGIS_1998@",
         "1 FAMC @F_LAA_ELZBIETA_SAMOLIS_JOZEF_GRONSKI@",
         "1 SOUR @S_LAA_GRONSKIS_STANLEY_NAUJIENOS_1937@",
         "1 SOUR @S_LAA_GRONSKIS_JOZEF_NAUJIENOS_1941@",
         "1 SOUR @S_LAA_GRONSKIS_DARGIS_NAUJIENOS_1940@",
         "1 SOUR @S_LAA_B103D_BERNICE_DARGIS_1998@",
-        "1 SOUR @S_LAA_B121_DARGIS_1950@"
+        "1 SOUR @S_LAA_B121_DARGIS_1950@",
+        "1 BIRT\n2 DATE 21 JAN 1917\n2 SOUR @S_LAA_B262_BERNICE_SSDI@",
+        "1 DEAT\n2 DATE 20 MAY 1998\n2 SOUR @S_LAA_B262_BERNICE_SSDI@",
+        "1 SOUR @S_LAA_B262_BERNICE_SSDI@"
       ]
     },
     {
@@ -150997,7 +151000,11 @@
         "1 NAME Jeanne /Lord/",
         "1 SEX F",
         "1 SOUR @S_LAA_B250_AMIR_JACQUES_LORD@",
-        "1 FAMS @F_LAA_B250_AMIR_JACQUES_LORD@"
+        "1 FAMS @F_LAA_B250_AMIR_JACQUES_LORD@",
+        "1 SOUR @S_LAA_B262_NS_197@",
+        "1 BIRT\n2 DATE 26 AUG 1707\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_197@",
+        "1 BAPM\n2 DATE 21 SEP 1707\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_197@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
       ]
     },
     {
@@ -151573,7 +151580,13 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1676\n2 PLAC Acadia",
         "1 SOUR @S_LAA_B250_LORD_GFAN@",
-        "1 FAMC @F1198@"
+        "1 FAMC @F1198@",
+        "1 FAMS @F_LAA_B262_ALEXANDRE_FRANCOISE@",
+        "1 SOUR @S_LAA_B262_WHITE_LORD@",
+        "1 SOUR @S_LAA_B262_GFAN38029@",
+        "1 DEAT\n2 DATE 5 OCT 1740\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2445@",
+        "1 BURI\n2 DATE 6 OCT 1740\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2445@",
+        "1 SOUR @S_LAA_B262_NS_2445@"
       ]
     },
     {
@@ -151586,7 +151599,11 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1678\n2 PLAC Acadia",
         "1 SOUR @S_LAA_B250_LORD_GFAN@",
-        "1 FAMC @F1198@"
+        "1 FAMC @F1198@",
+        "1 FAMS @F_LAA_B262_JACQUES_ANGELIQUE@",
+        "1 SOUR @S_LAA_B262_NS_1241@",
+        "1 FAMS @F_LAA_B262_JACQUES_CHARLOTTE@",
+        "1 SOUR @S_LAA_B262_NS_1354@"
       ]
     },
     {
@@ -151599,7 +151616,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1681\n2 PLAC Acadia",
         "1 SOUR @S_LAA_B250_LORD_GFAN@",
-        "1 FAMC @F1198@"
+        "1 FAMC @F1198@",
+        "1 FAMS @F_LAA_B262_PIERRE_JEANNE@",
+        "1 SOUR @S_LAA_B262_NS_1315@"
       ]
     },
     {
@@ -151639,7 +151658,9 @@
         "1 SEX M",
         "1 BIRT\n2 DATE ABT 1704\n2 PLAC Acadia",
         "1 SOUR @S_LAA_B250_LORD_GFAN@",
-        "1 FAMC @F1198@"
+        "1 FAMC @F1198@",
+        "1 FAMS @F_LAA_B262_CHARLES_MARIE@",
+        "1 SOUR @S_LAA_B262_NS_1076@"
       ]
     },
     {
@@ -156345,6 +156366,672 @@
       ]
     },
     {
+      "id": "I_LAA_B262_NICOLAS_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Nicolas /Barillot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 BIRT\n2 DATE ABT 1648\n2 PLAC France\n2 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 SOUR @S_LAA_B262_GFAN38029@",
+        "1 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 FAMS @F_LAA_B262_NICOLAS_MARTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_FRANCOISE_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Barillot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 BIRT\n2 DATE ABT 1684\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 SOUR @S_LAA_B262_GFAN38029@",
+        "1 SOUR @S_LAA_B262_WHITE_LORD@",
+        "1 FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "1 FAMS @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Barillot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 BIRT\n2 DATE ABT 1685\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 FAMC @F_LAA_B262_NICOLAS_MARTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_CATHERINE_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Barillot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 BIRT\n2 DATE ABT 1687\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 FAMC @F_LAA_B262_NICOLAS_MARTINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_MARGUERITE_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Barillot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 BIRT\n2 DATE ABT 1689\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "1 FAMS @F_LAA_B262_DENIS_MARGUERITE@",
+        "1 SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "1 FAMS @F_LAA_B262_LOUIS_MARGUERITE@",
+        "1 SOUR @S_LAA_B262_GRANDPRE_1712@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_JACQUES_BARILLOT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Barillot/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 FAMC @F_LAA_B262_NICOLAS_MARTINE@",
+        "1 FAMS @F_LAA_B262_JACQUES_TURPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_DENIS_GIROUARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Denis /Girouard/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "1 FAMS @F_LAA_B262_DENIS_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LOUIS_DOIRON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Doiron/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_GRANDPRE_1712@",
+        "1 FAMS @F_LAA_B262_LOUIS_MARGUERITE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_MARIANNE_TURPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marianne /Turpin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 FAMS @F_LAA_B262_JACQUES_TURPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_BARR_TURPIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Barillot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 BIRT\n2 DATE 7 DEC 1731\n2 PLAC Les Mines, Acadia\n2 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 FAMC @F_LAA_B262_JACQUES_TURPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MADELEINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_47@",
+        "1 BIRT\n2 DATE 24 DEC 1703\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_47@",
+        "1 BAPM\n2 DATE 24 MAR 1704\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_47@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_ANNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_81@",
+        "1 BIRT\n2 DATE 5 APR 1705\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_81@",
+        "1 BAPM\n2 DATE 5 APR 1705\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_81@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JEAN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_276@",
+        "1 BIRT\n2 DATE APR 1709\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_276@",
+        "1 BAPM\n2 DATE APR 1709\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_276@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MARGUERITE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_388@",
+        "1 BIRT\n2 DATE 19 JAN 1712\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_388@",
+        "1 BAPM\n2 DATE 9 FEB 1712\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_388@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JOSEPH14",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_520@",
+        "1 BIRT\n2 DATE 10 SEP 1714\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_520@",
+        "1 BAPM\n2 DATE 7 OCT 1714\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_520@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_JOSEPH16",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_628@",
+        "1 BIRT\n2 DATE 28 SEP 1716\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_628@",
+        "1 BAPM\n2 DATE 29 SEP 1716\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_628@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_ELISABETH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_778@",
+        "1 BIRT\n2 DATE 23 JUL 1719\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_778@",
+        "1 BAPM\n2 DATE 24 JUL 1719\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_778@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_FRANCOISE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_896@",
+        "1 BIRT\n2 DATE 4 FEB 1722\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_896@",
+        "1 BAPM\n2 DATE 28 MAR 1722\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_896@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1021@",
+        "1 BIRT\n2 DATE 11 DEC 1724\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1021@",
+        "1 BAPM\n2 DATE 29 MAR 1725\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1021@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_MARIE_JOSEPH",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1177@",
+        "1 BIRT\n2 DATE 13 MAR 1727\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1177@",
+        "1 BAPM\n2 DATE 14 APR 1727\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1177@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ALEX_CHARLES",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1769@",
+        "1 BIRT\n2 DATE 13 MAR 1729\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1769@",
+        "1 BAPM\n2 DATE 30 APR 1730\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1769@",
+        "1 FAMC @F_LAA_B262_ALEXANDRE_FRANCOISE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_ANGELIQUE_COMEAU",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angélique /Comeau/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1241@",
+        "1 FAMC @F1072@",
+        "1 DEAT\n2 DATE BEF 18 AUG 1721\n2 SOUR @S_LAA_B262_NS_1354@",
+        "1 FAMS @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_CHARLOTTE_BONNEVIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Charlotte /Bonnevie/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1354@",
+        "1 FAMS @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_JEANNE_DOUCET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Doucet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1315@",
+        "1 FAMS @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_MARIE_DOUCET",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Doucet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1076@",
+        "1 BIRT\n2 DATE ABT 1698\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1076@",
+        "1 FAMS @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_304",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_304@",
+        "1 BIRT\n2 DATE 12 OCT 1709\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_304@",
+        "1 BAPM\n2 DATE 13 OCT 1709\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_304@",
+        "1 FAMC @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_394",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Angelique /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_394@",
+        "1 BIRT\n2 DATE 22 SEP 1711\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_394@",
+        "1 BAPM\n2 DATE 11 FEB 1712\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_394@",
+        "1 FAMC @F_LAA_B262_JACQUES_ANGELIQUE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_927",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_927@",
+        "1 BIRT\n2 DATE 23 NOV 1722\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_927@",
+        "1 BAPM\n2 DATE 24 NOV 1722\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_927@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1017",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1017@",
+        "1 BIRT\n2 DATE 19 FEB 1725\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1017@",
+        "1 BAPM\n2 DATE 19 FEB 1725\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1017@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1654",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre Benjamin /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1654@",
+        "1 BIRT\n2 DATE 25 JAN 1728\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1654@",
+        "1 BAPM\n2 DATE 26 JAN 1728\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1654@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1793",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1793@",
+        "1 BIRT\n2 DATE 9 AUG 1730\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1793@",
+        "1 BAPM\n2 DATE 13 AUG 1730\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1793@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1979",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Paul /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1979@",
+        "1 BIRT\n2 DATE 21 DEC 1733\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1979@",
+        "1 BAPM\n2 DATE 21 DEC 1733\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1979@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2224",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claude Poncy /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_2224@",
+        "1 BIRT\n2 DATE 21 SEP 1736\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2224@",
+        "1 BAPM\n2 DATE 12 AUG 1737\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2224@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2366",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_2366@",
+        "1 BIRT\n2 DATE 10 AUG 1739\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2366@",
+        "1 BAPM\n2 DATE 10 AUG 1739\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2366@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2579",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Honoré /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_2579@",
+        "1 BIRT\n2 DATE 17 JUN 1742\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2579@",
+        "1 BAPM\n2 DATE 24 JUN 1742\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2579@",
+        "1 FAMC @F_LAA_B262_JACQUES_CHARLOTTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_607",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_607@",
+        "1 BIRT\n2 DATE 17 MAY 1716\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_607@",
+        "1 BAPM\n2 DATE 17 MAY 1716\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_607@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_692",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_692@",
+        "1 BIRT\n2 DATE 22 JAN 1718\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_692@",
+        "1 BAPM\n2 DATE 20 FEB 1718\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_692@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_812",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_812@",
+        "1 BIRT\n2 DATE 22 FEB 1720\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_812@",
+        "1 BAPM\n2 DATE 31 MAR 1720\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_812@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_931",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_931@",
+        "1 BIRT\n2 DATE 10 DEC 1722\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_931@",
+        "1 BAPM\n2 DATE 12 DEC 1722\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_931@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1020",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ursule /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1020@",
+        "1 BIRT\n2 DATE 27 MAR 1725\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1020@",
+        "1 BAPM\n2 DATE 27 MAR 1725\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1020@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1658",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1658@",
+        "1 BIRT\n2 DATE 19 FEB 1728\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1658@",
+        "1 BAPM\n2 DATE 22 FEB 1728\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1658@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1810",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1810@",
+        "1 BIRT\n2 DATE 5 NOV 1730\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1810@",
+        "1 BAPM\n2 DATE 12 NOV 1730\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1810@",
+        "1 FAMC @F_LAA_B262_PIERRE_JEANNE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1172",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Benjamin /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1172@",
+        "1 BIRT\n2 DATE 8 APR 1727\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1172@",
+        "1 BAPM\n2 DATE 9 APR 1727\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1172@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@",
+        "1 DEAT\n2 DATE 14 JUN 1727\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1597@",
+        "1 BURI\n2 DATE 15 JUN 1727\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1597@",
+        "1 SOUR @S_LAA_B262_NS_1597@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1820",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_1820@",
+        "1 BIRT\n2 DATE 18 DEC 1730\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1820@",
+        "1 BAPM\n2 DATE 19 DEC 1730\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1820@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_1926",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Joseph /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_1926@",
+        "1 BIRT\n2 DATE 22 MAY 1733\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_1926@",
+        "1 BAPM\n2 DATE 23 MAY 1733\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1926@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2098",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles Benjamin /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_2098@",
+        "1 BIRT\n2 DATE 10 SEP 1735\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2098@",
+        "1 BAPM\n2 DATE 11 SEP 1735\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2098@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2288",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Lord/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B262_NS_2288@",
+        "1 BIRT\n2 DATE 20 JUL 1738\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2288@",
+        "1 BAPM\n2 DATE 20 JUL 1738\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2288@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B262_LORD_2481",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lord/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B262_NS_2481@",
+        "1 BIRT\n2 DATE 17 MAR 1741\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2481@",
+        "1 BAPM\n2 DATE 18 MAR 1741\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2481@",
+        "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -158920,7 +159607,8 @@
         "1 MARR\n2 DATE ABT 1677\n2 PLAC Port-Royal, Acadia\n2 SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@",
         "1 SOUR @S_LAA_JEANNE_BOURG_PIERRE_COMEAU_1710@",
         "1 CHIL @I_LAA_H0545_MAGDELEINE_COMEAU@",
-        "1 CHIL @I_LAA_B250_AMIR_MADELEINE_COMEAU_SP@"
+        "1 CHIL @I_LAA_B250_AMIR_MADELEINE_COMEAU_SP@",
+        "1 CHIL @I_LAA_B262_ANGELIQUE_COMEAU@"
       ]
     },
     {
@@ -212726,6 +213414,156 @@
       ]
     },
     {
+      "id": "F_LAA_B262_NICOLAS_MARTINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_GFAN38029@",
+        "1 HUSB @I_LAA_B262_NICOLAS_BARILLOT@",
+        "1 WIFE @I48571011639@",
+        "1 MARR\n2 DATE BEF 1684\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_GFAN38029@",
+        "1 SOUR @S_LAA_B262_CENSUS1693@",
+        "1 CHIL @I_LAA_B262_FRANCOISE_BARILLOT@",
+        "1 CHIL @I_LAA_B262_JEANNE_BARILLOT@",
+        "1 CHIL @I_LAA_B262_CATHERINE_BARILLOT@",
+        "1 CHIL @I_LAA_B262_MARGUERITE_BARILLOT@",
+        "1 CHIL @I_LAA_B262_JACQUES_BARILLOT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_DENIS_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_GRANDPRE_1709@",
+        "1 HUSB @I_LAA_B262_DENIS_GIROUARD@",
+        "1 WIFE @I_LAA_B262_MARGUERITE_BARILLOT@",
+        "1 MARR\n2 DATE 15 OCT 1709\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_B262_GRANDPRE_1709@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_LOUIS_MARGUERITE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_GRANDPRE_1712@",
+        "1 HUSB @I_LAA_B262_LOUIS_DOIRON@",
+        "1 WIFE @I_LAA_B262_MARGUERITE_BARILLOT@",
+        "1 MARR\n2 DATE 21 NOV 1712\n2 PLAC Grand-Pré, Acadia\n2 SOUR @S_LAA_B262_GRANDPRE_1712@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_TURPIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 HUSB @I_LAA_B262_JACQUES_BARILLOT@",
+        "1 WIFE @I_LAA_B262_MARIANNE_TURPIN@",
+        "1 MARR\n2 DATE 22 JUL 1726\n2 PLAC Les Mines, Acadia\n2 SOUR @S_LAA_B262_DGAA_BARILLOT@",
+        "1 CHIL @I_LAA_B262_JEANNE_BARR_TURPIN@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_ALEXANDRE_FRANCOISE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_WHITE_LORD@",
+        "1 HUSB @I_LAA_B250_LORD_ALEX@",
+        "1 WIFE @I_LAA_B262_FRANCOISE_BARILLOT@",
+        "1 MARR\n2 DATE ABT 1701\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_WHITE_LORD@",
+        "1 CHIL @I_LAA_B250_AMIR_JACQUES_LORD_SP@",
+        "1 CHIL @I_LAA_B262_ALEX_MADELEINE@",
+        "1 CHIL @I_LAA_B262_ALEX_ANNE@",
+        "1 CHIL @I_LAA_B262_ALEX_JEAN@",
+        "1 CHIL @I_LAA_B262_ALEX_MARGUERITE@",
+        "1 CHIL @I_LAA_B262_ALEX_JOSEPH14@",
+        "1 CHIL @I_LAA_B262_ALEX_JOSEPH16@",
+        "1 CHIL @I_LAA_B262_ALEX_ELISABETH@",
+        "1 CHIL @I_LAA_B262_ALEX_FRANCOISE@",
+        "1 CHIL @I_LAA_B262_ALEX_PIERRE@",
+        "1 CHIL @I_LAA_B262_ALEX_MARIE_JOSEPH@",
+        "1 CHIL @I_LAA_B262_ALEX_CHARLES@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_ANGELIQUE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_NS_1241@",
+        "1 HUSB @I_LAA_B250_LORD_JACQUES@",
+        "1 WIFE @I_LAA_B262_ANGELIQUE_COMEAU@",
+        "1 MARR\n2 DATE 19 NOV 1708\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1241@",
+        "1 CHIL @I_LAA_B262_LORD_304@",
+        "1 CHIL @I_LAA_B262_LORD_394@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_JACQUES_CHARLOTTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_NS_1354@",
+        "1 HUSB @I_LAA_B250_LORD_JACQUES@",
+        "1 WIFE @I_LAA_B262_CHARLOTTE_BONNEVIE@",
+        "1 MARR\n2 DATE 18 AUG 1721\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1354@",
+        "1 CHIL @I_LAA_B262_LORD_927@",
+        "1 CHIL @I_LAA_B262_LORD_1017@",
+        "1 CHIL @I_LAA_B262_LORD_1654@",
+        "1 CHIL @I_LAA_B262_LORD_1793@",
+        "1 CHIL @I_LAA_B262_LORD_1979@",
+        "1 CHIL @I_LAA_B262_LORD_2224@",
+        "1 CHIL @I_LAA_B262_LORD_2366@",
+        "1 CHIL @I_LAA_B262_LORD_2579@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_PIERRE_JEANNE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_NS_1315@",
+        "1 HUSB @I_LAA_B250_LORD_PIERRE@",
+        "1 WIFE @I_LAA_B262_JEANNE_DOUCET@",
+        "1 MARR\n2 DATE 17 JUN 1715\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1315@",
+        "1 CHIL @I_LAA_B262_LORD_607@",
+        "1 CHIL @I_LAA_B262_LORD_692@",
+        "1 CHIL @I_LAA_B262_LORD_812@",
+        "1 CHIL @I_LAA_B262_LORD_931@",
+        "1 CHIL @I_LAA_B262_LORD_1020@",
+        "1 CHIL @I_LAA_B262_LORD_1658@",
+        "1 CHIL @I_LAA_B262_LORD_1810@"
+      ]
+    },
+    {
+      "id": "F_LAA_B262_CHARLES_MARIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B262_NS_1076@",
+        "1 HUSB @I_LAA_B250_LORD_CHARLES@",
+        "1 WIFE @I_LAA_B262_MARIE_DOUCET@",
+        "1 MARR\n2 DATE 19 FEB 1726\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_1076@",
+        "1 CHIL @I_LAA_B262_LORD_1172@",
+        "1 CHIL @I_LAA_B262_LORD_1820@",
+        "1 CHIL @I_LAA_B262_LORD_1926@",
+        "1 CHIL @I_LAA_B262_LORD_2098@",
+        "1 CHIL @I_LAA_B262_LORD_2288@",
+        "1 CHIL @I_LAA_B262_LORD_2481@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -213248,6 +214086,16 @@
       "add": [
         "1 TITL Stephen A. White, Dictionnaire généalogique des familles acadiennes, 1999 pp372,387,1306; cited by Karen Theriot Reader",
         "1 WWW https://gw.geneanet.org/katheriot?lang=fr&n=comeau&p=etienne"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_GFAN38029",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 38029: Nicolas Bariau and Martine Hébert married before 1684; Françoise born about 1683–84, wife of Alexandre Lord about 1701; census citations.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=038029"
       ]
     },
     {
@@ -248673,6 +249521,16 @@
       ]
     },
     {
+      "id": "S_LAA_B262_BERNICE_SSDI",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Public SSDI-derived transcription Bernice E Dargis, born 21 Jan 1917, died 20 May 1998, last residence Tinley Park; consistent with original obituary May 28 1998 and 1940/1950 records. Last residence not established death place.",
+        "1 WWW https://www.ancientfaces.com/person/bernice-e-dargis-birth-1917-death-1998/46383928"
+      ]
+    },
+    {
       "id": "S_LAA_B104_CT_DEATH",
       "kind": "SOUR",
       "before": null,
@@ -272669,6 +273527,16 @@
       ]
     },
     {
+      "id": "S_LAA_B262_NS_197",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 61; Jeanne Laure born 26 August 1707; registered 21 September 1707; parents Alexandre Laure and Françoise Barillot. Official parish register transcription; original image visually inspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=197"
+      ]
+    },
+    {
       "id": "S_LAA_B250_AMIR_CHARLES_DUGAS",
       "kind": "SOUR",
       "before": null,
@@ -272895,6 +273763,66 @@
       "drop": [],
       "add": [
         "1 TITL Nova Scotia Archives RG1 vol26 p230: 19 Feb1726 Charles Lor age22, deceased father Julien Lor, mother Anne Girouard, spouse Marie Doucet; witness Joseph Amiraut brother-in-law.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1076"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_WHITE_LORD",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 137884 explicitly cites Stephen White DGFA pp76 and 1102; Alexandre and Françoise marriage about 1701, documented children; Alexandre died 5 Oct 1740, buried 6 Oct; original death image not yet inspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Beriault_Francoise&pid=137884"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2445",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26a p204 burial Alexandre Lore, died 5 Oct 1740 aged 64, buried 6 Oct; official index.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2445"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1241",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26 p290 marriage Jacques Laure and Angélique Comeau 19 Nov 1708; his parents Julien Laure and Anne Girouard, her parents Pierre Comeau dit L’Estourgeon and Jeanne Bourg (written Jeanne Comeau).",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1241"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1354",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26 p327 marriage Jacques L’Or widower of Angélique Comeau and Charlotte Bonnevie 18 Aug 1721; her parents Jacques de Bonnevie and Françoise Mius.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1354"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1315",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26 p314 marriage Pierre Laure and Jeanne Doucet 17 Jun 1715; his parents Julien Laure and Anne Girouard, her parents Laurent Doucet and Jeanne Babin.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1315"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1076",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26 p230 marriage Charles Lor age22 and Marie Doucet age28 19 Feb 1726; his parents late Julien and Anne Girouard, her parents Jacques Doucet and Marie Pellerin.",
         "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1076"
       ]
     },
@@ -274186,6 +275114,396 @@
       "add": [
         "1 TITL NosOrigines 46119: Jean Bissonnette son of Pierre and Marie Balan; baptism 28 Jan1695, death 1 May 1756; Drouin St-Michel 1755–1789 p16; marriage Beaumont 11 Nov 1720 and ten children; parish register reconstruction, original images uninspected.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=46119&lng=en"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_CENSUS1693",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Library and Archives Canada, 1693 Les Mines census, p18, original visually inspected: Nicolas Barillet 45, Martine Hébert 27, children Françoise 10, Jeanne 8, Catherine 6, Marguerite 4.",
+        "1 WWW https://data2.archives.ca/e/e081/e002014406.jpg"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_DGAA_BARILLOT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL DGAA, Barillot family reconstruction; 1686 Port-Royal cols4/6 and 1693 Mines p18, 1709/1712 Grand-Pré marriage citations and 1726 Jacques marriage.",
+        "1 WWW https://www.francogene.com/dgaa/dgaa-b1.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_GRANDPRE_1709",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grand-Pré marriage transcription RGP-1 p58: Denis Girouard and Marguerite Barillot, 15 Oct 1709, bride parents Nicolas and Martine.",
+        "1 WWW https://www.genealogieroy.ca/Livres/GrandPreRGPmariagesfr.pdf#page=14"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_GRANDPRE_1712",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Grand-Pré marriage transcription RGP-1 p47: Louis Doiron and Marguerite Barillot, 21 Nov 1712, bride parents Nicolas and Martine.",
+        "1 WWW https://www.genealogieroy.ca/Livres/GrandPreRGPmariagesfr.pdf#page=11"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_47",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 14; Marie Magdelaine Lor born 24 December 1703; registered 24 March 1704; parents Alexandre Lor and Francoise Bariaude. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=47"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_81",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 28; Anne Lor born 5 April 1705; registered 5 April 1705; parents Alexander Lor dit La Montagne and Françoise Barillote. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=81"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_276",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 81; Jean Laure born 18 April 1709; registered 18 April 1709; parents Alexandre Laure and Françoise Barillon. Official parish register transcription; original image visually inspected.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=276"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_388",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 105; Marguerite Laure born 19 January 1712, baptised by Sieur Flan, 4 February 1712; registered 9 February 1712; parents Alexandre Laure and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=388"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_520",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 130; Joseph Laure born 10 September 1714, baptised by Clemenseau; registered 7 October 1714; parents Alexandre Laure and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=520"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_628",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 144; Joseph Laure born 28 September 1716; registered 29 September 1716; parents Alexandre Laure and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=628"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_778",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 165; Elizabeth Laure born 23 July 1719; registered 24 July 1719; parents Alexandre Laure and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=778"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_896",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 182; Françoise L'Or born 4 February 1722, baptised by Anne Giroir, wife of Julien L'Or; registered 28 March 1722; parents [Alexandre L'Or] and [Marie Françoise Barrieau]. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=896"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1021",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 209; Pierre L'Or born 11 December 1724, baptised by Pierre La Noue; registered 29 March 1725; parents Alexandre L'Or and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1021"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1177",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 262; Marie Joseph Lor born 13 March 1727, baptised the 15th March of the present year by Pierre La Noue; registered 14 April 1727; parents Alexandre Lor and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1177"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1769",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 61; Charles Lor born 13 March 1729, baptised at the house by Pierre La Noue; registered 30 April 1730; parents Alexandre Lor and Françoise Barillot. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1769"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_304",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 88; Jacques Laure born 12 October 1709; registered 13 October 1709; parents Jacques Laure and Angelique Comeau. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=304"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_394",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 106; Angelique Laure born 22 September 1711, baptised by Sieur de Pobomkou Lejeune; registered 11 February 1712; parents Jacques Laure and Angelique Comeau. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=394"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_927",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 187; Charles L'Or born 23 November 1722; registered 24 November 1722; parents Jacques L'Or and Charlotte Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=927"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1017",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 208; Joseph L'Or born 19 February 1725; registered 19 February 1725; parents Jacques L'Or and Marie Charlotte Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1017"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1654",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 17; Pierre Benjamin Lor born 25 January 1728; registered 26 January 1728; parents Jacques Lor and Marie Charlotte de Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1654"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1793",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 69; Jean Lor born 9 August 1730; registered 13 August 1730; parents Jacques Lor and Marie Charlott Bonnevi. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1793"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1979",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 117; Paul Lore born 21 December 1733; registered 21 December 1733; parents Jacques Lore and Marie Charles Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1979"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2224",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 167; Claude Poncy Lore born 21 September 1736; registered 12 August 1737; parents Jacques Lore and Marie Charlote Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2224"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2366",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 194; François Lore born 10 August 1739; registered 10 August 1739; parents Jacques Lore and Marie Charles Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2366"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2579",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 225; Honoré Laure born 17 June 1742, baptised by Abraham Bourg; registered 24 June 1742; parents Jacques Laure and Marie de Bonnevie. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2579"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_607",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 141; Joseph Laure born 17 May 1716; registered 17 May 1716; parents Pierre Laure and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=607"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_692",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 154; Marie Joseph Laure born 22 January 1718, baptised by Joseph Amiraut; registered 20 February 1718; parents Pierre Laure and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=692"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_812",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 170; Jean Baptiste Laure born 22 February 1720, baptised by François Tourangau; registered 31 March 1720; parents Pierre Laure and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=812"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_931",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 188; Louis L'Or born 10 December 1722; registered 12 December 1722; parents Pierre L'Or and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=931"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1020",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 209; Ursule L'Or born 27 March 1725; registered 27 March 1725; parents Pierre L'Or and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1020"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1658",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 19; Marguerite Lor born 19 February 1728; registered 22 February 1728; parents Pierre Lor and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1658"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1810",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 76; Anne Lor born 5 November 1730, born and baptised at the house by Marie Doucet, wife of Charles Doucet; registered 12 November 1730; parents Pierre Lor and Jeanne Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1810"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1172",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26 page 261; Charles Benjamin Lor born 8 April 1727; registered 9 April 1727; parents Charles Lor and Marie Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1172"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1597",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives, St-Jean-Baptiste, RG1 v26 p370 burial Charles Benjamin L’Or, died 14 Jun 1727, buried 15 Jun; parents Charles and Marie Doucet.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1597"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1820",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 79; Pierre Lor born 18 December 1730; registered 19 December 1730; parents Charles Lor and Marie Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1820"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_1926",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 107; Marie Joseph Lore born 22 May 1733; registered 23 May 1733; parents Charles Lore and Marie Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=1926"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2098",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 142; Charles Benjamin Lore born 10 September 1735; registered 11 September 1735; parents Charles Lore and Mrie Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2098"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2288",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 180; Marguerite Lore born 20 July 1738; registered 20 July 1738; parents Charles Lore and Marie Doucet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2288"
+      ]
+    },
+    {
+      "id": "S_LAA_B262_NS_2481",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Nova Scotia Archives: St-Jean-Baptiste, RG 1 volume 26a page 208; Joseph Lore born 17 March 1741; registered 18 March 1741; parents Charles Lore and Marie Doulcet. Official parish register transcription; image linked, not individually visually examined.",
+        "1 WWW https://archives.novascotia.ca/acadian/archives/?ID=2481"
       ]
     },
     {

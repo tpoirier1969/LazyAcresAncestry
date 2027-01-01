@@ -212117,13 +212117,16 @@
       "kind": "FAM",
       "before": "cce21fa6418af14de4e35394a9a1a6dd51154813aa799cfc53312a5126854bb7",
       "drop": [
+        "1 CHIL @I350025264277@",
         "1 MARR"
       ],
       "add": [
         "1 MARR\n2 DATE 1638\n2 PLAC Nontron, Dordogne, Aquitaine, France",
         "1 MARR\n2 DATE 1643\n2 PLAC Cantillac, Dordogne, Aquitaine, France",
         "1 MARR\n2 DATE 31 Dec 1646\n2 PLAC Cantillac, Perigueux, Perigord, Guyenne, France",
-        "1 MARR\n2 DATE BEF 1645\n2 PLAC Cantillac, Dordogne, France\n2 SOUR @S_LAA_B254_BALAN_PARENT@"
+        "1 MARR\n2 DATE BEF 1645\n2 PLAC Cantillac, Dordogne, France\n2 SOUR @S_LAA_B254_BALAN_PARENT@",
+        "1 SOUR @S_LAA_B260_PILLON_IDENTITY@",
+        "1 SOUR @S_LAA_B260_PILLON_PARENTS@"
       ]
     },
     {
@@ -274676,6 +274679,26 @@
       ]
     },
     {
+      "id": "S_LAA_B260_PILLON_IDENTITY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Luneray Reformed register reconstruction, HERSENT–PILLON household: Marie Pillon born February 1635 Le Coudray, parents Pierre Pillon and Suzanne Vautier, married Louis Hersent before 1664. Alternative identity likely; original images not inspected.",
+        "1 WWW https://www.huguenots-france.org/deutsch/normandie/caux/luneray/pag24.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B260_PILLON_PARENTS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Luneray Reformed register reconstruction, PILLON–VAUTIER household: same daughter Marie and husband Louis Hersent (1664). Original images not inspected. GFAN2700 documents only immigrant son Pierre in the Balan/Courier family.",
+        "1 WWW https://www.huguenots-france.org/deutsch/normandie/caux/luneray/pag2.htm"
+      ]
+    },
+    {
       "id": "S_LAA_PERHO_KIRVESMAKI_1850_1857_F66",
       "kind": "SOUR",
       "before": null,
@@ -278738,6 +278761,14 @@
       "id": "F153",
       "kind": "FAM",
       "before": "8bdc074b130ca254dd08a40f37208f3293d1327cf0eca7df88bacdb266f1d56a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I350025264277",
+      "kind": "INDI",
+      "before": "e28aa2d5df2d6cf4c6a532f61d6843c74e7830e54720df9c7e6bacfaa2ee2891",
       "drop": [],
       "add": [],
       "retire": true

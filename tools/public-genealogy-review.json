@@ -68265,7 +68265,10 @@
         "SOUR @S_LAA_B254_BALAN_GAUDIER@",
         "SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
         "BIRT",
-        "BAPM"
+        "BAPM",
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
       ],
       "drop": [
         "DEAT",
@@ -68384,6 +68387,168 @@
         "BIRT",
         "BAPM"
       ]
+    },
+    {
+      "id": "I_LAA_B255_RENE_CLOUTIER",
+      "take": [
+        "BAPM",
+        "SOUR @S_LAA_B255_RENE_3082@",
+        "FAMC @F1819@",
+        "FAMS @F_LAA_B255_RENE_LEBLANC@"
+      ],
+      "drop": [
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_ELISABETH_LEBLANC",
+      "take": [
+        "FAMS @F_LAA_B255_RENE_LEBLANC@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_CATHERINE_CLOUTIER",
+      "take": [
+        "BAPM",
+        "BURI",
+        "SOUR @S_LAA_B255_RENE_1372@",
+        "FAMC @F_LAA_B255_RENE_LEBLANC@",
+        "FAMS @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": [
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_ALEXIS_GAGNE",
+      "take": [
+        "BURI",
+        "SOUR @S_LAA_B255_GAGNE_BELLAVANCE@",
+        "FAMS @F_LAA_B255_GAGNE_CLOUTIER@",
+        "FAMC @F_LAA_B255_LOUIS_PICARD@"
+      ],
+      "drop": [
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_BASILE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_JEAN_BAPTISTE_1706",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_JEAN_BAPTISTE_1707",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_CATHERINE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE_GENEVIEVE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_ALEXIS",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_PIERRE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_CLAIRE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_ETIENNE_ALEXIS",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE_DELPHINE",
+      "take": [
+        "SOUR @S_LAA_B255_GAGNE_3135@",
+        "FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B255_LOUIS_GAGNE",
+      "take": [
+        "BAPM",
+        "BURI",
+        "FAMS @F_LAA_B255_LOUIS_PICARD@"
+      ],
+      "drop": [
+        "BAPM",
+        "BURI"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_LOUISE_PICARD",
+      "take": [
+        "BAPM",
+        "FAMS @F_LAA_B255_LOUIS_PICARD@"
+      ],
+      "drop": [
+        "BAPM"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_BALAN_PIERRE_1755",
+      "take": [
+        "FAMC @F1574@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -83758,9 +83923,14 @@
       "id": "F1819",
       "take": [
         "CHIL @I_LAA_B152_SAINTE_CLOUTIER@",
-        "SOUR @S_LAA_B152_SAINTE_CLOUTIER@"
+        "SOUR @S_LAA_B152_SAINTE_CLOUTIER@",
+        "CHIL @I_LAA_B255_RENE_CLOUTIER@",
+        "SOUR @S_LAA_B255_CLOUTIER_2134@",
+        "MARR"
       ],
-      "drop": []
+      "drop": [
+        "MARR"
+      ]
     },
     {
       "id": "F_LAA_B152_NICOLAS_GOULET",
@@ -91176,7 +91346,9 @@
       "id": "F1574",
       "take": [
         "MARR",
-        "SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+        "SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "CHIL @I_LAA_B255_BALAN_PIERRE_1755@",
+        "SOUR @S_LAA_B255_BALAN_1755@"
       ],
       "drop": [
         "CHIL @I350025264275@",
@@ -91217,6 +91389,21 @@
         "HUSB @I350025262565@",
         "MARR"
       ]
+    },
+    {
+      "id": "F_LAA_B255_RENE_LEBLANC",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B255_GAGNE_CLOUTIER",
+      "take": [],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B255_LOUIS_PICARD",
+      "take": [],
+      "drop": []
     }
   ],
   "retire": [

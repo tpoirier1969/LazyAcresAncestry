@@ -153841,7 +153841,11 @@
         "1 SOUR @S_LAA_B254_BALAN_GAUDIER@",
         "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
         "1 BIRT\n2 DATE ABT 1724\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
-        "1 BAPM\n2 DATE 2 MAR 1724\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+        "1 BAPM\n2 DATE 2 MAR 1724\n2 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "1 BAPM\n2 DATE 2 MAR 1724\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
       ]
     },
     {
@@ -153991,6 +153995,276 @@
         "1 BIRT\n2 DATE 2 OCT 1679\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 BAPM\n2 DATE 13 DEC 1679\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_RENE_CLOUTIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Cloutier/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1651\n2 PLAC Québec",
+        "1 DEAT\n2 DATE BET 16 NOV 1711 AND 10 OCT 1713",
+        "1 SOUR @S_LAA_B255_CLOUTIER_2134@",
+        "1 BAPM\n2 DATE 19 FEB 1651\n2 PLAC Québec\n2 SOUR @S_LAA_B255_CLOUTIER_2134@",
+        "1 SOUR @S_LAA_B255_RENE_3082@",
+        "1 FAMC @F1819@",
+        "1 FAMS @F_LAA_B255_RENE_LEBLANC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_ELISABETH_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Élisabeth /Leblanc/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 15 JAN 1658\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 15 FEB 1727",
+        "1 SOUR @S_LAA_B255_RENE_3082@",
+        "1 FAMS @F_LAA_B255_RENE_LEBLANC@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_CATHERINE_CLOUTIER",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Catherine /Cloutier/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 MAY 1686\n2 PLAC Cap-Saint-Ignace, Québec",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 BAPM\n2 DATE 3 JUN 1686\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 BURI\n2 DATE 2 OCT 1746\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B255_RENE_1372@",
+        "1 SOUR @S_LAA_B255_RENE_1372@",
+        "1 FAMC @F_LAA_B255_RENE_LEBLANC@",
+        "1 FAMS @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_ALEXIS_GAGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Gagné dit Belleavance/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 27 OCT 1680",
+        "1 DEAT\n2 DATE 18 MAR 1748",
+        "1 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 BURI\n2 DATE 19 MAR 1748\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B255_GAGNE_BELLAVANCE@",
+        "1 SOUR @S_LAA_B255_GAGNE_BELLAVANCE@",
+        "1 FAMS @F_LAA_B255_GAGNE_CLOUTIER@",
+        "1 FAMC @F_LAA_B255_LOUIS_PICARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gagné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 17 FEB 1703",
+        "1 DEAT\n2 DATE 17 OCT 1771",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_BASILE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Basile /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 20 SEP 1704",
+        "1 DEAT\n2 DATE 28 OCT 1786",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_JEAN_BAPTISTE_1706",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 JAN 1706",
+        "1 DEAT\n2 DATE 30 JAN 1706",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_JEAN_BAPTISTE_1707",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 8 APR 1707",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_CATHERINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Catherine /Gagné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 APR 1709",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE_GENEVIEVE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Gagné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 23 MAR 1711",
+        "1 DEAT\n2 DATE 8 JAN 1770",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_ALEXIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Alexis /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1713",
+        "1 DEAT\n2 DATE 1713",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_PIERRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 1714",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_CLAIRE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Claire /Gagné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 3 OCT 1718",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_ETIENNE_ALEXIS",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne Alexis /Gagné/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 22 MAY 1721",
+        "1 DEAT\n2 DATE 16 APR 1790",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_GAGNE_MARIE_DELPHINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Delphine /Gagné/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE 26 SEP 1726",
+        "1 DEAT\n2 DATE 9 MAR 1749",
+        "1 SOUR @S_LAA_B255_GAGNE_CHILDREN@",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@",
+        "1 FAMC @F_LAA_B255_GAGNE_CLOUTIER@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_LOUIS_GAGNE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Gagné de Belleavance/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE ABT 1643\n2 PLAC France",
+        "1 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 BAPM\n2 DATE 28 JAN 1643\n2 PLAC Saint-Cosme-de-Vair, France\n2 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 BURI\n2 DATE 24 JUN 1698\n2 PLAC Québec\n2 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 FAMS @F_LAA_B255_LOUIS_PICARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_LOUISE_PICARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Picard/",
+        "1 SEX F",
+        "1 BIRT\n2 DATE ABT AUG 1659\n2 PLAC Québec",
+        "1 DEAT\n2 DATE 7 MAR 1717",
+        "1 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 BAPM\n2 DATE 29 SEP 1659\n2 PLAC Québec\n2 SOUR @S_LAA_B255_GAGNE_1464@",
+        "1 FAMS @F_LAA_B255_LOUIS_PICARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B255_BALAN_PIERRE_1755",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Balan/",
+        "1 SEX M",
+        "1 BIRT\n2 DATE 7 FEB 1755",
+        "1 DEAT\n2 DATE 12 MAY 1827",
+        "1 SOUR @S_LAA_B255_BALAN_1755@",
+        "1 FAMC @F1574@"
       ]
     },
     {
@@ -196055,10 +196329,17 @@
       "id": "F1819",
       "kind": "FAM",
       "before": "f409b1af73d282a3ee84e319f3a3ed470b118c0f9b50d1ff420a050cdfed3fa5",
-      "drop": [],
+      "drop": [
+        "1 MARR"
+      ],
       "add": [
+        "1 MARR\n2 DATE 1640",
+        "1 MARR\n2 DATE 4 Apr 1648\n2 PLAC La Rochelle, Manche, Basse-Normandie, France",
         "1 CHIL @I_LAA_B152_SAINTE_CLOUTIER@",
-        "1 SOUR @S_LAA_B152_SAINTE_CLOUTIER@"
+        "1 SOUR @S_LAA_B152_SAINTE_CLOUTIER@",
+        "1 CHIL @I_LAA_B255_RENE_CLOUTIER@",
+        "1 SOUR @S_LAA_B255_CLOUTIER_2134@",
+        "1 MARR\n2 DATE 4 APR 1648\n2 PLAC La Rochelle, Charente-Maritime, France\n2 SOUR @S_LAA_B255_CLOUTIER_2134@"
       ]
     },
     {
@@ -209743,7 +210024,9 @@
         "1 MARR\n2 DATE 4 May 1745\n2 PLAC Cap-Saint-Ignace",
         "1 MARR\n2 PLAC France",
         "1 MARR\n2 DATE 4 MAY 1745\n2 PLAC Cap-Saint-Ignace, Québec\n2 SOUR @S_LAA_B254_BALAN_GAUDIER@",
-        "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@"
+        "1 SOUR @S_LAA_B254_BALAN_GAUDIER_DETAILS@",
+        "1 CHIL @I_LAA_B255_BALAN_PIERRE_1755@",
+        "1 SOUR @S_LAA_B255_BALAN_1755@"
       ]
     },
     {
@@ -209799,6 +210082,56 @@
       "add": [
         "1 HUSB @I_LAA_B254_BALAN_PIERRE@",
         "1 MARR\n2 DATE 10 OCT 1740\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_TANGUAY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B255_RENE_LEBLANC",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B255_RENE_CLOUTIER@",
+        "1 WIFE @I_LAA_B255_ELISABETH_LEBLANC@",
+        "1 CHIL @I_LAA_B255_CATHERINE_CLOUTIER@",
+        "1 MARR\n2 DATE 1672\n2 PLAC Québec",
+        "1 SOUR @S_LAA_B255_RENE_1372@"
+      ]
+    },
+    {
+      "id": "F_LAA_B255_GAGNE_CLOUTIER",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B255_ALEXIS_GAGNE@",
+        "1 WIFE @I_LAA_B255_CATHERINE_CLOUTIER@",
+        "1 CHIL @I350025265388@",
+        "1 CHIL @I_LAA_B255_GAGNE_MARIE@",
+        "1 CHIL @I_LAA_B255_GAGNE_BASILE@",
+        "1 CHIL @I_LAA_B255_GAGNE_JEAN_BAPTISTE_1706@",
+        "1 CHIL @I_LAA_B255_GAGNE_JEAN_BAPTISTE_1707@",
+        "1 CHIL @I_LAA_B255_GAGNE_CATHERINE@",
+        "1 CHIL @I_LAA_B255_GAGNE_MARIE_GENEVIEVE@",
+        "1 CHIL @I_LAA_B255_GAGNE_ALEXIS@",
+        "1 CHIL @I_LAA_B255_GAGNE_PIERRE@",
+        "1 CHIL @I_LAA_B255_GAGNE_CLAIRE@",
+        "1 CHIL @I_LAA_B255_GAGNE_ETIENNE_ALEXIS@",
+        "1 CHIL @I_LAA_B255_GAGNE_MARIE_DELPHINE@",
+        "1 MARR\n2 DATE 24 APR 1702\n2 PLAC L’Islet, Québec",
+        "1 SOUR @S_LAA_B255_GAGNE_3135@"
+      ]
+    },
+    {
+      "id": "F_LAA_B255_LOUIS_PICARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 HUSB @I_LAA_B255_LOUIS_GAGNE@",
+        "1 WIFE @I_LAA_B255_LOUISE_PICARD@",
+        "1 CHIL @I_LAA_B255_ALEXIS_GAGNE@",
+        "1 MARR\n2 DATE 4 OCT 1673\n2 PLAC Sainte-Anne-de-Beaupré, Québec",
+        "1 SOUR @S_LAA_B255_GAGNE_1464@"
       ]
     },
     {
@@ -270695,6 +271028,26 @@
       ]
     },
     {
+      "id": "S_LAA_B255_GAGNE_3135",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stemma4web Marie-Catherine Cloutier #3135 citing Tanguay I p132,III p92, I p245; named parents, 1702 marriage, twelve children including Charlotte Gagné.",
+        "1 WWW https://genealogie.quebec/stemma4web/info/3135"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_GAGNE_CHILDREN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines #15595 names children and dates; independently corroborated by Stemma4web and GFAN.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Cloutier_Marie-Catherine&pid=15595"
+      ]
+    },
+    {
       "id": "S_LAA_B254_BALAN_MARR",
       "kind": "SOUR",
       "before": null,
@@ -270722,6 +271075,66 @@
       "add": [
         "1 TITL Tanguay II p132 documents Pierre Balan 1708 and Marguerite Pelot-Laflèche marriage.",
         "1 WWW https://patrimoinequebec.ca/Archive/BIBLIOTHEQUE/Tanguay%202/files/basic-html/page132.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_CLOUTIER_2134",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN2134 citing Jetté, SGCF, PRDH-RAB: Zacharie Cloutier and Madeleine Émard married 4 April 1648, son René baptized 19 Feb 1651 and seven siblings.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=002134"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_RENE_3082",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stemma4web René Cloutier #3082 documents 1672 marriage contract and 1666 census with parents Zacharie and Madeleine; corroborates GFAN.",
+        "1 WWW https://genealogie.quebec/stemma4web/info/3082"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_RENE_1372",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1372 citing parish reconstruction for René Cloutier and Marie Leblanc; daughter Marie Catherine born 17 May 1686, baptized 3 June; married Alexis Gagné 24 April 1702.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=1372"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_GAGNE_1464",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN1464 PRDH-RAB and Parchemin: Alexis Gagné son of Louis and Louise Picard, birth 27 October 1680, marriage 24 April 1702.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=001464"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_GAGNE_BELLAVANCE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Association des familles Gagné-Bellavance d’Amérique genealogy 2018 p16, Alexis family, precise marriage and burial recs.",
+        "1 WWW https://www.gagne-bellavance.org/lgml.pdf#page=16"
+      ]
+    },
+    {
+      "id": "S_LAA_B255_BALAN_1755",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines Balan 471911 lists Pierre born 7 Feb 1755, died 12 May 1827, parents Pierre-Nicolas and Charlotte-Angelique.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Pierre-Nicolas&pid=471911"
       ]
     },
     {

@@ -1592,7 +1592,10 @@
         "SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
         "SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
         "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
-        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@",
+        "NAME"
       ],
       "drop": []
     },
@@ -1733,7 +1736,10 @@
       "take": [
         "DEAT",
         "BURI",
-        "SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
+        "SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@",
+        "NAME"
       ],
       "drop": [
         "DEAT"
@@ -11490,7 +11496,10 @@
         "DEAT",
         "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
         "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
-        "SOUR @S_LAA_B254_BALAN_GFAN@"
+        "SOUR @S_LAA_B254_BALAN_GFAN@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@",
+        "NAME"
       ],
       "drop": [
         "DEAT"
@@ -13103,7 +13112,12 @@
       "id": "I352503887597",
       "take": [
         "SOUR @S_LAA_STALBERTUS_BAPT_225_JANKOWSKI_OWCZARZAK@",
-        "BAPM"
+        "BAPM",
+        "SOUR @S_LAA_B257_AGNES_GRAVE@",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "SOUR @S_LAA_B257_JUBENVILLE_INDEX@",
+        "FAMS @F_LAA_B257_EDWARD_AGNES@"
       ]
     },
     {
@@ -69310,6 +69324,77 @@
         "FAMC @F_LAA_B256_BALAN_BRASSARD@"
       ],
       "drop": []
+    },
+    {
+      "id": "I350024926401",
+      "take": [
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@",
+        "NAME"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B257_EDWARD_E_SR",
+      "take": [
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B257_EDWARD_GRAVE@",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "FAMS @F_LAA_B257_EDWARD_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B257_MILDRED",
+      "take": [
+        "SOUR @S_LAA_B257_MILDRED_GRAVE@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B257_MILDRED_FUNERAL@",
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "FAMC @F_LAA_B257_EDWARD_AGNES@",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B257_JOHN_EDWARD",
+      "take": [
+        "SOUR @S_LAA_B257_JOHN_GRAVE@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B257_JUBENVILLE_INDEX@",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "FAMC @F_LAA_B257_EDWARD_AGNES@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B257_EDWARD_E_JR",
+      "take": [
+        "SOUR @S_LAA_B257_EDWARD_JR_GRAVE@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "FAMC @F_LAA_B257_EDWARD_AGNES@",
+        "FAMS @F_LAA_B257_EDWARD_GERTRUDE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B257_GERTRUDE",
+      "take": [
+        "SOUR @S_LAA_B257_GERTRUDE_GRAVE@",
+        "BIRT",
+        "DEAT",
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "FAMS @F_LAA_B257_EDWARD_GERTRUDE@"
+      ],
+      "drop": []
     }
   ],
   "families": [
@@ -70029,7 +70114,8 @@
         "SOUR @S_LAA_COULOMBE_BIRTH_1733@",
         "SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
         "SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
-        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+        "SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@"
       ],
       "drop": [
         "MARR",
@@ -92353,6 +92439,32 @@
         "MARR"
       ],
       "drop": []
+    },
+    {
+      "id": "F2276",
+      "take": [
+        "SOUR @S_LAA_B257_COULOMBE_DUPLICATE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B257_EDWARD_AGNES",
+      "take": [
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "CHIL @I_LAA_B257_MILDRED@",
+        "CHIL @I_LAA_B257_JOHN_EDWARD@",
+        "CHIL @I_LAA_B257_EDWARD_E_JR@",
+        "SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "SOUR @S_LAA_B257_AGNES_GRAVE@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B257_EDWARD_GERTRUDE",
+      "take": [
+        "SOUR @S_LAA_B257_JUBENVILLE_CENSUS@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -92810,7 +92922,13 @@
     "I352459910129",
     "I352048613733",
     "F3014",
-    "F817"
+    "F817",
+    "I40538614987",
+    "I40538615284",
+    "I40538615286",
+    "I40538616016",
+    "F2329",
+    "F153"
   ],
   "retainAliasNames": [
     "I40539090803",
@@ -92890,7 +93008,11 @@
     "I350146497626",
     "I352548094969",
     "I352053173899",
-    "I350058608175"
+    "I350058608175",
+    "I40538614987",
+    "I40538615284",
+    "I40538615286",
+    "I40538616016"
   ],
   "retainAliasRecords": [
     {
@@ -137187,6 +137309,26 @@
       "id": "I79023450069",
       "sourceId": "S_LAA_B180_CARL_ORIG",
       "url": "https://www.sukuhistoria.fi/sshy/kirjat/Kirkonkirjat/kalajoki/rippikirja_1806-1812_mko31-41/242.htm"
+    },
+    {
+      "id": "I350025057874",
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9603"
+    },
+    {
+      "id": "I350025057873",
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9603"
+    },
+    {
+      "id": "I350024926400",
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9603"
+    },
+    {
+      "id": "I350024926401",
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE",
+      "url": "https://www.francogene.com/ymtx/gfangfna.php?no=9603"
     }
   ],
   "historicalAliasEvidence": [
@@ -137381,6 +137523,30 @@
       "to": "I79023450069",
       "year": 1810,
       "sourceId": "S_LAA_B180_CARL_ORIG"
+    },
+    {
+      "from": "I40538614987",
+      "to": "I350025057874",
+      "year": 1706,
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE"
+    },
+    {
+      "from": "I40538615284",
+      "to": "I350025057873",
+      "year": 1706,
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE"
+    },
+    {
+      "from": "I40538615286",
+      "to": "I350024926400",
+      "year": 1708,
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE"
+    },
+    {
+      "from": "I40538616016",
+      "to": "I350024926401",
+      "year": 1731,
+      "sourceId": "S_LAA_B257_COULOMBE_DUPLICATE"
     }
   ],
   "publicPhotoSubjects": [
@@ -137772,6 +137938,11 @@
       "from": "I352484826716",
       "to": "I48574027855",
       "objectId": "O16"
+    },
+    {
+      "from": "I40538614987",
+      "to": "I350025057874",
+      "objectId": "O2288"
     }
   ]
 }

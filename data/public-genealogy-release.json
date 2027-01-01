@@ -2555,11 +2555,16 @@
       "before": "cde6da0e1235ff7f1a9119be1168eeb451c4fb8d86feebae6236bb70eb1d045e",
       "drop": [],
       "add": [
+        "1 NAME Jean Baptiste /Coulombe/\n2 GIVN Jean Baptiste\n2 SURN Coulombe",
+        "1 NAME Jean /Colombe/\n2 GIVN Jean\n2 SURN Colombe",
         "1 FAMS @F_LAA_COULOMBE_LEBLANC_1716@",
         "1 SOUR @S_LAA_COULOMBE_LEBLANC_1716@",
         "1 SOUR @S_LAA_COULOMBE_LEBLANC_CHILDREN@",
         "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
-        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
+        "1 NAME Jean /Coulombe/\n2 GIVN Jean\n2 SURN Coulombe",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@"
       ]
     },
     {
@@ -2768,9 +2773,13 @@
         "1 DEAT"
       ],
       "add": [
+        "1 NAME Jean Baptiste /Coulombe/\n2 GIVN Jean Baptiste\n2 SURN Coulombe",
         "1 DEAT\n2 DATE 19 AUG 1778\n2 PLAC Berthierville, Québec",
         "1 BURI\n2 DATE 20 AUG 1778\n2 PLAC Berthierville, Québec",
-        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@"
+        "1 SOUR @S_LAA_COULOMBE_PRDH_FAMILY_9603@",
+        "1 NAME Jean-Baptiste I /Coulombe/\n2 GIVN Jean-Baptiste I\n2 SURN Coulombe",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@"
       ]
     },
     {
@@ -15586,10 +15595,14 @@
         "1 DEAT"
       ],
       "add": [
+        "1 NAME Jeanne /Balan Lacombe/\n2 GIVN Jeanne\n2 SURN Balan Lacombe",
         "1 DEAT\n2 DATE BEF 20 APR 1716\n2 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
         "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
         "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
-        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 NAME Jeanne /dit Balan/\n2 GIVN Jeanne\n2 SURN dit Balan",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@"
       ]
     },
     {
@@ -20576,7 +20589,12 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_STALBERTUS_BAPT_225_JANKOWSKI_OWCZARZAK@",
-        "1 BAPM\n2 DATE 24 JAN 1892\n2 PLAC St. Albertus Catholic Church, Detroit, Michigan, USA\n2 SOUR @S_LAA_STALBERTUS_BAPT_225_JANKOWSKI_OWCZARZAK@"
+        "1 BAPM\n2 DATE 24 JAN 1892\n2 PLAC St. Albertus Catholic Church, Detroit, Michigan, USA\n2 SOUR @S_LAA_STALBERTUS_BAPT_225_JANKOWSKI_OWCZARZAK@",
+        "1 SOUR @S_LAA_B257_AGNES_GRAVE@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_INDEX@",
+        "1 FAMS @F_LAA_B257_EDWARD_AGNES@"
       ]
     },
     {
@@ -155304,6 +155322,101 @@
       ]
     },
     {
+      "id": "I350024926401",
+      "kind": "INDI",
+      "before": "ba4736a486599ae3c1135f12f07b2ac0d67d14ded2114c84126a81b12b1d60cc",
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Leonard/\n2 GIVN Marie Anne\n2 SURN Leonard",
+        "1 NAME Marie Anne /Lienard dit Durbois/\n2 GIVN Marie Anne\n2 SURN Lienard dit Durbois",
+        "1 NAME Marie-Anne /Lienard dit Durbois/\n2 GIVN Marie-Anne\n2 SURN Lienard dit Durbois",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE_NOS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B257_EDWARD_E_SR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward Eugene /Jubenville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 BIRT\n2 DATE 3 OCT 1890\n2 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 DEAT\n2 DATE 29 JAN 1954\n2 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 SOUR @S_LAA_B257_EDWARD_GRAVE@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 FAMS @F_LAA_B257_EDWARD_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B257_MILDRED",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mildred Mary /Jubenville/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B257_MILDRED_GRAVE@",
+        "1 BIRT\n2 DATE ABT 1925\n2 SOUR @S_LAA_B257_MILDRED_GRAVE@",
+        "1 DEAT\n2 DATE BET 1926 AND 1927\n2 SOUR @S_LAA_B257_MILDRED_GRAVE@",
+        "1 SOUR @S_LAA_B257_MILDRED_FUNERAL@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 FAMC @F_LAA_B257_EDWARD_AGNES@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@"
+      ]
+    },
+    {
+      "id": "I_LAA_B257_JOHN_EDWARD",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME John Edward /Jubenville/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B257_JOHN_GRAVE@",
+        "1 BIRT\n2 DATE 7 JUL 1930\n2 SOUR @S_LAA_B257_JOHN_GRAVE@",
+        "1 DEAT\n2 DATE 26 OCT 1989\n2 SOUR @S_LAA_B257_JOHN_GRAVE@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_INDEX@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 FAMC @F_LAA_B257_EDWARD_AGNES@"
+      ]
+    },
+    {
+      "id": "I_LAA_B257_EDWARD_E_JR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Edward Eugene /Jubenville/ Jr.",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B257_EDWARD_JR_GRAVE@",
+        "1 BIRT\n2 DATE 21 MAY 1928\n2 SOUR @S_LAA_B257_EDWARD_JR_GRAVE@",
+        "1 DEAT\n2 DATE BET 29 SEP 1997 AND 30 SEP 1997\n2 SOUR @S_LAA_B257_EDWARD_JR_GRAVE@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 FAMC @F_LAA_B257_EDWARD_AGNES@",
+        "1 FAMS @F_LAA_B257_EDWARD_GERTRUDE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B257_GERTRUDE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrude A. /Jubenville/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B257_GERTRUDE_GRAVE@",
+        "1 BIRT\n2 DATE 29 OCT 1925\n2 SOUR @S_LAA_B257_GERTRUDE_GRAVE@",
+        "1 DEAT\n2 DATE 25 APR 1998\n2 SOUR @S_LAA_B257_GERTRUDE_GRAVE@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 FAMS @F_LAA_B257_EDWARD_GERTRUDE@"
+      ]
+    },
+    {
       "id": "F535",
       "kind": "FAM",
       "before": "1c2667dc0e4c26a36161895548ac0889aa1dc29c7abebddda6d5a933d8bb0e79",
@@ -156445,7 +156558,8 @@
         "1 SOUR @S_LAA_COULOMBE_BIRTH_1733@",
         "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
         "1 SOUR @S_LAA_COULOMBE_BALAN_1716_WIDOWER@",
-        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@"
+        "1 SOUR @S_LAA_COULOMBE_BALAN_COMPLETE@",
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@"
       ]
     },
     {
@@ -211426,6 +211540,42 @@
       ]
     },
     {
+      "id": "F2276",
+      "kind": "FAM",
+      "before": "7d9ea35372739689879f1455e7959e87801835a90701721c17dd8b26cb5a6d4b",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B257_COULOMBE_DUPLICATE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B257_EDWARD_AGNES",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 HUSB @I_LAA_B257_EDWARD_E_SR@",
+        "1 WIFE @I352503887597@",
+        "1 CHIL @I_LAA_B257_MILDRED@",
+        "1 CHIL @I_LAA_B257_JOHN_EDWARD@",
+        "1 CHIL @I_LAA_B257_EDWARD_E_JR@",
+        "1 SOUR @S_LAA_B257_JUBENVILLE_MAIDEN@",
+        "1 SOUR @S_LAA_B257_AGNES_GRAVE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B257_EDWARD_GERTRUDE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
+        "1 HUSB @I_LAA_B257_EDWARD_E_JR@",
+        "1 WIFE @I_LAA_B257_GERTRUDE@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -213373,6 +213523,26 @@
       "drop": [],
       "add": [
         "1 TITL NosOrigines, source-cited four-child reconstruction, explicitly distinguishes children of Jean Coulombe and Jeanne Balan from the three children of his later wife Marie-Jeanne Leblanc. Original Quebec baptisms support established children.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Jeanne&lng=en&pid=20426"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_COULOMBE_DUPLICATE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 9603 PRDH-RAB: 27 April 1706 marriage of Jean Coulombe and Jeanne Balan, their son Jean Baptiste, and his 3 July 1731 Sainte-Foy marriage to Marie Anne Léonard dit Durbois; matching duplicate households.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9603"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_COULOMBE_DUPLICATE_NOS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines cites marriage register, Jean and Jeanne marriage 1706, son Jean Baptiste born 5 September 1708 died 19 August 1778.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Jeanne&lng=en&pid=20426"
       ]
     },
@@ -223839,6 +224009,46 @@
       "add": [
         "1 TITL St. Albertus Catholic Church, Detroit baptismal register extraction, PDF page 136",
         "1 WWW https://www.mipolonia.net/wp-content/uploads/2021/04/St.-Albertus_Baptisms_Use-this_8-Font-1.pdf#page=136"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_AGNES_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: Agnes Jubenville, Mount Olivet section 16 lot 77 space 2.",
+        "1 WWW https://mtelliott.cemsites.com/grave/Agnes-Jubenville-21111656/"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_JUBENVILLE_CENSUS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL 1950 US census Detroit, Wayne MI, ED 85-1069, image 45/48 lines 4–8, original visually inspected. Edward 59, Agnes wife 58, John son 19, Edward Jr son 21, Gertrude married daughter-in-law 24.",
+        "1 WWW https://1950census.archives.gov/search/?name=Jubenville&page=1&state=MI"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_JUBENVILLE_MAIDEN",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Cited Ancestry genealogy Edward Eugene Jubenville identifies spouse Agnieszka Yolanda Owczarzak and their three children; cites Michigan marriage and military headstone application, original marriage uninspected. Her reported 1898 birth conflicts with exact 1892 baptism and census.",
+        "1 WWW https://www.ancestry.co.uk/genealogy/records/edward-eugene-jubenville-24-97h337"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_JUBENVILLE_INDEX",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Historical Social Security death index transcription: Agnes Jubenville exact 19 Jan 1892 to May 1984; John Jubenville 7 July 1930 to 26 Oct 1989.",
+        "1 WWW https://www.ancientfaces.com/directory/person/atoz/18/283"
       ]
     },
     {
@@ -272579,6 +272789,66 @@
       ]
     },
     {
+      "id": "S_LAA_B257_EDWARD_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: Edward E. Jubenville, Mount Olivet section 16 lot 77 space 1.",
+        "1 WWW https://mtelliott.cemsites.com/grave/Edward-E-Jubenville-21111655/"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_MILDRED_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: Mildred Jubenville, Mount Olivet section 16 lot 77 space 3.",
+        "1 WWW https://mtelliott.cemsites.com/grave/Mildred-Jubenville-21111657/"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_MILDRED_FUNERAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Polish Genealogical Society of Michigan Kulwicki funeral index, PDF p55: Mildred Jubenville, 1926 book j p38 and 1927 book y pp35/37. Original entries uninspected and date conflict remains.",
+        "1 WWW https://www.mipolonia.net/wp-content/uploads/2025/11/Kulwicki_Master_2015-converted.pdf#page=55"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_JOHN_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: John Edward Jubenville, Mount Olivet section 16 lot 77 space 4.",
+        "1 WWW https://mtelliott.cemsites.com/grave/John-Edward-Jubenville-21111658/"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_EDWARD_JR_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: Edward E. Jubenville, Resurrection section 25 lot 953 space 5; born 21 May 1928, died 29 Sep 1997.",
+        "1 WWW https://mtelliott.cemsites.com/grave/Edward-E-Jubenville-20960452/"
+      ]
+    },
+    {
+      "id": "S_LAA_B257_GERTRUDE_GRAVE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Mt Elliott cemetery operator burial record: Gertrude A. Jubenville, Resurrection section 25 lot 953 space 6; born 29 Oct 1925, died 25 Apr 1998.",
+        "1 WWW https://mtelliott.cemsites.com/grave/Gertrude-A-Jubenville-20960453/"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -277078,6 +277348,54 @@
       "retire": true
     },
     {
+      "id": "I40538614987",
+      "kind": "INDI",
+      "before": "4098bdddf19e3ab7f965258ced9e51e822307fef0029d1eb55846dda48336d84",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615284",
+      "kind": "INDI",
+      "before": "c6b5b4dd5325257927ecef2a680a281f45706c1518b1c4cf76986476afc39aee",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538615286",
+      "kind": "INDI",
+      "before": "d153866eca996681abef5e5f58d73532f41de7329f339dd5476482f38d4c8e3b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I40538616016",
+      "kind": "INDI",
+      "before": "ddccebafe6b3c678d073c0e1095950825f3db5ee2acb2292db6c3a9cca09c7b6",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2329",
+      "kind": "FAM",
+      "before": "88310d36ae28aa8a837f1c0b787123966f0213a1e10a826fe7a7e89251f6b346",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F153",
+      "kind": "FAM",
+      "before": "8bdc074b130ca254dd08a40f37208f3293d1327cf0eca7df88bacdb266f1d56a",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -277223,6 +277541,11 @@
       "I352484826716",
       "I48574027855",
       "O16"
+    ],
+    [
+      "I40538614987",
+      "I350025057874",
+      "O2288"
     ]
   ],
   "aliases": [
@@ -277769,6 +278092,22 @@
     [
       "I352048613733",
       "I350037377260"
+    ],
+    [
+      "I40538614987",
+      "I350025057874"
+    ],
+    [
+      "I40538615284",
+      "I350025057873"
+    ],
+    [
+      "I40538615286",
+      "I350024926400"
+    ],
+    [
+      "I40538616016",
+      "I350024926401"
     ]
   ],
   "aliasHistoricalYears": [
@@ -277931,6 +278270,26 @@
       "I352199685371",
       "I79023450069",
       1810
+    ],
+    [
+      "I40538614987",
+      "I350025057874",
+      1706
+    ],
+    [
+      "I40538615284",
+      "I350025057873",
+      1706
+    ],
+    [
+      "I40538615286",
+      "I350024926400",
+      1708
+    ],
+    [
+      "I40538616016",
+      "I350024926401",
+      1731
     ]
   ]
 }

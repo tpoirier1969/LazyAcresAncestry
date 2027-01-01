@@ -34953,7 +34953,8 @@
       "take": [
         "SOUR @S_LAA_B128_PROCOPIUS@",
         "SOUR @S_LAA_B128_JORDANES299@",
-        "SOUR @S_LAA_B128_AMALAFRID@"
+        "SOUR @S_LAA_B128_AMALAFRID@",
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@"
       ],
       "drop": []
     },
@@ -34974,7 +34975,9 @@
       "id": "I350158016004",
       "take": [
         "SOUR @S_LAA_B128_AMALAFRID@",
-        "SOUR @S_LAA_B128_RODELINDA@"
+        "SOUR @S_LAA_B128_RODELINDA@",
+        "SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
       ],
       "drop": []
     },
@@ -55386,7 +55389,8 @@
       ],
       "drop": [
         "BIRT",
-        "DEAT"
+        "DEAT",
+        "FAMC @F2786@"
       ]
     },
     {
@@ -70595,6 +70599,85 @@
         "FAMC @F_LAA_B262_CHARLES_MARIE@"
       ],
       "drop": []
+    },
+    {
+      "id": "I350158026957",
+      "take": [
+        "FAMS @F1144@",
+        "NAME",
+        "SOUR @S_LAA_B263_GOTHANI_MENIA@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350158016432",
+      "take": [
+        "NAME",
+        "SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@",
+        "SOUR @S_LAA_B263_JORDANES_PITZA@"
+      ],
+      "drop": [
+        "NAME",
+        "BIRT",
+        "DEAT"
+      ]
+    },
+    {
+      "id": "I350158026908",
+      "take": [
+        "SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "FAMS @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B263_BERTECHAR",
+      "take": [
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "FAMC @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@",
+        "FAMS @F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B263_RADEGUND",
+      "take": [
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "FAMC @F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B263_RAICUNDA",
+      "take": [
+        "SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
+        "FAMC @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@",
+        "FAMS @F_LAA_B263_WACHO_RAICUNDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I_LAA_B263_WACHO",
+      "take": [
+        "SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
+        "FAMS @F_LAA_B263_WACHO_RAICUNDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "I40538615422",
+      "take": [
+        "BIRT",
+        "SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@"
+      ],
+      "drop": [
+        "BIRT"
+      ]
     }
   ],
   "families": [
@@ -93951,6 +94034,56 @@
         "CHIL @I_LAA_B262_LORD_2481@"
       ],
       "drop": []
+    },
+    {
+      "id": "F1144",
+      "take": [
+        "WIFE",
+        "SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
+      ],
+      "drop": [
+        "WIFE"
+      ]
+    },
+    {
+      "id": "F2627",
+      "take": [
+        "SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F2544",
+      "take": [
+        "SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED",
+      "take": [
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "CHIL @I_LAA_B263_BERTECHAR@",
+        "CHIL @I_LAA_B263_RAICUNDA@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED",
+      "take": [
+        "SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "CHIL @I_LAA_B263_RADEGUND@"
+      ],
+      "drop": []
+    },
+    {
+      "id": "F_LAA_B263_WACHO_RAICUNDA",
+      "take": [
+        "SOUR @S_LAA_B263_ORIGO_RAICUNDA@"
+      ],
+      "drop": []
     }
   ],
   "retire": [
@@ -94415,7 +94548,10 @@
     "I40538616016",
     "F2329",
     "F153",
-    "I350025264277"
+    "I350025264277",
+    "I350158016491",
+    "I79014375159",
+    "F2786"
   ],
   "retainAliasNames": [
     "I40539090803",

@@ -98564,7 +98564,8 @@
       "add": [
         "1 SOUR @S_LAA_B128_PROCOPIUS@",
         "1 SOUR @S_LAA_B128_JORDANES299@",
-        "1 SOUR @S_LAA_B128_AMALAFRID@"
+        "1 SOUR @S_LAA_B128_AMALAFRID@",
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@"
       ]
     },
     {
@@ -98596,7 +98597,9 @@
       "drop": [],
       "add": [
         "1 SOUR @S_LAA_B128_AMALAFRID@",
-        "1 SOUR @S_LAA_B128_RODELINDA@"
+        "1 SOUR @S_LAA_B128_RODELINDA@",
+        "1 SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "1 SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
       ]
     },
     {
@@ -132686,6 +132689,7 @@
       "kind": "INDI",
       "before": "0ed85d4549d1d338a36ee5f039bea3acf5bf06ed9dae0a4a62e13013388295fe",
       "drop": [
+        "1 FAMC @F2786@",
         "1 BIRT",
         "1 DEAT"
       ],
@@ -157029,6 +157033,109 @@
         "1 BIRT\n2 DATE 17 MAR 1741\n2 PLAC Acadia\n2 SOUR @S_LAA_B262_NS_2481@",
         "1 BAPM\n2 DATE 18 MAR 1741\n2 PLAC Port-Royal (Annapolis Royal), Acadia\n2 SOUR @S_LAA_B262_NS_2481@",
         "1 FAMC @F_LAA_B262_CHARLES_MARIE@"
+      ]
+    },
+    {
+      "id": "I350158026957",
+      "kind": "INDI",
+      "before": "791971e7879f3bbe7428fd9241ccab17b3fcad1ffa8266d9db7e59b7dbede64e",
+      "drop": [
+        "1 NAME Menia /Unk./",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 FAMS @F1144@",
+        "1 NAME Menia // Queen of the Thuringians",
+        "1 SOUR @S_LAA_B263_GOTHANI_MENIA@"
+      ]
+    },
+    {
+      "id": "I350158016432",
+      "kind": "INDI",
+      "before": "8b579b3856895d5d3030fe463cb3d15ff9fcf8db8af17683c966530203b91728",
+      "drop": [
+        "1 NAME Pitzias /Unk./ King of the Lombards",
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 NAME Pitzias // (speculative identification of Audoin’s father)",
+        "1 SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@",
+        "1 SOUR @S_LAA_B263_JORDANES_PITZA@"
+      ]
+    },
+    {
+      "id": "I350158026908",
+      "kind": "INDI",
+      "before": "b01c0d6de587d95d2995a5b424bb595b9f8866d6d76e5bc90769cc4afb4ad05f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "1 FAMS @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B263_BERTECHAR",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bertachar // King of the Thuringians",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "1 FAMC @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@",
+        "1 FAMS @F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B263_RADEGUND",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Radegund // Saint and Queen of the Franks",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "1 FAMC @F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED@"
+      ]
+    },
+    {
+      "id": "I_LAA_B263_RAICUNDA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Raicunda // (Thuringian princess)",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
+        "1 FAMC @F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED@",
+        "1 FAMS @F_LAA_B263_WACHO_RAICUNDA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B263_WACHO",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Wacho // King of the Lombards",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
+        "1 FAMS @F_LAA_B263_WACHO_RAICUNDA@"
+      ]
+    },
+    {
+      "id": "I40538615422",
+      "kind": "INDI",
+      "before": "d8e17efb985cce6b8507b1f26d0fbae5d1d7685f8aea1c72894dae134dae2a89",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1650",
+        "1 SOUR @S_LAA_B195_MARGETA_OLOFSDR_DEATH@"
       ]
     },
     {
@@ -213564,6 +213671,72 @@
       ]
     },
     {
+      "id": "F1144",
+      "kind": "FAM",
+      "before": "5a861e1884ee325638e2926e361598a094dc08f425625abb98e339fc006bcc69",
+      "drop": [
+        "1 WIFE @I350158016491@"
+      ],
+      "add": [
+        "1 WIFE @I350158026957@",
+        "1 SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "1 SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
+      ]
+    },
+    {
+      "id": "F2627",
+      "kind": "FAM",
+      "before": "66d221e8af15116f671a0a1bca099da9da02198ce402a03dffb9e796293af11e",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_PITZIAS_HYPOTHESIS@"
+      ]
+    },
+    {
+      "id": "F2544",
+      "kind": "FAM",
+      "before": "ed2ff4a82be1122fac27653e5494afddeaf67585fdcc01535407379d41a7a04f",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_GOTHANI_MENIA@",
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@"
+      ]
+    },
+    {
+      "id": "F_LAA_B263_BISINUS_MOTHER_UNIDENTIFIED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "1 HUSB @I350158026908@",
+        "1 CHIL @I_LAA_B263_BERTECHAR@",
+        "1 CHIL @I_LAA_B263_RAICUNDA@"
+      ]
+    },
+    {
+      "id": "F_LAA_B263_BERTECHAR_MOTHER_UNIDENTIFIED",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_FORTUNATUS_RADEGUND@",
+        "1 HUSB @I_LAA_B263_BERTECHAR@",
+        "1 CHIL @I_LAA_B263_RADEGUND@"
+      ]
+    },
+    {
+      "id": "F_LAA_B263_WACHO_RAICUNDA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B263_ORIGO_RAICUNDA@",
+        "1 HUSB @I_LAA_B263_WACHO@",
+        "1 WIFE @I_LAA_B263_RAICUNDA@"
+      ]
+    },
+    {
       "id": "I350147379574",
       "kind": "INDI",
       "before": "5ddb511e4058b5ca020837e5c31f8342b29df866c4f30ced5b105c2aec79a771",
@@ -253077,6 +253250,16 @@
       ]
     },
     {
+      "id": "S_LAA_B263_FORTUNATUS_RADEGUND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Venantius Fortunatus, Vita Sanctae Radegundis I.2 names Radegund’s father Beretharius, paternal uncle Hermenfrid and grandfather king Bassinus. It does not name the mother of either son; no unsupported maternal assignment.",
+        "1 WWW https://la.wikisource.org/wiki/Vita_S._Radegundis_Reginae"
+      ]
+    },
+    {
       "id": "S_LAA_B128_RODELINDA",
       "kind": "SOUR",
       "before": null,
@@ -253084,6 +253267,26 @@
       "add": [
         "1 TITL Paul the Deacon, Historia Langobardorum I.27 names Rodelinda wife of Audoin and mother of Alboin. Procopius VIII.25 calls the betrothed Thuringian princess unnamed; equivalence and Grasulf parentage unverified.",
         "1 WWW https://www.elfinspell.com/MedievalMatter/PaultheDeacon-PaulusDiaconus/HistoryOfTheLangobards/PaulTheDeacon-Book1.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B263_GOTHANI_MENIA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Historia Langobardorum codicis Gothani, MGH SS rer Lang I p9: Menia wife of King Pissa and mother of Audoin of the Gausian clan. Pissa conventionally identified as Bisinus of Thuringia; identification and exact mother of his sons uncertain; no dates or father’s personal name given.",
+        "1 WWW https://www.dmgh.de/mgh_ss_rer_lang_1/index.htm#page/9/mode/1up"
+      ]
+    },
+    {
+      "id": "S_LAA_B263_PITZIAS_HYPOTHESIS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Thomas Hodgkin, Italy and Her Invaders, book VI chapter 3 note 92 (1895): proposed the count Pitzias as Audoin’s father, expressly described the proposal as fanciful; not demonstrated. No reliable evidence for inherited Zucchilon parentage; keep the traditional link qualified.",
+        "1 WWW https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/_Texts/HODIHI/2d_edition/6/3%2A.html"
       ]
     },
     {
@@ -275507,6 +275710,26 @@
       ]
     },
     {
+      "id": "S_LAA_B263_JORDANES_PITZA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Jordanes, Getica section 300: Pitza was a count serving Theodoric, not attested as king of the Lombards. Historical count active about 504; identification as Audoin’s father speculative.",
+        "1 WWW https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Jordanes/Getica/D%2A.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B263_ORIGO_RAICUNDA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Origo Gentis Langobardorum, MGH SRL 1 p4: Raicunda daughter of Fisud king of Thuringians and wife of Wacho. Fisud conventionally identified with Bisinus/Pissa, not explicit; mother uncertain.",
+        "1 WWW https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Origo_Gentis_Langobardorum%2A.html"
+      ]
+    },
+    {
       "id": "S_LAA_BOUTON_CHAMILLY_MARRIAGES",
       "kind": "SOUR",
       "before": null,
@@ -280082,6 +280305,30 @@
       "retire": true
     },
     {
+      "id": "I350158016491",
+      "kind": "INDI",
+      "before": "ed6076d3678e987e9819790e909365c750ed3ce47fe46da250544a7464c9a55b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "I79014375159",
+      "kind": "INDI",
+      "before": "5bafc039d19158678775178c99eea00b3d8dec7a635063f5b3dd8448ac0bcfc8",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
+      "id": "F2786",
+      "kind": "FAM",
+      "before": "c02cc8052a3c5a236f8e8ea030cf154730c9caa03e14b33ba1bf7c51e8c8f57b",
+      "drop": [],
+      "add": [],
+      "retire": true
+    },
+    {
       "id": "S_LAA_PRIOR_PUBLIC_CITATION_I48571011643",
       "kind": "SOUR",
       "before": null,
@@ -280794,6 +281041,14 @@
     [
       "I40538616016",
       "I350024926401"
+    ],
+    [
+      "I350158016491",
+      "I350158026957"
+    ],
+    [
+      "I79014375159",
+      "I40538615422"
     ]
   ],
   "aliasHistoricalYears": [

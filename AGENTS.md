@@ -8,6 +8,10 @@
 - After each verified live ancestry deployment, tell Tod the exact current version and what changed. Do not call a docs-only commit a release or report a superseded version as latest. Otherwise report only material changes, failures and decisions. Distinguish committed, tested, deployed and visually verified; do not claim one implies the others. Preserve existing app features and genealogical evidence. Do not place private personal/photo information, credentials, or restricted images in this public repo or checkpoint.
 
 
+## Jan. 1 B256 (data only)
+- Medieval Lands Holland and Saxony cite the Historia Francorum, Bertiniana and Annalista Saxo for Bertha's father Floris, the household of Floris and Gertrud, Gertrud's second marriage to existing Robert of Flanders, the historic Saxon ducal line, and siblings. Bernhard I's father Hermann is independently named, with mother uncertain; Gertrud's maternity via Eilika is conventional inference, not explicit birth evidence. These historical relationships remain conditional on the unresolved Coutu–Roucy bridge and are not proof of Tod's royal ancestry.
+- GFAN/PRDH-RAB family records document the recorded Balan siblings' thirteen marriage groups and children. Correct Étienne's recorded sex, add baptisms and burials, preserve namesakes, and hold the uncertain Jean Bissonnette merge. Independent French-Canadian branch; no living records published or protected changes. App v0.4.620 unchanged.
+
 ## Jan. 1 B255 (data only)
 - Reconnect Charlotte Angélique Gagné, the 1745 bride previously assigned as an impossible ancestor, through her documented actual parents Alexis Gagné and Marie Catherine Cloutier, maternal grandparents René Cloutier and Marie Élisabeth Leblanc, and existing direct ancestral household Zacharie Cloutier and Madeleine Émard (F1819). GFAN2134/1372/1464, Stemma4web3135 and Tanguay citations support the corrected collateral relationship and 1702 marriage. Existing Balan identities remain; restore one documented son and eleven siblings, two immediate married-in parents. F1819 original 1648 wedding replaces inherited 1640 duplicate. No app version bump.
 

@@ -131090,7 +131090,9 @@
         "1 SOUR @S_LAA_B191_MATILDA_FLANDERS@",
         "1 FAMC @F_LAA_B191_BALDWIN_ADELE@",
         "1 DEAT\n2 DATE BET 12 OCT 1093 AND 13 OCT 1093",
-        "1 SOUR @S_LAA_B194_BALDWIN_V@"
+        "1 SOUR @S_LAA_B194_BALDWIN_V@",
+        "1 FAMS @F_LAA_B256_ROBERT_GERTRUD@",
+        "1 SOUR @S_LAA_B256_SAXONY@"
       ]
     },
     {
@@ -132231,7 +132233,8 @@
         "1 SEX M",
         "1 BIRT\n2 DATE BEF 962",
         "1 SOUR @S_LAA_B194_BALDWIN_III@",
-        "1 FAMS @F_LAA_B194_HERMANN_MATHILDE@"
+        "1 FAMS @F_LAA_B194_HERMANN_MATHILDE@",
+        "1 SOUR @S_LAA_B256_SAXONY@"
       ]
     },
     {
@@ -153938,7 +153941,10 @@
         "1 FAMS @F_LAA_B254_BALAN_CHARTIER@",
         "1 DEAT\n2 DATE 9 JAN 1749\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 BURI\n2 DATE 10 JAN 1749\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
-        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BAPM\n2 DATE 15 JAN 1683\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_PEPIN@",
+        "1 SOUR @S_LAA_B256_GFAN_13502@"
       ]
     },
     {
@@ -153962,11 +153968,16 @@
       "id": "I350025262567",
       "kind": "INDI",
       "before": "4ed806175f1a3ac20ffd32fac5061f349c96b83d4f0fa46a8c9c6b7f6b03beb6",
-      "drop": [],
+      "drop": [
+        "1 SEX F"
+      ],
       "add": [
         "1 DEAT\n2 DATE 24 NOV 1746\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 BURI\n2 DATE 25 NOV 1746\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
-        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SEX M",
+        "1 FAMS @F_LAA_B256_BALAN_BRASSARD@",
+        "1 SOUR @S_LAA_B256_GFAN_9437@"
       ]
     },
     {
@@ -153980,7 +153991,12 @@
         "1 DEAT\n2 DATE 2 Aug 1758\n2 PLAC Québec, Quebec, Canada",
         "1 DEAT\n2 DATE 19 OCT 1758\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 BURI\n2 DATE 20 OCT 1758\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
-        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BAPM\n2 DATE 22 FEB 1678\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_GUAY@",
+        "1 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 FAMS @F_LAA_B256_BALAN_DUCHESNEAU@",
+        "1 SOUR @S_LAA_B256_GFAN_12366@"
       ]
     },
     {
@@ -153994,7 +154010,12 @@
         "1 BIRT\n2 DATE 1679\n2 PLAC Berthier-sur-Mer, , Quebec, Canada",
         "1 BIRT\n2 DATE 2 OCT 1679\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
         "1 BAPM\n2 DATE 13 DEC 1679\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
-        "1 SOUR @S_LAA_B254_BALAN_GFAN@"
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 25 MAR 1736\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_TRUMEL@",
+        "1 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 FAMS @F_LAA_B256_BALAN_SAVARD@",
+        "1 SOUR @S_LAA_B256_GFAN_10710@"
       ]
     },
     {
@@ -154265,6 +154286,1021 @@
         "1 DEAT\n2 DATE 12 MAY 1827",
         "1 SOUR @S_LAA_B255_BALAN_1755@",
         "1 FAMC @F1574@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_FLORIS_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Floris I /of Holland/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_HOLLAND@",
+        "1 BIRT\n2 DATE BET 1010 AND 1021\n2 SOUR @S_LAA_B256_HOLLAND@",
+        "1 DEAT\n2 DATE 28 JUN 1061\n2 SOUR @S_LAA_B256_HOLLAND@",
+        "1 FAMS @F_LAA_B256_FLORIS_GERTRUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_GERTRUD_SAXONY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gertrud /of Saxony/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 BIRT\n2 DATE ABT 1028\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE ABT 1113\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 SOUR @S_LAA_B256_HOLLAND@",
+        "1 FAMS @F_LAA_B256_FLORIS_GERTRUD@",
+        "1 FAMS @F_LAA_B256_ROBERT_GERTRUD@",
+        "1 FAMC @F_LAA_B256_BERNHARD_EILIKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_DIRK_V",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Dirk V /of Holland/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_HOLLAND@",
+        "1 DEAT\n2 DATE 1091\n2 SOUR @S_LAA_B256_HOLLAND@",
+        "1 FAMC @F_LAA_B256_FLORIS_GERTRUD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_FLORIS_SON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Floris /of Holland/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_HOLLAND@",
+        "1 DEAT\n2 DATE BEF 1061\n2 SOUR @S_LAA_B256_HOLLAND@",
+        "1 FAMC @F_LAA_B256_FLORIS_GERTRUD@"
+      ]
+    },
+    {
+      "id": "I352546092807",
+      "kind": "INDI",
+      "before": "2ce051fe6b28e1384d5d7626ab537472ada655d5e7824811afec6b07ae87b75c",
+      "drop": [],
+      "add": [
+        "1 FAMC @F_LAA_B256_FLORIS_GERTRUD@",
+        "1 SOUR @S_LAA_B256_HOLLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BERNHARD_II",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernhard II /of Saxony/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 BIRT\n2 DATE AFT 990\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE 29 JUN 1059\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMS @F_LAA_B256_BERNHARD_EILIKA@",
+        "1 FAMC @F_LAA_B256_BERNHARD_I_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_EILIKA",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eilika /von Schweinfurt/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 BIRT\n2 DATE ABT 1000\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE AFT 1055\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMS @F_LAA_B256_BERNHARD_EILIKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_ORDULF",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ordulf /of Saxony/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 BIRT\n2 DATE ABT 1020\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE 28 MAR 1072\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMC @F_LAA_B256_BERNHARD_EILIKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_HERMANN_SAXON",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Hermann /of Saxony/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE 1086\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMC @F_LAA_B256_BERNHARD_EILIKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_IDA_SAXONY",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Ida /of Saxony/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE 31 JUL 1102\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMC @F_LAA_B256_BERNHARD_EILIKA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BERNHARD_I",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Bernhard I /of Saxony/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 DEAT\n2 DATE 9 FEB 1011\n2 SOUR @S_LAA_B256_SAXONY@",
+        "1 FAMS @F_LAA_B256_BERNHARD_I_PATERNAL@",
+        "1 FAMC @F_LAA_B194_HERMANN_MATHILDE@"
+      ]
+    },
+    {
+      "id": "I350025264278",
+      "kind": "INDI",
+      "before": "2386ca64a50eeef2c5c79022717b7c96e9ddf3eccc40fbde14749c140b73a1e8",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 8 FEB 1673\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 11 DEC 1749\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_BISSONNETTE@",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMS @F_LAA_B256_BALAN_GOURMELON@",
+        "1 SOUR @S_LAA_B256_GFAN_7766@"
+      ]
+    },
+    {
+      "id": "I350025264285",
+      "kind": "INDI",
+      "before": "a6b050b5407bd6bd1d1d08b90a11202025dafad74836ae032d0a036847ff14f4",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 20 JAN 1675\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 19 DEC 1758\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_MAILLOUX@",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMS @F_LAA_B256_BALAN_VANDET@",
+        "1 SOUR @S_LAA_B256_GFAN_10709@"
+      ]
+    },
+    {
+      "id": "I350025264282",
+      "kind": "INDI",
+      "before": "8e754def2eb94ae4c830b62b8d47b58c723c31220b6b8168085d1db2c63ad9d9",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 4 APR 1677\n2 PLAC Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 BURI\n2 DATE 22 JUL 1715\n2 PLAC Montmagny, Québec\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_DUSSAULT@",
+        "1 SOUR @S_LAA_B256_GFAN_6584@",
+        "1 FAMS @F_LAA_B256_BALAN_BECHET@",
+        "1 SOUR @S_LAA_B256_GFAN_6120@"
+      ]
+    },
+    {
+      "id": "I350025264284",
+      "kind": "INDI",
+      "before": "6baca901d6e77d3d1f18f7ccf1c08ae8641032ee85f2b4b9dcaf35af6fd9f0be",
+      "drop": [],
+      "add": [
+        "1 BAPM\n2 DATE 1 APR 1681\n2 PLAC L'Islet\n2 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 SOUR @S_LAA_B254_BALAN_GFAN@",
+        "1 FAMS @F_LAA_B256_BALAN_BOUTIN@",
+        "1 SOUR @S_LAA_B256_GFAN_7792@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BISSONNETTE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BIRT\n2 DATE 12 AUG 1674\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BAPM\n2 DATE 30 AUG 1674\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMS @F_LAA_B256_BALAN_BISSONNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BISSONNETTE_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Honoré /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 DEAT\n2 DATE 20 MAY 1715\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BAPM\n2 DATE 17 MAY 1691\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BISSONNETTE_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BIRT\n2 DATE 18 JAN 1693\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 DEAT\n2 DATE 13 AUG 1699\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BURI\n2 DATE 14 AUG 1699\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BAPM\n2 DATE 23 JAN 1693\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BISSONNETTE_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BIRT\n2 DATE BEF 1726\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BISSONNETTE_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BIRT\n2 DATE 20 AUG 1698\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BURI\n2 DATE 21 MAY 1700\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 BAPM\n2 DATE 22 AUG 1698\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GOURMELON_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Noël /Gourmelon dit Laforme/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BIRT\n2 DATE BET 1629 AND 1652\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BURI\n2 DATE 27 MAR 1724\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 FAMS @F_LAA_B256_BALAN_GOURMELON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GOURMELON_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph Noël /Gourmelon/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BIRT\n2 DATE BEF 1727\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 FAMC @F_LAA_B256_BALAN_GOURMELON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GOURMELON_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Gourmelon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BIRT\n2 DATE ABT 1703\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BURI\n2 DATE 11 SEP 1763\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 FAMC @F_LAA_B256_BALAN_GOURMELON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GOURMELON_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louise /Gourmelon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BIRT\n2 DATE ABT 1710\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 DEAT\n2 DATE 6 FEB 1766\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BURI\n2 DATE 7 FEB 1766\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 FAMC @F_LAA_B256_BALAN_GOURMELON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GOURMELON_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Gourmelon/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 BIRT\n2 DATE ABT 1713\n2 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 FAMC @F_LAA_B256_BALAN_GOURMELON@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jeanne /Mailloux/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BIRT\n2 DATE 4 JUL 1674\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 DEAT\n2 DATE 14 JUN 1715\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 14 JUN 1715\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 9 JUL 1674\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMS @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Lacombe dit Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BIRT\n2 DATE 1 NOV 1702\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 6 MAY 1772\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 5 NOV 1702\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMC @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BIRT\n2 DATE 28 SEP 1705\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 DEAT\n2 DATE 19 NOV 1785\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 20 NOV 1785\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 28 SEP 1705\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMC @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Charles /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BIRT\n2 DATE 18 OCT 1708\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 25 FEB 1732\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 20 OCT 1708\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMC @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Jeanne /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BIRT\n2 DATE 29 FEB 1712\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 DEAT\n2 DATE 7 OCT 1769\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 8 OCT 1769\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 1 MAR 1712\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMC @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_MAILLOUX_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 DEAT\n2 DATE 21 NOV 1789\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BURI\n2 DATE 22 NOV 1789\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 BAPM\n2 DATE 16 MAR 1715\n2 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 FAMC @F_LAA_B256_BALAN_MAILLOUX@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_VANDET_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Vandet dit Ariot/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BIRT\n2 DATE 27 DEC 1682\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 DEAT\n2 DATE 19 OCT 1765\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BURI\n2 DATE 20 OCT 1765\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BAPM\n2 DATE 15 JAN 1683\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 FAMS @F_LAA_B256_BALAN_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_VANDET_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Lacombe dit Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BIRT\n2 DATE 11 JUN 1719\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BAPM\n2 DATE 11 JUN 1719\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 FAMC @F_LAA_B256_BALAN_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_VANDET_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Lacombe dit Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BIRT\n2 DATE 12 MAY 1722\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BAPM\n2 DATE 12 MAY 1722\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 FAMC @F_LAA_B256_BALAN_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_VANDET_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BIRT\n2 DATE 28 AUG 1725\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BAPM\n2 DATE 9 SEP 1725\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 FAMC @F_LAA_B256_BALAN_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_VANDET_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Lacombe dit Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 BAPM\n2 DATE 15 MAY 1728\n2 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 FAMC @F_LAA_B256_BALAN_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_DUSSAULT_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Dussault/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6584@",
+        "1 BIRT\n2 DATE 21 MAY 1673\n2 SOUR @S_LAA_B256_GFAN_6584@",
+        "1 BAPM\n2 DATE 22 MAY 1673\n2 SOUR @S_LAA_B256_GFAN_6584@",
+        "1 FAMS @F_LAA_B256_BALAN_DUSSAULT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Yves /Béchet dit Sansoucy/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE ABT 1638\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 19 MAY 1741\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMS @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joachim /Béchet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 26 FEB 1697\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 27 FEB 1697\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Béchet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 3 JAN 1698\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 DEAT\n2 DATE 15 MAY 1776\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 16 MAY 1776\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 3 JAN 1698\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin /Béchet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 27 FEB 1700\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 22 SEP 1712\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 28 FEB 1700\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 15 AUG 1702\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 10 FEB 1721\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 19 AUG 1702\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marthe /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 20 APR 1705\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 21 APR 1705\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Béchet/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 30 DEC 1706\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 25 JUL 1715\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 30 DEC 1706\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 5 AUG 1709\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 DEAT\n2 DATE 8 MAR 1794\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 9 MAR 1794\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 10 AUG 1709\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marguerite /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 18 APR 1711\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 2 MAY 1711\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 19 APR 1711\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 19 NOV 1712\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 22 NOV 1712\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BECHET_C10",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Rosalie /Béchet/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BIRT\n2 DATE 5 JUN 1715\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BURI\n2 DATE 20 JUL 1715\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 BAPM\n2 DATE 21 JUN 1715\n2 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 FAMC @F_LAA_B256_BALAN_BECHET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GUAY_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Mathieu /Guay dit Castonguay/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 DEAT\n2 DATE 4 JUL 1719\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 BURI\n2 DATE 5 JUL 1719\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 BAPM\n2 DATE 12 NOV 1654\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 FAMS @F_LAA_B256_BALAN_GUAY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_GUAY_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Castonguay/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 BIRT\n2 DATE ABT 1717\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 DEAT\n2 DATE 14 MAR 1789\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 BURI\n2 DATE 16 MAR 1789\n2 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 FAMC @F_LAA_B256_BALAN_GUAY@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_DUCHESNEAU_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME René /Duchesneau dit Sansregret/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_12366@",
+        "1 FAMS @F_LAA_B256_BALAN_DUCHESNEAU@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_TRUMEL_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Trumel/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 FAMS @F_LAA_B256_BALAN_TRUMEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_TRUMEL_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 BIRT\n2 DATE 16 OCT 1721\n2 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 DEAT\n2 DATE 20 APR 1766\n2 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 BURI\n2 DATE 21 APR 1766\n2 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 BAPM\n2 DATE 17 OCT 1721\n2 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 FAMC @F_LAA_B256_BALAN_TRUMEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_SAVARD_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Charlotte /Savard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_10710@",
+        "1 FAMS @F_LAA_B256_BALAN_SAVARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BOUTIN_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Renée /Boutin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_7792@",
+        "1 BIRT\n2 DATE 9 OCT 1683\n2 SOUR @S_LAA_B256_GFAN_7792@",
+        "1 BAPM\n2 DATE 10 OCT 1683\n2 SOUR @S_LAA_B256_GFAN_7792@",
+        "1 FAMS @F_LAA_B256_BALAN_BOUTIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Pépin dit Lachance/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 21 JUN 1698\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BURI\n2 DATE 25 MAR 1761\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 21 JUN 1698\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMS @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste Gabriel /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 18 SEP 1716\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 DEAT\n2 DATE 9 JUL 1802\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BURI\n2 DATE 10 JUL 1802\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 18 SEP 1716\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Thècle /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 29 OCT 1718\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 29 OCT 1718\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Élisabeth /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 25 MAY 1720\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 25 MAY 1720\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE ABT 1721\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Françoise /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 10 SEP 1722\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 13 SEP 1722\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE ABT 1727\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 3 SEP 1727\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 3 SEP 1727\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE ABT 1729\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BURI\n2 DATE 24 FEB 1737\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Michel /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 3 MAR 1730\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 DEAT\n2 DATE 13 JUN 1792\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BURI\n2 DATE 14 JUN 1792\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 3 MAR 1730\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C10",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Augustin /Lacombe/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 18 MAY 1732\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 19 MAY 1732\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_PEPIN_C11",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Lacombe/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BIRT\n2 DATE 3 APR 1734\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 BAPM\n2 DATE 4 APR 1734\n2 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 FAMC @F_LAA_B256_BALAN_PEPIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BRASSARD_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Brassard/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BIRT\n2 DATE ABT 1685\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 DEAT\n2 DATE 4 DEC 1760\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BURI\n2 DATE 5 DEC 1760\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 FAMS @F_LAA_B256_BALAN_BRASSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BRASSARD_C1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Étienne /Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BIRT\n2 DATE 5 DEC 1712\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 DEAT\n2 DATE 18 OCT 1743\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BURI\n2 DATE 19 OCT 1743\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BAPM\n2 DATE 5 DEC 1712\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 FAMC @F_LAA_B256_BALAN_BRASSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BRASSARD_C2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis François /Balan/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BIRT\n2 DATE 17 JAN 1715\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BAPM\n2 DATE 19 JAN 1715\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 FAMC @F_LAA_B256_BALAN_BRASSARD@"
+      ]
+    },
+    {
+      "id": "I_LAA_B256_BALAN_BRASSARD_C3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Balan/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BIRT\n2 DATE ABT FEB 1717\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 BURI\n2 DATE 16 AUG 1718\n2 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 FAMC @F_LAA_B256_BALAN_BRASSARD@"
       ]
     },
     {
@@ -203084,7 +204120,9 @@
         "1 HUSB @I_LAA_B194_HERMANN_BILLUNG@",
         "1 CHIL @I_LAA_B194_MATHILDE_SAXONY@",
         "1 SOUR @S_LAA_B194_BALDWIN_III@",
-        "1 SOUR @S_LAA_B194_MATHILDE_BILLUNG@"
+        "1 SOUR @S_LAA_B194_MATHILDE_BILLUNG@",
+        "1 CHIL @I_LAA_B256_BERNHARD_I@",
+        "1 SOUR @S_LAA_B256_SAXONY@"
       ]
     },
     {
@@ -210132,6 +211170,259 @@
         "1 CHIL @I_LAA_B255_ALEXIS_GAGNE@",
         "1 MARR\n2 DATE 4 OCT 1673\n2 PLAC Sainte-Anne-de-Beaupré, Québec",
         "1 SOUR @S_LAA_B255_GAGNE_1464@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_FLORIS_GERTRUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_HOLLAND@",
+        "1 HUSB @I_LAA_B256_FLORIS_I@",
+        "1 WIFE @I_LAA_B256_GERTRUD_SAXONY@",
+        "1 CHIL @I352546092807@",
+        "1 CHIL @I_LAA_B256_DIRK_V@",
+        "1 CHIL @I_LAA_B256_FLORIS_SON@",
+        "1 MARR\n2 DATE ABT 1050\n2 SOUR @S_LAA_B256_HOLLAND@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_ROBERT_GERTRUD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 HUSB @I_LAA_B191_ROBERT_FRISIAN@",
+        "1 WIFE @I_LAA_B256_GERTRUD_SAXONY@",
+        "1 MARR\n2 DATE 1063\n2 SOUR @S_LAA_B256_SAXONY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BERNHARD_EILIKA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 HUSB @I_LAA_B256_BERNHARD_II@",
+        "1 WIFE @I_LAA_B256_EILIKA@",
+        "1 CHIL @I_LAA_B256_GERTRUD_SAXONY@",
+        "1 CHIL @I_LAA_B256_ORDULF@",
+        "1 CHIL @I_LAA_B256_HERMANN_SAXON@",
+        "1 CHIL @I_LAA_B256_IDA_SAXONY@",
+        "1 MARR\n2 DATE ABT 1020\n2 SOUR @S_LAA_B256_SAXONY@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BERNHARD_I_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_SAXONY@",
+        "1 HUSB @I_LAA_B256_BERNHARD_I@",
+        "1 CHIL @I_LAA_B256_BERNHARD_II@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_BISSONNETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 HUSB @I_LAA_B256_BALAN_BISSONNETTE_S@",
+        "1 WIFE @I350025264278@",
+        "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C4@",
+        "1 MARR\n2 DATE 27 FEB 1691\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B256_GFAN_6178@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_GOURMELON",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_7766@",
+        "1 HUSB @I_LAA_B256_BALAN_GOURMELON_S@",
+        "1 WIFE @I350025264278@",
+        "1 CHIL @I_LAA_B256_BALAN_GOURMELON_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_GOURMELON_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_GOURMELON_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_GOURMELON_C4@",
+        "1 MARR\n2 DATE 7 FEB 1701\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B256_GFAN_7766@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_MAILLOUX",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_6087@",
+        "1 HUSB @I350025264285@",
+        "1 WIFE @I_LAA_B256_BALAN_MAILLOUX_S@",
+        "1 CHIL @I_LAA_B256_BALAN_MAILLOUX_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_MAILLOUX_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_MAILLOUX_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_MAILLOUX_C4@",
+        "1 CHIL @I_LAA_B256_BALAN_MAILLOUX_C5@",
+        "1 MARR\n2 DATE 16 NOV 1699\n2 PLAC Beaumont, Québec\n2 SOUR @S_LAA_B256_GFAN_6087@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_VANDET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_10709@",
+        "1 HUSB @I350025264285@",
+        "1 WIFE @I_LAA_B256_BALAN_VANDET_S@",
+        "1 CHIL @I_LAA_B256_BALAN_VANDET_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_VANDET_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_VANDET_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_VANDET_C4@",
+        "1 MARR\n2 DATE 17 FEB 1716\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B256_GFAN_10709@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_DUSSAULT",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_6584@",
+        "1 HUSB @I_LAA_B256_BALAN_DUSSAULT_S@",
+        "1 WIFE @I350025264282@",
+        "1 MARR\n2 DATE 16 NOV 1693\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B256_GFAN_6584@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_BECHET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_6120@",
+        "1 HUSB @I_LAA_B256_BALAN_BECHET_S@",
+        "1 WIFE @I350025264282@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C4@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C5@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C6@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C7@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C8@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C9@",
+        "1 CHIL @I_LAA_B256_BALAN_BECHET_C10@",
+        "1 MARR\n2 DATE BET 29 JAN 1697 AND 27 FEB 1697\n2 PLAC Beaumont, Québec\n2 SOUR @S_LAA_B256_GFAN_6120@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_GUAY",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_6760@",
+        "1 HUSB @I_LAA_B256_BALAN_GUAY_S@",
+        "1 WIFE @I350025264281@",
+        "1 CHIL @I_LAA_B256_BALAN_GUAY_C1@",
+        "1 MARR\n2 DATE 17 AUG 1695\n2 PLAC Québec\n2 SOUR @S_LAA_B256_GFAN_6760@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_DUCHESNEAU",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_12366@",
+        "1 HUSB @I_LAA_B256_BALAN_DUCHESNEAU_S@",
+        "1 WIFE @I350025264281@",
+        "1 MARR\n2 DATE 30 DEC 1722\n2 PLAC Québec\n2 SOUR @S_LAA_B256_GFAN_12366@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_TRUMEL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_16468@",
+        "1 HUSB @I350025264287@",
+        "1 WIFE @I_LAA_B256_BALAN_TRUMEL_S@",
+        "1 CHIL @I_LAA_B256_BALAN_TRUMEL_C1@",
+        "1 MARR\n2 DATE BEF 4 JUL 1721\n2 PLAC Acadia\n2 SOUR @S_LAA_B256_GFAN_16468@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_SAVARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_10710@",
+        "1 HUSB @I350025264287@",
+        "1 WIFE @I_LAA_B256_BALAN_SAVARD_S@",
+        "1 MARR\n2 DATE 30 SEP 1726\n2 PLAC Charlesbourg, Québec\n2 SOUR @S_LAA_B256_GFAN_10710@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_BOUTIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_7792@",
+        "1 HUSB @I350025264284@",
+        "1 WIFE @I_LAA_B256_BALAN_BOUTIN_S@",
+        "1 MARR\n2 DATE 8 MAY 1702\n2 PLAC L'Ancienne-Lorette, Québec\n2 SOUR @S_LAA_B256_GFAN_7792@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_PEPIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_13502@",
+        "1 HUSB @I350025264279@",
+        "1 WIFE @I_LAA_B256_BALAN_PEPIN_S@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C3@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C4@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C5@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C6@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C7@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C8@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C9@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C10@",
+        "1 CHIL @I_LAA_B256_BALAN_PEPIN_C11@",
+        "1 MARR\n2 DATE 29 OCT 1715\n2 PLAC Saint-François, Île d’Orléans, Québec\n2 SOUR @S_LAA_B256_GFAN_13502@"
+      ]
+    },
+    {
+      "id": "F_LAA_B256_BALAN_BRASSARD",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B256_GFAN_9437@",
+        "1 HUSB @I350025262567@",
+        "1 WIFE @I_LAA_B256_BALAN_BRASSARD_S@",
+        "1 CHIL @I_LAA_B256_BALAN_BRASSARD_C1@",
+        "1 CHIL @I_LAA_B256_BALAN_BRASSARD_C2@",
+        "1 CHIL @I_LAA_B256_BALAN_BRASSARD_C3@",
+        "1 MARR\n2 DATE 7 OCT 1710\n2 PLAC Québec\n2 SOUR @S_LAA_B256_GFAN_9437@"
       ]
     },
     {
@@ -263868,6 +265159,16 @@
       ]
     },
     {
+      "id": "S_LAA_B256_SAXONY",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Saxony, nos. 323–356: Annalista Saxo, Genealogica Comitum Flandriae Bertiniana, Genealogia ex stirpe Sancti Arnulfi and necrologies; conditional Coutu–Roucy line.",
+        "1 WWW https://fmg.ac/Projects/MedLands/SAXONY.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B191_MALCOLM",
       "kind": "SOUR",
       "before": null,
@@ -271068,6 +272369,16 @@
       ]
     },
     {
+      "id": "S_LAA_B256_GFAN_13502",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 13502: Pierre Balan and Élisabeth Pépin, 1715 marriage and eleven children; PRDH-RAB and Lafrance; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=13502"
+      ]
+    },
+    {
       "id": "S_LAA_B254_BALAN_TANGUAY",
       "kind": "SOUR",
       "before": null,
@@ -271075,6 +272386,56 @@
       "add": [
         "1 TITL Tanguay II p132 documents Pierre Balan 1708 and Marguerite Pelot-Laflèche marriage.",
         "1 WWW https://patrimoinequebec.ca/Archive/BIBLIOTHEQUE/Tanguay%202/files/basic-html/page132.html"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_9437",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 9437: Étienne Balan and Marie Madeleine Brassard, 1710 marriage and contract; PRDH-RAB and Parchemin, three children; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9437"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_6760",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6760: Mathieu Guay and Marguerite Balan, original record citations PRDH-RAB and Parchemin; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6760"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_12366",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 12366: René Duchesneau and Marguerite Balan; full date from GFAN 1261; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=12366"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_16468",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 16468: Michel Balan, Marie Madeleine Trumel, pre-July 1721 marriage and son; White DGFQ and PRDH-RAB; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=16468"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_10710",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 10710: Michel Balan and Marie Charlotte Savard; full date from GFAN1261; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=10710"
       ]
     },
     {
@@ -271135,6 +272496,86 @@
       "add": [
         "1 TITL NosOrigines Balan 471911 lists Pierre born 7 Feb 1755, died 12 May 1827, parents Pierre-Nicolas and Charlotte-Angelique.",
         "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Balan_Pierre-Nicolas&pid=471911"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_HOLLAND",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Medieval Lands Holland, nos. 340–366: medieval chronicles and necrologies. Bertha parentage; descent to Tod remains conditional on unresolved Coutu–Roucy gateway.",
+        "1 WWW https://fmg.ac/Projects/MedLands/HOLLAND.htm"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_6178",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6178: Pierre Bissonnette and Marie Balan, 1691 Lauzon marriage; PRDH-RAB, five children; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6178"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_7766",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 7766: Noël Gourmelon and Marie Balan, 1701 marriage and contract, four children; PRDH-RAB and Parchemin; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=7766"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_6087",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6087: Jean Baptiste Lacombe and Jeanne Mailloux, 1699 marriage and contract; PRDH-RAB and Parchemin, five children; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6087"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_10709",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 10709: Jean Baptiste Lacombe and Marie Vandet, 1716 marriage and contract; four children, PRDH-RAB and Parchemin; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=10709"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_6584",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6584: Charles Dussault and Henriette Balan, 1693 marriage and 1692 contract; PRDH-RAB and Parchemin; Charles parentage uncertain; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6584"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_6120",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6120: Yves Béchet and Henriette Balan, February 1697 marriage range and ten children; PRDH-RAB; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6120"
+      ]
+    },
+    {
+      "id": "S_LAA_B256_GFAN_7792",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 7792: René Lacombe and Marie Renée Boutin, 1702 marriage; PRDH-RAB; identification of René as son of Pierre and Renée is qualified; cited historical registers/compiled evidence, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=7792"
       ]
     },
     {

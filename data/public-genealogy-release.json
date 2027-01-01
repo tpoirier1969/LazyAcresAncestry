@@ -2700,8 +2700,16 @@
         "1 NAME Jean /Bissonnette/\n2 GIVN Jean\n2 SURN Bissonnette",
         "1 SEX M",
         "1 FAMS @F_LAA_BISSONNETTE_LEBLANC_1709@",
-        "1 DEAT Y\n2 DATE (date unknown)",
-        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 24 JUL 1669\n2 PLAC Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 24 JUL 1669\n2 PLAC Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE 15 MAY 1715\n2 PLAC Hôtel-Dieu, Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_CONTRACT@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_DAVAINE@",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC@"
       ]
     },
     {
@@ -3436,8 +3444,14 @@
       "before": "616443a924afa3d54f517609c945878ff343733e54d581a3cc47718ea58b6681",
       "drop": [],
       "add": [
+        "1 NAME Anna /Jakubynas/\n2 GIVN Anna\n2 SURN Jakubynas",
+        "1 NAME Ona /Jakubynaitė/\n2 SOUR @S_LAA_KETURVALAKIAI_1928_LIEPINAITIS_JAKUBYNAITE@",
         "1 FAMC @F_LAA_ADOMAS_MARIJONA_JOKUBYNAS@",
-        "1 SOUR @S_LAA_KETURVALAKIAI_PRANCISKUS_1928@"
+        "1 SOUR @S_LAA_KETURVALAKIAI_PRANCISKUS_1928@",
+        "1 NAME Ona /Liepinienė/",
+        "1 SOUR @S_LAA_B259_KETURVALAKIAI_ONA@",
+        "1 DEAT\n2 DATE ABT 1969\n2 SOUR @S_LAA_B259_KETURVALAKIAI_ONA@",
+        "1 BURI\n2 DATE ABT 1969\n2 PLAC Keturvalakiai town first cemetery, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_B259_KETURVALAKIAI_ONA@"
       ]
     },
     {
@@ -111960,8 +111974,13 @@
       "before": "55e854f283c3df66c159f88334aad92b2392815b064dfda342002ea233d4e1f2",
       "drop": [],
       "add": [
+        "1 NAME Casimir /Lupinaitis I. Liepinaitis/\n2 GIVN Casimir\n2 SURN Lupinaitis I. Liepinaitis",
         "1 SOUR @S_LAA_B152_JOSEPH_DEATH_ORIGINAL@",
-        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@"
+        "1 SOUR @S_LAA_B152_JENNIE_DEATH_ORIGINAL@",
+        "1 NAME Kazimieras /Liepinis/",
+        "1 SOUR @S_LAA_B259_KETURVALAKIAI_KAZIMIERAS@",
+        "1 DEAT\n2 DATE ABT 1952\n2 SOUR @S_LAA_B259_KETURVALAKIAI_KAZIMIERAS@",
+        "1 BURI\n2 DATE ABT 1952\n2 PLAC Keturvalakiai town first cemetery, Vilkaviškis, Lithuania\n2 SOUR @S_LAA_B259_KETURVALAKIAI_KAZIMIERAS@"
       ]
     },
     {
@@ -154399,7 +154418,9 @@
         "1 SOUR @S_LAA_B256_SAXONY@",
         "1 BIRT\n2 DATE ABT 1000\n2 SOUR @S_LAA_B256_SAXONY@",
         "1 DEAT\n2 DATE AFT 1055\n2 SOUR @S_LAA_B256_SAXONY@",
-        "1 FAMS @F_LAA_B256_BERNHARD_EILIKA@"
+        "1 FAMS @F_LAA_B256_BERNHARD_EILIKA@",
+        "1 FAMC @F_LAA_B259_HEINRICH_GERBERGA@",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@"
       ]
     },
     {
@@ -154524,7 +154545,10 @@
         "1 SOUR @S_LAA_B256_GFAN_6178@",
         "1 BIRT\n2 DATE 12 AUG 1674\n2 SOUR @S_LAA_B256_GFAN_6178@",
         "1 BAPM\n2 DATE 30 AUG 1674\n2 SOUR @S_LAA_B256_GFAN_6178@",
-        "1 FAMS @F_LAA_B256_BALAN_BISSONNETTE@"
+        "1 FAMS @F_LAA_B256_BALAN_BISSONNETTE@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE BEF 21 MAY 1700\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@"
       ]
     },
     {
@@ -154566,8 +154590,11 @@
         "1 NAME Jean Baptiste /Bissonnette/",
         "1 SEX M",
         "1 SOUR @S_LAA_B256_GFAN_6178@",
-        "1 BIRT\n2 DATE BEF 1726\n2 SOUR @S_LAA_B256_GFAN_6178@",
-        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@"
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@",
+        "1 BIRT\n2 DATE ABT 1697\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 12 JUL 1751\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_ELIE@"
       ]
     },
     {
@@ -154760,7 +154787,9 @@
         "1 DEAT\n2 DATE 19 OCT 1765\n2 SOUR @S_LAA_B256_GFAN_10709@",
         "1 BURI\n2 DATE 20 OCT 1765\n2 SOUR @S_LAA_B256_GFAN_10709@",
         "1 BAPM\n2 DATE 15 JAN 1683\n2 SOUR @S_LAA_B256_GFAN_10709@",
-        "1 FAMS @F_LAA_B256_BALAN_VANDET@"
+        "1 FAMS @F_LAA_B256_BALAN_VANDET@",
+        "1 FAMS @F_LAA_B259_JACQUES_VANDET@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@"
       ]
     },
     {
@@ -155414,6 +155443,905 @@
         "1 DEAT\n2 DATE 25 APR 1998\n2 SOUR @S_LAA_B257_GERTRUDE_GRAVE@",
         "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
         "1 FAMS @F_LAA_B257_EDWARD_GERTRUDE@"
+      ]
+    },
+    {
+      "id": "I350134386856",
+      "kind": "INDI",
+      "before": "26ad519641fbc15ea596365f5aefe04b61a262998c82fee4de0a550ab94855b0",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_4820@"
+      ]
+    },
+    {
+      "id": "I350134386880",
+      "kind": "INDI",
+      "before": "e498580f33d249d1242de412d66cd69ed68ac874e27666f67c783e7bcfa73040",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_4820@"
+      ]
+    },
+    {
+      "id": "I350025262566",
+      "kind": "INDI",
+      "before": "f9a655301e6acea10382fdd1e8fec7a3fc4354c350af4daf6527873216e4f03e",
+      "drop": [
+        "1 BIRT",
+        "1 DEAT"
+      ],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_4820@",
+        "1 BIRT\n2 DATE ABT 1636\n2 PLAC La Rochelle, Charente-Maritime, France\n2 SOUR @S_LAA_B259_GFAN_4820@",
+        "1 BURI\n2 DATE 14 MAR 1715\n2 PLAC Beaumont / La Durantaye, Québec\n2 SOUR @S_LAA_B259_GFAN_4820@",
+        "1 DEAT\n2 DATE BEF 15 MAR 1715\n2 SOUR @S_LAA_B259_GFAN_4820@",
+        "1 SOUR @S_LAA_B259_BIRETTE_SGQ@"
+      ]
+    },
+    {
+      "id": "I350134386980",
+      "kind": "INDI",
+      "before": "a329aedf411efe91b9f440c753180a9fe511a47f5b1b38f3adfd3065e50f8deb",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE ABT 1638\n2 PLAC Saint-Martin-de-Goyne, Gers, France\n2 SOUR @S_LAA_B259_BIRETTE_SGQ@",
+        "1 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 BURI\n2 DATE 30 NOV 1706\n2 PLAC La Durantaye, Québec\n2 SOUR @S_LAA_B259_BIRETTE_SGQ@",
+        "1 SOUR @S_LAA_B259_BIRETTE_SGQ@"
+      ]
+    },
+    {
+      "id": "I350134387606",
+      "kind": "INDI",
+      "before": "76dae513b74a9bdc5254af59a1fa890a9b1b37776e0d1e6accb262a744fdc5b7",
+      "drop": [],
+      "add": [
+        "1 BIRT\n2 DATE BET 1642 AND 1649\n2 PLAC Limoges, Haute-Vienne, France\n2 SOUR @S_LAA_B259_GFAN_9898@",
+        "1 BURI\n2 DATE 27 JUN 1714\n2 PLAC Beaumont, Québec\n2 SOUR @S_LAA_B259_GFAN_9898@",
+        "1 SOUR @S_LAA_B259_GFAN_9898@"
+      ]
+    },
+    {
+      "id": "I350134387092",
+      "kind": "INDI",
+      "before": "991f4fad1a3f3f2644137bd12330b2784d10b534bccb1e54d0662157711e223f",
+      "drop": [
+        "1 NAME Louis-Francois /Balan/",
+        "1 BIRT"
+      ],
+      "add": [
+        "1 NAME Louis François /Briasse dit Latreille/",
+        "1 NAME Louis-Francois /Balan/",
+        "1 NAME Louis François /Jonville dit Lacombe/",
+        "1 BIRT\n2 DATE BET 1689 AND 1692\n2 PLAC La Durantaye, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 DEAT\n2 DATE 25 AUG 1755\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 BURI\n2 DATE 26 AUG 1755\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 SOUR @S_LAA_B259_BIRETTE_SGQ@",
+        "1 FAMS @F_LAA_B259_BRIAS_HARDOUIN@",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@"
+      ]
+    },
+    {
+      "id": "I350134387241",
+      "kind": "INDI",
+      "before": "aabf3d8bc8ad1e869c107bba70b70094268da8da9ccd8331c0e089ce27971559",
+      "drop": [
+        "1 NAME ASlexandre /Brias dit Latreille/"
+      ],
+      "add": [
+        "1 NAME Louis Alexandre /Brias dit Latreille/",
+        "1 NAME ASlexandre /Brias dit Latreille/",
+        "1 BAPM\n2 DATE 17 MAY 1691\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 BURI\n2 DATE 24 NOV 1709\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 SOUR @S_LAA_B259_GFAN_16070@"
+      ]
+    },
+    {
+      "id": "I350134387305",
+      "kind": "INDI",
+      "before": "03dca68c545f9676b2b1140e88be05028b24f71f07d624169120f73d7a4d8a78",
+      "drop": [
+        "1 BIRT"
+      ],
+      "add": [
+        "1 BIRT\n2 DATE 7 JAN 1693\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 BAPM\n2 DATE 9 JAN 1693\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 DEAT\n2 DATE 16 JUL 1767\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 BURI\n2 DATE 17 JUL 1767\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 FAMS @F_LAA_B259_BRIAS_BISSONNETTE@",
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 SOUR @S_LAA_B259_BRIAS_GABRIEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite /Hardouin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 27 NOV 1704\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 DEAT\n2 DATE 9 APR 1761\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BURI\n2 DATE 10 APR 1761\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BAPM\n2 DATE 28 NOV 1704\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMS @F_LAA_B259_BRIAS_HARDOUIN@",
+        "1 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 FAMC @F_LAA_B259_HARDOUIN_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Brias/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 29 JUL 1725\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 DEAT\n2 DATE 1 JAN 1759\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMC @F_LAA_B259_BRIAS_HARDOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Marguerite /Brias/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 23 AUG 1728\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMC @F_LAA_B259_BRIAS_HARDOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis Pascal /Brias/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 7 APR 1730\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 DEAT\n2 DATE 22 JUN 1805\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMC @F_LAA_B259_BRIAS_HARDOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Latreille/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 29 FEB 1732\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMC @F_LAA_B259_BRIAS_HARDOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_HARDOUIN_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Brias/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 BIRT\n2 DATE 16 JAN 1735\n2 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 FAMC @F_LAA_B259_BRIAS_HARDOUIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_HARDOUIN_P",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Hardouin/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 BIRT\n2 DATE ABT 1668\n2 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 DEAT\n2 DATE 3 MAR 1743\n2 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 BURI\n2 DATE 4 MAR 1743\n2 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 FAMS @F_LAA_B259_HARDOUIN_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_MORIN_A",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Agathe /Morin/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 BURI\n2 DATE 21 NOV 1733\n2 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 BAPM\n2 DATE 5 FEB 1670\n2 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 FAMS @F_LAA_B259_HARDOUIN_MORIN@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_BISSONNETTE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Suzanne /Bissonnette/ ",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 BIRT\n2 DATE ABT 1693\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 DEAT\n2 DATE 19 DEC 1741\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 BURI\n2 DATE 20 DEC 1741\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 FAMS @F_LAA_B259_BRIAS_BISSONNETTE@",
+        "1 SOUR @S_LAA_B259_BRIAS_GABRIEL@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@",
+        "1 SOUR @S_LAA_B259_GFAN_16259@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_BISSONNETTE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Brias/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 BIRT\n2 DATE 25 AUG 1719\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 FAMC @F_LAA_B259_BRIAS_BISSONNETTE@",
+        "1 SOUR @S_LAA_B259_BRIAS_GABRIEL@",
+        "1 FAMS @F_LAA_B259_BRIAS_CARDINAL@",
+        "1 SOUR @S_LAA_B259_BRIAS_CARDINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_BISSONNETTE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Brias/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 BIRT\n2 DATE 21 APR 1728\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 FAMC @F_LAA_B259_BRIAS_BISSONNETTE@",
+        "1 SOUR @S_LAA_B259_BRIAS_GABRIEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_BISSONNETTE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephe /Brias Latreille/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 BIRT\n2 DATE 25 DEC 1732\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 DEAT\n2 DATE 7 JUN 1733\n2 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 FAMC @F_LAA_B259_BRIAS_BISSONNETTE@",
+        "1 SOUR @S_LAA_B259_BRIAS_GABRIEL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_CARDINAL_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Cardinal dit Leroux/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 FAMS @F_LAA_B259_BRIAS_CARDINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_CARDINAL_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Brias/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 BIRT\n2 DATE 9 JUN 1744\n2 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 DEAT\n2 DATE 20 JUN 1744\n2 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 FAMC @F_LAA_B259_BRIAS_CARDINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BRIAS_CARDINAL_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Latreille/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 BIRT\n2 DATE 11 MAY 1750\n2 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 DEAT\n2 DATE 7 JAN 1795\n2 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 FAMC @F_LAA_B259_BRIAS_CARDINAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_P",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE BET 1621 AND 1626\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE 7 AUG 1687\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BURI\n2 DATE 8 AUG 1687\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMS @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_DALONE_M",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Dalone/ fille du roi",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE BET 1636 AND 1646\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BURI\n2 DATE 7 JUL 1716\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMS @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_SIB_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 9 AUG 1671\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE 12 APR 1715\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 11 AUG 1671\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_SIB_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 11 MAR 1677\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE 5 APR 1754\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BURI\n2 DATE 6 APR 1754\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 11 MAR 1677\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_SIB_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Anne Françoise /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 7 JUN 1679\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BURI\n2 DATE 12 JAN 1747\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 13 JUN 1679\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_SIB_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME André /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 11 JUN 1681\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 DEAT\n2 DATE APR 1715\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 13 JUN 1681\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_SIB_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BIRT\n2 DATE 6 JUN 1687\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BURI\n2 DATE 9 APR 1715\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 BAPM\n2 DATE 9 JUN 1687\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 FAMC @F_LAA_B259_PIERRE_DALONE@",
+        "1 FAMS @F_LAA_B259_JACQUES_VANDET@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_CHARLOTTE_DAVAINE",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charlotte /Davaine/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 13 APR 1676\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 DEAT\n2 DATE 20 OCT 1707\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 14 APR 1676\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_DAVAINE@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_CONTRACT@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Charlotte /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 16 JAN 1693\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 DEAT\n2 DATE 19 MAY 1733\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BURI\n2 DATE 20 MAY 1733\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 23 JAN 1693\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 25 AUG 1698\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 26 AUG 1698\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME François /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 4 FEB 1700\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 5 FEB 1700\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Françoise Hilaire /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 30 MAY 1702\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 31 MAY 1702\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Charles /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 2 DEC 1703\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 5 DEC 1703\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_DAVAINE_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BIRT\n2 DATE 28 MAY 1706\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 BAPM\n2 DATE 3 JUN 1706\n2 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_DAVAINE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_SUZANNE_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Suzanne /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC@",
+        "1 BIRT\n2 DATE BET 1712 AND 1714\n2 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC@",
+        "1 DEAT\n2 DATE 9 JUN 1799\n2 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC_NO@",
+        "1 FAMC @F_LAA_BISSONNETTE_LEBLANC_1709@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_PIERRE_LEBLANC",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC_NO@",
+        "1 BIRT\n2 DATE 17 JAN 1713\n2 SOUR @S_LAA_B259_BISSONNETTE_LEBLANC_NO@",
+        "1 FAMC @F_LAA_BISSONNETTE_LEBLANC_1709@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_JEAN_BISSONNETTE_1695",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean /Bissonnette dit Laforme/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 25 JAN 1695\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 1 MAY 1756\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BURI\n2 DATE 2 MAY 1756\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BAPM\n2 DATE 28 JAN 1695\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B256_BALAN_BISSONNETTE@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Geneviève /Chamberland/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 12 MAY 1701\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BAPM\n2 DATE 15 MAY 1701\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Geneviève /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 7 OCT 1721\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jean Baptiste /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 13 APR 1723\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 22 FEB 1778\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Josephe /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 11 FEB 1725\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 4 JAN 1802\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gabriel /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 12 OCT 1728\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 12 FEB 1778\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_5",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Françoise /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 12 NOV 1730\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 22 MAR 1753\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_6",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Madeleine /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 23 OCT 1734\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 2 NOV 1734\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_7",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 18 APR 1736\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 19 NOV 1747\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_8",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Pierre /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 15 APR 1739\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 24 MAR 1761\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_9",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Anne /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 11 AUG 1741\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 DEAT\n2 DATE 14 SEP 1806\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_CHAMBERLAND_10",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Jacques /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 BIRT\n2 DATE 21 MAR 1745\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_CHAMBERLAND@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_ELIE_S",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Thérèse /Élie dit Breton/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 BIRT\n2 DATE ABT 1705\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 8 APR 1771\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMS @F_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_ELIE_1",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Louise /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 BIRT\n2 DATE 16 JUN 1731\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 3 JAN 1803\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_ELIE_2",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Louis /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 BIRT\n2 DATE ABT 1733\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 6 SEP 1758\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_ELIE_3",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Joseph /Bissonnette/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 BIRT\n2 DATE 10 APR 1738\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 6 AUG 1790\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BISSONNETTE_ELIE_4",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Marie Thérèse /Bissonnette/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 BIRT\n2 DATE 7 JAN 1740\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 DEAT\n2 DATE 18 DEC 1752\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 FAMC @F_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_HEINRICH_SCHWEINFURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Heinrich /von Schweinfurt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 BIRT\n2 DATE BET 970 AND 975\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE 18 SEP 1017\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMS @F_LAA_B259_HEINRICH_GERBERGA@",
+        "1 FAMC @F_LAA_B259_BERTHOLD_EILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_GERBERGA_HAMMERSTEIN",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Gerberga /von Hammerstein/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 BIRT\n2 DATE BET 975 AND 980\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE AFT 1036\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMS @F_LAA_B259_HEINRICH_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_OTTO_SCHWEINFURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Otto /von Schweinfurt/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE 28 SEP 1057\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMC @F_LAA_B259_HEINRICH_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_JUDITH_SCHWEINFURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Judith /von Schweinfurt/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE 2 AUG 1058\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMC @F_LAA_B259_HEINRICH_GERBERGA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_BERTHOLD_SCHWEINFURT",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Berthold /of the Nordgau/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE 15 JAN 980\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMS @F_LAA_B259_BERTHOLD_EILA@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_EILA_WALBECK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Eila /von Walbeck/",
+        "1 SEX F",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 DEAT\n2 DATE 19 AUG 1015\n2 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMS @F_LAA_B259_BERTHOLD_EILA@",
+        "1 FAMC @F_LAA_B259_LOTHAR_PATERNAL@"
+      ]
+    },
+    {
+      "id": "I_LAA_B259_LOTHAR_WALBECK",
+      "kind": "INDI",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 NAME Lothar II /von Walbeck/",
+        "1 SEX M",
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 FAMS @F_LAA_B259_LOTHAR_PATERNAL@"
       ]
     },
     {
@@ -156602,7 +157530,10 @@
         "1 HUSB @I_LAA_JEAN_BISSONNETTE_1709@",
         "1 WIFE @I_LAA_MARIE_JEANNE_LEBLANC_1683@",
         "1 CHIL @I350025057885@",
-        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@"
+        "1 SOUR @S_LAA_BISSONNETTE_LEBLANC_1709@",
+        "1 SOUR @S_LAA_B259_BISSONNETTE_CONTRACT@",
+        "1 CHIL @I_LAA_B259_SUZANNE_LEBLANC@",
+        "1 CHIL @I_LAA_B259_PIERRE_LEBLANC@"
       ]
     },
     {
@@ -211353,7 +212284,8 @@
         "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C2@",
         "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C3@",
         "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_C4@",
-        "1 MARR\n2 DATE 27 FEB 1691\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B256_GFAN_6178@"
+        "1 MARR\n2 DATE 27 FEB 1691\n2 PLAC Lauzon, Québec\n2 SOUR @S_LAA_B256_GFAN_6178@",
+        "1 CHIL @I_LAA_B259_JEAN_BISSONNETTE_1695@"
       ]
     },
     {
@@ -211573,6 +212505,231 @@
         "1 SOUR @S_LAA_B257_JUBENVILLE_CENSUS@",
         "1 HUSB @I_LAA_B257_EDWARD_E_JR@",
         "1 WIFE @I_LAA_B257_GERTRUDE@"
+      ]
+    },
+    {
+      "id": "F897",
+      "kind": "FAM",
+      "before": "5f094354d257d2c002e940fcb68394676d4c004e58b8f3437d55271f66386f44",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_4820@",
+        "1 MARR\n2 DATE BEF 1636\n2 PLAC La Rochelle, Charente-Maritime, France\n2 SOUR @S_LAA_B259_GFAN_4820@"
+      ]
+    },
+    {
+      "id": "F856",
+      "kind": "FAM",
+      "before": "e0cf659a9971dc4934c8a7b37cc0009be818942dc85d3ab3c0a89a820700c29d",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE BEF 1689\n2 PLAC Québec\n2 SOUR @S_LAA_B259_GFAN_16070@",
+        "1 SOUR @S_LAA_B259_GFAN_16070@"
+      ]
+    },
+    {
+      "id": "F980",
+      "kind": "FAM",
+      "before": "2201d1783a4295dca2843a79d7d8b83d33bd43423410980c0eb2826cc0af252d",
+      "drop": [],
+      "add": [
+        "1 MARR\n2 DATE 15 APR 1709\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_GFAN_9898@",
+        "1 SOUR @S_LAA_B259_GFAN_9898@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BRIAS_HARDOUIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_BRIAS_LF@",
+        "1 HUSB @I350134387092@",
+        "1 WIFE @I_LAA_B259_BRIAS_HARDOUIN_S@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_1@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_2@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_3@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_4@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_5@",
+        "1 MARR\n2 DATE 12 JAN 1722\n2 PLAC Saint-Laurent, Montréal, Québec\n2 SOUR @S_LAA_B259_BRIAS_LF@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_HARDOUIN_MORIN",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_6786@",
+        "1 HUSB @I_LAA_B259_HARDOUIN_P@",
+        "1 WIFE @I_LAA_B259_MORIN_A@",
+        "1 CHIL @I_LAA_B259_BRIAS_HARDOUIN_S@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BRIAS_BISSONNETTE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_11295@",
+        "1 HUSB @I350134387305@",
+        "1 WIFE @I_LAA_B259_BRIAS_BISSONNETTE_S@",
+        "1 CHIL @I_LAA_B259_BRIAS_BISSONNETTE_1@",
+        "1 CHIL @I_LAA_B259_BRIAS_BISSONNETTE_2@",
+        "1 CHIL @I_LAA_B259_BRIAS_BISSONNETTE_3@",
+        "1 MARR\n2 DATE 29 JAN 1714\n2 PLAC Beaumont, Québec\n2 SOUR @S_LAA_B259_GFAN_11295@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BRIAS_CARDINAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_BRIAS_CARDINAL@",
+        "1 HUSB @I_LAA_B259_BRIAS_BISSONNETTE_1@",
+        "1 WIFE @I_LAA_B259_BRIAS_CARDINAL_S@",
+        "1 CHIL @I_LAA_B259_BRIAS_CARDINAL_1@",
+        "1 CHIL @I_LAA_B259_BRIAS_CARDINAL_2@",
+        "1 MARR\n2 DATE 29 JUL 1743\n2 PLAC Montréal, Québec\n2 SOUR @S_LAA_B259_BRIAS_CARDINAL@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_PIERRE_DALONE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 HUSB @I_LAA_B259_BISSONNETTE_P@",
+        "1 WIFE @I_LAA_B259_DALONE_M@",
+        "1 CHIL @I_LAA_JEAN_BISSONNETTE_1709@",
+        "1 CHIL @I_LAA_B256_BALAN_BISSONNETTE_S@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_SIB_1@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_SIB_2@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_SIB_3@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_SIB_4@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_SIB_5@",
+        "1 MARR\n2 DATE 9 OCT 1668\n2 PLAC Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BISSONNETTE_DAVAINE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_GFAN_16259@",
+        "1 HUSB @I_LAA_JEAN_BISSONNETTE_1709@",
+        "1 WIFE @I_LAA_B259_CHARLOTTE_DAVAINE@",
+        "1 CHIL @I_LAA_B259_BRIAS_BISSONNETTE_S@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_1@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_2@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_3@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_4@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_5@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_DAVAINE_6@",
+        "1 MARR\n2 DATE BEF 1693\n2 SOUR @S_LAA_B259_GFAN_16259@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_JACQUES_VANDET",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_BISSONNETTE_PARENT@",
+        "1 HUSB @I_LAA_B259_BISSONNETTE_SIB_5@",
+        "1 WIFE @I_LAA_B256_BALAN_VANDET_S@",
+        "1 MARR\n2 DATE 15 APR 1709\n2 PLAC Saint-Michel de Bellechasse, Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_PARENT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BISSONNETTE_CHAMBERLAND",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 HUSB @I_LAA_B259_JEAN_BISSONNETTE_1695@",
+        "1 WIFE @I_LAA_B259_BISSONNETTE_CHAMBERLAND_S@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_1@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_2@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_3@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_4@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_5@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_6@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_7@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_8@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_9@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_CHAMBERLAND_10@",
+        "1 MARR\n2 DATE 11 NOV 1720\n2 PLAC Beaumont, Québec\n2 SOUR @S_LAA_B259_JEAN_BISSONNETTE_1695@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BISSONNETTE_ELIE",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_BISSONNETTE_ELIE@",
+        "1 HUSB @I_LAA_B256_BALAN_BISSONNETTE_C3@",
+        "1 WIFE @I_LAA_B259_BISSONNETTE_ELIE_S@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_ELIE_1@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_ELIE_2@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_ELIE_3@",
+        "1 CHIL @I_LAA_B259_BISSONNETTE_ELIE_4@",
+        "1 MARR\n2 DATE 4 FEB 1726\n2 PLAC Saint-Vallier, Québec\n2 SOUR @S_LAA_B259_BISSONNETTE_ELIE@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_HEINRICH_GERBERGA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 HUSB @I_LAA_B259_HEINRICH_SCHWEINFURT@",
+        "1 WIFE @I_LAA_B259_GERBERGA_HAMMERSTEIN@",
+        "1 CHIL @I_LAA_B256_EILIKA@",
+        "1 CHIL @I_LAA_B259_OTTO_SCHWEINFURT@",
+        "1 CHIL @I_LAA_B259_JUDITH_SCHWEINFURT@",
+        "1 MARR\n2 DATE BEF 1003\n2 SOUR @S_LAA_B259_SCHWEINFURT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_BERTHOLD_EILA",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 HUSB @I_LAA_B259_BERTHOLD_SCHWEINFURT@",
+        "1 WIFE @I_LAA_B259_EILA_WALBECK@",
+        "1 CHIL @I_LAA_B259_HEINRICH_SCHWEINFURT@",
+        "1 MARR\n2 DATE ABT 970\n2 SOUR @S_LAA_B259_SCHWEINFURT@"
+      ]
+    },
+    {
+      "id": "F_LAA_B259_LOTHAR_PATERNAL",
+      "kind": "FAM",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_SCHWEINFURT@",
+        "1 HUSB @I_LAA_B259_LOTHAR_WALBECK@",
+        "1 CHIL @I_LAA_B259_EILA_WALBECK@"
+      ]
+    },
+    {
+      "id": "F2313",
+      "kind": "FAM",
+      "before": "4b4e7c9858df1e648d846a1960da6e5be71219a71f39576a3ecf2096e5fbaabf",
+      "drop": [],
+      "add": [
+        "1 SOUR @S_LAA_B259_KETURVALAKIAI_KAZIMIERAS@",
+        "1 SOUR @S_LAA_B259_KETURVALAKIAI_ONA@"
       ]
     },
     {
@@ -213617,6 +214774,46 @@
       ]
     },
     {
+      "id": "S_LAA_B259_BISSONNETTE_PARENT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN757/TRI0158 cites Jetté, PRDH-RAB, Parchemin and Vendéens au Canada; Pierre Bissonnette and Marie Dalone, 1668 marriage; seven children.",
+        "1 WWW https://www.francogene.com/triangulation/TRI0158.php"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BISSONNETTE_CONTRACT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Inventory of Québec marriage contracts, p165 digital copy: Étienne Jacob 11 January 1709, Jean Bissonnette widower of Marie Charlotte Davesne and Marie Leblanc; identifies previous marriage.",
+        "1 WWW https://patrimoinequebec.ca/Archive/BIBLIOTHEQUE/34-inventairescontratsmariage1.pdf#page=165"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_16259",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 16259: Jean Bissonnette and Charlotte Davaine, married before 1693; seven children records; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=16259"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BISSONNETTE_LEBLANC",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Stemma4web12252 cites 1709 Jacob contract and Beaumont register, Suzanne Bissonnette and Marie Leblanc parentage.",
+        "1 WWW https://genealogie.quebec/stemma4web/info/12252"
+      ]
+    },
+    {
       "id": "S_LAA_COULOMBE_PRDH_FAMILY_9603",
       "kind": "SOUR",
       "before": null,
@@ -213954,6 +215151,16 @@
       "add": [
         "1 TITL Keturvalakiai parish 1928 marriage register, act 5 — Pranciškus Jokubynas, corroborated parents and birthplace",
         "1 WWW https://euri.lt/?F6=Keturvalaki%C5%B3+RKB+&title=Sakalauskas"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_KETURVALAKIAI_ONA",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL CEMETY Keturvalakiai municipal cemetery plot 152 site 1: Ona Liepinienė 1895–1969 buried with Elena Jokubynienė, adjoining Kazimieras Liepinis and Jokubynas. Strong probable match to 1928 bride Ona Jakubynaitė; marriage age estimate differs by three years.",
+        "1 WWW https://cemety.lt/public/deceaseds/3213677?type=deceased"
       ]
     },
     {
@@ -258549,6 +259756,16 @@
       ]
     },
     {
+      "id": "S_LAA_B259_KETURVALAKIAI_KAZIMIERAS",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL CEMETY Keturvalakiai municipal cemetery quarter 2 row 000 plot 152 site 2: Kazimieras Liepinis 1890–1952 buried with a Jokubynas. Strong probable match to the 1928 Kazimieras Liepinaitis/Ona Jakubynaitė couple; marriage age estimate differs by five years.",
+        "1 WWW https://cemety.lt/public/deceaseds/3213681?type=deceased"
+      ]
+    },
+    {
       "id": "S_LAA_B152_SAINTE_CLOUTIER",
       "kind": "SOUR",
       "before": null,
@@ -272719,6 +273936,16 @@
       ]
     },
     {
+      "id": "S_LAA_B259_SCHWEINFURT",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL FMG Bavaria Nobility nos1080–1100, Annalista Saxo and Thietmar of Merseburg specifically identify Eilika’s father Heinrich, Heinrich’s parents Berthold and Eila, Judith and Otto. Gerberga maternity of Eilika inferred; Coutu–Roucy gateway remains speculative.",
+        "1 WWW https://fmg.ac/Projects/MedLands/BAVARIAN%20NOBILITY.htm"
+      ]
+    },
+    {
       "id": "S_LAA_B256_GFAN_6178",
       "kind": "SOUR",
       "before": null,
@@ -272789,6 +274016,16 @@
       ]
     },
     {
+      "id": "S_LAA_B259_BISSONNETTE_ELIE",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 39071: Jean Baptiste Bissonnette son of Pierre Bissonnette and Marie Balan married Thérèse Élie; children with original register citations; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=39071&lng=en"
+      ]
+    },
+    {
       "id": "S_LAA_B257_EDWARD_GRAVE",
       "kind": "SOUR",
       "before": null,
@@ -272846,6 +274083,116 @@
       "add": [
         "1 TITL Mt Elliott cemetery operator burial record: Gertrude A. Jubenville, Resurrection section 25 lot 953 space 6; born 29 Oct 1925, died 25 Apr 1998.",
         "1 WWW https://mtelliott.cemsites.com/grave/Gertrude-A-Jubenville-20960453/"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_4820",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 4820: Jean Birette and Simone Périne married before 1636, La Rochelle; parentage of daughter Renée; census and burial ages differ; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=4820"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BIRETTE_SGQ",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL Société de généalogie de Québec, L’Ancêtre v37 no293 PDF p6, Renée Biret biography citing Landry, Dumas and Jetté; Balan, Briasse and Lavergne marriages and children.",
+        "1 WWW https://sgq.qc.ca/client_file/upload/L-Ancetre/Les-premieres-annees/V37-N293.pdf#page=6"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_16070",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 16070: Jean Briasse and Renée Birette married before 1689; three children; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=16070"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_9898",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 9898: Renée Birette and François Lavergne marriage 15 April 1709; no identified children; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=9898"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BRIAS_LF",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 38966: Louis François Brias and Marie Marguerite Hardouin, 1722 marriage, five named children, parish register #58677; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=38966&lng=en"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_11295",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 11295: Gabriel Briasse and Suzanne Bissonnette, 1714 Beaumont marriage and 18 January contract; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=11295"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BRIAS_GABRIEL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 38969: Gabriel Brias and Suzanne Bissonnette, child links with full family names, PRDH and notarial reconstruction; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=38969&lng=en"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_GFAN_6786",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL GFAN 6786: Pierre Hardouin and Agathe Morin daughter Marie Marguerite born 27 November 1704, baptised 28 November, died 9 and buried 10 April 1761; cited PRDH-RAB and/or compilers, original images uninspected.",
+        "1 WWW https://www.francogene.com/ymtx/gfangfna.php?no=6786"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BRIAS_CARDINAL",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 295742: son Gabriel Brias, 1743 marriage to Marie Geneviève Cardinal; two sons with exact dates; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=295742&lng=en"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_BISSONNETTE_LEBLANC_NO",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 4253: Jean Bissonnette and Marie Jeanne Leblanc: two additional children Pierre and Suzanne; Suzanne birth year conflicts Stemma transcription; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=4253&lng=en"
+      ]
+    },
+    {
+      "id": "S_LAA_B259_JEAN_BISSONNETTE_1695",
+      "kind": "SOUR",
+      "before": null,
+      "drop": [],
+      "add": [
+        "1 TITL NosOrigines 46119: Jean Bissonnette son of Pierre and Marie Balan; baptism 28 Jan1695, death 1 May 1756; Drouin St-Michel 1755–1789 p16; marriage Beaumont 11 Nov 1720 and ten children; parish register reconstruction, original images uninspected.",
+        "1 WWW https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=46119&lng=en"
       ]
     },
     {

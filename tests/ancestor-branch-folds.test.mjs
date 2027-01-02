@@ -67,7 +67,10 @@ const assertLayout = () => {
 };
 assert.deepEqual(globe.visibleIds, drawable(all));
 assertLayout();
+const beforeFoldPoints=new Map(globe.positions);
 globe.toggleAncestorBranch('mother');
+assert.equal(globe.focusedId,'mother','branch owner is focused');
+for(const [id,point] of globe.positions)assert.equal(point,beforeFoldPoints.get(id),'fold does not move any surviving card');
 assert.deepEqual(globe.visibleIds, drawable(momFold));
 assertLayout();
 globe.toggleAncestorBranch('paternal grandmother');

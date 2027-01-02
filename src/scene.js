@@ -1,7 +1,8 @@
 import { familyDisplayIndex, familyPartnerOptions, hasMultipleFamilyOptions, projectFamilyDisplay, visibleHouseholdParentLinks } from './family-display.js';
 export * from './scene-core.js';
 
-import { layoutSample } from './layout.js';
+import { layoutSample, LAYOUT_GAPS } from './layout.js';
+import { incrementalFamilyLayout } from './incremental-layout.js';
 import { planFoldedSiblingRails } from './sibling-rail-routing.js';
 import { spreadFamilyLayout, layoutExpandedBranches, revealedParentSlots, FAMILY_VIEW_SPACING, revealedSiblingSlots, enforceOutwardSiblingOrder, improveRoutedHouseholdOrder, preferCoupleOrientation, preserveAncestorCorridors, ancestryCorridorPenalties, compactSingleChildConnections, compactDetachedBranches, compactCrossedParentHouseholds, separateSharedParentChildRows } from './layout-spacing.js';
 import { projectSpherePoint, rotatePoint, tangentPoint, yawPitchToFront } from './geometry.js';
@@ -203,7 +204,7 @@ export class GlobeScene extends CoreGlobeScene {
     };
   }
 
-  setVisibleFamily(people, relationships = [], restoreLayout = false, ancestorAnchorId = null, siblingAnchorId = null) {
+  setVisibleFamily(people, relationships = [], restoreLayout = false, ancestorAnchorId = null, siblingAnchorId = null, interactionAnchorId = null) {
     // The rendering boundary enforces one connected component, even if a
     // caller supplies detached households or switches layouts directly.
     const anchor = this.relationshipPath
@@ -220,6 +221,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.routeWorker = null;
 
     const previousVisibleIds = this.visibleIds;
+    const previousPositions = this.positions;
     const placed = new Map();
     const cachedPoint = id => {
       if (!placed.has(id)) placed.set(id, this.surfaceXY(this.branchLayout.get(id)));
@@ -264,7 +266,29 @@ export class GlobeScene extends CoreGlobeScene {
     const ancestorArrowIds = this.parentBranchFamilies.map(control => control.personId);
     let selectedRoutes = null;
     let compactFallback = null;
-    if (reflow || missing.length) {
+    const incremental = Boolean(interactionAnchorId && !this.relationshipPath &&
+      !restoreLayout && previousPositions?.has(interactionAnchorId));
+    if (incremental) {
+      const old = new Map([...previousPositions].map(([id,p])=>[id,this.surfaceXY(p)]));
+      const cache = new Map([...this.branchLayout].map(([id,p])=>[id,this.surfaceXY(p)]));
+      // Only a seed for newly revealed relatives; never replace existing coordinates.
+      const seed = people.some(p=>!old.has(p.id))
+        ? layoutSample(people,this.radius,relationships,this.lateralLayoutLinks,this.fullRelationships)
+        : new Map(people.map(p=>[p.id,previousPositions.get(p.id)]));
+      const proposed = new Map([...seed].map(([id,p])=>[id,this.surfaceXY(p)]));
+      const oldPitches = relationships.filter(l=>l.type==='parent'&&old.has(l.from)&&old.has(l.to))
+        .map(l=>old.get(l.from).y-old.get(l.to).y).filter(y=>y>3&&y<5).sort((a,b)=>a-b);
+      const pitch = oldPitches[Math.floor(oldPitches.length/2)] ?? LAYOUT_GAPS.GENERATION_GAP*1.20;
+      const placed = incrementalFamilyLayout(old,cache,proposed,relationships,this.siblingBridgeLinks,
+        interactionAnchorId,siblingAnchorId,FAMILY_VIEW_SPACING.MIN_PERSON_GAP,pitch);
+      for(const [id,point] of placed){
+        const prior=old.get(id);
+        if(prior&&Math.abs(prior.x-point.x)<1e-8&&Math.abs(prior.y-point.y)<1e-8){
+          this.branchLayout.set(id,previousPositions.get(id));
+        }else this.branchLayout.set(id,tangentPoint(point.x,point.y,this.radius));
+      }
+      this.packedBranchIds = new Set(this.visibleIds);
+    } else if (reflow || missing.length) {
       const base = layoutSample(people, this.radius, relationships, this.lateralLayoutLinks, this.fullRelationships);
       // Keep alternate route planning bounded and off the worker-size path.
       let scoring;
@@ -358,7 +382,7 @@ export class GlobeScene extends CoreGlobeScene {
     }
     // Packing and cached-slot reuse must both obey outward sibling order.
     // Recalculate relationship routes whenever the final positions change.
-    if (!this.relationshipPath) {
+    if (!this.relationshipPath && !incremental) {
       const planar = new Map(people.map(({id}) => [id, this.surfaceXY(this.branchLayout.get(id))]).filter(([,point])=>point));
       const explicit = [...(this.siblingChoices || new Map())].filter(([,open])=>open).map(([id])=>id).reverse();
       const priorities = [siblingAnchorId, ...explicit, this.activeFamilySide, this.viewTargetId];
@@ -1052,7 +1076,7 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView({preserveViewport:true,anchorId:personId});
   }
 
-  toggleFamilyBranch(familyId, action) {
+  toggleFamilyBranch(familyId, action, personId = null) {
     if (action === 'expand') {
       this.expandedFamilyIds.add(familyId);
     } else if (action === 'collapse') {
@@ -1062,7 +1086,11 @@ export class GlobeScene extends CoreGlobeScene {
       }
     }
     const family = this.branchFamilies.find(entry => entry.familyId === familyId);
-    this.applyWindowView({ preserveViewport: true, keepFocused: true, anchorIds: family?.visibleParentIds });
+    // A caller may identify the tapped parent; otherwise retain the current
+    // selected descendant (the existing programmatic collapse behavior).
+    const anchorId = personId || this.focusedId || family?.visibleParentIds?.[0];
+    this.applyWindowView({ preserveViewport: true, keepFocused: true, anchorId,
+      anchorIds: [anchorId,...(family?.visibleParentIds || [])].filter(Boolean) });
   }
 
   installTreeViewControls() {
@@ -1221,6 +1249,13 @@ export class GlobeScene extends CoreGlobeScene {
       this.setLineageHighlight(this.focusedId);
     }
     const savedViewport = preserveViewport ? this.captureBranchViewport(actualIds, anchorIds || (anchorId ? [anchorId] : [])) : null;
+    const interactionAnchorId = preserveViewport && !this.relationshipPath
+      ? [anchorId,savedViewport?.anchor?.id,this.focusedId,this.viewTargetId].find(id=>actualIds.has(id)&&this.positions?.has(id))
+      : null;
+    if (anchorId && actualIds.has(anchorId) && this.focusedId !== anchorId) {
+      this.focusedId=anchorId;
+      this.setLineageHighlight(anchorId);
+    }
     const visiblePeople = this.fullPeople.filter(person => actualIds.has(person.id));
     const visibleRelationships = drawableRelationships.filter(
       link => actualIds.has(link.from) && actualIds.has(link.to),
@@ -1237,7 +1272,7 @@ export class GlobeScene extends CoreGlobeScene {
       this.parentBranchFamilies = [];
       this.branchFamilies = [];
     }
-    this.setVisibleFamily(visiblePeople, visibleRelationships, restoreLayout, siblingAnchorId ? null : anchorId, siblingAnchorId);
+    this.setVisibleFamily(visiblePeople, visibleRelationships, restoreLayout, siblingAnchorId ? null : anchorId, siblingAnchorId, interactionAnchorId);
     this.restoreBranchViewport(savedViewport);
     this.lastDensityCount = null;
     this.updateTreeViewControls();

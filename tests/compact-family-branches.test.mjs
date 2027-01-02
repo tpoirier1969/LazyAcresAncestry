@@ -77,12 +77,12 @@ try {
     ancestorButtonLayer:{appendChild:button=>buttons.push(button)}, ancestorButtons:new Map(),siblingButtons:new Map(),
     hitAreas:[a,b],parentBranchFamilies:[],siblingBranchFamilies:[{personId:roy,name:'Roy'},{personId:clara,name:'Clara'}],
     branchFamilies:[{familyId:'pair',action:'expand',visibleParentIds:[roy,clara],parentIds:[roy,clara]}],
-    familyButtons:new Map(),households:familyDisplayIndex([{id:roy},{id:clara}],[{type:'spouse',from:roy,to:clara,familyId:'pair'}]),
+    familyButtons:new Map(),visibleIds:new Set([roy,clara]),households:familyDisplayIndex([{id:roy},{id:clara}],[{type:'spouse',from:roy,to:clara,familyId:'pair'}]),
     familyNames:new Map([[roy,'Roy'],[clara,'Clara']]),branchControlAreas:[],relationshipPlan:{spousePairs:[[roy,clara]]},fullPeople:[{id:roy,name:'Roy'},{id:clara,name:'Clara'}],
   });
   chart.drawBranchControls();
   assert.deepEqual(new Set(buttons.map(button=>button.dataset.personId)),new Set([roy,clara]));
-  assert.equal(chart.familyButtons.size,2,'compact household has one Family control per partner');
+  assert.equal(chart.familyButtons.size,0,'single-partner household does not have a redundant Family control');
   assert.equal(chart.branchControlAreas.length,0,'no separate child or spouse arrow');
 } finally { globalThis.document = originalDocument; }
 

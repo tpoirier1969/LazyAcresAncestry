@@ -463,6 +463,7 @@ let familyPicker;
 let familyPickerTrigger;
 
 function openFamilyPicker(id, trigger) {
+  if (!scene.hasMultipleHouseholds(id)) return;
   const view = scene.householdDisplay(id);
   const person = byId.get(id);
   if (!view || !person) return;
@@ -545,7 +546,7 @@ function syncPersonBranchControls() {
   if (!menu || !details.classList.contains('open') || menu.dataset.personBranches !== selectedPerson?.id) return;
   const id = selectedPerson.id;
   if (familyButton) {
-    familyButton.hidden = !scene.hasHiddenHousehold(id);
+    familyButton.hidden = !scene.hasMultipleHouseholds(id);
     if (!familyButton.onclick) familyButton.onclick = () => openFamilyPicker(id,familyButton);
   }
   const sibling = scene.siblingBranchFamilies.find(control => control.personId === id);

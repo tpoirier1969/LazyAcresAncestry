@@ -34,15 +34,11 @@ export function familyPartnerOptions(index, personId) {
   return items;
 }
 
-// The household picker is a reveal control, not a permanent family badge.
-// Ordinary branch arrows handle single-partner and partnerless households.
-export function hasHiddenFamilyOptions(index, personId, visibleIds) {
-  if (!index || !visibleIds?.has(personId)) return false;
-  const partners = familyPartnerOptions(index, personId);
-  if (partners.size < 2) return false;
-  for (const partnerId of partners.keys()) if (!visibleIds.has(partnerId)) return true;
-  return (index.byParent.get(personId) || []).some(group =>
-    [...group.children].some(childId => !visibleIds.has(childId)));
+// The picker is a reversible multi-partner household control, not a
+// permanent badge on every family member. Keep it even when all are shown.
+export function hasMultipleFamilyOptions(index, personId, visibleIds) {
+  return Boolean(index && visibleIds?.has(personId) &&
+    familyPartnerOptions(index, personId).size >= 2);
 }
 
 export function projectFamilyDisplay(index, links, choices, originIds, legacyExpanded = new Set()) {

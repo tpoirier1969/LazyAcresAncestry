@@ -1,4 +1,4 @@
-import { familyDisplayIndex, familyPartnerOptions, hasHiddenFamilyOptions, projectFamilyDisplay, visibleHouseholdParentLinks } from './family-display.js';
+import { familyDisplayIndex, familyPartnerOptions, hasMultipleFamilyOptions, projectFamilyDisplay, visibleHouseholdParentLinks } from './family-display.js';
 export * from './scene-core.js';
 
 import { layoutSample } from './layout.js';
@@ -786,7 +786,7 @@ export class GlobeScene extends CoreGlobeScene {
     if (!layer) return;
     const drawn = new Set();
     for (const [id, hit] of hitsById) {
-      if (hit.small || !hit.placement || !this.hasHiddenHousehold(id)) continue;
+      if (hit.small || !hit.placement || !this.hasMultipleHouseholds(id)) continue;
       const radius = branchControlRadius(hit);
       const { c, d } = hit.placement;
       const tilt = Math.hypot(c,d);
@@ -1029,12 +1029,12 @@ export class GlobeScene extends CoreGlobeScene {
     this.applyWindowView({ preserveViewport: true, anchorId: personId });
   }
 
-  hasHiddenHousehold(personId) {
-    return !this.relationshipPath && hasHiddenFamilyOptions(this.households, personId, this.visibleIds);
+  hasMultipleHouseholds(personId) {
+    return !this.relationshipPath && hasMultipleFamilyOptions(this.households, personId, this.visibleIds);
   }
 
   householdDisplay(personId) {
-    if (!this.hasHiddenHousehold(personId)) return null;
+    if (this.relationshipPath || !this.households?.byParent.has(personId)) return null;
     const options = familyPartnerOptions(this.households,personId);
     const stored = this.familyChoices.get(personId);
     const groups = this.households.byParent.get(personId);

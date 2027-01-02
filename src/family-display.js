@@ -34,6 +34,17 @@ export function familyPartnerOptions(index, personId) {
   return items;
 }
 
+// The household picker is a reveal control, not a permanent family badge.
+// Ordinary branch arrows handle single-partner and partnerless households.
+export function hasHiddenFamilyOptions(index, personId, visibleIds) {
+  if (!index || !visibleIds?.has(personId)) return false;
+  const partners = familyPartnerOptions(index, personId);
+  if (partners.size < 2) return false;
+  for (const partnerId of partners.keys()) if (!visibleIds.has(partnerId)) return true;
+  return (index.byParent.get(personId) || []).some(group =>
+    [...group.children].some(childId => !visibleIds.has(childId)));
+}
+
 export function projectFamilyDisplay(index, links, choices, originIds, legacyExpanded = new Set()) {
   if (!choices?.size) return {links, expanded:legacyExpanded};
   // A household selection doesn't erase the root's own ancestry or a

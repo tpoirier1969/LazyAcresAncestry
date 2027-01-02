@@ -545,7 +545,7 @@ function syncPersonBranchControls() {
   if (!menu || !details.classList.contains('open') || menu.dataset.personBranches !== selectedPerson?.id) return;
   const id = selectedPerson.id;
   if (familyButton) {
-    familyButton.hidden = !scene.households?.byParent.has(id) || Boolean(scene.relationshipPath);
+    familyButton.hidden = !scene.hasHiddenHousehold(id);
     if (!familyButton.onclick) familyButton.onclick = () => openFamilyPicker(id,familyButton);
   }
   const sibling = scene.siblingBranchFamilies.find(control => control.personId === id);

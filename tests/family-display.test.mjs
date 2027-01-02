@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {familyDisplayIndex,familyPartnerOptions,projectFamilyDisplay} from '../src/family-display.js';
+import {familyDisplayIndex,familyPartnerOptions,hasHiddenFamilyOptions,projectFamilyDisplay} from '../src/family-display.js';
 import {lineageWindowIds,visibleIdsForExpandedFamilies,siblingBranchView,drawableComponentIds} from '../src/tree-view.js';
 
 const people = ['self','a','b','childless','one','two','solo','grand','other','ancestor'].map(id=>({id,name:id}));
@@ -15,6 +15,20 @@ const links=[
 const original=JSON.stringify(links);
 const idx=familyDisplayIndex(people,links);
 assert.deepEqual([...familyPartnerOptions(idx,'self')],[['a',['F1']],['b',['F2']],['childless',['F3']]]);
+// A reveal affordance exists only for multiple distinct partners with hidden
+// household members, regardless of whether a prior picker choice was stored.
+const complete=new Set(['self','a','b','childless','one','two','solo']);
+assert.equal(hasHiddenFamilyOptions(idx,'self',complete),false,'fully displayed household');
+assert.equal(hasHiddenFamilyOptions(idx,'self',new Set([...complete].filter(id=>id!=='childless'))),true,'hidden childless spouse');
+assert.equal(hasHiddenFamilyOptions(idx,'self',new Set([...complete].filter(id=>id!=='solo'))),true,'hidden child with unknown other parent');
+assert.equal(hasHiddenFamilyOptions(idx,'self',new Set([...complete].filter(id=>id!=='two'))),true,'hidden child with visible parents');
+assert.equal(hasHiddenFamilyOptions(idx,'a',new Set(['a','self'])),false,'only one partner, even with hidden children');
+assert.equal(hasHiddenFamilyOptions(idx,'one',new Set(['one'])),false,'one hidden partner does not need a picker');
+assert.equal(hasHiddenFamilyOptions(idx,'ancestor',new Set(['ancestor'])),false,'single parent uses ordinary branch arrow');
+assert.equal(hasHiddenFamilyOptions(idx,'grand',new Set(['grand'])),false,'no household');
+assert.equal(hasHiddenFamilyOptions(idx,'self',new Set(['a','b'])),false,'off-tree person');
+const repeated=familyDisplayIndex(people,[spouse('R1','self','a'),spouse('R2','self','a'),parent('R2','self','one')]);
+assert.equal(hasHiddenFamilyOptions(repeated,'self',new Set(['self'])),false,'two family IDs with the same spouse are not two spouses');
 const choice=(familyIds,allChildren=false)=>({familyIds:new Set(familyIds),allChildren});
 const display=(choices,root='self')=>{
   const p=projectFamilyDisplay(idx,links,choices,[root]);

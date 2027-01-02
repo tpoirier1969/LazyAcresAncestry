@@ -29,6 +29,7 @@ assert(['localhost','127.0.0.1','[::1]'].includes(entry.hostname));
     });
     const data=groups.map(g=>({id:g.id,partner:[...g.parents].find(p=>p!==id),children:[...g.children]}));
     s.setViewTarget(id);window.testSelect(id);
+    s.setHouseholdDisplay(id,[data[0].partner],false);
     return {id,groups:data};
    });
    await page.waitForFunction(id=>window.testFamilyScene.focusedId===id && !window.testFamilyScene.focusFrame,family.id);
@@ -42,8 +43,15 @@ assert(['localhost','127.0.0.1','[::1]'].includes(entry.hostname));
    assert.equal(await boxes.count(),3);
    for(let i=0;i<2;i++) await boxes.nth(i).setChecked(true);
    await page.waitForFunction(({groups})=>groups.every(g=>window.testFamilyScene.visibleIds.has(g.partner)&&g.children.every(c=>window.testFamilyScene.visibleIds.has(c))),family);
+   // The opener disappears once every recorded spouse and child is visible.
+   // The already-open picker remains usable until Done.
+   await page.waitForFunction(id=>!window.testFamilyScene.hasHiddenHousehold(id)
+     && !document.querySelector('.tree-family-button[data-person-id="'+id+'"]')
+     && document.querySelector('[data-open-person-family]')?.hidden,family.id);
    await boxes.nth(1).setChecked(false);
    await page.waitForFunction(({groups})=>!window.testFamilyScene.visibleIds.has(groups[1].partner)&&groups[1].children.every(c=>!window.testFamilyScene.visibleIds.has(c)),family);
+   await page.waitForFunction(id=>window.testFamilyScene.hasHiddenHousehold(id)
+     && !document.querySelector('[data-open-person-family]')?.hidden,family.id);
    // All children with neither spouse selected: only their real parent edges remain.
    await boxes.nth(0).setChecked(false);
    await picker.getByRole('checkbox',{name:'Display All Children'}).setChecked(true);
